@@ -1,0 +1,2634 @@
+{
+  "fileTypeId": "01a18653-746e-7d24-89e0-d1565e786ceb",
+  "slug": "world-event",
+  "name": "World Event",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "bdd0ee6e-8239-1f8c-637f-62435e742d2f",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name",
+      "schedule_type",
+      "start_day",
+      "authority"
+    ],
+    "properties": {
+      "cast": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "reference": {
+            "targets": [
+              {
+                "fileTypeSlug": "character"
+              },
+              {
+                "fileTypeSlug": "npc"
+              }
+            ]
+          }
+        },
+        "title": "People in it",
+        "description": "Who is there in person, beside the Subject. They never decide whether the event happens: the Subject and Needs these people do."
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "saga": {
+        "type": "string",
+        "title": "Saga",
+        "description": "Saga identifier (e.g. 'east-blue', 'alabasta'). Replaces per-saga timeline files. Groups canon events for ripple searches."
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "causes": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "intact",
+                "changed",
+                "broken"
+              ],
+              "type": "string"
+            },
+            "evidence": {
+              "type": "string",
+              "title": "Evidence"
+            },
+            "condition": {
+              "type": "string",
+              "title": "Cause"
+            }
+          }
+        },
+        "title": "Causes",
+        "description": "What must still be true for this canon event to happen. Check each one before ruling the event happened."
+      },
+      "danger": {
+        "type": "object",
+        "title": "Danger it leaves",
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Danger id",
+            "description": "Short unique id, lowercase with dashes."
+          },
+          "days": {
+            "type": "integer",
+            "title": "Days it lasts",
+            "minimum": 0,
+            "description": "0 = while its faction stands."
+          },
+          "meet": {
+            "type": "string",
+            "title": "What the crew meets",
+            "maxLength": 90
+          },
+          "scale": {
+            "enum": [
+              "island",
+              "route",
+              "sea",
+              "world"
+            ],
+            "type": "string",
+            "title": "Scale"
+          },
+          "where": {
+            "type": "string",
+            "title": "Where",
+            "description": "island: place slugs joined by +; route: island slugs joined by +; sea: four_blues, paradise or new_world; world: world."
+          },
+          "chance": {
+            "type": "integer",
+            "title": "Chance per leg (1d6)",
+            "maximum": 6,
+            "minimum": 0,
+            "description": "Route and sea only: it meets the crew on this or less."
+          },
+          "starts": {
+            "enum": [
+              "due",
+              "happened"
+            ],
+            "type": "string",
+            "title": "Starts",
+            "description": "due: on its canon day; happened: once ruled happened."
+          },
+          "threat": {
+            "enum": [
+              "Dormant",
+              "Emerging",
+              "Developing",
+              "Escalating",
+              "Critical",
+              "Crisis"
+            ],
+            "type": "string",
+            "title": "Threat at least"
+          },
+          "faction": {
+            "type": "string",
+            "title": "Faction",
+            "description": "Exact Faction name it activates and whose threat it raises, or empty."
+          },
+          "ended_by": {
+            "type": "string",
+            "title": "Ended by",
+            "description": "Exact World Event name that ends this danger once it has happened, or empty. Give that event this danger's id in ends_danger too."
+          }
+        },
+        "description": "Read by Next Canon Event: the danger this event leaves for any crew nearby. Leave empty when it leaves none."
+      },
+      "status": {
+        "enum": [
+          "scheduled",
+          "active",
+          "resolved",
+          "diverged",
+          "cancelled",
+          "suspended"
+        ],
+        "type": "string",
+        "title": "Status",
+        "default": "scheduled",
+        "description": "Lifecycle status. scheduled = waiting to fire. active = currently in effect (window events between start_day and end_day; or fired one_time not yet closed). resolved = done. suspended = paused by admin."
+      },
+      "effects": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "kind",
+            "text"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "memory",
+                "thread",
+                "world_condition",
+                "narrative_hook",
+                "other"
+              ],
+              "type": "string",
+              "title": "Effect Kind"
+            },
+            "text": {
+              "type": "string",
+              "title": "Effect"
+            }
+          }
+        },
+        "title": "Causal consequence hints",
+        "description": "Reference hints about consequences associated with the event. They are not commands; current live state and the event’s causes decide what actually happens."
+      },
+      "end_day": {
+        "type": "number",
+        "title": "End Day",
+        "minimum": 1,
+        "description": "Day when a window event resolves. Required when schedule_type = window; ignored otherwise."
+      },
+      "subject": {
+        "type": "string",
+        "title": "Subject",
+        "reference": {
+          "targets": [
+            {
+              "fileTypeSlug": "character"
+            },
+            {
+              "fileTypeSlug": "npc"
+            }
+          ]
+        },
+        "description": "Canon: who the event is ABOUT. If this character is in the player's party or faction, the event becomes active."
+      },
+      "factions": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "faction"
+        },
+        "title": "Factions"
+      },
+      "headline": {
+        "type": "string",
+        "title": "Newspaper headline",
+        "description": "What the World Economy News Paper prints when this happens in play, away from the crew. Empty for secret or local events."
+      },
+      "location": {
+        "type": "string",
+        "title": "Location",
+        "reference": {
+          "targets": [
+            {
+              "fileTypeSlug": "location"
+            },
+            {
+              "fileTypeSlug": "ship-compartment"
+            },
+            {
+              "fileTypeSlug": "ship"
+            }
+          ]
+        },
+        "description": "Optional event location. Canon events use this as context; world/local events may use it as an execution anchor."
+      },
+      "requires": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "world-event"
+        },
+        "title": "Needs these events",
+        "description": "Canon: earlier events this one cannot happen without. When one of them is diverged, Next Canon Event diverges this one too. Not the calendar order (predecessor)."
+      },
+      "authority": {
+        "enum": [
+          "canon",
+          "world",
+          "local"
+        ],
+        "type": "string",
+        "title": "Authority",
+        "description": "Who controls this event's narrative weight. canon = tied to the canon timeline; world = world-simulation machinery (factions, weather, economy); local = area-specific (festivals, NPC sightings)."
+      },
+      "recur_day": {
+        "type": "number",
+        "title": "Recurs on Day",
+        "maximum": 30,
+        "minimum": 1,
+        "description": "Day within the month (1-30) for recurring_yearly events. Ignored for other schedule types."
+      },
+      "start_day": {
+        "type": "number",
+        "title": "Start Day",
+        "minimum": 1,
+        "description": "The day_absolute when this event becomes eligible to fire. For one_time/window: the trigger day. For recurring_yearly: the earliest possible first fire. Set at creation; a calendar gate reads but never writes it."
+      },
+      "event_role": {
+        "enum": [
+          "canon-timeline",
+          "scheduled-world",
+          "local-calendar"
+        ],
+        "type": "string",
+        "title": "Event role",
+        "default": "scheduled-world"
+      },
+      "canon_notes": {
+        "type": "string",
+        "title": "Canon Notes",
+        "format": "textarea",
+        "description": "What RIPPLE reads when walking future events. Verbatim notes from the original canon timeline row. Used to identify downstream events affected by divergence."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "ends_danger": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Ends dangers",
+        "description": "Danger ids that end once this event has happened."
+      },
+      "predecessor": {
+        "type": "string",
+        "title": "Predecessor",
+        "description": "Canon: the previous event in this saga. Eligibility requires predecessor status in resolved | diverged | cancelled. Null = saga opener.",
+        "referencedFileTypeSlug": "world-event"
+      },
+      "recur_month": {
+        "type": "number",
+        "title": "Recurs in Month",
+        "maximum": 12,
+        "minimum": 1,
+        "description": "Month (1-12) for recurring_yearly events. Ignored for other schedule types."
+      },
+      "source_notes": {
+        "type": "string",
+        "title": "Source notes",
+        "format": "textarea",
+        "description": "Source/canon reference notes. Informative, not present-world authority."
+      },
+      "schedule_type": {
+        "enum": [
+          "one_time",
+          "window",
+          "recurring_yearly"
+        ],
+        "type": "string",
+        "title": "Schedule Type",
+        "description": "How this event schedules. one_time = fires once then resolved. window = active between start_day and end_day, then resolved. recurring_yearly = fires every year on recur_month/recur_day, re-arms to scheduled."
+      },
+      "world_changes": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "change"
+          ],
+          "properties": {
+            "to": {
+              "type": "string",
+              "title": "Goes to",
+              "maxLength": 40,
+              "description": "goes_to: where the character is from this event on: a People region (Shell Town, Baratie, Wano Country), At sea: <East Blue, Paradise or New World>, crew (with the Straw Hats) or gone (dead, jailed or out of reach)."
+            },
+            "why": {
+              "type": "string",
+              "title": "Why",
+              "description": "faction_stance: one line. eats_fruit with no character: who eats it."
+            },
+            "bond": {
+              "type": "string",
+              "title": "Bond words",
+              "description": "bond: e.g. Captain and navigator."
+            },
+            "fear": {
+              "type": "integer",
+              "title": "Fear",
+              "maximum": 5,
+              "minimum": 0,
+              "description": "bond: the value after the event (0-5)."
+            },
+            "item": {
+              "type": "string",
+              "title": "Item",
+              "reference": {
+                "targets": [
+                  {
+                    "fileTypeSlug": "equipment"
+                  },
+                  {
+                    "fileTypeSlug": "ego"
+                  }
+                ]
+              },
+              "description": "gains_item, loses_item: the Equipment or Ego file."
+            },
+            "rank": {
+              "type": "string",
+              "title": "New rank",
+              "maxLength": 40,
+              "description": "rank, or beside grows, joins_faction or captured: the rank the character holds from this event on. Empty: none. Not given when the event went another way."
+            },
+            "equip": {
+              "enum": [
+                "weapon",
+                "offhand",
+                "accessory",
+                "carried"
+              ],
+              "type": "string",
+              "title": "Equip as",
+              "description": "gains_item: where it goes. weapon and offhand replace what was held there (the old item stays in the inventory). Default carried."
+            },
+            "fruit": {
+              "type": "string",
+              "title": "Fruit (Kit name)",
+              "description": "eats_fruit: the Devil Fruit Kit's exact name."
+            },
+            "level": {
+              "type": "integer",
+              "title": "New level",
+              "maximum": 30,
+              "minimum": 1,
+              "description": "grows only; never lowers."
+            },
+            "moves": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "replaces": {
+                    "type": "string",
+                    "title": "Replaces",
+                    "description": "grows: the move this one takes the place of (a sheet holds at most 5).",
+                    "referencedFileTypeSlug": "technique"
+                  },
+                  "technique": {
+                    "type": "string",
+                    "referencedFileTypeSlug": "technique"
+                  },
+                  "core_power": {
+                    "type": "integer",
+                    "title": "Personal Core Power",
+                    "maximum": 23,
+                    "minimum": 1
+                  },
+                  "ultimate_slot": {
+                    "type": "integer",
+                    "title": "Ultimate slot",
+                    "default": 0,
+                    "maximum": 4,
+                    "minimum": 0
+                  }
+                }
+              },
+              "title": "Moves back",
+              "description": "eats_fruit: the eater's Technique rows that come with the fruit. grows: the moves the character learns at this event."
+            },
+            "trust": {
+              "type": "integer",
+              "title": "Trust",
+              "maximum": 5,
+              "minimum": 0,
+              "description": "bond: the value after the event (0-5)."
+            },
+            "change": {
+              "enum": [
+                "joins_faction",
+                "leaves_faction",
+                "defeated",
+                "captured",
+                "dead",
+                "faction_falls",
+                "grows",
+                "bond",
+                "faction_stance",
+                "gains_item",
+                "loses_item",
+                "eats_fruit",
+                "goes_to",
+                "rank"
+              ],
+              "type": "string",
+              "title": "Change"
+            },
+            "person": {
+              "type": "string",
+              "title": "Person",
+              "description": "bond: who the character now sees differently. eats_fruit: the Character keeping the fruit, or its earlier user.",
+              "referencedFileTypeSlug": "character"
+            },
+            "stance": {
+              "enum": [
+                "allied",
+                "patron",
+                "vassal",
+                "friendly",
+                "neutral",
+                "wary",
+                "rival",
+                "hostile",
+                "at_war",
+                "unaware"
+              ],
+              "type": "string",
+              "title": "Stance",
+              "description": "faction_stance: other_faction's new stance toward faction."
+            },
+            "current": {
+              "type": "string",
+              "title": "How they see them now",
+              "description": "bond: one or two sentences, present tense."
+            },
+            "faction": {
+              "type": "string",
+              "title": "Faction",
+              "description": "eats_fruit: the Faction keeping the fruit.",
+              "referencedFileTypeSlug": "faction"
+            },
+            "primary": {
+              "type": "boolean",
+              "title": "Main faction",
+              "description": "joins_faction: also make it their main faction."
+            },
+            "respect": {
+              "type": "integer",
+              "title": "Respect",
+              "maximum": 5,
+              "minimum": 0,
+              "description": "bond: the value after the event (0-5)."
+            },
+            "affection": {
+              "type": "integer",
+              "title": "Affection",
+              "maximum": 5,
+              "minimum": 0,
+              "description": "bond: the value after the event (0-5)."
+            },
+            "character": {
+              "type": "string",
+              "title": "Character",
+              "referencedFileTypeSlug": "character"
+            },
+            "obligation": {
+              "type": "integer",
+              "title": "Obligation",
+              "maximum": 5,
+              "minimum": 0,
+              "description": "bond: the value after the event (0-5)."
+            },
+            "threat_rank": {
+              "enum": [
+                "civilian",
+                "grunt",
+                "soldier",
+                "officer",
+                "boss",
+                "saga-boss",
+                "legend",
+                "crew"
+              ],
+              "type": "string",
+              "title": "New threat rank",
+              "description": "grows only."
+            },
+            "whereabouts": {
+              "type": "string",
+              "title": "Whereabouts after",
+              "maxLength": 200,
+              "description": "defeated/captured/dead: where they are now, present tense."
+            },
+            "other_faction": {
+              "type": "string",
+              "title": "Other faction",
+              "description": "faction_stance: the faction whose stance toward faction changes.",
+              "referencedFileTypeSlug": "faction"
+            },
+            "faction_status": {
+              "enum": [
+                "remnant",
+                "disbanded",
+                "destroyed"
+              ],
+              "type": "string",
+              "title": "Faction status",
+              "description": "faction_falls only."
+            }
+          }
+        },
+        "title": "World changes",
+        "description": "What this event changes in the world when it happens in canon (not when the crew changes it). Next Canon Event applies each once."
+      },
+      "last_fired_day": {
+        "type": "number",
+        "title": "Last Fired Day",
+        "description": "The day_absolute value when this event last fired, stamped after the event is fully executed."
+      },
+      "timeline_state": {
+        "type": "string",
+        "title": "In this game",
+        "keyField": true,
+        "expression": "$self.status == 'resolved' ? 'Happened in this game.' : $self.status == 'active' ? 'Happening now in this game.' : ($self.status == 'diverged' || $self.status == 'cancelled') ? 'Will not happen as in canon: this game changed it.' : $self.status == 'suspended' ? 'On hold in this game. It has not happened.' : 'Has NOT happened in this game. Canon plans it for day ' + ($self.next_occurrence ?? $self.start_day) + '. Nobody in this game knows about it or acts as if it happened.'",
+        "description": "Whether this event has happened in this game. The canon notes describe the original story only."
+      },
+      "authoring_notes": {
+        "type": "string",
+        "title": "Authoring migration notes",
+        "default": "",
+        "description": "Preserved legacy authoring notes for provenance only. Informative, not current mechanics."
+      },
+      "next_occurrence": {
+        "type": "number",
+        "title": "Next Occurrence",
+        "description": "Stored searchable due-day value. Updated after recurring firings so the next scheduled occurrence can be found and audited."
+      },
+      "requires_people": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "character"
+        },
+        "title": "Needs these people",
+        "description": "The people this event cannot happen without, beside the Subject. When one is dead, captured or travels with the player, Next Canon Event asks for a ruling. A recruitment names the captain first."
+      },
+      "resolution_notes": {
+        "type": "string",
+        "title": "Resolution notes",
+        "format": "textarea",
+        "description": "Current resolution rule. For canon, check its causes first; this field must never force player action or overwrite live truth."
+      },
+      "related_adventures": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "adventure"
+        },
+        "title": "Related Adventures"
+      },
+      "world_changes_applied": {
+        "type": "boolean",
+        "title": "World changes applied",
+        "description": "Set by Next Canon Event once this event's world changes are written. Do not set by hand."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "cast": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/cast"
+          },
+          "columns": 3,
+          "emptyState": "None",
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ],
+          "titlePosition": "bottom",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "aspectRatio": "video"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "w-full min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-frame",
+          "timeline-callout",
+          "pk-frame"
+        ]
+      },
+      "tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "Event",
+              "value": "event"
+            },
+            {
+              "label": "Schedule",
+              "value": "schedule"
+            },
+            {
+              "label": "Connections & notes",
+              "value": "connections"
+            }
+          ],
+          "bgColor": "transparent",
+          "className": "w-full relative z-10 pt-7 pb-3 px-7",
+          "defaultValue": "event"
+        },
+        "children": [
+          "event-panel",
+          "schedule-panel",
+          "connections-panel"
+        ]
+      },
+      "state": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "state-gl",
+          "state-selects"
+        ]
+      },
+      "hd-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "date-band",
+          "hero"
+        ]
+      },
+      "hd-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top-img",
+          "hd-plate"
+        ]
+      },
+      "status": {
+        "type": "Select",
+        "props": {
+          "label": "Status",
+          "value": {
+            "$state": "/status"
+          },
+          "options": [
+            {
+              "label": "Scheduled",
+              "value": "scheduled"
+            },
+            {
+              "label": "Active",
+              "value": "active"
+            },
+            {
+              "label": "Resolved",
+              "value": "resolved"
+            },
+            {
+              "label": "Diverged",
+              "value": "diverged"
+            },
+            {
+              "label": "Cancelled",
+              "value": "cancelled"
+            },
+            {
+              "label": "Suspended",
+              "value": "suspended"
+            }
+          ]
+        },
+        "children": []
+      },
+      "timing": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$or": [
+            {
+              "$state": "/start_day"
+            },
+            {
+              "$state": "/saga"
+            },
+            {
+              "$state": "/next_occurrence"
+            }
+          ]
+        },
+        "children": [
+          "timing-gl",
+          "timing-rows"
+        ]
+      },
+      "effects": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/effects"
+          },
+          "columns": [
+            {
+              "field": "kind",
+              "label": "Effect Kind"
+            },
+            {
+              "field": "text",
+              "label": "Effect"
+            }
+          ],
+          "className": "overflow-x-auto",
+          "emptyText": "No entries."
+        },
+        "children": []
+      },
+      "ends-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "ends-gl-text"
+        ]
+      },
+      "pk-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "relative",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "pk-tabbar",
+          "tabs"
+        ]
+      },
+      "subject": {
+        "type": "Select",
+        "props": {
+          "label": "Subject",
+          "value": {
+            "$state": "/subject"
+          },
+          "placeholder": "Choose subject",
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ]
+        },
+        "children": []
+      },
+      "date-end": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$and": [
+            {
+              "eq": "window",
+              "$state": "/schedule_type"
+            },
+            {
+              "$state": "/end_day"
+            }
+          ]
+        },
+        "children": [
+          "date-end-label",
+          "date-end-value"
+        ]
+      },
+      "date-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "align": "end",
+          "className": "flex-wrap",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$state": "/start_day"
+        },
+        "children": [
+          "date-start",
+          "date-arrow",
+          "date-end"
+        ]
+      },
+      "date-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "direction": "horizontal"
+        },
+        "children": [
+          "date-kicker",
+          "date-status"
+        ]
+      },
+      "factions": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/factions"
+          },
+          "columns": 3,
+          "emptyState": "None",
+          "fileTypeSlug": "faction",
+          "titlePosition": "bottom",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "hd-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top",
+          "hd-mid",
+          "hd-bottom"
+        ]
+      },
+      "hd-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-title"
+        ]
+      },
+      "hd-title": {
+        "type": "Heading",
+        "props": {
+          "text": "World Event",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "location": {
+        "type": "Select",
+        "props": {
+          "label": "Location",
+          "value": {
+            "$state": "/location"
+          },
+          "placeholder": "Choose location",
+          "fileTypeSlugs": [
+            "location",
+            "ship-compartment",
+            "ship"
+          ]
+        },
+        "children": []
+      },
+      "pk-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "pk-wrap",
+          "pk-bottom"
+        ]
+      },
+      "state-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "state-gl-text"
+        ]
+      },
+      "authority": {
+        "type": "Select",
+        "props": {
+          "label": "Authority",
+          "value": {
+            "$state": "/authority"
+          },
+          "options": [
+            {
+              "label": "Canon",
+              "value": "canon"
+            },
+            {
+              "label": "World",
+              "value": "world"
+            },
+            {
+              "label": "Local",
+              "value": "local"
+            }
+          ]
+        },
+        "children": []
+      },
+      "cast-card": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$state": "/cast/0"
+        },
+        "children": [
+          "cast-card-gl",
+          "cast"
+        ]
+      },
+      "danger-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "danger-gl-text"
+        ]
+      },
+      "date-band": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "className": "px-4 py-3",
+          "direction": "vertical"
+        },
+        "children": [
+          "date-top",
+          "date-row"
+        ]
+      },
+      "ends-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-2 border-l-emerald-500/50"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/ends_danger"
+            },
+            {
+              "$state": "/ends_danger/0"
+            }
+          ]
+        },
+        "children": [
+          "ends-gl",
+          "ends-list"
+        ]
+      },
+      "ends-item": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": ""
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "text-sm"
+        }
+      },
+      "ends-list": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/ends_danger"
+        },
+        "children": [
+          "ends-item"
+        ]
+      },
+      "hd-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-tabbar": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e5dbb2f-f5f8-43e3-be4f-f0e00aa5ea48",
+          "className": "absolute inset-x-0 top-0 h-16 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "timing-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "timing-gl-text"
+        ]
+      },
+      "causes-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": true,
+          "align": "center",
+          "className": "w-full border-b border-white/[0.06] pb-1",
+          "direction": "horizontal"
+        },
+        "children": [
+          "causes-condition",
+          "causes-status-intact",
+          "causes-status-changed",
+          "causes-status-broken",
+          "causes-evidence"
+        ]
+      },
+      "date-arrow": {
+        "type": "Text",
+        "props": {
+          "text": "→",
+          "color": "#9fb4bd",
+          "variant": "body",
+          "className": "text-2xl pb-1"
+        },
+        "visible": {
+          "$and": [
+            {
+              "eq": "window",
+              "$state": "/schedule_type"
+            },
+            {
+              "$state": "/end_day"
+            }
+          ]
+        },
+        "children": []
+      },
+      "date-start": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "children": [
+          "date-start-label",
+          "date-start-value"
+        ]
+      },
+      "event_role": {
+        "type": "Select",
+        "props": {
+          "label": "Event role",
+          "value": {
+            "$state": "/event_role"
+          },
+          "options": [
+            {
+              "label": "Canon timeline",
+              "value": "canon-timeline"
+            },
+            {
+              "label": "Scheduled world",
+              "value": "scheduled-world"
+            },
+            {
+              "label": "Local calendar",
+              "value": "local-calendar"
+            }
+          ]
+        },
+        "children": []
+      },
+      "hd-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "causes-card": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$state": "/causes/0"
+        },
+        "children": [
+          "causes-card-gl",
+          "causes-rows"
+        ]
+      },
+      "causes-rows": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/causes"
+        },
+        "children": [
+          "causes-row"
+        ]
+      },
+      "danger-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-2 border-l-red-500/50"
+        },
+        "visible": {
+          "$state": "/danger/id"
+        },
+        "children": [
+          "danger-gl",
+          "danger-meet",
+          "danger-badges",
+          "danger-rows",
+          "danger-note"
+        ]
+      },
+      "danger-days": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "start",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "gt": 0,
+          "$state": "/danger/days"
+        },
+        "children": [
+          "danger-days-l",
+          "danger-days-v"
+        ]
+      },
+      "danger-meet": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/danger/meet"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "font-semibold"
+        }
+      },
+      "danger-note": {
+        "type": "Text",
+        "props": {
+          "text": "Starts \"due\" = on its canon day; \"happened\" = once ruled. No days = while its faction stands. Chance is 1d6 at or under it, per voyage leg.",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-[11px] leading-tight"
+        }
+      },
+      "danger-rows": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "direction": "vertical"
+        },
+        "children": [
+          "danger-where",
+          "danger-days",
+          "danger-standing",
+          "danger-chance",
+          "danger-faction",
+          "danger-ended"
+        ]
+      },
+      "date-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "World event",
+          "color": "#9fb4bd",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.2em] text-[11px] font-semibold"
+        },
+        "children": []
+      },
+      "date-status": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/status"
+          },
+          "color": "#e6edf8",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.2em] text-[11px] font-semibold"
+        },
+        "children": []
+      },
+      "description": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-gl",
+          "description-text"
+        ]
+      },
+      "event-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "description",
+          "effects-card",
+          "danger-card",
+          "ends-card",
+          "original-story",
+          "resolution_notes"
+        ]
+      },
+      "predecessor": {
+        "type": "Select",
+        "props": {
+          "label": "Predecessor",
+          "value": {
+            "$state": "/predecessor"
+          },
+          "placeholder": "Choose predecessor",
+          "fileTypeSlug": "world-event"
+        },
+        "children": []
+      },
+      "source-fold": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Authoring references",
+          "defaultOpen": false
+        },
+        "children": [
+          "source_notes",
+          "authoring_notes"
+        ]
+      },
+      "timing-rows": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "timing-saga",
+          "timing-start-day",
+          "timing-end-day",
+          "timing-next-occurrence",
+          "timing-last-fired-day",
+          "timing-recur-month",
+          "timing-recur-day"
+        ]
+      },
+      "timing-saga": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "end",
+          "justify": "between",
+          "className": "w-full items-baseline border-b border-white/[0.06] pb-1",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/saga"
+            }
+          ]
+        },
+        "children": [
+          "timing-saga-label",
+          "timing-saga-value"
+        ]
+      },
+      "cast-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "cast-card-gl-text"
+        ]
+      },
+      "danger-ended": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "start",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$state": "/danger/ended_by"
+        },
+        "children": [
+          "danger-ended-l",
+          "danger-ended-v"
+        ]
+      },
+      "danger-scale": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/danger/scale"
+          },
+          "variant": "secondary"
+        }
+      },
+      "danger-where": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "start",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$state": "/danger/where"
+        },
+        "children": [
+          "danger-where-l",
+          "danger-where-v"
+        ]
+      },
+      "effects-card": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$and": [
+            {
+              "$state": "/effects"
+            },
+            {
+              "$state": "/effects/0"
+            }
+          ]
+        },
+        "children": [
+          "effects-card-gl",
+          "effects"
+        ]
+      },
+      "ends-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Ends these dangers",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        }
+      },
+      "source_notes": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "source_notes-gl",
+          "source_notes-text"
+        ]
+      },
+      "danger-badges": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-scale",
+          "danger-threat",
+          "danger-starts"
+        ]
+      },
+      "danger-chance": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "start",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "route",
+              "$state": "/danger/scale"
+            },
+            {
+              "eq": "sea",
+              "$state": "/danger/scale"
+            }
+          ]
+        },
+        "children": [
+          "danger-chance-l",
+          "danger-chance-v"
+        ]
+      },
+      "danger-days-l": {
+        "type": "Text",
+        "props": {
+          "text": "Lasts (days)",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "shrink-0 w-28 text-xs uppercase tracking-wide"
+        }
+      },
+      "danger-days-v": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/danger/days"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "flex-1 min-w-0 text-sm"
+        }
+      },
+      "danger-starts": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/danger/starts"
+          },
+          "variant": "outline"
+        },
+        "visible": {
+          "$state": "/danger/starts"
+        }
+      },
+      "danger-threat": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$state": "/danger/threat"
+          },
+          "variant": "destructive"
+        },
+        "visible": {
+          "$state": "/danger/threat"
+        }
+      },
+      "factions-card": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$state": "/factions/0"
+        },
+        "children": [
+          "factions-card-gl",
+          "factions"
+        ]
+      },
+      "schedule_type": {
+        "type": "Select",
+        "props": {
+          "label": "Schedule type",
+          "value": {
+            "$state": "/schedule_type"
+          },
+          "options": [
+            {
+              "label": "One time",
+              "value": "one_time"
+            },
+            {
+              "label": "Window",
+              "value": "window"
+            },
+            {
+              "label": "Recurring yearly",
+              "value": "recurring_yearly"
+            }
+          ]
+        },
+        "children": []
+      },
+      "state-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "State",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "state-selects": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "align": "stretch",
+          "direction": "horizontal"
+        },
+        "children": [
+          "state-status-cell",
+          "state-authority-cell",
+          "state-role-cell",
+          "state-schedule-cell"
+        ]
+      },
+      "causes-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "causes-card-gl-text"
+        ]
+      },
+      "danger-ended-l": {
+        "type": "Text",
+        "props": {
+          "text": "Ended by",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "shrink-0 w-28 text-xs uppercase tracking-wide"
+        }
+      },
+      "danger-ended-v": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/danger/ended_by"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "flex-1 min-w-0 text-sm"
+        }
+      },
+      "danger-faction": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "start",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$state": "/danger/faction"
+        },
+        "children": [
+          "danger-faction-l",
+          "danger-faction-v"
+        ]
+      },
+      "danger-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Danger it leaves",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        }
+      },
+      "danger-where-l": {
+        "type": "Text",
+        "props": {
+          "text": "Where",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "shrink-0 w-28 text-xs uppercase tracking-wide"
+        }
+      },
+      "danger-where-v": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/danger/where"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "flex-1 min-w-0 text-sm"
+        }
+      },
+      "date-end-label": {
+        "type": "Text",
+        "props": {
+          "text": "To day",
+          "color": "#9fb4bd",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px]"
+        },
+        "children": []
+      },
+      "date-end-value": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/end_day"
+          },
+          "className": "text-3xl font-semibold tabular-nums leading-tight"
+        },
+        "children": []
+      },
+      "description-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-gl-text"
+        ]
+      },
+      "original-story": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-2 border-l-zinc-400/50"
+        },
+        "visible": {
+          "$state": "/canon_notes"
+        },
+        "children": [
+          "original-story-gl",
+          "canon_notes-text"
+        ]
+      },
+      "schedule-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "state",
+          "timing"
+        ]
+      },
+      "timing-end-day": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "end",
+          "justify": "between",
+          "className": "w-full items-baseline border-b border-white/[0.06] pb-1",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/end_day"
+            }
+          ]
+        },
+        "children": [
+          "timing-end-day-label",
+          "timing-end-day-value"
+        ]
+      },
+      "timing-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Timing",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "authoring_notes": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "authoring_notes-gl",
+          "authoring_notes-text"
+        ]
+      },
+      "causes-evidence": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "evidence"
+          },
+          "variant": "muted",
+          "className": "min-w-0 flex-1 basis-48"
+        },
+        "children": []
+      },
+      "danger-chance-l": {
+        "type": "Text",
+        "props": {
+          "text": "Chance per leg",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "shrink-0 w-28 text-xs uppercase tracking-wide"
+        }
+      },
+      "danger-chance-v": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/danger/chance"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "flex-1 min-w-0 text-sm"
+        }
+      },
+      "danger-standing": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "start",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/danger/id"
+            },
+            {
+              "lte": 0,
+              "$state": "/danger/days"
+            }
+          ]
+        },
+        "children": [
+          "danger-standing-l",
+          "danger-standing-v"
+        ]
+      },
+      "effects-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "effects-card-gl-text"
+        ]
+      },
+      "source_notes-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "source_notes-gl-text"
+        ]
+      },
+      "state-role-cell": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "event_role"
+        ]
+      },
+      "canon_notes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/canon_notes"
+          }
+        },
+        "children": []
+      },
+      "causes-condition": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "condition"
+          },
+          "variant": "body",
+          "className": "min-w-0 flex-1 basis-40 font-medium"
+        },
+        "children": []
+      },
+      "danger-faction-l": {
+        "type": "Text",
+        "props": {
+          "text": "Faction",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "shrink-0 w-28 text-xs uppercase tracking-wide"
+        }
+      },
+      "danger-faction-v": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/danger/faction"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "flex-1 min-w-0 text-sm"
+        }
+      },
+      "date-start-label": {
+        "type": "Text",
+        "props": {
+          "text": "Day",
+          "color": "#9fb4bd",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px]"
+        },
+        "children": []
+      },
+      "date-start-value": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/start_day"
+          },
+          "className": "text-3xl font-semibold tabular-nums leading-tight"
+        },
+        "children": []
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "factions-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "factions-card-gl-text"
+        ]
+      },
+      "resolution_notes": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$and": [
+            {
+              "$state": "/resolution_notes"
+            }
+          ]
+        },
+        "children": [
+          "resolution_notes-gl",
+          "resolution_notes-text"
+        ]
+      },
+      "timeline-callout": {
+        "type": "Callout",
+        "props": {
+          "icon": "⏳",
+          "text": {
+            "$state": "/timeline_state"
+          },
+          "title": "In this game",
+          "variant": "panel"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/timeline_state"
+            }
+          ]
+        },
+        "children": []
+      },
+      "timing-recur-day": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "end",
+          "justify": "between",
+          "className": "w-full items-baseline border-b border-white/[0.06] pb-1",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/recur_day"
+            }
+          ]
+        },
+        "children": [
+          "timing-recur-day-label",
+          "timing-recur-day-value"
+        ]
+      },
+      "timing-start-day": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "end",
+          "justify": "between",
+          "className": "w-full items-baseline border-b border-white/[0.06] pb-1",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/start_day"
+            }
+          ]
+        },
+        "children": [
+          "timing-start-day-label",
+          "timing-start-day-value"
+        ]
+      },
+      "cast-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "People in it",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "connections-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "causes-card",
+          "cast-card",
+          "factions-card",
+          "subject",
+          "location",
+          "predecessor",
+          "related_adventures-card",
+          "source-fold"
+        ]
+      },
+      "danger-standing-l": {
+        "type": "Text",
+        "props": {
+          "text": "Lasts",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "shrink-0 w-28 text-xs uppercase tracking-wide"
+        }
+      },
+      "danger-standing-v": {
+        "type": "Text",
+        "props": {
+          "text": "While its faction stands",
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "flex-1 min-w-0 text-sm"
+        }
+      },
+      "original-story-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "original-story-gl-text"
+        ]
+      },
+      "source_notes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/source_notes"
+          }
+        },
+        "children": []
+      },
+      "state-status-cell": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "status"
+        ]
+      },
+      "timing-saga-label": {
+        "type": "Text",
+        "props": {
+          "text": "Saga",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "timing-saga-value": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/saga"
+          },
+          "variant": "body",
+          "className": "shrink-0"
+        },
+        "children": []
+      },
+      "authoring_notes-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "authoring_notes-gl-text"
+        ]
+      },
+      "related_adventures": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/related_adventures"
+          },
+          "columns": 3,
+          "emptyState": "None",
+          "fileTypeSlug": "adventure",
+          "titlePosition": "bottom",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "timing-recur-month": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "end",
+          "justify": "between",
+          "className": "w-full items-baseline border-b border-white/[0.06] pb-1",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/recur_month"
+            }
+          ]
+        },
+        "children": [
+          "timing-recur-month-label",
+          "timing-recur-month-value"
+        ]
+      },
+      "causes-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Causes",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "description-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Description",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "resolution_notes-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "resolution_notes-gl-text"
+        ]
+      },
+      "state-schedule-cell": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "schedule_type"
+        ]
+      },
+      "authoring_notes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/authoring_notes"
+          }
+        },
+        "children": []
+      },
+      "causes-status-broken": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$item": "status"
+          },
+          "variant": "destructive",
+          "className": "shrink-0 text-[10px] uppercase tracking-wider"
+        },
+        "visible": {
+          "eq": "broken",
+          "$item": "status"
+        },
+        "children": []
+      },
+      "causes-status-intact": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$item": "status"
+          },
+          "variant": "secondary",
+          "className": "shrink-0 text-[10px] uppercase tracking-wider"
+        },
+        "visible": {
+          "eq": "intact",
+          "$item": "status"
+        },
+        "children": []
+      },
+      "effects-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Possible consequences",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "source_notes-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Source notes",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "state-authority-cell": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "authority"
+        ]
+      },
+      "timing-end-day-label": {
+        "type": "Text",
+        "props": {
+          "text": "End day",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "timing-end-day-value": {
+        "type": "FormattedNumber",
+        "props": {
+          "value": {
+            "$state": "/end_day"
+          },
+          "className": "shrink-0 tabular-nums"
+        },
+        "children": []
+      },
+      "causes-status-changed": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$item": "status"
+          },
+          "variant": "outline",
+          "className": "shrink-0 text-[10px] uppercase tracking-wider"
+        },
+        "visible": {
+          "eq": "changed",
+          "$item": "status"
+        },
+        "children": []
+      },
+      "factions-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Factions",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "resolution_notes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/resolution_notes"
+          }
+        },
+        "children": []
+      },
+      "timing-last-fired-day": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "end",
+          "justify": "between",
+          "className": "w-full items-baseline border-b border-white/[0.06] pb-1",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/last_fired_day"
+            }
+          ]
+        },
+        "children": [
+          "timing-last-fired-day-label",
+          "timing-last-fired-day-value"
+        ]
+      },
+      "original-story-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Original story",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "timing-next-occurrence": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "end",
+          "justify": "between",
+          "className": "w-full items-baseline border-b border-white/[0.06] pb-1",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/next_occurrence"
+            }
+          ]
+        },
+        "children": [
+          "timing-next-occurrence-label",
+          "timing-next-occurrence-value"
+        ]
+      },
+      "timing-recur-day-label": {
+        "type": "Text",
+        "props": {
+          "text": "Recur day",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "timing-recur-day-value": {
+        "type": "FormattedNumber",
+        "props": {
+          "value": {
+            "$state": "/recur_day"
+          },
+          "className": "shrink-0 tabular-nums"
+        },
+        "children": []
+      },
+      "timing-start-day-label": {
+        "type": "Text",
+        "props": {
+          "text": "Start day",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "timing-start-day-value": {
+        "type": "FormattedNumber",
+        "props": {
+          "value": {
+            "$state": "/start_day"
+          },
+          "className": "shrink-0 tabular-nums"
+        },
+        "children": []
+      },
+      "authoring_notes-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Authoring migration notes",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "related_adventures-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "related_adventures-card-gl",
+          "related_adventures"
+        ]
+      },
+      "resolution_notes-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Resolution notes",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "timing-recur-month-label": {
+        "type": "Text",
+        "props": {
+          "text": "Recur month",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "timing-recur-month-value": {
+        "type": "FormattedNumber",
+        "props": {
+          "value": {
+            "$state": "/recur_month"
+          },
+          "className": "shrink-0 tabular-nums"
+        },
+        "children": []
+      },
+      "related_adventures-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "related_adventures-card-gl-text"
+        ]
+      },
+      "timing-last-fired-day-label": {
+        "type": "Text",
+        "props": {
+          "text": "Last fired day",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "timing-last-fired-day-value": {
+        "type": "FormattedNumber",
+        "props": {
+          "value": {
+            "$state": "/last_fired_day"
+          },
+          "className": "shrink-0 tabular-nums"
+        },
+        "children": []
+      },
+      "timing-next-occurrence-label": {
+        "type": "Text",
+        "props": {
+          "text": "Next occurrence",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "timing-next-occurrence-value": {
+        "type": "FormattedNumber",
+        "props": {
+          "value": {
+            "$state": "/next_occurrence"
+          },
+          "className": "shrink-0 tabular-nums"
+        },
+        "children": []
+      },
+      "related_adventures-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Related adventures",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Premium modern One Piece pirate-adventure anime illustration with controlled bold black ink, rich cel-shading, restrained painted transitions, tactile matte materials and coherent directional lighting. Use a strong central silhouette, clear focal hierarchy and cinematic depth, readable in a square profile crop. Create a cinematic scene of the actual event changing the world: an arrival, departure, celebration, confrontation, discovery, disaster or other turning point described by the entry. Show the defining action and its visible effect on the surrounding place or people. Use directional movement, weather, crowd reactions, flags, light or other supported physical signals to convey momentum and scale. Match the actual location, era, participants and mood, with clear foreground-to-background depth. Keep the event as the focal point even when a named character appears. Avoid a static character headshot, literal newspaper, timestamp, map, written announcement or invented outcome. Preserve the actual designs, colors and details described by the entry. No title, captions, UI frame, watermark, external branding or flat parchment-map background. Canonical in-world insignia may appear when relevant.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

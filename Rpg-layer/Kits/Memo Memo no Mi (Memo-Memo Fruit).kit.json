@@ -1,0 +1,130 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ae-406550de195e",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Memo Memo no Mi (Memo-Memo Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c86ab0a6-3eee-4a9a-a2c0-3b483be0dcc4"
+  },
+  "notes": "The single most dangerous non-combat power in Totto Land. Used routinely to bury what happens on Whole Cake Island.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "memo-memo-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "memo-memo-memory-cut",
+      "referenceId": "019f9f64-e39f-7609-b7ab-9d15560152fd",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "memo-memo-splice",
+      "referenceId": "019f9f64-e39f-7609-b7ab-a33330cdb8cc",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Memo Memo no Mi — the user draws a person's memories out as a strip of film, cuts, splices and reorders them, and puts them back. The subject remembers the edited version as their own life and has no way to detect the change.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The power works on minds that can hold a memory at all — creatures without recollection, machines, or a listener too focused on what is right in front of him may slip the edit, and an edited mind only holds what it was knit to believe.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Win a confrontation by changing what was remembered happened — a battle rewritten after it.",
+      "unlocks": "Skill Practiced Flow (A Life on Splice)"
+    },
+    {
+      "tier": 3,
+      "earns": "Splice a full invented life into a thinking mind and have it believed without a seam.",
+      "unlocks": "Skill Mind Reading (Archive of a Life)"
+    },
+    {
+      "tier": 4,
+      "earns": "Set a whole chain of memory against itself — make the past contradict the present.",
+      "unlocks": "Skill Chaining Strikes (Cuts and Joins)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — let the redrawn memory claim the room around you.",
+      "unlocks": "Skill Awakening (Memo Memo)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hindering-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d50ebe3d3369",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Drawing the Film"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Drawing the Film"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "A Life on Splice",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "mind-reading",
+        "referenceId": "fcd6f87b-a2b2-5023-835f-d05a43f8fdda",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Archive of a Life",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "chaining-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c45032c7e5a1",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Cuts and Joins",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Memo Memo",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-e744-7f8c-a4b9-64ffb43efd42",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 7 - Orange Town — Buggy the Clown",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5f3def71-6063-47c8-aeb6-42878b9c568d"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Acknowledge the Day-1 occupation rather than conquering Orange Town again. Boodle’s capture, shop burning and crew departure are separate Pressure branches and never implied by this date."
+    }
+  ],
+  "subject": {
+    "slug": "buggy",
+    "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "orange-town",
+    "referenceId": "019ec250-2b79-7cdc-adc9-8c9867247eac",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 7,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The Buggy Pirates occupy a defenseless town. Buggy, a Devil Fruit user with the Bara Bara no Mi (Chop-Chop Fruit), terrorizes the citizens. A small white dog named Chouchou guards his owner's pet shop — the only thing left standing. The Straw Hats broke Buggy's occupation and took the Big Top.",
+  "predecessor": {
+    "slug": "eb-4-departure-from-shell-town",
+    "referenceId": "019f8b77-f87c-76e8-843f-d82e4efd1f4a",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The Buggy Pirates occupy a defenseless town. Buggy, a Devil Fruit user with the Bara Bara no Mi (Chop-Chop Fruit), terrorizes the citizens. A small white dog named Chouchou guards his owner's pet shop — the only thing left standing.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 7,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Acknowledge the Day-1 occupation rather than conquering Orange Town again. Boodle’s capture, shop burning and crew departure are separate Pressure branches and never implied by this date. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. If locals see the shop burn, include the fire in Meet's scene.place_saw. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "buggys-claim-on-orange-town",
+      "referenceId": "01a01413-084d-73c8-8796-76d290b53a40",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "causes": [
+    {
+      "condition": "The established occupation remains in force only while Buggy and his available crew actually retain control.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 7 - Orange Town — Buggy the Clown; re-read Buggy, Boodle, Chouchou, Mohji, Cabaji and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Boodle’s evacuation and Chouchou’s guard are established starting facts; their later location and safety override the tableau.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 7 - Orange Town — Buggy the Clown; re-read Buggy, Boodle, Chouchou, Mohji, Cabaji and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Further looting/arson needs an order, reachable target and successful action against actual opposition.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 7 - Orange Town — Buggy the Clown; re-read Buggy, Boodle, Chouchou, Mohji, Cabaji and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "buggy-pirates",
+      "referenceId": "019efd64-77d2-77ac-a748-5a398a45bcd3",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Canon: The Buggy Pirates occupy a defenseless town.",
+  "danger": {
+    "id": "buggy",
+    "scale": "island",
+    "where": "orange-town",
+    "days": 3,
+    "chance": 0,
+    "threat": "Emerging",
+    "starts": "due",
+    "meet": "Buggy's crew holds Orange Town: the townsfolk have fled and a cannon covers the street",
+    "faction": "Buggy Pirates"
+  },
+  "world_changes": [
+    {
+      "change": "defeated",
+      "character": {
+        "slug": "buggy",
+        "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+        "fileTypeSlug": "character"
+      },
+      "whereabouts": "Blown to pieces by Luffy; his parts are scattered and he is regrouping his crew."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "level": 4,
+      "why": "Canon crew growth (Orange Town — Buggy the Clown)."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "zoro",
+        "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+        "fileTypeSlug": "character"
+      },
+      "level": 5,
+      "why": "Canon crew growth (Orange Town — Buggy the Clown)."
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Orange Town"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "buggy",
+        "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: East Blue"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "eb-1-monkey-d-luffy-sets-sail-from-foosha-village",
+      "referenceId": "019f8b77-f833-70d8-a859-5dbd24154d3c",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "buggy",
+      "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "boodle",
+      "referenceId": "019efb5f-42c7-72b8-8ccd-5ca176a7dff1",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "chouchou",
+      "referenceId": "019efb5f-5b60-725c-b1c7-196fc177423e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mohji",
+      "referenceId": "019efb5f-dcae-7414-b968-e02b354b9f70",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "cabaji",
+      "referenceId": "019efb60-1621-76b8-b4e1-52f97cb54910",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

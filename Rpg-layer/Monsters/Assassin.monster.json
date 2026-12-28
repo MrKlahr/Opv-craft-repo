@@ -1,0 +1,77 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-abc2017dc92f"
+  },
+  "haki": false,
+  "name": "Assassin",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/101e2e92-bea6-444d-8ff8-66125ca7afd1",
+    "generation": {
+      "prompt": "A factionless professional assassin lunges from a smoke-choked harbor alley, caught in the instant of a surprise strike: a lean, agile figure in plain, forgettable port-town clothes, face half-shadowed beneath a borrowed hood, with no uniform or distinctive insignia. One hand drives a clean, narrow knife toward an unseen target; the other braces close to the body, ready to vanish if the attack fails. Frame the assassin three-quarter, low-angle and mid-action, knife thrusting toward the viewer, coat tails snapping as they pivot to escape. Behind them: rain-dark stone, blurred dockside lanterns, drifting smoke and a few bright impact sparks. Premium modern pirate-adventure anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte cloth and gleaming steel, coherent directional lantern light against moody blue-black shadows, sharp focus on the assassin, subtle action lines and darkened edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 11,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Royal Guard of Alubarna.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Strikes from surprise at one chosen target. Disengages at once if the first blow fails and tries again another day.",
+  "keywords": [
+    "generic",
+    "assassin",
+    "killer",
+    "hitman",
+    "cutthroat"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 10,
+    "strength": 5
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "assassin-knife-in-the-crowd",
+        "referenceId": "01a20ded-09e1-7302-932c-6c84104efaec",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A professional killer for hire in any port: forgettable face, borrowed name, clean knife. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "pierce"
+}

@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-f641-7599-a698-c3e083d238ac"
+  },
+  "key": "garling-holy-knights-thrust",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Garling: Holy Knight's Thrust",
+  "owner": {
+    "slug": "garling",
+    "referenceId": "019f3865-845c-783c-b4e9-3cb55c75815b",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nAccurate: +2 to attack rolls.\n\nRanged: targets up to 4 spaces away; can reach Flying targets.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "conquerors-haki",
+      "referenceId": "019f9f17-07af-757b-9436-6ba6e28eb35b",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 12,
+  "damage_type": "pierce",
+  "description": "Garling crosses the distance in one step and his rapier is already through the guard.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A rushing, accurate thrust that reaches from a short range.\n\n**How to use it:** Spend your Attack for the turn and 30 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 120 + your Agility attack score, minus each target's Defense.\n- Accurate: +2 to attack rolls.\n- Ranged: targets up to 4 spaces away; can reach Flying targets.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 12.",
+  "source_page": 94,
+  "requirements": "Garling must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 10,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Rush Attack removed (not allowed with Line, Multiple Targets or Ranged); Core Power +1 keeps the same Technique level.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5e62216d-c540-4e6c-8730-83afd3f19a20"
+  }
+}

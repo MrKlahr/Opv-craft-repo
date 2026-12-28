@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fc-d1b3800300ca"
+  },
+  "key": "numa-numa-bottomless-swamp",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Numa Numa: Bottomless Swamp",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e8e2291b-b961-4286-b01a-5587843721b9"
+  },
+  "effect": "Support Action. Oppose d10 + Aura against a legal defense; attacker wins ties. On success grant Slow rank 1, totaling 2 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 2. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nRange: 4 spaces.\n\nOn a successful hit, Immobilize the target; use Valor’s normal status-removal actions.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "numa-numa-no-mi-swamp-swamp-fruit",
+      "referenceId": "019fa4e3-a7a3-74b1-88fd-48f368b724b5",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "description": "The ground turns to mire with no floor under it, and the people standing there go down.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** The ground turns into bottomless mire under a spot, and everyone standing there sinks and is held in place.\n\n**How to use it:** Spend your Support action and 9 Stamina.\n\n**The details:**\n- Blast radius 1 square around a point up to 4 squares away; allies in the area are affected too (you're excluded).\n- Roll d10 + Spirit; targets that fail become **Immobilized** (can't move until they spend a Move action to break free) and get **Slow** rank 1 for a short while.\n\n**Good to know:** It's a snare, not a one-touch defeat — it can't swallow anyone permanently. Pay Stamina even on a miss. Needs the Swamp-Swamp Fruit; swimming weakness applies.",
+  "source_page": 81,
+  "requirements": "Requires actual access to Numa Numa no Mi (Swamp-Swamp Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

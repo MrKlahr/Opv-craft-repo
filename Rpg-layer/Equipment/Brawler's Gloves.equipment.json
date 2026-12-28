@@ -1,0 +1,66 @@
+{
+  "$craft": {
+    "referenceId": "019f38fa-c30e-755c-b168-29fd7f908c46",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Brawler's Gloves",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8c394742-e518-46fc-904d-b61074c718f8",
+    "generation": {
+      "prompt": "Dramatic close-up hero showcase of a pair of Brawler's Gloves in One Piece resting on a weathered dark teak armory bench in a moody candle-lit ship cabin. Thick scuffed dark leather fighting gauntlets reinforced with heavy iron studs across the knuckles and worn wrist straps. Warm amber candlelight reflections, high-end dark anime illustration, bold black ink lineart, rich cel-shading, moody dark vignette edges.",
+      "status": "success",
+      "startedAt": "2026-11-02T21:35:18.528Z",
+      "finishedAt": "2026-11-02T21:35:42.565Z"
+    }
+  },
+  "notes": "",
+  "value": 5000,
+  "origin": "",
+  "rarity": "common",
+  "weight": 2,
+  "category": "weapon",
+  "keywords": [
+    "power-weapon"
+  ],
+  "valor_use": "Ready and select the studded gloves to gain Physical Attacker 1, adding +6 to Strength and Agility Attack if not already owned. They supply the actual gauntlet method for the user's learned punches and linked Flurry.",
+  "item_level": 6,
+  "techniques": [
+    {
+      "slug": "flurry",
+      "referenceId": "019f9e10-2b02-7609-850f-c833f7493da1",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "damage_type": "crush",
+  "description": "Thick leather gloves reinforced with iron studs across the knuckles. Scuffed, bloodstained, and never washed. Kuromarimo doesn't need weapons — his fists ARE weapons, and these gloves just make them hurt more.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "weapon_form": "impact-weapon",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "gauntlets",
+    "reinforced-knuckles",
+    "brawling"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Minor level 6: Physical Attacker 1 [6 SP]; 6/6 SP used.\n\nThe reinforced knuckle studs provide a clear offensive equipment upgrade rather than relying only on the gloves' description.\n\nThe studs increase the granted Skill rank once; they do not add a second weapon damage die. Flurry remains one paid Technique resolution, with its actual Attack Action and Stamina, rather than two free full attacks. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules.",
+  "unlocks_modifiers": [
+    "launching-attack"
+  ]
+}

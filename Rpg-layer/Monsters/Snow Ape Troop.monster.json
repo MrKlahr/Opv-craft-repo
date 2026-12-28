@@ -1,0 +1,87 @@
+{
+  "$craft": {
+    "referenceId": "01a1f12a-3f4c-7404-b6e0-66310f8323b7"
+  },
+  "haki": false,
+  "name": "Snow Ape Troop",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/0a8ae81c-c8d5-43ea-bb68-87c107a85e5f",
+    "generation": {
+      "prompt": "A troop of towering, man-sized snow apes erupts from a winter-island snowbank, the foremost charging in a ferocious low-angle lunge, massive arms raised to smash with a stolen harpoon held like a weapon it has learned to copy. Its thick white fur is matted with ice and soot, its broad face snarling beneath a frost-dusted brow; huge hands clutch a harpoon and fist-sized stones. One or two ape-packmates thunder just behind, hurling snow and rocks as they rush together. Snow-caked cliffs and the dark silhouette of a ship loom through swirling blizzard smoke. Dynamic mid-action encounter art, foreground ape sharply focused, strong foreshortening, flying snow, impact grit, and subtle action streaks. Premium pirate-adventure anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte fur and weathered wood, coherent cold blue-gray directional lighting with warm glints from a distant ship lantern, moody dark edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 7,
+  "notes": "Reusable Valor encounter template for the Uncharted Isles. Built at the lowest level of its sea. Create separate participant state per individual; never write encounter damage into this definition.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "They watch first, mimic the crew's moves, then rush together from the snowbanks. They take food and shiny things and flee with them. Fire scares them; a loud roar from a strong fighter sends the troop up the cliffs.",
+  "keywords": [
+    "paradise",
+    "beast",
+    "animal",
+    "ape",
+    "winter-island",
+    "uncharted-isles"
+  ],
+  "npc_type": "swarm",
+  "attributes": {
+    "guts": 9,
+    "mind": 5,
+    "spirit": 4,
+    "agility": 9,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "savage-maul",
+        "referenceId": "019efb90-611d-73d4-8e9a-0245ea3b5413",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pounce-attack",
+        "referenceId": "019f141f-fc6c-7774-ac83-ffe9712fd2c8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A troop of white-furred apes from a Grand Line winter island, tall as men and far stronger, who copy what they see people do. They throw snow, stones and stolen harpoons, and they have learned that ships mean food.",
+  "disposition": "neutral",
+  "default_count": 1,
+  "conversion_notes": "Original beast for the Uncharted Isles (19 Nov 2026).",
+  "weapon_damage_type": "crush"
+}

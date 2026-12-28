@@ -1,0 +1,186 @@
+{
+  "$craft": {
+    "referenceId": "4fe9fa70-8491-5598-9aca-c34f88ea49f9"
+  },
+  "haki": false,
+  "name": "Pacifista",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "oblivious",
+        "referenceId": "f6d20e94-f381-5858-970f-ea32d852c06b",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Follows programmed orders; cannot be reasoned with, bribed or frightened"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/a59f533a-1005-444e-966e-0a36412cc790",
+    "generation": {
+      "prompt": "A nearly seven-metre-tall Pacifista cyborg soldier, unmistakably modeled after a broad, imposing human man: smooth, steel-hard skin, massive shoulders, a spotted cap, and a chillingly blank stare. Its expressionless face turns toward an unseen target as it lunges forward with machine-like certainty, one huge palm thrust out to unleash a searing golden-white beam; light gathers ominously at its mouth. Frame the towering figure in a dynamic low-angle three-quarter view, with its upper body dominating the scene and one or two identical cyborgs advancing through smoke behind it. Set the encounter amid shattered urban stone and drifting dust, sparks catching in the gloom. Premium pirate-adventure anime illustration: controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte surfaces, and coherent directional lighting. Cold charcoal and indigo shadows contrast with warm beam-light and ember highlights; dramatic rim light, subtle action streaks, dark moody edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 20,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide. Built by the Special Science Group in Kuma's image; Kuma himself (PX-0) has his own Character file. DAY 1 (1522): in late testing and not yet deployed. First fielded at Sabaody; about twenty stand at Marineford. Sentomaru commands them in the field.",
+  "skills": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "energy-attacker",
+        "referenceId": "a9e0b842-ab36-551d-9030-87b868aa2494",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Walks straight at its target and does not take cover. It scans a face, states the name and bounty aloud, then fires: a palm beam at range, a wide mouth blast when several targets stand together, a heavy fist for anyone who gets close. It ignores pain, taunts and bargaining. It attacks only people on its target list or anyone who attacks it, and it obeys Sentomaru and officers it is programmed to recognise. It keeps fighting while damaged and stops only when wrecked or ordered off.",
+  "keywords": [
+    "pacifista",
+    "cyborg",
+    "special-science-group",
+    "marines",
+    "world-government"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 15,
+    "mind": 6,
+    "spirit": 16,
+    "agility": 8,
+    "strength": 13
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "pacifista-palm-laser",
+        "referenceId": "01a1f047-6040-763c-9a16-8c9debdc4a6d",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "power-slam",
+        "referenceId": "019efb90-d912-7c34-997a-fd75c4eac426",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pacifista-mouth-laser-cannon",
+        "referenceId": "01a1f047-6040-763c-9a16-89b623d95676",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 21,
+      "ultimate_slot": 1
+    }
+  ],
+  "threatRank": "Major",
+  "description": "A cyborg soldier nearly seven metres tall, built to look exactly like the Warlord Bartholomew Kuma: the same broad body, spotted cap and blank stare. Its skin is harder than steel and it fires searing beams of light from its palms and mouth. It speaks only to identify a target.",
+  "disposition": "Hostile to anyone on its target list and to anyone who attacks it. Indifferent to everyone else.",
+  "damage_traits": [
+    {
+      "note": "steel-hard body",
+      "type": "slash",
+      "level": "strong"
+    },
+    {
+      "note": "steel-hard body",
+      "type": "pierce",
+      "level": "strong"
+    },
+    {
+      "note": "steel-hard body",
+      "type": "crush",
+      "level": "strong"
+    }
+  ],
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking. Palm beam = Valor Energy Strike, mouth blast = Valor Energy Finisher; both take the creature's attack type (fire).",
+  "weapon_damage_type": "fire",
+  "home": [
+    {
+      "slug": "egghead",
+      "referenceId": "019f9f33-74bd-72f8-a9e7-dabfd023deec",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

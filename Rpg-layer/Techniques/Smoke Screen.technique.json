@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "019efb90-7ffd-7c5c-8a21-7c7833e15bb6"
+  },
+  "key": "smoke-bomb",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Smoke Screen",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a129d86d-faf7-45fc-b467-d8500613fa3e"
+  },
+  "effect": "Support Action. Oppose d10 + Intuition against a legal defense; attacker wins ties. On success grant Impaired Accuracy rank 1, totaling 4 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 4. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nThe affected spaces become dark terrain for the battle; use normal visibility penalties, not disadvantage.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "darkness-zone",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "description": "Cabaji throws a smoke bomb at his feet, creating a thick cloud that obscures vision. A coward's trick — but Cabaji fights to win, not for honor.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "impaired-accuracy",
+        "referenceId": "dca442fb-7eb8-5ad6-8627-da1c22640fbd",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** Cabaji lobs a smoke bomb that bursts into a thick cloud, shrouding an area in darkness and making enemies inside fumble their aim.\n\n**How to use it:** Spend your Support action and 9 Stamina.\n\n**The details:**\n- The cloud covers radius 1 around the target point (allies caught inside are affected too).\n- Roll d10 + Mind, opposed by the target's defense. On success they get Impaired Accuracy rank 1 — worse aim.\n- The effect lasts until the end of your turn two turns from now.\n- The clouded squares count as dark terrain for the battle, using normal visibility penalties.\n\n**Good to know:** The visual might suggest blinding or binding, but only the listed Impaired Accuracy and no extra state effects apply to an active enemy — no one-touch capture. You pay the Stamina even on a miss.",
+  "source_page": 81,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 4
+}

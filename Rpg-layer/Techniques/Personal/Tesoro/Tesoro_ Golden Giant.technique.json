@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-2d2e-7490-823a-1f1928dcd979"
+  },
+  "key": "tesoro-golden-giant",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Tesoro: Golden Giant",
+  "owner": {
+    "slug": "tesoro",
+    "referenceId": "019fb900-4957-76c0-be0d-64bf578d4a94",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nBlast: radius 4 around the target point; allies in the area are hit too, the user is not.\n\nDestruction: objects lose 6 extra durability.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "goru-goru-no-mi-gold-gold-fruit",
+      "referenceId": "019fbdd3-f600-7136-8082-026acf633f62",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 4
+    },
+    {
+      "key": "destruction",
+      "rank": 3
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 20,
+  "damage_type": "crush",
+  "description": "He rises inside a colossus of gold and brings its fist down on the whole city block.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Huge area slam that wrecks terrain and knocks foes down.\n\n**How to use it:** Spend your Attack for the turn and 50 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Aura (Spirit); each target rolls to defend. Match or beat them to hit.\n- Damage: 184 + your Spirit attack score, minus each target's Resistance.\n- Blast: radius 4 around the target point; allies in the area are hit too, the user is not.\n- Destruction: objects lose 6 extra durability.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 20.",
+  "source_page": 94,
+  "requirements": "Tesoro must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Core Power +3 keeps the same Technique level.",
+  "minimum_core_power": 1
+}

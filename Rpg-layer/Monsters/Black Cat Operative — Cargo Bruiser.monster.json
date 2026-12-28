@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "019f05ee-5096-7b50-a5f7-3c19f002b7d8"
+  },
+  "name": "Black Cat Operative — Cargo Bruiser",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a25edbd1-7e3a-4d91-9909-46eabafdb8e2"
+  },
+  "level": 3,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 5,
+    "spirit": 5,
+    "agility": 6,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "black-cat-operative-cargo-bruiser-iron-pipe-swing",
+        "referenceId": "01a1f047-603f-77a8-a5cd-83ef4b27e246",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "The muscle of Kuro's mansion operation — shaved head, scarred knuckles, iron pipe. Moves crates and breaks people with the same impatience.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "threatRank": "Minor",
+  "home": [
+    {
+      "slug": "syrup-village",
+      "referenceId": "019eb7f7-5e1b-73dc-aa44-5e93bda67de4",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

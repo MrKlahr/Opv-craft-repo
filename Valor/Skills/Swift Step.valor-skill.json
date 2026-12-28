@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "6318c2b0-addb-5612-a2bc-9c5bf37b14d4"
+  },
+  "key": "swift-step",
+  "name": "Swift Step",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a4274e8b-c08a-4882-b176-75f27145cc1c"
+  },
+  "action": "Support or Move",
+  "effect": "Expend up to 4/1 Stamina, and then move a number of spaces equal to the Stamina you spent when using this ability.",
+  "season": 2,
+  "special": "Swift Step can be used multiple times in one turn with the proper action expenditure. Movement via Swift Step is still affected by enemy Zones of Control as normal. Upgrade in use (Valor Variant Rules V0.2): If your Move is higher than the distance you can cover with Swift Step, you may instead pay 3 Stamina per space to move one additional space per level of Swift Step. This movement counts as a use of Swift Step for all skill purposes.",
+  "category": "active",
+  "level_up": "You may move an additional space by expending an additional 1 Stamina.",
+  "description": "Either through a powerful burst of speed or sliding through dimensions, you can adjust your location with unbelievable speed.",
+  "plain_words": "**What it does:** You blur into motion and dart across the battlefield — a burst of speed or slip through space.\n\n**How to use it:** Spend a Support or Move action, spend up to 4 Stamina, and move that many squares (up to a max of 4 base). With more ranks you can spend extra Stamina to move further.\n\n**The details:**\n- Move the same number of squares as the Stamina you spent (so 3 Stamina = 3 squares).\n- Can be used multiple times per turn if you have the actions for it.\n- Moving still triggers enemy Zones of Control as normal (leaving a foe's adjacent squares costs extra movement).\n\n**Good to know:** Fast progression and cheap — 4 SP, 1 SP per rank, and each rank lets you add 1 more square by spending 1 more Stamina. Great for getting in, out, and around.",
+  "in_play": "On your Move card: up to 4 more spaces a move, 1 Stamina each; 1 more space a rank.",
+  "progression": "Fast",
+  "source_page": 55,
+  "availability": "purchasable",
+  "initial_cost": 4,
+  "upgrade_cost": 1,
+  "prerequisites": "",
+  "stat_adjustments": [],
+  "triggers": [
+    {
+      "when": "move",
+      "does": "swift",
+      "amount": 4,
+      "per_rank": 1
+    }
+  ]
+}

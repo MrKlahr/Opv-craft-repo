@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-4bb0-71b0-899d-071e1f443cb3",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[FI] 853 - Hody Jones and the New Fish-Man Pirates",
+  "saga": "fish-man-island",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f66e049f-0442-470c-b327-08677f24b398"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 853,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Drug-enhanced supremacists led by Hody Jones reveal themselves. Energy Steroids turn fish-men into monsters. The bitter legacy of Arlong (arlong) and Fisher Tiger drives their hatred. Forces: straw-hat-pirates.",
+  "predecessor": {
+    "slug": "fi-852-madam-shirleys-prophecy",
+    "referenceId": "019f8b7c-4b95-7b80-898d-c4d56454ec23",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Drug-enhanced supremacists led by Hody Jones reveal themselves. Energy Steroids turn fish-men into monsters. The bitter legacy of Arlong (arlong) and Fisher Tiger drives their hatred. Forces: straw-hat-pirates.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 853,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Drug-enhanced supremacists led by Hody Jones reveal themselves.",
+  "headline": "Hody Jones stepped forward as leader of the New Fish-Man Pirates",
+  "danger": {
+    "id": "hody-checks",
+    "scale": "island",
+    "where": "fish-man-island",
+    "days": 3,
+    "chance": 0,
+    "threat": "Developing",
+    "starts": "due",
+    "meet": "Hody's men seize human visitors and any fish-men who shelter them",
+    "faction": "New Fish-Man Pirates",
+    "ended_by": "[FI] 854 - Hody defeated"
+  },
+  "cast": [
+    {
+      "slug": "hody",
+      "referenceId": "019f9f64-e39f-7609-b7ac-e911798e2875",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "new-fish-man-pirates",
+      "referenceId": "019fb48a-73f1-72dc-a7de-a7662c68f3bc",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "hody",
+      "referenceId": "019f9f64-e39f-7609-b7ac-e911798e2875",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

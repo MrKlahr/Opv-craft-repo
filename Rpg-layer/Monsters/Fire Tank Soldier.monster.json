@@ -1,0 +1,57 @@
+{
+  "$craft": {
+    "referenceId": "019fb4ec-3a69-71aa-b2df-537e3d6847e1"
+  },
+  "name": "Fire Tank Soldier",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/137a37d0-3e64-4f85-a6a3-cf24167eb9cb"
+  },
+  "level": 8,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Ranged, disciplined, and deployed from inside Bege himself — they appear with no approach and no warning. Concentrates fire on one target at a time on the Don’s order and stops on it.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 4,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 8,
+    "strength": 4
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "fire-tank-soldier-tommy-gun-butt-stroke",
+        "referenceId": "01a1f047-603f-77a8-a5ce-64e05cb4213e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A soldier of the Fire Tank Pirates in a pressed suit, carrying a tommy gun and treating the whole thing as work.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce"
+}

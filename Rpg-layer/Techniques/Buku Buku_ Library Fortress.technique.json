@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019fae94-624e-70ef-89e7-785bc900cc1c"
+  },
+  "key": "buku-buku-library-fortress",
+  "core": "barrier",
+  "mode": "technique",
+  "name": "Buku Buku: Library Fortress",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/832ea485-27aa-4326-a476-0d56c8b671ff"
+  },
+  "effect": "Support Action. Create an unoccupied barrier area within 5 spaces, using the free Blast Radius rank 1 perimeter shape. A crossing Technique opposes its Core Power against the barrier's personal Core Power; success crosses, failure is blocked, and either outcome destroys the barrier. A moving creature opposes any Active Attribute against Aura; only successful crossing destroys the barrier. No occupied space may be used when placing it.\n\nThe user and allies can pass movement and attacks through, but cannot end movement on barrier spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "buku-buku-no-mi-book-book-fruit",
+      "referenceId": "019fae94-624e-70ef-89e8-0d46d9235d0e",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "selective-barrier",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "description": "The building rearranges itself, and it is his building.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You rearrange the space around a target into a fortress-shaped barrier — walls that block enemies while letting you and your allies through.\n\n**How to use it:** Spend your Support action and 6 Stamina. Place the barrier within 5 squares, in empty space.\n\n**The details:**\n- Draw a ring around a point; squares it covers must be unoccupied.\n- Enemies crossing it roll: a technique rolls against the barrier's power, a creature against its own skill. Only a success forces through, and any crossing destroys the barrier.\n- You and allies can move and attack through it freely, just not stop on its squares.\n\n**Good to know:** The barrier breaks the moment someone crosses. Requires the Buku Buku no Mi (Book-Book Fruit).",
+  "source_page": 79,
+  "requirements": "Requires actual access to Buku Buku no Mi (Book-Book Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "free_barrier_shape": "blast",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,86 @@
+{
+  "$craft": {
+    "referenceId": "701b629b-6c9a-532a-8c39-564cdf1bbd43"
+  },
+  "haki": false,
+  "name": "Festival Pirate Crewman",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/bb80e641-ac9b-44c0-ad97-5a30474c07f8",
+    "generation": {
+      "prompt": "A festival pirate crewman surges forward through smoke and flying confetti, a stocky, nimble stagehand turned brawler in a vivid patchwork vest, theatrical carnival mask, and battered showman’s finery. One hand whirls a curved cutlass in a flashing arc; the other raises a blazing signal flare, scattering sparks and painting the mask in hot orange light. Behind him, two masked crewmen charge through the chaos, cutlasses ready, their colorful costumes streaking through dust and sea-spray haze. Capture the lead fighter in a dynamic low-angle three-quarter view, mid-lunge, with a bold readable silhouette and expressive masked menace. Dark festival grounds and ruined attraction scaffolds recede into shadow beneath a stormy night sky. Premium modern pirate-adventure anime illustration: controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte fabrics and worn metal, coherent dramatic directional lighting, deep moody edges, sharp highlights, and energetic impact sparks.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 8,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Crew of the Festival Pirates, which do not gather until Festa stages his festival.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "A stagehand first and a fighter second. Works the crowd, the fireworks and the gates, and fights only to keep the show running. Rushes in a cheering mob while things go to plan and scatters when the plan fails.",
+  "keywords": [
+    "festival-pirates",
+    "showman",
+    "crew",
+    "film-stampede"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 6,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 7,
+    "strength": 9
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "festival-pirate-crewman-carnival-cutlass-spin",
+        "referenceId": "01a1f047-603f-77a8-a5ce-60bda9b164b4",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "One of Buena Festa's festival hands, in a bright vest and a carnival mask, with a cutlass in one hand and a signal flare in the other.",
+  "disposition": "Cheerful and welcoming to guests. Hostile to anyone who disrupts the festival.",
+  "default_count": 6,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "members": [
+    {
+      "npc": {
+        "slug": "tabi",
+        "referenceId": "01a2367e-7501-7123-a221-24d6a5d0de88",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Tabi",
+      "note": "Festival Pirate in a red helmet and maroon shades; loyal to Festa and keen to fight."
+    }
+  ],
+  "home": [
+    {
+      "slug": "delta-island",
+      "referenceId": "019fb905-2213-745e-849d-c23c1ed89165",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

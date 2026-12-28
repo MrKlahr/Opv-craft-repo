@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-2d2e-7490-8239-c9c357953c3b"
+  },
+  "key": "shinobu-over-ripe-burst",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Shinobu: Over-Ripe Burst",
+  "owner": {
+    "slug": "shinobu",
+    "referenceId": "019fbe54-7cd1-731c-838a-7258036e0773",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nAccurate: +2 to attack rolls.\n\nBlast: radius 1 around the target point; allies in the area are hit too, the user is not.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "juku-juku-no-mi-ripe-ripe-fruit",
+      "referenceId": "019fbe54-7cd1-731c-838a-74fc8c2cb3ab",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 11,
+  "damage_type": "poison",
+  "description": "She touches the floor and it rots into a cloud of choking spores.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) Precise strike with a small rotting blast.\n\n**How to use it:** Spend your Attack for the turn and 30 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 112 + your Agility attack score, minus each target's Defense.\n- Accurate: +2 to attack rolls.\n- Blast: radius 1 around the target point; allies in the area are hit too, the user is not.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 11.",
+  "source_page": 94,
+  "requirements": "Shinobu must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 10,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9f16f57f-50c8-430b-9825-940c6f9984fd"
+  }
+}

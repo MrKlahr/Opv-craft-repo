@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4f-408e-766e-85ba-6480ab6baa15"
+  },
+  "key": "doflamingo-god-thread",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Doflamingo: God Thread",
+  "owner": {
+    "slug": "doflamingo",
+    "referenceId": "019f387b-111f-7c10-ac6a-1e1e45b66882",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Intellect against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Mind + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 9 spaces away; can reach Flying targets.\n\nMultiple Targets: up to 4 different targets; never the same target twice.\n\nDestruction: objects lose 2 extra durability.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "ito-ito-no-mi-string-string-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-4622ebf793df",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 3
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 3
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 20,
+  "damage_type": "slash",
+  "description": "Sixteen thick braided strings lance out at once like burning spears.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Many hardened strings stab up to 4 foes far away.\n\n**How to use it:** Spend your Attack for the turn and 50 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Intellect (Mind); each target rolls to defend. Match or beat them to hit.\n- Damage: 184 + your Mind attack score, minus each target's Resistance.\n- Ranged: targets up to 9 spaces away; can reach Flying targets.\n- Multiple Targets: up to 4 different targets; never the same target twice.\n- Destruction: objects lose 2 extra durability.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 20.",
+  "source_page": 94,
+  "requirements": "Doflamingo must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/99653f22-fd0a-4710-a7f7-0695a613db5a"
+  }
+}

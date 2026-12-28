@@ -1,0 +1,410 @@
+{
+  "$craft": {
+    "referenceId": "019fd1fc-c51d-7128-88ee-ae870cc771e3",
+    "metadata": {
+      "map": {
+        "grid": {
+          "mode": "square",
+          "color": "#d1d5db",
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "opacity": 0.3,
+          "cellSize": {
+            "unit": "m",
+            "value": 2
+          },
+          "snapTokens": true
+        },
+        "areas": [
+          {
+            "id": "039884b6-8566-5a51-8501-b34b4e1aa5ba",
+            "label": "Main Deck",
+            "style": {
+              "fillColor": "#a96b2d",
+              "fillOpacity": 0,
+              "strokeColor": "#885125",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.25,
+                "y": 0.32
+              },
+              {
+                "x": 0.71,
+                "y": 0.32
+              },
+              {
+                "x": 0.72,
+                "y": 0.39
+              },
+              {
+                "x": 0.76,
+                "y": 0.4
+              },
+              {
+                "x": 0.76,
+                "y": 0.61
+              },
+              {
+                "x": 0.72,
+                "y": 0.64
+              },
+              {
+                "x": 0.7,
+                "y": 0.7
+              },
+              {
+                "x": 0.25,
+                "y": 0.7
+              },
+              {
+                "x": 0.27,
+                "y": 0.6
+              },
+              {
+                "x": 0.27,
+                "y": 0.42
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "aa911195-2467-59de-a7d6-ba184c2478f2",
+            "label": "Center Hatch",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.4,
+                "y": 0.4
+              },
+              {
+                "x": 0.51,
+                "y": 0.4
+              },
+              {
+                "x": 0.51,
+                "y": 0.6
+              },
+              {
+                "x": 0.4,
+                "y": 0.6
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "30bc1fea-289d-557c-91cb-f35c00470926",
+            "label": "Aft Hatch",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.61,
+                "y": 0.43
+              },
+              {
+                "x": 0.69,
+                "y": 0.43
+              },
+              {
+                "x": 0.69,
+                "y": 0.58
+              },
+              {
+                "x": 0.61,
+                "y": 0.58
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 50
+        },
+        "walls": [
+          {
+            "id": "8e0f96d4-ba05-5906-8810-d78a02c460c2",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.405,
+                "y": 0.7
+              },
+              {
+                "x": 0.19,
+                "y": 0.7
+              },
+              {
+                "x": 0.1,
+                "y": 0.66
+              },
+              {
+                "x": 0.05,
+                "y": 0.6
+              },
+              {
+                "x": 0.04,
+                "y": 0.49
+              },
+              {
+                "x": 0.04,
+                "y": 0.31
+              },
+              {
+                "x": 0.07,
+                "y": 0.21
+              },
+              {
+                "x": 0.17,
+                "y": 0.18
+              },
+              {
+                "x": 0.73,
+                "y": 0.18
+              },
+              {
+                "x": 0.8,
+                "y": 0.23
+              },
+              {
+                "x": 0.85,
+                "y": 0.32
+              },
+              {
+                "x": 0.89,
+                "y": 0.39
+              },
+              {
+                "x": 0.96,
+                "y": 0.46
+              },
+              {
+                "x": 0.87,
+                "y": 0.55
+              },
+              {
+                "x": 0.82,
+                "y": 0.63
+              },
+              {
+                "x": 0.73,
+                "y": 0.68
+              },
+              {
+                "x": 0.59,
+                "y": 0.7
+              },
+              {
+                "x": 0.475,
+                "y": 0.7
+              }
+            ]
+          },
+          {
+            "id": "ac8c451b-b79d-538c-8dc6-207897134291",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.18,
+                "y": 0.25
+              },
+              {
+                "x": 0.17,
+                "y": 0.38
+              },
+              {
+                "x": 0.17,
+                "y": 0.53
+              },
+              {
+                "x": 0.18,
+                "y": 0.57
+              }
+            ]
+          }
+        ],
+        "points": [],
+        "terrain": [
+          {
+            "id": "9baa20df-b18b-58d4-9b24-0ea8a59b3ea9",
+            "note": "Deep water: moving here costs double. Only fish-men, merfolk, or someone with underwater breathing or a sealed craft leaves the hull. Devil Fruit users sink. Run Fight with field {mover, effect:\"wet\", spaces} on entry.",
+            "type": "custom",
+            "color": "#567f91",
+            "label": "Water surrounding the submerged vessel",
+            "shape": [
+              [
+                [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 1,
+                    "y": 0
+                  },
+                  {
+                    "x": 1,
+                    "y": 1
+                  },
+                  {
+                    "x": 0,
+                    "y": 1
+                  }
+                ],
+                [
+                  {
+                    "x": 0.02,
+                    "y": 0.3
+                  },
+                  {
+                    "x": 0.02,
+                    "y": 0.62
+                  },
+                  {
+                    "x": 0.04,
+                    "y": 0.7
+                  },
+                  {
+                    "x": 0.1,
+                    "y": 0.77
+                  },
+                  {
+                    "x": 0.21,
+                    "y": 0.82
+                  },
+                  {
+                    "x": 0.73,
+                    "y": 0.8
+                  },
+                  {
+                    "x": 0.79,
+                    "y": 0.74
+                  },
+                  {
+                    "x": 0.86,
+                    "y": 0.64
+                  },
+                  {
+                    "x": 0.93,
+                    "y": 0.53
+                  },
+                  {
+                    "x": 0.99,
+                    "y": 0.45
+                  },
+                  {
+                    "x": 0.9,
+                    "y": 0.34
+                  },
+                  {
+                    "x": 0.87,
+                    "y": 0.29
+                  },
+                  {
+                    "x": 0.81,
+                    "y": 0.19
+                  },
+                  {
+                    "x": 0.74,
+                    "y": 0.15
+                  },
+                  {
+                    "x": 0.14,
+                    "y": 0.15
+                  },
+                  {
+                    "x": 0.05,
+                    "y": 0.19
+                  }
+                ]
+              ]
+            ],
+            "locked": true,
+            "movement": "normal"
+          }
+        ],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/44b0f8a3-95c8-43dd-b9e2-ed1c22ebbf12",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1672,
+          "height": 941
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "transport": {
+        "kind": "ship",
+        "speed": {
+          "unit": "km/h",
+          "value": 7
+        },
+        "travels": "water",
+        "capacity": 60
+      },
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hull": 25,
+  "name": "Flying Dutchman",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/fba640c6-2835-4cda-bf20-e35abdc13994",
+    "focalPoint": {
+      "x": 0.09804531723500716,
+      "y": 0.30251427611890747
+    }
+  },
+  "notes": "CANON: the Flying Dutchman, Vander Decken IX's ship, named for the same legend the captain's line is named for. Condition Poor is deliberate — the crew's whole method is arriving where nobody is looking, and a ship kept in good order is a ship people notice.",
+  "captain": {
+    "slug": "vander-decken-ix",
+    "referenceId": "019fd200-55ed-731f-bc33-aba303c4962b",
+    "fileTypeSlug": "character"
+  },
+  "faction": {
+    "slug": "flying-pirates",
+    "referenceId": "019fd201-eb2e-71b8-a5fd-f7f64189fdec",
+    "fileTypeSlug": "faction"
+  },
+  "capacity": 60,
+  "supplies": {
+    "ammo": 40,
+    "food": 20,
+    "water": 12
+  },
+  "condition": "Poor",
+  "ship_type": "Galleon",
+  "base_speed": 7,
+  "description": "The ship the Vander Decken line has been sailing since the first of them, and it looks it. A black galleon gone soft with rot and barnacle, running lightless and low, crewed by fish-men who do not need it to be watertight in the way a surface crew would. It has been repaired often and never well.",
+  "currentState": "Anchored somewhere off Fish-Man Island, in the dark, where it usually is.",
+  "hull_profile": {
+    "slug": "medium-hull",
+    "referenceId": "01a1a1bf-1bad-7dc8-b52c-99c9b5e99c2f",
+    "fileTypeSlug": "ship-hull-profile"
+  },
+  "ship_materials": 0,
+  "current_location": "fish-man-island"
+}

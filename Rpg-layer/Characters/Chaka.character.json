@@ -1,0 +1,497 @@
+{
+  "$craft": {
+    "referenceId": "019f474a-1592-70b8-8a9a-a3fec547549e"
+  },
+  "hp": 435,
+  "name": "Chaka",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To protect the kingdom with his own hands. To never again see a child go hungry in the streets the way he did. To prove that a street rat can be the kingdom's greatest defender.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "reckless-protector",
+        "referenceId": "01a1a1b7-2466-7520-826d-2e4ff185d486",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "non-proficient",
+        "referenceId": "b4ba769e-b1dc-5136-bff1-b8e4ba90dbf5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Negotiation"
+    },
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid Jackal form",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-jackal-form-chaka",
+        "referenceId": "01a1e485-94ad-72da-a836-60fd4b0a9f10",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full jackal",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-jackal-chaka",
+        "referenceId": "01a1e485-9528-73bd-983d-3cb3e46247d8",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f08ef-9232-70ec-a63f-5162580bb444/images/47b0bba0-9161-478f-9ac5-cd51f49f26ea",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.1
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/321625ae-e7ea-4bea-9bae-923bac7c165b"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d037b5bc-0a59-46ae-b772-0e8efbdf1d2f"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/44e03232-628e-42e0-bb18-e2b38b175528"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/be54ba93-5055-4455-a144-359ce0c73c03"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8cf2356f-4ee2-4bbc-a957-4c7872adf3a3"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e7ddf9b2-f5d4-4347-a9f5-05821a287697"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0ee3f195-67e0-4eee-8160-7ff86bef28c8"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3c5756f8-2588-423b-a368-87f57ba51411"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/626744b8-ba04-402b-8e04-561eb12affe7"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3bb3b667-da35-4a35-a408-8f185810d4ff"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b018866e-8cf4-4ab1-8e78-9622df43caf5"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1ccb1381-2f8b-47a5-9f76-dd9ef83a5095"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d351de8b-1f04-4230-bc78-ff955abe6a82"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9f68c3b2-4e1e-4e93-a742-e6babc7d089d"
+  },
+  "level": 11,
+  "notes": "",
+  "valor": 0,
+  "voice": "78a495fdbb39",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Close-quarters combat",
+    "Crushing bite attacks",
+    "Command presence",
+    "Desert tracking",
+    "Ground warfare",
+    "Mentoring young soldiers",
+    "Protective instincts"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 300000,
+    "currency": "Beri"
+  },
+  "epithet": "The Jackal of Alabasta",
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 108,
+  "keywords": [
+    "alabasta",
+    "royal-guard",
+    "zoan",
+    "jackal",
+    "devil-fruit",
+    "commander",
+    "inu inu no mi — jackal"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "sea-plums-provisions",
+        "referenceId": "019f1332-030f-7504-b856-589be7ab5720",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "halberd",
+        "referenceId": "019fb3a7-d575-77a2-a0f8-eb2879ada556",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "alabastan-guard-cuirass",
+        "referenceId": "019fb390-3ee9-760f-9dd3-000457c5d6a2",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Commands the Royal Guard in Alubarna, drilling the garrison by day and walking the lower districts he came from, most of his stipend left behind in them.",
+  "appearance": "A tall, imposing, dark-skinned man with medium-length black hair and a long, broad nose like a jackal's. He wears a long light-green tunic open over his muscular chest, a striped pale-red belt and a wide crimson one, a necklace of big golden beads and a dark-green coat draped over his shoulders like a cape, with a massive sword on his right hip. In his jackal form he becomes a large, powerful dark-furred jackal; in hybrid form, a towering jackal-headed beast-man with claws.",
+  "attributes": {
+    "guts": 11,
+    "mind": 7,
+    "spirit": 8,
+    "agility": 11,
+    "strength": 18
+  },
+  "background": "Chaka was not born into the Royal Guard — he was chosen. A street fighter from the lower districts of Alubarna, he was discovered by the previous guard commander at age twelve, brawling in the Central Square against men twice his size and winning. He was offered the Inu Inu no Mi, Model: Jackal, and told it would bind his life to the crown. He took it without understanding what it meant. He understands now. Twenty years of service have shaped him: the street fighter is still there, simmering beneath the discipline, but he's learned to channel that fury into protection rather than destruction. He and Pell are brothers in all but blood — the Jackal and the Falcon, Alabasta's twin shields.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "chaka-jackal-fang-rend",
+        "referenceId": "01a1ea47-cb93-71a8-b6ae-c722ae54facd",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "chaka-desert-jackal-maul",
+        "referenceId": "01a1f3b4-1784-703a-8f8a-ffabdab8c4ec",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "chaka-royal-guard-sand-sweep",
+        "referenceId": "01a1f3b4-1784-703a-8f8b-053fddc16742",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "chaka-jackal-lunge",
+        "referenceId": "01a1f3b4-1784-703a-8f8b-0254cc3b5081",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "Chaka is the Jackal — one of the two commanders of the Alabasta Royal Guard and the kingdom's mightiest ground-based fighter. He ate the Inu Inu no Mi, Model: Jackal, granting him the ability to transform into a massive desert jackal or a jackal-human hybrid. Where Pell rules the skies, Chaka owns the ground — his speed, power, and ferocity in close combat make him the palace's ultimate line of defense. He's older and more experienced than Pell, the senior of the pair, and while Pell is the strategist, Chaka is the hammer — the one you send when negotiation has failed.",
+  "factionTies": [
+    {
+      "slug": "alabasta-royal-family",
+      "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Intense, direct, and unapologetically blunt. Chaka doesn't do courtly politics — he speaks plainly, acts decisively, and expects others to do the same. His temper runs hot, but he's learned to control it over twenty years of service. Beneath the warrior's exterior is a deep compassion for the poor and suffering — he remembers hunger, cold nights, and the contempt of those who had more. He has a dry, cutting wit that surprises people, and he's fiercely protective of his subordinates. He and Pell are opposites in temperament but inseparable in purpose.\n\nChaka donates most of his guard stipend to Alubarna's poorer districts. He has never forgotten where he came from.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "A king and the guardian of his country",
+      "fear": 0,
+      "trust": 4,
+      "person": {
+        "slug": "cobra",
+        "referenceId": "019f4742-fa6e-7724-b4c5-6ca5d4257c7f",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Chaka is loyal to the country first and to the man because he is the country's.",
+      "history": [
+        "Long service as one of the two guardians of Alabasta, holding the capital while the king holds the peace."
+      ],
+      "respect": 4,
+      "affection": 3,
+      "obligation": 5,
+      "name": "Cobra"
+    },
+    {
+      "bond": "The two guardians",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "pell",
+        "referenceId": "019f4749-cebc-7c10-8b7e-1c42c37b61cd",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Chaka holds the ground.",
+      "history": [
+        "Years side by side as Alabasta's two protectors, with a division of labour neither has ever needed to discuss."
+      ],
+      "respect": 4,
+      "affection": 4,
+      "obligation": 4,
+      "name": "Pell"
+    },
+    {
+      "bond": "The guardian who taught the princess",
+      "fear": 0,
+      "trust": 4,
+      "person": {
+        "slug": "miss-wednesday",
+        "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Chaka disagreed with the plan and obeyed the king.",
+      "history": [
+        "He has protected her since she was a child and let her leave anyway."
+      ],
+      "respect": 3,
+      "affection": 4,
+      "obligation": 5,
+      "name": "Miss Wednesday"
+    }
+  ],
+  "speech_manner": "Deep, rough-edged, with the growl of someone who spent his youth shouting over street fights and never fully sanded down the edges. His voice carries effortlessly — when Chaka barks an order, soldiers move before they think. There is warmth underneath: his tone softens with genuine respect when he speaks to King Cobra, and turns almost paternal when he talks about Princess Vivi. He calls his brother-in-arms “Pell” and addresses the child he helped protect as “Princess Vivi” once her identity is public or they are alone.",
+  "primaryFaction": {
+    "slug": "alabasta-royal-family",
+    "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+    "fileTypeSlug": "faction"
+  },
+  "equipment_effect": {
+    "source_key": "019fb390-3ee9-760f-9dd3-000457c5d6a2",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "alabastan-guard-cuirass",
+      "referenceId": "019fb390-3ee9-760f-9dd3-000457c5d6a2",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 2,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "threat_rank": "officer",
+  "conversion_notes": "",
+  "condition_note": "Healthy; hard-used hands and a soldier's flat calm.",
+  "profile": {
+    "origin": "Alabasta — Alubarna (lower districts)",
+    "heightCm": 195,
+    "weightKg": 98,
+    "birth_year": 1494
+  },
+  "equipped": {
+    "weapon": {
+      "slug": "halberd",
+      "referenceId": "019fb3a7-d575-77a2-a0f8-eb2879ada556",
+      "fileTypeSlug": "equipment"
+    },
+    "worn": {
+      "slug": "alabastan-guard-cuirass",
+      "referenceId": "019fb390-3ee9-760f-9dd3-000457c5d6a2",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "links": {
+    "files": [
+      {
+        "slug": "polearm-wielder",
+        "referenceId": "df35ca3a-de7b-5ef2-8b83-c94b22679d16",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "el2u4o.23"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-a768-7bb0-a647-e44872c0bb69",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[W7] 63 - Arrival at Water 7",
+  "saga": "water-7",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/919d8f17-b182-42b4-97d4-b225d0b3d5ff"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": {
+    "slug": "water-7",
+    "referenceId": "019ec250-5c8d-7e90-a921-e89e32bef5d1",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 63,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The Going Merry reaches the floating metropolis of canals and shipwrights. The crew seeks a shipwright to repair the damaged Merry and exchange gold from Skypiea for funds. Forces: straw-hat-pirates, galley-la-company.",
+  "description": "Canon: The Going Merry reaches the floating metropolis of canals and shipwrights.",
+  "predecessor": {
+    "slug": "w7-62-aokiji-appears",
+    "referenceId": "019f8b7c-a752-74b0-b47c-928c754ae305",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The Going Merry reaches the floating metropolis of canals and shipwrights. The crew seeks a shipwright to repair the damaged Merry and exchange gold from Skypiea for funds. Forces: straw-hat-pirates, galley-la-company.",
+  "schedule_type": "one_time",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Water 7"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "kuzan",
+        "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    }
+  ],
+  "authoring_notes": "",
+  "next_occurrence": 63,
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "galley-la-company",
+      "referenceId": "019f75da-ac2d-7990-a9e1-4bb92b81f86b",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

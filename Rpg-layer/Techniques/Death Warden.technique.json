@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f501d-15b4-71c4-8ca6-2bbe7496b94c"
+  },
+  "key": "death-warden",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Death Warden",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/fbe5ed3f-7b8a-4509-a4f5-ac52cfb73735"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nGain +2 to this attack roll; this bonus was paid for in modifier levels.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "damage_type": "weapon",
+  "description": "Van Augur raises his rifle Senriku, takes a single breath, and fires. The shot is calm, methodical, and devastatingly accurate — a bullet finds its mark with the certainty of death itself.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You take a calm, focused shot from up to 4 squares away — a rifle blast that's unusually accurate and hard to dodge.\n\n**How to use it:** Spend your **Attack action** and 8 Stamina.\n\n**The details:**\n- Range: 4 squares.\n- Roll d10 + Agility and get a **+2 bonus** on the roll. Each target rolls to defend; beat them and you hit.\n- Damage: **25 + your Agility attack score**, minus their Defense (never below 0).\n\n**Good to know:** You pay the Stamina even if you miss. The +2 accuracy is built into the technique. Needs a plausible body, training or a weapon for the shot.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

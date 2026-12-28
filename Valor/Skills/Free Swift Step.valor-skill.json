@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "4fff554b-a9d9-5623-ab96-e426ad06cfb5"
+  },
+  "key": "free-swift-step",
+  "name": "Free Swift Step",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5309f434-097d-4210-8ca0-0e0246ea55c1"
+  },
+  "action": "",
+  "effect": "Using the Swift Step Skill costs no Stamina.",
+  "season": 4,
+  "special": "You must have the Swift Step Skill before taking this Skill.",
+  "category": "situational",
+  "level_up": "",
+  "description": "You can move through space as naturally as walking.",
+  "plain_words": "**What it does:** Your blinks and dashes stop draining you.\n\n**How to use it:** Always on. No action or cost. Requires the Swift Step skill.\n\n**The details:**\n- Using the Swift Step skill now costs 0 Stamina.\n\n**Good to know:** A pure cost-cutting upgrade to a movement skill you already own — lets you dash around freely.",
+  "in_play": "By itself: your Swift Step spaces cost no Stamina.",
+  "progression": "Fixed",
+  "source_page": 44,
+  "availability": "purchasable",
+  "initial_cost": 5,
+  "upgrade_cost": 0,
+  "prerequisites": "You must have the Swift Step Skill before taking this Skill.",
+  "requires": {
+    "skills": [
+      {
+        "slug": "swift-step",
+        "referenceId": "6318c2b0-addb-5612-a2bc-9c5bf37b14d4",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": [],
+  "triggers": [
+    {
+      "when": "move",
+      "does": "free"
+    }
+  ]
+}

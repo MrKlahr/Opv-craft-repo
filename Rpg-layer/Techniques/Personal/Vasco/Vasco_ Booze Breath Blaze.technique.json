@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2c-708f-8dd7-572a9af19e48"
+  },
+  "key": "vasco-booze-breath-blaze",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Vasco: Booze Breath Blaze",
+  "owner": {
+    "slug": "vasco",
+    "referenceId": "019f9f64-e39f-7609-b7ad-b718a65fd43e",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 2 spaces away; can reach Flying targets.\n\nLine: 6 spaces in a straight line; allies in the line are hit too.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "line-attack",
+      "rank": 2
+    }
+  ],
+  "core_power": 12,
+  "damage_type": "fire",
+  "description": "He takes a long pull from the gourd and spits a stream of burning liquor.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A short-range line of flaming drink.\n\n**How to use it:** Spend your Attack for the turn and 30 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 120 + your Strength attack score, minus each target's Defense.\n- Ranged: targets up to 2 spaces away; can reach Flying targets.\n- Line: 6 spaces in a straight line; allies in the line are hit too.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 12.",
+  "source_page": 94,
+  "requirements": "Vasco must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 10,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,79 @@
+{
+  "$craft": {
+    "referenceId": "019f6628-2cd6-7f20-bb2f-5a22da6ae2d6",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Gan Fall's Lance",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8db6986e-8c6d-40a3-bae3-65e73db8fd16"
+  },
+  "notes": "",
+  "value": 25000,
+  "origin": "",
+  "rarity": "uncommon",
+  "weight": 5,
+  "category": "weapon",
+  "keywords": [
+    "lance",
+    "skypiea",
+    "piercing"
+  ],
+  "valor_use": "The selected lance grants Polearm Wielder, Sky Attack and Proficiency: Athletic. Qualifying melee Techniques gain the polearm target option, a hit on an airborne target adds the user's Damage Increment, and Athletic rolls gain +2 from the referenced Proficiency.",
+  "item_level": 6,
+  "techniques": [
+    {
+      "slug": "thrust",
+      "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": true,
+  "damage_type": "pierce",
+  "description": "The lance of the former God of Skypiea — a long, elegant weapon forged from Skypiean cloud-tempered steel. The shaft is reinforced with lightweight cloud alloy, making it lighter than it appears. The tip is designed for aerial jousting: sharp enough to pierce armor on a diving strike. Gan Fall carved the grip himself after Enel overthrew him — a quiet act of defiance, keeping his weapon ready.",
+  "is_template": false,
+  "power_class": "major",
+  "source_page": 117,
+  "weapon_form": "armor-piercing",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "polearm-wielder",
+        "referenceId": "df35ca3a-de7b-5ef2-8b83-c94b22679d16",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sky-attack",
+        "referenceId": "aee613f1-ecbd-5614-9772-ea5b4f683ba5",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "lance",
+    "finesse-weapon",
+    "cloud-alloy",
+    "aerial-jousting",
+    "lightweight"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Major level 6: Polearm Wielder 1 [5 SP], Sky Attack 1 [5 SP], Proficiency 1 (Athletic) [2 SP]; 12/12 SP used.\n\nThe lightweight aerial-jousting construction supports reach and attacks on airborne targets, while the carved grip aids physical handling.\n\nSky Attack requires the target to be airborne; it does not grant flight or a mount. Polearm Wielder does not add its reach to the already-ranged linked Thrust. A joust still needs an actual attack, position and user or mount movement; the lance does not buy Gan Fall's authority or aerial training. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules."
+}

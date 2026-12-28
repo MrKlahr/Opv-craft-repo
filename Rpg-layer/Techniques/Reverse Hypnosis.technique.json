@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "019f141d-4b60-777c-b5ab-c40e7c9083c2"
+  },
+  "key": "reverse-hypnosis",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Reverse Hypnosis",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/39a1b3a4-443c-4d75-ba4e-797e4d3ac2e2"
+  },
+  "effect": "Support Action. Grant Physical Attacker rank 1 for three rounds including activation. The purchased grants cost 6 SP, so personal Core Power must be at least 3. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "hypnotism",
+      "referenceId": "019fbf28-3f2b-7353-9b44-88538ac0502d",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 3,
+  "description": "Jango turns the pendulum on himself. Speaking the trigger phrase with the chain swinging before his own eyes, he hypnotizes himself into a state of heightened aggression and pain tolerance. When the effect ends, he suffers one level of exhaustion.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You hypnotize yourself — swinging your pendulum before your own eyes — to whip yourself into a frenzy of aggression and pain tolerance.\n\n**How to use it:** Costs your Support action and Stamina. Only works on you, not allies.\n\n**The details:**\n- Grants the **Physical Attacker** bonus (rank 1) for 3 rounds, counting the turn you activate it.\n- A new boost replaces the previous boost rather than stacking on top of it.\n\n**Good to know:** The fluff says you're exhausted when it wears off — ask the GM how that plays out. Requires actual access to Hypnotism (Jango's power). Pay Stamina even if it does nothing.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Hypnotism. Source ownership alone does not purchase this entry.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 3
+}

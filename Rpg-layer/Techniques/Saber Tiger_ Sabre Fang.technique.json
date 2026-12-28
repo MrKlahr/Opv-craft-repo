@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019fae87-6d3e-72af-a456-aa62f8f3df25"
+  },
+  "key": "saber-tiger-sabre-fang",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Saber Tiger: Sabre Fang",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4abb75cc-f2de-4084-9e19-4d051cae44d1"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 12 + 4 × personal Core Power + ceil(Attack / 2); Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nResolve again at the start of each of the user’s next two turns against everyone in the affected area; use the printed reduced damage formula. Three activations total, not an indefinite hazard.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "neko-neko-no-mi-model-saber-tiger",
+      "referenceId": "019fae87-6d3e-72af-a456-c9d2945d63e2",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "persistent-effect",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "slash",
+  "description": "Two teeth, placed once, in the one spot that matters.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You drive both sabre teeth into one critical spot from up to 4 squares away — and the wound keeps bleeding out over the next few turns.\n\n**How to use it:** Costs your Attack for the turn and Stamina.\n\n**The details:**\n- Roll d10 + Dexterity; the target rolls to defend.\n- Damage = 36 + about half your Dexterity attack score, minus the target's Defense.\n- It's a lingering wound: it resolves AGAIN at the start of your next two turns against everyone still in the area — three activations total, not an endless hazard.\n\n**Good to know:** Great at whittling down tough enemies every round. Requires the Neko Neko no Mi, Model: Saber Tiger. Pay Stamina on every roll.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Neko Neko no Mi, Model: Saber Tiger. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

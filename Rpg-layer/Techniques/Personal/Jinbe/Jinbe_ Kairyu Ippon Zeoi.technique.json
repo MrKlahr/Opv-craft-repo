@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-2e71002c042e"
+  },
+  "key": "jinbe-kairyu-ippon-zeoi",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Jinbe: Kairyu Ippon Zeoi",
+  "owner": {
+    "slug": "jinbe",
+    "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nReposition: moves the target 3 spaces in a direction of the user's choice; into a wall it takes extra damage.\n\nThrow: a target thrown into someone else hits both.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "fish-man-karate",
+      "referenceId": "01a1b668-6bf4-7338-a9a7-ede544fd3ded",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "reposition",
+      "rank": 2
+    },
+    {
+      "key": "throw",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 22,
+  "damage_type": "water",
+  "damage_type_2": "none",
+  "description": "Ocean Current Shoulder Throw. Jinbe grabs the enemy and throws them on the current of the water around them. The throw that beat Who's Who in Wano.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Jinbe's finisher: he seizes a foe and hurls them on a current into the ground or into someone else.\n\n**How to use it:** Spend your Attack for the turn and 54 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 200 + your Strength attack score, minus each target's Defense.\n- Reposition: moves the target 3 spaces in a direction of the user's choice; into a wall it takes extra damage.\n- Throw: a target thrown into someone else hits both.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** You pay the Stamina even on a miss.",
+  "requirements": "Requires actual access to Fish-Man Karate and an earned Ultimate slot. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Wano, against Who's Who), added 3 Dec 2026. Technique Level 25 (Core Power 22, Modifier levels 7), built for Jinbe at level 25 ([WAN] 955 - Bajrang Gun).",
+  "minimum_core_power": 1
+}

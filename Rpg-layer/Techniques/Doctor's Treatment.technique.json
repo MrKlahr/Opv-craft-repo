@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019f38fb-5481-7838-bd8d-39b34c17ec46"
+  },
+  "key": "doctor-s-treatment",
+  "core": "healing",
+  "mode": "technique",
+  "name": "Doctor's Treatment",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/412d0e82-e862-4910-8d5b-183b8b3520b4"
+  },
+  "effect": "Support Action. A willing target restores 9 + 3 × personal Core Power + ceil(Guts / 2) Health, capped at maximum. An unwilling target can resist as a Weaken. Limits cannot lower Stamina cost below 2. This uses the printed Value formula, as documented in the edition rulings.\n\nLimit: The user cannot be a target of this Healing Technique.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "ally-limit",
+      "rank": 1,
+      "condition": "The user cannot be a target of this Healing Technique.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "hito-hito-no-mi-human-human-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-36492e7cf772",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 2,
+  "description": "Chopper's tiny hooves work with surgical precision, applying bandages, salves, and medicine with the skill Dr. Kureha drilled into him. He's nervous and his voice wavers, but his hands never shake. 'D-don't move! I've got you! Dr. Kureha said I'm the best assistant she's ever had... actually, she said I'm the ONLY assistant she's ever had, but still!'",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You patch someone up mid-fight with bandages, salves and medicine, restoring their Health — Chopper-style care.\n\n**How to use it:** Spend your **Support action** and 2 Stamina on a willing ally.\n\n**The details:**\n- Target restores **9 + 3 × your Core Power + half your Guts** Health (rounded up), capped at their max.\n- You **cannot** heal yourself with this one.\n\n**Good to know:** Pay Stamina even if it's wasted. An unwilling target can resist it like a Weaken. Healing gets stronger as your Core Power grows. Needs the Hito Hito no Mi (Human-Human Fruit).",
+  "source_page": 80,
+  "requirements": "Requires actual access to Hito Hito no Mi (Human-Human Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. This build restores Health only. It does not also clear conditions, restore Stamina, increase damage or grant free regeneration. Those require separate paid Skills/Techniques.",
+  "minimum_core_power": 1
+}

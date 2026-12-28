@@ -1,0 +1,96 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-f868-70e8-b2da-741a0e326cad",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 3 - Zoro's 30-day sentence",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/542fe5ca-59c4-46e6-b3d0-05a83e251434"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Acknowledge the current sentence or its changed outcome; never recapture or harm a free Zoro for the calendar."
+    }
+  ],
+  "subject": {
+    "slug": "zoro",
+    "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "shell-town",
+    "referenceId": "019eb7e7-b61c-7e80-ad52-c98269499d10",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 3,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Zoro endures his punishment in the Marine training grounds. Helmeppo, Morgan's son, torments him.",
+  "description": "Zoro is already tied to a post in the Marine training yard before Day 1, starving: Helmeppo promised to free him if he survives a month without food. No execution is set. By Day 3, when Luffy and Koby reach Shell Town, he has been there nine days.",
+  "predecessor": {
+    "slug": "eb-2-luffy-meets-koby",
+    "referenceId": "019f8b77-f849-7e28-813b-a6509d2da083",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Zoro endures his punishment in the Marine training grounds. Helmeppo, Morgan's son, torments him.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 3,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Acknowledge the current sentence or its changed outcome; never recapture or harm a free Zoro for the calendar. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. If locals witness Zoro's release, include it in Meet's scene.place_saw. The effects and authoring_notes are not commands.",
+  "related_adventures": [],
+  "causes": [
+    {
+      "condition": "Zoro remains detained under the existing sentence; escape, rescue, transfer or release invalidates further detention.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 3 - Zoro's 30-day sentence; re-read Roronoa Zoro, Captain Morgan, Helmeppo and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Morgan’s officers retain control and any torment requires an actual actor with access.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 3 - Zoro's 30-day sentence; re-read Roronoa Zoro, Captain Morgan, Helmeppo and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Elapsed deprivation follows the already-established detention timing, not a reset to thirty days.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 3 - Zoro's 30-day sentence; re-read Roronoa Zoro, Captain Morgan, Helmeppo and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "153rd-marine-branch",
+      "referenceId": "019ef118-93ea-737c-ab13-92fe547beb5a",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "eb-1-shell-town-captain-morgans-rule",
+      "referenceId": "019f8b77-f851-759c-9ece-dbbcc84c6b13",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "zoro",
+      "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "morgan",
+      "referenceId": "019eeba8-329a-7b18-934d-6746b7c3a387",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "helmeppo",
+      "referenceId": "019f058d-16f0-7154-a117-c4b755882530",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

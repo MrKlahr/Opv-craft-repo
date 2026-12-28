@@ -1,0 +1,138 @@
+{
+  "$craft": {
+    "referenceId": "019fae94-624e-70ef-89e8-0d46d9235d0e",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Buku Buku no Mi (Book-Book Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a08521e5-19f6-4bb2-9675-54bb80827e59"
+  },
+  "notes": "Mont-d’Or holds it, and it is why Totto Land has no prison problem. The cell is a book on a shelf in his own hand.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "buku-buku-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "buku-buku-page-prison",
+      "referenceId": "019fae94-624e-70ef-89e7-7c3f53c46ade",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "buku-buku-library-fortress",
+      "referenceId": "019fae94-624e-70ef-89e7-785bc900cc1c",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "buku-buku-bookmark",
+      "referenceId": "019fae94-624e-70ef-89e7-767370ac5c5d",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Buku Buku no Mi (Book-Book Fruit) — Paramecia. The user turns books into places and places into books. People can be imprisoned inside a page, and a library becomes a fortress the user can rearrange at will.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. A prisoner is only as secure as the hand the cell rests in — a book on a fallen, unconscious shelf opens easily.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Deposit someone dangerous in a book and shelve them where no one will look.",
+      "unlocks": "Skill Practiced Flow (Tidy Shelf)"
+    },
+    {
+      "tier": 3,
+      "earns": "Rearrange a whole library into walls, prisons and passages around a fleeing enemy.",
+      "unlocks": "Skill Portal"
+    },
+    {
+      "tier": 4,
+      "earns": "Lock a whole crew between the pages at once rather than one at a time.",
+      "unlocks": "Skill Spreading Strikes (Many Pages)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Buku Buku)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hindering-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d50ebe3d3369",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Page-Clap"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Page-Clap"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Tidy Shelf",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "portal",
+        "referenceId": "26456b05-9be4-5f7e-8c3d-83cbbd1a4b03",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Many Pages",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Buku Buku",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_cores": [
+    "barrier"
+  ]
+}

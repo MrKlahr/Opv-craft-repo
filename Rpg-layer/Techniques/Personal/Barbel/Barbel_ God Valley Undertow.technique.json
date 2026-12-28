@@ -1,0 +1,49 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-f641-7599-a698-89d7e17c8ff4"
+  },
+  "key": "barbel-god-valley-undertow",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Barbel: God Valley Undertow",
+  "owner": {
+    "slug": "barbel",
+    "referenceId": "019fb4a1-1a9d-76ef-8bf3-86adb1d1a570",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nBlast: radius 2 around the target point; allies in the area are hit too, the user is not.\n\nKnock Down: each target hit becomes Prone.\n\nDestruction: objects lose 2 extra durability.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 18,
+  "damage_type": "crush",
+  "description": "Thirty years fall away and Barbel hits the ground hard enough to drag everyone under.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A slam that hits all around him, knocks them down and breaks the ground.\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 168 + your Strength attack score, minus each target's Defense.\n- Blast: radius 2 around the target point; allies in the area are hit too, the user is not.\n- Knock Down: each target hit becomes Prone.\n- Destruction: objects lose 2 extra durability.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 18.",
+  "source_page": 94,
+  "requirements": "Barbel must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Core Power +3 keeps the same Technique level.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d84e6103-eb47-44dc-b7eb-22f25548c25e"
+  }
+}

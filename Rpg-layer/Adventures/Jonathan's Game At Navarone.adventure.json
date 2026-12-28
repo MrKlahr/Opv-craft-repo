@@ -1,0 +1,236 @@
+{
+  "$craft": {
+    "referenceId": "01a22cf2-85ca-7310-ad79-9b11dfc40831"
+  },
+  "name": "Jonathan's Game At Navarone",
+  "hooks": [
+    {
+      "hook": "The ship drops out of the sky or out of a fog straight into a round bay, surrounded by walls and Marine flags.",
+      "source": "Development 1",
+      "available": false,
+      "availability_condition": "The crew's ship falls or is driven into Navarone's bay."
+    },
+    {
+      "hook": "An old officer with a fishing rod watches from the wall and says, without turning, 'Your move.'",
+      "source": "Jonathan",
+      "available": false,
+      "availability_condition": "The crew is inside the base and Jonathan has been told."
+    },
+    {
+      "hook": "In the base kitchen a stern head cook is short-handed and ready to take on anyone who can hold a knife.",
+      "source": "The kitchen",
+      "available": false,
+      "availability_condition": "A crew member sneaks into the kitchen or the mess hall."
+    },
+    {
+      "hook": "Spare Marine uniforms hang drying outside the barracks.",
+      "source": "Disguise",
+      "available": false,
+      "availability_condition": "A crew member is near the barracks."
+    },
+    {
+      "hook": "The crew's ship is being hauled into the dry dock by a hundred Marines and a crane.",
+      "source": "Development 2",
+      "available": false,
+      "availability_condition": "The Marines have found the crew's ship."
+    },
+    {
+      "hook": "The mess hall is buzzing: a whole ham and three sacks of rice vanished from the kitchen overnight.",
+      "source": "Kitchen hunt",
+      "available": false,
+      "availability_condition": "A hungry crew member has eaten from the base's stores."
+    },
+    {
+      "hook": "In the base hospital a nurse is short of help and does not check faces.",
+      "source": "The hospital",
+      "available": false,
+      "availability_condition": "A crew member enters the hospital wing."
+    },
+    {
+      "hook": "The loudspeakers crackle: the commander invites the intruders to surrender over tea, and promises fair treatment.",
+      "source": "Jonathan",
+      "available": false,
+      "availability_condition": "Jonathan knows the crew is inside and has made his first move."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/70c01e34-6ad3-40c0-928d-e4ea05e131d6",
+    "focalPoint": {
+      "x": 0.5797167920214791,
+      "y": 0.1381118881118881
+    }
+  },
+  "scale": "adventure",
+  "truth": "GM-ONLY. Anime filler: soft canon.\n\n1. NAVARONE: a round island in Paradise, near Long Ring Long Land, with a bay inside it closed by a sea gate. The Marines made it the G-8 Branch, a fortress no ship has escaped. Inside are barracks, a hospital, a dry dock and a huge kitchen that feeds the base.\n2. JONATHAN: the Vice Admiral in command, a protégé of Admiral Sakazuki who chose a quiet posting. He fishes off the wall, plays chess, and reads people. He lets an opponent make the first moves and has planned the next. He has no wish to kill: he wants a good game and a clean win.\n3. THE BASE: the men are well drilled and have not seen a real fight in years. They are proud of the base and bored. The head cook Jessica, Jonathan's wife, runs the kitchen; she has no file. When food goes missing, the kitchen is the first place the hunt goes.\n4. THE CANON ARC: the Going Merry falls out of the sky from Skypiea straight into the bay. The crew scatters. Some hide in the kitchen as cooks, one puts on a Marine uniform, others hide in the hospital and aboard the ship. The Marines seize the Merry and move it to the dry dock. Jonathan reads every move, and the crew still gets the Merry out past the sea gate. Jonathan lets the last shot go unfired, pleased with the game.\n5. THE LAYOUT: the sea gate is the only way out by water; the walls are high and lined with cannons; the dry dock has a crane; the kitchen and hospital are always busy and short of hands, which makes them the best places to hide in plain sight.\n6. WHAT HE REPORTS: a branch reports what makes it look good. An escape from G-8 is a blot; Jonathan reports a game well played and keeps his superiors out of it.\n7. THE RULE OF THE GAME: the crew wins by getting its ship and every member out of the bay, not by beating Jonathan. He is far stronger than a crew at this pace (level 20).\n8. IF NOBODY ACTS: a ship that lands in the bay is taken, its crew jailed and sent on to Marine justice.\n9. NEVER DECIDED: how the crew escapes; whether anyone is left behind; whether Jonathan lets them go; whether the gate opens or is broken.",
+  "actors": [
+    {
+      "goal": "A good game against a worthy opponent, and a clean win.",
+      "actor": {
+        "slug": "jonathan",
+        "referenceId": "01a217e9-a5cb-7333-b2cd-1356c05be829",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Every corner of Navarone and every report from his men.",
+      "limit": "He will not kill for a game and will not risk the base for pride.",
+      "assumes": "Any intruder can be read and cornered.",
+      "current_plan": "Let the intruders move first, then close the net square by square."
+    },
+    {
+      "goal": "Hold Navarone and take any pirate who enters it.",
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "The base's drills and the sea gate. Every Marine knows the drills by heart and no one expects a real attack.",
+      "limit": "The men are bored and soft; a clever crew can hide among them.",
+      "assumes": "Nobody escapes G-8.",
+      "current_plan": "Search the base, seize the ship and keep the gate shut."
+    },
+    {
+      "goal": "Absolute justice everywhere.",
+      "actor": {
+        "slug": "sakazuki",
+        "referenceId": "019f9f64-e39f-7609-b7ad-7ffa2121a26e",
+        "fileTypeSlug": "character"
+      },
+      "knows": "(Offstage, Marine Headquarters.) Only what Jonathan reports.",
+      "limit": "He never comes to Navarone.",
+      "assumes": "His protégé runs a hard base.",
+      "current_plan": "None here; Jonathan's report is all he sees."
+    }
+  ],
+  "places": [
+    {
+      "slug": "g-8-branch",
+      "referenceId": "019f2397-a61e-7170-b282-92e86a88a9e6",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "developing",
+  "premise": "G-8, the Marine fortress on the round island of Navarone, has a bay that closes like a fist and a thousand men with nothing to do. Its commander, Vice Admiral Jonathan, fishes off the wall and longs for a worthy game. Any pirate ship that ends up inside the bay is sealed in, and the whole base turns into a hunt that Jonathan plays like chess.",
+  "purpose": "conflict",
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Canon place in the story: anime filler (G-8 Arc). It fits after Skypiea ([PAR] 62, the Merry falls out of the sky) and before Long Ring Long Land. Soft canon: drop any part a manga fact contradicts. No calendar event fires for it.\n\nPURPOSE: a heist in reverse: get out, not in. Play disguises, near misses, the kitchen, and Jonathan's calm voice over the loudspeaker.\n\nSTATS: Jonathan is level 20, far above a crew at this pace (14 to 15): he plays, he does not fight. Start a Fight refuses him for a lower crew unless overridden; do not override it. Use Marine Sentry and Marine Sergeant (Monsters) for the base's men, fought as flunkies in small groups.\n\nPEOPLE WITHOUT FILES: the head cook Jessica and Jonathan's officers are named in the story only.\n\nPACING: play it as a chess game in turns. Each crew move, Jonathan answers with one move of his own: a search, a trap, a broadcast, a locked gate. Tell the player what his men are doing so the game is visible.\n\nA CREW THAT FIGHTS: open fights bring the whole base. A crew that goes loud is cornered fast; let them feel the walls close in before they choose to hide.\n\nAFTER: Jonathan's report keeps the escape quiet. He may send a note with the next Marine courier to the crew's later destination: 'A good game. Next time I move first.'",
+  "characters": [
+    {
+      "slug": "jonathan",
+      "referenceId": "01a217e9-a5cb-7333-b2cd-1356c05be829",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sakazuki",
+      "referenceId": "019f9f64-e39f-7609-b7ad-7ffa2121a26e",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "description": "Anime filler: a crew trapped inside an impregnable Marine base, disguises in the kitchen, and a Vice Admiral who wants a good game.",
+  "source_kind": "authored",
+  "canon_events": [
+    {
+      "slug": "par-62-departure-from-skypiea",
+      "referenceId": "019f8b7c-f10b-73c0-baf7-facb22b86a07",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-62-arrival-at-long-ring-long-land",
+      "referenceId": "019f8b7c-a6cc-70c4-899d-e0cd46e30152",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Anyone caught stays in the cells until freed or sent on.",
+    "Damage to the base and the ship stays until repaired.",
+    "Jonathan remembers a crew that outplayed him and would like a rematch.",
+    "The base's report is Jonathan's own version; it does not raise a crew's bounty unless he wants it to."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The sea gate closes and the alarm sounds: a pirate ship is in the bay.",
+      "status": "prepared",
+      "condition": "A pirate ship enters Navarone's bay by any means.",
+      "consequence": "The whole base starts searching. The crew must hide, disguise or fight in small groups."
+    },
+    {
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The Marines seize the crew's ship and move it to the dry dock.",
+      "status": "prepared",
+      "condition": "The ship is left unguarded or its guards are beaten.",
+      "consequence": "The crew must win the ship back from the dry dock before it can escape."
+    },
+    {
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The kitchen staff report stolen food, and the hunt turns to the kitchen and mess hall.",
+      "status": "prepared",
+      "condition": "A crew member has stolen or eaten the base's food, or hides among the cooks.",
+      "consequence": "Cooks are lined up and questioned. A disguise that holds up gains the crew a friend in the kitchen; one that fails starts a chase."
+    },
+    {
+      "actor": {
+        "slug": "jonathan",
+        "referenceId": "01a217e9-a5cb-7333-b2cd-1356c05be829",
+        "fileTypeSlug": "character"
+      },
+      "action": "Jonathan offers the crew terms over the loudspeaker: surrender and be treated fairly.",
+      "status": "prepared",
+      "condition": "Jonathan knows the crew is inside and has not yet cornered them.",
+      "consequence": "Some may trust it; Jonathan keeps his word to those who give up, and they go to the cells."
+    },
+    {
+      "actor": {
+        "slug": "jonathan",
+        "referenceId": "01a217e9-a5cb-7333-b2cd-1356c05be829",
+        "fileTypeSlug": "character"
+      },
+      "action": "Jonathan reads the crew's moves and sets traps where they will go next: the kitchen, the hospital, the dock.",
+      "status": "prepared",
+      "condition": "The crew has made at least two moves inside the base.",
+      "consequence": "Each hiding place is checked in turn. A careless crew member is caught and jailed."
+    },
+    {
+      "actor": {
+        "slug": "jonathan",
+        "referenceId": "01a217e9-a5cb-7333-b2cd-1356c05be829",
+        "fileTypeSlug": "character"
+      },
+      "action": "Jonathan lets the last shot go unfired and watches the ship leave.",
+      "status": "prepared",
+      "condition": "The crew has its ship and all its members at the sea gate and has outplayed him.",
+      "consequence": "The crew escapes. Jonathan reports a game well played and keeps his superiors out of it."
+    },
+    {
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Captured crew members are sent on to Marine justice.",
+      "status": "prepared",
+      "condition": "Members are still in the cells when the ship leaves or the hunt ends.",
+      "consequence": "Those left behind become prisoners on a Marine transport; rescuing them is a new job."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1
+}

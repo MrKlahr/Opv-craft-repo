@@ -1,0 +1,221 @@
+{
+  "$craft": {
+    "referenceId": "01a22cf2-85ca-7310-ad79-a40b2f86410b"
+  },
+  "name": "Nelson Hunts The Last Dragon Of Warship Island",
+  "hooks": [
+    {
+      "hook": "A girl clinging to a piece of wreck floats past the ship, half-drowned, and begs not to be given to the Marines.",
+      "source": "Development 1",
+      "available": false,
+      "availability_condition": "The crew sails the waters near Warship Island while Apis is running from Nelson's ship."
+    },
+    {
+      "hook": "An island shaped exactly like a battleship rises out of the sea, with a village in its hull.",
+      "source": "The island",
+      "available": false,
+      "availability_condition": "The ship comes within sight of Warship Island."
+    },
+    {
+      "hook": "A Marine warship is anchored off the village, and soldiers are searching the cliffs with ropes and lanterns.",
+      "source": "Development 2",
+      "available": false,
+      "availability_condition": "Nelson's fleet is at Warship Island and the crew arrives there."
+    },
+    {
+      "hook": "Deep in a cave, something huge breathes; a girl comes out with an empty fish basket.",
+      "source": "Ryuji",
+      "available": false,
+      "availability_condition": "The crew follows Apis or searches the island's caves."
+    },
+    {
+      "hook": "An old man says the dragons go home to an island that sank, and that it rises again only once in a thousand years.",
+      "source": "The legend",
+      "available": false,
+      "availability_condition": "The crew talks with Apis's grandfather or the villagers."
+    },
+    {
+      "hook": "A Marine notice on the village wall offers a reward for a girl called Apis, 'wanted for questioning'.",
+      "source": "Nelson's search",
+      "available": false,
+      "availability_condition": "The crew walks the village while Nelson is looking for Apis."
+    },
+    {
+      "hook": "At night a white shape rises out of the mist to the north, an island where the chart shows open sea.",
+      "source": "The Lost Island",
+      "available": false,
+      "availability_condition": "The time Ryuji knows of has come and the crew is at sea near Warship Island."
+    },
+    {
+      "hook": "A sudden wind slices a mast-line clean through, though no blade is in sight.",
+      "source": "Eric",
+      "available": false,
+      "availability_condition": "Nelson's bounty hunter has been sent after the crew."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1311b563-98c1-4e5f-bc45-15edaba68282"
+  },
+  "scale": "adventure",
+  "truth": "GM-ONLY. Anime filler: soft canon.\n\n1. THE DRAGONS: the Sennenryu, the Millennium Dragons, live a thousand years. Every thousand years they return to their nest on the Lost Island to die and be born again. The Lost Island sank long ago and now rises again near Warship Island. The world thinks the dragons extinct.\n2. RYUJI: the last of them, he fell behind his flock and is too weak to fly. He remembers little. Apis found him wounded and, with her Devil Fruit, heard his wish: to reach the Lost Island before he dies. She hides him in a cave on Warship Island and brings him food.\n3. APIS: a girl who ate the Whisper-Whisper Fruit and hears the thoughts of animals. She lives with her grandfather Bokuden, whose family has told the old legend of the Lost Island. She keeps a promise to an animal as firmly as one to a person.\n4. NELSON: Commodore Nelson of the Marines has heard the legend that the dragons' bones make an elixir of eternal youth. He wants the bones, and he wants Apis, because she alone can make the dragon lead the way. His fleet circles the island. In the anime he holds Apis on his warship and she escapes by jumping into the sea; a passing crew fishes her out. He hires a bounty hunter, Eric, who cuts with wind. Nelson, Eric and Bokuden have no files: name them only in the story.\n5. THE ELIXIR: whether the bones work is never confirmed. Treat it as a legend that men kill for.\n6. THE WAY TO THE ISLAND: Ryuji knows when and where the Lost Island will show itself. Apis can ask him. Getting him there means getting a dragon who cannot fly past a Marine fleet.\n7. THE VILLAGE: the people of Warship Island are fishermen. They fear the Marines more than they love the old legend, and some would trade Apis's secret for peace.\n8. IF NOBODY ACTS: Nelson's men find the cave, take Ryuji and Apis, and sail for the Lost Island with them.\n9. NEVER DECIDED: whether Ryuji lives to reach the nest; whether a new dragon is born; whether Nelson gets his bones; what he does with them.",
+  "actors": [
+    {
+      "goal": "Take Ryuji home to the Lost Island.",
+      "actor": {
+        "slug": "apis",
+        "referenceId": "01a217e9-a5ca-709a-8c14-d8ed5f20ba17",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Ryuji's wish and his thoughts; that Nelson wants the bones. Her grandfather's legend of the Lost Island, and every animal on the island that has seen the Marines.",
+      "limit": "She is a child; she cannot fight a fleet.",
+      "assumes": "A strong crew will help if it hears the dragon's story.",
+      "current_plan": "Hide Ryuji, bring him food, and find a ship that will carry them."
+    },
+    {
+      "goal": "Reach the nest of his kind before he dies.",
+      "actor": {
+        "slug": "ryuji",
+        "referenceId": "01a219af-164d-71ae-8f3d-2ce7887ae0f7",
+        "fileTypeSlug": "character"
+      },
+      "knows": "When and where the Lost Island will rise.",
+      "limit": "He cannot fly and is near the end of his life.",
+      "assumes": "Only Apis understands him.",
+      "current_plan": "Wait in the cave and trust Apis."
+    },
+    {
+      "goal": "Through Commodore Nelson's fleet: take the dragon's bones and the elixir legend.",
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "The legend of the bones, and that a girl on the island can talk to the dragon. Nelson's men have searched most of the coast caves already.",
+      "limit": "Nelson acts on his own ambition; Headquarters does not know what he hunts.",
+      "assumes": "A girl and an old man cannot stop a fleet.",
+      "current_plan": "Circle Warship Island, search the caves, and take Apis if she can be found."
+    }
+  ],
+  "places": [
+    {
+      "slug": "warship-island",
+      "referenceId": "01a190d9-9743-7438-83c2-30d8ca887720",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "developing",
+  "premise": "On Warship Island, an island shaped like a battleship, a girl who hears animals' thoughts hides the last Millennium Dragon in a cave. Ryuji is too weak to fly and wants only to reach the Lost Island where his kind are born and die. Commodore Nelson's warships circle the island, because the dragons' bones are said to make an elixir of eternal youth.",
+  "purpose": "bond",
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Canon place in the story: anime filler (Warship Island Arc). It fits between Loguetown ([EB] 40) and Reverse Mountain ([PAR] 42), at pace 8. Soft canon: drop any part a manga fact contradicts. No calendar event fires for it.\n\nPURPOSE: a bond with a child and a dying giant, and a race against a fleet. Play Apis's courage, the dragon's slow voice through her, and the wonder of the Lost Island.\n\nSTATS: Apis is level 1 and Ryuji level 15; Ryuji does not fight unless Apis is in danger. Use Marine Sentry and Marine Sergeant (Monsters) for Nelson's men, Bounty Hunter (Monster) for Eric. Nelson has no file: if a fight with him is needed, play him as a Marine officer with Marine Sergeant stats and say so.\n\nPEOPLE WITHOUT FILES: Nelson, Eric and Bokuden are named in the story only.\n\nTHE LOST ISLAND: describe it as a ruined nest of white stone, bones of dragons larger than ships, and a silence the wind does not enter. It is a place for wonder first and a fight second.\n\nAPIS'S POWER: through her the GM can give the voice of any animal on the island: gulls that saw the warships, a dog that smelled the soldiers, Ryuji himself. Use it to give clues, never to solve the problem for the crew.\n\nAFTER: Apis and her grandfather stay on Warship Island. If Ryuji reaches the nest, Apis remembers the crew as the ones who kept her promise with her.",
+  "characters": [
+    {
+      "slug": "apis",
+      "referenceId": "01a217e9-a5ca-709a-8c14-d8ed5f20ba17",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "ryuji",
+      "referenceId": "01a219af-164d-71ae-8f3d-2ce7887ae0f7",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "description": "Anime filler: Apis, the dying dragon Ryuji, and a Marine fleet that wants his bones.",
+  "source_kind": "authored",
+  "canon_events": [
+    {
+      "slug": "eb-40-departure-from-loguetown",
+      "referenceId": "019f8b77-bbcf-7344-bd5a-a8409787a045",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-42-straw-hats-cross-reverse-mountain",
+      "referenceId": "019f8b7c-579d-7ea0-8970-733549a4450b",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Ryuji's life is short: every delay costs him strength. Record if he dies before the nest.",
+    "Apis remembers who helped and who handed her over.",
+    "The village's damage from the Marines' search stays until repaired.",
+    "Nelson's report to Headquarters is his own version; a crew that fought him may gain a bounty or a Marine enemy."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "apis",
+        "referenceId": "01a217e9-a5ca-709a-8c14-d8ed5f20ba17",
+        "fileTypeSlug": "character"
+      },
+      "action": "Apis escapes from Nelson's warship into the sea and is picked up by a passing ship.",
+      "status": "prepared",
+      "condition": "Nelson has taken Apis aboard and a ship is close enough to see her.",
+      "consequence": "She asks the crew to take her to Warship Island and tells them about Ryuji when she trusts them."
+    },
+    {
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Nelson's Marines land on Warship Island and search it for the dragon.",
+      "status": "prepared",
+      "condition": "Nelson knows the dragon is on the island and nobody has driven his fleet off.",
+      "consequence": "Villagers are threatened. If the cave is found, the Marines try to take Ryuji alive."
+    },
+    {
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The village is told to give up Apis or lose its boats.",
+      "status": "prepared",
+      "condition": "Nelson's men are on the island and have not found the cave.",
+      "consequence": "Frightened villagers ask the crew to leave. Some will point the Marines toward the cave unless someone stands with them."
+    },
+    {
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Nelson sends the bounty hunter Eric after the crew that took Apis.",
+      "status": "prepared",
+      "condition": "A crew is helping Apis and Nelson has learned of it.",
+      "consequence": "A wind-cutting bounty hunter attacks the crew while the Marines move on the cave."
+    },
+    {
+      "actor": {
+        "slug": "ryuji",
+        "referenceId": "01a219af-164d-71ae-8f3d-2ce7887ae0f7",
+        "fileTypeSlug": "character"
+      },
+      "action": "Ryuji tells Apis that the Lost Island is rising, and tries to reach it.",
+      "status": "prepared",
+      "condition": "The time Ryuji knows of has come and Apis is with him.",
+      "consequence": "A race across the sea with a dragon who cannot fly, past Nelson's ships. Nelson follows to find the nest."
+    },
+    {
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Nelson lands on the Lost Island and goes for the bones in the dragons' nest.",
+      "status": "prepared",
+      "condition": "Nelson's fleet follows the dragon to the Lost Island and nobody stops him there.",
+      "consequence": "A last fight in the nest. Whether the bones give him anything is never confirmed."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1
+}

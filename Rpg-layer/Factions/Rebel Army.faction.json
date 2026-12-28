@@ -1,0 +1,207 @@
+{
+  "$craft": {
+    "referenceId": "019f4744-83d8-70d4-8d42-05136316009c"
+  },
+  "boss": {
+    "slug": "koza",
+    "referenceId": "019f4743-3e19-7ae0-998a-c912ad33ecfe",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Overthrow the Alabasta monarchy. End the suffering caused by the drought and the crown's perceived indifference. The rebels do not yet know the drought is manufactured.",
+  "name": "Rebel Army",
+  "seat": {
+    "slug": "yuba",
+    "referenceId": "019f2318-d497-71dc-bf1a-296e2c3c5871",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Overthrow the Alabasta monarchy. End the suffering caused by the drought and the crown's perceived indifference. The rebels do not yet know the drought is manufactured.",
+      "status": "active",
+      "priority": "primary"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/eae271b1-bcc1-44d5-bdc7-4652f4010300"
+  },
+  "notes": "RELATIONS SEEDED 2026-07-30. Every row here is traceable to something already written in this project — this faction’s own goal, description, posture or notes — rather than invented for the occasion. Rows are DIRECTIONAL: this is how this faction sees the other one, and the other file may say something completely different on purpose. These can shift during play, so treat the seed as a starting position rather than a fixed map.\nAlso called: Sand-Sand Clan.",
+  "ships": [
+    {
+      "slug": "sandora-river-rebel-dhow",
+      "referenceId": "01a19d31-4c46-714c-b4e1-b9c349139cc2",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "Paradise"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "koza",
+        "referenceId": "019f4743-3e19-7ae0-998a-c912ad33ecfe",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Commander"
+    },
+    {
+      "member": {
+        "slug": "erik",
+        "referenceId": "019f4743-a703-70dc-a4ad-7b0188cbc660",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Lieutenant"
+    },
+    {
+      "member": {
+        "slug": "farafra",
+        "referenceId": "019f4743-d9e5-79b8-9986-1f50bdea1be2",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Scout Captain"
+    },
+    {
+      "member": {
+        "slug": "kebi",
+        "referenceId": "019f4744-10f5-7320-ae76-663eb0b4f86e",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Swift Runner"
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "part_of": null,
+  "purpose": "Overthrow the Alabasta monarchy. End the suffering caused by the drought and the crown's perceived indifference. The rebels do not yet know the drought is manufactured.",
+  "flagship": {
+    "slug": "sandora-river-rebel-dhow",
+    "referenceId": "01a19d31-4c46-714c-b4e1-b9c349139cc2",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "alabastan-rebel",
+      "referenceId": "019fae9e-2dc2-7676-be7e-224f138fe37e",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "",
+  "locations": [
+    {
+      "slug": "yuba",
+      "referenceId": "019f2318-d497-71dc-bf1a-296e2c3c5871",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "katorea",
+      "referenceId": "019f231f-8405-71c0-9105-2a53bb03a8d4",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "erumalu",
+      "referenceId": "019f231a-db71-7304-9c42-d12412c66709",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "nanohana",
+      "referenceId": "019f231e-314e-708c-af92-df94aa5938a9",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "alubarna",
+      "referenceId": "019f2320-a36b-7e00-8a28-4ce51e56dbb7",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "alabasta",
+      "referenceId": "019f2315-9c8f-7f84-aedd-21a60fb34520",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "relations": [
+    {
+      "note": "They do not know they were built. They believe the grievance is entirely their own — and the grievance is real, which is why it works.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "baroque-works",
+        "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "They believe the king is hoarding the rain. Three years without water in the south and Nanohana still green.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "alabasta-royal-family",
+        "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The district captains take late-night weapons deliveries from strangers in hooded coats; the idea that a Warlord funds the war has never crossed Koza's mind.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "seven-warlords-of-the-sea",
+        "referenceId": "019f3877-9116-7768-9d26-4e3c2c5cb694",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "No one from Yuba to Katorea has heard of a straw-hat rookie; the rebellion began without pirates and does not expect any.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Koza is the undisputed leader — his charisma and conviction hold the movement together. Erik is his right hand and most aggressive advisor. Farafra runs intelligence and scouting from Katorea. Kebi is the messenger network that keeps rebel cells coordinated across the desert. Toto, Koza's father, is the movement's moral conscience — he refuses to fight but refuses to abandon his son.",
+  "reputation": "To the suffering people of Alabasta's outer settlements, the Rebel Army are heroes — the only ones fighting back against a crown that forgot them. To the capital and the loyalists, they're dangerous revolutionaries threatening to tear the kingdom apart. To Baroque Works, they're the perfect pawns.",
+  "description": "The Alabasta Rebel Army — a growing revolutionary force led by Koza, the son of Yuba's founder. Born from years of drought and suffering, the rebellion believes King Nefertari Cobra has failed his people. Villages have dried up, families have scattered, and the capital drinks while the desert dies. The Rebel Army channels that grief into action — guerrilla raids, supply seizures, and an ever-growing network of supporters across the kingdom's settlements.\n\nWhat the rebels don't know: the drought is not natural. Baroque Works has been seeding the kingdom with Dance Powder — a substance that manipulates rainfall — to manufacture the crisis. Crocodile wants civil war. He wants both sides to bleed each other dry so he can seize Alabasta without a fight. The Rebel Army is not the villain — it's the weapon.",
+  "threatLevel": "Emerging",
+  "currentGoals": [],
+  "threat_level": "Emerging",
+  "whatTheyKnow": "",
+  "authoring_notes": "",
+  "outsider_posture": "Suspicious but not hostile. The Rebel Army has no quarrel with pirates — their war is with the crown. If outsiders arrive in Alabasta, they will be watched carefully.",
+  "publicReputation": "To the suffering people of Alabasta's outer settlements, the Rebel Army are heroes — the only ones fighting back against a crown that forgot them. To the capital and the loyalists, they're dangerous revolutionaries threatening to tear the kingdom apart. To Baroque Works, they're the perfect pawns.",
+  "posture_to_player": "Suspicious but not hostile. The Rebel Army has no quarrel with pirates — their war is with the crown. If outsiders arrive in Alabasta, they will be watched carefully.",
+  "formation_condition": "",
+  "leadershipStructure": "Koza is the undisputed leader — his charisma and conviction hold the movement together. Erik is his right hand and most aggressive advisor. Farafra runs intelligence and scouting from Katorea. Kebi is the messenger network that keeps rebel cells coordinated across the desert. Toto, Koza's father, is the movement's moral conscience — he refuses to fight but refuses to abandon his son.",
+  "resource_beri": 40000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "019fb3a7-d575-77a2-a0f9-051825ff647d",
+        "fileTypeSlug": "equipment",
+        "slug": "spear"
+      },
+      "quantity": 6
+    },
+    {
+      "item": {
+        "referenceId": "019f0e41-c305-7454-9e30-fd84789e545f",
+        "fileTypeSlug": "equipment",
+        "slug": "flintlock-pistol"
+      },
+      "quantity": 4
+    },
+    {
+      "item": {
+        "referenceId": "019fb390-3eea-7614-a509-64d31c861869",
+        "fileTypeSlug": "equipment",
+        "slug": "desert-robes"
+      },
+      "quantity": 10
+    }
+  ]
+}

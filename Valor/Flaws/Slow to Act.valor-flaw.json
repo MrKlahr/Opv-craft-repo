@@ -1,0 +1,32 @@
+{
+  "$craft": {
+    "referenceId": "1cb00256-12de-541b-9f0f-5010c75e9414"
+  },
+  "key": "slow-to-act",
+  "name": "Slow to Act",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7417c8ff-fa69-4351-81a6-56b89f93caaf"
+  },
+  "action": "",
+  "effect": "When rolling Initiative, reduce the roll by 2.",
+  "season": 1,
+  "special": "You cannot take this Flaw if you have the Quick to Act Skill.",
+  "category": "flaw",
+  "level_up": "",
+  "description": "Your reflexes are poor and you generally react slowly to danger.",
+  "plain_words": "**What it means:** Your reflexes are poor — you react slowly when combat breaks out.\n\n**When it kicks in:** Every time you roll Initiative (the roll that decides who acts first in a fight).\n\n**The downside:** Subtract **2** from your Initiative roll, so you tend to act later in each round.\n\n**Why take it:** Gives you 1 bonus Skill Point — tiny, but the penalty only affects turn order, not how strong your individual turns are. You can't take it if you have the Quick to Act skill (which gives the opposite bonus). If you're a patient tank who's fine going last, it's nearly free points.",
+  "in_play": "-2 to your initiative roll.",
+  "progression": "Fixed",
+  "source_page": 37,
+  "availability": "purchasable",
+  "initial_cost": 1,
+  "upgrade_cost": 0,
+  "prerequisites": "You cannot take this Flaw if you have the Quick to Act Skill.",
+  "stat_adjustments": [
+    {
+      "stat": "initiative_modifier",
+      "initial": -2,
+      "per_rank": 0
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "019f0019-7ac4-76ac-a91a-44ddb003c9c8"
+  },
+  "key": "santoryu-three-sword-stance",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Santoryu: Three-Sword Stance",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d344b275-e300-43ab-9d13-96a239afeb83"
+  },
+  "effect": "Support Action. Grant Great Evasion rank 1 for three rounds including activation. The purchased grants cost 8 SP, so personal Core Power must be at least 4. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "santoryu-three-sword-style",
+      "referenceId": "019fbf28-3f2b-7353-9b44-9b5d9056a90b",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 4,
+  "description": "Zoro assumes a defensive stance with all three swords positioned to intercept incoming attacks. The interlocking blades create an impenetrable wall of steel.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You settle into a defensive stance with all three swords interlocked, making a wall of steel that's very hard to hit through.\n\n**How to use it:** Costs your Support action and Stamina. Only affects you.\n\n**The details:**\n- Grants **Great Evasion** rank 1 for 3 rounds, counting the turn you activate it — you dodge and defend noticeably better.\n- A new Boost replaces the old one rather than stacking.\n\n**Good to know:** Requires actual Santoryu access. Pay Stamina even if no one attacks you.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Santoryu (Three-Sword Style). Source ownership alone does not purchase this entry.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 4
+}

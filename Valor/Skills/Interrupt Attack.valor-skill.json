@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "93dc2a3c-f521-5404-9979-322a708fa0f1"
+  },
+  "key": "interrupt-attack",
+  "name": "Interrupt Attack",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3e076dbe-8c99-4b00-88ae-03072b8e9253"
+  },
+  "action": "",
+  "effect": "If you have a prepared Counterattack, you may instead use it to interrupt an enemy’s movement through your Zone of Control. Whenever an enemy moves into or through your Zone of Control, you may immediately use a prepared Counterattack against them. If the Technique hits, their Move is reduced by 2 for that action in addition to the normal effects of the Technique resolving.",
+  "season": 1,
+  "special": "You must have the Counterattack skill to take this skill.",
+  "category": "reaction",
+  "level_up": "Increase the movement reduction by an additional 2.",
+  "description": "You can attack a foe as he tries to pass you, stopping them in their tracks.",
+  "plain_words": "**What it does:** When an enemy tries to slip past you, you lash out and stop them in their tracks.\n\n**How to use it:** A reaction triggered whenever an enemy moves into or through your Zone of Control (the squares right around you).\n\n**The details:**\n- You immediately use a prepared Counterattack against that enemy.\n- If the hit lands, the enemy's Move is cut by 2 squares for that action, on top of the Technique's normal effects. Upgrade ranks increase that cut by 2 more each.\n\n**Good to know:** Requires the Counterattack skill. This makes you a wall enemies can't just walk around. Costs 3 Skill Points, then 2 per upgrade.",
+  "in_play": "Your readied Counter strikes first at a foe who moved beside you and attacks.",
+  "progression": "Slow",
+  "source_page": 57,
+  "availability": "purchasable",
+  "initial_cost": 3,
+  "upgrade_cost": 2,
+  "prerequisites": "You must have the Counterattack skill to take this skill.",
+  "requires": {
+    "skills": [
+      {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": []
+}

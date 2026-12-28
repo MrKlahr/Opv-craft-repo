@@ -1,0 +1,541 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-80e3427c8764"
+  },
+  "hp": 570,
+  "name": "Bepo",
+  "race": {
+    "slug": "mink",
+    "referenceId": "01a18c2b-387b-721c-9fb1-9ce6ae62d882",
+    "fileTypeSlug": "race"
+  },
+  "dream": "Go home once, and be able to say what he became.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "taken-for-a-pet",
+        "referenceId": "01a2b82a-5bcf-7641-b628-f7ad5ae45166",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Must apologize when shouted at — every time, without fail"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "sulong",
+      "kind": "power",
+      "name": "Sulong",
+      "awakened": true,
+      "form_file": {
+        "slug": "sulong-bepo",
+        "referenceId": "01a20ad1-5a12-760e-9ed7-944634d9bb81",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/979534c5-3bda-4a7e-a53c-3fb4cd41eabf",
+    "focalPoint": {
+      "x": 0.4678162279498913,
+      "y": 0.023471553476717456
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9a5a2fb9-f7ca-4d7b-9c24-e4df431dc921"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/75bc52d6-3583-4dee-b38c-2c17ca7f28ce"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ef451472-1af7-4d9d-88d7-9c6a31c4c80b"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b4ec23a2-7bc9-4a9e-b5b9-6674406d78b6"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/415ea270-7d45-4fff-abb3-87c03fabe0d6"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/201bf9ef-d3a0-4764-82e1-847ebb8e6b79"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/52303d6b-eb9d-409f-97f1-1c96cfca62e0"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a50194a4-8aeb-496a-967f-6afc88a4275e"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/be703b19-b262-46ab-8134-f84755b3ef56"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/082d4c20-8d11-4761-8b47-4eae081910cd"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cc033416-8a72-4d6f-9a08-98017b57bbb5"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/19e8c2ef-d9c3-419c-a46d-6de27bf095e1"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/adfe0657-27ff-4a88-98f4-577a8eca8f29"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/83c447f0-dec9-4276-9288-7655f75ee99c"
+  },
+  "level": 16,
+  "notes": "",
+  "valor": 0,
+  "voice": "78a495fdbb39",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "darksight",
+        "referenceId": "c094d7e7-2309-50e5-931c-7e0a80c8eea1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Knowledge: Navigation"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Apologises when shouted at, every time",
+    "Kung Fu and Electro",
+    "Overheats in warm climates and has to be carried"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 50000,
+    "currency": "Beri"
+  },
+  "epithet": "The Navigator",
+  "profile": {
+    "origin": "Zou — the Mokomo Dukedom",
+    "heightCm": 245,
+    "weightKg": 180,
+    "birth_year": 1496
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "mink-tribe-electro-sulong",
+      "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 148,
+  "equipped": {
+    "worn": {
+      "slug": "musketeers-coat",
+      "referenceId": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "brawlers-gloves",
+      "referenceId": "019f38fa-c30e-755c-b168-29fd7f908c46",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null
+  },
+  "keywords": [
+    "heart-pirates",
+    "mink",
+    "zou",
+    "navigator",
+    "kung-fu",
+    "electro"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "brawlers-gloves",
+        "referenceId": "019f38fa-c30e-755c-b168-29fd7f908c46",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "musketeers-coat",
+        "referenceId": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Charting the Heart Pirates' next course in the dim navigation room of their submarine, apologising to the chart table when he bumps it.",
+  "appearance": "A white polar bear in an orange boiler suit with the Heart Pirates' mark. Stands upright, walks like a person, and is enormously strong in a way his posture works hard to conceal.",
+  "attributes": {
+    "guts": 14,
+    "mind": 10,
+    "spirit": 9,
+    "agility": 14,
+    "strength": 23
+  },
+  "background": "Left the Mokomo Dukedom as a cub with his brother and got separated. He fell in with Law before the Heart Pirates were anything, and has navigated every course they have run since. His brother has believed him dead for thirteen years.\n\nHis older brother Zepo went to sea with the Nox Pirates, and Bepo has not laid eyes on him since. Zou will open its gates to anyone travelling with Bepo — he is the Mink Tribe's living link to Law's crew.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 19,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "electro-strike",
+        "referenceId": "019fb334-7423-753b-8677-d91cb5ca99f7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 19,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "electro-surge",
+        "referenceId": "019fb334-7422-74ac-9b12-c1994f6f7f84",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "flurry",
+        "referenceId": "019f9e10-2b02-7609-850f-c833f7493da1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 16,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "bepo-bepo-kick",
+        "referenceId": "01a1ea4b-6d2b-75a4-833b-a7b10b956c22",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "bepo-sulong-electro-blitz",
+        "referenceId": "01a1ea4b-6d2b-75a4-833b-aa1cb1846380",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 17,
+      "ultimate_slot": 3
+    }
+  ],
+  "description": "Navigator of the Heart Pirates, a polar bear Mink from Zou who left home young and never told his brother he was alive. Bepo is a genuinely capable Kung Fu fighter with the Mink Tribe's Electro, and he apologises to people who insult him, which makes it easy to forget the first part.",
+  "factionTies": [],
+  "personality": "Anxious, apologetic and desperate to be useful. Loyal to Law past any reasonable point. Becomes something else entirely when the crew is actually threatened.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "officer",
+  "canon_status": "canon",
+  "relationships": [
+    {
+      "bond": "Navigator and the captain who saved him",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "law",
+        "referenceId": "019f9f64-e39f-7609-b7ad-aa29c00c09b0",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Bepo adores Law and apologises to everyone else.",
+      "history": [
+        "Law rescued him from bullies on Swallow Island when they were boys."
+      ],
+      "respect": 5,
+      "affection": 5,
+      "obligation": 5,
+      "name": "Law"
+    }
+  ],
+  "speech_manner": "Earnest and anxious, quick to say 'Sorry...' and droop when scolded. Speaks up eagerly to be useful and calls Law 'Captain' with total devotion. His voice hardens and drops when the crew is in real danger. In memories he calls his older brother “Zepo” and the inventor who sheltered the boys “Wolf.”",
+  "condition_note": "Healthy, anxious, and dreading the next warm climate.",
+  "primaryFaction": {
+    "slug": "heart-pirates",
+    "referenceId": "019f9f64-e39f-7609-b7ad-ecdd8f620bb6",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "musketeers-coat",
+      "referenceId": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "crew_role": [
+    "Navigator"
+  ],
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 16: tier 2), 3 Dec 2026."
+    },
+    {
+      "tier": 2,
+      "source": {
+        "slug": "mink-tribe-electro-sulong",
+        "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 16: tier 2), 3 Dec 2026."
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sulong",
+        "referenceId": "019fb334-7423-753b-8677-e34e3935f44e",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "discriminated",
+        "referenceId": "01a22944-0e0b-7337-b1fa-62df600a9d26",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "electro",
+        "referenceId": "01a18c67-df99-7ed0-aa5e-5a3f6a04011c",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sulong",
+        "referenceId": "01a18c67-b9a7-77c4-959d-0963e3789cdb",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "4j81zt.30"
+  }
+}

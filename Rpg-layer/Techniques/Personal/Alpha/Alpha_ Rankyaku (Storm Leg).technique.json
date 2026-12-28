@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "01a1f047-603f-77a8-a5cd-1e97141312d9"
+  },
+  "key": "alpha-rankyaku-storm-leg",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Alpha: Rankyaku (Storm Leg)",
+  "owner": {
+    "slug": "alpha",
+    "referenceId": "019fb48a-73ef-75af-b09c-ac585d5ad586",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Use one Attack Action. Oppose d10 + Dexterity with the defender's matching Active Attribute or a legal defensive substitution. On a hit deal 15 + 5*personal Core Power + Agility Attack, reduced by Defense. Targets one adjacent enemy in Zone of Control.\n\nHits everyone in a line of 6 spaces.\n\n+2 to the attack roll.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 16,
+  "damage_type": "slash",
+  "description": "Alpha snaps a kick so fast it throws a blade of air down the corridor, cutting through everyone in its path.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Alpha snaps a kick so fast it throws a blade of air down the corridor, cutting through everyone in its path.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Hits everything in a 6-space line, +2 to hit.\n- Hits everyone in a line of 6 spaces.\n- +2 to the attack roll.\n",
+  "source_page": 80,
+  "requirements": "Alpha's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Personal Technique replacing Valor Agile Strike (18 Nov 2026). Same Technique level (21); Core Power paid for the effects.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ae78b41f-1d1e-4295-b07a-4d754b4bf31b"
+  }
+}

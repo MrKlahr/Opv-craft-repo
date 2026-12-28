@@ -1,0 +1,193 @@
+{
+  "$craft": {
+    "referenceId": "f70ba096-5d9a-518d-bd03-0de6dba901dd",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Murakumogiri",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Bisento",
+      "image": {
+        "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4b6afc51-14c0-4648-ae0b-aa5929faedc8"
+      },
+      "awakened": true,
+      "appearance": "An enormous bisento with a long spar-like haft and a broad crescent blade.",
+      "communicates": "feelings",
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "image": {
+        "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e378ff1-b369-480e-8fdd-67a91a751083"
+      },
+      "notes": "When the bearer holds a way open for someone else after a safe retreat was theirs to take, the old deckhand offers a hand to the last person through. The deckhand and her awakening are original Valor interpretations.",
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-murakumogiri",
+        "referenceId": "177e4597-550d-5228-a76d-59c661397a3e",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A broad older woman with a thick silver braid, rope-scarred palms and an oxblood deck coat. She holds one hand out at shoulder height and keeps an eye on the gangway.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4b6afc51-14c0-4648-ae0b-aa5929faedc8"
+  },
+  "notes": "The deckhand and her awakening are original Valor interpretations.",
+  "value": 0,
+  "origin": "",
+  "rarity": "legendary",
+  "weight": 30,
+  "category": "weapon",
+  "ego_goal": "Give the last person across the gangway time to reach safety.",
+  "keywords": [
+    "supreme-grade",
+    "bisento",
+    "named-blade",
+    "power-weapon",
+    "ego",
+    "living-item"
+  ],
+  "seastone": false,
+  "valor_use": "At synchronization 0–2 use the Minor package. At 3–5 the Major package replaces it. Breakwater opens at synchronization 5.",
+  "appearance": "An enormous bisento with a long spar-like haft and a broad crescent blade.",
+  "armor_form": "none",
+  "armor_type": "none",
+  "base_level": 12,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 12,
+  "techniques": [],
+  "two_handed": true,
+  "active_form": "item",
+  "damage_type": "slash",
+  "description": "The long haft bears the polish of Newgate’s hand. Its small knock against a deck rail is easy to mistake for a shipmate asking to come aboard.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 117,
+  "weapon_form": "long-arm",
+  "communicates": "feelings",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "polearm-wielder",
+        "referenceId": "df35ca3a-de7b-5ef2-8b83-c94b22679d16",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "The haft taps once against a palm when somebody is still missing. In human form she calls people by their shipboard jobs and saves her loudest welcome for the last arrival.",
+  "ego_techniques": [
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "thrust",
+        "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "synchronization": 1
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "synchronization": 2
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "giant-sword-slash",
+        "referenceId": "019f34ed-65f2-7b3c-800f-8801f81e4c01",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "synchronization": 4
+    },
+    {
+      "ultimate": true,
+      "technique": {
+        "slug": "murakumogiri-breakwater",
+        "referenceId": "d2161667-a695-5e1b-8d82-e48ce246d937",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "weapon",
+  "ego_flaw_grants": [],
+  "ego_personality": "An old deckhand who counts people under her breath until every last one is aboard. She remembers who held a line in bad weather.",
+  "ego_major_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "polearm-wielder",
+        "referenceId": "df35ca3a-de7b-5ef2-8b83-c94b22679d16",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "supreme-grade",
+    "bisento",
+    "polearm",
+    "oversized"
+  ],
+  "mechanical_notes": "Level 12 Ego. Its intrinsic techniques use the bearer’s actions and Stamina. Earthquake powers belong to Newgate.",
+  "blade_grade": "supreme",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

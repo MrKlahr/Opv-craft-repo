@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-2d2e-7490-823a-6cabd5d0ee3a"
+  },
+  "key": "whos-who-saber-tiger-tempest",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Who's-Who: Saber Tiger Tempest",
+  "owner": {
+    "slug": "whos-who",
+    "referenceId": "019faa6c-dcf0-7a3c-ae3e-a846e812f93e",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nWhirlwind: attacks every enemy in the user's Zone of Control.\n\nRanged: targets up to 12 spaces away; can reach Flying targets.\n\nLine: 9 spaces in a straight line; allies in the line are hit too.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "neko-neko-no-mi-model-saber-tiger",
+      "referenceId": "019fae87-6d3e-72af-a456-c9d2945d63e2",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "whirlwind-attack",
+      "rank": 1
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 3
+    },
+    {
+      "key": "line-attack",
+      "rank": 3
+    }
+  ],
+  "core_power": 20,
+  "damage_type": "slash",
+  "description": "Tempest kicks and saber-fang slashes tear the air in every direction.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) Huge spinning and ranged slashing attack.\n\n**How to use it:** Spend your Attack for the turn and 50 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 184 + your Agility attack score, minus each target's Defense.\n- Whirlwind: attacks every enemy in the user's Zone of Control.\n- Ranged: targets up to 12 spaces away; can reach Flying targets.\n- Line: 9 spaces in a straight line; allies in the line are hit too.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 20.",
+  "source_page": 94,
+  "requirements": "Who's-Who must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1
+}

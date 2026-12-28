@@ -1,0 +1,159 @@
+{
+  "$craft": {
+    "referenceId": "019f34ee-ce3c-7a84-8d00-bc82cc8562d3"
+  },
+  "boss": {
+    "slug": "dorry",
+    "referenceId": "019f34ee-0867-747c-a022-5cd7d6d23cb4",
+    "fileTypeSlug": "character"
+  },
+  "goal": "The crew no longer has an active goal. Its two captains are still fighting on Little Garden. If they ever reunite, the Giant Warrior Pirates could sail again — and the world would remember why it once feared them.",
+  "name": "Giant Warrior Pirates",
+  "seat": {
+    "slug": "little-garden",
+    "referenceId": "019ec254-be21-714c-a072-dbcdc514469c",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "The crew no longer has an active goal. Its two captains are still fighting on Little Garden. If they ever reunite, the Giant Warrior Pirates could sail again — and the world would remember why it once feared them.",
+      "status": "active",
+      "priority": "primary"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b669ae49-aa51-41ac-bdaf-d943e3c8106d"
+  },
+  "notes": "STATUS 2026-07-30: `status: remnant` — broken, but survivors still carry the name. This faction was previously carrying `threatLevel: Dormant` to mean this, which is the wrong axis: Dormant is supposed to mean QUIET, not GONE, and the World Nobles and the Skypiea Citizens were sharing that value while being perfectly real. The two are now separate.",
+  "ships": [
+    {
+      "slug": "great-eirik",
+      "referenceId": "01a19d31-354c-7c50-9b99-c1b48fca3d59",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "Paradise"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "dorry",
+        "referenceId": "019f34ee-0867-747c-a022-5cd7d6d23cb4",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Dorry (co-captain with Brogy)"
+    },
+    {
+      "member": {
+        "slug": "brogy",
+        "referenceId": "019f34ee-4553-7570-85b5-b8c5403e5f6a",
+        "fileTypeSlug": "character"
+      }
+    }
+  ],
+  "status": "remnant",
+  "history": [],
+  "part_of": null,
+  "purpose": "The crew no longer has an active goal. Its two captains are still fighting on Little Garden. If they ever reunite, the Giant Warrior Pirates could sail again — and the world would remember why it once feared them.",
+  "flagship": {
+    "slug": "great-eirik",
+    "referenceId": "01a19d31-354c-7c50-9b99-c1b48fca3d59",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "elbaf-giant-warriors",
+      "referenceId": "01a236bf-f44a-715a-8ba4-42416341557b",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "",
+  "locations": [
+    {
+      "slug": "little-garden",
+      "referenceId": "019ec254-be21-714c-a072-dbcdc514469c",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "elbaf",
+      "referenceId": "019f9f33-74bd-72f8-a9e7-de55c1b7baf4",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "relations": [
+    {
+      "note": "Two captains mid-duel on Little Garden have no idea that a crew of four young giants has revived their name — Elbaf has not decided if that is an honour or an insult, and nobody has asked the old captains.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "new-giant-warrior-pirates",
+        "referenceId": "019fb3bb-4abe-72d8-8b02-c79fd38a5996",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Dorry and Brogy are sons of Elbaf who carried its pride to sea; a century of silence has turned them into a proud, painful legend the kingdom still argues over.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "warland-kingdom",
+        "referenceId": "019fb3bb-4abe-72d8-8b02-c88df018dc57",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Two giants who have not seen the outside world in a hundred years have no ledger entry for a boy in a straw hat — and would not care until he shared grog with them.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Co-captains: Dorry (Blue Ogre) and Brogy (Red Ogre). Equal authority — decisions made by agreement. When they disagree, they fight. That's how they ended up on Little Garden.",
+  "reputation": "Faded legend. The Giant Warrior Pirates were once among the most powerful crews on the Grand Line — two Elbaf giants commanding a fleet of warriors. Their disappearance a century ago is one of the sea's unsolved mysteries. Only the oldest marines and pirates remember them as more than a story.",
+  "description": "The legendary Giant Warrior Pirates of Elbaf — once the most feared crew on the seas. Co-captained by Dorry the Blue Ogre and Brogy the Red Ogre, they sailed for decades as an unstoppable force. A century ago, their captains landed on Little Garden to settle a dispute and never left. The crew scattered without their leaders, and the Giant Warrior Pirates became a ghost — remembered in stories, feared in memory, but absent from the world.",
+  "threatLevel": "Dormant",
+  "currentGoals": [],
+  "threat_level": "Dormant",
+  "whatTheyKnow": "",
+  "resource_beri": 40000,
+  "resource_stash": [
+    {
+      "item": {
+        "slug": "elbaf-greatsword",
+        "referenceId": "019fb3bb-4abe-72d8-8b02-b58bfa8f9856",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "elbaf-round-shield",
+        "referenceId": "019fb3bb-4abe-72d8-8b02-b89e8ece0ad2",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "giants-hide-jerkin",
+        "referenceId": "019fb390-3eeb-77dc-a9af-d78a973e2c08",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "authoring_notes": "",
+  "outsider_posture": "Dormant while only Dorry and Brogy remain separated from the wider world. Outsiders who befriend or aid the giants can earn fierce protection; those who seriously harm a giant can provoke overwhelming retaliation.",
+  "publicReputation": "Faded legend. The Giant Warrior Pirates were once among the most powerful crews on the Grand Line — two Elbaf giants commanding a fleet of warriors. Their disappearance a century ago is one of the sea's unsolved mysteries. Only the oldest marines and pirates remember them as more than a story.",
+  "posture_to_player": "Dormant. The crew has no living members besides Dorry and Brogy, and those two haven't seen the outside world in a century. If the Straw Hats befriend one or both giants, the crew's posture shifts to protective ally. If the Straw Hats harm a giant, the crew becomes an extinction-level threat.",
+  "formation_condition": "",
+  "leadershipStructure": "Co-captains: Dorry (Blue Ogre) and Brogy (Red Ogre). Equal authority — decisions made by agreement. When they disagree, they fight. That's how they ended up on Little Garden."
+}

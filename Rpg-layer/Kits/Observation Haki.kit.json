@@ -1,0 +1,136 @@
+{
+  "$craft": {
+    "referenceId": "019f9f17-07b0-7756-b6b9-652047864ca8",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Observation Haki",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1dafede6-d75b-4dec-995c-d95113b6545c"
+  },
+  "notes": "Mantra is this, under Skypiea's name — the Mantra kit carries the observation-haki tag so both satisfy the same gates. Do not give a Skypiea character both.",
+  "access": "awakened",
+  "traits": [],
+  "keywords": [
+    "haki",
+    "observation-haki"
+  ],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "observation-presence-sense",
+      "referenceId": "019f9f17-07af-757b-9436-61e9d429d185",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "observation-foresight",
+      "referenceId": "019f9f17-07af-757b-9436-5d9a79b8a117",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Kenbunshoku — hearing the voice of all things. Presences through walls, numbers in the dark, and at mastery the half-second of intent before a blow is thrown. Sky islanders call the same art Mantra.",
+  "source_type": "haki-source",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style.",
+  "weakness_text": "Can be deafened: chaos, strong emotion, and overwhelming noise drown the voices — the sense fails when the user's own feelings are loudest.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Be warned through a wall — sense a presence in time to matter.",
+      "unlocks": "Skill Great Evasion (Foresight); Proficiency (Observation) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Dodge the inevitable — see a blow before it is thrown.",
+      "unlocks": "Skill Battle Analysis (Future Sight); Proficiency (Observation) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Hear a whole island at once: every voice, near and far.",
+      "unlocks": "Proficiency (Observation) +5"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "quick-to-act",
+        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "battle-analysis",
+        "referenceId": "f1b9875c-0385-552f-aa40-e19b173db750",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Future Sight",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    }
+  ],
+  "unlocks_modifiers": [
+    "indirect-attack"
+  ]
+}

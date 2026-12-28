@@ -1,0 +1,49 @@
+{
+  "$craft": {
+    "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b"
+  },
+  "key": "armament-emission",
+  "core": "damage",
+  "haki": true,
+  "mode": "technique",
+  "name": "Armament: Emission",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f1020656-4758-436a-b71f-d9b379d1f884"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nOn a successful hit, target is Prone.\n\nOn a hit, move the target up to 3 spaces. Collisions apply the printed Reposition Damage Increment rules; ordinary damage is not rolled again.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "reposition",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "weapon",
+  "description": "The advanced form: the will leaves the body entirely. A fist thrown at nothing, and something twenty metres away breaks. Garp does this to battleships.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The advanced form of Haki — your fighting will leaves your body entirely. Garp throws a punch at nothing and something metres away gets hit, knocked to the ground, and shoved backward. He does this to whole battleships.\n\n**How to use it:** Spend your Attack and 14 Stamina.\n\n**The details:**\n- Range: 4 spaces.\n- Roll a d10 and add your Muscle. The target rolls to defend; match or beat them and you hit.\n- Damage: 45 + your Strength attack score, minus the target's Defense.\n- On a hit, the target is also knocked Prone (downed) and pushed up to 3 spaces. If the shove slams them into something, they take extra damage per the Reposition rules.\n\n**Good to know:** Pricey at 14 Stamina, but it hits from range, knocks down AND shoves. Requires Armament Haki.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Armament Haki. Source ownership alone does not purchase this entry. Fictional prerequisites: Armament Haki. These permissions grant no unpurchased numerical bonus.",
+  "skill_grants": [],
+  "minimum_level": 4,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

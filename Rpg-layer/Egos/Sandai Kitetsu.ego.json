@@ -1,0 +1,176 @@
+{
+  "$craft": {
+    "referenceId": "8da85790-0734-501e-82aa-02915131158d"
+  },
+  "name": "Sandai Kitetsu",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Katana",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/37a9f923-3170-4956-b6ce-f18a2b06985f"
+      },
+      "awakened": true,
+      "appearance": "A katana with a red-black wave pattern in a red scabbard with a black diamond pattern.",
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4dfadc95-4899-45b5-ad0b-aa3d694b6048",
+        "focalPoint": {
+          "x": 0.5354351714140038,
+          "y": 0.02001611392067679
+        }
+      },
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-sandai-kitetsu",
+        "referenceId": "01a1e485-c562-704c-91b6-89b6874374b8",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A burly, stubbled swordsman with wild black hair and one blood-red streak, a torn red haori with black diamond trim over a dark kimono, a hungry grin and red-and-black wrapped forearms. A red-sheathed katana hangs at his hip. He leans toward every fight, laughs at danger and sneers at anyone who hesitates.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/37a9f923-3170-4956-b6ce-f18a2b06985f"
+  },
+  "notes": "",
+  "value": 25000,
+  "origin": "",
+  "rarity": "uncommon",
+  "weight": 3,
+  "category": "weapon",
+  "ego_goal": "Taste blood. It favours a wielder who meets its curse with nerve, and drags a timid one toward danger.",
+  "keywords": [
+    "cursed",
+    "katana",
+    "named-blade",
+    "wazamono",
+    "ego",
+    "living-item"
+  ],
+  "valor_use": "An Ego blade. At synchronization 0-2 it grants Physical Attacker 1. At 3-5 the Major profile replaces it (Physical Attacker 2, Quick to Act). Its own Techniques unlock at synchronization 1, 2 and 4, and its Ultimate at 5.",
+  "appearance": "A katana with a striking red-black wave pattern along the blade, carried in a red scabbard with a black diamond pattern.",
+  "base_level": 6,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 6,
+  "techniques": [
+    {
+      "slug": "slash",
+      "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "active_form": "item",
+  "damage_type": "slash",
+  "description": "A cursed katana with a distinctive red-black hamon. One of the Kitetsu line — blades said to bring calamity to every wielder. Sailors say it has killed every swordsman who carried it before Zoro. The blade is said to have a will of its own, curving mid-cut toward blood. Wazamono grade (Grade Blade).",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 117,
+  "weapon_form": "wounding-weapon",
+  "communicates": "feelings",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "Never speaks. It feels eager and hungry in the hand, tugging toward blood mid-cut, and it tests a new wielder by drawing danger close. When it is answered with nerve, it settles and cuts true.",
+  "ego_techniques": [
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "synchronization": 1
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "quick-stab",
+        "referenceId": "019f9e10-2b02-7609-850f-d94ace9f42c2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "synchronization": 2
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "thrust",
+        "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "synchronization": 4
+    },
+    {
+      "ultimate": true,
+      "technique": {
+        "slug": "sandai-kitetsu-cursed-wave-cut",
+        "referenceId": "01a1f04f-761b-735e-849b-4c1f95368342",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "weapon",
+  "ego_flaw_grants": [],
+  "ego_personality": "Bloodthirsty and testing. The Kitetsu line is said to bring ruin to its wielders; this blade leans toward a fight and despises hesitation.",
+  "ego_major_grants": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "quick-to-act",
+        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "finesse-weapon",
+    "graded-blade",
+    "cursed-reputation"
+  ],
+  "mechanical_notes": "Campaign Valor Ego adaptation, not official statistics. Ego level 6: Minor 6/6 SP, Major 12/12 SP.\n\nKitetsu's will is a FEELING, never words: an eager, bloodthirsty pull toward a fight. Its curse creates choices and complications, never an automatic death, a forced action or a free attack. A new wielder starts at synchronization 0; meeting its test with nerve (Zoro's arm under the falling blade at Loguetown) is the kind of on-screen moment that raises it.",
+  "blade_grade": "grade",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

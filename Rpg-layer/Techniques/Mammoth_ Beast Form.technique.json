@@ -1,0 +1,59 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ab-95e324e8aac5"
+  },
+  "key": "mammoth-beast-form",
+  "core": "transformation",
+  "mode": "technique",
+  "name": "Mammoth: Beast Form",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/73d0f420-9e97-4030-b53d-630585fb7a78"
+  },
+  "effect": "Ultimate Transformation, Support Action, once per scene using an earned Ultimate slot. Restore 10 × character Level Health up to maximum; while transformed gain +1 to every Active Attribute and Physical Attacker rank 1, Tough rank 1, Increased Size rank 1. Grants cost 14 SP; personal Core Power must be at least 7. Duration is the scene unless ended early. It cannot be Nullified. Other Transformations do not stack Active Attribute or Skill bonuses without Consecutive Transformation.\n\nThe ordinary cosmetic/species form can exist outside combat, but these combat benefits require the paid Ultimate. It never copies an ally’s whole sheet or grants every Source catalogue Technique.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "zou-zou-no-mi-model-mammoth",
+      "referenceId": "019f9f64-e39f-7609-b7ae-92509b3025c5",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 7,
+  "description": "Several tonnes of tusk and fur where there had been a large angry man.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Several tonnes of tusk and fur where there had been a very large angry man — you transform into a full mammoth.\n\n**How to use it:** Spend a Support action and 21 Stamina. Uses one earned Ultimate slot, once per scene.\n\n**The details:**\n- Instantly restores 10 × your level in Health, up to your max.\n- While transformed: +1 to every attribute roll, plus Physical Attacker 1, Tough 1, and Increased Size 1.\n- Lasts the whole scene unless ended early; can't be Nullified.\n- Transformations don't stack bonuses with each other.\n\n**Good to know:** The ordinary giant mammoth form can exist outside combat without the Ultimate — you just can't get the +1s and combat perks without paying for them. Requires the Zou Zou no Mi, Model: Mammoth.",
+  "source_page": 94,
+  "requirements": "Requires actual access to Zou Zou no Mi, Model: Mammoth. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 7
+}

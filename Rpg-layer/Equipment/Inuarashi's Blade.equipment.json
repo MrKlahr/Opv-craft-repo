@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019fb3ad-ad24-76e1-9713-7a421de7efc3",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Inuarashi's Blade",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e5a6a350-9566-4e3c-8494-8fb26923ebda"
+  },
+  "notes": "",
+  "value": 0,
+  "origin": "",
+  "rarity": "epic",
+  "weight": 4,
+  "category": "weapon",
+  "keywords": [
+    "zou",
+    "mink",
+    "sword",
+    "named-blade",
+    "finesse-weapon"
+  ],
+  "valor_use": "The selected blade grants Physical Attacker 2 and Counterattack. Its physical Attack contribution combines with purchased ranks; a learned Damage Technique can be prepared with the actual Attack Action for the Skill's declared trigger.",
+  "item_level": 9,
+  "techniques": [],
+  "two_handed": false,
+  "damage_type": "slash",
+  "description": "A single-edged sword carried by the Duke of the Day, fought with one-legged since Jack and no less well for it. Mink swordsmanship carries Electro through the steel, which turns a parry into a mistake for the person who made it.",
+  "is_template": false,
+  "power_class": "major",
+  "source_page": 117,
+  "weapon_form": "rending-strike",
+  "skill_grants": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "fine-sword",
+    "counter-ready",
+    "conductive-method"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Major level 9: Physical Attacker 2 [9 SP], Counterattack 1 [6 SP]; 15/18 SP used.\n\nThe Duke's fine combat blade can support a forceful prepared counter; his Mink Electro and adapted swordsmanship remain personal abilities.\n\nThe steel can serve as a physical conductor when an actual Electro user supplies the power, but the item does not teach Electro, grant a Mink body or automatically shock every parry. Counterattack is prepared and paid, not an extra free response to every attack. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules."
+}

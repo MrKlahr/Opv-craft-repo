@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ab-e32757ba1045"
+  },
+  "key": "oto-oto-scratch",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Oto Oto: Scratch",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9ff80e4b-6890-477d-a309-468bdcf114c3"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nIgnore cover and pass through barriers without damaging the bypassed barrier; vision penalties still apply.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "oto-oto-no-mi-tune-tune-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-5549a8f363bc",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "phasing-attack",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "wind",
+  "description": "A note in a key that means \"cut\", and everyone within earshot is cut.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Scratchmen Apoo plays a note that means \"cut,\" and everyone nearby is cut by the sound.\n\n**How to use it:** Spend your Attack that turn and the Stamina cost.\n\n**The details:**\n- Hits everyone within 1 square of your chosen point. Friends there get hit too.\n- Roll d10 + Aura; each target rolls to defend. Match or beat them and they're hit.\n- Damage is 35 + your Spirit attack score, minus their Resistance.\n- It ignores cover and passes through barriers without breaking them (seeing them still matters, though).\n\n**Good to know:** You pay the Stamina even if you miss. Requires the Oto Oto no Mi (Tune-Tune Fruit).",
+  "source_page": 80,
+  "requirements": "Requires actual access to Oto Oto no Mi (Tune-Tune Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. The battlefield build uses its stated Valor area. Island-scale reshaping is a separate established scene objective, never unlimited automatic combat damage.",
+  "minimum_core_power": 1
+}

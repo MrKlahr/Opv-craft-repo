@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2b-75a4-833b-f001a48695d6"
+  },
+  "key": "borsalino-light-speed-kick",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Borsalino: Light-Speed Kick",
+  "owner": {
+    "slug": "borsalino",
+    "referenceId": "019f9f64-e39f-7609-b7ac-8730e633a762",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRush: combine with the Move Action; move through enemies, ignore their Zones of Control, then target every space moved through.\n\nDestruction: objects lose 6 extra durability.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "pika-pika-no-mi-glint-glint-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-5f813b59ffe6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "rush-attack",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 3
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 23,
+  "damage_type": "none",
+  "description": "He arrives at the speed of light and his kick weighs as much as one.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Rushes in at light speed with a devastating kick that knocks the target down.\n\n**How to use it:** Spend your Attack for the turn and 50 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 208 + your Agility attack score, minus each target's Defense.\n- Rush: combine with the Move Action; move through enemies, ignore their Zones of Control, then target every space moved through.\n- Destruction: objects lose 6 extra durability.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 23.",
+  "source_page": 94,
+  "requirements": "Borsalino must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Core Power +3 keeps the same Technique level.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b9c2f1b1-e754-4859-bde0-c3d3472fd116"
+  }
+}

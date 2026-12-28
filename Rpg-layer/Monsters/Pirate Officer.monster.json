@@ -1,0 +1,79 @@
+{
+  "$craft": {
+    "referenceId": "01a275d5-90b3-71b5-a8d1-02e0f587b47f"
+  },
+  "haki": false,
+  "home": [],
+  "name": "Pirate Officer",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/1fe8017d-50e7-4199-86ea-7f61d6952177",
+    "generation": {
+      "prompt": "A grizzled pirate officer charges into a boarding clash, broad-shouldered and powerfully built, weather-beaten face set in a fierce commander's grimace. He wears practical, mismatched pirate leathers, a salt-stained coat, battered sash, and a plain bandanna—no famous insignia. In the foreground, he swings a heavy, nicked cutlass in a decisive slash, its steel catching a sharp streak of light; his free hand gestures his crew forward. One or two rough deckhands surge behind him through cannon smoke, splintered timber, and windblown sea spray. Low-angle three-quarter action pose, officer dominant and sharply focused, coat and bandanna snapping in the wind. Dark shipboard chaos, ember-bright sparks, moody blue-black shadows and warm directional highlights. Premium modern pirate-adventure anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte materials, crisp expressive anatomy, dramatic coherent lighting, subtle action lines, dark vignetted edges.",
+      "status": "success",
+      "finishedAt": "2026-12-16T22:27:18.962Z"
+    }
+  },
+  "level": 9,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Marine Pursuit Trooper.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Leads the boarding and shouts the crew on. Fights the strongest foe himself. Retreats with the crew when the captain or the ship is lost.",
+  "keywords": [
+    "generic",
+    "pirate",
+    "officer",
+    "first mate",
+    "boatswain",
+    "pirate officer"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "pirate-officer-officers-cutlass",
+        "referenceId": "01a2741a-c765-74a4-a58c-aaac630ee763",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A first mate, boatswain or head fighter of an ordinary pirate crew under no famous flag: the one the crew follows when the captain is busy. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "slash"
+}

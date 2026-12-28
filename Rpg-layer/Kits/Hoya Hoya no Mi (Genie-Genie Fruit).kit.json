@@ -1,0 +1,129 @@
+{
+  "$craft": {
+    "referenceId": "019fae94-624e-70ef-89e8-131828e5c5cf",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Hoya Hoya no Mi (Genie-Genie Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e6426e1d-467b-426b-8a86-c264dcec330d"
+  },
+  "notes": "Daifuku holds it. The genie is stronger than he is, which he is aware of and does not enjoy.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "hoya-hoya-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "hoya-hoya-summon-the-genie",
+      "referenceId": "019fae94-624e-70ef-89e7-89aa6fed7e08",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "hoya-hoya-genie-sweep",
+      "referenceId": "019fae94-624e-70ef-89e7-83c9361c1edd",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "hoya-hoya-lamp-guard",
+      "referenceId": "019fae94-624e-70ef-89e7-85a1cdbfe55f",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Hoya Hoya no Mi (Genie-Genie Fruit) — Paramecia. The user summons a genie from their own body by rubbing themselves like a lamp. The genie fights independently, is enormous, and is armed.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The genie answers only a lamp-rub gesture and a moment's concentration — a broken gesture or a Seastone touch and nothing comes.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Call the genie into a fight it wins while you keep your hands clean.",
+      "unlocks": "Skill Spreading Strikes (Genie Sweep)"
+    },
+    {
+      "tier": 3,
+      "earns": "Deploy the genie as a true second fighter — defending, guarding and carrying on its own.",
+      "unlocks": "Skill Companion"
+    },
+    {
+      "tier": 4,
+      "earns": "Overwhelm an opponent who had to answer for a second body in the room.",
+      "unlocks": "Skill Deeper Power (The Genie's Weight)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Hoya Hoya)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Genie Reach"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Genie Sweep",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "companion",
+        "referenceId": "2d0488a7-3199-5838-ad69-c4b06cac0aca",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "The Genie's Weight",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Hoya Hoya",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_cores": [
+    "summoning"
+  ]
+}

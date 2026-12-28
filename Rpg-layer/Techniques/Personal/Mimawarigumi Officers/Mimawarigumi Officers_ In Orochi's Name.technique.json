@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a23723-0e78-73f4-9b23-868cac806b87"
+  },
+  "key": "mimawarigumi-officers-in-orochis-name",
+  "core": "boost",
+  "haki": false,
+  "mode": "technique",
+  "name": "Mimawarigumi Officers: In Orochi's Name",
+  "effect": "Use one Support action. \n\nSkills worth up to 2 × Core Power in Skill Points.\n\nLends for 3 rounds: Physical Attacker 2.\n\nMultiple Targets 2: One more target. Each rank adds one.\n\nAllies Only (Limit): Never works on you.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [
+    {
+      "key": "ally-limit",
+      "rank": 1,
+      "condition": "Never works on you.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    }
+  ],
+  "core_power": 5,
+  "damage_type": "none",
+  "description": "He barks an order in the shogun's name: up to three allies' attacks hit harder.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** He barks an order in the shogun's name: up to three allies' attacks hit harder.\n\n**How to use it:** Spend your Support action and pay Stamina.\n\n**The details:**\n- Skills worth up to 2 × Core Power in Skill Points\n- Physical Attacker 2 for 3 rounds\n- Multiple Targets: One more target. Each rank adds one.\n- Limit, Allies Only: Never works on you.\n",
+  "requirements": "Mimawarigumi Officers' personal Technique.",
+  "skill_grants": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "variant_limits": [],
+  "adaptation_notes": "Named-Monsters block Technique (2 Dec 2026, briefs/named-monsters-plan.md), built with Build Technique's rules.",
+  "variant_modifiers": [],
+  "minimum_core_power": 1
+}

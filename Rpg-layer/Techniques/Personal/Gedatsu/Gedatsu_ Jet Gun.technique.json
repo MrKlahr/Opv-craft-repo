@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2b-75a4-833c-ad97c081f04c"
+  },
+  "key": "gedatsu-jet-gun",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Gedatsu: Jet Gun",
+  "owner": {
+    "slug": "gedatsu",
+    "referenceId": "019f4e0b-a4c0-7730-94d8-e1553e016172",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRush: combine with the Move Action; move through enemies, ignore their Zones of Control, then target every space moved through.\n\nAccurate: +2 to attack rolls.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "rush-attack",
+      "rank": 1
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "crush",
+  "description": "Jet Dials in his shoes fire and Gedatsu crosses the swamp before anyone sees him move.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A Jet Dial charge punch at one target.\n\n**How to use it:** Spend your Attack for the turn and 20 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 72 + your Strength attack score, minus each target's Defense.\n- Rush: combine with the Move Action; move through enemies, ignore their Zones of Control, then target every space moved through.\n- Accurate: +2 to attack rolls.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 6.",
+  "source_page": 94,
+  "requirements": "Gedatsu must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/332e8e69-5189-432c-9d8a-4f5ea1d653a4"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-80a7b14444ab"
+  },
+  "name": "Mink Guard",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/20004779-b2b0-4f55-b686-75406af3314e"
+  },
+  "level": 12,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    }
+  ],
+  "members": [
+    {
+      "npc": {
+        "slug": "musatobi",
+        "referenceId": "01a2367e-7500-71a8-9cf5-52f28e7917bb",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Musatobi",
+      "note": "Flying squirrel mink of Zou in goggles and cape; glides down on a foe with Electro."
+    }
+  ],
+  "behavior": "Uses Electro on contact and fights in pairs. Will not pursue beyond the dukedom’s bounds.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "mink-guard-electro-claw",
+        "referenceId": "01a1f047-6040-763c-9a16-06ff77c0d559",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "electro-strike",
+        "referenceId": "019fb334-7423-753b-8677-d91cb5ca99f7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A mink of Zou standing guard over the Whale Forest or the Right Belly — furred, fanged, and a natural Electro user.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce",
+  "home": [
+    {
+      "slug": "zou",
+      "referenceId": "019f867f-800a-7048-a497-8d7a6d4d77cf",
+      "fileTypeSlug": "ship-compartment"
+    },
+    {
+      "slug": "whale-forest",
+      "referenceId": "019f9f64-e39f-7609-b7ae-d4d4d73c574b",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

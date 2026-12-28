@@ -1,0 +1,586 @@
+{
+  "$craft": {
+    "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+    "metadata": {
+      "playable": true,
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hp": 125,
+  "name": "Nami",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "Draw a map of the entire world.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "greedy",
+        "referenceId": "01a1a1b7-2494-7500-9607-8b76f2c2b991",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Berries and treasure — saving every coin for Cocoyasi Village and her crew's coffers"
+    },
+    {
+      "flaw": {
+        "slug": "feeble",
+        "referenceId": "a273c03f-1272-5390-b8f5-e865056db311",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "unthreatening",
+        "referenceId": "71d119db-4b10-53fb-ae2d-10a846b0be33",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "After the two years",
+      "awakened": false,
+      "form_file": {
+        "slug": "after-the-two-years-nami",
+        "referenceId": "01a1e62f-4c73-721a-b33a-2b3aa6a3cdf1",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019ee6e2-aee8-7dc8-9fa8-8555181fe361/images/8badbedb-2891-4d03-90bb-c6ac207e5c57",
+    "focalPoint": {
+      "x": 0.4014262420259136,
+      "y": 0.02001611392067679
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/670248d8-ea92-43a2-98c5-f6f5896c96f0"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c025fec5-51e6-420d-a5d3-59f1ee4676b4"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b9717041-f1c7-4c9f-875d-4b965050e1ca"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5fa1864b-755d-4b1d-bb27-d91af61adcc3"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c7c12696-1a9d-4194-aa71-ea103f58491d"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f7582b6b-3521-49d9-9e77-b6872c9c8c7a"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5500fe78-25d4-47e6-a20f-0cad8f0885d6"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/805a92e5-26ed-4ba4-ac8e-1612db9dd7f5"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1883ed12-df00-4c13-a660-48e929b9c7be"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c8f10270-5dce-402f-854f-47f190d7a18f"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/58fea7c7-cf9f-4415-bfba-c68fc40a0ba7"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4a0fc52e-e4d3-4237-ab0b-2b66b36c22b8"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5680af9e-7b32-485b-9775-e1246a957a2e"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e9b0da0a-5a63-4389-adfe-0b9ebd19bf70"
+  },
+  "level": 3,
+  "notes": "",
+  "valor": 0,
+  "voice": "f8cf5c2c78d4",
+  "bounty": 0,
+  "gender": "Female",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Knowledge: Navigation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Legerdemain"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "dirty-trick",
+        "referenceId": "861cb30b-54bf-5712-aef1-1068942bb70e",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "acrobatic-dodge",
+        "referenceId": "01a1b5a0-e059-7a4c-9aa1-71f7436067f7",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sense-malice",
+        "referenceId": "798dab8d-3388-5355-afb6-d2244d5b3b15",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "discretion",
+        "referenceId": "495eb163-8955-5c5b-b050-5f1f23716882",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "merchant",
+        "referenceId": "01a1ca74-0e4d-7a74-ad40-5e62f16efd2e",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "swift-step",
+        "referenceId": "6318c2b0-addb-5612-a2bc-9c5bf37b14d4",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Stealth"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    }
+  ],
+  "traits": [
+    "Navigation",
+    "Cartography",
+    "Climatology",
+    "Thievery"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 3000,
+    "currency": "Beri"
+  },
+  "epithet": "Cat Burglar",
+  "profile": {
+    "origin": "Cocoyasi Village — East Blue",
+    "heightCm": 169,
+    "weightKg": 48,
+    "birth_year": 1504
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 52,
+  "equipped": {
+    "worn": {
+      "slug": "navigators-short-cape",
+      "referenceId": "019f1535-c1c5-7208-82e8-eeb52a7aebc8",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": null
+  },
+  "keywords": [],
+  "npc_type": "normal",
+  "crew_role": [
+    "Navigator"
+  ],
+  "info_open": {
+    "knows": false,
+    "relationships": false
+  },
+  "inventory": [
+    {
+      "item": {
+        "slug": "small-utility-knife",
+        "referenceId": "019f0850-6f80-7570-8b4f-e5dfe3ca20ce",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "log-pose",
+        "referenceId": "019f2a59-3cc7-78e4-920b-b5b9737e6f61",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "navigators-short-cape",
+        "referenceId": "019f1535-c1c5-7208-82e8-eeb52a7aebc8",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "At sea in the East Blue, alone, robbing pirates' holds and counting every Beri toward the hundred-million ransom that will buy Cocoyasi Village back from Arlong.",
+  "appearance": "A young woman of about 18 with a heart-shaped face and sharp, intelligent brown eyes. Her skin is sun-warmed from long days at sea. She has a slim, agile build that moves with relaxed confidence. A bold blue tattoo curls across her left shoulder and upper arm — Arlong's mark. Her hair is short, vivid orange, cut in uneven, wind-tossed layers that frame her face and brush against her jaw.",
+  "attributes": {
+    "guts": 4,
+    "mind": 9,
+    "spirit": 7,
+    "agility": 10,
+    "strength": 1
+  },
+  "background": "Found as an infant in the wreckage of a war by Bell-mère, a Marine who carried her and another orphaned girl home to Cocoyasi Village and raised them both on a tangerine farm with no money in it. Nami wanted the world and the grove could not pay for it, so she stole — books first, then everything — and taught herself to draw charts good enough to sell.\n\nShe was ten when the Arlong Pirates took the Conomi Islands and set the tribute: a hundred thousand Berries a year for every adult, fifty thousand for every child. Bell-mère had exactly a hundred thousand. She hid the girls under the floorboards and paid it — which covered two children, or one adult, and not a family of three.\n\nArlong came into the house and counted three plates on the table. He asked. She could have said she ate alone. She said she had two daughters, and he shot her for it in front of them.\n\nThen he made Nami an offer instead of a second corpse, because he had seen her charts: draw for the Arlong Pirates, and one hundred million Berries buys Cocoyasi Village its freedom. She took it, took the tattoo, and has spent eight years robbing pirates one hold at a time toward a number chosen to be impossible.\n\nThe whole island believes she sold them out. Two people know otherwise — Genzo and Nojiko — and both keep quiet, because the moment the village understands, the village revolts and the village dies.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "nami-pickpockets-slice",
+        "referenceId": "01a1f047-6040-763c-9a16-3f9c8c1de4fd",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "disengage",
+        "referenceId": "019f9e10-2b02-7609-850f-c732eae25f52",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "take-cover",
+        "referenceId": "019f9e10-2b02-7609-850f-f283f6e235af",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "quick-stab",
+        "referenceId": "019f9e10-2b02-7609-850f-d94ace9f42c2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "nami-staff-whirl",
+        "referenceId": "01a25836-c53f-717d-a9bc-f94903c89d8e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "nami-staff-thrust",
+        "referenceId": "01a25836-c53f-717d-a9bc-f7f2273e47be",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "The Cat Burglar of the East Blue — a navigator who can smell the weather change and steal your wallet in the same breath. She robs pirates exclusively, counting every Beri toward the impossible sum that buys her village back from Arlong. Her maps are perfect. Her trust is not for sale.",
+  "factionTies": [
+    {
+      "slug": "arlong-pirates",
+      "referenceId": "019f09fd-4003-7514-8fbb-ca75ffd34b16",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "image_brief": {
+    "portrait_prompt": "A young woman of about 18 with a heart-shaped face and sharp, intelligent brown eyes. Sun-warmed skin, slim agile build. Short vivid orange hair in wind-tossed uneven layers framing her jaw. A bold blue tattoo curls across her left shoulder — Arlong's mark. Relaxed, confident posture with a hint of cunning in her expression. Chest-up, three-quarter view. High-end anime style, bold clean lineart, cel-shading, warm nautical palette, soft golden-hour lighting, blurred sea horizon backdrop."
+  },
+  "personality": "Sharp, calculating, and absolutely volcanic. She reads people the way she reads maps — fast, accurate, and with an eye for what's hidden — but her patience is paper-thin. Her temper ignites at the slightest provocation: wasted money, reckless plans, or anyone questioning her navigation. When the fuse blows, she's a screaming, fist-swinging hurricane who won't hesitate to beat sense into anyone within reach. This fury burns hot and fast, and she can snap back to cold calculation just as quickly. Her love of money is ferocious and all-consuming — not greed, but survival fuel. Beneath the cynicism is someone who has been hurt badly and learned to trust no one. She's suspicious of everyone, especially Marines, and she's quick with a knife when cornered. She's also brutally honest — she'll tell you exactly what she thinks, usually at maximum volume, and expects the same in return. Runs any group she ends up in like an exasperated older sister; keeps people in line through a mix of intimidation, competence, and genuine care she'd never admit to.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "crew",
+  "canon_status": "canon",
+  "relationships": [
+    {
+      "bond": "The owner and the cartographer, on a price she is paying",
+      "fear": 0,
+      "name": "Arlong",
+      "trust": -2,
+      "person": {
+        "slug": "arlong",
+        "referenceId": "019f09fb-6154-7918-8653-986fd28273a5",
+        "fileTypeSlug": "character"
+      },
+      "status": "hostile",
+      "current": "Nami has counted every Beri and every year. She is not afraid of him, which he mistakes for loyalty.",
+      "history": [
+        "He killed Bell-mère, took the village, and set Nami a hundred million Beri to buy it back — then took her into his crew as a chart-maker for eight years while she saved it."
+      ],
+      "respect": 1,
+      "affection": -5,
+      "obligation": 0
+    },
+    {
+      "bond": "The mother who died for the answer to one question",
+      "fear": 0,
+      "name": "Bell-mère",
+      "trust": 5,
+      "person": {
+        "slug": "bell-mère",
+        "referenceId": "01a236bf-f44a-715a-8ba4-880076a8ac9f",
+        "fileTypeSlug": "npc"
+      },
+      "status": "ended",
+      "current": "Nami has built her entire adult life around undoing what happened in that yard. She does not talk about her.",
+      "history": [
+        "A Marine who found two orphans in a warzone and raised them on tangerines and nothing else; she died refusing to deny she was their mother when Arlong priced her family."
+      ],
+      "respect": 5,
+      "affection": 5,
+      "obligation": 5
+    },
+    {
+      "bond": "The sheriff who put a pinwheel on his hat for her",
+      "fear": 0,
+      "name": "Genzo",
+      "trust": 4,
+      "person": {
+        "slug": "genzo",
+        "referenceId": "019f1367-92bf-7b7c-937d-cb3a774c09f2",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Nami will not let him help and it is the closest thing she has to cruelty.",
+      "history": [
+        "He has watched over her since she was a child and wears a pinwheel because she once said it suited him."
+      ],
+      "respect": 3,
+      "affection": 4,
+      "obligation": 3
+    },
+    {
+      "bond": "Sisters by adoption, and the only one who knows the plan",
+      "fear": 0,
+      "name": "Nojiko",
+      "trust": 5,
+      "person": {
+        "slug": "nojiko",
+        "referenceId": "019f1367-7e8d-7af8-9b42-a04139ba3d0d",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Nami keeps her at arm's length precisely because she matters, and tells her nothing to keep her out of it.",
+      "history": [
+        "Both orphans taken in by Bell-mère and raised as sisters in Cocoyasi Village; Nojiko is the one person Nami told the truth about the money."
+      ],
+      "respect": 4,
+      "affection": 5,
+      "obligation": 4
+    }
+  ],
+  "speech_manner": "Sharp, clipped and practical; short sentences when bargaining. Steers every talk toward money and what things are worth, and speaks with flat authority about weather and charts. Does sums out loud while she plans a route. Calls people by what they are — \"pirate\", \"fishman\", \"idiot\" — before she bothers with names. Haggles with terrifying intensity. Goes quiet only when she is truly afraid. She calls her mother “Bell-mère-san,” her sister “Nojiko” and Genzo “Gen-san.”",
+  "condition_note": "Healthy and sea-worn; eight years of robbing pirates have made her leaner and warier.",
+  "primaryFaction": {
+    "slug": "arlong-pirates",
+    "referenceId": "019f09fd-4003-7514-8fbb-ca75ffd34b16",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "dream_milestones": [
+    {
+      "key": "free-cocoyasi",
+      "done": false,
+      "step": "Free Cocoyasi Village from Arlong"
+    },
+    {
+      "key": "chart-the-grand-line",
+      "done": false,
+      "step": "Chart a whole route of the Grand Line herself"
+    },
+    {
+      "key": "map-the-world",
+      "done": false,
+      "step": "Finish a chart of the whole world"
+    }
+  ],
+  "equipment_effect": {
+    "source_key": "019f1535-c1c5-7208-82e8-eeb52a7aebc8",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "navigators-short-cape",
+      "referenceId": "019f1535-c1c5-7208-82e8-eeb52a7aebc8",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "proficiency",
+          "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": "Observation"
+      }
+    ],
+    "technique_grants": []
+  },
+  "secondaryFaction": {
+    "slug": "straw-hat-pirates",
+    "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+    "fileTypeSlug": "faction"
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "own_kit": [
+    {
+      "kind": "element",
+      "key": "wind",
+      "why": "Held before Day 1.",
+      "day": ""
+    },
+    {
+      "kind": "element",
+      "key": "lightning",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "mkue0w.30"
+  }
+}

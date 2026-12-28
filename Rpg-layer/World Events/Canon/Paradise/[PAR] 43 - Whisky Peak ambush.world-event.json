@@ -1,0 +1,91 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-6580-725c-8e4f-1ad77bd2dac6",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 43 - Whisky Peak ambush",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/98970766-dd50-4fb5-b856-90714b2b0943"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": {
+    "slug": "whisky-peak",
+    "referenceId": "019ec254-afe1-7e80-bdf8-c61d7f92a489",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 43,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The town's bounty hunters revealed themselves and attacked. Zoro cut down over a hundred of them in a single night. Luffy slept through it. The crew escaped with Vivi and the Eternal Pose to Alabasta.",
+  "predecessor": {
+    "slug": "par-43-arrival-at-whisky-peak",
+    "referenceId": "019f8b7c-6591-79c8-bebe-fb7b5fcdd14c",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The town's bounty hunters revealed themselves and attacked. Zoro cut down over a hundred of them in a single night. Luffy slept through it. The crew escaped with Vivi and the Eternal Pose to Alabasta.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 43,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: The town's bounty hunters revealed themselves and attacked.",
+  "danger": {
+    "id": "whisky-witness",
+    "scale": "island",
+    "where": "whisky-peak",
+    "days": 1,
+    "chance": 0,
+    "threat": "Developing",
+    "starts": "due",
+    "meet": "Whisky Peak's bounty hunters lure wanted sailors ashore to collect their heads",
+    "faction": "Baroque Works"
+  },
+  "requires": [
+    {
+      "slug": "par-43-arrival-at-whisky-peak",
+      "referenceId": "019f8b7c-6591-79c8-bebe-fb7b5fcdd14c",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-wednesday",
+      "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "zoro",
+      "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "baroque-works",
+      "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

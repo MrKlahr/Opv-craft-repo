@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f4e0c-ad71-7f5c-9cea-1addc698bd6f"
+  },
+  "key": "raigo",
+  "core": "ultimate-damage",
+  "mode": "technique",
+  "name": "Raigo",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/66364609-75c5-4111-8788-0d1322465495"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nBlast: radius 2 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nRange: 4 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "goro-goro-no-mi-rumble-rumble-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-2a94ee1238b6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "lightning",
+  "description": "Enel's ultimate attack — a colossal sphere of lightning condensed from storm clouds and dropped onto the battlefield. The Raigo is the size of a small island, a black thundercloud mass crackling with internal lightning. When it detonates, it erases everything beneath it. Enel created this technique specifically to destroy Skypiea — one Raigo could annihilate Angel Island entirely. He has used it to erase islands before (his homeland of Birka).",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You drop a colossal ball of lightning from the sky onto the battlefield — small-island scale, the move Enel meant to erase Skypiea with. Everything under it catches fire.\n\n**How to use it:** Costs your Attack and Stamina. It's an Ultimate, so it uses your one Ultimate slot per scene.\n\n**The details:**\n- Roll d10 + Aura; each target rolls to defend (ties go to you).\n- Hits a whole area: radius 2 squares around the target point, from up to 4 squares away.\n- Damage = 24 + 8 × Core Power (8) = 88 + your Spirit attack score, minus each target's Resistance. Friends in the blast get hit too.\n\n**Good to know:** You must actually have the Goro Goro no Mi. You still can't swim. Pay Stamina even on a miss.",
+  "source_page": 94,
+  "requirements": "Requires actual access to Goro Goro no Mi (Rumble-Rumble Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

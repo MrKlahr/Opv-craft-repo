@@ -1,0 +1,69 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-ed0d8108fed2"
+  },
+  "haki": false,
+  "name": "Pirate Gunner",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/006b6d8b-79d9-40f6-b8c8-86fde4e16c8a",
+    "generation": {
+      "prompt": "A pirate gunner lunges from behind a ship’s mast, bracing a long, smoke-blackened musket and firing toward an unseen foe. Lean, agile, and powder-stained, he wears a battered tricorn, patched naval coat, cartridge belts, and a cocky grin; soot smudges his face, one ear wrapped in a rag. A second gunner reloads just behind him while another takes aim through the haze, keeping their distance rather than boarding. Frame the foreground fighter in a dynamic low-angle three-quarter view, musket thrust toward the viewer, coat tails snapping in the blast. Nighttime deck battle under a storm-dark sky, with splintered rigging, drifting smoke, flying sparks, and muzzle flash carving warm light across weathered wood and matte cloth. Premium modern pirate-adventure anime illustration: controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile textures, dramatic directional lighting, deep moody shadows, and crisp action energy.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 6,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Whisky Peak Agent.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Keeps its distance and shoots whoever leads. Reloads behind the mast and never goes over the side to board.",
+  "keywords": [
+    "generic",
+    "pirate",
+    "gunner",
+    "marksman",
+    "musketeer"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 4,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 8,
+    "strength": 5
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "pirate-gunner-swivel-shot",
+        "referenceId": "01a20ded-09e1-7302-932c-a949767977b8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "The sharpshooters and gun crew of any pirate ship: powder-stained, half deaf and proud of both. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 2,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "pierce"
+}

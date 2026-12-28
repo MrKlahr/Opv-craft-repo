@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019f09f5-135e-7754-8256-11571674b058"
+  },
+  "key": "white-snake",
+  "core": "damage",
+  "mode": "technique",
+  "name": "White Snake",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/840c51b2-044d-4ada-ac83-70eabdcf8a35"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 12 + 4 × personal Core Power + ceil(Attack / 2); Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nResolve again at the start of each of the user’s next two turns against everyone in the affected area; use the printed reduced damage formula. Three activations total, not an indefinite hazard.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "moku-moku-no-mi-plume-plume-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-5fa06f970126",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "persistent-effect",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "crush",
+  "description": "Smoker extends his arm as a coiling tendril of dense smoke that strikes like a serpent. Smoker can maintain one White Snake grapple at a time.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Smoker extends his arm as a coiling tendril of dense smoke that strikes like a serpent, then keeps biting at the same area for the next few turns.\n\n**How to use it:** Your Attack, costing 6 Stamina.\n\n**The details:**\n- Roll d10 + Dexterity [Agility] vs each target's defense roll.\n- First hit: 28 + half your Agility attack score, minus their Defense.\n- It's persistent: it resolves again at the start of your next two turns against everyone still in that area, at the same reduced damage.\n- That's three activations total — it does not linger forever.\n\n**Good to know:** Great for clearing a zone or punishing clustered enemies. You pay Stamina per activation. Needs the Plume-Plume fruit.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Moku Moku no Mi (Plume-Plume Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

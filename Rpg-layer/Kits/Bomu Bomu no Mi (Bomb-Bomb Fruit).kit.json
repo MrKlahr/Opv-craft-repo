@@ -1,0 +1,149 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec3-2370-75c8-a4c4-1b68aeada1ae",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Bomu Bomu no Mi (Bomb-Bomb Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/03a4dcf8-b709-4ce8-9ade-a2f16b1e480b"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "breath-bomb",
+      "referenceId": "019f33b3-38fe-72ac-8bfc-e43c8b9fc251",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "nose-fancy-cannon",
+      "referenceId": "019f33b3-3ce9-7b58-a4a9-4d5df4a1b37e",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Bomu Bomu no Mi (Bomb-Bomb Fruit) — Paramecia-type. User's entire body becomes a living explosive. Any body part or secretion (breath, blood, fingernails, snot) becomes explosive on contact with air. The user is immune to their own explosions and all other explosions.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "damage_traits": [
+    {
+      "note": "explosions and gunpowder blasts",
+      "type": "other",
+      "level": "immune",
+      "haki_bypasses": false
+    }
+  ],
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The user is immune to every explosion, but wind can scatter the powder before it sparks, and a blast inside a closed room takes friend and foe alike.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Blow a hole in something that had no business being broken — and walk out of the blast laughing.",
+      "unlocks": "Skill Practiced Flow (Living Munitions)"
+    },
+    {
+      "tier": 3,
+      "earns": "Turn the body into an artillery piece — breath that lands like a warship's broadside.",
+      "unlocks": "Skill Reaching Strikes (Cannon Breath)"
+    },
+    {
+      "tier": 4,
+      "earns": "Put demolition-grade force behind a single ordinary-limbed blow.",
+      "unlocks": "Skill Deeper Power (Demolition Caliber)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Bomu Bomu)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hazard-body",
+        "referenceId": "01a1a868-28d6-74c4-8646-7882792f3ca6",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "explosives"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bursting-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-bc810d59e072",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Breath Bomb"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Breath Bomb"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Living Munitions",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Cannon Breath",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Demolition Caliber",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Bomu Bomu",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_damage_types": [
+    "fire"
+  ]
+}

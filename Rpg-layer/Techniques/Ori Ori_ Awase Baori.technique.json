@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "019fbdd3-f600-7136-8081-f3ddfe2ceec2"
+  },
+  "key": "ori-ori-awase-baori",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Ori Ori: Awase Baori",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/0f106e38-82d2-4fa7-9088-e7aecf700c9b"
+  },
+  "effect": "Support Action. Oppose d10 + Aura against a legal defense; attacker wins ties. On success grant Slow rank 1, totaling 2 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 2. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nRange: 4 spaces.\n\nOn a successful hit, Immobilize the target; use Valor’s normal status-removal actions.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "ori-ori-no-mi-bind-bind-fruit",
+      "referenceId": "019fbdd3-f601-74d3-be79-874960f0279e",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "description": "She passes an arm through them, or lets them come through her, and the iron closes on the way past.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** Hina passes an arm through a target (or they pass through her), and iron cages snap shut around them, slowing and pinning them.\n\n**How to use it:** Spend your Support action and the Stamina cost. You need personal Core Power of at least 2.\n\n**The details:**\n- Reach out up to 4 squares.\n- Oppose d10 + Aura against the target's defense roll; beat them and it lands.\n- The target becomes Slow rank 1 (slower) until two turns after yours, and is Immobilized (can't move until they spend a Move to break free).\n\n**Good to know:** It's a debuff, not a permanent capture — turning someone into a prisoner still needs you to win the scene. Requires the Ori Ori no Mi (Bind-Bind Fruit).",
+  "source_page": 81,
+  "requirements": "Requires actual access to Ori Ori no Mi (Bind-Bind Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 3,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

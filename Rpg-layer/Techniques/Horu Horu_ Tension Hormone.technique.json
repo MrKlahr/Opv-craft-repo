@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fc-a969fe9d1a4e"
+  },
+  "key": "horu-horu-tension-hormone",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Horu Horu: Tension Hormone",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/227f1bb0-870c-4609-9a91-473e24a49499"
+  },
+  "effect": "Support Action. Grant Tireless rank 1, Physical Attacker rank 1 for three rounds including activation. The purchased grants cost 11 SP, so personal Core Power must be at least 6. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nRange: 4 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "horu-horu-no-mi-hormone-hormone-fruit",
+      "referenceId": "019fa4e3-a7a3-74b1-88fd-3b5b9800def4",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "description": "One jab and a broken man stands up swinging.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** One jab and a broken man stands up swinging — you shoot an ally full of fighting spirit so they shrug off fatigue and hit harder.\n\n**How to use it:** Support action, 14 Stamina.\n\n**The details:**\n- Range 4 squares.\n- The target gains Tireless 1 and Physical Attacker 1, lasting 3 rounds including the round you use it.\n\n**Good to know:** Applying a fresh Boost replaces an old one rather than stacking. You pay the Stamina regardless. Requires the Hormone-Hormone Fruit.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Horu Horu no Mi (Hormone-Hormone Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 4,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 6
+}

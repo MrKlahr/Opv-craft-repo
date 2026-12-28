@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "a9e0b842-ab36-551d-9030-87b868aa2494"
+  },
+  "key": "energy-attacker",
+  "name": "Energy Attacker",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c09b7701-984b-4916-9f1c-85cc7f6034e8"
+  },
+  "action": "",
+  "effect": "Mind and Spirit Attack increases by 6.",
+  "season": 1,
+  "special": "",
+  "category": "permanent",
+  "level_up": "Mind and Spirit Attack increases by a further 3.",
+  "description": "You are an aggressive fighter capable of unleashing powerful energy-based attacks.",
+  "plain_words": "**What it does:** You're an aggressive fighter who unleashes powerful energy-based attacks.\n\n**How to use it:** Always on. No action or cost.\n\n**The details:**\n- Your Mind attack score goes up by 6.\n- Your Spirit attack score goes up by 6.\n\n**Good to know:** Upgradeable (slowly): each rank adds another +3 to both Mind and Spirit attack.",
+  "in_play": "Mind and Spirit Attack +6, +3 more a rank. Opens the Damage Shift Extra.",
+  "progression": "Slow",
+  "source_page": 39,
+  "availability": "purchasable",
+  "initial_cost": 6,
+  "upgrade_cost": 3,
+  "prerequisites": "",
+  "stat_adjustments": [
+    {
+      "stat": "mind_attack",
+      "initial": 6,
+      "per_rank": 3
+    },
+    {
+      "stat": "spirit_attack",
+      "initial": 6,
+      "per_rank": 3
+    }
+  ],
+  "unlocks_modifiers": [
+    "damage-shift"
+  ]
+}

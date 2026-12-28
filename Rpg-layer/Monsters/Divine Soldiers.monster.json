@@ -1,0 +1,80 @@
+{
+  "$craft": {
+    "referenceId": "019f4e0c-37fd-7ae4-818d-eb9247855f7a"
+  },
+  "name": "Divine Soldiers",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4291bbf7-9d62-4251-b29f-23283beb6640"
+  },
+  "level": 8,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Swarm tactics: advance in groups of 5-10. Surround the target. Attack from all sides simultaneously. No self-preservation — they are completely expendable. Priests will deploy them as a delaying tactic while setting up their Ordeals. Vulnerable to concentrated attacks — destroy enough and the squad loses combat effectiveness.",
+  "keywords": [],
+  "npc_type": "swarm",
+  "attributes": {
+    "guts": 8,
+    "mind": 1,
+    "spirit": 1,
+    "agility": 7,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "divine-soldiers-thunder-clay-grip",
+        "referenceId": "01a1f047-603f-77a8-a5ce-1e00c908a2ba",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Clay-like automatons animated by Enel's Goro Goro no Mi. Divine Soldiers are humanoid constructs with blank faces and stiff, jerking movements — powered by the electricity Enel channels into them. They feel no pain, no fear, no hesitation. They don't speak. They don't think. They simply move toward their target and attack until destroyed or deactivated. Each one is individually weak, but Enel can animate hundreds simultaneously. They serve as guards, patrol units, and disposable cannon fodder. When destroyed, they crumble back into inert clay.",
+  "disposition": "Mindless — follows Enel's commands without question or deviation. Attacks any designated target until it or the target is destroyed.",
+  "default_count": 5,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "gods-shrine",
+      "referenceId": "019f4e08-499e-7ec4-96ff-2cc50ad715cd",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "$craft": {
+    "referenceId": "019efb6a-b630-7c60-9ae2-fc49ade18a69",
+    "metadata": {
+      "map": {
+        "grid": {
+          "mode": "square",
+          "color": "#83725e",
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "opacity": 0.14,
+          "cellSize": {
+            "unit": "m",
+            "value": 1.5
+          },
+          "snapTokens": true
+        },
+        "areas": [
+          {
+            "id": "a8977667-5583-5327-a087-f55fc1d4c4f9",
+            "label": "Command Area",
+            "style": {
+              "fillColor": "#3f6d69",
+              "fillOpacity": 0.06,
+              "strokeColor": "#385e5c",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.26,
+                "y": 0.196998
+              },
+              {
+                "x": 0.4075,
+                "y": 0.110694
+              },
+              {
+                "x": 0.54875,
+                "y": 0.114447
+              },
+              {
+                "x": 0.58625,
+                "y": 0.288931
+              },
+              {
+                "x": 0.61,
+                "y": 0.36773
+              },
+              {
+                "x": 0.6125,
+                "y": 0.581614
+              },
+              {
+                "x": 0.35375,
+                "y": 0.594747
+              },
+              {
+                "x": 0.305,
+                "y": 0.405253
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 26
+        },
+        "walls": [],
+        "points": [
+          {
+            "id": "56a585a6-7167-4cd3-8e75-aae55f159325",
+            "kind": "token",
+            "style": {
+              "icon": null,
+              "color": "#f55b5b"
+            },
+            "position": {
+              "x": 0.4726676666193409,
+              "y": 0.22634051354345094
+            },
+            "fileReferenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779"
+          },
+          {
+            "id": "b6f5991b-a2f8-5835-bb99-5f614c8a5ac7",
+            "kind": "pin",
+            "label": "Buggy’s Throne",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.48,
+              "y": 0.243902
+            },
+            "fileReferenceId": null
+          },
+          {
+            "id": "42c23ef3-557d-5bbb-82b7-2ffef80dd607",
+            "kind": "pin",
+            "label": "Map Table",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.48125,
+              "y": 0.469043
+            },
+            "fileReferenceId": null
+          },
+          {
+            "id": "a0b4b47f-a224-5389-97f4-6c88068cbbfa",
+            "kind": "pin",
+            "label": "Left Cannon",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.1825,
+              "y": 0.602251
+            },
+            "fileReferenceId": null
+          },
+          {
+            "id": "b2064294-2790-5bd3-ac14-1ab439b41842",
+            "kind": "pin",
+            "label": "Right Cannon",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.83,
+              "y": 0.598499
+            },
+            "fileReferenceId": null
+          },
+          {
+            "id": "8f2d88f6-1d9f-564a-af31-20ceb443b7bc",
+            "exit": {
+              "to": "019efb2e-c856-71ec-a1e7-26cca7e388ce",
+              "kind": "stairs",
+              "arriveAt": "bf0426c7-b283-48e1-86a2-d174a9bcf474",
+              "direction": "down"
+            },
+            "kind": "pin",
+            "label": "Stairs to Taproom",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.582222,
+              "y": 0.160584
+            },
+            "fileReferenceId": null
+          }
+        ],
+        "terrain": [],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/0abab927-558e-4272-a8f2-727acb43cf34",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "relations": [
+        {
+          "id": "ea52f695-d25b-4ded-b28d-3dd00b652ffb",
+          "to": "019efb2e-c856-71ec-a1e7-26cca7e388ce",
+          "type": "inside"
+        }
+      ],
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "name": "Drinker pub - rooftop",
+  "type": "Landmark",
+  "hooks": [
+    "He can see the whole town from here, which cuts both ways",
+    "The cannon covers the main street and nothing else",
+    "Insulting his nose reliably ends his tactical thinking"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5167e2ca-9e8d-4c5b-ad1e-35126095baf5"
+  },
+  "notes": "has become Buggy’s personal stage: a stolen throne of cushions and crates, maps buried under coins and knives, cannon fuses trailing across the floor, and windows overlooking the town he has decided belongs to him.",
+  "atmosphere": "has become Buggy’s personal stage: a stolen throne of cushions and crates, maps buried under coins and knives, cannon fuses trailing across the floor, and windows overlooking the town he has decided belongs to him.u",
+  "description": "Buggy's personal stage above the Drinker Pub: a stolen throne of cushions and crates, maps buried under coins and knives, cannon fuses trailing across the floor, and a view of the town he has decided belongs to him.",
+  "currentState": "Day 1. Buggy holds court above the Drinker Pub. His cannon faces the main street, and the stairs down to the taproom are within sight of his makeshift throne.",
+  "placeMemoryState": "",
+  "pointsOfInterest": [
+    "The throne — cushions and stolen furniture, arranged for effect",
+    "The cannon — sighted on the main street",
+    "The rooftop edge — a clear view of every approach to the town"
+  ]
+}

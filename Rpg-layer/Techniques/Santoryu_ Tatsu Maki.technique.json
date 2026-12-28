@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019f0019-18fd-7f24-ab96-26b2d9746c11"
+  },
+  "key": "santoryu-tatsu-maki",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Santoryu: Tatsu Maki",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d8fd9dd6-c0df-4917-abbc-a129073eb477"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "santoryu-three-sword-style",
+      "referenceId": "019fbf28-3f2b-7353-9b44-9b5d9056a90b",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "slash",
+  "description": "Zoro spins his body in a rapid cyclone, extending all three swords outward to strike every adjacent enemy. The whirlwind of steel cuts through anything within reach.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You spin your whole body in a rapid cyclone with all three swords held out, a whirlwind of steel that cuts down everyone crowding around you.\n\n**How to use it:** Costs your Attack for the turn and Stamina.\n\n**The details:**\n- Roll d10 + Dexterity; each target rolls to defend.\n- Hits a 1-square blast radius around you — every adjacent enemy (and friend).\n- Damage = 30 + your Dexterity attack score, minus each target's Defense.\n\n**Good to know:** The crowd-clearing option for when you're surrounded — mind your allies. Requires actual Santoryu access. Pay Stamina even on a miss.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Santoryu (Three-Sword Style). Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "template",
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

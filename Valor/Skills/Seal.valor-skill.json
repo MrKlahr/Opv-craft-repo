@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "6233525e-f406-5f17-9cda-4bb32d62676c"
+  },
+  "key": "seal",
+  "name": "Seal",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3841e0db-9b1f-4e23-a880-0ef8be0948e3"
+  },
+  "action": "Support",
+  "effect": "Expend 5 Stamina to try to disable the Technique or Skill of an enemy within 5 spaces. Make an opposed roll of an Active Attribute chosen when Seal is taken; if Muscle or Dexterity is selected, it can be defended with either Muscle or Dexterity. If Intuition or Aura is selected, it can be defended by either Intuition or Aura. If Resolve is selected, pick one additional Active Attribute that the enemy can also use to defend against the Seal. Upon success, one of their Techniques or active Skills at your choice cannot be used until the end of your turn, two turns from now. You must have seen the Technique or Active Skill, or otherwise know the target possesses it in order to Seal it.",
+  "season": 2,
+  "special": "If you disable the Attack Node, Portal, or Refraction Point Skills, the created Attack Nodes, Portals and Refraction Points remain on the battlefield; however, they cannot be used until the Skill is unsealed. You may learn Seal more than once, each time applies to a different Active Attribute.",
+  "category": "active",
+  "level_up": "You may Seal one additional Technique or Active Skill within range.",
+  "description": "You can lock a target’s Techniques or Skills so they cannot be used.",
+  "plain_words": "**What it does:** You lock one of an enemy's moves so they can't use it for a while.\n\n**How to use it:** Spend your Support action for the turn and 5 Stamina. Works on an enemy within 5 squares.\n\n**The details:**\n- Roll d10 + the Active Attribute you picked when you took Seal (say, Muscle or Intuition). The enemy defends with one of the defensive options for that attribute — you pick a bit by choosing Resolve, which lets the enemy also use a bonus defense attribute.\n- If you win, pick one Technique or active Skill the target has. They can't use it until the end of your turn two turns from now.\n- You must have seen the move, or otherwise know they possess it, to seal it.\n\n**Good to know:** Sealing Attack Node, Portal, or Refraction Point stops the Skill working, but anything already created stays on the field (just unused). You can learn Seal again for a different attribute. Each extra rank lets you seal one more move (Slow progression, costs 6 then 3 SP).",
+  "in_play": "GM's call: 5 Stamina and a won roll lock a foe's move or Skill. One more a rank.",
+  "progression": "Slow",
+  "source_page": 53,
+  "availability": "purchasable",
+  "initial_cost": 6,
+  "upgrade_cost": 3,
+  "prerequisites": "",
+  "stat_adjustments": [],
+  "requires": {
+    "kits": [
+      {
+        "slug": "awa-awa-no-mi-bubble-bubble-fruit",
+        "referenceId": "019f9ec3-2370-75c8-a4c4-093f0fb867d6",
+        "fileTypeSlug": "kit"
+      },
+      {
+        "slug": "yami-yami-no-mi-dark-dark-fruit",
+        "referenceId": "019f9ec3-2370-75c8-a4c4-9960cfc2dd58",
+        "fileTypeSlug": "kit"
+      }
+    ]
+  }
+}

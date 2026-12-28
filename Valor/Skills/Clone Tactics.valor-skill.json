@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "5f564292-8cb0-5644-958b-c14b537b5b39"
+  },
+  "key": "clone-tactics",
+  "name": "Clone Tactics",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7cb0855c-f7e0-4142-b6a0-8ea064cd4b36"
+  },
+  "action": "",
+  "effect": "When at least one of your Clones is also in range of your target, you get +1 to hit.",
+  "season": 2,
+  "special": "You must have the Clone Skill to take this Skill.",
+  "category": "situational",
+  "level_up": "",
+  "description": "You attack in tandem with your clones, making your strikes more accurate.",
+  "plain_words": "**What it does:** You and your clones gang up, making your attacks more accurate.\n\n**How to use it:** Always on while a clone is in play — no action or Stamina.\n\n**The details:**\n- Whenever at least one of your Clones is also within range of your target, you get +1 to hit.\n\n**Good to know:** Requires the Clone Skill first (permanent prerequisite). Costs 5 Skill Points, Fixed. Combine with having several Clones up and the bonus only applies once, but it's free accuracy.",
+  "in_play": "Opens the Quick Summon Extra. GM's call: +1 to hit when a Clone also reaches the target.",
+  "progression": "Fixed",
+  "source_page": 42,
+  "availability": "purchasable",
+  "initial_cost": 5,
+  "upgrade_cost": 0,
+  "prerequisites": "You must have the Clone Skill to take this Skill.",
+  "requires": {
+    "skills": [
+      {
+        "slug": "clone",
+        "referenceId": "f5f7a91e-07f4-554d-afa0-e2b3cc512cbf",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": [],
+  "unlocks_modifiers": [
+    "quick-summon"
+  ]
+}

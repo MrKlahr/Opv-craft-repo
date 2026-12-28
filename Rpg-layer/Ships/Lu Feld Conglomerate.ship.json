@@ -1,0 +1,625 @@
+{
+  "$craft": {
+    "referenceId": "019f239e-6ab3-7d54-8702-4830b7413b10",
+    "metadata": {
+      "map": {
+        "grid": {
+          "mode": "square",
+          "color": "#d1d5db",
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "opacity": 0.3,
+          "cellSize": {
+            "unit": "m",
+            "value": 2
+          },
+          "snapTokens": true
+        },
+        "areas": [
+          {
+            "id": "0c96c864-a60b-562f-b41b-849b6202ca00",
+            "label": "Central Superstructure",
+            "style": {
+              "fillColor": "#a96b2d",
+              "fillOpacity": 0,
+              "strokeColor": "#885125",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.31,
+                "y": 0.31
+              },
+              {
+                "x": 0.59,
+                "y": 0.31
+              },
+              {
+                "x": 0.62,
+                "y": 0.35
+              },
+              {
+                "x": 0.62,
+                "y": 0.66
+              },
+              {
+                "x": 0.59,
+                "y": 0.7
+              },
+              {
+                "x": 0.33,
+                "y": 0.7
+              },
+              {
+                "x": 0.31,
+                "y": 0.66
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "22f31f64-796d-5aec-8f6c-c24b83ee4055",
+            "label": "Forward hold cover",
+            "style": {
+              "fillColor": "#716851",
+              "fillOpacity": 0,
+              "strokeColor": "#716851",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.21,
+                "y": 0.6
+              },
+              {
+                "x": 0.286,
+                "y": 0.6
+              },
+              {
+                "x": 0.286,
+                "y": 0.706
+              },
+              {
+                "x": 0.21,
+                "y": 0.706
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "8474a43d-cac4-5137-bd4e-239a47c6f84f",
+            "label": "Forward Mast Base",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.25,
+                "y": 0.475
+              },
+              {
+                "x": 0.24847759,
+                "y": 0.48839392
+              },
+              {
+                "x": 0.24414214,
+                "y": 0.49974874
+              },
+              {
+                "x": 0.23765367,
+                "y": 0.50733578
+              },
+              {
+                "x": 0.23,
+                "y": 0.51
+              },
+              {
+                "x": 0.22234633,
+                "y": 0.50733578
+              },
+              {
+                "x": 0.21585786,
+                "y": 0.49974874
+              },
+              {
+                "x": 0.21152241,
+                "y": 0.48839392
+              },
+              {
+                "x": 0.21,
+                "y": 0.475
+              },
+              {
+                "x": 0.21152241,
+                "y": 0.46160608
+              },
+              {
+                "x": 0.21585786,
+                "y": 0.45025126
+              },
+              {
+                "x": 0.22234633,
+                "y": 0.44266422
+              },
+              {
+                "x": 0.23,
+                "y": 0.44
+              },
+              {
+                "x": 0.23765367,
+                "y": 0.44266422
+              },
+              {
+                "x": 0.24414214,
+                "y": 0.45025126
+              },
+              {
+                "x": 0.24847759,
+                "y": 0.46160608
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "c078eade-f3a9-5a1a-9e09-59bbb4420773",
+            "label": "Aft Cargo Hatch",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.73,
+                "y": 0.41
+              },
+              {
+                "x": 0.82,
+                "y": 0.41
+              },
+              {
+                "x": 0.82,
+                "y": 0.56
+              },
+              {
+                "x": 0.73,
+                "y": 0.56
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "71392770-55fd-5e50-bec3-c549e1a330d0",
+            "exit": {
+              "to": "019eac9b-0803-7ac8-941b-89f703adf78c",
+              "kind": "dock",
+              "main": true,
+              "when": "While the ship is in the West Blue and a tender or quay is alongside the trade vessel.",
+              "arriveAt": "1d45379c-4ff7-424f-a116-5cfc44ba7447",
+              "direction": "out"
+            },
+            "label": "Trade boat landing",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.4762,
+                "y": 0.735
+              },
+              {
+                "x": 0.5238,
+                "y": 0.735
+              },
+              {
+                "x": 0.5238,
+                "y": 0.764
+              },
+              {
+                "x": 0.4762,
+                "y": 0.764
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 45
+        },
+        "walls": [
+          {
+            "id": "a37da00d-37cc-5f72-8704-e53ad82e1c83",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.465,
+                "y": 0.76
+              },
+              {
+                "x": 0.24,
+                "y": 0.76
+              },
+              {
+                "x": 0.15,
+                "y": 0.72
+              },
+              {
+                "x": 0.08,
+                "y": 0.66
+              },
+              {
+                "x": 0.05,
+                "y": 0.57
+              },
+              {
+                "x": 0.04,
+                "y": 0.39
+              },
+              {
+                "x": 0.08,
+                "y": 0.28
+              },
+              {
+                "x": 0.14,
+                "y": 0.21
+              },
+              {
+                "x": 0.23,
+                "y": 0.18
+              },
+              {
+                "x": 0.87,
+                "y": 0.18
+              },
+              {
+                "x": 0.92,
+                "y": 0.21
+              },
+              {
+                "x": 0.96,
+                "y": 0.3
+              },
+              {
+                "x": 0.98,
+                "y": 0.42
+              },
+              {
+                "x": 0.98,
+                "y": 0.56
+              },
+              {
+                "x": 0.94,
+                "y": 0.67
+              },
+              {
+                "x": 0.89,
+                "y": 0.73
+              },
+              {
+                "x": 0.78,
+                "y": 0.76
+              },
+              {
+                "x": 0.535,
+                "y": 0.76
+              }
+            ]
+          },
+          {
+            "id": "598efcfd-315f-5109-9c68-72a41e00d235",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.46,
+                "y": 0.67
+              },
+              {
+                "x": 0.32,
+                "y": 0.67
+              },
+              {
+                "x": 0.31,
+                "y": 0.62
+              },
+              {
+                "x": 0.31,
+                "y": 0.31
+              },
+              {
+                "x": 0.34,
+                "y": 0.29
+              },
+              {
+                "x": 0.59,
+                "y": 0.29
+              },
+              {
+                "x": 0.62,
+                "y": 0.32
+              },
+              {
+                "x": 0.62,
+                "y": 0.64
+              },
+              {
+                "x": 0.59,
+                "y": 0.67
+              },
+              {
+                "x": 0.5,
+                "y": 0.67
+              }
+            ]
+          }
+        ],
+        "points": [],
+        "terrain": [
+          {
+            "id": "f8e20d2b-a889-5bf3-8b96-65b0c484f04a",
+            "note": "Water: moving here costs double. Devil Fruit users sink. Run Fight with field {mover, effect:\"wet\", spaces} on entry.",
+            "type": "custom",
+            "color": "#397d91",
+            "label": "Water alongside the ship",
+            "shape": [
+              [
+                [
+                  {
+                    "x": 1,
+                    "y": 0.21
+                  },
+                  {
+                    "x": 1,
+                    "y": 0.85
+                  },
+                  {
+                    "x": 0.94,
+                    "y": 0.89
+                  },
+                  {
+                    "x": 0.83,
+                    "y": 0.94
+                  },
+                  {
+                    "x": 0.74,
+                    "y": 0.97
+                  },
+                  {
+                    "x": 0.66,
+                    "y": 1
+                  },
+                  {
+                    "x": 0,
+                    "y": 1
+                  },
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 0.1,
+                    "y": 0
+                  },
+                  {
+                    "x": 0.04,
+                    "y": 0.07
+                  },
+                  {
+                    "x": 0.02,
+                    "y": 0.2
+                  },
+                  {
+                    "x": 0.07,
+                    "y": 0.2
+                  },
+                  {
+                    "x": 0.06,
+                    "y": 0.16
+                  },
+                  {
+                    "x": 0.08,
+                    "y": 0.07
+                  },
+                  {
+                    "x": 0.12,
+                    "y": 0
+                  },
+                  {
+                    "x": 0.17,
+                    "y": 0
+                  },
+                  {
+                    "x": 0.17,
+                    "y": 0.12
+                  },
+                  {
+                    "x": 0.22,
+                    "y": 0.15
+                  },
+                  {
+                    "x": 0.13,
+                    "y": 0.19
+                  },
+                  {
+                    "x": 0.07,
+                    "y": 0.25
+                  },
+                  {
+                    "x": 0.02,
+                    "y": 0.38
+                  },
+                  {
+                    "x": 0.02,
+                    "y": 0.59
+                  },
+                  {
+                    "x": 0.05,
+                    "y": 0.74
+                  },
+                  {
+                    "x": 0.12,
+                    "y": 0.82
+                  },
+                  {
+                    "x": 0.22,
+                    "y": 0.89
+                  },
+                  {
+                    "x": 0.81,
+                    "y": 0.88
+                  },
+                  {
+                    "x": 0.91,
+                    "y": 0.83
+                  },
+                  {
+                    "x": 0.97,
+                    "y": 0.73
+                  },
+                  {
+                    "x": 0.99,
+                    "y": 0.6
+                  },
+                  {
+                    "x": 0.99,
+                    "y": 0.41
+                  },
+                  {
+                    "x": 0.98,
+                    "y": 0.28
+                  },
+                  {
+                    "x": 0.94285714,
+                    "y": 0.18714286
+                  },
+                  {
+                    "x": 0.95,
+                    "y": 0.19
+                  }
+                ]
+              ],
+              [
+                [
+                  {
+                    "x": 0.3,
+                    "y": 0.14
+                  },
+                  {
+                    "x": 0.43,
+                    "y": 0.15
+                  },
+                  {
+                    "x": 0.22,
+                    "y": 0.15
+                  }
+                ]
+              ],
+              [
+                [
+                  {
+                    "x": 0.75,
+                    "y": 0.15
+                  },
+                  {
+                    "x": 0.43,
+                    "y": 0.15
+                  },
+                  {
+                    "x": 0.53,
+                    "y": 0.13
+                  },
+                  {
+                    "x": 0.6,
+                    "y": 0.14
+                  },
+                  {
+                    "x": 0.72,
+                    "y": 0.14
+                  }
+                ]
+              ]
+            ],
+            "locked": true,
+            "movement": "normal"
+          }
+        ],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ab23dfe5-5ba1-4ef9-93f7-9cbfbd576db2",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1671,
+          "height": 941
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "transport": {
+        "kind": "ship",
+        "speed": {
+          "unit": "km/h",
+          "value": 5
+        },
+        "travels": "water",
+        "capacity": 120
+      },
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hull": 80,
+  "name": "Lu Feld Conglomerate",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4c622e89-be43-44ea-9972-853a810e5310",
+    "focalPoint": {
+      "x": 0.08522727272727272,
+      "y": 0.42692078781476683
+    }
+  },
+  "notes": "PLACEMENT: Lu Feld is a West Blue Underworld financier; the company hull works that sea.",
+  "faction": {
+    "slug": "mads",
+    "referenceId": "019fb48a-73f1-72dc-a7de-a2121896ed5b",
+    "fileTypeSlug": "faction"
+  },
+  "capacity": 120,
+  "supplies": {
+    "ammo": 10,
+    "food": 30,
+    "water": 30
+  },
+  "condition": "Good",
+  "ship_type": "Galleon",
+  "base_speed": 5,
+  "description": "The Lu Feld Conglomerate was a zaibatsu company owned by Lu Feld, an Underworld Emperor known as the 'Loan Shark King', or by the epithet of the 'God of Fortune'. By providing loans and funding to other endeavors, Lu Feld built a financial business empire across the world.\n\nSomewhere around 39 years ago, Lu Feld funded a scientific lab known as 'MADS'. The laboratory was located on a wandering ship that sailed across the seas, where several scientists gathered on it to perform clandestine and illegal research that the Government would otherwise not allow. It was originally composed by Vegapunk, Caesar Clown, Vinsmoke Judge, Scien, and Buckingham Stussy, the latter who freeloaded after losing her place in the Rocks after their defeat at God Valley. From her bloodline elements was created the first clone in modern history, also known as Stussy.\n\nLu Feld declared the laboratory as a 'pursuit of peace', though the reality is that it was being used to research weapons and other dangerous experiments. Vegapunk was the only one who earnestly tried to pursue creations for the good of humanity, which led to a meeting with the Five Elder Planets which caused MADS to be assimilated as an official Government research team for their own benefit. Only Vegapunk and Caesar remained however, with Scien and Stussy fleeing, and Judge proceeding to continue cloning technology in his country of Germa.\n\nLu Feld declared the laboratory as a 'pursuit of peace', though the reality is that it was being used to research weapons and other dangerous experiments. Vegapunk was the only one who earnestly tried to pursue creations for the good of humanity, which led to a meeting with the Five Elder Planets which caused MADS to be assimilated as an official Government research team for their own benefit. Only Vegapunk and Caesar remained however, with Scien and Stussy fleeing, and Judge proceeding to continue cloning technology in his country of Germa.",
+  "currentState": "Day 1. Disbanded as MADS's laboratory vessel years ago; the hull works Lu Feld's West Blue Underworld trade routes.",
+  "hull_profile": {
+    "slug": "medium-hull",
+    "referenceId": "01a1a1bf-1bad-7dc8-b52c-99c9b5e99c2f",
+    "fileTypeSlug": "ship-hull-profile"
+  },
+  "ship_materials": 0,
+  "current_location": "West Blue — working the Underworld trade routes"
+}

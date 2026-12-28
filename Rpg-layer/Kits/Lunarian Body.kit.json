@@ -1,0 +1,148 @@
+{
+  "$craft": {
+    "referenceId": "01a1b667-e610-7348-9859-bb4b7bbf3a76"
+  },
+  "name": "Lunarian Body",
+  "notes": "A body, not a style: a Lunarian is born, not made — this cannot be bought, taught or trained into. Grant only the conservative, broadly established gifts the traits and Mastery state; exotic flame applications, a regeneration that once saved them at a dramatic moment, and exactly how far flight truly goes all stay GM-adjudicated permissions rather than guarantees. This is a rare, hunted bloodline — its arrival in play is an event.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "lunarian"
+  ],
+  "fruit_type": "",
+  "techniques": [],
+  "description": "The Lunarian Body is the blood of the ancient, near-extinct people the World Government once hunted into memory — the race said to be the gods. A body that carries flame, endures beyond flesh, and bears back-wings that can lift it skyward. Only the body properties actually established for the character apply; the rest stays a permission the GM holds.",
+  "source_type": "body-source",
+  "requirements": "Represents the body itself, not training: it cannot be bought, learned, or trained into. A character born Lunarian has this bloodline, and it arrives in play as a rare and consequential fact.",
+  "weakness_text": "The flame never goes out and the pride runs just as hot. Lunarians are a hunted and near-extinct people, and the unquenchable flame marks them; bait it — taunt the blood, sneer at the lost race, call them gods-touched or gods-forsaken — and they abandon caution to answer. The granted Flaw reflects the short fuse that comes with the burn.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Direct your flame to change a fight or situation — not just flare, but command.",
+      "unlocks": "Skill Living Flame (Unquenchable Flame); Proficiency (Athletic) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Take to the air and fight or travel there.",
+      "unlocks": "Skill Fly; Proficiency (Athletic) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Drive your body back from ruin — a wound that should have stopped anyone, sealed and fought on.",
+      "unlocks": "Skill Fast Healing; Proficiency (Athletic) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Be recognized — by foe and witness — as one of the last true Lunarians, master of the blood's gifts.",
+      "unlocks": "Skill Style Mastery (Lunarian Body)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "regeneration",
+        "referenceId": "10d9d10c-0629-5972-909f-9bc4fe33f2b7",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "living-flame",
+        "referenceId": "01a18c68-1962-7338-b9e9-3f07f8d1d3f7",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Unquenchable Flame",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fast-healing",
+        "referenceId": "8dd6bbc3-740f-51ee-85a2-ca85e92fe4b0",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Lunarian Body",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "hot-blooded",
+        "referenceId": "01a1a1b7-2485-74ec-a769-cb683574b950",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Remarks about the unquenchable flame or the near-extinction of the Lunarian people"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8630275f-b216-4e35-b876-51f29f6a492a"
+  },
+  "unlocks_modifiers": [
+    "light-zone"
+  ]
+}

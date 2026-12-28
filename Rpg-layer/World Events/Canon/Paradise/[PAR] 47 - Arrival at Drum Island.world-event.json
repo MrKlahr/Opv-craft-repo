@@ -1,0 +1,74 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-8cbe-7830-96be-345585255827",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 47 - Arrival at Drum Island",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6a9890e8-b9bf-4682-96d4-0ae7747ae893"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": {
+    "slug": "drum-island",
+    "referenceId": "019ec250-45d7-7700-916c-1bdc8233d55c",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 47,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Arrived at Drum Island after 2-3 days sailing from Little Garden. Nami critically ill with fever.",
+  "predecessor": {
+    "slug": "par-46-departure-for-drum-island",
+    "referenceId": "019f8b7c-8cc7-714c-b741-987762b71e27",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Arrived at Drum Island after 2-3 days sailing from Little Garden. Nami critically ill with fever.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 47,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Arrived at Drum Island after 2-3 days sailing from Little Garden.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Drum Island"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "nami",
+      "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

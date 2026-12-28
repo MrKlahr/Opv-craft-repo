@@ -1,0 +1,373 @@
+{
+  "$craft": {
+    "referenceId": "01a22cf2-85ca-7310-ad79-aeafec7aa024"
+  },
+  "name": "The Five Families Wait For Bege To Leave The West Blue",
+  "hooks": [
+    {
+      "hook": "A huge man with a gun for an arm stands on a gangway, counting crates out loud, and the delivery crew is sweating.",
+      "source": "Development 2",
+      "available": false,
+      "availability_condition": "At the Fire Tank's anchorage while ammunition is being loaded."
+    },
+    {
+      "hook": "A port owner pays protection money twice in one day, once to men in pressed suits and once to men who say the suits will be gone soon.",
+      "source": "Development 3",
+      "available": false,
+      "availability_condition": "In any port Bege controls, before he sails."
+    },
+    {
+      "hook": "Black carriages pull up at a guarded mansion on a hill; five chairs are set at the table and one has been taken away.",
+      "source": "Development 4",
+      "available": false,
+      "availability_condition": "Near the Gathering Mansion when the heads meet."
+    },
+    {
+      "hook": "Happo Navy warships under Kano's flag cross the bay, and a weeping old man with a flattened head stands on the bow.",
+      "source": "Truth 4",
+      "available": false,
+      "availability_condition": "In or near Kano's waters."
+    },
+    {
+      "hook": "Divers in a lake on Ohara bring up waterlogged books, and a shopkeeper on the shore writes their names down.",
+      "source": "Development 7",
+      "available": false,
+      "availability_condition": "At Ohara, near the ruins."
+    },
+    {
+      "hook": "A polite pale man asks a sheriff's office about an old case, and the next morning its locked records room is open and empty.",
+      "source": "Development 6",
+      "available": false,
+      "availability_condition": "In a West Blue town before Development 6 occurs."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cc9bfbf3-938a-40a8-b57c-4516cb7232d7"
+  },
+  "scale": "adventure",
+  "truth": "GM-ONLY.\n\n1 THE FIVE FAMILIES. Five great criminal families split the West Blue's underworld between them and met at the Gathering Mansion. Capone Bege, young and ruthless, began assassinating their heads, became a family head himself and took the name 'Gang'. The families that are left hate him and fear him.\n\n2 THE FIRE TANK. Bege's Shiro Shiro no Mi makes his body a castle: his soldiers, cannons and horses live inside him and come out of a door in his chest. He runs the Fire Tank Pirates as a Family, with Vito as his talker and Gotti as his fist, and he is leaving for the Grand Line. At Day 1 he is loading ammunition, and the delivery has been shorted. In canon he reaches Sabaody (Day 121), later joins Big Mom's crew and tries to kill her at Whole Cake Island (Day 917). The Secret 'Bege Means To Kill Big Mom' holds that.\n\n3 THE PRESSURE. The surviving families have shorted his ammunition to test him, and their heads mean to meet at the Gathering Mansion and agree one thing: the night the Fire Tank sails, they take back every port and kill everyone who worked for Bege. Port owners already pay two sides.\n\n4 KANO. Kano Country is a mountain kingdom whose fleet, the Happo Navy, is a thousand fighters trained in Hasshoken, a martial art that sends shockwaves through what it strikes. The leader's seat passes by number. Sai is the thirteenth leader. His grandfather Chinjao, the twelfth, once pierced the ice of a frozen sea with his drill-shaped head; Garp punched it flat, a treasure under the ice was lost, and Chinjao has wept about it for decades. The Happo Navy behaves like a pirate house but serves Kano's throne (King Ramen). At Day 1 Sai leads its main fleet in the New World; the ships at home guard Kano's waters, with old Chinjao aboard. A family war that spills into Kano's waters meets them.\n\n5 OHARA. Twenty years ago the scholars of Ohara were burned out by a Buster Call for studying the Void Century. Professor Clover and Olvia died; Olvia's daughter Robin escaped with a 79,000,000 bounty at eight; Vice Admiral Saul hid and lives. The Secrets 'Ohara Was Burned For What It Read' and 'Saul Lived, and So Did the Library' hold it. The ruins are watched. Robin joins Luffy at Alabasta (canon Day 50).\n\n6 OTHERS. Laffitte, once a West Blue sheriff exiled for killing too freely, drifts between ports and will join Teach before Jaya. Morley runs the Revolutionary Army's western front and moves the ground under kingdoms that crush their people.\n\n7 IF NOBODY ACTS. Bege leaves, the family war burns his old ports, Laffitte vanishes, and Chinjao waits for a grudge to come to him (Dressrosa, Day 883). Possible endings (none decided): the pact is exposed and Bege strikes first; a port stays neutral; the families are turned on each other; Kano's navy shuts its waters. A young crew cannot fight Bege or the Happo Navy's masters; it can carry warnings, change sides and protect a port.",
+  "actors": [
+    {
+      "goal": "Take his Family into the Grand Line rich and armed, and one day sit among the Emperors.",
+      "actor": {
+        "slug": "bege",
+        "referenceId": "019f9f64-e39f-7609-b7ac-92e9440826e0",
+        "fileTypeSlug": "character"
+      },
+      "knows": "His own ledger: every debt, every enemy, which family is weakest.",
+      "limit": "He is level 20 and strong, but he cannot be in every port once he leaves.",
+      "assumes": "Fear of him will outlast his ship's wake.",
+      "current_plan": "Load ammunition, name his men in each port, and sail when the books are closed."
+    },
+    {
+      "goal": "Keep Bege's business running and his enemies talking.",
+      "actor": {
+        "slug": "vito",
+        "referenceId": "16b27500-225c-570c-b838-130774ca7cff",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Who supplies the Fire Tank and who owes what.",
+      "limit": "He talks first and shoots second.",
+      "assumes": "Every family has a man who can be bought.",
+      "current_plan": "Trace who shorted the ammunition."
+    },
+    {
+      "goal": "Make betrayal of the Family expensive.",
+      "actor": {
+        "slug": "gotti",
+        "referenceId": "ce719724-0098-5734-8aca-8c6c57700bcb",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The ammunition count is short.",
+      "limit": "He has no patience for talk.",
+      "assumes": "Somebody paid the delivery crew.",
+      "current_plan": "Stand on the gangway and count every crate."
+    },
+    {
+      "goal": "Get his revenge on Garp, or on Garp's blood.",
+      "actor": {
+        "slug": "chinjao",
+        "referenceId": "887504c9-723e-5d61-b346-e2071e153c30",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Hasshoken; the Happo Navy's every ship and debt; Garp's face.",
+      "limit": "He is old, retired and level 23, and his drill is gone.",
+      "assumes": "Garp's family will cross his path one day.",
+      "current_plan": "Haunt the Happo Navy's decks with his grudge and his tears."
+    },
+    {
+      "goal": "Lead the Happo Navy well and earn the respect his grandfather never gives him.",
+      "actor": {
+        "slug": "sai",
+        "referenceId": "4755da75-36a0-5824-b9bf-5c993894d034",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Kano's waters; the fleet's thousand fighters.",
+      "limit": "He serves Kano's throne and must keep the fleet together.",
+      "assumes": "Strength is shown by keeping your word.",
+      "current_plan": "Command the main fleet in the New World. He hears of the West Blue's war only by letter, and orders the home ships to keep Kano's waters closed to it."
+    },
+    {
+      "goal": "Free the West Blue's people from the kings who crush them.",
+      "actor": {
+        "slug": "morley",
+        "referenceId": "019f9f64-e39f-7609-b7ad-4e74bebc6eb1",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Which kingdoms are close to breaking; the families' ports smuggle for anyone.",
+      "limit": "The Army moves in secret; Morley strikes only where Dragon agrees.",
+      "assumes": "The families' war will make recruits.",
+      "current_plan": "Run the western front and watch which kingdom to move next."
+    },
+    {
+      "goal": "Find a master worth following.",
+      "actor": {
+        "slug": "laffitte",
+        "referenceId": "019f9f64-e39f-7609-b7ad-3be574e7dc2d",
+        "fileTypeSlug": "character"
+      },
+      "knows": "How to get into any room; how to hypnotise a guard.",
+      "limit": "He has no crew and no flag.",
+      "assumes": "The world is about to change hands.",
+      "current_plan": "Drift between ports until Teach calls, then join him."
+    }
+  ],
+  "places": [
+    {
+      "slug": "west-blue",
+      "referenceId": "019eac9b-0803-7ac8-941b-89f703adf78c",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "five-great-families-of-the-west-gathering-mansion",
+      "referenceId": "019f871b-b551-7c00-bf1d-75fdf3b97bf6",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "kano-country",
+      "referenceId": "019f8729-bcbf-7068-92bb-cdf4e563352e",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "ohara",
+      "referenceId": "019ec250-a72c-75c4-a945-a13c9835b810",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "ohara-library-ruins",
+      "referenceId": "01a2041c-4d3d-70df-b31b-b9d7a428e3de",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "ilisia-kingdom",
+      "referenceId": "019f8725-2ebd-7360-a19c-d53e8b7319ea",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "developing",
+  "premise": "The West Blue's underworld belonged to five great criminal families until a young muscleman named Capone Bege started killing their heads. Now Bege, the man who is a castle, is loading guns for the Grand Line, and the surviving families are counting the days until he leaves. Kano Country's Happo Navy guards its own waters with fists that shake stone. And the burned island of Ohara still lies in the West Blue, where reading the wrong stone is a crime.",
+  "purpose": "conflict",
+  "factions": [
+    {
+      "slug": "fire-tank-pirates",
+      "referenceId": "019fb48a-73f1-72dc-a7de-9b753aa94a4c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "happo-navy",
+      "referenceId": "441bcec3-33f8-5d25-942f-456a21a6852f",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "revolutionary-army",
+      "referenceId": "019f9f64-e39f-7609-b7ae-019f10b397cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "cipher-pol",
+      "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Canon place in the story: none of the canon chapters happen in the West Blue; its people meet the Straw Hats elsewhere (Robin at Alabasta, Bege at Sabaody, Chinjao at Dressrosa). Canon is a clock, not a script: every step below needs its own cause.\n\nSTATS: Bege's soldiers are Fire Tank Soldier (Monster, level 8); the families' men are Hired Blade, Hired Thug and Smuggler; the local Marines are Marine Officers (Monster) with Marine Sergeant; Happo Navy fighters are Martial Artist; watchers at Ohara are Cipher Pol Informant. The named actors are level 15 to 23: never a fight for a young crew.\n\nHIDDEN TRUTHS: the Secret files Bege Means To Kill Big Mom, Ohara Was Burned For What It Read and Saul Lived, and So Did the Library hold who knows what. Clover and Olvia are dead: their files are history. The family heads and King Ramen of Kano have no files: name them in text only. Record every disclosure there.\n\nCHAIN: the boss leaving is Bege with Vito and Gotti; the rivals are the surviving family heads; the wall is Kano's Happo Navy; the watchers are Cipher Pol at Ohara; the wild cards are Laffitte and Morley; the victims are the ports between.",
+  "characters": [
+    {
+      "slug": "bege",
+      "referenceId": "019f9f64-e39f-7609-b7ac-92e9440826e0",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "vito",
+      "referenceId": "16b27500-225c-570c-b838-130774ca7cff",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "gotti",
+      "referenceId": "ce719724-0098-5734-8aca-8c6c57700bcb",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "chinjao",
+      "referenceId": "887504c9-723e-5d61-b346-e2071e153c30",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sai",
+      "referenceId": "4755da75-36a0-5824-b9bf-5c993894d034",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "morley",
+      "referenceId": "019f9f64-e39f-7609-b7ad-4e74bebc6eb1",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "laffitte",
+      "referenceId": "019f9f64-e39f-7609-b7ad-3be574e7dc2d",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "description": "The West Blue at Day 1: Bege's Fire Tank settles its accounts before the Grand Line, the Five Families plan to take their ports back, Kano's Happo Navy and its grudge-bound old leader, Laffitte on the move, and the ruins of Ohara.",
+  "source_kind": "authored",
+  "canon_events": [
+    {
+      "slug": "par-50-nico-robin-joins-the-crew",
+      "referenceId": "019f8b7c-ae04-7bf0-a08b-c8aa06d25761",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-66-robin-wants-to-live",
+      "referenceId": "019f8b7c-dee3-78f0-961a-b055177e5db8",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-74-banaro-island-ace-finds-blackbeard",
+      "referenceId": "019fa38e-eb8d-761f-959d-77311c416ac9",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-121-encounter-with-the-eleven-supernovas",
+      "referenceId": "019f8b7c-9e64-7f60-92e5-aa835bcc72d3",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "dre-883-the-colosseum",
+      "referenceId": "019f8b7c-7582-7b5c-b9c7-7fb617be591c",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "wcr-917-the-assassination-attempt",
+      "referenceId": "019f8b80-8f5d-7604-b589-ff9d59c4741d",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Record who talked and which family paid. Bege answers as a Family does: an example is made in the next port. The other families learn he knows.",
+    "Record who is named. Every name on that list becomes a target for the families the night the Fire Tank leaves.",
+    "Record the pact and who knows it. If Bege learns it in time, he strikes the Mansion first; if not, the ports burn after he leaves.",
+    "Record what he leaves behind. The family war starts in his old ports within days unless something has broken the pact.",
+    "Record the town he leaves. He takes nothing and no one with him; a guarded room somewhere is found open and empty.",
+    "Record who is taken. The Government still treats Ohara's knowledge as a crime twenty years later.",
+    "Record the meeting. In canon Luffy's Haki restores Chinjao's head and ends the grudge."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "bege",
+        "referenceId": "019f9f64-e39f-7609-b7ac-92e9440826e0",
+        "fileTypeSlug": "character"
+      },
+      "action": "Anchor the Fire Tank at a West Blue anchorage and load ammunition for the voyage into the Grand Line.",
+      "status": "occurred",
+      "condition": "Starting fact.",
+      "consequence": "Already established before Day 1; acknowledgment only. No new deal or killing is created by this row."
+    },
+    {
+      "actor": {
+        "slug": "gotti",
+        "referenceId": "ce719724-0098-5734-8aca-8c6c57700bcb",
+        "fileTypeSlug": "character"
+      },
+      "action": "Find the ammunition delivery short and beat the truth out of the delivery crew while Vito traces who paid them to short it.",
+      "status": "prepared",
+      "condition": "The count really is short and someone in the delivery crew talks.",
+      "consequence": "Record who talked and which family paid. Bege answers as a Family does: an example is made in the next port. The other families learn he knows."
+    },
+    {
+      "actor": {
+        "slug": "fire-tank-pirates",
+        "referenceId": "019fb48a-73f1-72dc-a7de-9b753aa94a4c",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Name the men who will run Bege's ports and collect his debts after he leaves, and make the port owners swear to them.",
+      "status": "prepared",
+      "condition": "Bege still holds his territory and has not yet sailed.",
+      "consequence": "Record who is named. Every name on that list becomes a target for the families the night the Fire Tank leaves."
+    },
+    {
+      "actor": {
+        "slug": "vito",
+        "referenceId": "16b27500-225c-570c-b838-130774ca7cff",
+        "fileTypeSlug": "character"
+      },
+      "action": "Learn that the surviving family heads met at the Gathering Mansion and agreed to take back every port the night the Fire Tank sails, then tell Bege.",
+      "status": "prepared",
+      "condition": "The heads actually meet, and someone at the Mansion can be bought, frightened or overheard.",
+      "consequence": "Record the pact and who knows it. If Bege learns it in time, he strikes the Mansion first; if not, the ports burn after he leaves."
+    },
+    {
+      "actor": {
+        "slug": "bege",
+        "referenceId": "019f9f64-e39f-7609-b7ac-92e9440826e0",
+        "fileTypeSlug": "character"
+      },
+      "action": "Sail out of the West Blue for Reverse Mountain with his crew inside him and his castle-body full of guns.",
+      "status": "prepared",
+      "condition": "Bege's business is settled or he decides it can wait. In canon he is at Sabaody by Day 121.",
+      "consequence": "Record what he leaves behind. The family war starts in his old ports within days unless something has broken the pact."
+    },
+    {
+      "actor": {
+        "slug": "laffitte",
+        "referenceId": "019f9f64-e39f-7609-b7ad-3be574e7dc2d",
+        "fileTypeSlug": "character"
+      },
+      "action": "Leave the West Blue on wings by night to join Marshall D. Teach's small crew.",
+      "status": "prepared",
+      "condition": "Before canon Day 56: Laffitte is with Teach at Jaya and at Banaro (canon Day 74).",
+      "consequence": "Record the town he leaves. He takes nothing and no one with him; a guarded room somewhere is found open and empty."
+    },
+    {
+      "actor": {
+        "slug": "cipher-pol",
+        "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Arrest a scholar, a diver or a treasure hunter caught digging in Ohara's ruins or reading old stone.",
+      "status": "prepared",
+      "condition": "Someone actually digs at Ohara or speaks of Poneglyphs, and a Cipher Pol Informant sees or hears it.",
+      "consequence": "Record who is taken. The Government still treats Ohara's knowledge as a crime twenty years later."
+    },
+    {
+      "actor": {
+        "slug": "chinjao",
+        "referenceId": "887504c9-723e-5d61-b346-e2071e153c30",
+        "fileTypeSlug": "character"
+      },
+      "action": "Go to the Dressrosa Colosseum to take revenge on Garp through Garp's grandson.",
+      "status": "prepared",
+      "condition": "Luffy is known as Garp's grandson (canon Day 70 onward) and the tournament for Ace's fruit is held (canon Day 883).",
+      "consequence": "Record the meeting. In canon Luffy's Haki restores Chinjao's head and ends the grudge."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1,
+  "campaign_connection": "The West Blue is off the Straw Hats' route (pace 24 for an arriving crew). It is a starting place for any character born there: a port kid who ran errands for the Fire Tank, a Hasshoken student of Kano, an Ohara survivor's relative or a young scholar. It touches Robin's past, Bege's future and Chinjao's grudge against the Monkey family."
+}

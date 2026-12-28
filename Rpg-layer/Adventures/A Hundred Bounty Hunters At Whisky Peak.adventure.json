@@ -1,0 +1,294 @@
+{
+  "$craft": {
+    "referenceId": "e46ccce6-2062-53bd-bf3a-42d3fc814a86"
+  },
+  "name": "A Hundred Bounty Hunters At Whisky Peak",
+  "hooks": [
+    {
+      "hook": "The whole town is on the quay cheering before the anchor is down, and nobody asks the crew's business.",
+      "source": "Development 1",
+      "available": false,
+      "availability_condition": "A ship with a pirate flag or a known bounty comes into the harbour."
+    },
+    {
+      "hook": "The spines on the great cactus rocks are grave markers, far more of them than the town has houses.",
+      "source": "The cemetery",
+      "available": false,
+      "availability_condition": "Someone looks closely at the cactus rocks or climbs them."
+    },
+    {
+      "hook": "The townspeople keep every cup full and never finish their own; several wear weapons under festival clothes.",
+      "source": "Development 2",
+      "available": false,
+      "availability_condition": "A character who stays sober watches the banquet."
+    },
+    {
+      "hook": "An otter in a spotted coat and a vulture in a flight cap sit on a rooftop; the otter is sketching faces.",
+      "source": "Development 3",
+      "available": false,
+      "availability_condition": "The Unluckies have arrived with Mr. 0's order."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c81c102c-e7e6-476e-9f57-7cd6bd7da615"
+  },
+  "scale": "adventure",
+  "truth": "GM-ONLY.\n\n1. ORIGIN (before Day 1): Whisky Peak is a Baroque Works frontier station. Its hundred or so townspeople are all company bounty hunters, led by four Frontier Agents: Mr. 8 with Miss Monday, and Mr. 9 with Miss Wednesday. One Log Pose route from Twin Capes ends here, so crews arrive tired and fresh off Reverse Mountain.\n2. THE TRICK: the town cheers each crew ashore, the mayor 'Igarappoi' (Mr. 8) gives a banquet, and when the crew is drunk or asleep the town takes them for their bounties, alive where it can. The money goes up to the company. Crews that fought are under the grave markers on the cactus rocks. Nobody here knows who Mr. 0 is: they know codenames, and that the company promises its agents rank in a country of its own.\n3. THE HIDDEN LAYER: Mr. 8 is Igaram, captain of Alabasta's royal guard, and Miss Wednesday is Princess Nefertari Vivi. They joined two years ago to find who is destroying their country and are close to the boss's name and face. Mr. 9 and Miss Monday do not know.\n4. THE COMPANY'S CHECK: Mr. 13 and Miss Friday (the Unluckies) carry Mr. 0's orders and watch his agents. Once they report that two agents know the boss's identity, Mr. 0 sends Mr. 5 and Miss Valentine to kill both. The order names Mr. 8 and Miss Wednesday as the princess and her guard, so the whole town learns who they are.\n5. WHAT EACH SIDE WANTS: the town wants the bounty. Mr. 9 and Miss Monday want a clean capture and promotion. Igaram wants the princess alive and home with what they know. Vivi wants to reach Alabasta before the Rebel Army marches. Mr. 5 and Miss Valentine want two bodies and no witnesses. Miss All Sunday wants a look at whoever is now carrying the princess.\n6. THE WAY OUT: Igaram's plan is a decoy. He sails dressed as the princess, with dummies of her escort, on the fast route by Eternal Pose, while Vivi goes the slow way by Log Pose with a crew strong enough to guard her. He promises a great reward from a treasury that is in truth nearly empty. Miss All Sunday sinks the decoy in sight of the harbour; whether Igaram lives is not decided here. She may then board the crew's ship alone and offer an Eternal Pose to an island just short of Alabasta, to see what they do with it.\n7. IF NOBODY INTERFERES: the crew is taken in the night, or fights its way out and sails. Later the order arrives and Igaram dies buying Vivi a boat, or both die.\n8. NEVER DECIDED: who wins the night, whether Vivi is believed, whether she sails with the crew, whether she says Mr. 0's name aloud (if she does, the Unluckies note who heard it), and whether Mr. 9 and Miss Monday stay with the company once it comes to kill their partners.",
+  "actors": [
+    {
+      "goal": "Take the crew for its bounty and earn a promotion.",
+      "actor": {
+        "slug": "mr-9",
+        "referenceId": "019f3169-24f6-7d78-95a6-f0dca3fb315a",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The station's routine and his partner's fighting style; nothing of who she is.",
+      "limit": "He is brave only in numbers and loyal to his partner before the company.",
+      "assumes": "Every crew that lands is tired, greedy and easy.",
+      "current_plan": "Play the grateful host until the mayor's signal, then lead the capture."
+    },
+    {
+      "goal": "Hold the banquet hall and break whoever resists.",
+      "actor": {
+        "slug": "miss-monday",
+        "referenceId": "019f33b1-cdbc-73a4-9bb0-327e12a2e590",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The town's signals and where every agent stands.",
+      "limit": "She will not hand a friend to the company's killers.",
+      "assumes": "Strength settles it.",
+      "current_plan": "Pour drinks, watch the strongest guest, hit first when the signal comes."
+    },
+    {
+      "goal": "Get the princess home alive with the truth about Baroque Works.",
+      "actor": {
+        "slug": "mr-8",
+        "referenceId": "019f331b-50a5-7858-9ca2-4f4e439fd915",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The station from inside, two years of the company's methods, and that it has a single hidden head.",
+      "limit": "He will die before she does, and he cannot fight an Officer Agent.",
+      "assumes": "A strong crew can be bought with a promise of reward.",
+      "current_plan": "Keep his cover as Mr. 8; if it breaks, find Vivi an escort and sail as her decoy."
+    },
+    {
+      "goal": "Reach Alabasta before the rebellion marches and stop the war.",
+      "actor": {
+        "slug": "miss-wednesday",
+        "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+        "fileTypeSlug": "character"
+      },
+      "knows": "That Baroque Works means to take her country; the name behind Mr. 0 once she has it.",
+      "limit": "She cannot let people be killed in front of her to keep her cover.",
+      "assumes": "She must carry this alone and nobody should die for her.",
+      "current_plan": "Stay Miss Wednesday as long as it holds, then run for a ship."
+    },
+    {
+      "goal": "Kill the two agents who learned the boss's identity, and anyone they told.",
+      "actor": {
+        "slug": "mr-5",
+        "referenceId": "019f33b1-0882-7d58-bca7-fd380a4e7c25",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Only his order and the two names on it.",
+      "limit": "He underrates anyone without a number.",
+      "assumes": "Frontier Agents and stray pirates are no danger to an Officer Agent.",
+      "current_plan": "Land at night with Miss Valentine, walk through the town, finish it before morning."
+    },
+    {
+      "goal": "Finish the job with Mr. 5 and stay in favour.",
+      "actor": {
+        "slug": "miss-valentine",
+        "referenceId": "019f33b0-d82d-77e4-838e-1f7ba5705cdd",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The order.",
+      "limit": "She leaves when her partner falls.",
+      "assumes": "Her partner's bombs and her weight will be enough.",
+      "current_plan": "Float above the fight and drop on whoever is pinned."
+    },
+    {
+      "goal": "See for herself who is carrying the princess, and close the decoy's route.",
+      "actor": {
+        "slug": "robin",
+        "referenceId": "019f33af-f53e-7868-bf13-a54cdf54d0b5",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Mr. 0's face and aim, the order, the decoy.",
+      "limit": "She is not there to fight and will leave rather than be forced to.",
+      "assumes": "This crew will die at the next island like the rest.",
+      "current_plan": "Sink the decoy, then board the crew's ship alone with an Eternal Pose as a test."
+    }
+  ],
+  "places": [
+    {
+      "slug": "whisky-peak",
+      "referenceId": "019ec254-afe1-7e80-bdf8-c61d7f92a489",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "whisky-peak-banquet-hall",
+      "referenceId": "019f3438-7339-7084-a352-a801e7902225",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "whisky-peak-cactus-garden",
+      "referenceId": "019f347b-59ec-7f24-b230-6d7ee5b43dbe",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "dormant",
+  "premise": "Whisky Peak welcomes every pirate crew off Reverse Mountain with cheering crowds, music and a free banquet. The cemetery on its cactus rocks is bigger than the town.",
+  "purpose": "mixed",
+  "factions": [
+    {
+      "slug": "baroque-works",
+      "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "alabasta-royal-family",
+      "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Canon place in the story: [PAR] 43 (Arrival at Whisky Peak, Whisky Peak ambush, Departure for Little Garden). Canon is a clock, not a script: every step below needs its own cause.\n\nSTATS: townspeople are Whisky Peak Agent (Monster), fought as flunkies in waves; the named agents have Character files. Mr. 5 and Miss Valentine are a real fight for a new crew.\n\nHIDDEN TRUTHS: the Secret files Miss Wednesday Is Princess Vivi and Crocodile Is Mr. 0 hold who knows what. Nobody at the station can name Crocodile. Record every disclosure there.\n\nCHAIN: backer Crocodile (Mr. 0); middlemen Miss All Sunday and the Unluckies; enforcers Mr. 5 and Miss Valentine; station crew Mr. 9, Miss Monday and the town; hidden allies Igaram and Vivi; victims every crew that lands. Sister Adventures: Mr. 3 Spoils The Giants' Duel (the next island on the Log Pose route) and The Drought Crocodile Sells (what all of it is for).\n\nIF VIVI SAILS WITH THE CREW: add Vivi and Karoo to the On Ship tracker's Crew & Stations as passengers so rations count them. She is an ally aboard, not a party member, unless the story has her join.",
+  "characters": [
+    {
+      "slug": "miss-wednesday",
+      "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-8",
+      "referenceId": "019f331b-50a5-7858-9ca2-4f4e439fd915",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "karoo",
+      "referenceId": "019f468c-7d15-7f50-9d96-c663818283fb",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-9",
+      "referenceId": "019f3169-24f6-7d78-95a6-f0dca3fb315a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-monday",
+      "referenceId": "019f33b1-cdbc-73a4-9bb0-327e12a2e590",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-5",
+      "referenceId": "019f33b1-0882-7d58-bca7-fd380a4e7c25",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-valentine",
+      "referenceId": "019f33b0-d82d-77e4-838e-1f7ba5705cdd",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "robin",
+      "referenceId": "019f33af-f53e-7868-bf13-a54cdf54d0b5",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "hidden",
+  "description": "A frontier town that feasts every pirate crew that lands, and what its hundred smiling hosts do after dark.",
+  "related_arc": {
+    "slug": "paradise-the-princess-and-mr-0",
+    "referenceId": "f30aea60-3a39-5125-8523-6286d6357c3e",
+    "fileTypeSlug": "arc"
+  },
+  "source_kind": "authored",
+  "canon_events": [
+    {
+      "slug": "par-43-arrival-at-whisky-peak",
+      "referenceId": "019f8b7c-6591-79c8-bebe-fb7b5fcdd14c",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-43-whisky-peak-ambush",
+      "referenceId": "019f8b7c-6580-725c-8e4f-1ad77bd2dac6",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-43-departure-for-little-garden",
+      "referenceId": "019f8b7c-659c-779c-af18-e3e6531ce3ae",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-42-miss-wednesdays-true-identity-revealed",
+      "referenceId": "019f8b7c-57ff-73f0-b3c0-02fc9ba1a818",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Record who was captured, killed, spared or won over in the night. The town is not wiped out unless that is played.",
+    "Vivi's and Igaram's cover breaks only when the order is read out or one of them says it.",
+    "Igaram's death needs a body or a witness; otherwise he is missing.",
+    "Faces the Unluckies sketched reach Mr. 0: from then on Baroque Works knows the crew, and who heard his name."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "baroque-works",
+        "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The town cheers the ship in and Mayor Igarappoi invites the whole crew to a banquet in their honour.",
+      "status": "prepared",
+      "condition": "A pirate crew, or any ship with a bounty aboard, anchors at Whisky Peak.",
+      "consequence": "The crew is fed and flattered. Anyone who stays sober or walks the town can meet the hooks."
+    },
+    {
+      "actor": {
+        "slug": "mr-9",
+        "referenceId": "019f3169-24f6-7d78-95a6-f0dca3fb315a",
+        "fileTypeSlug": "character"
+      },
+      "action": "At the mayor's signal the town draws weapons on the crew to take them for the bounty.",
+      "status": "prepared",
+      "condition": "Most of the crew is asleep, drunk or scattered after the banquet, and the town still thinks them worth the price.",
+      "consequence": "A night fight against Whisky Peak Agents in waves, led by the four Frontier Agents. A crew that never dropped its guard meets an open ambush instead, at worse odds for the town."
+    },
+    {
+      "actor": {
+        "slug": "mr-5",
+        "referenceId": "019f33b1-0882-7d58-bca7-fd380a4e7c25",
+        "fileTypeSlug": "character"
+      },
+      "action": "The Unluckies deliver Mr. 0's order, and Mr. 5 and Miss Valentine land to kill Mr. 8 and Miss Wednesday.",
+      "status": "prepared",
+      "condition": "Vivi and Igaram have learned who Mr. 0 is, or are about to, and the Unluckies have had time to report it.",
+      "consequence": "The town learns Miss Wednesday is the princess of Alabasta. Mr. 9 and Miss Monday must choose between the company and their partners. Vivi runs for the harbour."
+    },
+    {
+      "actor": {
+        "slug": "mr-8",
+        "referenceId": "019f331b-50a5-7858-9ca2-4f4e439fd915",
+        "fileTypeSlug": "character"
+      },
+      "action": "Igaram asks the crew to carry the princess home by the Log Pose route and sails as her decoy.",
+      "status": "prepared",
+      "condition": "The crew has protected Vivi or shown it can, and Igaram is alive and free to ask.",
+      "consequence": "If they agree, Vivi and Karoo come aboard. Miss All Sunday sinks the decoy offshore, then may board the crew's ship alone with her Eternal Pose offer."
+    },
+    {
+      "actor": {
+        "slug": "baroque-works",
+        "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The station takes the next crew, and the order against the two traitors is carried out with nobody in the way.",
+      "status": "prepared",
+      "condition": "The crew sails on without learning who Miss Wednesday is, or never lands.",
+      "consequence": "Weeks later word reaches Alabasta that the princess is dead or missing. The Drought Crocodile Sells loses its strongest witness."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1
+}

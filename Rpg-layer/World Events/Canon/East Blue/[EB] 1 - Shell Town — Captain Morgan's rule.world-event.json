@@ -1,0 +1,91 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-f851-759c-9ece-dbbcc84c6b13",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 1 - Shell Town — Captain Morgan's rule",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/cf90f5f2-0872-4e4d-9a87-235722816cfa"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Acknowledge existing Day-1 rule and sentence without repeating arrest, injury or resetting hunger. Later liberation overrides this tableau."
+    }
+  ],
+  "subject": {
+    "slug": "morgan",
+    "referenceId": "019eeba8-329a-7b18-934d-6746b7c3a387",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "shell-town",
+    "referenceId": "019eb7e7-b61c-7e80-ad52-c98269499d10",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 1,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Marine Captain \"Axe-Hand\" Morgan controls Shell Town through fear. Roronoa Zoro is arrested and tied to a post in the training grounds, sentenced to 30 days without food.",
+  "description": "Captain Axe-Hand Morgan rules Shell Town through fear. Roronoa Zoro is imprisoned and tied to a post.",
+  "predecessor": null,
+  "source_notes": "Original story (canon, not this game): Marine Captain \"Axe-Hand\" Morgan controls Shell Town through fear. Roronoa Zoro is arrested and tied to a post in the training grounds, sentenced to 30 days without food.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 1,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Acknowledge existing Day-1 rule and sentence without repeating arrest, injury or resetting hunger. Later liberation overrides this tableau. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "morgans-shell-town",
+      "referenceId": "01a01412-ef3c-72f0-82a3-f17c0a702c73",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "causes": [
+    {
+      "condition": "Morgan retains command and officers who can enforce his orders in Shell Town.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 1 - Shell Town — Captain Morgan's rule; re-read Captain Morgan, Roronoa Zoro, Helmeppo and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Zoro’s sentence remains in force only if he has not actually been freed, escaped or transferred; Helmeppo must be present to participate.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 1 - Shell Town — Captain Morgan's rule; re-read Captain Morgan, Roronoa Zoro, Helmeppo and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "153rd-marine-branch",
+      "referenceId": "019ef118-93ea-737c-ab13-92fe547beb5a",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "danger": {
+    "id": "morgans-watch",
+    "scale": "island",
+    "where": "shell-town",
+    "days": 4,
+    "chance": 0,
+    "threat": "Dormant",
+    "starts": "due",
+    "meet": "Morgan's Marines arrest anyone who speaks against the captain",
+    "faction": "153rd Marine Branch",
+    "ended_by": "[EB] 3 - Morgan Arc — Luffy and Zoro vs Morgan"
+  },
+  "cast": [
+    {
+      "slug": "zoro",
+      "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "helmeppo",
+      "referenceId": "019f058d-16f0-7154-a117-c4b755882530",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "019f1d7e-10fc-7f34-be83-abb0e7d6ef1c"
+  },
+  "name": "Arlong Pirate",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/40965d40-0652-4763-a916-b125395ab53f"
+  },
+  "level": 5,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fish-men fight best in or near water. They use the pool to retreat and ambush, diving then launching out to tackle opponents. On land they rely on raw strength — grappling, throwing, and pummeling. Groups of 2-3 work together, one restraining while others beat down. When Arlong is present, they fight with fanatical morale — they will not retreat unless he falls.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 8,
+    "mind": 3,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "arlong-pirate-fish-man-tail-sweep",
+        "referenceId": "01a1f047-603f-77a8-a5cd-2b69470b7d19",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "A fish-man crew member of the Arlong Pirates — stronger than any human sailor by virtue of birth alone. Their features vary (rays, groupers, eels, catfish), but all share webbed hands, gills, and a casual contempt for 'lower races.' They lounge around Arlong Park like kings, drinking, gambling, and tormenting any human unlucky enough to catch their attention. In water they're untouchable; on land they're merely deadly.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "threatRank": "Minor",
+  "home": [
+    {
+      "slug": "arlong-park",
+      "referenceId": "019ef5e4-36b6-76dc-ba8e-30cb6a047bf5",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

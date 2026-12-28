@@ -1,0 +1,422 @@
+{
+  "$craft": {
+    "referenceId": "01a19d31-36c3-7418-b1ae-76951571004c",
+    "metadata": {
+      "map": {
+        "grid": {
+          "mode": "square",
+          "color": "#d1d5db",
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "opacity": 0.3,
+          "cellSize": {
+            "unit": "m",
+            "value": 2
+          },
+          "snapTokens": true
+        },
+        "areas": [
+          {
+            "id": "4bae0002-20b7-504a-ad93-bd9d7ad4633a",
+            "label": "Passenger Carriage",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.29,
+                "y": 0.43
+              },
+              {
+                "x": 0.42,
+                "y": 0.43
+              },
+              {
+                "x": 0.42,
+                "y": 0.59
+              },
+              {
+                "x": 0.29,
+                "y": 0.59
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": "01a25816-88a4-73a5-9b3b-1e6c4dd39735"
+          },
+          {
+            "id": "63f12668-bef7-517e-a505-9cc73d81fa1e",
+            "exit": {
+              "to": null,
+              "kind": "other",
+              "when": "The train is stopped beside a station platform.",
+              "label": "step off at the current platform",
+              "direction": "out"
+            },
+            "label": "Passenger carriage boarding step",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.33,
+                "y": 0.54
+              },
+              {
+                "x": 0.39,
+                "y": 0.54
+              },
+              {
+                "x": 0.39,
+                "y": 0.6
+              },
+              {
+                "x": 0.33,
+                "y": 0.6
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "ae337b01-2450-5bc4-9b7f-4936cc6f9e6b",
+            "label": "Carriage Coupling",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.54,
+                "y": 0.49
+              },
+              {
+                "x": 0.55,
+                "y": 0.49
+              },
+              {
+                "x": 0.55,
+                "y": 0.55
+              },
+              {
+                "x": 0.54,
+                "y": 0.55
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "507021c1-3bc2-52db-9db2-ed4b716dd481",
+            "label": "Locomotive Dome",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.18,
+                "y": 0.475
+              },
+              {
+                "x": 0.1792388,
+                "y": 0.48456709
+              },
+              {
+                "x": 0.17707107,
+                "y": 0.49267767
+              },
+              {
+                "x": 0.17382683,
+                "y": 0.49809699
+              },
+              {
+                "x": 0.17,
+                "y": 0.5
+              },
+              {
+                "x": 0.16617317,
+                "y": 0.49809699
+              },
+              {
+                "x": 0.16292893,
+                "y": 0.49267767
+              },
+              {
+                "x": 0.1607612,
+                "y": 0.48456709
+              },
+              {
+                "x": 0.16,
+                "y": 0.475
+              },
+              {
+                "x": 0.1607612,
+                "y": 0.46543291
+              },
+              {
+                "x": 0.16292893,
+                "y": 0.45732233
+              },
+              {
+                "x": 0.16617317,
+                "y": 0.45190301
+              },
+              {
+                "x": 0.17,
+                "y": 0.45
+              },
+              {
+                "x": 0.17382683,
+                "y": 0.45190301
+              },
+              {
+                "x": 0.17707107,
+                "y": 0.45732233
+              },
+              {
+                "x": 0.1792388,
+                "y": 0.46543291
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 60
+        },
+        "walls": [
+          {
+            "id": "f461d363-a5e0-5cf6-bc4d-b67c1ca2698b",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.28,
+                "y": 0.43
+              },
+              {
+                "x": 0.31,
+                "y": 0.41
+              },
+              {
+                "x": 0.39,
+                "y": 0.41
+              },
+              {
+                "x": 0.42,
+                "y": 0.43
+              }
+            ]
+          },
+          {
+            "id": "8664a6a3-6147-5d51-b45b-0a8725d9b7e6",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.28,
+                "y": 0.58
+              },
+              {
+                "x": 0.32,
+                "y": 0.59
+              }
+            ]
+          },
+          {
+            "id": "1041ceb7-f5f4-5e7a-83c0-32291ef79fe0",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.4,
+                "y": 0.59
+              },
+              {
+                "x": 0.42,
+                "y": 0.57
+              }
+            ]
+          }
+        ],
+        "points": [],
+        "terrain": [
+          {
+            "id": "84a0af73-4c23-545a-9bde-a044a498c444",
+            "note": "Water: moving here costs double. Devil Fruit users sink. Run Fight with field {mover, effect:\"wet\", spaces} on entry.",
+            "type": "custom",
+            "color": "#567f91",
+            "label": "Water alongside the ship",
+            "shape": [
+              [
+                [
+                  {
+                    "x": 1,
+                    "y": 0
+                  },
+                  {
+                    "x": 1,
+                    "y": 0.52
+                  },
+                  {
+                    "x": 0.96,
+                    "y": 0.52
+                  },
+                  {
+                    "x": 0.95,
+                    "y": 0.43
+                  },
+                  {
+                    "x": 0.94,
+                    "y": 0.4
+                  },
+                  {
+                    "x": 0.43,
+                    "y": 0.4
+                  },
+                  {
+                    "x": 0.42,
+                    "y": 0.39
+                  },
+                  {
+                    "x": 0.28,
+                    "y": 0.39
+                  },
+                  {
+                    "x": 0.26,
+                    "y": 0.4
+                  },
+                  {
+                    "x": 0.1,
+                    "y": 0.4
+                  },
+                  {
+                    "x": 0.08,
+                    "y": 0.42
+                  },
+                  {
+                    "x": 0.04,
+                    "y": 0.46
+                  },
+                  {
+                    "x": 0.02,
+                    "y": 0.5
+                  },
+                  {
+                    "x": 0,
+                    "y": 0.5
+                  },
+                  {
+                    "x": 0,
+                    "y": 0
+                  }
+                ]
+              ],
+              [
+                [
+                  {
+                    "x": 0,
+                    "y": 1
+                  },
+                  {
+                    "x": 0,
+                    "y": 0.61
+                  },
+                  {
+                    "x": 1,
+                    "y": 0.61
+                  },
+                  {
+                    "x": 1,
+                    "y": 1
+                  }
+                ]
+              ]
+            ],
+            "locked": true,
+            "movement": "normal"
+          }
+        ],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e2066ba4-302b-455f-9ff5-84bd708fe5f0",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1672,
+          "height": 941
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "transport": {
+        "kind": "train",
+        "speed": {
+          "unit": "km/h",
+          "value": 11
+        },
+        "travels": "rail",
+        "capacity": 2000
+      },
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hull": 100,
+  "name": "Puffing Tom",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9ff2a9a8-c158-4112-800f-7d5ea3c4de4f",
+    "focalPoint": {
+      "x": 0.07102272727272728,
+      "y": 0.39204044748449307
+    }
+  },
+  "notes": "Flagship rail-vessel of the Galley-La Company on Day 1 at Water 7 (faction seat water-7), built by Tom's Workers (Tom, Cockroach, Iceburg, Franky) and maintained by Iceburg and Dock One. Runs the cart to Enies Lobby.",
+  "captain": {
+    "slug": "iceburg",
+    "referenceId": "019f75dd-c54d-707c-bf51-9ce9d28f885a",
+    "fileTypeSlug": "character"
+  },
+  "faction": {
+    "slug": "galley-la-company",
+    "referenceId": "019f75da-ac2d-7990-a9e1-4bb92b81f86b",
+    "fileTypeSlug": "faction"
+  },
+  "heading": "",
+  "capacity": 2000,
+  "supplies": {
+    "ammo": 30,
+    "food": 100,
+    "water": 100
+  },
+  "condition": "Excellent",
+  "ship_type": "Ironclad",
+  "base_speed": 11,
+  "description": "Puffing Tom is the Sea Train, the world's first and only coal-fired iron road upon the waves — a mile-long chain of armored cars dragged along fixed rails laid across the Grand Line's treacherous channels. Built decades ago by Tom's Workers out of the dream of the disgraced shipwright Tom, it links Water 7 to the island stations of San Faldo, Pucci, St. Poplar, and the searing justice of Enies Lobby. Today it is maintained by President Iceburg and the hands of Galley-La Dock One, who keep its great stack burning and its wheels true. Half train, half battleship, it is the pulse-line of Paradise's maritime trade.",
+  "destination": "",
+  "currentState": "Day 1. The legendary Sea Train thunders along its rails between Water 7 and the far Aqua Laguna islands, coal smoke streaming from its stack.",
+  "hull_profile": {
+    "slug": "large-hull",
+    "referenceId": "01a1a1bf-1bdb-7cb0-8b5d-c4ad9ed63470",
+    "fileTypeSlug": "ship-hull-profile"
+  },
+  "ship_materials": 0,
+  "current_location": "Water 7 racks / San Faldo"
+}

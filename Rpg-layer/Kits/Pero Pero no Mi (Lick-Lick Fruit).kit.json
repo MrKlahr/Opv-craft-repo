@@ -1,0 +1,124 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ae-5a149a2f1b2e",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Pero Pero no Mi (Lick-Lick Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a87b23f7-713c-4bf3-866d-4df9a1bd69bc"
+  },
+  "notes": "The most versatile terrain-control fruit in Totto Land. Candy is brittle against sustained heat.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "pero-pero-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "pero-pero-candy-wall",
+      "referenceId": "019f9f64-e39f-7609-b7ab-eea416a69f93",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "pero-pero-candy-prison",
+      "referenceId": "019f9f64-e39f-7609-b7ab-e9f389e6eb24",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Pero Pero no Mi — the user produces candy and hardens it into any shape at will: walls, bridges, cages, weapons and armour. Perospero has bridged open sea with it and sealed an enemy inside a candy shell in under a second.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. Candy is brittle against sustained heat — fire, magma and a patient flame soften and melt every structure it makes.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Seal an enemy inside a candy shell before they understand what stuck to them.",
+      "unlocks": "Skill Practiced Flow (Sugar Bond)"
+    },
+    {
+      "tier": 3,
+      "earns": "Build a structure the faction actually depends on — a bridge, a hold, a fortress in candy.",
+      "unlocks": "Skill Iron Defense"
+    },
+    {
+      "tier": 4,
+      "earns": "Win a fight by terrain — opponents crushed and held by the sweets you conjured, not by blows.",
+      "unlocks": "Skill Deeper Power (Hardened Treat)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Pero Pero)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Sugar Whorl"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Sugar Bond",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Hardened Treat",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Pero Pero",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_cores": [
+    "barrier"
+  ]
+}

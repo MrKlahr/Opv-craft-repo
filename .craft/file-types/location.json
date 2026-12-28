@@ -1,0 +1,1168 @@
+{
+  "fileTypeId": "01a18653-746a-7874-8818-8ca52f84c88e",
+  "slug": "location",
+  "name": "Location",
+  "contentType": "json",
+  "designation": "location",
+  "schemaHash": "183a8240-c85a-d5a1-2fff-4b5d2f639662",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "tags": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Tags",
+        "keyField": true
+      },
+      "type": {
+        "enum": [
+          "Island",
+          "Sea",
+          "Kingdom",
+          "City",
+          "Town",
+          "Village",
+          "Settlement",
+          "Fortress",
+          "Landmark",
+          "Ruins",
+          "Sky Island",
+          "Ship",
+          "Wilderness",
+          "World",
+          "Battle Map",
+          "Other"
+        ],
+        "type": "string",
+        "title": "Type",
+        "keyField": true,
+        "description": "What kind of place it is. Island: a whole island. Sky Island: an island above the clouds. Kingdom, City, Town, Village: a country or a settlement of that size. Landmark: one building, shop, school, shrine or site inside a place. Fortress: a base, prison or castle. Settlement: a camp or district. Ruins, Wilderness: what the name says."
+      },
+      "hooks": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Hooks",
+        "keyField": true,
+        "description": "Narrative hooks, plot threads, or story opportunities associated with this location."
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "notes": {
+        "type": "string",
+        "title": "Notes",
+        "format": "textarea"
+      },
+      "aliases": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Aliases",
+        "keyField": true,
+        "description": "Other names for this place — island vs kingdom vs capital, local names, old names. Checked by [FILING]'s CREATE GATE before any location is created."
+      },
+      "atmosphere": {
+        "type": "string",
+        "title": "Atmosphere",
+        "format": "textarea",
+        "keyField": true
+      },
+      "remembered": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "title": "People here remember",
+        "maxItems": 8,
+        "description": "What happened here in play, the newest 8: '[reach] Day N: what happened'. reach is place (this spot or town), island, sea or world. Scripts write it (Meet with scene place_saw, Fight's close, Next Canon Event). A line that reaches the island or wider is kept on the island's file. When a 9th arrives the oldest moves to Older memories unchanged."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "image_brief": {
+        "type": "string",
+        "title": "Image Brief",
+        "format": "textarea",
+        "description": "A ready-to-use map/art prompt for this location. Paste straight into image generation. Written to dictate a layout of 4-7 placed features so pins can be put on what actually appears."
+      },
+      "currentState": {
+        "type": "string",
+        "title": "Current State",
+        "format": "textarea",
+        "keyField": true
+      },
+      "frequentNPCs": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "reference": {
+            "targets": [
+              {
+                "fileTypeSlug": "character"
+              },
+              {
+                "fileTypeSlug": "npc"
+              }
+            ]
+          }
+        },
+        "title": "Frequent NPCs",
+        "keyField": true,
+        "description": "NPCs who regularly inhabit or visit this location."
+      },
+      "combat_scale_m": {
+        "type": "number",
+        "title": "Combat Scale (meters)",
+        "description": "Meters across this map's full height, used for combat distance and range. A small skirmish map (alley, deck, plaza, room) is typically 15–45 m. Leave blank for world/region/sea maps that are never fought on — combat falls back to a 15 m default."
+      },
+      "placeMemoryState": {
+        "type": "string",
+        "title": "Place Memory State",
+        "format": "textarea",
+        "description": "Engine-tracked memory state for this location."
+      },
+      "pointsOfInterest": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Points of Interest",
+        "keyField": true,
+        "description": "Notable sub-locations, landmarks, or points of interest within this location."
+      },
+      "remembered_older": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "title": "Older memories",
+        "maxItems": 100,
+        "description": "Older lines moved here from People here remember, unchanged, oldest first. Nothing is deleted; only past 100 lines are the two oldest joined into one."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "aspectRatio": "video"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-frame",
+          "pk-frame"
+        ]
+      },
+      "tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "Place",
+              "value": "place"
+            },
+            {
+              "label": "People & hooks",
+              "value": "people"
+            },
+            {
+              "label": "Details",
+              "value": "details"
+            }
+          ],
+          "bgColor": "transparent",
+          "className": "w-full relative z-10 pt-7 pb-3 px-7",
+          "defaultValue": "place"
+        },
+        "children": [
+          "place",
+          "people",
+          "details"
+        ]
+      },
+      "type": {
+        "type": "Select",
+        "props": {
+          "label": "Type",
+          "value": {
+            "$state": "/type"
+          },
+          "options": [
+            {
+              "label": "Island",
+              "value": "Island"
+            },
+            {
+              "label": "Sea",
+              "value": "Sea"
+            },
+            {
+              "label": "Kingdom",
+              "value": "Kingdom"
+            },
+            {
+              "label": "City",
+              "value": "City"
+            },
+            {
+              "label": "Town",
+              "value": "Town"
+            },
+            {
+              "label": "Village",
+              "value": "Village"
+            },
+            {
+              "label": "Settlement",
+              "value": "Settlement"
+            },
+            {
+              "label": "Fortress",
+              "value": "Fortress"
+            },
+            {
+              "label": "Landmark",
+              "value": "Landmark"
+            },
+            {
+              "label": "Ruins",
+              "value": "Ruins"
+            },
+            {
+              "label": "Sky Island",
+              "value": "Sky Island"
+            },
+            {
+              "label": "Ship",
+              "value": "Ship"
+            },
+            {
+              "label": "Wilderness",
+              "value": "Wilderness"
+            },
+            {
+              "label": "World",
+              "value": "World"
+            },
+            {
+              "label": "Other",
+              "value": "Other"
+            }
+          ]
+        },
+        "children": []
+      },
+      "place": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "currentState-section",
+          "pointsOfInterest-section",
+          "description-section",
+          "atmosphere-section",
+          "aliases-section"
+        ]
+      },
+      "hd-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "hero",
+          "type-band"
+        ]
+      },
+      "hd-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top-img",
+          "hd-plate"
+        ]
+      },
+      "people": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "frequentNPCs-section",
+          "hooks-section",
+          "remembered-section"
+        ]
+      },
+      "details": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "identity",
+          "poi-edit",
+          "aliases-edit",
+          "tags-section",
+          "notes-section",
+          "placeMemoryState-section",
+          "image_brief-section"
+        ]
+      },
+      "pk-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "relative",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "pk-tabbar",
+          "tabs"
+        ]
+      },
+      "poi-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "start",
+          "className": "py-2 border-b border-white/[0.06]",
+          "direction": "horizontal"
+        },
+        "children": [
+          "poi-mark",
+          "poi-text"
+        ]
+      },
+      "hd-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top",
+          "hd-mid",
+          "hd-bottom"
+        ]
+      },
+      "hd-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-title"
+        ]
+      },
+      "hd-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Location",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "identity": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "children": [
+          "identity-gl",
+          "type",
+          "map-scale"
+        ]
+      },
+      "pk-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "pk-wrap",
+          "pk-bottom"
+        ]
+      },
+      "poi-edit": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Edit points of interest",
+          "defaultOpen": false
+        },
+        "children": [
+          "pointsOfInterest-badges"
+        ]
+      },
+      "poi-mark": {
+        "type": "Text",
+        "props": {
+          "text": "◆",
+          "color": "#5fb79c",
+          "variant": "caption",
+          "className": "text-[10px] pt-1 shrink-0"
+        },
+        "children": []
+      },
+      "poi-rows": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/pointsOfInterest"
+        },
+        "children": [
+          "poi-row"
+        ]
+      },
+      "poi-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": ""
+          },
+          "variant": "body",
+          "className": "min-w-0"
+        },
+        "children": []
+      },
+      "hd-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "map-scale": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "items": [
+            [
+              "Map height (metres)",
+              {
+                "$state": "/combat_scale_m"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "pk-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-tabbar": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e5dbb2f-f5f8-43e3-be4f-f0e00aa5ea48",
+          "className": "absolute inset-x-0 top-0 h-16 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "type-band": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "className": "px-4 py-2.5",
+          "direction": "horizontal"
+        },
+        "children": [
+          "type-band-kicker",
+          "type-band-value"
+        ]
+      },
+      "hd-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "notes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/notes"
+          }
+        },
+        "children": []
+      },
+      "identity-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "identity-gl-text"
+        ]
+      },
+      "tags-badges": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/tags"
+          },
+          "variant": "secondary"
+        },
+        "children": []
+      },
+      "aliases-edit": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Edit aliases",
+          "defaultOpen": false
+        },
+        "children": [
+          "aliases-badges"
+        ]
+      },
+      "aliases-view": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/aliases"
+          },
+          "variant": "secondary",
+          "showAddNew": false
+        },
+        "children": []
+      },
+      "hooks-badges": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/hooks"
+          },
+          "variant": "secondary"
+        },
+        "children": []
+      },
+      "tags-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "children": [
+          "tags-section-gl",
+          "tags-badges"
+        ]
+      },
+      "hooks-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "children": [
+          "hooks-section-gl",
+          "hooks-badges"
+        ]
+      },
+      "notes-section": {
+        "type": "Collapsible",
+        "props": {
+          "title": "GM / author notes",
+          "defaultOpen": false
+        },
+        "children": [
+          "notes-text"
+        ]
+      },
+      "aliases-badges": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/aliases"
+          },
+          "variant": "secondary"
+        },
+        "children": []
+      },
+      "aliases-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/aliases"
+            },
+            {
+              "$state": "/aliases/0"
+            }
+          ]
+        },
+        "children": [
+          "aliases-section-gl",
+          "aliases-view"
+        ]
+      },
+      "atmosphere-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/atmosphere"
+          }
+        },
+        "children": []
+      },
+      "remembered-list": {
+        "type": "List",
+        "props": {
+          "color": "#c9ccd4",
+          "items": {
+            "$state": "/remembered"
+          },
+          "variant": "bullet",
+          "className": "text-sm",
+          "emptyText": "Nothing has happened here in play yet.",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "tags-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "tags-section-gl-text"
+        ]
+      },
+      "type-band-value": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/type"
+          },
+          "color": "#f1e6cf",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.2em] text-[11px] font-semibold"
+        },
+        "visible": {
+          "$state": "/type"
+        },
+        "children": []
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "hooks-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "hooks-section-gl-text"
+        ]
+      },
+      "identity-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Place settings",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "image_brief-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/image_brief"
+          }
+        },
+        "children": []
+      },
+      "remembered-older": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Older memories",
+          "defaultOpen": false
+        },
+        "children": [
+          "remembered-older-list"
+        ]
+      },
+      "type-band-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Location",
+          "color": "#a7d3c4",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.2em] text-[11px] font-semibold"
+        },
+        "children": []
+      },
+      "currentState-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/currentState"
+          }
+        },
+        "children": []
+      },
+      "frequentNPCs-refs": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/frequentNPCs"
+          },
+          "label": "Frequent visitors and residents",
+          "columns": 3,
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ],
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "aliases-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "aliases-section-gl-text"
+        ]
+      },
+      "atmosphere-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "visible": {
+          "$state": "/atmosphere"
+        },
+        "children": [
+          "atmosphere-section-gl",
+          "atmosphere-text"
+        ]
+      },
+      "remembered-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "children": [
+          "remembered-section-gl",
+          "remembered-list",
+          "remembered-older"
+        ]
+      },
+      "description-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-section-gl",
+          "description-text"
+        ]
+      },
+      "image_brief-section": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Art and map brief",
+          "defaultOpen": false
+        },
+        "children": [
+          "image_brief-text"
+        ]
+      },
+      "currentState-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-lg border-l-4 border-l-emerald-500/50"
+        },
+        "visible": {
+          "$state": "/currentState"
+        },
+        "children": [
+          "currentState-section-gl",
+          "currentState-text"
+        ]
+      },
+      "frequentNPCs-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "children": [
+          "frequentNPCs-section-gl",
+          "frequentNPCs-refs"
+        ]
+      },
+      "tags-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Tags",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "atmosphere-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "atmosphere-section-gl-text"
+        ]
+      },
+      "hooks-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Hooks and opportunities",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "placeMemoryState-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/placeMemoryState"
+          }
+        },
+        "children": []
+      },
+      "remembered-older-list": {
+        "type": "List",
+        "props": {
+          "color": "#c9ccd4",
+          "items": {
+            "$state": "/remembered_older"
+          },
+          "variant": "bullet",
+          "className": "text-sm",
+          "emptyText": "Nothing older.",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "remembered-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "remembered-section-gl-text"
+        ]
+      },
+      "description-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-section-gl-text"
+        ]
+      },
+      "aliases-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Aliases",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "currentState-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "currentState-section-gl-text"
+        ]
+      },
+      "frequentNPCs-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "frequentNPCs-section-gl-text"
+        ]
+      },
+      "pointsOfInterest-badges": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/pointsOfInterest"
+          },
+          "variant": "secondary"
+        },
+        "children": []
+      },
+      "placeMemoryState-section": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Place continuity notes",
+          "defaultOpen": false
+        },
+        "children": [
+          "placeMemoryState-text"
+        ]
+      },
+      "pointsOfInterest-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/pointsOfInterest"
+            },
+            {
+              "$state": "/pointsOfInterest/0"
+            }
+          ]
+        },
+        "children": [
+          "pointsOfInterest-section-gl",
+          "poi-rows"
+        ]
+      },
+      "atmosphere-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Atmosphere",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "remembered-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "People here remember",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "description-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Overview",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "pointsOfInterest-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "pointsOfInterest-section-gl-text"
+        ]
+      },
+      "currentState-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Current situation",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "frequentNPCs-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Frequent visitors and residents",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "pointsOfInterest-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Points of interest",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Create the requested portrait or map as a separate image, following the location description, scope and references.\n\nVISUAL STYLE\n\nVibrant, hand-drawn 2D anime environment art inspired by One Piece. Confident fine ink outlines, expressive silhouettes, clear cel shading and selective painted textures. Rich colour, distinct light and shadow, and detailed matte materials. Use turquoise seas, deep blue skies, towering clouds and warm sunlight where appropriate; adapt the palette, weather and lighting to the location's climate, terrain and mood.\n\nGive each place a distinctive identity through geography, architecture, vegetation and memorable landmarks. Settlements may feature colourful plaster houses, curved roofs, striped awnings, eccentric shops, maritime buildings, wooden docks and sailing ships. Marine locations use imposing white or cream buildings, teal-green roofs and naval insignia. Exaggerate character and silhouette while keeping structures physically coherent.\n\nDETAIL WITHOUT OCCUPANTS\n\nSuggest activity through furnishings, supplies, tools, market displays, laundry, gardens, moored vessels and wear. No human, humanoid, monster or animal figures anywhere, including crowds, distant figures, birds, fish, character portraits and tokens.\n\nCONTINUITY AND REFERENCES\n\nRendering references define technique; location references define design and geography. When an approved map or portrait exists, preserve its building footprints, roof forms, materials, landmarks, entrances, shoreline and spatial relationships. Larger-area maps, close-ups and portraits must depict the same place. Expand established footprints with detail without relocating or redesigning major features.\n\nLOCATION PORTRAITS\n\nCreate a square immersive scenic view from within or immediately beside the environment, unless another format is requested. Use strong depth, a clear focal landmark and an eye-level or gently elevated camera. For exterior scenes, show buildings with their roofs intact, even when the corresponding playable map is roofless. Preserve the map's architecture, geography and visual identity.\n\nMAPS: SHARED RULES\n\nUse landscape framing unless specified otherwise. Show the complete requested area with clear entrances, exits and connections. Use one consistent high overhead projection across buildings, objects and terrain. Prioritize navigable space and readable footprints; avoid horizons, obstructing foreground buildings, mixed camera angles and distorted geometry.\n\nRoads connect to entrances, stairs have reachable landings, bridges meet solid endpoints and docks connect to shore. Keep doors, furnishings, buildings and paths consistently scaled. Put decorative detail around edges while leaving rooms, routes and courtyards usable. Retain the polished illustration quality.\n\nISLAND, REGION AND TOWN MAPS\n\nShow geography, districts, streets, rooftops, landmarks, coastlines and transport connections clearly. Keep roofs on at this scale unless interiors are specifically requested. A consistently elevated aerial angle is acceptable when it improves geographic readability. Coastal locations retain their coastline and harbour access. Islands and sailing maps need sufficient connected navigable water. Preserve inland settings; do not invent coastlines, cliffs, moats or isolated islands for atmosphere.\n\nLOCAL, SITE AND BUILDING MAPS\n\nUse a near-vertical, approximately 90-degree bird's-eye view. Remove roofs, ceilings and obstructing upper floors from buildings in the playable area so their interiors are visible. Show low cutaway walls and one coherent playable level, with sensible rooms, furniture, doors, corridors and stairs. Choose room functions appropriate to the location and its individual buildings. Surrounding nonplayable buildings may retain roofs.\n\nReveal furnished playable floors. Omit rafters and empty attics. Every accessible room needs a plausible entrance. Leave movement space around furniture and through doorways. Show stairs for access to other levels without stacking floors over each other. Preserve the exterior footprint, courtyard, gates and nearby streets. Do not add separate floor-plan panels unless requested.\n\nFINISH AND DELIVERY\n\nAvoid photorealism, glossy 3D rendering, plastic materials, muddy colours, pixel art, generic medieval fantasy architecture and excessive clutter. No captions, map labels, grids, compass roses, UI, borders or watermarks. Appropriate physical emblems and flags are allowed.\n\nFor each map, recommend a practical full-image width in metres or kilometres separately from the artwork. Base it on the location's scope and visible proportions, and identify it as an estimated gameplay scale.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

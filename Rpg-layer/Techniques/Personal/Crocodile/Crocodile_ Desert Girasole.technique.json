@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea47-cb94-7535-9556-9a5578a499df"
+  },
+  "key": "crocodile-desert-girasole",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Crocodile: Desert Girasole",
+  "owner": {
+    "slug": "crocodile",
+    "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nBlast: radius 2 around the target point; allies in the area are hit too, the user is not.\n\nRanged: targets up to 4 spaces away; can reach Flying targets.\n\nDestruction: objects lose 2 extra durability.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "suna-suna-no-mi-sand-sand-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-70e4534a902e",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 11,
+  "damage_type": "earth",
+  "description": "Crocodile drains the ground beneath the enemy and it collapses into a whirlpool of quicksand.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Hits everyone in an area at range and breaks the ground.\n\n**How to use it:** Spend your Attack for the turn and 30 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 112 + your Agility attack score, minus each target's Defense.\n- Blast: radius 2 around the target point; allies in the area are hit too, the user is not.\n- Ranged: targets up to 4 spaces away; can reach Flying targets.\n- Destruction: objects lose 2 extra durability.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 11.",
+  "source_page": 94,
+  "requirements": "Crocodile must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 10,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/415748ce-1e23-4808-a99c-5071c347a152"
+  }
+}

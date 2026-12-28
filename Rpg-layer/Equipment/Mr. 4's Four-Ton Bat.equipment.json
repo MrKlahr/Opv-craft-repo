@@ -1,0 +1,61 @@
+{
+  "$craft": {
+    "referenceId": "019f33b2-27f4-7f90-b867-e0432c05776b",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Mr. 4's Four-Ton Bat",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f23e7873-d4b6-4ab1-bba7-c33087ce9fba"
+  },
+  "notes": "",
+  "value": 150000,
+  "origin": "",
+  "rarity": "rare",
+  "weight": 4000,
+  "category": "weapon",
+  "keywords": [],
+  "valor_use": "Select its 6-SP Powerful Blow package. Your Damage Techniques gain one space of repositioning, or one additional space when they already reposition. A learned Bash may use the bat as its actual striking method.",
+  "item_level": 6,
+  "techniques": [
+    {
+      "slug": "bash",
+      "referenceId": "019f9e10-2b02-7609-850f-b568201f8ea2",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": true,
+  "damage_type": "crush",
+  "description": "A massive baseball bat weighing four tons. Only Mr. 4's monstrous strength allows him to swing it. A direct hit can shatter stone walls. The bat is solid steel wrapped in leather grip tape.",
+  "image_brief": {
+    "portrait_prompt": "Massive four-ton steel baseball bat, wrapped in leather grip tape. Too heavy for anyone but Mr. 4 to lift. Can shatter stone."
+  },
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "weapon_form": "impact-weapon",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "powerful-blow",
+        "referenceId": "9b3047ef-34be-5dbe-893c-f73f2b32f450",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "power-weapon",
+    "extremely-heavy",
+    "impact"
+  ],
+  "mechanical_notes": "The exceptional mass of a solid four-ton bat supports forced movement rather than an invented size multiplier or free rock-shattering damage.\n\nCampaign Valor equipment adaptation. Minor level 6; 6/6 SP in the standard package. The wielder must actually be able to handle the bat’s authored mass with both hands; the item does not grant Mr. 4’s strength. Powerful Blow is not a free second attack, guaranteed Prone status or permission to ignore Defense. The selected item Skill package shares the enhancement source with a Boost; it is not added to every other worn item. Granted ranks merge with existing ranks and end when the item is unavailable or its special profile is suppressed.",
+  "unlocks_modifiers": [
+    "launching-attack"
+  ]
+}

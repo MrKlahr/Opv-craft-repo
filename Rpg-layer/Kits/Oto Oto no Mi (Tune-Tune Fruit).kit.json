@@ -1,0 +1,133 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ae-5549a8f363bc",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Oto Oto no Mi (Tune-Tune Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2e335806-6d92-4c88-88d2-f36d8df80d02"
+  },
+  "notes": "Ignores cover — sound goes around it. Deafness, earplugs and silence are the counters, and almost nobody thinks of them in time.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "oto-oto-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "oto-oto-scratch",
+      "referenceId": "019f9f64-e39f-7609-b7ab-e32757ba1045",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "oto-oto-tatakau-music",
+      "referenceId": "019f9f64-e39f-7609-b7ab-e76cfbc1d305",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Oto Oto no Mi — the user's body becomes a set of instruments, and the music they play is the attack. Notes arrive as cuts and detonations at the moment they are heard, which is to say without travel time and without anything to dodge.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. Silence, earplugs and deafness erase the song, and almost nobody thinks of them in time.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Win a fight without letting the enemy set a single counter into motion.",
+      "unlocks": "Skill Spreading Strikes (A Song For Every Ear)"
+    },
+    {
+      "tier": 3,
+      "earns": "Hold a whole crowd with one continuous song that is also a war.",
+      "unlocks": "Skill Chaining Strikes (Symphony)"
+    },
+    {
+      "tier": 4,
+      "earns": "Beat an opponent who could not hear the music coming.",
+      "unlocks": "Skill Deeper Power (Crescendo)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Oto Oto)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "curving-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-cd594503ac02",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Notes Strike Through"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Notes Strike Through"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "A Song For Every Ear",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "chaining-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c45032c7e5a1",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Symphony",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Crescendo",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Oto Oto",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "phasing-attack"
+  ]
+}

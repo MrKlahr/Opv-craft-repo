@@ -1,0 +1,164 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7d-13c7-72a0-b8f5-363591a22396",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[WAN] 950 - The raid on Onigashima",
+  "saga": "wano",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ff864a9b-2677-4d98-868a-fc1ee9ebb440"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "The Straw Hat alliance launches a full-scale raid on Onigashima against the Beast Pirates."
+    }
+  ],
+  "subject": null,
+  "location": {
+    "slug": "onigashima",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-eea0dfaa79f1",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 950,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The alliance sails for Kaido's skull-shaped island fortress during the Fire Festival. The Nine Red Scabbards strike first — twenty years of waiting ends tonight. Forces: straw-hat-pirates, four-emperors.",
+  "predecessor": {
+    "slug": "wan-944-yasuies-execution",
+    "referenceId": "019f8b7d-13bc-7840-9211-dfb9414c4f45",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The alliance sails for Kaido's skull-shaped island fortress during the Fire Festival. The Nine Red Scabbards strike first — twenty years of waiting ends tonight. Forces: straw-hat-pirates, four-emperors.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 950,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: The Straw Hat alliance launches a full-scale raid on Onigashima against the Beast Pirates.",
+  "headline": "Raiders struck Kaido's stronghold on the night of Wano's Fire Festival",
+  "danger": {
+    "id": "skull-ferry",
+    "scale": "route",
+    "where": "wano-country+onigashima",
+    "days": 8,
+    "chance": 4,
+    "threat": "Crisis",
+    "starts": "happened",
+    "meet": "Kaido's patrol boats seize ferries carrying rebels to Onigashima",
+    "faction": "Beast Pirates",
+    "ended_by": "[WAN] 955 - Bajrang Gun"
+  },
+  "world_changes": [
+    {
+      "change": "joins_faction",
+      "character": {
+        "slug": "jinbe",
+        "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+        "fileTypeSlug": "character"
+      },
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "primary": true
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "jinbe",
+        "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+        "fileTypeSlug": "character"
+      },
+      "to": "crew"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "zoro",
+        "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+        "fileTypeSlug": "character"
+      },
+      "to": "crew"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "robin",
+        "referenceId": "019f33af-f53e-7868-bf13-a54cdf54d0b5",
+        "fileTypeSlug": "character"
+      },
+      "to": "crew"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "usopp",
+        "referenceId": "019f139f-b33f-7bfc-aa8b-684d47d1f581",
+        "fileTypeSlug": "character"
+      },
+      "to": "crew"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "franky",
+        "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+        "fileTypeSlug": "character"
+      },
+      "to": "crew"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "wan-942-kinemon-and-the-nine-red-scabbards",
+      "referenceId": "019f8b7d-13ae-7d64-bf75-82c1356e9efb",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "kaido",
+      "referenceId": "019f9f64-e39f-7609-b7ad-086fbdd2a36d",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kinemon",
+      "referenceId": "019f9f64-e39f-7609-b7ad-1b33c64de238",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "four-emperors",
+      "referenceId": "019f3878-ff08-71c8-8e99-bc3bac11fd5d",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "beast-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "nine-red-scabbards",
+      "referenceId": "019f9f64-e39f-7609-b7ad-fd9a35947086",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "kaido",
+      "referenceId": "019f9f64-e39f-7609-b7ad-086fbdd2a36d",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

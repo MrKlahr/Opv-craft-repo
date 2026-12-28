@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "01a251f3-e04f-74d3-8f51-87617dae1ce6"
+  },
+  "key": "leo-stitched-together",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Leo: Stitched Together",
+  "owner": {
+    "slug": "leo",
+    "referenceId": "5bc69e71-9bd3-50c0-8b88-c5668ea655fb",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nHits up to 4 different targets.\n\nA hit leaves the target Immobilized unless it is immune to the hit.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 12,
+  "damage_type": "pierce",
+  "description": "Leo's needle darts from foe to foe and sews them to each other in one tangled heap.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Leo's needle darts from foe to foe and sews them to each other in one tangled heap.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Hits up to 4 different targets.\n- A hit leaves the target Immobilized unless it is immune to the hit.\n",
+  "source_page": 80,
+  "requirements": "Leo's personal Technique.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "New personal Technique (7 Dec 2026): takes the place of the generic Acrobatic Cyclone on Leo's sheet and spends his Technique Points, level 17. What it shows is canon (chapter 774: Leo sews Giolla and her soldiers into one heap); the name is this world's.",
+  "minimum_core_power": 1
+}

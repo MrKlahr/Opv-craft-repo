@@ -1,0 +1,918 @@
+{
+  "fileTypeId": "01a19e55-b63d-79b8-9f47-f3cfacb0346a",
+  "slug": "ship-compartment",
+  "name": "Ship Compartment",
+  "contentType": "json",
+  "designation": "location",
+  "schemaHash": "330d2940-2743-c2a9-dffb-9d61f5fa7542",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "ship": {
+        "type": "string",
+        "title": "Ship",
+        "description": "The ship this space belongs to. The main deck is never a Ship Compartment; it is the Ship file's own map.",
+        "referencedFileTypeSlug": "ship"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "notes": {
+        "type": "string",
+        "title": "Notes",
+        "format": "textarea"
+      },
+      "deck_type": {
+        "enum": [
+          "Quarterdeck & Helm",
+          "Forecastle & Prow",
+          "Gun Deck",
+          "Crew Quarters",
+          "Captain's Cabin",
+          "Galley & Mess",
+          "Cargo Hold & Bilge",
+          "Brig & Armory",
+          "Infirmary & Workshop",
+          "Crow's Nest & Rigging",
+          "Docking Bay & Launch",
+          "Other"
+        ],
+        "type": "string",
+        "title": "Deck / Compartment Type",
+        "description": "Which section or compartment of the ship this location represents."
+      },
+      "atmosphere": {
+        "type": "string",
+        "title": "Atmosphere",
+        "format": "textarea",
+        "keyField": true
+      },
+      "durability": {
+        "type": "number",
+        "title": "Structure Durability",
+        "default": 3,
+        "maximum": 10,
+        "minimum": 1,
+        "description": "Default Valor structural Durability for this deck's rails, bulkheads, masts, or fixtures (typically 2–5)."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "image_brief": {
+        "type": "string",
+        "title": "Image Brief",
+        "format": "textarea",
+        "description": "A ready-to-use top-down map/art prompt for this ship deck or interior compartment."
+      },
+      "currentState": {
+        "type": "string",
+        "title": "Current State",
+        "format": "textarea",
+        "keyField": true
+      },
+      "frequentNPCs": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "reference": {
+            "targets": [
+              {
+                "fileTypeSlug": "character"
+              },
+              {
+                "fileTypeSlug": "npc"
+              }
+            ]
+          }
+        },
+        "title": "Stationed Crew & Occupants",
+        "description": "Crew members or passengers stationed or commonly found in this part of the ship."
+      },
+      "combat_scale_m": {
+        "type": "number",
+        "title": "Combat Scale (meters)",
+        "default": 20,
+        "description": "Meters across this deck map's full height, used for tactical combat distance and range (1 Valor space ≈ 2 m)."
+      },
+      "pointsOfInterest": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Deck Features & Structures",
+        "description": "Notable fixtures, cover, stairs, hatches, masts, or cannons on this deck."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "aspectRatio": "video"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-frame",
+          "pk-frame"
+        ]
+      },
+      "tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "Deck",
+              "value": "place"
+            },
+            {
+              "label": "Details",
+              "value": "details"
+            }
+          ],
+          "bgColor": "transparent",
+          "className": "w-full relative z-10 pt-7 pb-3 px-7",
+          "defaultValue": "place"
+        },
+        "children": [
+          "place",
+          "details"
+        ]
+      },
+      "place": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "currentState-section",
+          "structures-section",
+          "frequentNPCs-section",
+          "description-section",
+          "atmosphere-section"
+        ]
+      },
+      "hd-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "hero",
+          "deck-band"
+        ]
+      },
+      "hd-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top-img",
+          "hd-plate"
+        ]
+      },
+      "details": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "identity",
+          "frequentNPCs-refs",
+          "feat-edit",
+          "notes-section",
+          "image_brief-section"
+        ]
+      },
+      "pk-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "relative",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "pk-tabbar",
+          "tabs"
+        ]
+      },
+      "shipRef": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": [
+            {
+              "$state": "/ship"
+            }
+          ],
+          "label": "Vessel",
+          "columns": 1,
+          "fileTypeSlug": "ship",
+          "referenceField": null,
+          "imageAspectRatio": "video",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "deckType": {
+        "type": "Select",
+        "props": {
+          "label": "Deck / Compartment Type",
+          "value": {
+            "$state": "/deck_type"
+          },
+          "options": [
+            {
+              "label": "Main Deck",
+              "value": "Main Deck"
+            },
+            {
+              "label": "Quarterdeck & Helm",
+              "value": "Quarterdeck & Helm"
+            },
+            {
+              "label": "Forecastle & Prow",
+              "value": "Forecastle & Prow"
+            },
+            {
+              "label": "Gun Deck",
+              "value": "Gun Deck"
+            },
+            {
+              "label": "Crew Quarters",
+              "value": "Crew Quarters"
+            },
+            {
+              "label": "Captain's Cabin",
+              "value": "Captain's Cabin"
+            },
+            {
+              "label": "Galley & Mess",
+              "value": "Galley & Mess"
+            },
+            {
+              "label": "Cargo Hold & Bilge",
+              "value": "Cargo Hold & Bilge"
+            },
+            {
+              "label": "Brig & Armory",
+              "value": "Brig & Armory"
+            },
+            {
+              "label": "Infirmary & Workshop",
+              "value": "Infirmary & Workshop"
+            },
+            {
+              "label": "Crow's Nest & Rigging",
+              "value": "Crow's Nest & Rigging"
+            },
+            {
+              "label": "Docking Bay & Launch",
+              "value": "Docking Bay & Launch"
+            },
+            {
+              "label": "Other",
+              "value": "Other"
+            },
+            {
+              "label": "Workshop",
+              "value": "Workshop"
+            },
+            {
+              "label": "Infirmary",
+              "value": "Infirmary"
+            }
+          ]
+        },
+        "children": []
+      },
+      "feat-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "start",
+          "className": "py-2 border-b border-white/[0.06]",
+          "direction": "horizontal"
+        },
+        "children": [
+          "feat-mark",
+          "feat-text"
+        ]
+      },
+      "hd-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top",
+          "hd-mid",
+          "hd-bottom"
+        ]
+      },
+      "hd-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-title"
+        ]
+      },
+      "hd-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Deck",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "identity": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "children": [
+          "identity-gl",
+          "shipRef",
+          "deckType",
+          "statsGrid"
+        ]
+      },
+      "pk-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "pk-wrap",
+          "pk-bottom"
+        ]
+      },
+      "deck-band": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "className": "px-4 py-2.5",
+          "direction": "horizontal"
+        },
+        "children": [
+          "deck-band-ship",
+          "deck-band-type"
+        ]
+      },
+      "feat-edit": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Edit deck features",
+          "defaultOpen": false
+        },
+        "children": [
+          "structures-badges"
+        ]
+      },
+      "feat-mark": {
+        "type": "Text",
+        "props": {
+          "text": "◆",
+          "color": "#7fb6dc",
+          "variant": "caption",
+          "className": "text-[10px] pt-1 shrink-0"
+        },
+        "children": []
+      },
+      "feat-rows": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/pointsOfInterest"
+        },
+        "children": [
+          "feat-row"
+        ]
+      },
+      "feat-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": ""
+          },
+          "variant": "body",
+          "className": "min-w-0"
+        },
+        "children": []
+      },
+      "hd-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-tabbar": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e5dbb2f-f5f8-43e3-be4f-f0e00aa5ea48",
+          "className": "absolute inset-x-0 top-0 h-16 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "statsGrid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 2,
+          "items": [
+            [
+              "Combat Scale (m)",
+              {
+                "$state": "/combat_scale_m"
+              }
+            ],
+            [
+              "Structure Durability",
+              {
+                "$state": "/durability"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "hd-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "notes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/notes"
+          }
+        },
+        "children": []
+      },
+      "identity-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "identity-gl-text"
+        ]
+      },
+      "notes-section": {
+        "type": "Collapsible",
+        "props": {
+          "title": "GM / author notes",
+          "defaultOpen": false
+        },
+        "children": [
+          "notes-text"
+        ]
+      },
+      "deck-band-ship": {
+        "type": "ReferenceValue",
+        "props": {
+          "color": "#f1e6cf",
+          "field": "$name",
+          "source": {
+            "$state": "/ship"
+          },
+          "className": "text-sm font-semibold min-w-0",
+          "fileTypeSlug": "ship"
+        },
+        "children": []
+      },
+      "deck-band-type": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/deck_type"
+          },
+          "color": "#9cc7e6",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.2em] text-[11px] font-semibold"
+        },
+        "visible": {
+          "$state": "/deck_type"
+        },
+        "children": []
+      },
+      "atmosphere-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/atmosphere"
+          }
+        },
+        "children": []
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "identity-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Deck settings",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "image_brief-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/image_brief"
+          }
+        },
+        "children": []
+      },
+      "currentState-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/currentState"
+          }
+        },
+        "children": []
+      },
+      "frequentNPCs-refs": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/frequentNPCs"
+          },
+          "label": "Crew and frequent occupants",
+          "columns": 3,
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ],
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "frequentNPCs-view": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/frequentNPCs"
+          },
+          "label": "Crew and frequent occupants",
+          "columns": 3,
+          "showAddNew": false,
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ],
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "structures-badges": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/pointsOfInterest"
+          },
+          "variant": "secondary"
+        },
+        "children": []
+      },
+      "atmosphere-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "visible": {
+          "$state": "/atmosphere"
+        },
+        "children": [
+          "atmosphere-section-gl",
+          "atmosphere-text"
+        ]
+      },
+      "structures-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/pointsOfInterest"
+            },
+            {
+              "$state": "/pointsOfInterest/0"
+            }
+          ]
+        },
+        "children": [
+          "structures-section-gl",
+          "feat-rows"
+        ]
+      },
+      "description-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-section-gl",
+          "description-text"
+        ]
+      },
+      "image_brief-section": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Art and map brief",
+          "defaultOpen": false
+        },
+        "children": [
+          "image_brief-text"
+        ]
+      },
+      "currentState-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-lg border-l-4 border-l-emerald-500/50"
+        },
+        "visible": {
+          "$state": "/currentState"
+        },
+        "children": [
+          "currentState-section-gl",
+          "currentState-text"
+        ]
+      },
+      "frequentNPCs-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/frequentNPCs"
+            },
+            {
+              "$state": "/frequentNPCs/0"
+            }
+          ]
+        },
+        "children": [
+          "frequentNPCs-section-gl",
+          "frequentNPCs-view"
+        ]
+      },
+      "atmosphere-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "atmosphere-section-gl-text"
+        ]
+      },
+      "structures-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "structures-section-gl-text"
+        ]
+      },
+      "description-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-section-gl-text"
+        ]
+      },
+      "currentState-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "currentState-section-gl-text"
+        ]
+      },
+      "frequentNPCs-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "frequentNPCs-section-gl-text"
+        ]
+      },
+      "atmosphere-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Atmosphere",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "structures-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Deck features & structures",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "description-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Overview",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "currentState-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Current situation",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "frequentNPCs-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Crew and frequent occupants",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Premium modern One Piece pirate-adventure anime illustration with controlled bold black ink, rich cel-shading, restrained painted transitions, tactile matte materials and coherent directional lighting. Use a strong central silhouette, clear focal hierarchy and cinematic depth, readable in a square profile crop. Create a cinematic portrait of the actual shipboard room, deck, working space or connected vessel environment described by the entry. Use an eye-level or gently elevated three-quarter view with coherent architecture, readable circulation and a clear functional focal point. Show the furnishings, fittings and materials that make this space useful and distinctive. Balance practical interior lights with appropriate sea or sky light where available, preserving the vessel's canonical construction and mood. Small incidental figures may provide scale without becoming portraits. Enclosed cabins, open decks and unusually large mobile structures should follow the entry's real scope rather than being forced into the same wooden room. Preserve the actual designs, colors and details described by the entry. No title, captions, UI frame, watermark, external branding or flat parchment-map background. Canonical in-world insignia may appear when relevant.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

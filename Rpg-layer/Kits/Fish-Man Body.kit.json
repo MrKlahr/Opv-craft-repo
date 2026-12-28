@@ -1,0 +1,162 @@
+{
+  "$craft": {
+    "referenceId": "01a1b667-8d02-71f0-94eb-436fd6794fe4"
+  },
+  "name": "Fish-Man Body",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5d8f7d00-66de-4150-830b-7a1bf2457677"
+  },
+  "notes": "Held by any character with a Fish-Man physiology, never earned by training. Innate split with the Fishman race file (2026 rebuild, agreed with the player): the race grants Water-Born, so this kit's Innate is Improved Swimming — nothing granted twice. The Tier 1–3 Traits stay permission and flavor, so pace them as the player grows into the body rather than front-loading power. Shape each species trait to the specific fish-man (jaws, gills, fins), not a generic list.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "fish-man",
+    "aquatic"
+  ],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "water-ambush",
+      "referenceId": "019f9f64-e39f-7609-b7ac-4ef920f27a44",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "water-gun-snipe",
+      "referenceId": "019f09fb-1283-7e1c-91b7-6a08da810108",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Fish-men are the sea's most feared fighters: humanoid bodies built for the deep, whose strength peaks tenfold in water, who breathe beneath the surf, and whose jaws and species traits were shaped by a thousand generations of ocean life. They are faster, stronger, and more at home underwater than any human can hope to match, and where others struggle to hold their breath they simply live.",
+  "source_type": "body-source",
+  "requirements": "Represents the body itself, not learned technique: a character either has a Fish-Man physiology or does not. It cannot be bought or trained into, only born to or — at the GM's sole discretion — transformed into it.",
+  "weakness_text": "A Fish-Man body thrives in the sea and runs dry without it. Away from moisture for too long the body stiffens and thins, stamina draining as the sea does: the granted Flaw models that dependence on water as fuel. Keep water near, or pay the price.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Move, breathe, survive, and fight in the water as comfortably as a human could on land — dive deep, outswim pursuit, and hold a fight entirely beneath the surface.",
+      "unlocks": "Skill Deeper Power (Tenfold Strength in Water); Proficiency (Athletic) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Draw on a defining trait of your specific fish-man species to decide a real fight.",
+      "unlocks": "Skill Reaching Strikes (Species Traits); Proficiency (Athletic) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Outlast a prolonged battle or exertion that no human body could sustain, then keep going.",
+      "unlocks": "Skill Practiced Flow (Monster Physique); Proficiency (Athletic) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Be recognized as a blood-ranked ace of your species and tribe.",
+      "unlocks": "Skill Style Mastery (Fish-Man Body)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "improved-swimming",
+        "referenceId": "b90acdff-890d-5ee5-926b-e34597eedd87",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Tenfold Strength in Water",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Species Traits",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Monster Physique",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Fish-Man Body",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "fuel-dependency",
+        "referenceId": "01a1a1b7-246e-777c-8d8f-02fe1338bc0f",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_damage_types": [
+    "water"
+  ],
+  "unlocks_modifiers": [
+    "launching-attack"
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "$craft": {
+    "referenceId": "01a19d31-30b7-7918-9d13-bcc2e70fdb1f",
+    "metadata": {
+      "map": {
+        "grid": {
+          "mode": "square",
+          "color": "#d1d5db",
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "opacity": 0.3,
+          "cellSize": {
+            "unit": "m",
+            "value": 0.5
+          },
+          "snapTokens": true
+        },
+        "areas": [
+          {
+            "id": "55ed75e8-7b41-5fb2-b774-dda6b5ae181d",
+            "label": "Coffin Deck",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.26,
+                "y": 0.27
+              },
+              {
+                "x": 0.89,
+                "y": 0.27
+              },
+              {
+                "x": 0.89,
+                "y": 0.66
+              },
+              {
+                "x": 0.26,
+                "y": 0.66
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "3113af97-a5f2-53f3-bf53-1784dd9619d2",
+            "label": "Captain’s Chair",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.44,
+                "y": 0.35
+              },
+              {
+                "x": 0.52,
+                "y": 0.35
+              },
+              {
+                "x": 0.52,
+                "y": 0.6
+              },
+              {
+                "x": 0.44,
+                "y": 0.6
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "257bcfba-ef7b-5a52-9769-d10475f610c7",
+            "label": "Bow Lantern",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.17,
+                "y": 0.35
+              },
+              {
+                "x": 0.16847759,
+                "y": 0.36530734
+              },
+              {
+                "x": 0.16414214,
+                "y": 0.37828427
+              },
+              {
+                "x": 0.15765367,
+                "y": 0.38695518
+              },
+              {
+                "x": 0.15,
+                "y": 0.39
+              },
+              {
+                "x": 0.14234633,
+                "y": 0.38695518
+              },
+              {
+                "x": 0.13585786,
+                "y": 0.37828427
+              },
+              {
+                "x": 0.13152241,
+                "y": 0.36530734
+              },
+              {
+                "x": 0.13,
+                "y": 0.35
+              },
+              {
+                "x": 0.13152241,
+                "y": 0.33469266
+              },
+              {
+                "x": 0.13585786,
+                "y": 0.32171573
+              },
+              {
+                "x": 0.14234633,
+                "y": 0.31304482
+              },
+              {
+                "x": 0.15,
+                "y": 0.31
+              },
+              {
+                "x": 0.15765367,
+                "y": 0.31304482
+              },
+              {
+                "x": 0.16414214,
+                "y": 0.32171573
+              },
+              {
+                "x": 0.16847759,
+                "y": 0.33469266
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 6
+        },
+        "walls": [
+          {
+            "id": "73fa071a-be31-4b3a-aa6a-aa6e0801de35",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.46625,
+                "y": 0.67
+              },
+              {
+                "x": 0.25,
+                "y": 0.67
+              },
+              {
+                "x": 0.15,
+                "y": 0.59
+              },
+              {
+                "x": 0.08,
+                "y": 0.5
+              },
+              {
+                "x": 0.13,
+                "y": 0.4
+              },
+              {
+                "x": 0.24,
+                "y": 0.25
+              },
+              {
+                "x": 0.89,
+                "y": 0.25
+              },
+              {
+                "x": 0.89,
+                "y": 0.67
+              },
+              {
+                "x": 0.55375,
+                "y": 0.67
+              }
+            ]
+          }
+        ],
+        "points": [],
+        "terrain": [
+          {
+            "id": "cd52c44e-79d6-48e4-b0ce-8609c9ea0951",
+            "note": "Water: moving here costs double. Devil Fruit users sink. Run Fight with field {mover, effect:\"wet\", spaces} on entry.",
+            "type": "custom",
+            "color": "#2563eb",
+            "label": "Water alongside the ship",
+            "shape": [
+              [
+                [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 1,
+                    "y": 0
+                  },
+                  {
+                    "x": 1,
+                    "y": 1
+                  },
+                  {
+                    "x": 0,
+                    "y": 1
+                  }
+                ],
+                [
+                  {
+                    "x": 0.02,
+                    "y": 0.5
+                  },
+                  {
+                    "x": 0.14,
+                    "y": 0.68
+                  },
+                  {
+                    "x": 0.25,
+                    "y": 0.77
+                  },
+                  {
+                    "x": 0.92,
+                    "y": 0.71
+                  },
+                  {
+                    "x": 0.91,
+                    "y": 0.21
+                  },
+                  {
+                    "x": 0.24,
+                    "y": 0.21
+                  },
+                  {
+                    "x": 0.13,
+                    "y": 0.32
+                  }
+                ]
+              ]
+            ],
+            "locked": true,
+            "movement": "normal"
+          }
+        ],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5a6d6cc7-efb6-4e85-b11a-cfc94357dcc8",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1672,
+          "height": 941
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "transport": {
+        "kind": "ship",
+        "speed": {
+          "unit": "km/h",
+          "value": 5
+        },
+        "travels": "water",
+        "capacity": 2
+      },
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hull": 100,
+  "name": "Hitsugibune",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a957b110-ea0d-4a45-a46d-83c8671ed924",
+    "focalPoint": {
+      "x": 0.32386363636363635,
+      "y": 0.1958385331267032
+    }
+  },
+  "notes": "Dracule Mihawk's personal vessel, sailed without a crew.",
+  "captain": {
+    "slug": "mihawk",
+    "referenceId": "019f09ff-2192-7344-8aad-53a219154092",
+    "fileTypeSlug": "character"
+  },
+  "heading": "",
+  "capacity": 2,
+  "supplies": {
+    "ammo": 20,
+    "food": 30,
+    "water": 30
+  },
+  "condition": "Excellent",
+  "ship_type": "Raft",
+  "base_speed": 5,
+  "description": "An eerie black coffin of a boat, a narrow raft whose hull is lacquered the deep black-green of a funerary casket. Two candles burn at its prow, their flames a sickly green — lit and fed by no hand, burning steadily through salt squalls and dead calms alike. It glides across the Grand Line without a crew, seemingly by the will of the single figure who rides it.\n\nDracule Mihawk, the world's greatest swordsman, stands like a carved monument in it, one hand on Yoru across his back. Smaller vessels give it a wide berth on sight. It is less a ship than a statement: this one needs no one at the oars, no one on watch, no one at all.",
+  "destination": "",
+  "currentState": "Day 1. Drifting along a New World sea lane.",
+  "hull_profile": {
+    "slug": "small-hull",
+    "referenceId": "01a1a1bf-1bca-7e24-a71f-08cef8b263cf",
+    "fileTypeSlug": "ship-hull-profile"
+  },
+  "ship_materials": 0,
+  "current_location": "New World Grand Line"
+}

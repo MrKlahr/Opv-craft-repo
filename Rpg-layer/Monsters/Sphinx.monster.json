@@ -1,0 +1,94 @@
+{
+  "$craft": {
+    "referenceId": "01a22d42-e47a-764c-a878-f1c2c391e9ca"
+  },
+  "haki": false,
+  "name": "Sphinx",
+  "flaws": [],
+  "level": 16,
+  "notes": "Canon beast added 30 Nov 2026 (charlist batch B). Leads the Manticores and the Basilisk of Level 2. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Banana Gator.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "It guards the stairs down to Level 3 and attacks anything that comes near. It repeats words it hears, mostly the names of noodle dishes, without understanding them. It is not clever and can be tricked.",
+  "keywords": [
+    "calm-belt",
+    "impel-down",
+    "wild-beast-hell",
+    "beast",
+    "sphinx",
+    "unique"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 12,
+    "mind": 3,
+    "spirit": 5,
+    "agility": 7,
+    "strength": 13
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "savage-maul",
+        "referenceId": "019efb90-611d-73d4-8e9a-0245ea3b5413",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pounce-attack",
+        "referenceId": "019f141f-fc6c-7774-ac83-ffe9712fd2c8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 12,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Major",
+  "description": "A giant sphinx, the boss of Impel Down's Level 2, Wild Beast Hell: a winged lion's body with a dark human face and a scar above its right eye, as big as a giant. It smashes through a whole floor in a few blows and tears Seastone-laced steel nets apart.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Missing canon beast added 30 Nov 2026 (charlist batch B, One Piece Fandom wiki). Level by strength on the level-30 scale.",
+  "weapon_damage_type": "crush",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/0cfe8f4c-3043-48ef-b7fd-087dbd076c03"
+  },
+  "home": [
+    {
+      "slug": "impel-down",
+      "referenceId": "019f2835-4bb3-75ac-a78e-4a78e44e1080",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "sphinx",
+      "referenceId": "019f86d6-b09b-7064-bbf3-93fbf8b8b98e",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

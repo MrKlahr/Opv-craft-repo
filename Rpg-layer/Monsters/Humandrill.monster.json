@@ -1,0 +1,95 @@
+{
+  "$craft": {
+    "referenceId": "01a217e9-a5cb-7333-b2cd-a74fddf487c9"
+  },
+  "haki": false,
+  "home": [
+    {
+      "slug": "kuraigana-island",
+      "referenceId": "019ec257-c404-7e44-8a97-8ef2370dfb39",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "name": "Humandrill",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/90a00ca8-93fb-4b89-865b-36c5eadf799f",
+    "generation": {
+      "prompt": "An armoured baboon mid-lunge with a great sword held in both hands, a second baboon behind it levelling a flintlock, the ruined castle of Kuraigana Island in grey rain.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.723Z",
+      "finishedAt": "2026-12-11T10:42:00.380Z"
+    }
+  },
+  "level": 14,
+  "notes": "Canon beast added 26 Nov 2026. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Kuja Warrior.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "They attack any armed stranger and copy the moves used against them. They will not go near Mihawk's castle. One that is beaten fairly comes back the next day to try what it learned.",
+  "keywords": [
+    "paradise",
+    "kuraigana-island",
+    "beast",
+    "baboon",
+    "swordsman",
+    "humandrill"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "savage-maul",
+        "referenceId": "019efb90-611d-73d4-8e9a-0245ea3b5413",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pounce-attack",
+        "referenceId": "019f141f-fc6c-7774-ac83-ffe9712fd2c8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Major",
+  "description": "The baboons of Kuraigana Island, who learned war by watching humans fight it. They wear armour, carry swords and guns, and have grown stronger for years by copying Mihawk.",
+  "disposition": "hostile",
+  "default_count": 3,
+  "conversion_notes": "Level by the pace table (island pace and rank), not an official One Piece ranking.",
+  "weapon_damage_type": "slash"
+}

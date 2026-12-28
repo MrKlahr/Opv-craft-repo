@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-33bc62c2f0d8"
+  },
+  "key": "jinbe-karakusagawara-seiken",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Jinbe: Karakusagawara Seiken",
+  "owner": {
+    "slug": "jinbe",
+    "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 6 spaces.\n\nDamage Shift: it hits Resistance where it would hit Defense, or the other way.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "fish-man-karate",
+      "referenceId": "01a1b668-6bf4-7338-a9a7-ede544fd3ded",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "damage-shift",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 16,
+  "damage_type": "water",
+  "damage_type_2": "none",
+  "description": "Arabesque Brick Fist. Jinbe punches the water in the air and the shock travels through it to strike the enemy from afar, inside their body. Used on Fish-Man Island.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A punch whose shock travels through the air's water and hits the target from the inside.\n\n**How to use it:** Spend your Attack for the turn and 24 Stamina.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 95 + your Strength attack score, minus each target's Defense.\n- Range: 6 spaces.\n- Damage Shift: it hits Resistance where it would hit Defense, or the other way.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** It hits Resistance, not Defense. You pay the Stamina even on a miss.",
+  "requirements": "Requires actual access to Fish-Man Karate. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Fish-Man Island), added 3 Dec 2026. Damage Shift from the Fish-Man Karate Kit. Technique Level 22 (Core Power 16, Modifier levels 6), built for Jinbe at level 22 ([WCR] 918 - Jinbe stays behind).",
+  "minimum_core_power": 1
+}

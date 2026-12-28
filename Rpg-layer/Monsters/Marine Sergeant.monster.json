@@ -1,0 +1,88 @@
+{
+  "$craft": {
+    "referenceId": "019f273f-7657-7100-9a96-1a62445fbc60"
+  },
+  "name": "Marine Sergeant",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/85473f26-2a9e-47fa-aa5a-c0b001d8e8e1"
+  },
+  "level": 3,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "By-the-book Marine NCO. Holds the checkpoint at all costs. Barks orders, shields his men, and calls for backup the moment things go sideways. Won't abandon his post.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 6,
+    "mind": 5,
+    "spirit": 10,
+    "agility": 5,
+    "strength": 5
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "marine-sergeant-sergeants-bayonet",
+        "referenceId": "01a1f047-6040-763c-9a15-f7e401a62f79",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A seasoned Marine non-commissioned officer with a few tours under his belt. Not flashy, not cruel — just competent and stubborn. The kind of man who makes the Marine machine actually work.",
+  "disposition": "Commanding the garrison guard in the Shell Town brig with a drawn sword",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "members": [
+    {
+      "npc": {
+        "slug": "lines",
+        "referenceId": "01a2367e-74fe-77fb-91ad-5f46a4f4fd31",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Lines",
+      "note": "Seaman first class who served under Fullbody; rifle drill and a bayonet, and he is afraid of Gin."
+    }
+  ],
+  "home": [
+    {
+      "slug": "baratie",
+      "referenceId": "01a19be5-a8e5-7304-9e76-0a6232babd61",
+      "fileTypeSlug": "ship"
+    },
+    {
+      "slug": "16th-branch",
+      "referenceId": "019ef5de-b4b3-7994-987f-2096a1496479",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

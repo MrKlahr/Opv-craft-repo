@@ -1,0 +1,119 @@
+{
+  "$craft": {
+    "referenceId": "01a1a86f-aab8-7730-b725-91339a2b02f9"
+  },
+  "name": "Gran Tesoro Floor Security",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4c9fdca4-7945-4a3f-aece-0dd449f39ff4",
+    "focalPoint": {
+      "x": 0.38914871515539,
+      "y": 0.06432377507804736
+    },
+    "generation": {
+      "prompt": "A squad of Gran Tesoro floor-security enforcers surges through a glittering casino corridor, led by a broad-shouldered guard in a pressed white uniform with immaculate gold piping, polished buttons, and a high-collared jacket. His courteous smile is chillingly composed as one gloved hand clamps around a struggling debtor’s arm and the other presents a gold-capped baton like a gentleman offering an escort. Two matching guards close in behind him, one calmly shielding an untouched champagne flute while the other blocks the escape route. Their immaculate uniforms contrast with battered velvet ropes, scattered chips, and a glimpse of the shadowy debtor vault beyond. Dynamic low-angle, three-quarter mid-action framing; crisp silhouettes, bold black ink linework, rich cel-shading, and finely hatched fabric and metal. Dramatic amber casino light cuts through smoky darkness, catching gold trim and airborne chips, with sparks, dust, and moody anime action energy at the edges. Dark, high-end anime encounter illustration.",
+      "status": "success",
+      "startedAt": "2026-11-04T21:22:13.040Z",
+      "finishedAt": "2026-11-04T21:22:13.040Z"
+    }
+  },
+  "level": 9,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Works in coordinated squads coordinated through Mr. Tanaka's security network and surveillance snails. Holds doorways and casino floor exits long enough for trapdoors, gold dust vents, or an officer to close the room; never fights fair when the building itself is on their side.",
+  "keywords": [
+    "gran-tesoro",
+    "film-gold",
+    "security"
+  ],
+  "npc_type": "swarm",
+  "attributes": {
+    "guts": 7,
+    "mind": 5,
+    "spirit": 5,
+    "agility": 7,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "gran-tesoro-floor-security-debtors-escort",
+        "referenceId": "01a1f047-603f-77a8-a5ce-df63b095356e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "gran-tesoro-floor-security-house-always-wins",
+        "referenceId": "01a1f047-603f-77a8-a5ce-e3ecdb4bb0a9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "Casino security and debt-collection guards of Gran Tesoro in pressed white-and-gold uniforms. On the gaming floor they are polite escorts who clear rowdy tables without spilling a drink; beneath the floor, in the debtor vaults, they are jailers who move people like chips.",
+  "disposition": "Polite and untouchable while a guest is solvent; immediate and implacable the moment the house calls a debt or Tanaka signals an intrusion.",
+  "default_count": 6,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the threat role of Gran Tesoro's security corps; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "gran-tesoro",
+      "referenceId": "01a19c70-12c2-7920-9f78-a96f0fe28b0b",
+      "fileTypeSlug": "ship"
+    }
+  ]
+}

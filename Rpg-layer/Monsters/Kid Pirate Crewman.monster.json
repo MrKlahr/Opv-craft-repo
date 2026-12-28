@@ -1,0 +1,228 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-73e82f7573d6"
+  },
+  "name": "Kid Pirate Crewman",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/14fb7b1a-5666-4e3d-b866-839fa2afcf3d"
+  },
+  "level": 8,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights recklessly and refuses to yield. Will keep coming after a sensible person would have gone down.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "kid-pirate-crewman-no-brakes-brawl",
+        "referenceId": "01a1f047-6040-763c-9a15-b7e4f6b86560",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Crew of Eustass Kid — brutal, loud, and drawn from the kind of ports where reputation is built by not stopping.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "members": [
+    {
+      "npc": {
+        "slug": "boogie",
+        "referenceId": "01a2367e-74fc-7509-bb13-51e893b30661",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Boogie",
+      "note": "Kid Pirates swordsman with long arms and a jutting jaw; wild, emotional slashes."
+    },
+    {
+      "npc": {
+        "slug": "jaguar",
+        "referenceId": "01a2367e-74fd-713d-9985-cec007932d2a",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Jaguar",
+      "note": "Big Kid Pirates boxer in a panda tank top; heavy gloved punches for his captain."
+    },
+    {
+      "npc": {
+        "slug": "mosh",
+        "referenceId": "01a2367e-7500-71a8-9cf5-1ef50bc29ce5",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Mosh",
+      "note": "Very large Kid Pirate in a spiked feather coat; body-blocks blows aimed at his captain."
+    },
+    {
+      "npc": {
+        "slug": "bubblegum",
+        "referenceId": "01a2367e-74fc-7509-bb13-5fca5a7124da",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Bubblegum",
+      "note": "Lanky Kid Pirate in a spiked helmet; loves big robots and fights with chain and spikes."
+    },
+    {
+      "npc": {
+        "slug": "compo",
+        "referenceId": "01a2367e-74fd-713d-9983-7e7e3efd9c3e",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Compo",
+      "note": "Muscular Kid Pirate in a bandana; brawls with bracelet-weighted fists."
+    },
+    {
+      "npc": {
+        "slug": "disc-j",
+        "referenceId": "01a2367e-74fd-713d-9983-cf6c934bcc58",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Disc J",
+      "note": "Stocky Kid Pirate covered in barbed accessories; every grapple hurts."
+    },
+    {
+      "npc": {
+        "slug": "dive",
+        "referenceId": "01a2367e-74fd-713d-9983-d28d76046940",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Dive",
+      "note": "Short Kid Pirate with braided pigtails and round shades; follows Kid's orders without question."
+    },
+    {
+      "npc": {
+        "slug": "emma",
+        "referenceId": "01a2367e-74fd-713d-9984-31e1c94091a1",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Emma",
+      "note": "Mohawked Kid Pirate in heels; tough, quick and merciless in a brawl."
+    },
+    {
+      "npc": {
+        "slug": "gig",
+        "referenceId": "01a2367e-74fd-713d-9984-af70296bfba3",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Gig",
+      "note": "Obese Kid Pirate with liberty spikes; rowdy rammer who crushes foes with his bulk."
+    },
+    {
+      "npc": {
+        "slug": "hip",
+        "referenceId": "01a2367e-74fd-713d-9985-4025d3498829",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Hip",
+      "note": "Kid Pirate woman with short light hair; quick knife work in a crowd."
+    },
+    {
+      "npc": {
+        "slug": "hop",
+        "referenceId": "01a2367e-74fd-713d-9985-76ec6de79519",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Hop",
+      "note": "Kid Pirate woman with a high ponytail; kicks and slashes at the edge of the brawl."
+    },
+    {
+      "npc": {
+        "slug": "house",
+        "referenceId": "01a2367e-74fd-713d-9985-8174ce75d30c",
+        "fileTypeSlug": "npc"
+      },
+      "name": "House",
+      "note": "Kid Pirate woman with horn-shaped hair; wild, reckless fighter."
+    },
+    {
+      "npc": {
+        "slug": "moai",
+        "referenceId": "01a2367e-74fe-77fb-91ae-06344a714e8c",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Moai",
+      "note": "Large Kid Pirate in a dotted bandana; slow, heavy blows."
+    },
+    {
+      "npc": {
+        "slug": "papas",
+        "referenceId": "01a2367e-7500-71a8-9cf5-dc9cd9c49b13",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Papas",
+      "note": "Pointy-nosed Kid Pirate in a striped hood; copies his captain's fighting style."
+    },
+    {
+      "npc": {
+        "slug": "pomp",
+        "referenceId": "01a2367e-7500-71a8-9cf6-0e1cc2428380",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Pomp",
+      "note": "Short, stocky Kid Pirate in a spiked camo beret; studded fists, loyal to Killer."
+    },
+    {
+      "npc": {
+        "slug": "quincy",
+        "referenceId": "01a2367e-7500-71a8-9cf6-3bd1d5e0a59c",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Quincy",
+      "note": "Slender Kid Pirate in a crown hat and giant ribbon; elegant but vicious."
+    },
+    {
+      "npc": {
+        "slug": "reck",
+        "referenceId": "01a2367e-7500-71a8-9cf6-6368460ee866",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Reck",
+      "note": "Slim Kid Pirate in a leather jacket; throws himself in front of his captain."
+    },
+    {
+      "npc": {
+        "slug": "uk",
+        "referenceId": "01a2367e-7502-70e8-919f-1f9899f9a34c",
+        "fileTypeSlug": "npc"
+      },
+      "name": "UK",
+      "note": "Tall, paunchy Kid Pirate with a combed mohawk; brawls for Killer."
+    }
+  ],
+  "home": [
+    {
+      "slug": "victoria-punk",
+      "referenceId": "019fa38e-eb8c-77cf-b1e6-0c71348952c5",
+      "fileTypeSlug": "ship"
+    }
+  ]
+}

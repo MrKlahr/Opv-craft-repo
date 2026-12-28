@@ -1,0 +1,182 @@
+{
+  "$craft": {
+    "referenceId": "74d57917-e498-54e7-9e5c-faf5557d6074",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Shusui",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Katana",
+      "awakened": true,
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-shusui",
+        "referenceId": "bca8fb2d-d567-512a-8f6c-8ec0eafaee52",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A tall, broad-shouldered old samurai with a black topknot streaked with grey, black-lacquered armour over a deep red kimono and a cross-shaped guard emblem at his chest. His eyes are like polished black steel and he rests one hand on a long black blade.",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/f331ee1d-43ef-41b2-b6df-51559cc0c5d9",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.1
+    },
+    "generation": {
+      "prompt": "A striking cinematic 2D anime key visual of Shusui, the legendary Wano great-grade katana, displayed alone as a willful, watchful blade. The long jet-black steel dominates the frame, angled diagonally across the composition; a sharp, controlled glint traces its edge while subtle dark-red hamon patterns ripple through the polished surface like a dragon’s shadow. Its deep red lacquered sheath and distinctive cross-shaped guard are richly detailed, with restrained gold fittings and fine signs of age. Give the sword a proud, solemn presence through its poised tilt and a faint, disciplined aura—no face, no wielder. Set it in a quiet Wano shrine storeroom, with weathered timber, folded red cloth, and drifting dust softly out of focus. Directional lantern light warms the sheath and fittings, balanced by cool blue-black shadows on the blade. Controlled bold ink lines, expressive silhouette, rich cel-shading, nuanced painted transitions, tactile matte materials, selective crisp highlights, polished anime finish. no text, no labels, no watermarks.",
+      "status": "success",
+      "finishedAt": "2026-11-24T22:05:44.897Z"
+    }
+  },
+  "notes": "Converted from Equipment to an Ego blade (20 Nov 2026). Personality and goal are Valor interpretations.",
+  "value": 0,
+  "origin": "Wano Country",
+  "rarity": "epic",
+  "weight": 3,
+  "category": "weapon",
+  "ego_goal": "Return to Wano and rest in Ryuma's grave, or follow a swordsman who outshines its last master.",
+  "keywords": [
+    "katana",
+    "named-blade",
+    "o-wazamono",
+    "great-grade",
+    "black-blade",
+    "national-treasure",
+    "wano",
+    "finesse-weapon",
+    "ego",
+    "living-item"
+  ],
+  "seastone": false,
+  "valor_use": "Starting grade (Great Grade). At synchronization 0-2 it grants Great Accuracy. At 3-5 its Major profile replaces it: Select the complete 18-SP Great Grade package: Great Accuracy grants +1 attack rolls, Physical Attacker 1 gives +6 physical Attack and Iron Defense 1 gives +4 Defense when no prior ranks are present. The black blade remains the physical method for the wielder’s own learned cuts.",
+  "appearance": "A long katana with a black blade, a red sheath and a cross-shaped guard.",
+  "armor_form": "none",
+  "armor_type": "none",
+  "base_level": 9,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 9,
+  "techniques": [
+    {
+      "slug": "slash",
+      "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "active_form": "item",
+  "blade_grade": "great",
+  "damage_type": "slash",
+  "description": "Shusui, one of the Twenty-One Great Grade blades and a national treasure of Wano, the sword of the legendary samurai Ryuma. Its blade is jet black, a 'black blade' made so by the strength of the men who wielded it, and heavy enough to tire a lesser arm. It lies with Ryuma's body until someone defeats Ryuma and earns it, and Wano wants it back.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 117,
+  "weapon_form": "rending-strike",
+  "communicates": "feelings",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "Never speaks. It feels heavy and dark in the hand and pushes against a weak grip, then settles when it is wielded with real strength.",
+  "ego_techniques": [
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "synchronization": 1
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "quick-stab",
+        "referenceId": "019f9e10-2b02-7609-850f-d94ace9f42c2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "synchronization": 2
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "thrust",
+        "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "synchronization": 4
+    }
+  ],
+  "equipment_role": "weapon",
+  "ego_flaw_grants": [],
+  "ego_personality": "Proud and old. A national treasure of Wano that has drunk centuries of battle until its blade turned black, it judges a wielder by their strength.",
+  "ego_major_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "great-grade",
+    "black-blade",
+    "heavy-edge"
+  ],
+  "mechanical_notes": "Campaign Valor equipment adaptation, matching the other Great Grade blade (Wado Ichimonji): Major level 9; 18/18 SP in the standard package. Not for sale: value 0. It moves by canon: Ryuma holds it until Thriller Bark, Zoro carries it until Wano, where it returns to Ryuma's grave. The selected item Skill package shares the enhancement source with a Boost; it is not added to every other worn item.\n\nConverted to an Ego on 20 Nov 2026 (blade grades). Ego level 9: Minor profile Great Accuracy 1; Major profile = its former equipment package. Its human form opens only at Supreme Grade.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

@@ -1,0 +1,1132 @@
+{
+  "fileTypeId": "01a1a1bf-1bac-725c-883b-9bd6797cf6f3",
+  "slug": "ship-project",
+  "name": "Ship Project",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "53d0639d-d018-4470-bf12-bf26a3600bc2",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name",
+      "project_key",
+      "ship",
+      "upgrade",
+      "upgrade_key",
+      "from_tier",
+      "to_tier"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "ship": {
+        "type": "string",
+        "title": "Ship",
+        "description": "Owning vessel.",
+        "referencedFileTypeSlug": "ship"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "payer": {
+        "type": "string",
+        "title": "Payer",
+        "description": "Actual owner of the money and any required component.",
+        "referencedFileTypeSlug": "character"
+      },
+      "quote": {
+        "type": "object",
+        "title": "Confirmed Quote",
+        "properties": {
+          "beri": {
+            "type": "integer",
+            "title": "Cost (Beri)",
+            "minimum": 0
+          },
+          "component": {
+            "type": "string",
+            "title": "Required Component",
+            "referencedFileTypeSlug": "equipment"
+          },
+          "materials": {
+            "type": "integer",
+            "title": "Cost (Ship Materials)",
+            "minimum": 0
+          },
+          "work_days": {
+            "type": "number",
+            "title": "Required Work Days",
+            "minimum": 0.01
+          },
+          "component_quantity": {
+            "type": "integer",
+            "title": "Component Quantity",
+            "minimum": 0
+          },
+          "specialist_requirement": {
+            "type": "string",
+            "title": "Specialist Requirement"
+          },
+          "component_inventory_key": {
+            "type": "string",
+            "title": "Component Inventory Key"
+          }
+        },
+        "description": "Confirmed historical cost and requirement snapshot frozen when funding begins."
+      },
+      "status": {
+        "enum": [
+          "planned",
+          "funding",
+          "building",
+          "paused",
+          "completing",
+          "completed",
+          "cancelled",
+          "blocked"
+        ],
+        "type": "string",
+        "title": "Status",
+        "default": "planned",
+        "description": "Current lifecycle status of the project."
+      },
+      "funding": {
+        "type": "object",
+        "title": "Funding Receipts",
+        "keyField": false,
+        "properties": {
+          "beri_after": {
+            "type": "number",
+            "title": "Beri After"
+          },
+          "beri_before": {
+            "type": "number",
+            "title": "Beri Before"
+          },
+          "component_after": {
+            "type": "number",
+            "title": "Component Quantity After"
+          },
+          "materials_after": {
+            "type": "number",
+            "title": "Ship Materials After"
+          },
+          "component_before": {
+            "type": "number",
+            "title": "Component Quantity Before"
+          },
+          "materials_before": {
+            "type": "number",
+            "title": "Ship Materials Before"
+          }
+        },
+        "description": "Exact proposed before/after balances for idempotent payment recovery."
+      },
+      "to_tier": {
+        "type": "integer",
+        "title": "To Tier",
+        "maximum": 3,
+        "minimum": 1,
+        "description": "Target tier upon completion (must equal from_tier + 1)."
+      },
+      "upgrade": {
+        "type": "string",
+        "title": "Upgrade Definition",
+        "description": "Selected Ship Upgrade definition.",
+        "referencedFileTypeSlug": "ship-upgrade"
+      },
+      "location": {
+        "type": "string",
+        "title": "Facility Deck Location",
+        "description": "The Ship Compartment room this project's facility sits in. An enclosed-room facility (Workshop, Infirmary) creates its Ship Compartment once, when the project completes. Other facilities sit on the Ship's own map.",
+        "referencedFileTypeSlug": "ship-compartment"
+      },
+      "work_log": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "key",
+            "start_time",
+            "end_time",
+            "duration_days",
+            "worker"
+          ],
+          "properties": {
+            "key": {
+              "type": "string",
+              "title": "Work Interval Key"
+            },
+            "worker": {
+              "type": "string",
+              "title": "Worker",
+              "referencedFileTypeSlug": "character"
+            },
+            "end_time": {
+              "type": "string",
+              "title": "End Time"
+            },
+            "start_time": {
+              "type": "string",
+              "title": "Start Time"
+            },
+            "duration_days": {
+              "type": "number",
+              "title": "Duration (Days)",
+              "minimum": 0.01
+            }
+          }
+        },
+        "title": "Work Log",
+        "keyField": false,
+        "description": "Unique work intervals actually completed."
+      },
+      "worksite": {
+        "type": "string",
+        "title": "Worksite",
+        "reference": {
+          "targets": [
+            {
+              "fileTypeSlug": "location"
+            },
+            {
+              "fileTypeSlug": "ship-compartment"
+            },
+            {
+              "fileTypeSlug": "ship"
+            }
+          ]
+        },
+        "description": "Dockyard Location or Ship Compartment worksite."
+      },
+      "from_tier": {
+        "type": "integer",
+        "title": "From Tier",
+        "maximum": 2,
+        "minimum": 0,
+        "description": "Expected installed tier when construction begins (0 for a new facility)."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "lead_worker": {
+        "type": "string",
+        "title": "Lead Worker",
+        "description": "Actual worker with the required expertise.",
+        "referencedFileTypeSlug": "character"
+      },
+      "project_key": {
+        "type": "string",
+        "title": "Project Key",
+        "description": "Unique local operation key generated once for this project."
+      },
+      "upgrade_key": {
+        "enum": [
+          "gun-deck",
+          "hull-reinforcement",
+          "rigging-and-helm",
+          "workshop",
+          "lookout-station",
+          "infirmary"
+        ],
+        "type": "string",
+        "title": "Upgrade Key",
+        "description": "Must equal definition.key and the Ship.upgrade_state map key."
+      },
+      "block_reason": {
+        "type": "string",
+        "title": "Block Reason",
+        "description": "Concise unresolved conflict, missing requirement or failed update."
+      },
+      "funding_state": {
+        "enum": [
+          "unpaid",
+          "prepared",
+          "paid"
+        ],
+        "type": "string",
+        "title": "Funding State",
+        "default": "unpaid",
+        "description": "Payment receipt state."
+      },
+      "specialization": {
+        "enum": [
+          "none",
+          "heavy",
+          "disabling"
+        ],
+        "type": "string",
+        "title": "Specialization",
+        "default": "none",
+        "description": "Confirmed specialization choice when building a Tier III Gun Deck."
+      },
+      "progress_fraction": {
+        "type": "number",
+        "title": "Progress Fraction",
+        "expression": "($self.quote?.work_days ?? 0) > 0 ? ($self.work_days_completed ?? 0) / $self.quote.work_days : 0",
+        "description": "Fraction of required work days completed."
+      },
+      "work_days_completed": {
+        "type": "number",
+        "title": "Work Days Completed",
+        "expression": "min($self.quote?.work_days ?? 0, sum(($self.work_log ?? []).map(w => w.duration_days ?? 0)))",
+        "description": "Completed work days, capped at quote.work_days."
+      },
+      "work_days_remaining": {
+        "type": "number",
+        "title": "Work Days Remaining",
+        "expression": "max(0, ($self.quote?.work_days ?? 0) - ($self.work_days_completed ?? 0))",
+        "description": "Remaining work days needed to complete the project."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "sheet-frame"
+        ]
+      },
+      "sh-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "header-card",
+          "block-alert",
+          "description-card",
+          "progress-card",
+          "overview-card",
+          "quote-card",
+          "builder-card",
+          "progress-fraction-stat"
+        ]
+      },
+      "sh-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "sh-top-img",
+          "sh-plate"
+        ]
+      },
+      "sh-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "sh-title"
+        ]
+      },
+      "sh-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Ship Project",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "ship-ref": {
+        "type": "Select",
+        "props": {
+          "label": "Ship",
+          "value": {
+            "$state": "/ship"
+          },
+          "fileTypeSlug": "ship"
+        },
+        "children": []
+      },
+      "payer-ref": {
+        "type": "Select",
+        "props": {
+          "label": "Payer",
+          "value": {
+            "$state": "/payer"
+          },
+          "fileTypeSlug": "character"
+        },
+        "children": []
+      },
+      "sh-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "header-key": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/project_key"
+          },
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "quote-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "quote-card-gl",
+          "quote-stats",
+          "quote-component",
+          "quote-fields"
+        ]
+      },
+      "sh-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "block-alert": {
+        "type": "Alert",
+        "props": {
+          "type": "warning",
+          "title": "Project Blocked",
+          "message": {
+            "$state": "/block_reason"
+          }
+        },
+        "visible": {
+          "$state": "/block_reason"
+        },
+        "children": []
+      },
+      "header-card": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(14,16,20,0.88)",
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "header-image",
+          "header-stack"
+        ]
+      },
+      "quote-stats": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "items": [
+            [
+              "Beri Cost",
+              {
+                "$state": "/quote/beri"
+              }
+            ],
+            [
+              "Ship Materials",
+              {
+                "$state": "/quote/materials"
+              }
+            ],
+            [
+              "Work Days",
+              {
+                "$state": "/quote/work_days"
+              }
+            ],
+            [
+              "Component Qty",
+              {
+                "$state": "/quote/component_quantity"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "sheet-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "sh-top",
+          "sh-mid",
+          "sh-bottom"
+        ]
+      },
+      "upgrade-ref": {
+        "type": "Select",
+        "props": {
+          "label": "Upgrade Definition",
+          "value": {
+            "$state": "/upgrade"
+          },
+          "fileTypeSlug": "ship-upgrade"
+        },
+        "children": []
+      },
+      "builder-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/20"
+        },
+        "children": [
+          "builder-card-gl",
+          "builder-fold"
+        ]
+      },
+      "builder-fold": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Funding Receipts & Work Log",
+          "defaultOpen": false
+        },
+        "children": [
+          "builder-stack"
+        ]
+      },
+      "header-image": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": {
+            "$state": "/image"
+          },
+          "size": "full",
+          "className": "rounded-lg overflow-hidden",
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "header-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "header-title",
+          "header-key"
+        ]
+      },
+      "header-title": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#f1e6cf",
+          "level": "h2"
+        },
+        "children": []
+      },
+      "location-ref": {
+        "type": "Select",
+        "props": {
+          "label": "Target Facility Deck",
+          "value": {
+            "$state": "/location"
+          },
+          "fileTypeSlug": "ship-compartment"
+        },
+        "children": []
+      },
+      "progress-bar": {
+        "type": "Progress",
+        "props": {
+          "max": {
+            "$state": "/quote/work_days"
+          },
+          "color": "#86efac",
+          "label": "Work Days Completed",
+          "value": {
+            "$state": "/work_days_completed"
+          },
+          "stepper": false,
+          "showValue": true
+        },
+        "children": []
+      },
+      "quote-fields": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Specialist Requirement",
+              {
+                "$state": "/quote/specialist_requirement"
+              }
+            ],
+            [
+              "Component Inventory Key",
+              {
+                "$state": "/quote/component_inventory_key"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "worksite-ref": {
+        "type": "Select",
+        "props": {
+          "label": "Worksite",
+          "value": {
+            "$state": "/worksite"
+          },
+          "fileTypeSlugs": [
+            "location",
+            "ship-compartment",
+            "ship"
+          ]
+        },
+        "children": []
+      },
+      "builder-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "receipts-fields",
+          "receipts-stats",
+          "work-log-table"
+        ]
+      },
+      "overview-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "overview-card-gl",
+          "overview-refs-grid",
+          "overview-stats"
+        ]
+      },
+      "progress-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "progress-card-gl",
+          "progress-bar",
+          "progress-stats"
+        ]
+      },
+      "quote-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "quote-card-gl-text"
+        ]
+      },
+      "status-select": {
+        "type": "Select",
+        "props": {
+          "label": "Project Status",
+          "value": {
+            "$state": "/status"
+          },
+          "options": [
+            {
+              "label": "Planned",
+              "value": "planned"
+            },
+            {
+              "label": "Funding",
+              "value": "funding"
+            },
+            {
+              "label": "Building",
+              "value": "building"
+            },
+            {
+              "label": "Paused",
+              "value": "paused"
+            },
+            {
+              "label": "Completing",
+              "value": "completing"
+            },
+            {
+              "label": "Completed",
+              "value": "completed"
+            },
+            {
+              "label": "Cancelled",
+              "value": "cancelled"
+            },
+            {
+              "label": "Blocked",
+              "value": "blocked"
+            }
+          ]
+        },
+        "children": []
+      },
+      "overview-stats": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "items": [
+            [
+              "Facility Key",
+              {
+                "$state": "/upgrade_key"
+              }
+            ],
+            [
+              "From Tier",
+              {
+                "$state": "/from_tier"
+              }
+            ],
+            [
+              "To Tier",
+              {
+                "$state": "/to_tier"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "progress-stats": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "items": [
+            [
+              "Completed Days",
+              {
+                "$state": "/work_days_completed"
+              }
+            ],
+            [
+              "Remaining Days",
+              {
+                "$state": "/work_days_remaining"
+              }
+            ],
+            [
+              "Required Days",
+              {
+                "$state": "/quote/work_days"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "receipts-stats": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "items": [
+            [
+              "Beri Before",
+              {
+                "$state": "/funding/beri_before"
+              }
+            ],
+            [
+              "Beri After",
+              {
+                "$state": "/funding/beri_after"
+              }
+            ],
+            [
+              "Materials Before",
+              {
+                "$state": "/funding/materials_before"
+              }
+            ],
+            [
+              "Materials After",
+              {
+                "$state": "/funding/materials_after"
+              }
+            ],
+            [
+              "Component Before",
+              {
+                "$state": "/funding/component_before"
+              }
+            ],
+            [
+              "Component After",
+              {
+                "$state": "/funding/component_after"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "work-log-table": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/work_log"
+          },
+          "label": "Completed Work Intervals",
+          "columns": [
+            {
+              "field": "key",
+              "label": "Interval Key"
+            },
+            {
+              "field": "start_time",
+              "label": "Start Time"
+            },
+            {
+              "field": "end_time",
+              "label": "End Time"
+            },
+            {
+              "field": "duration_days",
+              "label": "Days"
+            },
+            {
+              "field": "worker",
+              "label": "Worker"
+            }
+          ],
+          "emptyText": "No work intervals logged yet."
+        },
+        "children": []
+      },
+      "builder-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "builder-card-gl-text"
+        ]
+      },
+      "lead-worker-ref": {
+        "type": "Select",
+        "props": {
+          "label": "Lead Worker",
+          "value": {
+            "$state": "/lead_worker"
+          },
+          "fileTypeSlug": "character"
+        },
+        "children": []
+      },
+      "quote-component": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$state": "/quote/component"
+            }
+          ],
+          "label": "Required Component",
+          "columns": 1,
+          "showAddNew": false,
+          "fileTypeSlug": "equipment",
+          "referenceField": null,
+          "showAddNewOnHover": false
+        },
+        "visible": {
+          "$state": "/quote/component"
+        },
+        "children": []
+      },
+      "receipts-fields": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Funding State",
+              {
+                "$state": "/funding_state"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-card-gl",
+          "description-text"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "overview-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "overview-card-gl-text"
+        ]
+      },
+      "progress-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "progress-card-gl-text"
+        ]
+      },
+      "overview-refs-grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "md",
+          "columns": 2
+        },
+        "children": [
+          "ship-ref",
+          "upgrade-ref",
+          "payer-ref",
+          "lead-worker-ref",
+          "worksite-ref",
+          "location-ref",
+          "status-select",
+          "specialization-select"
+        ]
+      },
+      "quote-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Confirmed Quote & Requirements",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "description-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-card-gl-text"
+        ]
+      },
+      "builder-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Builder & Audit Records",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "overview-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Project Assignment & Status",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "progress-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Construction Progress",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "specialization-select": {
+        "type": "Select",
+        "props": {
+          "label": "Specialization",
+          "value": {
+            "$state": "/specialization"
+          },
+          "options": [
+            {
+              "label": "None",
+              "value": "none"
+            },
+            {
+              "label": "Heavy Volley",
+              "value": "heavy"
+            },
+            {
+              "label": "Disabling Volley",
+              "value": "disabling"
+            }
+          ]
+        },
+        "children": []
+      },
+      "progress-fraction-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Progress Fraction",
+              {
+                "$state": "/progress_fraction"
+              }
+            ]
+          ],
+          "bgColor": null
+        },
+        "visible": {
+          "$state": "/progress_fraction"
+        },
+        "children": []
+      },
+      "description-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Project Notes",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": null,
+  "showCoverImage": true,
+  "creationFlow": null
+}

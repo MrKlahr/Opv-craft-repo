@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-3b8954e0674a"
+  },
+  "name": "Cipher Pol Field Agent",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f56713c1-2f08-41da-a831-ba5dc09450ef"
+  },
+  "level": 10,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Uses Soru to close, Tekkai to absorb, and disengages the moment the mission is complete. Never fights for pride.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "rankyaku-tempest-kick",
+        "referenceId": "019f3868-5489-7db8-ba95-82f64f361f28",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 12,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A trained government agent in ordinary clothes, drilled in Rokushiki since childhood, who has been living an unremarkable life in your town for years.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "enies-lobby",
+      "referenceId": "019ec255-2865-7720-bda4-e1a6938959e7",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

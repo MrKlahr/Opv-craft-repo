@@ -1,0 +1,155 @@
+{
+  "$craft": {
+    "referenceId": "01a232b0-c399-717d-b021-b238930bbcad"
+  },
+  "haki": false,
+  "name": "Baroque Works Frontier Agents",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "reports every failure upward"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/8780635e-8568-4527-886f-68d138ad8cf2",
+    "focalPoint": {
+      "x": 0.42208878959867224,
+      "y": 0.19754601380069353
+    },
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/df1c6c59-fef7-4a43-8d4a-15362ec2ad7a"
+  },
+  "level": 6,
+  "notes": "Named group of 2: Mr. 11 and Miss Thursday. Each has a row in Members with a note and their NPC file. The GM picks which member it is; use one or a few, and promote one to a Character only if the story needs them alone.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "combination-attack",
+        "referenceId": "7c8107e7-ab3b-5434-ad19-3d3515700298",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Stealth"
+    }
+  ],
+  "members": [
+    {
+      "npc": {
+        "slug": "mr-11",
+        "referenceId": "01a232b0-c399-717d-b022-12f22d3ffc8a",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Mr. 11",
+      "note": "Frontier Agent and Miss Thursday's partner; hunts pirates for Baroque Works and drops his codename into every boast.",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/8780635e-8568-4527-886f-68d138ad8cf2",
+        "focalPoint": {
+          "x": 0.42208878959867224,
+          "y": 0.19754601380069353
+        },
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/df1c6c59-fef7-4a43-8d4a-15362ec2ad7a"
+      }
+    },
+    {
+      "npc": {
+        "slug": "miss-thursday",
+        "referenceId": "01a2367e-74fe-77fb-91ae-00fdf963857b",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Miss Thursday",
+      "note": "Mr. 11's partner; commands the Millions; pitches a ball hard enough to break walls."
+    }
+  ],
+  "behavior": "They work in pairs and in secret. They pick off a target from a distance, then close in. They obey the Officer Agents and report every failure upward.",
+  "keywords": [
+    "baroque-works",
+    "frontier-agent",
+    "paradise"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 8,
+    "mind": 5,
+    "spirit": 5,
+    "agility": 11,
+    "strength": 11
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "baroque-works-frontier-agents-fastball",
+        "referenceId": "01a236bf-f44b-7084-a877-e527ec7a38dd",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "baroque-works-frontier-agents-partner-play",
+        "referenceId": "01a236bf-f44b-7084-a877-e9f3d50c35d3",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "baroque-works-frontier-agents-call-the-millions",
+        "referenceId": "01a236bf-f44b-7084-a877-e1b40da6fc66",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "Frontier Agents of Baroque Works: codenamed pairs who command the Millions on the Grand Line's first islands and hunt pirates for the syndicate.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Fighting-NPC block made on 2 Dec 2026 (briefs/fighting-npcs-plan.md), from Mr. 11's file (renamed, referenceId kept). Shared soldier stat block at level 6: attributes 40/40, Skill Points 29/29, Technique Points 17/17.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "alabasta",
+      "referenceId": "019f2315-9c8f-7f84-aedd-21a60fb34520",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

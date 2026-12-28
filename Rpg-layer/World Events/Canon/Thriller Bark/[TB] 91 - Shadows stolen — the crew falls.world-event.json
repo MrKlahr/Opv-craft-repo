@@ -1,0 +1,107 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-a378-72d0-8e5d-cce1d96733c4",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[TB] 91 - Shadows stolen — the crew falls",
+  "saga": "thriller-bark",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a2a6e24a-d7bf-4270-afde-5988df2b29b4"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Moria's officers steal the Straw Hats' shadows, forcing the shadowless crew to hide from daylight."
+    }
+  ],
+  "subject": null,
+  "location": {
+    "slug": "thriller-bark",
+    "referenceId": "01a19d31-309a-7268-844b-7110d5495ccc",
+    "fileTypeSlug": "ship"
+  },
+  "authority": "canon",
+  "start_day": 91,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Moria's four officers systematically steal shadows from the Straw Hats. Each stolen shadow is implanted into a zombie, creating undead warriors that know the crew's techniques. The shadowless crew must hide from daylight or burn to ash. Forces: gecko-moria, straw-hat-pirates, monkey-d-luffy, roronoa-zoro, vinsmoke-sanji.",
+  "predecessor": {
+    "slug": "tb-91-absalom-and-the-invisible-assault",
+    "referenceId": "019f8b7c-a381-7494-b27f-4a33efe4c935",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Moria's four officers systematically steal shadows from the Straw Hats. Each stolen shadow is implanted into a zombie, creating undead warriors that know the crew's techniques. The shadowless crew must hide from daylight or burn to ash. Forces: gecko-moria, straw-hat-pirates, monkey-d-luffy, roronoa-zoro, vinsmoke-sanji.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 91,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Moria's officers steal the Straw Hats' shadows, forcing the shadowless crew to hide from daylight.",
+  "danger": {
+    "id": "shadow-hunt",
+    "scale": "island",
+    "where": "thriller-bark",
+    "days": 3,
+    "chance": 0,
+    "threat": "Developing",
+    "starts": "happened",
+    "meet": "Moria's zombies drag living sailors to their master for their shadows",
+    "faction": "Thriller Bark Pirates",
+    "ended_by": "[TB] 92 - Moria defeated — shadows return"
+  },
+  "requires": [
+    {
+      "slug": "tb-91-arrival-at-thriller-bark",
+      "referenceId": "019f8b7c-a369-74b4-b0ca-3ee34f0cdf8c",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "moria",
+      "referenceId": "019f387c-e651-78a8-b611-54bc9be2495e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "moria",
+      "referenceId": "019f387c-e651-78a8-b611-54bc9be2495e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sanji",
+      "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "zoro",
+      "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "thriller-bark-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ae-19162d3399d6",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

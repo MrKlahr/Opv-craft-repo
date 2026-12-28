@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-564caca7819e"
+  },
+  "key": "gum-gum-storm",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Gum-Gum Storm",
+  "owner": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nLaunch: a hit throws the target into the air; the next hit on them is stronger.\n\nDestruction: objects lose 2 extra durability.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "gomu-gomu-no-mi-rubber-rubber-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-24331c9722d4",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "launching-attack",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 14,
+  "damage_type": "crush",
+  "damage_type_2": "none",
+  "description": "Gomu Gomu no Storm. Luffy plants himself under his enemy and fires an endless upward barrage of rubber fists, so fast the blows become a single storm. In the tomb beneath Alburna it drove Crocodile up through the stone and out into the sky.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Luffy's finisher: a storm of punches that hurls the target into the air and smashes what is around it.\n\n**How to use it:** Spend your Attack for the turn and 34 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 136 + your Strength attack score, minus each target's Defense.\n- Launch: a hit throws the target into the air; the next hit on them is stronger.\n- Destruction: objects lose 2 extra durability.\n\n**Good to know:** You pay the Stamina even on a miss. Needs the Rubber-Rubber Fruit.",
+  "requirements": "Requires actual access to Gomu Gomu no Mi (Rubber-Rubber Fruit) and an earned Ultimate slot. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Alabasta, the final blow on Crocodile), added 3 Dec 2026. Ultimate Damage Core: 2 free Modifier levels, then each 2 levels add 1. Launch uses the Gomu Gomu Kit's unlock. Technique Level 15 (Core Power 14, Modifier levels 4), built for Luffy at level 15 ([PAR] 50 - Luffy defeats Crocodile).",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,144 @@
+{
+  "$craft": {
+    "referenceId": "019fae94-624e-70ef-89e8-1ef5a34d8e94",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Kuri Kuri no Mi (Cream-Cream Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a23f0a08-aba9-495f-9067-9635f8bf8dd5"
+  },
+  "notes": "Opera holds it. It is a ridiculous fruit used by a man who is not.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "kuri-kuri-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "kuri-kuri-cream-flood",
+      "referenceId": "019fae94-624e-70ef-89e7-a994ed8562b2",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "kuri-kuri-scalding-spray",
+      "referenceId": "019fae94-624e-70ef-89e7-afafcdd3efc7",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "kuri-kuri-cream-body",
+      "referenceId": "019fae94-624e-70ef-89e7-a79f18b9265d",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Kuri Kuri no Mi (Cream-Cream Fruit) — Paramecia. The user produces and becomes cream — scalding, smothering, and produced in volumes that fill a room faster than anyone can leave it.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. Cream is scalding to touch and smothering to breathe, but it is still cream: nothing holds its shape long and it always flows downhill — water washing through a flooded space strips it bare.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Flood a space your enemy thought safe and take it before they can leave.",
+      "unlocks": "Skill Lingering Harm (Remains Where Poured)"
+    },
+    {
+      "tier": 3,
+      "earns": "Become the cream — pour across a battlefield no body could cross upright.",
+      "unlocks": "Skill Phasing"
+    },
+    {
+      "tier": 4,
+      "earns": "Burn something cream was never meant to finish — win a fight by scalding, not simply by flooding.",
+      "unlocks": "Skill Deeper Power (Scalding Hot)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — let the cream take the battlefield whole.",
+      "unlocks": "Skill Awakening (Kuri Kuri)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hazard-body",
+        "referenceId": "01a1a868-28d6-74c4-8646-7882792f3ca6",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "scalding cream"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bursting-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-bc810d59e072",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Cream Flood"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Cream Flood"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Remains Where Poured",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "phasing",
+        "referenceId": "2df2dc81-bf7e-5f19-8731-543b375ada38",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Scalding Hot",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Kuri Kuri",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

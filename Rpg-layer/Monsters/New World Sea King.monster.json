@@ -1,0 +1,86 @@
+{
+  "$craft": {
+    "referenceId": "01a1f12a-3f4c-7404-b6e0-5e41fc5a1110"
+  },
+  "haki": false,
+  "name": "New World Sea King",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/75a681ee-7aa0-4b80-aca5-398449ad57e5",
+    "generation": {
+      "prompt": "A colossal New World Sea King surges from the storm-black cove, its immense serpentine body coiling beneath the waves and dwarfing a galleon caught in its jaws. Show the beast in a violent three-quarter rise: ridged, armored scales glistening with seawater; a long, battered snout lined with hooked teeth; pale predatory eyes beneath heavy brow plates; and a massive tail whipping up a wall of spray to smash the ship’s hull. Lightning forks overhead, briefly revealing the creature’s vast silhouette beneath the turbulent surface and the isolated crag behind it. Frame the snarling head and crashing coils in a dynamic low-angle action composition, with the ship for scale, foam, splintered timber, and rain streaking across the scene. Premium modern pirate-adventure anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte scales and wet highlights, dramatic cold lightning against deep indigo shadows, warm sparks and lantern glows, moody dark edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 21,
+  "notes": "Reusable Valor encounter template for the Uncharted Isles. Built at the lowest level of its sea. Create separate participant state per individual; never write encounter damage into this definition.",
+  "skills": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Rises only when a ship enters the cove or someone fights on the shore. It attacks ships before people, smashing hulls with its tail. It does not chase past the cove; a crew that flees in time is let go.",
+  "keywords": [
+    "new-world",
+    "sea-king",
+    "sea-beast",
+    "beast",
+    "uncharted-isles"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 16,
+    "mind": 5,
+    "spirit": 8,
+    "agility": 10,
+    "strength": 17
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "crushing-bite",
+        "referenceId": "019f34ed-893d-7ba4-9931-44489f00a3c5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 21,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "tail-sweep",
+        "referenceId": "019f34ed-97d3-7c84-9135-cb17f3a671c1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Legendary",
+  "description": "A New World Sea King, big enough to swallow a galleon whole, that sleeps in the storm-dark water around an isolated crag. Lightning shows its outline under the waves. Old sailors say it eats ships that anchor in the cove after dark.",
+  "disposition": "neutral",
+  "default_count": 1,
+  "conversion_notes": "Original beast for the Uncharted Isles (19 Nov 2026).",
+  "weapon_damage_type": "pierce"
+}

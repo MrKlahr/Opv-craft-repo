@@ -1,0 +1,164 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-ae1a-7de4-b835-6fc78ba9547a",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 50 - Departure for the next island",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9b32e9f9-f03f-470d-ad85-cf26b7adead9"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Record the real destination, roster and departures. The kingdom need not be magically saved for someone to leave, and leaving does not finish unresolved political or personal work."
+    }
+  ],
+  "subject": null,
+  "location": {
+    "slug": "alabasta",
+    "referenceId": "019f2315-9c8f-7f84-aedd-21a60fb34520",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 50,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Alabasta saved. Bounties issued. The Straw Hats sail on — with a new crewmate and the world's eyes on them.",
+  "predecessor": {
+    "slug": "par-50-nico-robin-joins-the-crew",
+    "referenceId": "019f8b7c-ae04-7bf0-a08b-c8aa06d25761",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Alabasta saved. Bounties issued. The Straw Hats sail on — with a new crewmate and the world's eyes on them.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 50,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Record the real destination, roster and departures. The kingdom need not be magically saved for someone to leave, and leaving does not finish unresolved political or personal work. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "the-drought-crocodile-sells",
+      "referenceId": "01a01413-2919-74a0-bb50-48696523ec3b",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "causes": [
+    {
+      "condition": "The actual travelers have a usable ship, supplies and a feasible onward navigation plan.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - Departure for the next island; re-read Monkey D. Luffy, Nefertari Vivi, Nico Robin and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "The crew chooses to leave; Vivi and Robin’s decisions and affiliation are resolved separately, not copied from canon.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - Departure for the next island; re-read Monkey D. Luffy, Nefertari Vivi, Nico Robin and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Current port opposition, injuries and remaining obligations are handled; a bounty requires actual issuing authority and information.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - Departure for the next island; re-read Monkey D. Luffy, Nefertari Vivi, Nico Robin and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "alabasta-royal-family",
+      "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Canon: Alabasta saved. Bounties issued. The Straw Hats sail on — with a new crewmate and the world's eyes on them.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "miss-wednesday",
+        "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+        "fileTypeSlug": "character"
+      },
+      "to": "Alabasta"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "karoo",
+        "referenceId": "019f468c-7d15-7f50-9d96-c663818283fb",
+        "fileTypeSlug": "character"
+      },
+      "to": "Alabasta"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "ace",
+        "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "smoker",
+        "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "tashigi",
+        "referenceId": "019f09f7-31e3-755c-88fb-30c942d05d1a",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "par-50-arrival-at-alabasta",
+      "referenceId": "019f8b7c-adda-7188-90be-aacd7325be7b",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-wednesday",
+      "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "robin",
+      "referenceId": "019f33af-f53e-7868-bf13-a54cdf54d0b5",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

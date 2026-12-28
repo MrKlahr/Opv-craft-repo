@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "019f70bb-8214-7914-8753-e9fba63d9dde"
+  },
+  "key": "noro-noro-beam",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Noro Noro Beam",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1a48cb8a-7639-4688-814c-08a1657bedd1"
+  },
+  "effect": "Support Action. Oppose d10 + Aura against a legal defense; attacker wins ties. On success grant Slow rank 1, Slow To Act rank 1, totaling 3 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 3. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nRange: 8 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "noro-noro-no-mi-slow-slow-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-6f87ece0620a",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    }
+  ],
+  "core_power": 3,
+  "description": "Foxy extends two fingers and fires a concentrated beam of Noro Noro Photons at a single target. The shimmering particles strike at light speed, and anyone hit is instantly slowed to a near-frozen state for 30 seconds. Foxy often follows this up with a devastating physical strike while the target is helpless — his signature combo. He practices the hand gesture obsessively in his mirror, perfecting both the accuracy and the flourish.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    },
+    {
+      "flaw": {
+        "slug": "slow-to-act",
+        "referenceId": "1cb00256-12de-541b-9f0f-5010c75e9414",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** Foxy fires a concentrated beam of Slow photons at a target, and anyone hit drops to near-frozen slowness for a bit.\n\n**How to use it:** Spend your Support action and 6 Stamina.\n\n**The details:**\n- Range 8 squares.\n- Roll d10 + Spirit; win ties and the target gets **Slow** rank 1 and **Slow to Act** rank 1 for a short time (until the end of your turn two turns later).\n\n**Good to know:** It's a slowdown, not a one-touch defeat — it can't freeze someone permanently. Pay Stamina even on a miss. Needs the Slow-Slow Fruit.",
+  "source_page": 81,
+  "requirements": "Requires actual access to Noro Noro no Mi (Slow-Slow Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 3
+}

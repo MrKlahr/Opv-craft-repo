@@ -1,0 +1,66 @@
+{
+  "$craft": {
+    "referenceId": "019f4d01-05a2-7608-8114-973e70643f85"
+  },
+  "name": "Baroque Works Agent",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7f25bf68-2ad9-4ad6-a447-017075c6279e"
+  },
+  "level": 5,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "",
+  "keywords": [
+    "baroque-works"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 4,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 8,
+    "strength": 5
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "baroque-works-agent-frontier-knife-flurry",
+        "referenceId": "01a1f047-603f-77a8-a5cd-4744f16a6fda",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Black-suited Baroque Works frontier agents. Armed with knives and pistols. Crocodile's loyal soldiers.",
+  "disposition": "neutral",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce",
+  "home": [
+    {
+      "slug": "alabasta",
+      "referenceId": "019f2315-9c8f-7f84-aedd-21a60fb34520",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

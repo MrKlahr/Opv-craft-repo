@@ -1,0 +1,654 @@
+{
+  "$craft": {
+    "referenceId": "019fae94-624e-70ef-89e7-fd0b09afa6c1"
+  },
+  "hp": 705,
+  "name": "Pekoms",
+  "race": {
+    "slug": "mink",
+    "referenceId": "01a18c2b-387b-721c-9fb1-9ce6ae62d882",
+    "fileTypeSlug": "race"
+  },
+  "dream": "Go home to Zou without having done something unforgivable.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Keeps every promise — a code of honour that has already made him refuse an order"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid shell form",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-shell-form-pekoms",
+        "referenceId": "01a1e485-ab4c-7057-b79c-02273e4faee5",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full turtle",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-turtle-pekoms",
+        "referenceId": "01a1e485-ab80-769a-85f7-6682cf0cbfb2",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "sulong",
+      "kind": "power",
+      "name": "Sulong",
+      "awakened": true,
+      "form_file": {
+        "slug": "sulong-pekoms",
+        "referenceId": "01a20ad1-5a12-760e-9ed7-c9bc30df5643",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/a5473b4e-25b1-443e-afa8-de51c28dd031",
+    "focalPoint": {
+      "x": 0.4886057540753727,
+      "y": 0.24466219697168975
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/18183fe1-85d3-4ff7-bebd-97ee9686b6ec"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/bec45ab8-8856-4978-be88-ebc55c00aef6"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0034e823-fb37-4f14-9936-a0dd11af02f9"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4c9e10cf-73eb-4c4d-bab8-fd365a8ce49c"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8888fd61-05c4-4337-bdd9-3a0a8e53b081"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/77add0ac-9c6b-4494-a7fe-5a61a1360dac"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/dfc6cf23-a476-4328-9217-b99cb963053e"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/74509dcf-2205-4301-8d33-7425283be2ed"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b9fa8725-a77c-44a5-9154-12f459670b97"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/92287e46-b585-47ec-972f-3311f8fab35b"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1f875466-e2e7-4c14-9794-7b7f4afa037f"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f0c0a859-7b2d-414f-a1d2-8cd759d0a988"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d5d9dd10-88b5-4f19-a2e9-332ec16e381e"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/33d11611-27c3-429e-98d5-e67649279cbe"
+  },
+  "level": 19,
+  "notes": "",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 330000000,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "darksight",
+        "referenceId": "c094d7e7-2309-50e5-931c-7e0a80c8eea1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "A lion who defends like a turtle",
+    "The Big Mom Pirate that outsiders actually meet",
+    "Has lines he will not cross, working for someone who has none"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 10000000,
+    "currency": "Beri"
+  },
+  "epithet": "The Lion Mink",
+  "profile": {
+    "origin": "The New World — Totto Land",
+    "heightCm": 274,
+    "weightKg": 200,
+    "birth_year": 1482
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "kame-kame-no-mi-turtle-turtle-fruit",
+      "referenceId": "019fae94-624e-70ef-89e8-16ff68cf4ddf",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "mink-tribe-electro-sulong",
+      "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 180,
+  "equipped": {
+    "worn": {
+      "slug": "crew-officers-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5ddb258c496c",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null
+  },
+  "keywords": [
+    "big-mom-pirates",
+    "mink",
+    "kame-kame-no-mi",
+    "zoan",
+    "zou",
+    "envoy"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "crew-officers-coat",
+        "referenceId": "019fb390-3eea-7614-a509-5ddb258c496c",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Ships out from Whole Cake Island as the crew's collector, sailing to the territories with Tamago to collect what is owed before anyone has to get hurt.",
+  "appearance": "A tall lion mink with an afro-like mane, in a pink suit, bow tie and black sunglasses, who withdraws into an armoured shell when it matters.",
+  "attributes": {
+    "guts": 26,
+    "mind": 12,
+    "spirit": 14,
+    "agility": 10,
+    "strength": 17
+  },
+  "background": "He left Zou and took service with an Emperor, and has spent years being the polite face that arrives before the violence. He collects tribute, delivers terms, and does not enjoy the second half of the job.\n\nHe travels with Tamago; the two of them are the crew's standard envoy pairing.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "kame-kame-shell-guard",
+        "referenceId": "019fae94-624e-70ef-89e7-9156638bfb3c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "kame-kame-shell-spin",
+        "referenceId": "019fae94-624e-70ef-89e7-95883eaaa02f",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "kame-kame-lions-weight",
+        "referenceId": "019fae94-624e-70ef-89e7-8f4708a2aceb",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 16,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 16,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "electro-strike",
+        "referenceId": "019fb334-7423-753b-8677-d91cb5ca99f7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 16,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "electro-surge",
+        "referenceId": "019fb334-7422-74ac-9b12-c1994f6f7f84",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "turtle-hybrid-form",
+        "referenceId": "be3b04d2-77dd-514e-9ca0-2ae36acb99cc",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "pekoms-lion-shell-thunderclap",
+        "referenceId": "01a1ea4f-408f-778e-a489-0b265efc5720",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 3
+    }
+  ],
+  "active_form": "base",
+  "description": "A lion mink of Zou who serves the Big Mom Pirates as a collector and envoy. Pekoms goes out to the territories to collect what is owed, which makes him one of very few members of the crew that outsiders ever actually meet. He has a shell, a lion's build, and a conscience that keeps getting in his way.",
+  "factionTies": [
+    {
+      "slug": "big-mom-pirates",
+      "referenceId": "019f86b0-1f4a-7190-aa81-d46f37c72215",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "nox-pirates",
+      "referenceId": "01a230e6-b0d5-76ab-bda8-3849206609aa",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Gruff, formal and unexpectedly principled. Keeps his word. Draws lines he will not cross and is quietly aware that his employer does not have any. Has already refused an order once, quietly, and meant it.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "officer",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "Knight and Mama",
+      "fear": 5,
+      "trust": 4,
+      "person": {
+        "slug": "charlotte-linlin",
+        "referenceId": "019f9f64-e39f-7609-b7ac-aaba4b8a1091",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Pekoms is proud to serve Mama and terrified of her.",
+      "history": [
+        "He left Zou to become a pirate and rose to be one of her combatants."
+      ],
+      "respect": 5,
+      "affection": 2,
+      "obligation": 5,
+      "name": "Charlotte Linlin"
+    },
+    {
+      "bond": "The big brother he followed to sea",
+      "fear": 0,
+      "trust": 4,
+      "person": {
+        "slug": "pedro",
+        "referenceId": "019fb334-7423-753b-8678-1355b185994b",
+        "fileTypeSlug": "character"
+      },
+      "status": "distant",
+      "current": "Pekoms owes Pedro more than he can say and cannot say it under Mama's flag.",
+      "history": [
+        "Pedro led him as a boy in the Nox Pirates of Zou."
+      ],
+      "respect": 5,
+      "affection": 5,
+      "obligation": 4,
+      "name": "Pedro"
+    }
+  ],
+  "speech_manner": "Deep, formal and a little weary, ending statements with a growl. Warmer the moment Zou comes up.",
+  "condition_note": "Broad and unhurried; a shell's calm over a lion's patience.",
+  "primaryFaction": {
+    "slug": "big-mom-pirates",
+    "referenceId": "019f86b0-1f4a-7190-aa81-d46f37c72215",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eea-7614-a509-5ddb258c496c",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "crew-officers-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5ddb258c496c",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "proficiency",
+          "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": "Negotiation"
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "kame-kame-no-mi-turtle-turtle-fruit",
+        "referenceId": "019fae94-624e-70ef-89e8-16ff68cf4ddf",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 19: tier 2), 3 Dec 2026. Raised to 3: own form opens there."
+    },
+    {
+      "tier": 2,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 19: tier 2), 3 Dec 2026."
+    },
+    {
+      "tier": 2,
+      "source": {
+        "slug": "mink-tribe-electro-sulong",
+        "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 19: tier 2), 3 Dec 2026."
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sulong",
+        "referenceId": "019fb334-7423-753b-8677-e34e3935f44e",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "discriminated",
+        "referenceId": "01a22944-0e0b-7337-b1fa-62df600a9d26",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "electro",
+        "referenceId": "01a18c67-df99-7ed0-aa5e-5a3f6a04011c",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sulong",
+        "referenceId": "01a18c67-b9a7-77c4-959d-0963e3789cdb",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "9gr8dr.34"
+  }
+}

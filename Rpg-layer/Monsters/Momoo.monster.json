@@ -1,0 +1,98 @@
+{
+  "$craft": {
+    "referenceId": "01a188a6-9c2e-73a0-8580-39de9e821720"
+  },
+  "name": "Momoo",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2f22ae0f-2f69-4ea9-8e8a-7e682821e9a8"
+  },
+  "level": 5,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Momoo cannot speak human dialogue, cannot use human weapons, or strike outside the actual reach of his body. Apply ordinary unarmed damage for a strike; building demolition requires time, access, and a physically possible target. Any trust, fear, or refusal from play is consequential — his obedience to Arlong does not survive every encounter.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Surfaces beside Arlong Park and in the shallow Conomi waters as transport and a weapon of punishment. He rams and shouldders boats, and uses bulk to overturn buildings when a village cannot pay tribute. Dives and resurfaces to reposition. Simple, driven, and easily startled or redirected by a sudden threat to itself; changed handling changes his response.",
+  "keywords": [
+    "sea beast",
+    "Arlong Pirates",
+    "fish-man",
+    "aquatic",
+    "bovine"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 8,
+    "mind": 1,
+    "spirit": 4,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "momoo-sea-cow-ram",
+        "referenceId": "01a1f047-6040-763c-9a16-1bf380e70367",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Arlong's sea beast — a massive cow-faced aquatic creature whose bulk can turn a house into wreckage. The fish-men treat him as transport and a weapon, and his presence in the water makes tribute collection considerably harder to refuse. He surfaces beside the park, blunt horns and a long swimming body dwarfing the human boats. Used by Gosa Town's records for destroying its houses when it could not pay.",
+  "disposition": "A creature responding to handling, danger, and immediate needs. Service to Arlong carries no human political beliefs or unlimited loyalty; when cornered he prioritizes his own survival.",
+  "default_count": 1,
+  "conversion_notes": "Converted from Momoo's character entry into a monster template. Attributes map from the prior character's power, guts, wits, will, and vigor; named skills and techniques preserved. Canon identity unchanged; Level is a design choice, not an official ranking.",
+  "weapon_damage_type": "pierce",
+  "home": [
+    {
+      "slug": "gosa-town",
+      "referenceId": "019ef5e6-07a2-72dc-9ce3-78337dc46900",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "arlong-park",
+      "referenceId": "019ef5e4-36b6-76dc-ba8e-30cb6a047bf5",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    ],
+    "key": "larf8k.4"
+  }
+}

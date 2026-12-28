@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "01a1f3f1-f03a-7339-a329-51948e2dd0b8"
+  },
+  "key": "beckman-three-round-warning",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Beckman: Three-Round Warning",
+  "effect": "Attack Action. Oppose d10 + Intuition against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Mind + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 6 spaces.\n\nHits up to 3 different targets.\n\nA hit knocks the target Prone unless it is Flying or immune to the hit.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 12,
+  "damage_type": "pierce",
+  "description": "Three unhurried rifle shots, three people on the ground, and the cigarette has not moved.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Three unhurried rifle shots, three people on the ground, and the cigarette has not moved.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Rifle shots hit up to 3 different targets up to 6 spaces away and knock each one hit Prone.\n- Range: 6 spaces.\n- Hits up to 3 different targets.\n- A hit knocks the target Prone unless it is Flying or immune to the hit.\n",
+  "source_page": 80,
+  "requirements": "Beckman's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "owner": {
+    "slug": "beckman",
+    "referenceId": "019fae52-02c1-739a-a3cb-9172781b6885",
+    "fileTypeSlug": "character"
+  },
+  "adaptation_notes": "New personal Technique (19 Nov 2026 review): spends Beckman's unspent Technique Points, level 19.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fd-0f048e23add9"
+  },
+  "key": "yuki-yuki-frozen-field",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Yuki Yuki: Frozen Field",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8cc8e5ff-07b5-4fc9-905f-1ebf28a76333",
+    "focalPoint": {
+      "x": 0.6780201799836378,
+      "y": 0.013563154163325911
+    }
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 2 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nAll targeted ground becomes Rough Terrain for the rest of the battle. This is a paid Season 2 modifier.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "yuki-yuki-no-mi-snow-snow-fruit",
+      "referenceId": "019fa4e3-a7a3-74b1-88fd-5cd0f7020b0d",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "terrain-disruption",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "ice",
+  "description": "The weather changes because she decided it should, and everyone else has to live in it.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The weather changes because Monet decided it should — a wide blast of snow damages everything nearby and leaves the ground icy and hard to move on for the whole battle.\n\n**How to use it:** Your Attack, costing 13 Stamina.\n\n**The details:**\n- Blast radius 2: hits everything in a 2-square radius around the point you aim at. Friends inside are hit too.\n- Roll d10 + Aura [Spirit] against each target's defense roll.\n- Damage: 45 + your Spirit attack score, minus their Resistance [energy toughness].\n- The affected ground becomes Rough Terrain [slow to cross] for the rest of the fight.\n\n**Good to know:** Big, pricey area control. Pay Stamina even on a miss. Needs the Snow-Snow fruit.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Yuki Yuki no Mi (Snow-Snow Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. The battlefield build uses its stated Valor area. Island-scale reshaping is a separate established scene objective, never unlimited automatic combat damage.",
+  "minimum_core_power": 1
+}

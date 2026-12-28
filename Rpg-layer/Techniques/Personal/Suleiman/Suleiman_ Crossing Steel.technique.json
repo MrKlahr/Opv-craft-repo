@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "26fee5b8-53a1-580a-a865-0b01da676886"
+  },
+  "key": "suleiman-crossing-steel",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Suleiman: Crossing Steel",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4d64395e-0b2b-484c-8aff-b0548522a1c6"
+  },
+  "owner": {
+    "slug": "suleiman",
+    "referenceId": "438621f8-532c-5f35-834c-01ee05af7ea0",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nTarget up to 3 distinct targets/areas. No creature can be hit more than once by this activation.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "source": {
+    "slug": "universal-kit",
+    "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "based_on": {
+    "slug": "slash",
+    "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+    "fileTypeSlug": "technique"
+  },
+  "attribute": "agility",
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "slash",
+  "description": "The narrow blade changes line as Suleiman steps through the exchange, threatening the enemies close enough to follow.",
+  "flaw_grants": [],
+  "plain_words": "The narrow blade changes line as Suleiman steps through the exchange, threatening the enemies close enough to follow. Use the printed action, opposed roll and cost; pay Stamina even if the attempt misses.",
+  "source_page": 80,
+  "requirements": "Suleiman must have the stated training, tools and access; the learned row supplies personal Core Power.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction.",
+  "minimum_core_power": 1
+}

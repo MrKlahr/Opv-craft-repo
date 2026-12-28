@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fd-16096201e59b"
+  },
+  "key": "yuki-yuki-snow-rabbit",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Yuki Yuki: Snow Rabbit",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/75a8c6ba-a304-441a-88b2-3c95891030c6",
+    "focalPoint": {
+      "x": 0.38306517589310063,
+      "y": 0.0342993629834288
+    }
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nRange: 4 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "yuki-yuki-no-mi-snow-snow-fruit",
+      "referenceId": "019fa4e3-a7a3-74b1-88fd-5cd0f7020b0d",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "ice",
+  "description": "Something soft and white bounds across the ground, reaches them, and is not soft.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Monet sends something soft and white bounding across the ground that reaches its target and then is not soft — a snow rabbit that explodes with force.\n\n**How to use it:** Your Attack, costing 9 Stamina, reaching up to 4 squares away.\n\n**The details:**\n- Blast radius 1: also hits everything within 1 square of the target point. Friends nearby are hit too.\n- Roll d10 + Aura [Spirit] against each target's defense roll.\n- Damage: 35 + your Spirit attack score, minus their Resistance [energy toughness].\n\n**Good to know:** Ranged area damage. Pay the Stamina even on a miss. Needs the Snow-Snow fruit.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Yuki Yuki no Mi (Snow-Snow Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

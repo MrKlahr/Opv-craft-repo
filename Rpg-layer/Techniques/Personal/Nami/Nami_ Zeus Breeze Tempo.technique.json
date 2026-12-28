@@ -1,0 +1,59 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-610eaaf1b036"
+  },
+  "key": "nami-zeus-breeze-tempo",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Nami: Zeus Breeze Tempo",
+  "owner": {
+    "slug": "nami",
+    "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Intuition against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Mind + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRange: 6 spaces.\n\nLine: 6 spaces in a straight line from Nami; allies in the line are hit too.\n\nKnock Down: each target hit becomes Prone.\n\nNeeds a Weapon: the Clima-Tact with Zeus on it.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1,
+      "condition": "the Clima-Tact with Zeus on it",
+      "stamina_reduction": 3
+    }
+  ],
+  "sources": [
+    {
+      "slug": "nami-clima-tact",
+      "referenceId": "019fbf28-3f2b-7353-9b44-8ed77f189a70",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 18,
+  "damage_type": "lightning",
+  "damage_type_2": "none",
+  "description": "Nami's Clima-Tact with Zeus, the thundercloud homie, riding it: she swings and Zeus throws his whole body of lightning at the enemy. First used on Whole Cake Island.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Nami's finisher with Zeus: a huge bolt of lightning down a line that knocks foes flat.\n\n**How to use it:** Spend your Attack for the turn and 43 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Intuition (Mind); each target rolls to defend. Match or beat them to hit.\n- Damage: 168 + your Mind attack score, minus each target's Resistance.\n- Range: 6 spaces.\n- Line: 6 spaces in a straight line from Nami; allies in the line are hit too.\n- Knock Down: each target hit becomes Prone.\n- Needs a Weapon: the Clima-Tact with Zeus on it.\n\n**Good to know:** Only with the Clima-Tact and Zeus. Allies in the line are hit too. You pay the Stamina even on a miss.",
+  "requirements": "Only while Nami wields the Clima-Tact with Zeus, and an earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Whole Cake Island), added 3 Dec 2026. Technique Level 21 (Core Power 18, Modifier levels 7), built for Nami at level 21 ([WCR] 918 - Jinbe stays behind).",
+  "minimum_core_power": 1
+}

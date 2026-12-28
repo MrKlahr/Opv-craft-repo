@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "e6b10337-fe68-5011-aa89-f17370ea3d0f"
+  },
+  "key": "expendable-ammunition-shot",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Expendable Ammunition Shot",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/caab9fdb-f562-48e9-bfed-16fd8bbd2c43"
+  },
+  "effect": "An ordinary ranged shot with a real firing weapon, consuming one bound ammunition unit. At Core Power1 and Ranged Technique1, its Level2 cost is4Stamina before the3+1 equipment discounts, so final Stamina is0. It still takes its Attack Action, requires the weapon and consumes stock.",
+  "limits": [
+    {
+      "key": "expendable-ammunition-limit",
+      "rank": 1,
+      "condition": "Consume one unit of the personally bound purchased or found ammunition on each activation.",
+      "stamina_reduction": 1
+    },
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1,
+      "condition": "Hold the personally bound functional firing weapon.",
+      "stamina_reduction": 3
+    }
+  ],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 1,
+  "damage_type": "weapon",
+  "description": "An ordinary ranged shot with a real firing weapon, consuming one bound ammunition unit. At Core Power1 and Ranged Technique1, its Level2 cost is4Stamina before the3+1 equipment discounts, so final Stamina is0. It still takes its Attack Action, requires the weapon and consumes stock.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A straightforward ranged shot from a real firing weapon, which uses up one unit of your gun's ammunition.\n\n**How to use it:** Spend your Attack for the turn. It costs 0 Stamina at its base level thanks to its weapon and ammunition discounts (4 minus 3 minus 1).\n\n**The details:**\n- Range: 4 squares.\n- Roll d10 + Dexterity; the target rolls to defend.\n- Damage: 20 + your [Agility] attack score, minus the target's Defense.\n\n**Good to know:** You must be holding a working firing weapon and have suitable ammunition bound to it. Each shot consumes one unit of ammo. It still costs your attack action even though it's free in Stamina.",
+  "source_page": 117,
+  "requirements": "Learn this Technique, hold its personally bound functional firing weapon and own actual suitable ammunition stock bound on the learned row.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Optional equipment demonstration from Valor printed p117. No free purchase or automatic inventory grant.",
+  "minimum_core_power": 1
+}

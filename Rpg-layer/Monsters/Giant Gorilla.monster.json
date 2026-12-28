@@ -1,0 +1,126 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-c18e5bee312d"
+  },
+  "haki": false,
+  "name": "Giant Gorilla",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/23a375cf-c000-4308-b908-8d3ba377168f",
+    "generation": {
+      "prompt": "A towering giant gorilla bursts from the deep jungle, charging low on massive knuckles as it hurls a boulder toward the viewer. Its broad, muscular frame is covered in coarse charcoal-brown fur, with a scarred, expressive face, bared teeth, and intelligent, furious eyes fixed on intruders. One arm whips forward while the other braces against the earth; smaller troopmates rush behind through snapped vines and billowing dust. Frame the beast in a dynamic low-angle three-quarter view, its enormous silhouette dwarfing tangled trees and broken stone. Jungle leaves, grit, and flying rock fragments streak through the air. Premium modern pirate-adventure anime illustration: controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte fur and stone, coherent directional moonlight with warm ember-like highlights, deep moody shadows, subtle action lines and impact sparks. Full-color encounter art, dramatic and feral.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 12,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Tararan.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "flunky-domination",
+        "referenceId": "b89cf7e6-3581-59c6-bf15-2ca0eb736030",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "team-tactics",
+        "referenceId": "49d2ecf2-f485-51ec-a777-dae97d62c5f7",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "dirty-trick",
+        "referenceId": "861cb30b-54bf-5712-aef1-1068942bb70e",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "acrobatic-dodge",
+        "referenceId": "01a1b5a0-e059-7a4c-9aa1-71f7436067f7",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Drives intruders from its territory with noise and thrown rocks first. Fights in earnest only when cornered or its troop is hurt.",
+  "keywords": [
+    "generic",
+    "gorilla",
+    "ape",
+    "jungle",
+    "beast",
+    "kong"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 9,
+    "mind": 5,
+    "spirit": 6,
+    "agility": 11,
+    "strength": 6
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "giant-gorilla-ground-shaking-slam",
+        "referenceId": "01a20ded-09e1-7302-932c-868513ef3a4b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A towering ape of the deep island jungles, strong enough to throw boulders and clever enough to aim them. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "crush"
+}

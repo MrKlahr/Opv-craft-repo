@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "019f6628-2d00-72f0-89a7-66109c2a5837",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Kamakiri's War Spear",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3e7ea6c6-3095-41f8-8479-8303230ffa87"
+  },
+  "notes": "",
+  "value": 25000,
+  "origin": "",
+  "rarity": "uncommon",
+  "weight": 4,
+  "category": "weapon",
+  "keywords": [
+    "spear",
+    "skypiea",
+    "piercing"
+  ],
+  "valor_use": "Select the spear for Polearm Wielder and Nimble Movement. Qualifying melee Techniques gain the adjacent-to-Zone-of-Control target option; the user may attempt Nimble Movement's actual Dexterity contest to cross an enemy Zone of Control at full speed with a Move Action.",
+  "item_level": 9,
+  "techniques": [
+    {
+      "slug": "thrust",
+      "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": true,
+  "damage_type": "pierce",
+  "description": "A Shandian war spear forged from cloud-tempered wood with a sharpened obsidian tip. The shaft is long and flexible, designed for the rapid thrust-and-retreat fighting style the Shandians perfected over 400 years of jungle warfare. Kamakiri's spear is his identity — fast, precise, and always moving. The obsidian tip shatters on bone rather than dulling, leaving fragments in wounds.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "weapon_form": "long-arm",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "polearm-wielder",
+        "referenceId": "df35ca3a-de7b-5ef2-8b83-c94b22679d16",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "spear",
+    "finesse-weapon",
+    "flexible-spear",
+    "obsidian-tip",
+    "thrust-and-retreat"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Minor level 9: Polearm Wielder 1 [5 SP], Nimble Movement 1 [4 SP]; 9/9 SP used.\n\nThe flexible thrust-and-retreat shaft has a specific reach-and-mobility identity, unlike a generic spear bonus.\n\nThe linked Thrust already has Ranged Technique and does not also gain Polearm Wielder's reach. Nimble Movement can fail and never makes the Move Action free. Obsidian fragments do not create unpurchased bleeding, permanent wounds or a second damage application. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules."
+}

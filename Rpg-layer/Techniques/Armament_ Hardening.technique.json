@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "019f9f17-07af-757b-9436-53af514c7e72"
+  },
+  "key": "armament-hardening",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Armament: Hardening",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b290bfa9-c698-445f-b009-2a8831a8a120"
+  },
+  "effect": "Support Action. Grant Iron Defense rank 1 for three rounds including activation. The purchased grants cost 4 SP, so personal Core Power must be at least 2. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 2,
+  "description": "Will made armour. The skin blackens and sets, and what lands on it stops. Crucially it also makes you SOLID to the intangible — a Logia can no longer let your fist pass through smoke or sand.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Your will becomes armour — your skin blackens and hardens, and whatever hits it just stops. Crucially, it also makes you physically solid to intangible powers, so a Logia user's smoke or sand can't simply let your fist pass through.\n\n**How to use it:** Spend your Support action and 3 Stamina.\n\n**The details:**\n- For three rounds (counting the round you use it) you gain Iron Defense rank 1 — extra toughness against physical hits.\n- A new Boost replaces any previous Boost rather than stacking.\n\n**Good to know:** Only affects you. Requires Armament Haki, and it's the key to actually tagging Logia-type Devil Fruit users.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Armament Haki. Source ownership alone does not purchase this entry. Fictional prerequisites: Armament Haki. These permissions grant no unpurchased numerical bonus.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

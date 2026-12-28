@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "019f9e10-2b02-7609-850f-d94ace9f42c2"
+  },
+  "key": "quick-stab",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Quick Stab",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8f49be2a-091e-4682-bdfd-c6fda8690947"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [
+    {
+      "slug": "blackened-throwing-spike",
+      "referenceId": "019f1ca1-3792-7410-b48e-de82721e0f32",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "serrated-belt-knife",
+      "referenceId": "019f1ca1-34fe-72a4-90da-f9330f9bc6e5",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "small-utility-knife",
+      "referenceId": "019f0850-6f80-7570-8b4f-e5dfe3ca20ce",
+      "fileTypeSlug": "equipment"
+    }
+  ],
+  "modifiers": [],
+  "core_power": 3,
+  "damage_type": "pierce",
+  "description": "Short, fast, already withdrawn. A small blade buys speed instead of weight — you strike inside the beat of this exchange. Damage comes from the weapon.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You dart in and stab once, fast and light, then pull back before the fight's rhythm breaks. A small blade trades raw power for quickness.\n\n**How to use it:** Costs your Attack for the turn and Stamina.\n\n**The details:**\n- Roll d10 + Dexterity; the target rolls to defend (ties go to you).\n- Damage = 30 + your Dexterity attack score, minus the target's Defense (physical toughness).\n- No damage dice or extra weapon damage are added.\n\n**Good to know:** Requires the stated weapon to be owned, accessible and usable. You pay the Stamina even on a miss.",
+  "source_page": 80,
+  "requirements": "Requires the stated equipment to be positively owned, accessible and usable.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. The move still spends the normal Attack Action. No quick-action attack, free second hit or reaction denial survives this conversion.",
+  "minimum_core_power": 1
+}

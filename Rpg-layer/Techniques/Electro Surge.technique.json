@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019fb334-7422-74ac-9b12-c1994f6f7f84"
+  },
+  "key": "electro-surge",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Electro Surge",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/484be177-297f-4fc2-9ade-d79d800d174c"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 2 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "mink-tribe-electro-sulong",
+      "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "lightning",
+  "description": "The charge released all at once instead of through a limb. A mink who does this is committed: it empties them, it lights the whole clearing, and everything standing in water goes down with the target.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A Mink cuts loose with all their stored charge at once instead of through a limb — lightning that paints a short line in front of you and splashes around it, and empties you completely.\n\n**How to use it:** Spend your **Attack action** and 9 Stamina.\n\n**The details:**\n- Hits a **line 2 squares** long from you, **plus a 1-square blast** around it. Friends in the area get hit too.\n- Roll d10 + Agility; each target rolls to defend. Beat them to hit.\n- Damage: **35 + your Agility attack score** (Core Power 4), minus their Defense.\n\n**Good to know:** It lights the whole clearing — everyone and anyone standing in the way. You pay Stamina even on a miss. Requires the Mink Tribe background.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Mink Tribe (Electro & Sulong). Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

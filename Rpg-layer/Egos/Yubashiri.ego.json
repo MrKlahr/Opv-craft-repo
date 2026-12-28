@@ -1,0 +1,164 @@
+{
+  "$craft": {
+    "referenceId": "ab662a48-9f77-5547-ad6c-b7744b380867",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Yubashiri",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Katana",
+      "image": {
+        "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6e797de6-bcdd-48b5-975f-370dde5f3875"
+      },
+      "awakened": true,
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "awakened": false,
+      "unlock_level": 10,
+      "appearance": "A lithe teenage courier in light lavender-grey travelling clothes, with cloth-wrapped feet, short windswept hair and quick bright eyes. Always caught mid-step, with a slim katana at the hip.",
+      "form_file": {
+        "slug": "human-form-yubashiri",
+        "referenceId": "d9fc0488-0228-517d-92b2-84654d23e805",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6e797de6-bcdd-48b5-975f-370dde5f3875"
+  },
+  "notes": "Converted from Equipment to an Ego blade (20 Nov 2026). Personality and goal are Valor interpretations.",
+  "value": 25000,
+  "origin": "",
+  "rarity": "rare",
+  "weight": 2.5,
+  "category": "weapon",
+  "ego_goal": "Serve its wielder well to the very end.",
+  "keywords": [
+    "katana",
+    "named-blade",
+    "ryo-wazamono",
+    "skillful-grade",
+    "finesse-weapon",
+    "ego",
+    "living-item"
+  ],
+  "seastone": false,
+  "valor_use": "Starting grade (Skillful Grade). Minor: Great Accuracy 1 (8/8 SP). Major: Great Accuracy 1 and Physical Attacker 1 (14/16 SP). Its light edge is a method for the owner's personally learned sword Techniques and can make a precision cutting approach plausible in a Challenge.",
+  "appearance": "A light katana with a lavender-grey sheath, a slim plain guard and a thin, keen blade.",
+  "armor_form": "none",
+  "armor_type": "none",
+  "base_level": 8,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 8,
+  "techniques": [
+    {
+      "slug": "slash",
+      "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "active_form": "item",
+  "blade_grade": "skillful",
+  "damage_type": "slash",
+  "description": "A Ryo Wazamono blade — one of the Fifty Skillful Grade swords. Light, perfectly balanced, with fittings the color of deep water and a black scabbard. Formerly the family heirloom of the Ipponmatsu line, gifted to Roronoa Zoro after he proved his luck was stronger than the Sandai Kitetsu's curse.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 117,
+  "weapon_form": "rending-strike",
+  "communicates": "feelings",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "Never speaks. It feels quick and almost weightless, leaping to the draw when the wielder wants speed.",
+  "ego_techniques": [
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "synchronization": 1
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "quick-stab",
+        "referenceId": "019f9e10-2b02-7609-850f-d94ace9f42c2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "synchronization": 2
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "thrust",
+        "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "synchronization": 4
+    }
+  ],
+  "equipment_role": "weapon",
+  "ego_flaw_grants": [],
+  "ego_personality": "Eager and loyal. A light blade made for speed, it wants to be drawn and stays faithful to whoever uses it well.",
+  "ego_major_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "skillful-grade",
+    "light-blade",
+    "balanced-edge"
+  ],
+  "mechanical_notes": "The file explicitly describes a light, perfectly balanced Skillful Grade blade; accuracy is the Minor profile’s sole benefit without making it equal to the fuller Great Grade Wado profile.\n\nCampaign Valor equipment adaptation. Minor level 8; 8/8 SP in the standard package. Great Accuracy improves the attack roll. The Major profile also improves physical Attack through Physical Attacker 1. Great Accuracy and Great Evasion use their printed overwrite restriction. Ipponmatsu’s history and Zoro’s luck remain story facts, not supernatural powers stored in the blade. The selected item Skill package shares the enhancement source with a Boost; it is not added to every other worn item. Granted ranks merge with existing ranks and end when the item is unavailable or its special profile is suppressed.\n\nConverted to an Ego on 20 Nov 2026 (blade grades). Ego level 8. Minor: Great Accuracy 1 (8/8 SP). Major: Great Accuracy 1 and Physical Attacker 1 (14/16 SP). Its human form opens only at Supreme Grade.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

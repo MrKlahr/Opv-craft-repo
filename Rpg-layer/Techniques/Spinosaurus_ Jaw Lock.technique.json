@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019fae87-6d3e-72af-a456-b0f745f23654"
+  },
+  "key": "spinosaurus-jaw-lock",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Spinosaurus: Jaw Lock",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/cbc0e70d-3360-45e9-8a05-a3a602516af0"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 12 + 4 × personal Core Power + ceil(Attack / 2); Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 2 spaces.\n\nResolve again at the start of each of the user’s next two turns against everyone in the affected area; use the printed reduced damage formula. Three activations total, not an indefinite hazard.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "ryu-ryu-no-mi-model-spinosaurus",
+      "referenceId": "019fae87-6d3e-72af-a456-d14eb6bce8f2",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "persistent-effect",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "pierce",
+  "description": "It closes, and then it does not open.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The spinosaurus jaw closes around the target — and then it doesn't open. A lingering bite that keeps grinding for a couple more turns.\n\n**How to use it:** Spend your Attack for the turn from up to 2 spaces away (plus Stamina, paid even on a miss).\n\n**The details:**\n- Roll d10 + [Strength]; the target defends. Match or beat them and they're hit.\n- First hit: 42 + half your Strength attack score, minus their Defense.\n- It bites again at the start of your next two turns against whoever's still in the area, using the same reduced formula — 3 hits total, not a forever hazard.\n\n**Good to know:** Requires the Spinosaurus dinosaur fruit. Great for locking one enemy down for several turns.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Ryu Ryu no Mi, Model: Spinosaurus. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

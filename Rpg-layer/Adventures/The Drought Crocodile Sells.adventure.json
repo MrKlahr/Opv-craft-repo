@@ -1,0 +1,317 @@
+{
+  "$craft": {
+    "referenceId": "01a01413-2919-74a0-bb50-48696523ec3b"
+  },
+  "name": "The Drought Crocodile Sells",
+  "hooks": [
+    {
+      "hook": "An arrested suspect gives a name that turns out to be a day of the week.",
+      "source": "Pressure stage 1 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: An arrested suspect gives a name that turns out to be a day of the week."
+    },
+    {
+      "hook": "It rains hard on one town and nowhere else in the region, frightening the people who notice the pattern.",
+      "source": "Pressure stage 2 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: It rains hard on one town and nowhere else in the region, frightening the people who notice the pattern."
+    },
+    {
+      "hook": "Weapons move south in numbers nobody in Alabasta admits to buying.",
+      "source": "Pressure stage 3 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Weapons move south in numbers nobody in Alabasta admits to buying."
+    },
+    {
+      "hook": "The Warlord is seen in Alubarna beside what remains of the government.",
+      "source": "Pressure stage 4 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: The Warlord is seen in Alubarna beside what remains of the government."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2a9f8879-be0e-4b84-bffc-e431669f5736"
+  },
+  "scale": "saga-pressure",
+  "truth": "In The Second Nefertari game only, part of one chain with The Leftover Nefertari — Palace Anomalies. Backer: Crocodile (Warlord, Mr. 0). Middlemen/enforcers: Baroque Works officer pairs and Miss All Sunday. Cause: Pluton — Alabasta's collapse is the means to take the country and strip the Poneglyph's guard.\n\n1. ORIGIN (~4 years before Day 1): Crocodile, a Warlord of the Sea, founds Baroque Works as a numbered pyramid no arrest can trace to him. His real prize is Pluton, an Ancient Weapon buried beneath Alabasta; a nation of his own is the cover he intends to earn by appearing to save the country. He recruits Nico Robin (Miss All Sunday) as the only agent who can read the Poneglyph, and she becomes the one person in the organisation who sees Mr. 0's face.\n2. THE DROUGHT (~3 years before Day 1): Baroque Works seeds the kingdom with Dance Powder so rain falls only around Rainbase. Crocodile, 'the Warlord who keeps Rainbase green,' is loved as Alabasta's protector while the crown takes the blame.\n3. THE REBEL ARMY (across the same years, no fixed day): Baroque Works arms and steers a rebellion from behind Rain Dinners casino — weapons moving south in numbers nobody admits buying — intending the king and the rebels to destroy each other and leave the Poneglyph's tomb unguarded. The Rebel Army believes its grievance is its own and does not know it was built.\n4. MISS WEDNESDAY (~2 years before Day 1): Princess Vivi infiltrates Baroque Works at Whisky Peak as Miss Wednesday to learn the boss's name; Igaram (Mr. 8) went with her as the palace's man on the inside. Neither yet knows Mr. 0 is Crocodile. Crocodile has not connected Vivi to the crown.\n5. WHERE IT STANDS NOW (Day 1, third year without rain): the southern towns walk north and the crown is roughly two weeks from being declared the enemy; Crocodile remains the trusted savior running the plot from Rainbase; Robin holds his secret and plans her own exit; Vivi and Igaram are inside the organisation and cannot send word; the palace knows a hidden hand exists but not whose.\n6. COVER-UP / PRESSURE: the numbered pyramid hides Crocodile — a captured agent can name only a partner and the pair above. The Warlord seat is the cover; the Marines and the World Government tolerate him, and Marineford guards Rainbase. Vivi's service is written off as a diplomatic posting. Any exposure that becomes credible is silenced by an officer pair.\n7. WHAT EACH SIDE WANTS | if nobody acts: Baroque Works wants the armies to meet at Alubarna so it can walk in as savior; the crown wants to endure the drought unblamed; the rebels want the king deposed. If nobody acts, the rebellion marches on Alubarna and Crocodile enters as the only man who can restore order — the country handed over and the Poneglyph unguarded.\n8. POSSIBLE ENDINGS (never decided, never a promised win): Miss Wednesday proves the boss's name; a dispatch or witness ties the drought and the weapons to Baroque Works; Robin trades the truth rather than be silenced; the rebellion is broken or turned without the crown crushing its own people; Crocodile is revealed and fought — or he wins and Alabasta falls. Proof reaching anyone depends on actual discovery and communication, not the calendar. Along the canon path the reveal and the battle for Alubarna wait at the linked World Events (PAR day 50); Luffy's part there is that path's own concern, not a promise in this campaign.",
+  "actors": [
+    {
+      "goal": "Seize Alabasta’s political control and obtain reliable information on Pluton from the Poneglyph.",
+      "actor": {
+        "slug": "crocodile",
+        "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+        "fileTypeSlug": "character"
+      },
+      "knows": "He knows the drought, Baroque Works' operations and the civil war are parts of his plan, and that he needs the Poneglyph read.",
+      "limit": "His cover as a Warlord and the organisation's compartmentalisation must remain credible.",
+      "assumes": "A country whose people blame its king will accept the Warlord who appears to save it.",
+      "current_plan": "Keep Baroque Works untraceable, manufacture drought, arm both sides, and choose Alubarna as the battlefield."
+    },
+    {
+      "goal": "Pursue the Poneglyph and trade information when it serves her interests.",
+      "actor": {
+        "slug": "robin",
+        "referenceId": "019f33af-f53e-7868-bf13-a54cdf54d0b5",
+        "fileTypeSlug": "character"
+      },
+      "knows": "As Miss All Sunday, she is the only Baroque Works agent in the cast who knows the boss's identity.",
+      "limit": "She is not loyal to Crocodile and will not be held to a bargain that no longer serves her.",
+      "assumes": "Her access to Crocodile and the Poneglyph gives her leverage.",
+      "current_plan": "Remain inside Baroque Works while pursuing the Poneglyph for her own purpose."
+    },
+    {
+      "goal": "Expose the organisation behind the country's collapse and protect Alabasta.",
+      "actor": {
+        "slug": "miss-wednesday",
+        "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+        "fileTypeSlug": "character"
+      },
+      "knows": "As Miss Wednesday she infiltrated Baroque Works to learn the boss's name; she can recognize that the war was arranged before she can prove it.",
+      "limit": "Her evidence and ability to act are constrained while the country moves toward war.",
+      "assumes": "The crown can still be defended if the truth reaches it.",
+      "current_plan": "Oppose the plot and seek proof of the arrangement behind the rebellion."
+    },
+    {
+      "goal": "Preserve Alabasta and its people through the drought and political crisis.",
+      "actor": {
+        "slug": "cobra",
+        "referenceId": "019f4742-fa6e-7724-b4c5-6ca5d4257c7f",
+        "fileTypeSlug": "character"
+      },
+      "knows": "His standing and the crown are damaged by the drought and public blame; he does not automatically know the hidden cause.",
+      "limit": "The country's resources, political standing and military position deteriorate as the crisis continues.",
+      "assumes": "The drought's cause and the public's loss of trust must be addressed through the government.",
+      "current_plan": "Maintain the royal government while Alabasta's situation worsens."
+    },
+    {
+      "goal": "Serve as Baroque Works' senior enforcer and keep the boss's operations clean and untraceable.",
+      "actor": {
+        "slug": "mr-1",
+        "referenceId": "019f33b0-1593-7eb0-bf44-541948f2e306",
+        "fileTypeSlug": "character"
+      },
+      "knows": "As Mr. 1 he sits near the top of the numbered pyramid and takes orders reaching him through the pair above; he has met Mr. 0 but has never connected the boss to the Warlord Crocodile.",
+      "limit": "Compartmentalisation and his own warrior's code keep him from understanding the whole plot.",
+      "assumes": "The mission is to win — whoever the boss is.",
+      "current_plan": "Move weapons, silence witnesses and prepare for the march to Alubarna without asking why."
+    },
+    {
+      "goal": "Expand Baroque Works' reach while keeping its leadership unknown to its own agents.",
+      "actor": {
+        "slug": "baroque-works",
+        "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "Its agents operate through numbers and codenames and most have not met the boss.",
+      "limit": "Exposure of a credible connection to Crocodile threatens the organisation's cover.",
+      "assumes": "Compartmentalisation will make arrests end at codenames.",
+      "current_plan": "Recruit, operate across Paradise, redirect rain, move weapons and steer both armies toward Alubarna."
+    },
+    {
+      "goal": "Survive the political and military collapse while maintaining the royal claim.",
+      "actor": {
+        "slug": "alabasta-royal-family",
+        "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "The drought and rebellion are eroding its standing and resources; the hidden cause is not automatically known.",
+      "limit": "Its military and political capacity can collapse as war begins.",
+      "assumes": "The crown can still retain legitimacy if the crisis is endured or explained.",
+      "current_plan": "Respond to the rebellion and protect the royal government with diminishing resources."
+    },
+    {
+      "goal": "Overthrow the monarchy it believes is letting the south die.",
+      "actor": {
+        "slug": "rebel-army",
+        "referenceId": "019f4744-83d8-70d4-8d42-05136316009c",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "Its grievance is real and its movement is growing; it does not know the drought is manufactured or that Baroque Works armed it.",
+      "limit": "It is a real, growing force Baroque Works can steer — and a patriot army that has no idea it is a weapon.",
+      "assumes": "The king is hoarding the rain; removing him ends the suffering.",
+      "current_plan": "March the southern towns north toward Alubarna."
+    }
+  ],
+  "places": [
+    {
+      "slug": "rainbase",
+      "referenceId": "019f2317-d3ed-7afc-90db-a094c90cbc02",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "nanohana",
+      "referenceId": "019f231e-314e-708c-af92-df94aa5938a9",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "yuba",
+      "referenceId": "019f2318-d497-71dc-bf1a-296e2c3c5871",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "alubarna",
+      "referenceId": "019f2320-a36b-7e00-8a28-4ce51e56dbb7",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "developing",
+  "premise": "A genuine drought and a growing civil war are being arranged so that Crocodile can appear as Alabasta's saviour and be handed the country. The visible crisis can reach the player before its hidden architect does, and the plot advances even while the party is elsewhere.",
+  "factions": [
+    {
+      "slug": "baroque-works",
+      "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "alabasta-royal-family",
+      "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "rebel-army",
+      "referenceId": "019f4744-83d8-70d4-8d42-05136316009c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "seven-warlords-of-the-sea",
+      "referenceId": "019f3877-9116-7768-9d26-4e3c2c5cb694",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Crocodile’s four-year network and three-year drought predate play. No fresh intelligence bonus, mass recruitment or damage is paid for completed baseline stages. The remaining coup needs actors, supply routes, propaganda, military choices and opposition; lack of Straw Hat presence is not victory. Evidence can expose Crocodile before day 50 through any credible investigation. Robin can refuse, lie or bargain about the Poneglyph: reading it does not mean Crocodile learns its contents or acquires an Ancient Weapon.\n\nStages are conditional milestones: completed baseline rows are not reapplied. Check each pending row’s own causes even if an independent earlier branch was invalidated. `progress` counts completed rows; it is not permission to execute a consequence. Preserve actual owners, witnesses and one-time transfers. Source label preserves migration provenance only.\n\nAdventure actor rows are bounded starting models. Re-read current Character, Relationship and Fact Sheet for relevant knowledge; goals/assumptions do not reveal GM truth. The player controls any canon actor selected as PC.\n\nCHAIN: Baroque Works / Crocodile in Alabasta. In The Second Nefertari game only, part of one chain with The Leftover Nefertari — Palace Anomalies (same backer Crocodile as Mr. 0, same enforcers — Baroque Works officer pairs and Miss All Sunday — same cause, Pluton via Alabasta's collapse). No new Character, Location or Faction is needed here: backer (Crocodile), middleman/keeper (Nico Robin), enforcers (Daz Bonez, officer pairs), victims (Alabasta Royal Family) and the unwitting Rebel Army all exist as files.",
+  "characters": [
+    {
+      "slug": "crocodile",
+      "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "robin",
+      "referenceId": "019f33af-f53e-7868-bf13-a54cdf54d0b5",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-wednesday",
+      "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "cobra",
+      "referenceId": "019f4742-fa6e-7724-b4c5-6ca5d4257c7f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-9",
+      "referenceId": "019f3169-24f6-7d78-95a6-f0dca3fb315a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-merry-christmas",
+      "referenceId": "019f33b1-63c9-7b20-b333-484938e2cb19",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-8",
+      "referenceId": "019f331b-50a5-7858-9ca2-4f4e439fd915",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-1",
+      "referenceId": "019f33b0-1593-7eb0-bf44-541948f2e306",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-doublefinger",
+      "referenceId": "019f33b0-a6a7-7da0-b80a-fff88f27194c",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "bon-clay",
+      "referenceId": "019f33b0-352e-7a20-86ce-453f2fab7943",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-4",
+      "referenceId": "019f33b1-31a1-755c-8a14-bf2a9b1e4fc0",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "hidden",
+  "related_arc": {
+    "slug": "paradise-the-princess-and-mr-0",
+    "referenceId": "f30aea60-3a39-5125-8523-6286d6357c3e",
+    "fileTypeSlug": "arc"
+  },
+  "source_kind": "migrated-redthread",
+  "consequences": [
+    "Record real troop movements, clashes and casualties. The crown does not automatically collapse; Vivi gains only evidence actually obtained. A bomb requires actual placement, arming and failure of attempts to stop it.",
+    "Record each achieved objective separately. Robin’s refusal or false account can leave the coup achieved but weapon intelligence unresolved, requiring transformation. No automatic Pluton location, weapon possession, death, faction destruction or permanent rule."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "baroque-works",
+        "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The organisation protects its cover through codenames, compartmentalisation and agents acting according to their own assignments.",
+      "status": "prepared",
+      "condition": "An arrest or investigation approaches a Baroque Works cell without proof tying it to its leadership.",
+      "consequence": "The trail can end at a codename while the network grows."
+    },
+    {
+      "actor": {
+        "slug": "miss-wednesday",
+        "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+        "fileTypeSlug": "character"
+      },
+      "action": "Vivi seeks evidence that the drought and war were arranged rather than merely fighting visible agents.",
+      "status": "prepared",
+      "condition": "She finds a credible link between the drought, weapons and the organisation.",
+      "consequence": "The hidden plot becomes provable and the royal side may act on evidence."
+    },
+    {
+      "actor": {
+        "slug": "crocodile",
+        "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+        "fileTypeSlug": "character"
+      },
+      "action": "Crocodile continues positioning himself as the Warlord who can save Alabasta.",
+      "status": "prepared",
+      "condition": "The drought has turned public blame toward the crown and both armies are being steered toward Alubarna.",
+      "consequence": "The country may be left politically vulnerable to his claimed rescue."
+    },
+    {
+      "actor": {
+        "slug": "robin",
+        "referenceId": "019f33af-f53e-7868-bf13-a54cdf54d0b5",
+        "fileTypeSlug": "character"
+      },
+      "action": "Robin trades access or information according to her pursuit of the Poneglyph rather than loyalty to Crocodile.",
+      "status": "prepared",
+      "condition": "A bargain offers her leverage toward the Poneglyph or against the organisation.",
+      "consequence": "She may expose or redirect part of the plot without becoming a reliable ally."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1,
+  "canon_events": [
+    {
+      "slug": "par-50-crocodile-revealed",
+      "referenceId": "019f8b7c-add9-7368-a3ad-e6211d03f615",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-50-the-battle-for-alubarna",
+      "referenceId": "019f8b7c-adfa-711c-a8bf-1b89cb0838c3",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-50-luffy-defeats-crocodile",
+      "referenceId": "019f8b7c-adee-7308-9ace-f6898a7c134f",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "description": "A genuine drought and a growing civil war are being arranged so that Crocodile can appear as Alabasta's saviour and be handed the country."
+}

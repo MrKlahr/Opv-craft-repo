@@ -1,0 +1,249 @@
+{
+  "$craft": {
+    "referenceId": "01a01412-fd29-7590-810a-8841dd03df2c"
+  },
+  "name": "Nami's Hundred Million",
+  "hooks": [
+    {
+      "hook": "Another pirate crew arrives in port swearing about a thief who took its strongbox and left everyone asleep.",
+      "source": "stage 1 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Another pirate crew arrives in port swearing about a thief who took its strongbox and left everyone asleep."
+    },
+    {
+      "hook": "Someone has been digging in the orange grove above Cocoyasi at night and carefully replacing the earth.",
+      "source": "stage 2 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Someone has been digging in the orange grove above Cocoyasi at night and carefully replacing the earth."
+    },
+    {
+      "hook": "Someone leaves people who were counting on her, taking a strongbox and charts without explanation.",
+      "source": "stage 3 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Someone leaves people who were counting on her, taking a strongbox and charts without explanation."
+    },
+    {
+      "hook": "A crowd forms outside Arlong Park while a woman approaches with a bag she can barely lift.",
+      "source": "stage 4 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: A crowd forms outside Arlong Park while a woman approaches with a bag she can barely lift."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/baedd317-ad01-4b86-b36b-b78ccecdce51"
+  },
+  "scale": "saga-pressure",
+  "truth": "GM-ONLY. PART OF ONE CHAIN with Arlong's Tribute On The Conomi Islands and The East Blue Ledger — Arlong / Nezumi / Marine-Branch corruption, with the same backer (Arlong), middleman (Nezumi, 16th Branch) and enforcer (the Arlong Pirates).\n\n1. ORIGIN (eight years before Day 1). Bell-mère is shot for naming her daughters; Arlong instead offers Nami the cartographer's bargain: draw for the Arlong Pirates and 100,000,000 Beri buys Cocoyasi Village free. She takes the bargain and the tattoo, and has spent eight years robbing pirates and hiding the take.\n2. THE SAVINGS (over the eight years; no fixed days). Nami buries the proceeds in Nojiko's orange grove above Cocoyasi. Only Nojiko and Genzo know she is buying the village back rather than serving Arlong freely; the rest of the island believes her a traitor, and they keep the lie because the truth would bring revolt and then a massacre.\n3. ESCALATION (approaching now; no fixed day). The total nears ninety to a hundred million. Underneath the same deal runs the chain's corruption: middleman Nezumi can be sent to seize the savings, because a freed village would end the whole arrangement. A seizure succeeds only if the money's location is known and taken by willing, ordered men against real resistance.\n4. WHERE IT STANDS NOW (Day 1). Nami is at sea, alone, robbing one hold at a time and counting. Nojiko works the grove and guards it. Genzo keeps the village from revolting. Arlong keeps the buy-back over them; Nezumi is his tool for it. Nobody on screen knows the burial spot beyond the sisters and their guard.\n5. WHAT EACH SIDE WANTS. Nami wants 100 million paid publicly, in daylight, to end the tribute. Nojiko and Genzo want her secret and the village's life preserved. Arlong wants her cartography and a village that never frees itself; Nezumi wants his cut and a clean record. If nobody acts, she keeps robbing and saving, the deal stays unfulfilled, and Arlong holds the islands.\n6. POSSIBLE ENDINGS (never decided). An honoured buy-back; the savings moved or defended so a seizure fails; the savings seized; liberation of the island freeing both her and the village; betrayal and a return driven by her choice or by the crew that trusts her (canon days 24/28/30 resolve only through the actual sequences, never automatically).",
+  "actors": [
+    {
+      "goal": "Collect one hundred million Beri from pirates and pay Arlong to buy Cocoyasi Village out of the tribute.",
+      "actor": {
+        "slug": "nami",
+        "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The agreed price, her actual savings and storage locations, and what she has been told or witnessed.",
+      "limit": "Fraud, discovery and retaliation threaten the savings; she chooses her methods and whom to trust.",
+      "assumes": "If she pays the full amount in daylight with witnesses, Arlong will honor his price.",
+      "current_plan": "Continue saving and protecting the real funds while seeking a workable release for the village."
+    },
+    {
+      "goal": "Protect Nami and the buried money until the total is ready.",
+      "actor": {
+        "slug": "nojiko",
+        "referenceId": "019f1367-7e8d-7af8-9b42-a04139ba3d0d",
+        "fileTypeSlug": "character"
+      },
+      "knows": "She knows Nami's motive and what Nami has shared about the savings; no automatic knowledge of every new theft, transfer or enemy plan.",
+      "limit": "She will not expose Nami's secret to force the issue.",
+      "assumes": "Silence is the safest way to keep the plan alive.",
+      "current_plan": "Keep counting and guard the grove without revealing what she knows."
+    },
+    {
+      "goal": "Protect Cocoyasi Village and the sisters without asking for truths he cannot safely change.",
+      "actor": {
+        "slug": "genzo",
+        "referenceId": "019f1367-92bf-7b7c-937d-cb3a774c09f2",
+        "fileTypeSlug": "character"
+      },
+      "knows": "He suspects the money is being buried in the grove.",
+      "limit": "He has decided not to ask Nami or Nojiko for confirmation.",
+      "assumes": "The village's quiet hope may be all he can preserve.",
+      "current_plan": "Remain watchful while allowing the sisters to continue."
+    },
+    {
+      "goal": "Collect Nami's hundred million tribute and retain control of Cocoyasi Village.",
+      "actor": {
+        "slug": "arlong",
+        "referenceId": "019f09fb-6154-7918-8653-986fd28273a5",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Nami is working toward the payment and remains under his power; Nezumi can be sent to seize the savings if the village looks close to free.",
+      "limit": "The payment can be disrupted or seized before Nami completes it; a search must locate real money and win against resistance.",
+      "assumes": "Nami cannot escape the price or his control.",
+      "current_plan": "Hold the tribute bargain over the village while the payment approaches; order Nezumi's seizure if the buy-back nears completion."
+    },
+    {
+      "goal": "Hold the Conomi Islands through tribute, political protection, and the cartographer's work.",
+      "actor": {
+        "slug": "arlong-pirates",
+        "referenceId": "019f09fd-4003-7514-8fbb-ca75ffd34b16",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "Arlong rules the islands and Nami draws under the buy-back deal; Nezumi at the 16th Branch keeps the occupation legal on paper.",
+      "limit": "Exposed bribery, a broken bargain, defection or successful resistance can end the arrangement without any hero.",
+      "assumes": "Fear, arithmetic, and a bought Marine record will prevent resistance.",
+      "current_plan": "Collect the tribute and, on Arlong's order, use Nezumi to seize or deny Nami's savings before the buy-back completes."
+    },
+    {
+      "goal": "Keep taking his cut of Arlong's tribute and stay out of the record.",
+      "actor": {
+        "slug": "nezumi",
+        "referenceId": "019f09fc-06cc-7e60-a900-19c0b56b3d6a",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Where the complaints get filed and how to make them disappear; that Nami is saving toward the buy-back.",
+      "limit": "If a report survives to Headquarters or a senior officer visits, the arrangement breaks; he cannot defeat the crew alone.",
+      "assumes": "Crews and villagers will keep paying to stay out of the paperwork.",
+      "current_plan": "File the islands as untroubled, keep the price list, and be ready to execute Arlong's seizure when told."
+    }
+  ],
+  "places": [
+    {
+      "slug": "cocoyasi-village",
+      "referenceId": "019eb7e7-7b41-7b9c-b5ce-f5bbdf14933b",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "orange-town",
+      "referenceId": "019ec250-2b79-7cdc-adc9-8c9867247eac",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "conomi-archipelago",
+      "referenceId": "019ef5dd-92bf-7bf0-8df3-f1a807017cc2",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "arlong-park",
+      "referenceId": "019ef5e4-36b6-76dc-ba8e-30cb6a047bf5",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "16th-branch",
+      "referenceId": "019ef5de-b4b3-7994-987f-2096a1496479",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "dormant",
+  "premise": "Nami is stealing one hundred million Beri from pirates, burying it in Nojiko's orange grove, and intends to place it in Arlong's hand publicly so Cocoyasi Village can leave the tribute for good. The effort is private, dormant until the party meets Nami or reaches the Conomi Islands.",
+  "factions": [
+    {
+      "slug": "arlong-pirates",
+      "referenceId": "019f09fd-4003-7514-8fbb-ca75ffd34b16",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Nami's eight-year saving effort already exists; privacy is represented by visibility, not suspended time. Source-event appearances are possible meetings, not acquisition of her profession. Count real savings without creating money for a threshold. A public payment alone cannot compel Arlong: release requires his actual agreement backed by changed incentives/constraints, or another credible means of liberation. Neither the seizure nor departure is inevitable. If Nami is the PC, the player chooses what she steals, shares, feels and does.\n\nStages are conditional milestones: completed baseline rows are not reapplied. Check each pending row's own causes even if an independent earlier branch was invalidated. `progress` counts completed rows; it is not permission to execute a consequence. Preserve actual owners, witnesses and one-time transfers. Source label preserves migration provenance only.\n\nAdventure actor rows are bounded starting models. Re-read current Character, Relationship and Fact Sheet for relevant knowledge; goals/assumptions do not reveal GM truth. The player controls any canon actor selected as PC.\n\nCHAIN: Arlong / Nezumi / Marine-Branch corruption. Backer Arlong, middleman Nezumi (16th Branch), enforcer the Arlong Pirates — identical to sister Adventures Arlong's Tribute On The Conomi Islands and The East Blue Ledger. Sister chain handled separately (do not edit): Morgan's Shell Town and The Gate At Loguetown. No new Character, Location or Faction file is needed. Secret covering this chain's hidden truth about the savings: 'Where Nami's Money Is Buried'.",
+  "characters": [
+    {
+      "slug": "nami",
+      "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "nojiko",
+      "referenceId": "019f1367-7e8d-7af8-9b42-a04139ba3d0d",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "genzo",
+      "referenceId": "019f1367-92bf-7b7c-937d-cb3a774c09f2",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "arlong",
+      "referenceId": "019f09fb-6154-7918-8653-986fd28273a5",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "nezumi",
+      "referenceId": "019f09fc-06cc-7e60-a900-19c0b56b3d6a",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "rumoured",
+  "source_kind": "migrated-redthread",
+  "consequences": [
+    "Record only funds actually earned/transferred and who can access them. Nojiko knows the total only if told or involved; the village does not automatically learn the secret.",
+    "Record actual travel/property and consequences for relationships where witnessed. Do not force theft of the Going Merry, betrayal or solitary travel.",
+    "Transfer only the sum actually paid, not all wealth. Record real liberation and changed obligations. If fraud is attempted, resolve prevention/opposition first; retained savings and alternate liberation remain possible."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "nami",
+        "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+        "fileTypeSlug": "character"
+      },
+      "action": "Continues robbing pirate crews and keeping the proceeds out of the hands of fishermen and workers.",
+      "status": "prepared",
+      "condition": "Nami’s eight-year theft and saving effort under Arlong’s bargain is established.",
+      "consequence": "Already established before Day 1; acknowledgment only. Baseline effort; no extra money or automatic theft. Later proceeds require actual acquisition and storage."
+    },
+    {
+      "actor": {
+        "slug": "nami",
+        "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+        "fileTypeSlug": "character"
+      },
+      "action": "Buries the proceeds in Nojiko's orange grove above Cocoyasi.",
+      "status": "prepared",
+      "condition": "The actual protected buy-back total exceeds ninety million and Nami has confirmed its availability.",
+      "consequence": "Record only funds actually earned/transferred and who can access them. Nojiko knows the total only if told or involved; the village does not automatically learn the secret."
+    },
+    {
+      "actor": {
+        "slug": "nami",
+        "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+        "fileTypeSlug": "character"
+      },
+      "action": "Choose a feasible return or alternate approach to liberation using actual resources; do not force betrayal or theft.",
+      "status": "prepared",
+      "condition": "Nami actually chooses and completes a return to the Conomi Islands with funds, evidence, allies or another workable approach.",
+      "consequence": "Record actual travel/property and consequences for relationships where witnessed. Do not force theft of the Going Merry, betrayal or solitary travel."
+    },
+    {
+      "actor": {
+        "slug": "nami",
+        "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+        "fileTypeSlug": "character"
+      },
+      "action": "Negotiate or enforce an actual release; resolve Arlong’s response and any seizure attempt before transferring the actual agreed sum.",
+      "status": "prepared",
+      "condition": "The agreed payment is actually made and Arlong genuinely honors or is compelled to honor release; control and tribute end in practice.",
+      "consequence": "Transfer only the sum actually paid, not all wealth. Record real liberation and changed obligations. If fraud is attempted, resolve prevention/opposition first; retained savings and alternate liberation remain possible."
+    }
+  ],
+  "canon_relation": "canon-adjacent",
+  "last_changed_day": 1,
+  "canon_events": [
+    {
+      "slug": "eb-7-nami-appears",
+      "referenceId": "019f8b77-e742-7f30-bc98-d18315a83f6a",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "eb-24-namis-betrayal",
+      "referenceId": "019f8b77-bb8e-7460-8809-50bfb4b10b1d",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "description": "Nami is stealing one hundred million Beri from pirates, burying it in Nojiko's orange grove, and intends to place it in Arlong's hand publicly so Cocoyasi Village can leave the tribute for good."
+}

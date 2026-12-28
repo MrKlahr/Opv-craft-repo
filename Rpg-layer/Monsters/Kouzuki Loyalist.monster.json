@@ -1,0 +1,107 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-77453d00189a"
+  },
+  "home": [
+    {
+      "slug": "udon-prison-complex",
+      "referenceId": "01a18bd9-417c-7430-968d-897bcdd22c8e",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "kuri",
+      "referenceId": "019f9f64-e39f-7609-b7ae-b8c5b5044822",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "name": "Kouzuki Loyalist",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/158fa722-8270-4cb2-a22b-9f9b7861f83d"
+  },
+  "level": 7,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "members": [
+    {
+      "npc": {
+        "slug": "hanji-of-udon",
+        "referenceId": "01a2367e-74fd-713d-9985-0723ed6d539e",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Hanji of Udon",
+      "note": "Scarred Udon prisoner-swordsman with a flame mohawk; fights for whoever holds the whip."
+    },
+    {
+      "npc": {
+        "slug": "hareji",
+        "referenceId": "01a2367e-74fd-713d-9985-151ccecbdfa3",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Hareji",
+      "note": "Flower Capital swordsman in Udon prison; crescent scar, pompadour, a broken spirit with a sharp blade."
+    },
+    {
+      "npc": {
+        "slug": "zangirimaru",
+        "referenceId": "01a2367e-7502-70e8-919f-b9f4639eede7",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Zangirimaru",
+      "note": "Blond swordsman of the Udon mine; fights with no hope but sure strokes."
+    },
+    {
+      "npc": {
+        "slug": "uzuki-namida",
+        "referenceId": "01a2367e-7502-70e8-919f-488414cb929c",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Uzuki Namida",
+      "note": "Uzuki samurai prisoner of Udon; tattooed shoulder, revives when the Kouzuki rise."
+    }
+  ],
+  "behavior": "Fights with a concealed blade and disengages fast. Will die before naming another loyalist.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "kouzuki-loyalist-twenty-year-iaido",
+        "referenceId": "01a1f047-6040-763c-9a15-c1e37f19364a",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A retainer of the Kouzuki line, hiding in plain sight in Wano for twenty years, waiting for a signal that may never come.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush"
+}

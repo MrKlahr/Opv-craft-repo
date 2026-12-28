@@ -1,0 +1,49 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-2d2e-7490-8236-db882123e4de"
+  },
+  "key": "binz-great-forest-rampart",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Binz: Great Forest Rampart",
+  "owner": {
+    "slug": "binz",
+    "referenceId": "019fb900-4957-76c0-be0d-4d95ee812c50",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nBlast: radius 4 around the target point; allies in the area are hit too, the user is not.\n\nKnock Down: each target hit becomes Prone.\n\nDestruction: objects lose 4 extra durability.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 4
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 2
+    }
+  ],
+  "core_power": 20,
+  "damage_type": "earth",
+  "description": "A forest grows in seconds, roots heaving the ground apart beneath the enemy.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A wide burst of roots around him that knocks down and wrecks the ground.\n\n**How to use it:** Spend your Attack for the turn and 50 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 184 + your Strength attack score, minus each target's Defense.\n- Blast: radius 4 around the target point; allies in the area are hit too, the user is not.\n- Knock Down: each target hit becomes Prone.\n- Destruction: objects lose 4 extra durability.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 20.",
+  "source_page": 94,
+  "requirements": "Binz must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Core Power +3 keeps the same Technique level.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d692f0be-687e-415c-83cd-4319cfbba9f3"
+  }
+}

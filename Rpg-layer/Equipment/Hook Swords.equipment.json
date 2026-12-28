@@ -1,0 +1,60 @@
+{
+  "$craft": {
+    "referenceId": "019f4f62-93c9-7ab4-80f5-054e456d4c96",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Hook Swords",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5e17de56-f7be-46e3-8a59-e6b7a99b43bb"
+  },
+  "notes": "",
+  "value": 4500,
+  "origin": "",
+  "rarity": "common",
+  "weight": 3,
+  "category": "weapon",
+  "keywords": [
+    "sword",
+    "paired",
+    "pirate"
+  ],
+  "valor_use": "Select the hooked pair to gain Counterattack. Spend an Attack Action to prepare a learned Damage Technique; when an enemy declares an Attack Action against you, the prepared counter can resolve at the Skill's timing before their action.",
+  "item_level": 6,
+  "techniques": [
+    {
+      "slug": "slash",
+      "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "damage_type": "slash",
+  "description": "A pair of leaf-shaped hook swords with sharkskin grips. Dark steel, not desert iron. Designed for catching blades and close-quarters fighting — pirates' teeth. The hooked quillons catch an opponent's blade and twist it aside, opening them for the kill. Fast. Ugly. Effective.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "weapon_form": "disrupting",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "finesse-weapon",
+    "paired-swords",
+    "hooked-quillons",
+    "counter-ready"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Minor level 6: Counterattack 1 [6 SP]; 6/6 SP used.\n\nThe hooked quillons are suited to a prepared answer to an opponent's blade, rather than automatic disarm or free reaction damage.\n\nA preparation is expended once and remains subject to its actual costs and range. Hooking a blade is a described method, not an automatic disarm. The pair supplies one package and does not create a second Attack Action merely because each hand holds steel. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules."
+}

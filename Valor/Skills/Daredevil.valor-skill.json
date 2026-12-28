@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "d3b2f8da-91cb-5c5f-8f80-709f97e9c8ec"
+  },
+  "key": "daredevil",
+  "name": "Daredevil",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/89b09252-362b-435a-98b7-d14c58347113"
+  },
+  "action": "",
+  "effect": "While in Critical Health, every time you successfully defend against an attack, gain 1 Valor.",
+  "season": 2,
+  "special": "",
+  "category": "situational",
+  "level_up": "",
+  "description": "As you take damage, an adrenaline rush sets in, continuously prodding you to new heights.",
+  "plain_words": "**What it does:** When you're hurt bad, every dodge you pull off supercharges your fighting spirit.\n\n**How to use it:** Always on — no action or Stamina. Costs 4 Skill Points, Fixed.\n\n**The details:**\n- While at Critical Health (last ~40%), each time you successfully defend against an attack you gain 1 Valor (your fight meter, max 10).\n\n**Good to know:** Valor flows out and lets you pull off big comeback moves, so this is a snowball-booster when you're on the ropes. Only triggers at Critical Health — pair with healing to stay in that window deliberately.",
+  "in_play": "By itself: at Critical Health, gain 1 Valor each time you defend successfully.",
+  "progression": "Fixed",
+  "source_page": 42,
+  "availability": "purchasable",
+  "initial_cost": 4,
+  "upgrade_cost": 0,
+  "prerequisites": "",
+  "stat_adjustments": [],
+  "triggers": [
+    {
+      "when": "defended",
+      "does": "valor",
+      "amount": 1,
+      "only_critical": true
+    }
+  ]
+}

@@ -1,0 +1,5219 @@
+{
+  "fileTypeId": "01a18653-746c-7c94-ac4a-60ab69de6164",
+  "slug": "monster",
+  "name": "Monster",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "0c036139-5281-2ecf-c5e5-14e77799acb6",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "haki": {
+        "type": "boolean",
+        "title": "Uses Armament Haki",
+        "default": false,
+        "description": "On when this creature's melee and weapon hits count as Armament Haki."
+      },
+      "home": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "reference": {
+            "targets": [
+              {
+                "fileTypeSlug": "location"
+              },
+              {
+                "fileTypeSlug": "ship"
+              },
+              {
+                "fileTypeSlug": "ship-compartment"
+              }
+            ]
+          }
+        },
+        "title": "Home",
+        "default": [],
+        "description": "Where this group lives or is usually found: one or more places, ships or ship decks. Empty for troops found anywhere."
+      },
+      "move": {
+        "type": "number",
+        "title": "Move in spaces",
+        "expression": "max(0,3 + floor(($self.attributes.agility-1)/4) + ($self.stat_mods?.move ?? 0))"
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "flaws": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "flaw": {
+              "type": "string",
+              "referencedFileTypeSlug": "valor-flaw"
+            },
+            "rank": {
+              "type": "integer",
+              "title": "Rank",
+              "minimum": 1
+            },
+            "specialization": {
+              "type": "string",
+              "title": "Specialization",
+              "description": ""
+            }
+          }
+        },
+        "title": "Flaws"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "level": {
+        "type": "integer",
+        "title": "Level",
+        "maximum": 30,
+        "minimum": 1,
+        "keyField": true
+      },
+      "links": {
+        "type": "object",
+        "title": "Links (kept by the game)",
+        "properties": {
+          "key": {
+            "type": "string",
+            "title": "Key",
+            "description": "What the list was worked out from. The game keeps it."
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "reference": {
+                "targets": [
+                  {
+                    "fileTypeSlug": "valor-skill"
+                  },
+                  {
+                    "fileTypeSlug": "valor-flaw"
+                  },
+                  {
+                    "fileTypeSlug": "technique"
+                  },
+                  {
+                    "fileTypeSlug": "world-clock"
+                  }
+                ]
+              }
+            },
+            "title": "Linked files"
+          }
+        },
+        "description": "The Skills, Flaws, Techniques and World Clock this sheet's formulas read through its Kits, race, Techniques and items, so the app can load them. The game keeps this list; leave it as it is."
+      },
+      "notes": {
+        "type": "string",
+        "title": "Encounter use",
+        "description": ""
+      },
+      "max_hp": {
+        "type": "number",
+        "title": "Maximum Health",
+        "keyField": true,
+        "expression": "$self.npc_type == 'flunky' ? null : ceil((50 + 5*$self.attributes.strength + 10*$self.attributes.guts + 10*$self.level + ($self.stat_mods?.max_health ?? 0)) * ($self.npc_type == 'master' ? 2 : ['soldier','summon'].includes($self.npc_type) ? 0.5 : 1))"
+      },
+      "season": {
+        "type": "number",
+        "title": "Season",
+        "expression": "ceil($self.level / 5)"
+      },
+      "skills": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "rank": {
+              "type": "integer",
+              "title": "Rank",
+              "minimum": 1
+            },
+            "skill": {
+              "type": "string",
+              "referencedFileTypeSlug": "valor-skill"
+            },
+            "specialization": {
+              "type": "string",
+              "title": "Specialization",
+              "description": ""
+            }
+          }
+        },
+        "title": "Skills"
+      },
+      "attacks": {
+        "type": "object",
+        "title": "Attack values",
+        "keyField": true,
+        "expression": "({strength: ceil((($self.npc_type == 'master' ? 3 : 2)*($self.attributes.strength+$self.level) + ($self.stat_mods?.strength_attack ?? 0)) * (['soldier','flunky','swarm','summon'].includes($self.npc_type) ? 0.5 : 1)),agility: ceil((($self.npc_type == 'master' ? 3 : 2)*($self.attributes.agility+$self.level) + ($self.stat_mods?.agility_attack ?? 0)) * (['soldier','flunky','swarm','summon'].includes($self.npc_type) ? 0.5 : 1)),mind: ceil((($self.npc_type == 'master' ? 3 : 2)*($self.attributes.mind+$self.level) + ($self.stat_mods?.mind_attack ?? 0)) * (['soldier','flunky','swarm','summon'].includes($self.npc_type) ? 0.5 : 1)),spirit: ceil((($self.npc_type == 'master' ? 3 : 2)*($self.attributes.spirit+$self.level) + ($self.stat_mods?.spirit_attack ?? 0)) * (['soldier','flunky','swarm','summon'].includes($self.npc_type) ? 0.5 : 1))})",
+        "properties": {
+          "mind": {
+            "type": "number"
+          },
+          "spirit": {
+            "type": "number"
+          },
+          "agility": {
+            "type": "number"
+          },
+          "strength": {
+            "type": "number"
+          }
+        }
+      },
+      "defense": {
+        "type": "number",
+        "title": "Defense: physical reduction",
+        "keyField": true,
+        "expression": "2*$self.level + $self.attributes.strength + $self.attributes.guts + ($self.stat_mods?.defense ?? 0)"
+      },
+      "members": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "npc": {
+              "type": "string",
+              "title": "NPC file",
+              "description": "This member's own NPC file (picture with expressions). Optional.",
+              "referencedFileTypeSlug": "npc"
+            },
+            "name": {
+              "type": "string",
+              "title": "Name",
+              "maxLength": 80
+            },
+            "note": {
+              "type": "string",
+              "title": "Note",
+              "maxLength": 160,
+              "description": "Look, role and one trait, in one line."
+            },
+            "image": {
+              "type": "object",
+              "title": "Picture",
+              "format": "image",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "focalPoint": {
+                  "type": "object",
+                  "properties": {
+                    "x": {
+                      "type": "number",
+                      "maximum": 1,
+                      "minimum": 0
+                    },
+                    "y": {
+                      "type": "number",
+                      "maximum": 1,
+                      "minimum": 0
+                    }
+                  }
+                },
+                "generation": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    },
+                    "prompt": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "enum": [
+                        "generating",
+                        "success",
+                        "error"
+                      ],
+                      "type": "string"
+                    },
+                    "startedAt": {
+                      "type": "string"
+                    },
+                    "finishedAt": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "overlayUrl": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              }
+            }
+          }
+        },
+        "title": "Members",
+        "description": "Named individuals inside this Monster: a group's members, or a single named grunt. Each has a name, a picture and a short note. Used when one is promoted to a Character or speaks."
+      },
+      "behavior": {
+        "type": "string",
+        "title": "Behavior / Tactics",
+        "format": "textarea",
+        "keyField": true,
+        "description": "How this kind of opponent tends to pursue goals. Individual actors may differ."
+      },
+      "keywords": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Keywords",
+        "default": []
+      },
+      "npc_type": {
+        "enum": [
+          "normal",
+          "soldier",
+          "flunky",
+          "swarm",
+          "master",
+          "summon"
+        ],
+        "type": "string",
+        "title": "NPC Type",
+        "keyField": true
+      },
+      "stat_mods": {
+        "type": "object",
+        "title": "Stat changes (helper)",
+        "expression": "[($self.skill_files ?? []).flatMap(s => (s.stat_adjustments ?? []).map(b => ({stat: b.stat, amount: b.initial + max(0,s.rank-1)*b.per_rank}))).concat(($self.flaw_files ?? []).flatMap(s => (s.stat_adjustments ?? []).map(b => ({stat: b.stat, amount: b.initial + max(0,s.rank-1)*b.per_rank}))))].map(r => ({move: sum(r.filter(b => b.stat == 'move').map(b => b.amount)), max_health: sum(r.filter(b => b.stat == 'max_health').map(b => b.amount)), strength_attack: sum(r.filter(b => b.stat == 'strength_attack').map(b => b.amount)), agility_attack: sum(r.filter(b => b.stat == 'agility_attack').map(b => b.amount)), mind_attack: sum(r.filter(b => b.stat == 'mind_attack').map(b => b.amount)), spirit_attack: sum(r.filter(b => b.stat == 'spirit_attack').map(b => b.amount)), defense: sum(r.filter(b => b.stat == 'defense').map(b => b.amount)), initiative_modifier: sum(r.filter(b => b.stat == 'initiative_modifier').map(b => b.amount)), resistance: sum(r.filter(b => b.stat == 'resistance').map(b => b.amount)), max_stamina: sum(r.filter(b => b.stat == 'max_stamina').map(b => b.amount)), damage_increment: sum(r.filter(b => b.stat == 'damage_increment').map(b => b.amount)), muscle: sum(r.filter(b => b.stat == 'muscle').map(b => b.amount)), dexterity: sum(r.filter(b => b.stat == 'dexterity').map(b => b.amount)), intuition: sum(r.filter(b => b.stat == 'intuition').map(b => b.amount)), aura: sum(r.filter(b => b.stat == 'aura').map(b => b.amount)), resolve: sum(r.filter(b => b.stat == 'resolve').map(b => b.amount))}))[0]",
+        "description": "Helper for the other formulas: the total change to each stat from Skills, Flaws. Not for play."
+      },
+      "attributes": {
+        "type": "object",
+        "title": "Attributes",
+        "keyField": false,
+        "properties": {
+          "guts": {
+            "type": "integer",
+            "title": "Guts",
+            "maximum": 37,
+            "minimum": 1
+          },
+          "mind": {
+            "type": "integer",
+            "title": "Mind",
+            "maximum": 37,
+            "minimum": 1
+          },
+          "spirit": {
+            "type": "integer",
+            "title": "Spirit",
+            "maximum": 37,
+            "minimum": 1
+          },
+          "agility": {
+            "type": "integer",
+            "title": "Agility",
+            "maximum": 37,
+            "minimum": 1
+          },
+          "strength": {
+            "type": "integer",
+            "title": "Strength",
+            "maximum": 37,
+            "minimum": 1
+          }
+        }
+      },
+      "flaw_files": {
+        "type": "array",
+        "title": "Flaw files (helper)",
+        "expression": "($self.effective_flaws ?? []).map(s => [load(s.flaw)].map(f => ({flaw: s.flaw, rank: s.rank, specialization: s.specialization, key: f?.key, name: f?.name, initial_cost: f?.initial_cost, upgrade_cost: f?.upgrade_cost, stat_adjustments: f?.stat_adjustments ?? [], tr: f?.triggers ?? []}))[0])",
+        "description": "Helper for the other formulas: each effective Flaw with its file's numbers, loaded once. Not for play."
+      },
+      "initiative": {
+        "type": "number",
+        "title": "Initiative modifier",
+        "expression": "$self.active_attributes.dexterity + ($self.stat_mods?.initiative_modifier ?? 0)"
+      },
+      "resistance": {
+        "type": "number",
+        "title": "Resistance: energy reduction",
+        "keyField": true,
+        "expression": "2*$self.level + $self.attributes.mind + $self.attributes.spirit + ($self.stat_mods?.resistance ?? 0)"
+      },
+      "techniques": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "attribute": {
+              "enum": [
+                "strength",
+                "agility",
+                "mind",
+                "spirit",
+                "guts"
+              ],
+              "type": "string",
+              "title": "Personal Attribute (optional override)"
+            },
+            "technique": {
+              "type": "string",
+              "referencedFileTypeSlug": "technique"
+            },
+            "core_power": {
+              "type": "integer",
+              "title": "Personal Core Power",
+              "maximum": 23,
+              "minimum": 1
+            },
+            "ultimate_slot": {
+              "type": "integer",
+              "title": "Ultimate slot",
+              "default": 0,
+              "maximum": 4,
+              "minimum": 0
+            }
+          }
+        },
+        "title": "Techniques"
+      },
+      "threatRank": {
+        "enum": [
+          "Harmless",
+          "Minor",
+          "Moderate",
+          "Major",
+          "Legendary",
+          "Cosmic"
+        ],
+        "type": "string",
+        "title": "Threat Rank",
+        "default": "Harmless",
+        "description": "How dangerous this monster is in combat."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "disposition": {
+        "type": "string",
+        "title": "Disposition",
+        "format": "textarea",
+        "default": "neutral"
+      },
+      "max_stamina": {
+        "type": "number",
+        "title": "Maximum Stamina",
+        "expression": "(8 + 2*$self.attributes.spirit + 2*$self.attributes.mind + 4*$self.level + ($self.stat_mods?.max_stamina ?? 0)) * ($self.npc_type == 'master' ? 2 : 1)"
+      },
+      "skill_files": {
+        "type": "array",
+        "title": "Skill files (helper)",
+        "expression": "($self.effective_skills ?? []).map(s => [load(s.skill)].map(f => ({skill: s.skill, rank: s.rank, specialization: s.specialization, key: f?.key, name: f?.name, initial_cost: f?.initial_cost, upgrade_cost: f?.upgrade_cost, stat_adjustments: f?.stat_adjustments ?? [], tr: f?.triggers ?? []}))[0])",
+        "description": "Helper for the other formulas: each effective Skill with its file's numbers, loaded once. Not for play."
+      },
+      "members_view": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        },
+        "title": "Members (shown)",
+        "keyField": false,
+        "expression": "($self.members ?? []).map(m => ({name: load(m.npc)?.$name ?? m.name, note: load(m.npc)?.note ?? m.note, image_url: load(m.npc)?.$image?.url ?? m.image?.url ?? null}))",
+        "description": "For the sheet: each member with its NPC file's name, note and picture when linked."
+      },
+      "damage_traits": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "type",
+            "level"
+          ],
+          "properties": {
+            "note": {
+              "type": "string",
+              "title": "Note",
+              "maxLength": 120,
+              "description": "A few words shown in brackets after the type, for example: also round bullets."
+            },
+            "type": {
+              "enum": [
+                "all",
+                "slash",
+                "crush",
+                "pierce",
+                "fire",
+                "water",
+                "wind",
+                "earth",
+                "lightning",
+                "ice",
+                "poison",
+                "other"
+              ],
+              "type": "string",
+              "title": "Damage type",
+              "description": "all = every attack. other = something that is not a damage type; write it in the note."
+            },
+            "level": {
+              "enum": [
+                "immune",
+                "strong",
+                "weak",
+                "normal"
+              ],
+              "type": "string",
+              "title": "Level",
+              "description": "immune = 0 damage · strong = bonus to Defense and Resistance against it · weak = penalty to Defense and Resistance against it · normal = this still hits normally, even through an immunity (a Logia's counter)."
+            },
+            "haki_bypasses": {
+              "type": "boolean",
+              "title": "Haki or Seastone gets through",
+              "default": true,
+              "description": "Only for immune rows. On = a Haki or Seastone hit deals damage anyway (Logia, Rubber). Off = immune even to Haki (Chop-Chop against cuts)."
+            }
+          }
+        },
+        "title": "Damage traits",
+        "description": "What this creature is immune to, strong against or weak against. One row per damage type. The sheet's damage_profile turns these rows into the lines the GM reads."
+      },
+      "default_count": {
+        "type": "integer",
+        "title": "Count",
+        "minimum": 1
+      },
+      "attack_profile": {
+        "type": "string",
+        "title": "Attack profile",
+        "expression": "'ATTACKS: ' + (($self.weapon_damage_type ?? 'crush')).slice(0,1).toUpperCase() + (($self.weapon_damage_type ?? 'crush')).slice(1) + ', unless a Technique shows its own type.' + ($self.haki ? ' HAKI: melee and weapon hits count as Armament Haki.' : '')",
+        "description": "Read this when this creature attacks: its usual damage type and whether its hits count as Armament Haki."
+      },
+      "damage_profile": {
+        "type": "string",
+        "title": "Damage profile",
+        "expression": "[($self.damage_traits ?? [])].map(r => [[r.filter(x => x.level == 'immune' && (x.haki_bypasses ?? true)).map((x => x.type == 'all' ? 'all attacks' : x.type == 'other' ? (x.note ?? '') : (x.type).slice(0,1).toUpperCase() + (x.type).slice(1) + (x.note ? ' (' + x.note + ')' : '')))].map(a => a.length ? 'IMMUNE to ' + a.join(', ') + ': 0 damage unless the hit is Haki or Seastone.' : '')[0], [r.filter(x => x.level == 'immune' && x.haki_bypasses == false).map((x => x.type == 'all' ? 'all attacks' : x.type == 'other' ? (x.note ?? '') : (x.type).slice(0,1).toUpperCase() + (x.type).slice(1) + (x.note ? ' (' + x.note + ')' : '')))].map(a => a.length ? 'IMMUNE to ' + a.join(', ') + ': 0 damage, even from Haki.' : '')[0], [r.filter(x => x.level == 'normal').map((x => x.type == 'all' ? 'all attacks' : x.type == 'other' ? (x.note ?? '') : (x.type).slice(0,1).toUpperCase() + (x.type).slice(1) + (x.note ? ' (' + x.note + ')' : '')))].map(a => a.length ? 'HIT NORMALLY by ' + a.join(', ') + '.' : '')[0], [r.filter(x => x.level == 'strong').map((x => x.type == 'all' ? 'all attacks' : x.type == 'other' ? (x.note ?? '') : (x.type).slice(0,1).toUpperCase() + (x.type).slice(1) + (x.note ? ' (' + x.note + ')' : '')))].map(a => a.length ? 'STRONG against ' + a.join(', ') + ': +' + (3 + 3 * min(4, max(1, ceil(($self.level ?? 1) / 5)))) + ' Defense and Resistance.' : '')[0], [r.filter(x => x.level == 'weak').map((x => x.type == 'all' ? 'all attacks' : x.type == 'other' ? (x.note ?? '') : (x.type).slice(0,1).toUpperCase() + (x.type).slice(1) + (x.note ? ' (' + x.note + ')' : '')))].map(a => a.length ? 'WEAK against ' + a.join(', ') + ': -' + (2 + 2 * min(4, max(1, ceil(($self.level ?? 1) / 5)))) + ' Defense and Resistance.' : '')[0]].filter(s => s).join(' '))[0]",
+        "description": "Read this before damage is applied to this fighter. IMMUNE = 0 damage from that type. HIT NORMALLY = that still hurts, even through an immunity. STRONG and WEAK change Defense and Resistance against that type. ARMOR is the worn armor's own lines. Empty means nothing special."
+      },
+      "technique_view": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string"
+            },
+            "core": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "roll": {
+              "type": "number"
+            },
+            "level": {
+              "type": "number"
+            },
+            "attack": {
+              "type": "number"
+            },
+            "damage": {
+              "type": "number"
+            },
+            "usable": {
+              "type": "boolean"
+            },
+            "healing": {
+              "type": "number"
+            },
+            "stamina": {
+              "type": "number"
+            },
+            "attribute": {
+              "type": "string"
+            },
+            "core_power": {
+              "type": "number"
+            },
+            "skill_text": {
+              "type": "string"
+            },
+            "ultimate_slot": {
+              "type": "number"
+            }
+          }
+        },
+        "title": "Techniques",
+        "keyField": false,
+        "expression": "($self.techniques??[]).map(t=>[load(t.technique)].map(T=>({key:T?.key,name:T?.name,core:T?.core,core_power:t.core_power,attribute:(t.attribute??T?.attribute),level:(t.core_power+(T?.technique_level??t.core_power)-(T?.core_power??t.core_power)),stamina:max(T?.core==\"healing\"?2:0,(T?.stamina_base??1)+(T?.stamina_rate??1)*(t.core_power+(T?.technique_level??t.core_power)-(T?.core_power??t.core_power))+(T?.stamina_cp_rate??0)*t.core_power-(T?.limit_reduction??0)),attack:$self.attacks?.[(t.attribute??T?.attribute)]??0,roll:($self.active_attributes?.[((T?.modifiers??[]).some(m=>m.key=='dexterous-strike')?'dexterity':(T?.modifiers??[]).some(m=>m.key=='muscular-strike')?'muscle':(T?.modifiers??[]).some(m=>m.key=='intuitive-strike')?'intuition':(T?.modifiers??[]).some(m=>m.key=='aura-strike')?'aura':({strength:'muscle',agility:'dexterity',mind:'intuition',spirit:'aura',guts:'resolve'})[(t.attribute??T?.attribute)])]??0)+((T?.modifiers??[]).some(m=>m.key=='accurate-strike')?2:0),damage:T?.core=='damage'?((T?.modifiers??[]).some(m=>['debilitating-strike','drain','persistent-effect','piercing-strike','sapping-strike'].includes(m.key))?12+4*t.core_power+ceil(($self.attacks?.[(t.attribute??T?.attribute)]??0)/2):15+5*t.core_power+($self.attacks?.[(t.attribute??T?.attribute)]??0)):T?.core=='ultimate-damage'?((T?.modifiers??[]).some(m=>['debilitating-strike','drain','persistent-effect','piercing-strike','sapping-strike'].includes(m.key))?15+5*t.core_power+($self.attacks?.[(t.attribute??T?.attribute)]??0):24+8*t.core_power+($self.attacks?.[(t.attribute??T?.attribute)]??0)):0,healing:T?.core=='healing'?9+3*t.core_power+ceil(($self.attributes?.[(t.attribute??T?.attribute)]??0)/2):0,ultimate_slot:t.ultimate_slot??0,usable:true,skill_text:(T?.skill_grants??[]).map(g=>(load(g.skill)?.name??'')+' '+g.rank).join(', '),damage_type:[T?.damage_type??'none'].map(d=>d=='weapon'?($self.weapon_damage_type??'crush'):d)[0],haki:(T?.haki??false)}))[0])"
+      },
+      "challenge_rolls": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "note": {
+              "type": "string"
+            },
+            "summary": {
+              "type": "string"
+            },
+            "status_label": {
+              "type": "string"
+            },
+            "best_modifier": {
+              "type": "number"
+            },
+            "proficiency_bonus": {
+              "type": "number"
+            }
+          }
+        },
+        "title": "Challenge Rolls & Proficiencies",
+        "expression": "([['athletic','Athletic',[['Dex',$self.active_attributes.dexterity],['Mus',$self.active_attributes.muscle]],''],['observation','Observation',[['Int',$self.active_attributes.intuition],['Aura',$self.active_attributes.aura]],''],['stealth','Stealth',[['Dex',$self.active_attributes.dexterity],['Res',$self.active_attributes.resolve],['Int',$self.active_attributes.intuition],['Aura',$self.active_attributes.aura]],''],['negotiation','Negotiation',[['Res',$self.active_attributes.resolve],['Int',$self.active_attributes.intuition]],[['inspire','Inspire'],['intimidate','Intimidate'],['provoke','Provoke']].filter(a => ($self.skill_files ?? []).some(s => (s.skill?.slug ?? s.key ?? s.skill) == a[0])).map(a => '+1 ' + a[1]).join(', ')],['legerdemain','Legerdemain',[['Dex',$self.active_attributes.dexterity],['Int',$self.active_attributes.intuition]],''],['empathy','Empathy',[['Res',$self.active_attributes.resolve],['Int',$self.active_attributes.intuition]],''],['leadership','Leadership',[['Int',$self.active_attributes.intuition],['Res',$self.active_attributes.resolve]],''],['engineering','Engineering',[['Int',$self.active_attributes.intuition],['Dex',$self.active_attributes.dexterity],['Mus',$self.active_attributes.muscle]],''],['healing','Healing',[['Int',$self.active_attributes.intuition],['Dex',$self.active_attributes.dexterity],['Mus',$self.active_attributes.muscle]],''],['mystic-arts','Mystic Arts',[['Int',$self.active_attributes.intuition],['Aura',$self.active_attributes.aura]],''],['knowledge','Knowledge',[['Int',$self.active_attributes.intuition],['Res',$self.active_attributes.resolve]],($self.skill_files ?? []).filter(s => (s.skill?.slug ?? s.key ?? s.skill) == 'proficiency' && !['athletic','observation','stealth','negotiation','legerdemain','empathy','leadership','engineering','healing','mystic arts'].includes(string(s.specialization ?? '').trim().toLowerCase()) && string(s.specialization ?? '').trim() != '').map(s => '+' + string(1 + (s.rank ?? 1)) + ' ' + string(s.specialization ?? '').trim()).join(', ')]]).map(g => ({key: g[0], name: g[1], prof: max([0].concat(($self.skill_files ?? []).filter(s => (s.skill?.slug ?? s.key ?? s.skill) == 'proficiency' && (string(s.specialization ?? '').trim().toLowerCase() == g[1].toLowerCase() || string(s.specialization ?? '').trim().toLowerCase().startsWith(g[1].toLowerCase() + ' '))).map(s => 1 + (s.rank ?? 1)))) - (($self.flaw_files ?? []).some(f => (f.flaw?.slug ?? f.key ?? f.flaw) == 'non-proficient' && (string(f.specialization ?? '').trim().toLowerCase() == g[1].toLowerCase() || string(f.specialization ?? '').trim().toLowerCase().startsWith(g[1].toLowerCase() + ' '))) ? 1 : 0), pairs: g[2], extra: g[3]})).map(row => ({key: row.key, name: row.name, proficiency_bonus: row.prof, status_label: row.prof > 0 ? 'PROF +' + string(row.prof) : row.prof < 0 ? 'NON-PROF -1' : '', best_modifier: max(row.pairs.map(p => p[1] + row.prof)), summary: row.pairs.map(p => p[0] + ' ' + (p[1] + row.prof >= 0 ? '+' : '') + string(p[1] + row.prof)).join(' / '), note: row.extra}))"
+      },
+      "effective_flaws": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "flaw": {
+              "type": "string",
+              "referencedFileTypeSlug": "valor-flaw"
+            },
+            "rank": {
+              "type": "integer",
+              "title": "Rank",
+              "minimum": 1
+            },
+            "specialization": {
+              "type": "string",
+              "title": "Specialization",
+              "description": ""
+            }
+          }
+        },
+        "title": "Effective Flaw Ranks",
+        "expression": "[($self.flaws ?? []).concat([].flatMap(e => e.flaw_grants ?? []))].map(L => L.map(s => ({flaw:s.flaw, rank:s.rank, specialization:(s.specialization ?? '') != '' ? s.specialization : (L.filter(y => (y.flaw.referenceId ?? y.flaw.slug ?? y.flaw) == (s.flaw.referenceId ?? s.flaw.slug ?? s.flaw) && (y.specialization ?? '') != '').map(y => y.specialization).unique().length == 1 ? L.filter(y => (y.flaw.referenceId ?? y.flaw.slug ?? y.flaw) == (s.flaw.referenceId ?? s.flaw.slug ?? s.flaw) && (y.specialization ?? '') != '').map(y => y.specialization).unique()[0] : '')})).reduce((acc,s) => acc.some(x => (x.flaw.referenceId ?? x.flaw.slug ?? x.flaw) == (s.flaw.referenceId ?? s.flaw.slug ?? s.flaw) && (x.specialization ?? '') == (s.specialization ?? '')) ? acc.map(x => (x.flaw.referenceId ?? x.flaw.slug ?? x.flaw) == (s.flaw.referenceId ?? s.flaw.slug ?? s.flaw) && (x.specialization ?? '') == (s.specialization ?? '') ? ({flaw:x.flaw,rank:x.rank >= s.rank ? x.rank+1 : s.rank,specialization:x.specialization}) : x) : acc.concat([s]),[]))[0]"
+      },
+      "conversion_notes": {
+        "type": "string",
+        "title": "Adaptation notes",
+        "description": ""
+      },
+      "damage_increment": {
+        "type": "number",
+        "title": "Damage Increment",
+        "expression": "ceil(($self.level + 5 + ($self.stat_mods?.damage_increment ?? 0)) * (['soldier','flunky'].includes($self.npc_type) ? 0.5 : 1))"
+      },
+      "effective_skills": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "rank": {
+              "type": "integer",
+              "title": "Rank",
+              "minimum": 1
+            },
+            "skill": {
+              "type": "string",
+              "referencedFileTypeSlug": "valor-skill"
+            },
+            "specialization": {
+              "type": "string",
+              "title": "Specialization",
+              "description": ""
+            }
+          }
+        },
+        "title": "Effective Skill Ranks",
+        "expression": "($self.skills ?? []).concat([].flatMap(e => e.skill_grants ?? [])).reduce((acc,s) => acc.some(x => (x.skill.referenceId ?? x.skill.slug ?? x.skill) == (s.skill.referenceId ?? s.skill.slug ?? s.skill) && (x.specialization ?? '') == (s.specialization ?? '')) ? acc.map(x => (x.skill.referenceId ?? x.skill.slug ?? x.skill) == (s.skill.referenceId ?? s.skill.slug ?? s.skill) && (x.specialization ?? '') == (s.specialization ?? '') ? ({skill:x.skill,rank:x.rank+s.rank,specialization:x.specialization ?? ''}) : x) : acc.concat([s]),[])"
+      },
+      "health_increment": {
+        "type": "number",
+        "title": "Health Increment",
+        "expression": "$self.max_hp == null ? null : ceil($self.max_hp/5)"
+      },
+      "active_attributes": {
+        "type": "object",
+        "title": "Active Attributes",
+        "expression": "({muscle: $self.active_attributes_base.muscle + (($self.skill_files ?? []).some(s => s.key == 'balanced-fighter') && $self.active_attributes_base.muscle < max($self.active_attributes_base.muscle,$self.active_attributes_base.dexterity,$self.active_attributes_base.intuition,$self.active_attributes_base.aura,$self.active_attributes_base.resolve) ? 1 : 0), dexterity: $self.active_attributes_base.dexterity + (($self.skill_files ?? []).some(s => s.key == 'balanced-fighter') && $self.active_attributes_base.dexterity < max($self.active_attributes_base.muscle,$self.active_attributes_base.dexterity,$self.active_attributes_base.intuition,$self.active_attributes_base.aura,$self.active_attributes_base.resolve) ? 1 : 0), intuition: $self.active_attributes_base.intuition + (($self.skill_files ?? []).some(s => s.key == 'balanced-fighter') && $self.active_attributes_base.intuition < max($self.active_attributes_base.muscle,$self.active_attributes_base.dexterity,$self.active_attributes_base.intuition,$self.active_attributes_base.aura,$self.active_attributes_base.resolve) ? 1 : 0), aura: $self.active_attributes_base.aura + (($self.skill_files ?? []).some(s => s.key == 'balanced-fighter') && $self.active_attributes_base.aura < max($self.active_attributes_base.muscle,$self.active_attributes_base.dexterity,$self.active_attributes_base.intuition,$self.active_attributes_base.aura,$self.active_attributes_base.resolve) ? 1 : 0), resolve: $self.active_attributes_base.resolve + (($self.skill_files ?? []).some(s => s.key == 'balanced-fighter') && $self.active_attributes_base.resolve < max($self.active_attributes_base.muscle,$self.active_attributes_base.dexterity,$self.active_attributes_base.intuition,$self.active_attributes_base.aura,$self.active_attributes_base.resolve) ? 1 : 0)})",
+        "properties": {
+          "aura": {
+            "type": "number"
+          },
+          "muscle": {
+            "type": "number"
+          },
+          "resolve": {
+            "type": "number"
+          },
+          "dexterity": {
+            "type": "number"
+          },
+          "intuition": {
+            "type": "number"
+          }
+        }
+      },
+      "stamina_increment": {
+        "type": "number",
+        "title": "Stamina Increment",
+        "expression": "ceil($self.max_stamina/5)"
+      },
+      "weapon_damage_type": {
+        "enum": [
+          "slash",
+          "crush",
+          "pierce",
+          "fire",
+          "water",
+          "wind",
+          "earth",
+          "lightning",
+          "ice",
+          "poison"
+        ],
+        "type": "string",
+        "title": "Weapon or natural attack type",
+        "default": "crush",
+        "description": "The type its weapon or natural attack deals. Used for every Technique whose own type is weapon. slash = swords, axes, claws, whips · crush = fists, kicks, hammers, clubs, cannonballs · pierce = guns, bows, spears, fangs, horns · fire, water, wind, earth, lightning, ice, poison = a hit that is that element (magma and explosions are fire, gas is poison, snow is ice, sand and stone are earth)."
+      },
+      "active_attributes_base": {
+        "type": "object",
+        "title": "Active Attributes",
+        "expression": "({muscle: max(0,ceil(($self.attributes.strength+$self.level)/2) + ($self.stat_mods?.muscle ?? 0) + (['soldier','flunky','summon'].includes($self.npc_type) ? -1 : 0)), dexterity: max(0,ceil(($self.attributes.agility+$self.level)/2) + ($self.stat_mods?.dexterity ?? 0) + (['soldier','flunky','summon'].includes($self.npc_type) ? -1 : 0)), intuition: max(0,ceil(($self.attributes.mind+$self.level)/2) + ($self.stat_mods?.intuition ?? 0) + (['soldier','flunky','summon'].includes($self.npc_type) ? -1 : 0)), aura: max(0,ceil(($self.attributes.spirit+$self.level)/2) + ($self.stat_mods?.aura ?? 0) + (['soldier','flunky','summon'].includes($self.npc_type) ? -1 : 0)), resolve: max(0,ceil(($self.attributes.guts+$self.level)/2) + ($self.stat_mods?.resolve ?? 0) + (['soldier','flunky','summon'].includes($self.npc_type) ? -1 : 0))})",
+        "properties": {
+          "aura": {
+            "type": "number"
+          },
+          "muscle": {
+            "type": "number"
+          },
+          "resolve": {
+            "type": "number"
+          },
+          "dexterity": {
+            "type": "number"
+          },
+          "intuition": {
+            "type": "number"
+          }
+        }
+      },
+      "critical_health_threshold": {
+        "type": "number",
+        "title": "Critical below",
+        "expression": "$self.health_increment == null ? null : 2*$self.health_increment"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": null,
+          "className": "rounded-xl overflow-hidden",
+          "aspectRatio": "square"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "w-full min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-frame",
+          "threat-banners-stack",
+          "vitals-strip",
+          "damage-profile-callout",
+          "attack-profile-callout",
+          "tabs-card"
+        ]
+      },
+      "tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "⚔︎ Combat",
+              "value": "encounter"
+            },
+            {
+              "label": "✦ Lore & Tactics",
+              "value": "lore"
+            },
+            {
+              "label": "⚙︎ Build & Setup",
+              "value": "build"
+            }
+          ],
+          "bgColor": "transparent",
+          "className": "w-full relative z-10 pt-7 pb-3 px-7",
+          "defaultValue": "encounter"
+        },
+        "children": [
+          "encounter",
+          "lore-tab",
+          "builds"
+        ]
+      },
+      "level": {
+        "type": "Stepper",
+        "props": {
+          "max": 20,
+          "min": 1,
+          "step": 1,
+          "label": "Monster Level (1–20)",
+          "value": {
+            "$state": "/level"
+          }
+        },
+        "children": []
+      },
+      "builds": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "build-head",
+          "build-defaults-wrap",
+          "techniques-edit",
+          "skills-edit",
+          "flaws-edit",
+          "traits-edit-fold",
+          "calculated-details",
+          "conversion"
+        ]
+      },
+      "hd-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "hero-wrap"
+        ]
+      },
+      "hd-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top-img",
+          "hd-plate"
+        ]
+      },
+      "mt-dmg": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "align": "center",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "gt": 0,
+          "$item": "damage"
+        },
+        "children": [
+          "mt-dmg-label",
+          "mt-dmg-val",
+          "mt-dmg-type"
+        ]
+      },
+      "mt-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "bgColor": "rgba(18,22,28,0.85)",
+          "className": "rounded-lg p-2.5 border border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "mt-top",
+          "mt-figures",
+          "mt-skill"
+        ]
+      },
+      "mt-sta": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "align": "center",
+          "direction": "horizontal"
+        },
+        "children": [
+          "mt-sta-label",
+          "mt-sta-val"
+        ]
+      },
+      "mt-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "mt-name",
+          "mt-haki"
+        ]
+      },
+      "threat": {
+        "type": "Select",
+        "props": {
+          "label": "Threat Rank",
+          "value": {
+            "$state": "/threatRank"
+          },
+          "options": [
+            {
+              "label": "Harmless",
+              "value": "Harmless"
+            },
+            {
+              "label": "Minor",
+              "value": "Minor"
+            },
+            {
+              "label": "Moderate",
+              "value": "Moderate"
+            },
+            {
+              "label": "Major",
+              "value": "Major"
+            },
+            {
+              "label": "Legendary",
+              "value": "Legendary"
+            },
+            {
+              "label": "Cosmic",
+              "value": "Cosmic"
+            }
+          ]
+        },
+        "children": []
+      },
+      "vf-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "@container/entries w-full px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "vitals-grid"
+        ]
+      },
+      "vf-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "vf-top-img",
+          "vf-plate"
+        ]
+      },
+      "mt-haki": {
+        "type": "Text",
+        "props": {
+          "text": "HAKI",
+          "color": "#c4b5fd",
+          "variant": "caption",
+          "className": "rounded-full px-2 py-0.5 text-[10px] font-semibold tracking-wider shrink-0"
+        },
+        "visible": {
+          "$item": "haki"
+        },
+        "children": []
+      },
+      "mt-heal": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "align": "center",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "gt": 0,
+          "$item": "healing"
+        },
+        "children": [
+          "mt-heal-label",
+          "mt-heal-val"
+        ]
+      },
+      "mt-list": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "key": "key",
+          "statePath": "/technique_view"
+        },
+        "children": [
+          "mt-row"
+        ]
+      },
+      "mt-name": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "name"
+          },
+          "className": "font-semibold min-w-0 grow truncate"
+        },
+        "children": []
+      },
+      "mt-roll": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "align": "center",
+          "direction": "horizontal"
+        },
+        "children": [
+          "mt-roll-label",
+          "mt-roll-val"
+        ]
+      },
+      "atk-grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 2
+        },
+        "children": [
+          "atk-str-box",
+          "atk-agi-box",
+          "atk-mnd-box",
+          "atk-spi-box"
+        ]
+      },
+      "attr-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Roll d10 + Active Attribute (Muscle, Dexterity, Intuition, Aura, Resolve)",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-xs mb-1"
+        },
+        "children": []
+      },
+      "hd-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top",
+          "hd-mid",
+          "hd-bottom"
+        ]
+      },
+      "hd-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-title"
+        ]
+      },
+      "hd-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Monster",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "keywords": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl"
+        },
+        "visible": {
+          "$state": "/keywords/0"
+        },
+        "children": [
+          "keywords-gl",
+          "keywords-badges"
+        ]
+      },
+      "lore-tab": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "lore-head",
+          "description-card",
+          "home-card",
+          "behavior-card",
+          "disposition-card",
+          "members-card",
+          "keywords",
+          "encounter-notes-card"
+        ]
+      },
+      "mt-skill": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "skill_text"
+          },
+          "color": "#9a8f80",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "visible": {
+          "$item": "skill_text"
+        },
+        "children": []
+      },
+      "npc-type": {
+        "type": "Select",
+        "props": {
+          "label": "Valor NPC category",
+          "value": {
+            "$state": "/npc_type"
+          },
+          "options": [
+            {
+              "label": "Normal / Elite",
+              "value": "normal"
+            },
+            {
+              "label": "Soldier",
+              "value": "soldier"
+            },
+            {
+              "label": "Flunky",
+              "value": "flunky"
+            },
+            {
+              "label": "Swarm",
+              "value": "swarm"
+            },
+            {
+              "label": "Master (Boss)",
+              "value": "master"
+            },
+            {
+              "label": "Summon",
+              "value": "summon"
+            }
+          ]
+        },
+        "children": []
+      },
+      "vf-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "vf-title"
+        ]
+      },
+      "vf-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Vitals",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "vital-hp": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(40,14,16,0.85)",
+          "className": "rounded-lg p-2.5 border border-red-400/30",
+          "direction": "vertical"
+        },
+        "visible": {
+          "neq": "flunky",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "vital-hp-label",
+          "vital-hp-val",
+          "vital-hp-sub"
+        ]
+      },
+      "attr-card": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(14,16,20,0.85)",
+          "className": "rounded-xl p-4 border border-amber-400/20 shadow-[0_8px_24px_rgba(0,0,0,0.35)]",
+          "direction": "vertical"
+        },
+        "children": [
+          "attr-kicker",
+          "attr-sub",
+          "attributes"
+        ]
+      },
+      "encounter": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "role-rules-stack",
+          "tactics-frames-stack",
+          "technique-view-section",
+          "combat-columns-wrap",
+          "challenge-rolls-section",
+          "combat-arsenal-head",
+          "combat-techniques",
+          "combat-skills",
+          "combat-flaws"
+        ]
+      },
+      "frame-low": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "Harmless",
+              "$state": "/threatRank"
+            },
+            {
+              "eq": "Minor",
+              "$state": "/threatRank"
+            }
+          ]
+        },
+        "children": [
+          "frame-low-top",
+          "frame-low-mid",
+          "frame-low-bottom"
+        ]
+      },
+      "hd-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hero-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "hero-threat-center",
+          "hero-top-right",
+          "hero-role-flunky",
+          "hero-role-soldier",
+          "hero-role-swarm",
+          "hero-role-normal",
+          "hero-role-master",
+          "hero-role-summon",
+          "hero-disp-hostile",
+          "hero-disp-neutral",
+          "hero-title"
+        ]
+      },
+      "home-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-2 border-l-amber-500/50"
+        },
+        "children": [
+          "home-card-gl",
+          "home-grid"
+        ]
+      },
+      "home-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/home"
+          },
+          "columns": 4,
+          "emptyState": "Found anywhere.",
+          "showAddNew": true,
+          "addNewVariant": "aside",
+          "fileTypeSlugs": [
+            "location",
+            "ship",
+            "ship-compartment"
+          ],
+          "titlePosition": "bottom",
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden"
+        },
+        "children": []
+      },
+      "lore-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "mb-1 pb-3 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "lore-head-kicker",
+          "lore-head-sub"
+        ]
+      },
+      "tabs-card": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "tabs-wrap",
+          "tabs-bottom"
+        ]
+      },
+      "tabs-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "relative",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "tabbar-plank",
+          "tabs"
+        ]
+      },
+      "vf-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "vital-def": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(18,22,28,0.85)",
+          "className": "rounded-lg p-2.5 border border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "vital-def-label",
+          "vital-def-val",
+          "vital-def-sub"
+        ]
+      },
+      "vital-res": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(18,22,28,0.85)",
+          "className": "rounded-lg p-2.5 border border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "vital-res-label",
+          "vital-res-val",
+          "vital-res-sub"
+        ]
+      },
+      "vital-sta": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(12,24,36,0.85)",
+          "className": "rounded-lg p-2.5 border border-sky-400/30",
+          "direction": "vertical"
+        },
+        "visible": {
+          "neq": "flunky",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "vital-sta-label",
+          "vital-sta-val",
+          "vital-sta-sub"
+        ]
+      },
+      "attack-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Added to Technique damage · Increments recover per scene",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-xs mb-1"
+        },
+        "children": []
+      },
+      "attributes": {
+        "type": "DerivedStatGrid",
+        "props": {
+          "cols": 2,
+          "items": [
+            [
+              "Strength → Muscle",
+              {
+                "$state": "/attributes/strength"
+              },
+              {
+                "$state": "/active_attributes/muscle"
+              }
+            ],
+            [
+              "Agility → Dexterity",
+              {
+                "$state": "/attributes/agility"
+              },
+              {
+                "$state": "/active_attributes/dexterity"
+              }
+            ],
+            [
+              "Mind → Intuition",
+              {
+                "$state": "/attributes/mind"
+              },
+              {
+                "$state": "/active_attributes/intuition"
+              }
+            ],
+            [
+              "Spirit → Aura",
+              {
+                "$state": "/attributes/spirit"
+              },
+              {
+                "$state": "/active_attributes/aura"
+              }
+            ],
+            [
+              "Guts → Resolve",
+              {
+                "$state": "/attributes/guts"
+              },
+              {
+                "$state": "/active_attributes/resolve"
+              }
+            ]
+          ],
+          "baseLabel": "Base",
+          "derivedLabel": "Roll +d10"
+        },
+        "children": []
+      },
+      "build-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "mb-1 pb-3 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "build-head-kicker",
+          "build-head-sub"
+        ]
+      },
+      "conversion": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Valor adaptation notes",
+          "defaultOpen": false
+        },
+        "children": [
+          "conversion-text"
+        ]
+      },
+      "flaws-edit": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/flaws"
+          },
+          "label": "Purchased Flaws",
+          "columns": 2,
+          "emptyState": "No Flaws purchased.",
+          "fileTypeSlug": "valor-flaw",
+          "addNewVariant": "aside",
+          "metadataFields": [
+            {
+              "name": "rank",
+              "type": "number",
+              "label": "Rank"
+            },
+            {
+              "name": "specialization",
+              "type": "string",
+              "label": "Specialization"
+            }
+          ],
+          "referenceField": "flaw",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "frame-high": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "Legendary",
+              "$state": "/threatRank"
+            },
+            {
+              "eq": "Cosmic",
+              "$state": "/threatRank"
+            }
+          ]
+        },
+        "children": [
+          "frame-high-top",
+          "frame-high-mid",
+          "frame-high-bottom"
+        ]
+      },
+      "hd-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hero-title": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "absolute top-3 left-3 z-10 max-w-[60%] pointer-events-none text-lg font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)]"
+        },
+        "children": []
+      },
+      "inc-hp-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "neq": "flunky",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "inc-hp-label",
+          "inc-hp-dots",
+          "inc-hp-val"
+        ]
+      },
+      "inc-hp-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#fca5a5",
+          "value": {
+            "$state": "/health_increment"
+          },
+          "className": "font-semibold text-sm tabular-nums shrink-0"
+        },
+        "children": []
+      },
+      "member-art": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(0,0,0,0.6)",
+          "justify": "center",
+          "className": "relative w-12 h-12 rounded-lg overflow-hidden shrink-0",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$item": "image_url"
+        },
+        "children": [
+          "member-img"
+        ]
+      },
+      "member-img": {
+        "type": "Image",
+        "props": {
+          "alt": {
+            "$item": "name"
+          },
+          "src": {
+            "$item": "image_url"
+          },
+          "className": "w-full h-full",
+          "aspectRatio": "square"
+        },
+        "children": []
+      },
+      "member-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(18,22,28,0.85)",
+          "className": "flex-nowrap items-center rounded-lg p-2 border border-white/10",
+          "direction": "horizontal"
+        },
+        "children": [
+          "member-art",
+          "member-text"
+        ]
+      },
+      "mt-dmg-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#fdba74",
+          "value": {
+            "$item": "damage"
+          },
+          "className": "font-semibold text-sm tabular-nums"
+        },
+        "children": []
+      },
+      "mt-figures": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "align": "center",
+          "direction": "horizontal"
+        },
+        "children": [
+          "mt-roll",
+          "mt-dmg",
+          "mt-heal",
+          "mt-sta"
+        ]
+      },
+      "mt-sta-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#7dd3fc",
+          "value": {
+            "$item": "stamina"
+          },
+          "className": "font-semibold text-sm tabular-nums"
+        },
+        "children": []
+      },
+      "notes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/notes"
+          }
+        },
+        "children": []
+      },
+      "vf-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "vital-init": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(18,22,28,0.85)",
+          "className": "rounded-lg p-2.5 border border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "vital-init-label",
+          "vital-init-row",
+          "vital-init-sub"
+        ]
+      },
+      "vital-move": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(18,22,28,0.85)",
+          "className": "rounded-lg p-2.5 border border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "vital-move-label",
+          "vital-move-val",
+          "vital-move-sub"
+        ]
+      },
+      "atk-agi-box": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(16,185,129,0.08)",
+          "className": "rounded-lg p-2.5 border border-emerald-400/25",
+          "direction": "vertical"
+        },
+        "children": [
+          "atk-agi-label",
+          "atk-agi-val"
+        ]
+      },
+      "atk-agi-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/attacks/agility"
+          },
+          "className": "text-2xl font-bold tabular-nums"
+        },
+        "children": []
+      },
+      "atk-mnd-box": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(56,189,248,0.08)",
+          "className": "rounded-lg p-2.5 border border-sky-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "atk-mnd-label",
+          "atk-mnd-val"
+        ]
+      },
+      "atk-mnd-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/attacks/mind"
+          },
+          "className": "text-2xl font-bold tabular-nums"
+        },
+        "children": []
+      },
+      "atk-spi-box": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(251,191,36,0.08)",
+          "className": "rounded-lg p-2.5 border border-amber-400/25",
+          "direction": "vertical"
+        },
+        "children": [
+          "atk-spi-label",
+          "atk-spi-val"
+        ]
+      },
+      "atk-spi-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/attacks/spirit"
+          },
+          "className": "text-2xl font-bold tabular-nums"
+        },
+        "children": []
+      },
+      "atk-str-box": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(239,68,68,0.08)",
+          "className": "rounded-lg p-2.5 border border-red-400/25",
+          "direction": "vertical"
+        },
+        "children": [
+          "atk-str-label",
+          "atk-str-val"
+        ]
+      },
+      "atk-str-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/attacks/strength"
+          },
+          "className": "text-2xl font-bold tabular-nums"
+        },
+        "children": []
+      },
+      "attr-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Attributes & action rolls",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "haki-toggle": {
+        "type": "Toggle",
+        "props": {
+          "label": "Uses Armament Haki",
+          "value": {
+            "$state": "/haki"
+          },
+          "variant": "switch"
+        },
+        "children": []
+      },
+      "hero-lv-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/level"
+          },
+          "className": "font-bold text-sm tabular-nums shrink-0"
+        },
+        "children": []
+      },
+      "inc-divider": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "border-t border-white/10 my-1",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "inc-dmg-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "direction": "horizontal"
+        },
+        "children": [
+          "inc-dmg-label",
+          "inc-dmg-dots",
+          "inc-dmg-val"
+        ]
+      },
+      "inc-dmg-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#fdba74",
+          "value": {
+            "$state": "/damage_increment"
+          },
+          "className": "font-bold text-sm tabular-nums shrink-0"
+        },
+        "children": []
+      },
+      "inc-hp-dots": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d327de88-6b29-4ca8-8f0b-04f08ae18e4d",
+          "className": "flex-1 min-w-0 h-0.5",
+          "direction": "vertical",
+          "bgImageFit": "tile-x"
+        },
+        "children": []
+      },
+      "inc-sta-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "direction": "horizontal"
+        },
+        "children": [
+          "inc-sta-label",
+          "inc-sta-dots",
+          "inc-sta-val"
+        ]
+      },
+      "inc-sta-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#7dd3fc",
+          "value": {
+            "$state": "/stamina_increment"
+          },
+          "className": "font-semibold text-sm tabular-nums shrink-0"
+        },
+        "children": []
+      },
+      "keywords-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "keywords-gl-text"
+        ]
+      },
+      "member-name": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "name"
+          },
+          "color": "#f1e3c2",
+          "className": "font-bold text-sm"
+        },
+        "children": []
+      },
+      "member-note": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "note"
+          },
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm"
+        },
+        "visible": {
+          "$item": "note"
+        },
+        "children": []
+      },
+      "member-text": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "member-name",
+          "member-note"
+        ]
+      },
+      "mt-dmg-type": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "damage_type"
+          },
+          "variant": "caption",
+          "className": "capitalize text-xs"
+        },
+        "visible": {
+          "neq": "none",
+          "$item": "damage_type"
+        },
+        "children": []
+      },
+      "mt-heal-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#86efac",
+          "value": {
+            "$item": "healing"
+          },
+          "className": "font-semibold text-sm tabular-nums"
+        },
+        "children": []
+      },
+      "mt-roll-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$item": "roll"
+          },
+          "className": "font-semibold text-sm tabular-nums"
+        },
+        "children": []
+      },
+      "seg-empty-2": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(255,255,255,0.08)",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-empty-3": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(255,255,255,0.08)",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-empty-4": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(255,255,255,0.08)",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-empty-5": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(255,255,255,0.08)",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-empty-6": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(255,255,255,0.08)",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-major-1": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#b91c1c",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-major-2": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#dc2626",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-major-3": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#ef4444",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-major-4": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#f87171",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-minor-1": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#10b981",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-minor-2": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#34d399",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "skills-edit": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/skills"
+          },
+          "label": "Purchased Skills",
+          "columns": 2,
+          "emptyState": "No Skills purchased.",
+          "fileTypeSlug": "valor-skill",
+          "addNewVariant": "aside",
+          "metadataFields": [
+            {
+              "name": "rank",
+              "type": "number",
+              "label": "Rank"
+            },
+            {
+              "name": "specialization",
+              "type": "string",
+              "label": "Specialization"
+            }
+          ],
+          "referenceField": "skill",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "tabs-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "vitals-grid": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "grid grid-cols-2 @md/entries:grid-cols-3 gap-2.5",
+          "direction": "vertical"
+        },
+        "children": [
+          "vital-hp",
+          "vital-flunky-hp",
+          "vital-sta",
+          "vital-sta-flunky",
+          "vital-def",
+          "vital-res",
+          "vital-init",
+          "vital-move"
+        ]
+      },
+      "combat-flaws": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/effective_flaws"
+          },
+          "label": "Effective Flaws in play",
+          "columns": 2,
+          "emptyState": "No Flaws.",
+          "showAddNew": false,
+          "fileTypeSlug": "valor-flaw",
+          "metadataFields": [
+            {
+              "name": "rank",
+              "type": "number",
+              "label": "Rank"
+            },
+            {
+              "name": "specialization",
+              "type": "string",
+              "label": "Spec"
+            }
+          ],
+          "referenceField": "flaw",
+          "showAddNewOnHover": false
+        },
+        "visible": {
+          "$state": "/effective_flaws/0"
+        },
+        "children": []
+      },
+      "hero-lv-pill": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "bgColor": "rgba(10,12,16,0.88)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-amber-400/30 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "children": [
+          "hero-lv-label",
+          "hero-lv-val",
+          "hero-season-sep",
+          "hero-season-label",
+          "hero-season-val"
+        ]
+      },
+      "home-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "home-card-gl-text"
+        ]
+      },
+      "inc-dmg-dots": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d327de88-6b29-4ca8-8f0b-04f08ae18e4d",
+          "className": "flex-1 min-w-0 h-0.5",
+          "direction": "vertical",
+          "bgImageFit": "tile-x"
+        },
+        "children": []
+      },
+      "inc-hp-label": {
+        "type": "Text",
+        "props": {
+          "text": "Health Increment (1/5 HP)",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-xs shrink-0"
+        },
+        "children": []
+      },
+      "inc-sta-dots": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d327de88-6b29-4ca8-8f0b-04f08ae18e4d",
+          "className": "flex-1 min-w-0 h-0.5",
+          "direction": "vertical",
+          "bgImageFit": "tile-x"
+        },
+        "children": []
+      },
+      "members-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-2 border-l-sky-500/50"
+        },
+        "visible": {
+          "$state": "/members/0"
+        },
+        "children": [
+          "members-grid"
+        ]
+      },
+      "members-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/members"
+          },
+          "label": "Members",
+          "columns": 4,
+          "emptyState": "None.",
+          "fileTypeSlug": "npc",
+          "addNewVariant": "aside",
+          "titlePosition": "bottom",
+          "referenceField": "npc",
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "members-list": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "key": "name",
+          "statePath": "/members_view"
+        },
+        "children": [
+          "member-row"
+        ]
+      },
+      "mt-dmg-label": {
+        "type": "Text",
+        "props": {
+          "text": "DMG",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "mt-sta-label": {
+        "type": "Text",
+        "props": {
+          "text": "STA",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "seg-cosmic-1": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#a855f7",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-cosmic-2": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#c084fc",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-cosmic-3": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#d946ef",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-cosmic-4": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#e879f9",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-cosmic-5": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#f0abfc",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-cosmic-6": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#fae8ff",
+          "className": "h-2 rounded-full shadow-[0_0_12px_rgba(255,255,255,0.2)]",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "tabbar-plank": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e5dbb2f-f5f8-43e3-be4f-f0e00aa5ea48",
+          "className": "absolute inset-x-0 top-0 h-16 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "tactics-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/behavior"
+          }
+        },
+        "children": []
+      },
+      "traits-table": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/damage_traits"
+          },
+          "label": null,
+          "columns": [
+            {
+              "field": "type",
+              "label": "Type"
+            },
+            {
+              "field": "level",
+              "label": "Level"
+            },
+            {
+              "type": "boolean",
+              "field": "haki_bypasses",
+              "label": "Haki gets through"
+            },
+            {
+              "field": "note",
+              "label": "Note"
+            }
+          ],
+          "emptyText": "No damage traits. Add a row for each damage type this creature treats differently."
+        },
+        "children": []
+      },
+      "vital-hp-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Combat pool",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-[10px]"
+        },
+        "children": []
+      },
+      "vital-hp-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/max_hp"
+          },
+          "className": "text-2xl font-bold tabular-nums"
+        },
+        "children": []
+      },
+      "vitals-strip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "vf-top",
+          "vf-mid",
+          "vf-bottom"
+        ]
+      },
+      "atk-agi-label": {
+        "type": "Text",
+        "props": {
+          "text": "Agility Atk",
+          "color": "#86efac",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "atk-mnd-label": {
+        "type": "Text",
+        "props": {
+          "text": "Mind Atk",
+          "color": "#7dd3fc",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "atk-spi-label": {
+        "type": "Text",
+        "props": {
+          "text": "Spirit Atk",
+          "color": "#fcd34d",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "atk-str-label": {
+        "type": "Text",
+        "props": {
+          "text": "Strength Atk",
+          "color": "#fca5a5",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "attack-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Offense & increments",
+          "color": "#fca5a5",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "behavior-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-2 border-l-red-500/50"
+        },
+        "children": [
+          "behavior-card-gl",
+          "tactics-text"
+        ]
+      },
+      "combat-skills": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/effective_skills"
+          },
+          "label": "Effective Skills & passives",
+          "columns": 3,
+          "emptyState": "No passive Skills recorded.",
+          "showAddNew": false,
+          "fileTypeSlug": "valor-skill",
+          "metadataFields": [
+            {
+              "name": "rank",
+              "type": "number",
+              "label": "Rank"
+            },
+            {
+              "name": "specialization",
+              "type": "string",
+              "label": "Spec"
+            }
+          ],
+          "referenceField": "skill",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "default-count": {
+        "type": "Stepper",
+        "props": {
+          "min": 1,
+          "step": 1,
+          "label": "Default encounter count",
+          "value": {
+            "$state": "/default_count"
+          }
+        },
+        "children": []
+      },
+      "frame-low-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9ce4019c-f7a7-41a8-bda9-0a2916df9cce",
+          "className": "px-8 py-1.5",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "frame-low-kicker",
+          "frame-low-text"
+        ]
+      },
+      "frame-low-top": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b92dda42-55e1-409c-91c5-7f62cf4fd496",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "frame-mid-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bae5e133-bed5-440b-a8e5-7a978e3c136e",
+          "className": "px-8 py-1.5",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "frame-mid-kicker",
+          "frame-mid-text"
+        ]
+      },
+      "frame-mid-top": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/37d07430-1c15-41b4-bd64-1da3fc2b0b3d",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hero-lv-label": {
+        "type": "Text",
+        "props": {
+          "text": "LV",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "inc-dmg-label": {
+        "type": "Text",
+        "props": {
+          "text": "Damage Increment",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-xs shrink-0"
+        },
+        "children": []
+      },
+      "inc-sta-label": {
+        "type": "Text",
+        "props": {
+          "text": "Stamina Increment (1/5 STA)",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-xs shrink-0"
+        },
+        "children": []
+      },
+      "lore-head-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Who they are, how they fight, and how players can leverage or resolve the encounter",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm"
+        },
+        "children": []
+      },
+      "mt-heal-label": {
+        "type": "Text",
+        "props": {
+          "text": "HEAL",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "mt-roll-label": {
+        "type": "Text",
+        "props": {
+          "text": "ROLL +",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "vital-def-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Physical red.",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-[10px]"
+        },
+        "children": []
+      },
+      "vital-def-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/defense"
+          },
+          "className": "text-2xl font-bold tabular-nums"
+        },
+        "children": []
+      },
+      "vital-res-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Energy red.",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-[10px]"
+        },
+        "children": []
+      },
+      "vital-res-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/resistance"
+          },
+          "className": "text-2xl font-bold tabular-nums"
+        },
+        "children": []
+      },
+      "vital-sta-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Technique pool",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-[10px]"
+        },
+        "children": []
+      },
+      "vital-sta-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/max_stamina"
+          },
+          "className": "text-2xl font-bold tabular-nums"
+        },
+        "children": []
+      },
+      "build-head-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Level, NPC category, Threat Rank, purchased Skills, Flaws and Techniques",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm"
+        },
+        "children": []
+      },
+      "combat-columns": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "grid grid-cols-1 @md/entries:grid-cols-2 gap-4",
+          "direction": "vertical"
+        },
+        "children": [
+          "attr-card",
+          "attack-inc-card"
+        ]
+      },
+      "frame-high-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3bfd957d-c72f-4fb3-b24d-1ab82a5c3650",
+          "className": "px-8 py-1.5",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "frame-high-kicker",
+          "frame-high-text"
+        ]
+      },
+      "frame-high-top": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/eaa7b72e-8b13-4837-94c8-eda1a101e7cf",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "frame-low-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#e8e0d4",
+          "content": {
+            "$state": "/behavior"
+          }
+        },
+        "children": []
+      },
+      "frame-mid-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#f1e6cf",
+          "content": {
+            "$state": "/behavior"
+          }
+        },
+        "children": []
+      },
+      "frame-mid-tier": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "Moderate",
+              "$state": "/threatRank"
+            },
+            {
+              "eq": "Major",
+              "$state": "/threatRank"
+            }
+          ]
+        },
+        "children": [
+          "frame-mid-top",
+          "frame-mid-mid",
+          "frame-mid-bottom"
+        ]
+      },
+      "hero-count-sym": {
+        "type": "Text",
+        "props": {
+          "text": "PACK ×",
+          "color": "#fcd34d",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "hero-count-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/default_count"
+          },
+          "className": "font-bold text-xs tabular-nums shrink-0"
+        },
+        "children": []
+      },
+      "hero-top-right": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "absolute top-3 right-3 flex-nowrap pointer-events-none",
+          "direction": "horizontal"
+        },
+        "children": [
+          "hero-count-pill",
+          "hero-lv-pill"
+        ]
+      },
+      "seg-harmless-1": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#6f7482",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-moderate-1": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#d97706",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-moderate-2": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#f59e0b",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-moderate-3": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#fbbf24",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "vital-hp-label": {
+        "type": "Text",
+        "props": {
+          "text": "Max Health",
+          "color": "#fca5a5",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "vital-init-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "vital-init-plus",
+          "vital-init-val"
+        ]
+      },
+      "vital-init-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Roll + d10",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-[10px]"
+        },
+        "children": []
+      },
+      "vital-init-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/initiative"
+          },
+          "className": "text-2xl font-bold tabular-nums"
+        },
+        "children": []
+      },
+      "vital-move-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Spaces / action",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-[10px]"
+        },
+        "children": []
+      },
+      "vital-move-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/move"
+          },
+          "className": "text-2xl font-bold tabular-nums"
+        },
+        "children": []
+      },
+      "attack-inc-card": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(14,16,20,0.85)",
+          "className": "rounded-xl p-4 border border-amber-400/20 shadow-[0_8px_24px_rgba(0,0,0,0.35)]",
+          "direction": "vertical"
+        },
+        "children": [
+          "attack-kicker",
+          "attack-sub",
+          "atk-grid",
+          "inc-divider",
+          "inc-leader-list"
+        ]
+      },
+      "conversion-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/conversion_notes"
+          }
+        },
+        "children": []
+      },
+      "frame-high-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#f1e6cf",
+          "content": {
+            "$state": "/behavior"
+          }
+        },
+        "children": []
+      },
+      "hero-count-pill": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "bgColor": "rgba(12,14,18,0.88)",
+          "rounded": "full",
+          "className": "px-2.5 py-1 border border-amber-400/40 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "gt": 1,
+          "$state": "/default_count"
+        },
+        "children": [
+          "hero-count-sym",
+          "hero-count-val"
+        ]
+      },
+      "hero-role-swarm": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(10,12,16,0.88)",
+          "rounded": "full",
+          "className": "absolute bottom-3 left-3 px-3 py-1 border border-emerald-400/30 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "swarm",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "hero-role-swarm-text"
+        ]
+      },
+      "hero-season-sep": {
+        "type": "Text",
+        "props": {
+          "text": "·",
+          "color": "#5c616b",
+          "variant": "caption",
+          "className": "text-xs shrink-0"
+        },
+        "children": []
+      },
+      "hero-season-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#d5c58e",
+          "value": {
+            "$state": "/season"
+          },
+          "className": "font-semibold text-xs tabular-nums shrink-0"
+        },
+        "children": []
+      },
+      "inc-leader-list": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "inc-dmg-row",
+          "inc-hp-row",
+          "inc-sta-row"
+        ]
+      },
+      "keywords-badges": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/keywords"
+          },
+          "variant": "secondary"
+        },
+        "children": []
+      },
+      "members-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "members-card-gl-text"
+        ]
+      },
+      "role-rule-swarm": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(12,20,16,0.85)",
+          "className": "rounded-xl p-3 border border-emerald-400/25 border-l-4 border-l-emerald-500/50",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "swarm",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "role-rule-swarm-title",
+          "role-rule-swarm-desc"
+        ]
+      },
+      "seg-legendary-1": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#dc2626",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-legendary-2": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#ef4444",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-legendary-3": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#f97316",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-legendary-4": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#f59e0b",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-legendary-5": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#fde047",
+          "className": "h-2 rounded-full shadow-[0_0_16px_rgba(251,191,36,0.45)]",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "techniques-edit": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/techniques"
+          },
+          "label": "Purchased Technique builds",
+          "columns": 2,
+          "emptyState": "No personal Techniques purchased.",
+          "fileTypeSlug": "technique",
+          "addNewVariant": "aside",
+          "metadataFields": [
+            {
+              "name": "core_power",
+              "type": "number",
+              "label": "Core Power"
+            },
+            {
+              "name": "ultimate_slot",
+              "type": "number",
+              "label": "Ultimate Slot"
+            }
+          ],
+          "referenceField": "technique",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "vital-def-label": {
+        "type": "Text",
+        "props": {
+          "text": "Defense",
+          "color": "#86efac",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "vital-flunky-hp": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(45,18,18,0.85)",
+          "className": "rounded-lg p-2.5 border border-amber-400/40",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "flunky",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "vital-flunky-hp-label",
+          "vital-flunky-hp-badge",
+          "vital-flunky-hp-sub"
+        ]
+      },
+      "vital-init-plus": {
+        "type": "Text",
+        "props": {
+          "text": "+",
+          "color": "#fcd34d",
+          "variant": "body",
+          "className": "text-xl font-bold"
+        },
+        "visible": {
+          "gte": 0,
+          "$state": "/initiative"
+        },
+        "children": []
+      },
+      "vital-res-label": {
+        "type": "Text",
+        "props": {
+          "text": "Resistance",
+          "color": "#c4b5fd",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "vital-sta-label": {
+        "type": "Text",
+        "props": {
+          "text": "Max Stamina",
+          "color": "#7dd3fc",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "active-base-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "items": [
+            [
+              "Muscle",
+              {
+                "$state": "/active_attributes_base/muscle"
+              }
+            ],
+            [
+              "Dexterity",
+              {
+                "$state": "/active_attributes_base/dexterity"
+              }
+            ],
+            [
+              "Intuition",
+              {
+                "$state": "/active_attributes_base/intuition"
+              }
+            ],
+            [
+              "Aura",
+              {
+                "$state": "/active_attributes_base/aura"
+              }
+            ],
+            [
+              "Resolve",
+              {
+                "$state": "/active_attributes_base/resolve"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "behavior-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "behavior-card-gl-text"
+        ]
+      },
+      "danger-bar-major": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(28,12,14,0.85)",
+          "className": "rounded-xl p-3 border border-red-400/50 ring-1 ring-red-500/25 shadow-[0_8px_24px_rgba(0,0,0,0.45)]",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "Major",
+          "$state": "/threatRank"
+        },
+        "children": [
+          "danger-major-top",
+          "danger-major-meter"
+        ]
+      },
+      "danger-bar-minor": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(12,20,18,0.8)",
+          "className": "rounded-xl p-3 border border-emerald-400/30",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "Minor",
+          "$state": "/threatRank"
+        },
+        "children": [
+          "danger-minor-top",
+          "danger-minor-meter"
+        ]
+      },
+      "danger-major-pip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6ad07afa-f9c9-4ddd-beec-6f1c68ec9297",
+          "className": "w-5 h-5 shrink-0",
+          "direction": "vertical",
+          "bgImageFit": "contain"
+        },
+        "children": []
+      },
+      "danger-major-sub": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 4 / 6 · DEADLY ENFORCER / HEAVY HITTER",
+          "color": "#fca5a5",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "danger-major-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "justify-between flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-major-left",
+          "danger-major-sub"
+        ]
+      },
+      "danger-minor-pip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5e5760ea-9148-4e98-9582-e60b878cac08",
+          "className": "w-4 h-4 shrink-0",
+          "direction": "vertical",
+          "bgImageFit": "contain"
+        },
+        "children": []
+      },
+      "danger-minor-sub": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 2 / 6 · RANK-AND-FILE SKIRMISHER",
+          "color": "#86efac",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] shrink-0"
+        },
+        "children": []
+      },
+      "danger-minor-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "justify-between flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-minor-left",
+          "danger-minor-sub"
+        ]
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-2 border-l-amber-500/50 bg-amber-400/[0.03]"
+        },
+        "children": [
+          "description-card-gl",
+          "description-text"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "disposition-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-2 border-l-emerald-500/50"
+        },
+        "children": [
+          "disposition-card-gl",
+          "disposition-text"
+        ]
+      },
+      "disposition-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/disposition"
+          }
+        },
+        "children": []
+      },
+      "frame-low-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/079b3c94-528c-4e4e-8740-6aae508c778e",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "frame-low-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "⚔︎ COMBAT BEHAVIOR & TACTICS",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "frame-mid-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bfed93cb-b5bd-43e1-9b87-2ade8e05fd4b",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "frame-mid-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "⚔︎ COMBAT DOCTRINE & TACTICS",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "hero-role-flunky": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(10,12,16,0.88)",
+          "rounded": "full",
+          "className": "absolute bottom-3 left-3 px-3 py-1 border border-white/20 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "flunky",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "hero-role-flunky-text"
+        ]
+      },
+      "hero-role-master": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(69,10,10,0.92)",
+          "rounded": "full",
+          "className": "absolute bottom-3 left-3 px-3 py-1 border border-amber-400/70 ring-1 ring-amber-400/40 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "master",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "hero-role-master-text"
+        ]
+      },
+      "hero-role-normal": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(10,12,16,0.88)",
+          "rounded": "full",
+          "className": "absolute bottom-3 left-3 px-3 py-1 border border-amber-400/30 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "normal",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "hero-role-normal-text"
+        ]
+      },
+      "hero-role-summon": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(10,12,16,0.88)",
+          "rounded": "full",
+          "className": "absolute bottom-3 left-3 px-3 py-1 border border-violet-400/30 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "summon",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "hero-role-summon-text"
+        ]
+      },
+      "keywords-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Keywords & tags",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "lore-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Profile & behavior",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "role-rule-flunky": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(20,18,14,0.85)",
+          "className": "rounded-xl p-3 border border-amber-400/30 border-l-4 border-l-amber-500/50",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "flunky",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "role-rule-flunky-title",
+          "role-rule-flunky-desc"
+        ]
+      },
+      "role-rule-master": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(36,12,14,0.9)",
+          "className": "rounded-xl p-3 border border-amber-400/50 border-l-4 border-l-red-500/50 shadow-[0_6px_24px_rgba(0,0,0,0.35)]",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "master",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "role-rule-master-title",
+          "role-rule-master-desc"
+        ]
+      },
+      "role-rule-normal": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(14,16,20,0.85)",
+          "className": "rounded-xl p-3 border border-white/10 border-l-4 border-l-amber-500/50",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "normal",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "role-rule-normal-title",
+          "role-rule-normal-desc"
+        ]
+      },
+      "role-rule-summon": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(18,14,26,0.85)",
+          "className": "rounded-xl p-3 border border-violet-400/25 border-l-4 border-l-white/40",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "summon",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "role-rule-summon-title",
+          "role-rule-summon-desc"
+        ]
+      },
+      "role-rules-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "children": [
+          "role-rule-flunky",
+          "role-rule-soldier",
+          "role-rule-swarm",
+          "role-rule-normal",
+          "role-rule-master",
+          "role-rule-summon"
+        ]
+      },
+      "traits-edit-fold": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Edit damage traits, weapon type and Haki",
+          "defaultOpen": false
+        },
+        "children": [
+          "weapon-damage-type-select",
+          "haki-toggle",
+          "traits-table"
+        ]
+      },
+      "vital-init-label": {
+        "type": "Text",
+        "props": {
+          "text": "Initiative",
+          "color": "#fcd34d",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "vital-move-label": {
+        "type": "Text",
+        "props": {
+          "text": "Move",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "vital-sta-flunky": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(18,22,28,0.6)",
+          "className": "rounded-lg p-2.5 border border-white/10 opacity-75",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "flunky",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "vital-sta-flunky-label",
+          "vital-sta-flunky-val",
+          "vital-sta-flunky-sub"
+        ]
+      },
+      "build-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Encounter build & tuning",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "combat-techniques": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/techniques"
+          },
+          "label": "Signature Techniques",
+          "columns": 2,
+          "emptyState": "No personal Techniques recorded.",
+          "showAddNew": false,
+          "fileTypeSlug": "technique",
+          "metadataFields": [
+            {
+              "name": "core_power",
+              "type": "number",
+              "label": "Core Power"
+            },
+            {
+              "name": "ultimate_slot",
+              "type": "number",
+              "label": "Ult Slot"
+            }
+          ],
+          "referenceField": "technique",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "danger-bar-cosmic": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(26,11,31,0.92)",
+          "className": "rounded-xl p-3.5 border-2 border-violet-400/50 ring-1 ring-violet-300/25 shadow-[0_0_20px_rgba(217,70,239,0.28),0_6px_24px_rgba(0,0,0,0.4)]",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "Cosmic",
+          "$state": "/threatRank"
+        },
+        "children": [
+          "danger-cosmic-top",
+          "danger-cosmic-meter"
+        ]
+      },
+      "danger-cosmic-pip": {
+        "type": "Text",
+        "props": {
+          "text": "✦☠︎✦",
+          "color": "#f0abfc",
+          "variant": "body",
+          "className": "text-base animate-pulse shrink-0"
+        },
+        "children": []
+      },
+      "danger-cosmic-sub": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 6 / 6 · WORLD-SHAKING CATACLYSM",
+          "color": "#e879f9",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "danger-cosmic-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "justify-between flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-cosmic-left",
+          "danger-cosmic-sub"
+        ]
+      },
+      "danger-major-left": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-major-pip",
+          "danger-major-title"
+        ]
+      },
+      "danger-minor-left": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-minor-pip",
+          "danger-minor-title"
+        ]
+      },
+      "frame-high-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4ce25fc4-17bf-4d21-8418-8014d2fcb663",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "frame-high-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "☠︎ BOSS DOCTRINE & FIELD TACTICS ☠︎",
+          "color": "#fca5a5",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.2em] text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "hero-disp-hostile": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "bgColor": "rgba(69,10,10,0.88)",
+          "rounded": "full",
+          "className": "absolute bottom-3 right-3 px-3 py-1 border border-red-400/45 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "hostile",
+          "$state": "/disposition"
+        },
+        "children": [
+          "hero-disp-hostile-text"
+        ]
+      },
+      "hero-disp-neutral": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "bgColor": "rgba(12,14,18,0.85)",
+          "rounded": "full",
+          "className": "absolute bottom-3 right-3 px-3 py-1 border border-white/15 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "neutral",
+          "$state": "/disposition"
+        },
+        "children": [
+          "hero-disp-neutral-text"
+        ]
+      },
+      "hero-role-soldier": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(10,12,16,0.88)",
+          "rounded": "full",
+          "className": "absolute bottom-3 left-3 px-3 py-1 border border-sky-400/30 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "soldier",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "hero-role-soldier-text"
+        ]
+      },
+      "hero-season-label": {
+        "type": "Text",
+        "props": {
+          "text": "S",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] shrink-0"
+        },
+        "children": []
+      },
+      "hero-threat-major": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(69,10,10,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-red-400/50 ring-1 ring-red-400/60 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "Major",
+          "$state": "/threatRank"
+        },
+        "children": [
+          "hero-threat-major-text"
+        ]
+      },
+      "hero-threat-minor": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(10,16,14,0.88)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-emerald-400/40 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "Minor",
+          "$state": "/threatRank"
+        },
+        "children": [
+          "hero-threat-minor-text"
+        ]
+      },
+      "home-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Found at",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "role-rule-soldier": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(12,18,24,0.85)",
+          "className": "rounded-xl p-3 border border-sky-400/20 border-l-4 border-l-white/40",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "soldier",
+          "$state": "/npc_type"
+        },
+        "children": [
+          "role-rule-soldier-title",
+          "role-rule-soldier-desc"
+        ]
+      },
+      "calculated-details": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Active attributes before Balanced Fighter",
+          "defaultOpen": false
+        },
+        "children": [
+          "active-base-grid"
+        ]
+      },
+      "combat-arsenal-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Signature Techniques, effective Skill ranks and active Flaws in play",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "danger-cosmic-left": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-cosmic-pip",
+          "danger-cosmic-title"
+        ]
+      },
+      "danger-major-meter": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 6
+        },
+        "children": [
+          "seg-major-1",
+          "seg-major-2",
+          "seg-major-3",
+          "seg-major-4"
+        ]
+      },
+      "danger-major-title": {
+        "type": "Text",
+        "props": {
+          "text": "☠︎ MAJOR THREAT — HIGH DANGER",
+          "color": "#fecaca",
+          "variant": "body",
+          "className": "uppercase tracking-[0.18em] text-xs font-bold"
+        },
+        "children": []
+      },
+      "danger-minor-meter": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 6
+        },
+        "children": [
+          "seg-minor-1",
+          "seg-minor-2"
+        ]
+      },
+      "danger-minor-title": {
+        "type": "Text",
+        "props": {
+          "text": "MINOR THREAT",
+          "color": "#a7f3d0",
+          "variant": "body",
+          "className": "uppercase tracking-[0.18em] text-xs font-semibold"
+        },
+        "children": []
+      },
+      "hero-threat-center": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "absolute bottom-3 right-3 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "children": [
+          "hero-threat-harmless",
+          "hero-threat-minor",
+          "hero-threat-moderate",
+          "hero-threat-major",
+          "hero-threat-legendary",
+          "hero-threat-cosmic"
+        ]
+      },
+      "hero-threat-cosmic": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(46,16,101,0.92)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-violet-400/50 ring-1 ring-violet-300/25 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "Cosmic",
+          "$state": "/threatRank"
+        },
+        "children": [
+          "hero-threat-cosmic-text"
+        ]
+      },
+      "build-defaults-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border border-amber-400/20"
+        },
+        "children": [
+          "build-defaults-card-gl",
+          "build-defaults-grid"
+        ]
+      },
+      "build-defaults-grid": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "grid grid-cols-1 @md/entries:grid-cols-2 gap-4",
+          "direction": "vertical"
+        },
+        "children": [
+          "level",
+          "default-count",
+          "npc-type",
+          "threat"
+        ]
+      },
+      "build-defaults-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "@container/entries w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "build-defaults-card"
+        ]
+      },
+      "combat-arsenal-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "pt-1 pb-2 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "combat-arsenal-kicker",
+          "combat-arsenal-sub"
+        ]
+      },
+      "combat-columns-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "@container/entries w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "combat-columns"
+        ]
+      },
+      "danger-bar-harmless": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(14,16,20,0.75)",
+          "className": "rounded-xl p-3 border border-white/10",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "Harmless",
+          "$state": "/threatRank"
+        },
+        "children": [
+          "danger-harmless-top",
+          "danger-harmless-meter"
+        ]
+      },
+      "danger-bar-moderate": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(22,18,12,0.85)",
+          "className": "rounded-xl p-3 border border-amber-400/40 shadow-[0_0_16px_rgba(251,191,36,0.12)]",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "Moderate",
+          "$state": "/threatRank"
+        },
+        "children": [
+          "danger-moderate-top",
+          "danger-moderate-meter"
+        ]
+      },
+      "danger-cosmic-meter": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 6
+        },
+        "children": [
+          "seg-cosmic-1",
+          "seg-cosmic-2",
+          "seg-cosmic-3",
+          "seg-cosmic-4",
+          "seg-cosmic-5",
+          "seg-cosmic-6"
+        ]
+      },
+      "danger-cosmic-title": {
+        "type": "Text",
+        "props": {
+          "text": "COSMIC THREAT — APOCALYPTIC ANOMALY",
+          "color": "#f5d0fe",
+          "variant": "body",
+          "className": "uppercase tracking-[0.2em] text-xs font-bold"
+        },
+        "children": []
+      },
+      "danger-harmless-pip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9b4e1edb-3164-48b1-96c8-5688d0cf641a",
+          "className": "w-4 h-4 shrink-0",
+          "direction": "vertical",
+          "bgImageFit": "contain"
+        },
+        "children": []
+      },
+      "danger-harmless-sub": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 1 / 6 · NON-COMBATANT OR BYSTANDER",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] shrink-0"
+        },
+        "children": []
+      },
+      "danger-harmless-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "justify-between flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-harmless-left",
+          "danger-harmless-sub"
+        ]
+      },
+      "danger-moderate-pip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5e5760ea-9148-4e98-9582-e60b878cac08",
+          "className": "w-4 h-4 shrink-0",
+          "direction": "vertical",
+          "bgImageFit": "contain"
+        },
+        "children": []
+      },
+      "danger-moderate-sub": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 3 / 6 · SEASONED COMBATANT",
+          "color": "#fcd34d",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "danger-moderate-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "justify-between flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-moderate-left",
+          "danger-moderate-sub"
+        ]
+      },
+      "description-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-card-gl-text"
+        ]
+      },
+      "disposition-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "disposition-card-gl-text"
+        ]
+      },
+      "vital-flunky-hp-sub": {
+        "type": "Text",
+        "props": {
+          "text": "No HP/STA tracked",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-[10px]"
+        },
+        "children": []
+      },
+      "danger-bar-legendary": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(28,12,14,0.92)",
+          "className": "rounded-xl p-3.5 border-2 border-amber-400/70 ring-1 ring-amber-400/40 shadow-[0_0_32px_rgba(251,191,36,0.18)]",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "Legendary",
+          "$state": "/threatRank"
+        },
+        "children": [
+          "danger-legendary-top",
+          "danger-legendary-meter"
+        ]
+      },
+      "danger-harmless-left": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-harmless-pip",
+          "danger-harmless-title"
+        ]
+      },
+      "danger-legendary-pip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c44811f1-dcde-476a-bc43-0142ab273647",
+          "className": "w-5 h-5 shrink-0 animate-pulse",
+          "direction": "vertical",
+          "bgImageFit": "contain"
+        },
+        "children": []
+      },
+      "danger-legendary-sub": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 5 / 6 · APEX CALAMITY / BOSS ENCOUNTER",
+          "color": "#f0d060",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "danger-legendary-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "justify-between flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-legendary-left",
+          "danger-legendary-sub"
+        ]
+      },
+      "danger-moderate-left": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-moderate-pip",
+          "danger-moderate-title"
+        ]
+      },
+      "encounter-notes-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl"
+        },
+        "visible": {
+          "$state": "/notes"
+        },
+        "children": [
+          "encounter-notes-card-gl",
+          "notes-text"
+        ]
+      },
+      "hero-role-swarm-text": {
+        "type": "Text",
+        "props": {
+          "text": "SWARM · PACK UNIT",
+          "color": "#86efac",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "hero-threat-harmless": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(10,12,16,0.85)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-white/15 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "Harmless",
+          "$state": "/threatRank"
+        },
+        "children": [
+          "hero-threat-harmless-text"
+        ]
+      },
+      "hero-threat-moderate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(20,16,10,0.88)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-amber-400/50 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "Moderate",
+          "$state": "/threatRank"
+        },
+        "children": [
+          "hero-threat-moderate-text"
+        ]
+      },
+      "members-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Members",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "role-rule-swarm-desc": {
+        "type": "Text",
+        "props": {
+          "text": "Pack unit · Full Max HP & Damage Inc. · 0.5× Attack (pre-calculated) · Full Active Attributes.",
+          "color": "#c9ccd4",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "tactics-frames-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/behavior"
+        },
+        "children": [
+          "frame-low",
+          "frame-mid-tier",
+          "frame-high"
+        ]
+      },
+      "threat-banners-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "children": [
+          "danger-bar-harmless",
+          "danger-bar-minor",
+          "danger-bar-moderate",
+          "danger-bar-major",
+          "danger-bar-legendary",
+          "danger-bar-cosmic"
+        ]
+      },
+      "vital-sta-flunky-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Ref. Max Stamina",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-[10px]"
+        },
+        "children": []
+      },
+      "vital-sta-flunky-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#c9ccd4",
+          "value": {
+            "$state": "/max_stamina"
+          },
+          "className": "text-2xl font-bold tabular-nums"
+        },
+        "children": []
+      },
+      "behavior-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Behavior & combat tactics",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "challenge-rolls-table": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/challenge_rolls"
+          },
+          "label": null,
+          "columns": [
+            {
+              "field": "name",
+              "label": "Challenge"
+            },
+            {
+              "field": "best_modifier",
+              "label": "Best Mod"
+            },
+            {
+              "field": "status_label",
+              "label": "Proficiency"
+            },
+            {
+              "field": "summary",
+              "label": "Attribute Rolls"
+            },
+            {
+              "field": "note",
+              "label": "Specialties / Notes"
+            }
+          ],
+          "emptyText": "No challenge rolls."
+        },
+        "children": []
+      },
+      "combat-arsenal-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Combat arsenal & traits",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "danger-harmless-meter": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 6
+        },
+        "children": [
+          "seg-harmless-1",
+          "seg-empty-2",
+          "seg-empty-3",
+          "seg-empty-4",
+          "seg-empty-5",
+          "seg-empty-6"
+        ]
+      },
+      "danger-harmless-title": {
+        "type": "Text",
+        "props": {
+          "text": "HARMLESS THREAT",
+          "color": "#c9ccd4",
+          "variant": "body",
+          "className": "uppercase tracking-[0.18em] text-xs font-semibold"
+        },
+        "children": []
+      },
+      "danger-legendary-left": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-legendary-pip",
+          "danger-legendary-title"
+        ]
+      },
+      "danger-moderate-meter": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 6
+        },
+        "children": [
+          "seg-moderate-1",
+          "seg-moderate-2",
+          "seg-moderate-3"
+        ]
+      },
+      "danger-moderate-title": {
+        "type": "Text",
+        "props": {
+          "text": "◆ MODERATE THREAT",
+          "color": "#fde68a",
+          "variant": "body",
+          "className": "uppercase tracking-[0.18em] text-xs font-semibold"
+        },
+        "children": []
+      },
+      "hero-role-flunky-text": {
+        "type": "Text",
+        "props": {
+          "text": "FLUNKY · 1-HIT KO",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "hero-role-master-text": {
+        "type": "Text",
+        "props": {
+          "text": "👑 MASTER BOSS · 2× ACTIONS",
+          "color": "#fde68a",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "hero-role-normal-text": {
+        "type": "Text",
+        "props": {
+          "text": "ELITE / RIVAL COMBATANT",
+          "color": "#f1e6cf",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "hero-role-summon-text": {
+        "type": "Text",
+        "props": {
+          "text": "SUMMONED ENTITY",
+          "color": "#c4b5fd",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "hero-threat-legendary": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(69,10,10,0.92)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-amber-300/70 ring-1 ring-amber-400/40 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "Legendary",
+          "$state": "/threatRank"
+        },
+        "children": [
+          "hero-threat-legendary-text"
+        ]
+      },
+      "role-rule-flunky-desc": {
+        "type": "Text",
+        "props": {
+          "text": "Falls in 1 hit · Tracks no HP or Stamina · 1 Move + 1 Attack per turn · Gains no Valor.",
+          "color": "#e8e0d4",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "role-rule-master-desc": {
+        "type": "Text",
+        "props": {
+          "text": "2 Attack Actions/round · +1 to Attack Rolls · +2 Valor/round · 2× Max HP & Stamina · 3× Attack.",
+          "color": "#f1e6cf",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "role-rule-normal-desc": {
+        "type": "Text",
+        "props": {
+          "text": "Full rival actions (1 Attack, 1 Move, 1 Support) · Full HP, Stamina & Attack · +1 Valor/round.",
+          "color": "#c9ccd4",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "role-rule-summon-desc": {
+        "type": "Text",
+        "props": {
+          "text": "Bound to summoner · 0.5× Max HP & Attack (pre-calculated) · −1 Active Attributes.",
+          "color": "#c9ccd4",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "role-rule-swarm-title": {
+        "type": "Text",
+        "props": {
+          "text": "🐾 SWARM PACK PACKAGE IN PLAY",
+          "color": "#86efac",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold mb-0.5"
+        },
+        "children": []
+      },
+      "vital-flunky-hp-badge": {
+        "type": "Text",
+        "props": {
+          "text": "1-HIT KO",
+          "color": "#fcd34d",
+          "variant": "body",
+          "className": "text-lg font-bold tracking-wider uppercase my-0.5"
+        },
+        "children": []
+      },
+      "vital-flunky-hp-label": {
+        "type": "Text",
+        "props": {
+          "text": "Flunky Vitality",
+          "color": "#fca5a5",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "attack-profile-callout": {
+        "type": "Callout",
+        "props": {
+          "icon": "⚔︎",
+          "text": {
+            "$state": "/attack_profile"
+          },
+          "color": "#fca5a5",
+          "title": "Attack profile",
+          "bgColor": "rgba(28,12,14,0.6)",
+          "variant": "panel"
+        },
+        "children": []
+      },
+      "build-defaults-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "build-defaults-card-gl-text"
+        ]
+      },
+      "damage-profile-callout": {
+        "type": "Callout",
+        "props": {
+          "icon": "🛡︎",
+          "text": {
+            "$state": "/damage_profile"
+          },
+          "color": "#86efac",
+          "title": "Damage profile",
+          "bgColor": "rgba(12,24,20,0.6)",
+          "variant": "panel"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/damage_profile"
+            }
+          ]
+        },
+        "children": []
+      },
+      "danger-legendary-meter": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 6
+        },
+        "children": [
+          "seg-legendary-1",
+          "seg-legendary-2",
+          "seg-legendary-3",
+          "seg-legendary-4",
+          "seg-legendary-5"
+        ]
+      },
+      "danger-legendary-title": {
+        "type": "Text",
+        "props": {
+          "text": "☠︎ LEGENDARY THREAT — EXTREME DANGER ☠︎",
+          "color": "#fde68a",
+          "variant": "body",
+          "className": "uppercase tracking-[0.2em] text-xs font-bold"
+        },
+        "children": []
+      },
+      "hero-disp-hostile-text": {
+        "type": "Text",
+        "props": {
+          "text": "⚔︎ HOSTILE",
+          "color": "#fca5a5",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold shrink-0"
+        },
+        "children": []
+      },
+      "hero-disp-neutral-text": {
+        "type": "Text",
+        "props": {
+          "text": "◈ NEUTRAL",
+          "color": "#c9ccd4",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "hero-role-soldier-text": {
+        "type": "Text",
+        "props": {
+          "text": "SOLDIER · SQUAD TROOP",
+          "color": "#7dd3fc",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "hero-threat-major-text": {
+        "type": "Text",
+        "props": {
+          "text": "☠︎ MAJOR THREAT",
+          "color": "#fca5a5",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[11px] font-bold"
+        },
+        "children": []
+      },
+      "hero-threat-minor-text": {
+        "type": "Text",
+        "props": {
+          "text": "◆ MINOR THREAT",
+          "color": "#86efac",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[11px] font-semibold"
+        },
+        "children": []
+      },
+      "role-rule-flunky-title": {
+        "type": "Text",
+        "props": {
+          "text": "⚡ FLUNKY RULES IN PLAY",
+          "color": "#fcd34d",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-bold mb-0.5"
+        },
+        "children": []
+      },
+      "role-rule-master-title": {
+        "type": "Text",
+        "props": {
+          "text": "👑 MASTER BOSS PACKAGE IN PLAY",
+          "color": "#f0d060",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-bold mb-0.5"
+        },
+        "children": []
+      },
+      "role-rule-normal-title": {
+        "type": "Text",
+        "props": {
+          "text": "⚔︎ NORMAL / ELITE COMBATANT PACKAGE",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold mb-0.5"
+        },
+        "children": []
+      },
+      "role-rule-soldier-desc": {
+        "type": "Text",
+        "props": {
+          "text": "Standard actions · 0.5× Max HP, Attack & Damage Inc. (pre-calculated) · −1 Active Attributes.",
+          "color": "#c9ccd4",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "role-rule-summon-title": {
+        "type": "Text",
+        "props": {
+          "text": "✦ SUMMONED ENTITY PACKAGE IN PLAY",
+          "color": "#c4b5fd",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold mb-0.5"
+        },
+        "children": []
+      },
+      "technique-view-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Techniques",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "technique-view-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/technique_view/0"
+        },
+        "children": [
+          "technique-view-heading",
+          "mt-list"
+        ]
+      },
+      "vital-sta-flunky-label": {
+        "type": "Text",
+        "props": {
+          "text": "Base HP / STA",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "challenge-rolls-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Challenge Rolls & Proficiencies",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "challenge-rolls-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/challenge_rolls"
+        },
+        "children": [
+          "challenge-rolls-heading",
+          "challenge-rolls-table"
+        ]
+      },
+      "encounter-notes-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "encounter-notes-card-gl-text"
+        ]
+      },
+      "hero-threat-cosmic-text": {
+        "type": "Text",
+        "props": {
+          "text": "✦☠︎✦ COSMIC",
+          "color": "#f0abfc",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[11px] font-bold"
+        },
+        "children": []
+      },
+      "role-rule-soldier-title": {
+        "type": "Text",
+        "props": {
+          "text": "🛡︎ SOLDIER TROOP PACKAGE IN PLAY",
+          "color": "#7dd3fc",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold mb-0.5"
+        },
+        "children": []
+      },
+      "description-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "In the world",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "disposition-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Disposition & leverage",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "hero-threat-harmless-text": {
+        "type": "Text",
+        "props": {
+          "text": "○ HARMLESS",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[11px] font-semibold"
+        },
+        "children": []
+      },
+      "hero-threat-moderate-text": {
+        "type": "Text",
+        "props": {
+          "text": "◆◆ MODERATE",
+          "color": "#fcd34d",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[11px] font-semibold"
+        },
+        "children": []
+      },
+      "weapon-damage-type-select": {
+        "type": "Select",
+        "props": {
+          "label": "Weapon or natural attack type",
+          "value": {
+            "$state": "/weapon_damage_type"
+          },
+          "options": [
+            {
+              "label": "Slash (swords, claws, whips)",
+              "value": "slash"
+            },
+            {
+              "label": "Crush (fists, kicks, clubs)",
+              "value": "crush"
+            },
+            {
+              "label": "Pierce (guns, fangs, horns)",
+              "value": "pierce"
+            },
+            {
+              "label": "Fire",
+              "value": "fire"
+            },
+            {
+              "label": "Water",
+              "value": "water"
+            },
+            {
+              "label": "Wind",
+              "value": "wind"
+            },
+            {
+              "label": "Earth",
+              "value": "earth"
+            },
+            {
+              "label": "Lightning",
+              "value": "lightning"
+            },
+            {
+              "label": "Ice",
+              "value": "ice"
+            },
+            {
+              "label": "Poison",
+              "value": "poison"
+            }
+          ]
+        },
+        "children": []
+      },
+      "hero-threat-legendary-text": {
+        "type": "Text",
+        "props": {
+          "text": "☠︎☠︎ LEGENDARY",
+          "color": "#f0d060",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[11px] font-bold"
+        },
+        "children": []
+      },
+      "build-defaults-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Encounter classification & defaults",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "encounter-notes-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "GM encounter usage notes",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Dynamic mid-action combat splash in One Piece. Frame the main subject chest-up or three-quarter in a dynamic low-angle mid-attack pose (lunging, firing, swinging, pouncing, or unleashing an ability) that reflects its combat behavior and canon appearance. For flunky, soldier, or swarm troop units, show a forefront fighter in sharp focus mid-attack while 1–2 fellow troopers or packmates charge right behind them through smoke, dust, or sea spray; for singular beasts, homies, or constructs, show it mid-strike with dramatic scale and energy. Set in a dark, moody, canon-appropriate environment (never on a parchment map or plain background). High-end dark anime illustration, bold black ink lineart, rich cel-shading, dramatic key lighting, subtle anime action lines and impact sparks, moody dark edges.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

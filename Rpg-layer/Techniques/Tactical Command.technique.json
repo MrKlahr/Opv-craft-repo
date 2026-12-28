@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "019f38fa-8010-7b4c-af46-1712c4f640ef"
+  },
+  "key": "tactical-command",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Tactical Command",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/89924337-7295-4189-9e24-eeeb797cc016"
+  },
+  "effect": "Support Action. Grant Physical Attacker rank 1 for three rounds including activation. The purchased grants cost 6 SP, so personal Core Power must be at least 3. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nRange: 3 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "description": "Chess barks a tactical order at an ally, directing their attack with cold precision. Chess never raises his voice: 'Target the left flank. They're weak there. Don't make me repeat myself.'",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Chess barks a sharp order and one ally gets better at landing physical blows for a few rounds.\n\n**How to use it:** Spend your Support action for the turn, and pay Stamina (you pay it even if something goes wrong). You must target an ally up to 3 squares away.\n\n**The details:**\n- The ally gains **Physical Attacker rank 1** for three rounds (including the round you use it).\n- It affects one ally at a time — applying it again replaces the old effect instead of stacking.\n- It's a ranged Boost, so you can send it across the battlefield, not just to someone next to you.\n\n**Good to know:** This only helps physical (Strength/Agility) attacks. If you use another Boost right after, the newest one wins and the other fades. You still pay the Stamina even if the ally gets no benefit in the moment.",
+  "source_page": 79,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 3
+}

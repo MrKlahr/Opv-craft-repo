@@ -1,0 +1,88 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd39-0ca9d932e11b"
+  },
+  "haki": false,
+  "name": "Street Brawler",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/27ece17d-24df-4f67-8e14-cab8605d7c8a",
+    "generation": {
+      "prompt": "A burly, broad-shouldered street brawler surges forward in a low-angle three-quarter pose, twisting into a crushing haymaker with one enormous, callused fist thrust toward the viewer. A battered nose, split lip, and confident grin give him the air of a local champion who relishes a fair fight; his stance is rugged and balanced, built to absorb punishment and hit back harder. Dress him in a worn sleeveless work shirt, scuffed trousers, hand wraps, and a plain belt—practical dockside clothes, no uniform, insignia, or faction colors. Behind him, suggest a cramped, smoke-hazed fighting pit or rough dockside alley with a couple of blurred onlookers, scattered grit, and dust kicked up by his charge. Premium modern pirate-adventure anime illustration, controlled bold black ink linework, expressive anatomy, rich cel-shading, restrained painted transitions, tactile matte fabric and skin, dramatic directional light catching his fist and face, deep moody shadows, subtle impact sparks, energetic but readable composition.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 4,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Marine Sergeant.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Calls out the strongest-looking opponent and fights fair until he is losing. Respects whoever beats him.",
+  "keywords": [
+    "generic",
+    "brawler",
+    "pit fighter",
+    "boxer",
+    "strongman"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 6,
+    "mind": 5,
+    "spirit": 10,
+    "agility": 5,
+    "strength": 5
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "street-brawler-haymaker",
+        "referenceId": "01a20ded-09e1-7302-932c-c9d765ead662",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A local hard case with fists like mallets: a pit fighter, a dock champion, the strongest man in a small town. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "members": [
+    {
+      "npc": {
+        "slug": "mobanby",
+        "referenceId": "01a2367e-74fe-77fb-91ae-08b054387eb5",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Mobanby",
+      "note": "Boy king of O-Kan Island's animals; fights alongside the beasts with a raw, untrained strength."
+    }
+  ]
+}

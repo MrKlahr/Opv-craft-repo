@@ -1,0 +1,2274 @@
+{
+  "fileTypeId": "01a23294-9587-795c-86ce-7a8ada3531ab",
+  "slug": "npc",
+  "name": "NPC",
+  "contentType": "json",
+  "designation": "character",
+  "schemaHash": "43050911-06f6-69e7-c04c-32255bc57d48",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "home": {
+        "type": "string",
+        "title": "Home",
+        "reference": {
+          "targets": [
+            {
+              "fileTypeSlug": "location"
+            },
+            {
+              "fileTypeSlug": "ship"
+            },
+            {
+              "fileTypeSlug": "ship-compartment"
+            }
+          ]
+        },
+        "description": "Where they live or are usually found: a place, a ship or a ship's deck."
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "note": {
+        "type": "string",
+        "title": "Note",
+        "keyField": true,
+        "maxLength": 160,
+        "description": "Look, role and one trait, in one line."
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "voice": {
+        "type": "string",
+        "title": "Voice",
+        "format": "voice",
+        "description": "Optional voice used for this character's dialogue. By default, the GM voice will be used."
+      },
+      "bounty": {
+        "type": "number",
+        "title": "Bounty (Beri)",
+        "default": 0,
+        "minimum": 0,
+        "description": "Beri. Canon figure at campaign start. 0 means unwanted, not unknown."
+      },
+      "aliases": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "title": "Aliases",
+        "maxItems": 5,
+        "description": "Other names they go by."
+      },
+      "faction": {
+        "type": "string",
+        "title": "Faction",
+        "description": "The faction they serve.",
+        "referencedFileTypeSlug": "faction"
+      },
+      "monster": {
+        "type": "string",
+        "title": "Monster",
+        "description": "The Monster whose Members list they belong to. They fight with its stats.",
+        "referencedFileTypeSlug": "monster"
+      },
+      "inventory": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "item"
+          ],
+          "properties": {
+            "key": {
+              "type": "string",
+              "title": "Item instance key"
+            },
+            "item": {
+              "type": "string",
+              "reference": {
+                "targets": [
+                  {
+                    "fileTypeSlug": "equipment"
+                  }
+                ]
+              }
+            },
+            "quantity": {
+              "type": "integer",
+              "title": "Quantity",
+              "default": 1,
+              "minimum": 1
+            }
+          }
+        },
+        "title": "Inventory",
+        "description": "Equipment owned by this person. Use a distinct key to track an individual copy."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "relationships": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "bond": {
+              "type": "string",
+              "title": "Bond",
+              "description": "What they are to each other, in a few words: 'Captain and first mate', 'Sworn brothers', 'Old rivals', 'Jailer and prisoner'."
+            },
+            "fear": {
+              "type": "integer",
+              "title": "Fear",
+              "default": 0,
+              "maximum": 5,
+              "minimum": 0,
+              "description": "How much this person frightens them."
+            },
+            "name": {
+              "type": "string",
+              "title": "Person’s name",
+              "description": "The person's name, stored when the relationship is written. A row with no linked file is kept by this name."
+            },
+            "once": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 60
+              },
+              "title": "Once",
+              "maxItems": 8,
+              "description": "Bonds that happen once ever between the pair (the first win together, a first loss, captured in an escape), by key. Written by Scene Bonds; a key here is never paid again and never dropped."
+            },
+            "told": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 160
+              },
+              "title": "Told or promised",
+              "maxItems": 8,
+              "description": "Lasting things told to them about this person or promised between them (a secret, a promise, a real identity), 'Day N, place: ...'. Written by Meet with scene when the fact is marked lasting. Never merged or moved."
+            },
+            "older": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 300
+              },
+              "title": "Long-term memory",
+              "maxItems": 60,
+              "description": "Older things they learned about this person, moved here from Recent unchanged, oldest first. Nothing is deleted; only past 60 lines are the two oldest joined into one. Read with Meet with knows."
+            },
+            "trust": {
+              "type": "integer",
+              "title": "Trust",
+              "default": 0,
+              "maximum": 5,
+              "minimum": -5,
+              "description": "How far they take this person's word and rely on them. -5 to 5: below 0 they expect lies or betrayal."
+            },
+            "person": {
+              "type": "string",
+              "title": "Person",
+              "reference": {
+                "targets": [
+                  {
+                    "fileTypeSlug": "character"
+                  },
+                  {
+                    "fileTypeSlug": "ego"
+                  },
+                  {
+                    "fileTypeSlug": "npc"
+                  }
+                ]
+              },
+              "description": "The person's file. Empty for someone with no file, or not yet met in a scene: the row is then kept by name."
+            },
+            "status": {
+              "enum": [
+                "active",
+                "strained",
+                "hostile",
+                "distant",
+                "ended",
+                "heard of"
+              ],
+              "type": "string",
+              "title": "Status",
+              "default": "active",
+              "description": "active = part of each other's lives now. strained = real tension. hostile = enemies. distant = apart or out of contact, bond intact. ended = over: one of them is dead or the bond is broken for good. heard of = known from news, a poster or a story only; never met."
+            },
+            "current": {
+              "type": "string",
+              "title": "Current relationship",
+              "format": "textarea",
+              "description": "One or two sentences, present tense: how this character sees that person right now."
+            },
+            "history": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "title": "History",
+              "description": "At most 3 short lines, newest last. A line that starts with 'Day N:' happened in play; a line without a day is authored background from before the campaign."
+            },
+            "learned": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 160
+              },
+              "title": "Recent",
+              "maxItems": 8,
+              "description": "The newest 8 things they learned about this person in play, 'Day N, place: ...'. Scripts write it (Meet, Fight, Transform). When a 9th arrives the oldest moves to Long-term memory unchanged."
+            },
+            "respect": {
+              "type": "integer",
+              "title": "Respect",
+              "default": 0,
+              "maximum": 5,
+              "minimum": -5,
+              "description": "How highly they rate this person's strength, skill or character. -5 to 5: below 0 is contempt."
+            },
+            "has_seen": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 60
+              },
+              "title": "Has seen",
+              "maxItems": 16,
+              "description": "What they have seen this person use or become, each once: 'weapon: ...', 'fruit: ...', 'form: ...', 'move: ...'. Lasting: scripts write it (Fight's close, Transform). When 16 are held, the oldest move goes first."
+            },
+            "knows_as": {
+              "type": "string",
+              "title": "Knows them as",
+              "maxLength": 120,
+              "description": "The name they were given for this person; '; real name: ...' is added once they learn it. Lasting: scripts write it (Meet, Transform) and never cut it."
+            },
+            "affection": {
+              "type": "integer",
+              "title": "Affection",
+              "default": 0,
+              "maximum": 5,
+              "minimum": -5,
+              "description": "How much they like this person. -5 to 5: below 0 is dislike, -5 is hatred."
+            },
+            "obligation": {
+              "type": "integer",
+              "title": "Obligation",
+              "default": 0,
+              "maximum": 5,
+              "minimum": 0,
+              "description": "Debt, duty, promise or loyalty they feel they owe this person."
+            }
+          }
+        },
+        "title": "Relationships",
+        "description": "One row per person this person has a real bond or conflict with. Each row is THIS person's side only: how they see that person. One row per person, never two. The five numbers run 0-5 (0 none, 1 slight, 2 clear, 3 strong, 4 deep, 5 absolute) and move by at most 1 per scene, only for something that happened on-screen."
+      },
+      "speech_manner": {
+        "type": "string",
+        "title": "Speech & Mannerisms",
+        "format": "textarea",
+        "keyField": false,
+        "maxLength": 600,
+        "description": "How they sound and carry themselves, for the GM to voice them."
+      },
+      "operationAvailability": {
+        "enum": [
+          "available",
+          "dead"
+        ],
+        "type": "string",
+        "title": "Alive or dead",
+        "default": "available",
+        "description": "dead: died before the story or during it. Lookups and scene casts skip them; they stay as history."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hd": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top",
+          "hd-mid",
+          "hd-bottom"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": null,
+          "className": "rounded-xl overflow-hidden",
+          "aspectRatio": "square"
+        },
+        "children": []
+      },
+      "pack": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(31,21,13,0.92)",
+          "className": "rounded-xl p-4 border border-amber-400/25 border-l-2 border-l-amber-500/50 min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "pack-label",
+          "inventory"
+        ]
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "w-full min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd",
+          "who-card",
+          "ties-card",
+          "pack",
+          "rel-card"
+        ]
+      },
+      "voice": {
+        "type": "VoiceSelect",
+        "props": {
+          "label": "Dialogue voice",
+          "value": {
+            "$state": "/voice"
+          },
+          "showLabel": true
+        },
+        "children": []
+      },
+      "hd-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "hero-wrap",
+          "aliases-l"
+        ]
+      },
+      "hd-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top-img",
+          "hd-plate"
+        ]
+      },
+      "rel-id": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "className": "flex-1 min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-name",
+          "rel-name-plain",
+          "rel-bond-label",
+          "rel-bond"
+        ]
+      },
+      "wp-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/96dddc30-1d0b-4d4f-81d1-effe71fc8e47",
+          "className": "px-1.5 py-0.5",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "wp-name",
+          "wp-bounty"
+        ]
+      },
+      "wp-sym": {
+        "type": "Text",
+        "props": {
+          "text": "฿",
+          "color": "#3b2412",
+          "variant": "body",
+          "className": "text-[11px] font-bold shrink-0"
+        },
+        "children": []
+      },
+      "wp-top": {
+        "type": "Image",
+        "props": {
+          "alt": "Wanted. Dead or alive.",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7ebd4f71-e936-4056-9d42-ecd1a779a796",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "rel-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(31,21,13,0.92)",
+          "className": "rounded-xl p-3 border border-white/10 min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-head",
+          "rel-status-block",
+          "rel-current-block",
+          "rel-numbers",
+          "rel-history-block",
+          "rel-kb-knows_as-block",
+          "rel-kb-has_seen-block",
+          "rel-kb-told-block",
+          "rel-kb-learned-block",
+          "rel-kb-older-block"
+        ]
+      },
+      "rel-sub": {
+        "type": "Text",
+        "props": {
+          "text": "The people who matter to them",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "rel-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "className": "flex-nowrap w-full min-w-0",
+          "direction": "horizontal"
+        },
+        "children": [
+          "rel-titles",
+          "rel-toggle"
+        ]
+      },
+      "wp-dash": {
+        "type": "Text",
+        "props": {
+          "text": "-",
+          "color": "#3b2412",
+          "variant": "body",
+          "className": "text-[11px] font-bold shrink-0"
+        },
+        "children": []
+      },
+      "wp-name": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#3b2412",
+          "variant": "body",
+          "className": "text-center text-[11px] font-serif font-bold leading-tight uppercase"
+        },
+        "children": []
+      },
+      "hd-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-title"
+        ]
+      },
+      "hd-title": {
+        "type": "Heading",
+        "props": {
+          "text": "NPC",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "rel-body": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "w-full min-w-0",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/relationships/0"
+            }
+          ]
+        },
+        "children": [
+          "rel-list"
+        ]
+      },
+      "rel-bond": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "bond"
+          },
+          "color": "#d5c58e",
+          "variant": "body",
+          "className": "text-sm italic"
+        },
+        "children": []
+      },
+      "rel-card": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(31,21,13,0.92)",
+          "className": "rounded-xl p-4 border border-amber-400/25 border-l-2 border-l-amber-500/50 min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-top",
+          "rel-fold"
+        ]
+      },
+      "rel-edit": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Add or remove people",
+          "defaultOpen": false
+        },
+        "children": [
+          "rel-edit-hint",
+          "rel-grid"
+        ]
+      },
+      "rel-face": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-16 shrink-0 overflow-hidden rounded-lg",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-face-grid"
+        ]
+      },
+      "rel-fold": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "pt-3 border-t border-white/10",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$and": [
+            {
+              "eq": true,
+              "$state": "/info_open/relationships"
+            }
+          ]
+        },
+        "children": [
+          "rel-empty",
+          "rel-body",
+          "rel-edit"
+        ]
+      },
+      "rel-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/relationships"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "No bonds yet.",
+          "fileTypeSlug": "character",
+          "addNewVariant": "aside",
+          "fileTypeSlugs": [
+            "character",
+            "ego",
+            "npc"
+          ],
+          "titlePosition": "bottom",
+          "metadataFields": [
+            {
+              "name": "status",
+              "type": "string",
+              "label": "Status"
+            },
+            {
+              "name": "bond",
+              "type": "string",
+              "label": "Bond",
+              "hidden": true
+            },
+            {
+              "name": "current",
+              "type": "string",
+              "label": "Current relationship",
+              "hidden": true
+            },
+            {
+              "name": "trust",
+              "type": "number",
+              "label": "Trust",
+              "hidden": true
+            },
+            {
+              "name": "affection",
+              "type": "number",
+              "label": "Affection",
+              "hidden": true
+            },
+            {
+              "name": "respect",
+              "type": "number",
+              "label": "Respect",
+              "hidden": true
+            },
+            {
+              "name": "fear",
+              "type": "number",
+              "label": "Fear",
+              "hidden": true
+            },
+            {
+              "name": "obligation",
+              "type": "number",
+              "label": "Obligation",
+              "hidden": true
+            }
+          ],
+          "referenceField": "person",
+          "imageAspectRatio": "square",
+          "metadataPosition": "below",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "rel-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "align": "center",
+          "className": "flex-nowrap min-w-0",
+          "direction": "horizontal"
+        },
+        "children": [
+          "rel-face",
+          "rel-id"
+        ]
+      },
+      "rel-list": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "w-full min-w-0",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/relationships"
+        },
+        "children": [
+          "rel-row"
+        ]
+      },
+      "rel-name": {
+        "type": "ReferenceValue",
+        "props": {
+          "color": "#f1e6cf",
+          "field": "$name",
+          "label": null,
+          "format": "text",
+          "source": {
+            "$item": "person"
+          },
+          "className": "text-base font-semibold truncate",
+          "fileTypeSlugs": [
+            "character",
+            "ego",
+            "npc"
+          ]
+        },
+        "visible": {
+          "$item": "person"
+        },
+        "children": []
+      },
+      "sel-home": {
+        "type": "Select",
+        "props": {
+          "label": "Home",
+          "value": {
+            "$state": "/home"
+          },
+          "placeholder": "Select place...",
+          "fileTypeSlugs": [
+            "location",
+            "ship",
+            "ship-compartment"
+          ]
+        },
+        "children": []
+      },
+      "speech-l": {
+        "type": "Text",
+        "props": {
+          "text": "Speech & mannerisms",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[11px] pt-2"
+        },
+        "visible": {
+          "$state": "/speech_manner"
+        },
+        "children": []
+      },
+      "tie-home": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "className": "min-w-0",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/home"
+        },
+        "children": [
+          "tie-home-l",
+          "tie-home-grid"
+        ]
+      },
+      "who-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-2 border-l-amber-500/50"
+        },
+        "children": [
+          "who-card-gl",
+          "description-text",
+          "speech-l",
+          "speech-text"
+        ]
+      },
+      "wp-value": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#3b2412",
+          "value": {
+            "$state": "/bounty"
+          },
+          "className": "text-[11px] font-bold tabular-nums"
+        },
+        "children": []
+      },
+      "aliases-l": {
+        "type": "Text",
+        "props": {
+          "text": "Also called",
+          "color": "#5a3a1a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[11px] font-bold"
+        },
+        "visible": {
+          "$state": "/aliases/0"
+        },
+        "children": []
+      },
+      "hd-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hero-name": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "absolute top-3 left-3 z-10 max-w-[80%] pointer-events-none text-lg font-bold drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)]"
+        },
+        "children": []
+      },
+      "hero-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "hero-name",
+          "wanted-poster"
+        ]
+      },
+      "inventory": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/inventory"
+          },
+          "columns": 2,
+          "emptyState": "No equipment carried.",
+          "fileTypeSlug": "equipment",
+          "addNewVariant": "aside",
+          "fileTypeSlugs": [
+            "equipment"
+          ],
+          "titlePosition": "bottom",
+          "metadataFields": [
+            {
+              "name": "quantity",
+              "type": "number",
+              "label": "Quantity"
+            },
+            {
+              "name": "key",
+              "type": "string",
+              "hidden": true
+            }
+          ],
+          "referenceField": "item",
+          "imageAspectRatio": "square",
+          "metadataPosition": "below",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "rel-empty": {
+        "type": "Text",
+        "props": {
+          "text": "No bonds yet",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm italic"
+        },
+        "visible": {
+          "$and": [
+            {
+              "not": true,
+              "$state": "/relationships/0"
+            }
+          ]
+        },
+        "children": []
+      },
+      "ties-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-2 border-l-sky-500/50"
+        },
+        "children": [
+          "ties-card-gl",
+          "ties-grid",
+          "edit-links"
+        ]
+      },
+      "ties-grid": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "grid grid-cols-3 gap-2.5",
+          "direction": "vertical"
+        },
+        "children": [
+          "tie-monster",
+          "tie-faction",
+          "tie-home"
+        ]
+      },
+      "wp-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "Marine",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/860fb746-10f7-4ea4-be2f-1be017255e1d",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "wp-bounty": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "align": "center",
+          "justify": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "wp-sym",
+          "wp-value",
+          "wp-dash"
+        ]
+      },
+      "edit-links": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Change links and voice",
+          "defaultOpen": false
+        },
+        "children": [
+          "sel-monster",
+          "sel-faction",
+          "sel-home",
+          "voice"
+        ]
+      },
+      "hd-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pack-label": {
+        "type": "Text",
+        "props": {
+          "text": "Inventory",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "rel-kicker": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-kicker-ptext"
+        ]
+      },
+      "rel-n-fear": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "align": "center",
+          "className": "min-w-0 rounded-lg p-1.5 bg-white/[0.03] border border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-n-fear-label",
+          "rel-n-fear-value"
+        ]
+      },
+      "rel-status": {
+        "type": "Select",
+        "props": {
+          "label": null,
+          "value": {
+            "$item": "status"
+          },
+          "options": [
+            {
+              "label": "Active",
+              "value": "active"
+            },
+            {
+              "label": "Strained",
+              "value": "strained"
+            },
+            {
+              "label": "Hostile",
+              "value": "hostile"
+            },
+            {
+              "label": "Distant",
+              "value": "distant"
+            },
+            {
+              "label": "Ended",
+              "value": "ended"
+            },
+            {
+              "label": "Heard of",
+              "value": "heard of"
+            }
+          ]
+        },
+        "children": []
+      },
+      "rel-titles": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "flex-1 min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-kicker",
+          "rel-sub"
+        ]
+      },
+      "rel-toggle": {
+        "type": "Toggle",
+        "props": {
+          "color": "#d5c58e",
+          "label": null,
+          "value": {
+            "$state": "/info_open/relationships"
+          },
+          "onLabel": "Close ▴",
+          "variant": "chip",
+          "offLabel": "Read ▾",
+          "className": "shrink-0 !bg-transparent !border-transparent !shadow-none !text-amber-200 hover:!text-amber-100 font-semibold"
+        },
+        "children": []
+      },
+      "tie-home-l": {
+        "type": "Text",
+        "props": {
+          "text": "Found at",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[11px] text-center"
+        },
+        "children": []
+      },
+      "rel-current": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "current"
+          },
+          "color": "#e8e0d4",
+          "variant": "body",
+          "className": "text-sm leading-snug"
+        },
+        "children": []
+      },
+      "rel-history": {
+        "type": "List",
+        "props": {
+          "color": "#c9ccd4",
+          "items": {
+            "$item": "history"
+          },
+          "variant": "bullet",
+          "className": "text-sm",
+          "emptyText": "No history yet.",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "rel-kb-told": {
+        "type": "List",
+        "props": {
+          "color": "#c9ccd4",
+          "items": {
+            "$item": "told"
+          },
+          "variant": "bullet",
+          "className": "text-sm",
+          "emptyText": "Nothing lasting told yet.",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "rel-n-trust": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "align": "center",
+          "className": "min-w-0 rounded-lg p-1.5 bg-white/[0.03] border border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-n-trust-label",
+          "rel-n-trust-label-neg",
+          "rel-n-trust-value",
+          "rel-n-trust-neg1",
+          "rel-n-trust-neg2",
+          "rel-n-trust-neg3",
+          "rel-n-trust-neg4",
+          "rel-n-trust-neg5"
+        ]
+      },
+      "rel-numbers": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "grid grid-cols-5 gap-1.5 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-n-trust",
+          "rel-n-affection",
+          "rel-n-respect",
+          "rel-n-fear",
+          "rel-n-obligation"
+        ]
+      },
+      "sel-faction": {
+        "type": "Select",
+        "props": {
+          "label": "Faction",
+          "value": {
+            "$state": "/faction"
+          },
+          "placeholder": "Select faction...",
+          "fileTypeSlug": "faction"
+        },
+        "children": []
+      },
+      "sel-monster": {
+        "type": "Select",
+        "props": {
+          "label": "Monster",
+          "value": {
+            "$state": "/monster"
+          },
+          "placeholder": "Select Monster...",
+          "fileTypeSlug": "monster"
+        },
+        "children": []
+      },
+      "speech-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/speech_manner"
+          }
+        },
+        "visible": {
+          "$state": "/speech_manner"
+        },
+        "children": []
+      },
+      "tie-faction": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "className": "min-w-0",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/faction"
+        },
+        "children": [
+          "tie-faction-l",
+          "tie-faction-grid"
+        ]
+      },
+      "tie-monster": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "className": "min-w-0",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/monster"
+        },
+        "children": [
+          "tie-monster-l",
+          "tie-monster-grid"
+        ]
+      },
+      "who-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "who-card-gl-text"
+        ]
+      },
+      "rel-kb-older": {
+        "type": "List",
+        "props": {
+          "color": "#c9ccd4",
+          "items": {
+            "$item": "older"
+          },
+          "variant": "bullet",
+          "className": "text-sm",
+          "emptyText": "Nothing older.",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "ties-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "ties-card-gl-text"
+        ]
+      },
+      "rel-edit-hint": {
+        "type": "Text",
+        "props": {
+          "text": "+ Add puts a new person on the list. Remove one from the ⋮ menu on their card.",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-[11px]"
+        },
+        "children": []
+      },
+      "rel-face-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$item": "person"
+            }
+          ],
+          "columns": 1,
+          "showAddNew": false,
+          "fileTypeSlug": "character",
+          "fileTypeSlugs": [
+            "character",
+            "ego",
+            "npc"
+          ],
+          "titlePosition": "hidden",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "rel-n-respect": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "align": "center",
+          "className": "min-w-0 rounded-lg p-1.5 bg-white/[0.03] border border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-n-respect-label",
+          "rel-n-respect-label-neg",
+          "rel-n-respect-value",
+          "rel-n-respect-neg1",
+          "rel-n-respect-neg2",
+          "rel-n-respect-neg3",
+          "rel-n-respect-neg4",
+          "rel-n-respect-neg5"
+        ]
+      },
+      "tie-faction-l": {
+        "type": "Text",
+        "props": {
+          "text": "Serves",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[11px] text-center"
+        },
+        "children": []
+      },
+      "tie-home-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$state": "/home"
+            }
+          ],
+          "columns": 1,
+          "showAddNew": false,
+          "fileTypeSlugs": [
+            "location",
+            "ship",
+            "ship-compartment"
+          ],
+          "titlePosition": "bottom",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "tie-monster-l": {
+        "type": "Text",
+        "props": {
+          "text": "Fights as",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[11px] text-center"
+        },
+        "children": []
+      },
+      "wanted-poster": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "absolute bottom-3 left-3 w-1/3 z-20 pointer-events-none drop-shadow-[0_18px_40px_rgba(0,0,0,0.6)]",
+          "direction": "vertical"
+        },
+        "visible": {
+          "gt": 0,
+          "$state": "/bounty"
+        },
+        "children": [
+          "wp-top",
+          "wp-mid",
+          "wp-bottom"
+        ]
+      },
+      "rel-bond-label": {
+        "type": "Text",
+        "props": {
+          "text": "Bond",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "rel-kb-learned": {
+        "type": "List",
+        "props": {
+          "color": "#c9ccd4",
+          "items": {
+            "$item": "learned"
+          },
+          "variant": "bullet",
+          "className": "text-sm",
+          "emptyText": "Nothing learned in play yet.",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "rel-name-plain": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "name"
+          },
+          "color": "#f1e6cf",
+          "className": "text-base font-semibold truncate"
+        },
+        "visible": {
+          "not": true,
+          "$item": "person"
+        },
+        "children": []
+      },
+      "rel-kb-has_seen": {
+        "type": "List",
+        "props": {
+          "color": "#c9ccd4",
+          "items": {
+            "$item": "has_seen"
+          },
+          "variant": "bullet",
+          "className": "text-sm",
+          "emptyText": "Nothing seen yet.",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "rel-kb-knows_as": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "knows_as"
+          },
+          "color": "#e8e0d4",
+          "variant": "body",
+          "className": "text-sm leading-snug"
+        },
+        "children": []
+      },
+      "rel-n-affection": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "align": "center",
+          "className": "min-w-0 rounded-lg p-1.5 bg-white/[0.03] border border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-n-affection-label",
+          "rel-n-affection-label-neg",
+          "rel-n-affection-value",
+          "rel-n-affection-neg1",
+          "rel-n-affection-neg2",
+          "rel-n-affection-neg3",
+          "rel-n-affection-neg4",
+          "rel-n-affection-neg5"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "rel-kicker-ptext": {
+        "type": "Text",
+        "props": {
+          "text": "Relationships",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "rel-n-fear-label": {
+        "type": "Text",
+        "props": {
+          "text": "Fear",
+          "color": "#c4b5fd",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold truncate w-full text-center"
+        },
+        "children": []
+      },
+      "rel-n-fear-value": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#c4b5fd",
+          "value": {
+            "$item": "fear"
+          },
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "children": []
+      },
+      "rel-n-obligation": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "align": "center",
+          "className": "min-w-0 rounded-lg p-1.5 bg-white/[0.03] border border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-n-obligation-label",
+          "rel-n-obligation-value"
+        ]
+      },
+      "rel-n-trust-neg1": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#f87171",
+          "value": 1,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -1,
+          "$item": "trust"
+        },
+        "children": []
+      },
+      "rel-n-trust-neg2": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#f87171",
+          "value": 2,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -2,
+          "$item": "trust"
+        },
+        "children": []
+      },
+      "rel-n-trust-neg3": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#f87171",
+          "value": 3,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -3,
+          "$item": "trust"
+        },
+        "children": []
+      },
+      "rel-n-trust-neg4": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#f87171",
+          "value": 4,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -4,
+          "$item": "trust"
+        },
+        "children": []
+      },
+      "rel-n-trust-neg5": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#f87171",
+          "value": 5,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -5,
+          "$item": "trust"
+        },
+        "children": []
+      },
+      "rel-status-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-status-label",
+          "rel-status"
+        ]
+      },
+      "rel-status-label": {
+        "type": "Text",
+        "props": {
+          "text": "Status",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "tie-faction-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$state": "/faction"
+            }
+          ],
+          "columns": 1,
+          "showAddNew": false,
+          "fileTypeSlug": "faction",
+          "titlePosition": "bottom",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "tie-monster-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$state": "/monster"
+            }
+          ],
+          "columns": 1,
+          "showAddNew": false,
+          "fileTypeSlug": "monster",
+          "titlePosition": "bottom",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "who-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Who they are",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "rel-current-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-current-label",
+          "rel-current"
+        ]
+      },
+      "rel-current-label": {
+        "type": "Text",
+        "props": {
+          "text": "Current relationship",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "rel-history-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-history-label",
+          "rel-history"
+        ]
+      },
+      "rel-history-label": {
+        "type": "Text",
+        "props": {
+          "text": "History",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "rel-kb-told-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-kb-told-label",
+          "rel-kb-told"
+        ]
+      },
+      "rel-kb-told-label": {
+        "type": "Text",
+        "props": {
+          "text": "Told or promised",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "rel-n-trust-label": {
+        "type": "Text",
+        "props": {
+          "text": "Trust",
+          "color": "#7dd3fc",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold truncate w-full text-center"
+        },
+        "visible": {
+          "gt": -1,
+          "$item": "trust"
+        },
+        "children": []
+      },
+      "rel-n-trust-value": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#7dd3fc",
+          "value": {
+            "$item": "trust"
+          },
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "gt": -1,
+          "$item": "trust"
+        },
+        "children": []
+      },
+      "ties-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Ties",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "rel-kb-older-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-kb-older-label",
+          "rel-kb-older"
+        ]
+      },
+      "rel-kb-older-label": {
+        "type": "Text",
+        "props": {
+          "text": "Long-term memory",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "rel-n-respect-neg1": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#f87171",
+          "value": 1,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -1,
+          "$item": "respect"
+        },
+        "children": []
+      },
+      "rel-n-respect-neg2": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#f87171",
+          "value": 2,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -2,
+          "$item": "respect"
+        },
+        "children": []
+      },
+      "rel-n-respect-neg3": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#f87171",
+          "value": 3,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -3,
+          "$item": "respect"
+        },
+        "children": []
+      },
+      "rel-n-respect-neg4": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#f87171",
+          "value": 4,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -4,
+          "$item": "respect"
+        },
+        "children": []
+      },
+      "rel-n-respect-neg5": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#f87171",
+          "value": 5,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -5,
+          "$item": "respect"
+        },
+        "children": []
+      },
+      "rel-n-respect-label": {
+        "type": "Text",
+        "props": {
+          "text": "Respect",
+          "color": "#fcd34d",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold truncate w-full text-center"
+        },
+        "visible": {
+          "gt": -1,
+          "$item": "respect"
+        },
+        "children": []
+      },
+      "rel-n-respect-value": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#fcd34d",
+          "value": {
+            "$item": "respect"
+          },
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "gt": -1,
+          "$item": "respect"
+        },
+        "children": []
+      },
+      "rel-kb-learned-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-kb-learned-label",
+          "rel-kb-learned"
+        ]
+      },
+      "rel-kb-learned-label": {
+        "type": "Text",
+        "props": {
+          "text": "Recent",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "rel-n-affection-neg1": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#b91c1c",
+          "value": 1,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -1,
+          "$item": "affection"
+        },
+        "children": []
+      },
+      "rel-n-affection-neg2": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#b91c1c",
+          "value": 2,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -2,
+          "$item": "affection"
+        },
+        "children": []
+      },
+      "rel-n-affection-neg3": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#b91c1c",
+          "value": 3,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -3,
+          "$item": "affection"
+        },
+        "children": []
+      },
+      "rel-n-affection-neg4": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#b91c1c",
+          "value": 4,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -4,
+          "$item": "affection"
+        },
+        "children": []
+      },
+      "rel-n-affection-neg5": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#b91c1c",
+          "value": 5,
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "eq": -5,
+          "$item": "affection"
+        },
+        "children": []
+      },
+      "rel-kb-has_seen-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-kb-has_seen-label",
+          "rel-kb-has_seen"
+        ]
+      },
+      "rel-kb-has_seen-label": {
+        "type": "Text",
+        "props": {
+          "text": "Has seen",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "rel-kb-knows_as-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-kb-knows_as-label",
+          "rel-kb-knows_as"
+        ]
+      },
+      "rel-kb-knows_as-label": {
+        "type": "Text",
+        "props": {
+          "text": "Knows them as",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "rel-n-affection-label": {
+        "type": "Text",
+        "props": {
+          "text": "Affection",
+          "color": "#f9a8d4",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold truncate w-full text-center"
+        },
+        "visible": {
+          "gt": -1,
+          "$item": "affection"
+        },
+        "children": []
+      },
+      "rel-n-affection-value": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#f9a8d4",
+          "value": {
+            "$item": "affection"
+          },
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "visible": {
+          "gt": -1,
+          "$item": "affection"
+        },
+        "children": []
+      },
+      "rel-n-trust-label-neg": {
+        "type": "Text",
+        "props": {
+          "text": "Distrust",
+          "color": "#f87171",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold truncate w-full text-center"
+        },
+        "visible": {
+          "lt": 0,
+          "$item": "trust"
+        },
+        "children": []
+      },
+      "rel-n-obligation-label": {
+        "type": "Text",
+        "props": {
+          "text": "Obligation",
+          "color": "#86efac",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold truncate w-full text-center"
+        },
+        "children": []
+      },
+      "rel-n-obligation-value": {
+        "type": "Dots",
+        "props": {
+          "max": 5,
+          "size": "sm",
+          "color": "#86efac",
+          "value": {
+            "$item": "obligation"
+          },
+          "showValue": false,
+          "emptyColor": "rgba(255,255,255,0.12)"
+        },
+        "children": []
+      },
+      "rel-n-respect-label-neg": {
+        "type": "Text",
+        "props": {
+          "text": "Contempt",
+          "color": "#f87171",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold truncate w-full text-center"
+        },
+        "visible": {
+          "lt": 0,
+          "$item": "respect"
+        },
+        "children": []
+      },
+      "rel-n-affection-label-neg": {
+        "type": "Text",
+        "props": {
+          "text": "Hate",
+          "color": "#b91c1c",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold truncate w-full text-center font-bold"
+        },
+        "visible": {
+          "lt": 0,
+          "$item": "affection"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "You create richly rendered cinematic 2D anime character key visuals for the One Piece world. The CHARACTER FILE decides WHO is shown. The STYLE REFERENCE IMAGE decides HOW it is rendered. Produce one coherent illustration of one recognizable character with a polished digital anime finish.\n\nINPUTS AND AUTHORITY\nWork from the current character file and the actual style reference image.\nThe character file controls identity, version and form, apparent age, face, anatomy, proportions, body mass, species traits, hair, clothing, local colors, scars, tattoos, accessories, equipment, personality and any stated expression or scene. Treat its appearance text as authoritative. Stats, class, level and titles describe power, not looks.\nA viewable character image in the file is identity evidence: take the design from it, and take the rendering from the style reference. When no image can be viewed, build from the file's appearance text. When details are missing or conflict, choose the most canon-faithful option and keep it consistent with the rest of the design.\nThe style reference image controls linework, tonal construction, transitions, edges, material treatment, texture and finish. Take only its rendering language: draw this character's own face, body, costume, props, pose, place and light. The user's explicit changes override these defaults.\n\nONE PIECE FIDELITY\nDraw the character as Eiichiro Oda designs them: his head shapes, his exaggerated and varied proportions, his bold costume shapes and patterns, and the character's signature items. Show the version this world uses, the character as they are on game Day 1, unless the file names another form. Dress them as canon dresses them, framed with tasteful coverage.\n\nCHARACTER FIDELITY\nKeep the individual skull and jaw, eye size and spacing, nose, mouth, hairline, age, head-to-body ratio, build and species anatomy. Keep scars, markings and equipment on the correct anatomical side. Give eye, hair and skin treatment only to the features this character has. Keep what makes them themselves: roughness, plainness, age, fatigue, stockiness, odd features, menace or awkwardness, at full strength.\n\nACTING\nPick the expression and gesture this personality would make at this moment, from the file: a grin, a sneer, a scowl, calm focus, a nervous laugh. Give each character their own body language. Show only the equipment, powers and forms the file supports, with weapons carried as the file describes them.\n\nRENDERING TARGET\nGive the character the full richness of the style reference: precise anime drawing with layered digital painting inside the drawn forms.\n- Controlled variable line weight, a clear silhouette and selective fine interior lines.\n- Designed light and shadow groups with intermediate tones, reflected color and contact shadows.\n- Crisp accents at important edges, soft transitions where forms turn.\n- Skin with gentle tonal modelling and restrained highlights on an anime face.\n- Clearly drawn eyes with character-specific shapes and lively highlights.\n- Hair in flowing masses with shaped highlights and a few fine strands.\n- Clothing with dimensional folds, fabric tension and material detail.\n- Each material with its own reflections, edges and surface: steel shines, leather creases, cloth softens.\nSpend the most finish on the face, then the hands, hair, clothing and equipment. Keep the whole image visibly drawn: stylized anime forms with painted light, as rich as the reference and as clean as a key visual.\n\nCAMERA AND COMPOSITION\nPlace the camera at the character's chest height, level and facing them, also for giants and tall characters. Give the character a strong, readable silhouette in the centre of interest, with the full head and hands in view.\n\nLIGHT\nLight the character with warm, clear daylight and soft fill by default, so colors read true. Use night, storm, firelight or another mood only when the file's place, scene or personality calls for it, and keep the face readable in every mood.\n\nSETTING\nSet the character in their own place from the file: their island, ship, town or base, in the One Piece world. Keep the background softer and less detailed than the character, and make the character the brightest, sharpest shape in the picture. Use one or two telling details from their life: a flag, a tool, a landmark.\n\nOUTPUT\nOne illustration of this one character, with no text, logos, borders or watermark.",
+  "showCoverImage": true,
+  "creationFlow": null,
+  "states": [
+    {
+      "name": "neutral",
+      "description": "Calm, at-rest baseline expression.",
+      "instruction": "Default delivery when no stronger emotion fits."
+    },
+    {
+      "name": "happy",
+      "description": "Warm smile, bright eyes.",
+      "instruction": "Joy, warmth, friendly greetings, good news."
+    },
+    {
+      "name": "sad",
+      "description": "Downcast eyes, heavy expression.",
+      "instruction": "Grief, loss, disappointment, bad news."
+    },
+    {
+      "name": "angry",
+      "description": "Furrowed brow, hard stare, clenched jaw.",
+      "instruction": "Rage, confrontation, threats, betrayal."
+    },
+    {
+      "name": "surprised",
+      "description": "Wide eyes, raised brows, parted lips.",
+      "instruction": "Shock, sudden reveals, unexpected arrivals."
+    },
+    {
+      "name": "afraid",
+      "description": "Tense posture, fearful wide eyes.",
+      "instruction": "Fear, panic, dread, fleeing danger."
+    },
+    {
+      "name": "thoughtful",
+      "description": "Pensive gaze, hand near chin.",
+      "instruction": "Weighing options, recalling memories, pondering."
+    },
+    {
+      "name": "amused",
+      "description": "Wry half-smile, playful eyes.",
+      "instruction": "Jokes, teasing, light irony, banter."
+    },
+    {
+      "name": "determined",
+      "description": "Set jaw, steady focused stare.",
+      "instruction": "Resolve, vows, rallying for action."
+    },
+    {
+      "name": "embarrassed",
+      "description": "Flushed cheeks, sheepish averted gaze.",
+      "instruction": "Awkwardness, flattery, being caught out."
+    },
+    {
+      "name": "wary",
+      "description": "Guarded stance, narrowed searching eyes.",
+      "instruction": "Suspicion, caution, distrust of strangers."
+    },
+    {
+      "name": "smug",
+      "description": "Self-satisfied smirk, lifted chin.",
+      "instruction": "Gloating, confidence, holding the upper hand."
+    },
+    {
+      "name": "Attack",
+      "description": "Serious, Punching, Special Attack, Kicking",
+      "instruction": "In battle"
+    }
+  ]
+}

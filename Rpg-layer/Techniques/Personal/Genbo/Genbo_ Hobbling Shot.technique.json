@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "01a1f3d8-7ffa-717f-bcde-37920bea1a23"
+  },
+  "key": "genbo-hobbling-shot",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Genbo: Hobbling Shot",
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 8 spaces.\n\nA hit leaves the target Immobilized unless it is immune to the hit.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "pierce",
+  "description": "A patient rifle shot into the thigh of the enemy trying to break the line, dropping him exactly where Genbo wants him.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A patient rifle shot into the thigh of the enemy trying to break the line, dropping him exactly where Genbo wants him.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- A rifle shot at a target up to 8 spaces away that leaves it Immobilized.\n- Range: 8 spaces.\n- A hit leaves the target Immobilized unless it is immune to the hit.\n",
+  "source_page": 80,
+  "requirements": "Genbo's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "owner": {
+    "slug": "genbo",
+    "referenceId": "019f64fc-96b2-7e38-8f82-e44083575112",
+    "fileTypeSlug": "character"
+  },
+  "adaptation_notes": "New personal Technique (19 Nov 2026 review): spends Genbo's unspent Technique Points, level 13.",
+  "minimum_core_power": 1
+}

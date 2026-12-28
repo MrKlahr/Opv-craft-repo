@@ -1,0 +1,189 @@
+{
+  "$craft": {
+    "referenceId": "6462eeb0-6e57-576a-8734-bef53f89f8c0",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Yoru (Black Blade)",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Black blade",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/aab3d0b4-e1f6-4f86-a75f-b0ac6ed74fad"
+      },
+      "awakened": true,
+      "appearance": "A black, deeply curved blade with a broad jeweled crossguard and a pale wrapped grip.",
+      "communicates": "feelings",
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "image": {
+        "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9cd73778-1832-4e00-b409-3f29cd14650b"
+      },
+      "notes": "When the bearer has won a duel and lets a defeated rival leave with a future, Yoruko asks the bearer what they hope the rival will become. Yoruko follows Oda’s human sketch in the Volume 95 SBS. The colors, voice and playable awakening belong to Valor.",
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-yoru",
+        "referenceId": "0b724164-e06d-529d-81c7-9a135856f0ca",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "Yoruko wears her dark hair in long twin tails. Gold cross-shaped fastenings close a black jacket above a pleated skirt. She straightens one cuff when someone tries her patience.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/aab3d0b4-e1f6-4f86-a75f-b0ac6ed74fad"
+  },
+  "notes": "Yoruko follows Oda’s human sketch in the Volume 95 SBS. The colors, voice and playable awakening belong to Valor.",
+  "value": 1000000,
+  "origin": "",
+  "rarity": "legendary",
+  "weight": 8,
+  "category": "weapon",
+  "ego_goal": "Find a swordsman who can see when a duel has already been decided.",
+  "keywords": [
+    "named-blade",
+    "supreme-grade",
+    "ego",
+    "living-item",
+    "black-blade"
+  ],
+  "seastone": false,
+  "valor_use": "At synchronization 0–2 use the Minor package. At 3–5 the Major package replaces it. Still Horizon opens at synchronization 5.",
+  "appearance": "A black, deeply curved blade with a broad jeweled crossguard and a pale wrapped grip.",
+  "armor_form": "none",
+  "armor_type": "none",
+  "base_level": 12,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 12,
+  "techniques": [
+    {
+      "slug": "slash",
+      "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": true,
+  "active_form": "item",
+  "damage_type": "slash",
+  "description": "At rest the great black blade seems too heavy to raise. When its bearer stops pressing for a second exchange, the tip settles of its own accord.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 117,
+  "weapon_form": "rending-strike",
+  "communicates": "feelings",
+  "skill_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "Yoru settles in the palm when satisfied and draws heavy when bored. As Yoruko she speaks in short sentences, with an occasional dry laugh.",
+  "ego_techniques": [
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "synchronization": 1
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "thrust",
+        "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "synchronization": 2
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "giant-sword-slash",
+        "referenceId": "019f34ed-65f2-7b3c-800f-8801f81e4c01",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "synchronization": 4
+    },
+    {
+      "ultimate": true,
+      "technique": {
+        "slug": "yoru-still-horizon",
+        "referenceId": "83285a1e-ad8f-5be8-a859-e6779274b77e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "weapon",
+  "ego_flaw_grants": [],
+  "ego_personality": "Yoruko has an older sister’s cool patience. She lets a boast hang in the air and will spend an afternoon on a beginner who asks one honest question.",
+  "ego_major_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "power-weapon",
+    "supreme-grade",
+    "black-blade",
+    "greatsword"
+  ],
+  "mechanical_notes": "Level 12 Ego. Its intrinsic techniques use the bearer’s actions and Stamina. Mihawk’s Haki and personal techniques belong to Mihawk.",
+  "blade_grade": "supreme",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

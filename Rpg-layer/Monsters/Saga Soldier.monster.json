@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019fbd8f-ec40-77c2-86e0-58d3a494881d"
+  },
+  "name": "Saga Soldier",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/921c7c9d-ff85-4efd-a6e4-af959695ea80"
+  },
+  "level": 6,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "THEIR JOB IS SEPARATION, NOT VICTORY. The film's method is luring one member of a crew away from the others, and that is what these soldiers are for — they will happily lose a fight that ends with the party split across the island. Count a fight they lose while achieving that as a fight they won.\n\nWHEN THEY STOP: they are people and they behave like it. They rout, they surrender, they can be talked to. Whatever is wrong on this island is not wrong with them.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 6,
+    "mind": 3,
+    "spirit": 3,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "saga-soldier-drilled-formation-cut",
+        "referenceId": "01a1f047-6040-763c-9a16-f336f3ed5655",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "The men who serve Saga on Asuka Island, including the henchmen who separate Zoro from his crew. They are soldiers before they are pirates and the distinction shows in how they move.",
+  "disposition": "Following a man, not a cause. Saga was somebody's childhood friend once and some of these men remember a version of him that no longer gives the orders. They obey anyway. A party that gives them a reason to stop will find several of them looking for one.",
+  "default_count": 6,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "asuka-island",
+      "referenceId": "019fb909-2d6e-71dd-aa3a-fd9d9371421d",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "01a1f047-6040-763c-9a16-3f9c8c1de4fd"
+  },
+  "key": "nami-pickpockets-slice",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Nami: Pickpocket's Slice",
+  "owner": {
+    "slug": "nami",
+    "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Use one Attack Action. Oppose d10 + Dexterity with the defender's matching Active Attribute or a legal defensive substitution. On a hit deal 15 + 5*personal Core Power + Agility Attack, reduced by Defense. Targets one adjacent enemy in Zone of Control.\n\nHits up to 2 targets.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 1
+    }
+  ],
+  "core_power": 5,
+  "damage_type": "slash",
+  "description": "Nami darts between two pirates with her little knife, cutting purse strings and skin in one move.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Nami darts between two pirates with her little knife, cutting purse strings and skin in one move.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Hits up to 2 enemies.\n- Hits up to 2 targets.\n",
+  "source_page": 80,
+  "requirements": "Nami's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Personal Technique replacing Valor Agile Strike (18 Nov 2026). Same Technique level (6); Core Power paid for the effects.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5837baa0-4169-4b7f-a7cf-c023b67c0c8a"
+  }
+}

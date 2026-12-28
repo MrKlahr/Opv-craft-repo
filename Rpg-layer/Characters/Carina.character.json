@@ -1,0 +1,423 @@
+{
+  "$craft": {
+    "referenceId": "019fb900-4957-76c0-be0d-5602e7869927"
+  },
+  "hp": 265,
+  "name": "Carina",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To steal something so grand that no one can ever again call her small time.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "greedy",
+        "referenceId": "01a1a1b7-2494-7500-9607-8b76f2c2b991",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "non-proficient",
+        "referenceId": "b4ba769e-b1dc-5136-bff1-b8e4ba90dbf5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Leadership"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "fan-made",
+      "kind": "power",
+      "name": "Fan Made",
+      "awakened": true,
+      "form_file": {
+        "slug": "fan-made-carina",
+        "referenceId": "01a27b87-9a24-73b0-b59e-c32933b2ed84",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "thief",
+      "kind": "power",
+      "name": "Thief",
+      "awakened": true,
+      "form_file": {
+        "slug": "thief-carina",
+        "referenceId": "01a27b87-6bfd-72a4-b985-bb5a4b7d1b79",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "Post-Timeskip",
+      "awakened": false,
+      "form_file": {
+        "slug": "post-timeskip-carina",
+        "referenceId": "01a27b87-6c3e-7388-83e7-16555d618440",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cab4b65a-4860-49c6-8098-119a75ae4b6b",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.1
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ed6fec31-cded-4961-b07f-348411dec124"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7283b780-b8a9-428d-a2e2-9b10a6cfa926"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/730a98c1-34ac-4664-8a66-14b513bf44f7"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cde4f38a-64a1-4c4e-bc23-ffa76601a1fd"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/bd547ac8-2b2d-4658-8a2b-88a50ab184a0"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8103b41f-9b30-4b78-b185-0734bcefe449"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4100f921-487d-421a-bf31-e5b2565a6d75"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d69b3a7f-cfe5-4ab4-9d12-63a804e21775"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c2c3a610-c924-4090-883d-fb8efa9245c8"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c11c3459-a72a-49dc-a2ab-d1e4ce3d0596"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8e56bea3-2529-4ab6-85aa-d0e84a8964df"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/fac8f644-e61d-4f57-9f72-18fd0a95c5f8"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7929578c-b897-4162-8e47-9b4b89899726"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9b724aa4-8ed1-418c-98a7-d62e78f2989e"
+  },
+  "level": 8,
+  "links": {
+    "key": "qofcja.21",
+    "files": [
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
+  "notes": "",
+  "valor": 0,
+  "bounty": 0,
+  "gender": "Female",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "shadow-meld",
+        "referenceId": "561ab18a-1347-5ad6-8a01-93c6b8a9cd06",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "dirty-trick",
+        "referenceId": "861cb30b-54bf-5712-aef1-1068942bb70e",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Sleight of hand",
+    "Lockpicking and safecracking",
+    "A trained singing voice",
+    "Pride that bruises easily"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 0,
+    "currency": "Beri"
+  },
+  "epithet": "The Songbird Thief",
+  "own_kit": [
+    {
+      "day": "",
+      "key": "darkness-zone",
+      "why": "Held before Day 1.",
+      "kind": "modifier"
+    },
+    {
+      "day": "",
+      "key": "shadow-meld",
+      "why": "Held before Day 1.",
+      "kind": "skill"
+    }
+  ],
+  "profile": {
+    "origin": "East Blue",
+    "heightCm": 170,
+    "weightKg": 55,
+    "birth_year": 1505
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 102,
+  "keywords": [
+    "thief",
+    "east-blue",
+    "singer",
+    "safecracker"
+  ],
+  "npc_type": "normal",
+  "info_open": {
+    "forms": true
+  },
+  "inventory": [],
+  "situation": "Somewhere at sea — East Blue. Works ports and gambling houses for whatever she can lift, staying one step ahead of the crews who would like her caught.",
+  "appearance": "A slim young woman with a short light purple bob, blue eyes and a brown cloche hat pulled down over her hair, gold earrings swinging. She dresses to be looked at — a white shirt open low at the collar, tan suspenders over it, a dark skirt, heels she can still run in — and changes her outfit the way other thieves change masks.",
+  "attributes": {
+    "guts": 8,
+    "mind": 15,
+    "spirit": 9,
+    "agility": 9,
+    "strength": 5
+  },
+  "background": "Sometime in the past she broke into Mad Treasure's safe and was caught by him along with Nami. She betrayed Nami and escaped; when Mad Treasure later prepared to kill Nami, she returned and lured the Treasure Pirates away, getting both of them out alive.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "smoke-screen",
+        "referenceId": "019efb90-7ffd-7c5c-8a21-7c7833e15bb6",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "carina-sleight-of-hand-shot",
+        "referenceId": "01a1f83e-f291-75f9-88a0-423bc74fe4d9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "carina-fools-gold-scatter",
+        "referenceId": "01a1f83e-f291-75f9-88a0-3fd95c822753",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "A thief working on her own account, and an old friend of Nami's from before either of them had a crew.",
+  "factionTies": [],
+  "personality": "A greedy and devious thief who does whatever it takes to reach the treasure she has marked. She is very proud of her thieving skills and becomes irritated when they are questioned or when someone actually steals from her. She appears selfish and deceitful, but she is not heartless. She sometimes uses her looks to get what she wants.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "officer",
+  "canon_status": "soft-canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "Old rival and partner in thieving",
+      "fear": 0,
+      "name": "Nami",
+      "trust": 3,
+      "person": {
+        "slug": "nami",
+        "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+        "fileTypeSlug": "character"
+      },
+      "status": "distant",
+      "current": "Carina remembers Nami as the only thief who kept up with her.",
+      "history": [
+        "They robbed pirates together as girls and each left the other in the lurch."
+      ],
+      "respect": 4,
+      "affection": 4,
+      "obligation": 2
+    },
+    {
+      "bond": "The employer she means to rob",
+      "fear": 3,
+      "name": "Tesoro",
+      "trust": -3,
+      "person": {
+        "slug": "tesoro",
+        "referenceId": "019fb900-4957-76c0-be0d-64bf578d4a94",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Carina sings on Tesoro's stage and studies his vault.",
+      "history": [
+        "She works in Gran Tesoro."
+      ],
+      "respect": 3,
+      "affection": -2,
+      "obligation": 0
+    }
+  ],
+  "speech_manner": "Silky and teasing until she is caught out; then clipped, defensive, and quick with a bargain.",
+  "condition_note": "Healthy; lighter-fingered and enjoying it.",
+  "conversion_notes": "",
+  "secondaryFaction": {
+    "slug": "gran-tesoro-government",
+    "referenceId": "019fb900-4958-722c-abfb-0f360c88ef13",
+    "fileTypeSlug": "faction"
+  },
+  "temporary_effects": [],
+  "advancement_history": [],
+  "operationAvailability": "available"
+}

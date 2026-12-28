@@ -1,0 +1,106 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-4231-73f8-a2db-41c5cfa85d00",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[DRE] 882 - Monet and Vergo",
+  "saga": "dressrosa",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2509009f-36df-4624-8e88-dd50b4ce4478"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 882,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Doflamingo's agents Monet and Vergo guard the island. Vergo is both a Marine Vice Admiral and Doflamingo's most trusted officer. Law cuts the SAD production and bisects Vergo. The island self-destructs. Forces: straw-hat-pirates, marines, donquixote-doflamingo.",
+  "predecessor": {
+    "slug": "dre-881-the-sad-factory",
+    "referenceId": "019f8b7c-4216-77dc-826a-81bab77b7f3d",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Doflamingo's agents Monet and Vergo guard the island. Vergo is both a Marine Vice Admiral and Doflamingo's most trusted officer. Law cuts the SAD production and bisects Vergo. The island self-destructs. Forces: straw-hat-pirates, marines, donquixote-doflamingo.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 882,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Doflamingo's agents Monet and Vergo guard the island.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "monet",
+        "referenceId": "019f9f64-e39f-7609-b7ad-445d1a7b0298",
+        "fileTypeSlug": "character"
+      },
+      "to": "gone"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "vergo",
+        "referenceId": "019f9f64-e39f-7609-b7ad-bebe27683695",
+        "fileTypeSlug": "character"
+      },
+      "to": "gone"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "dre-881-trafalgar-laws-alliance",
+      "referenceId": "019f8b7c-4204-7b08-9893-33e0693f6cf3",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "monet",
+      "referenceId": "019f9f64-e39f-7609-b7ad-445d1a7b0298",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "vergo",
+      "referenceId": "019f9f64-e39f-7609-b7ad-bebe27683695",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "law",
+      "referenceId": "019f9f64-e39f-7609-b7ad-aa29c00c09b0",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "monet",
+      "referenceId": "019f9f64-e39f-7609-b7ad-445d1a7b0298",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "vergo",
+      "referenceId": "019f9f64-e39f-7609-b7ad-bebe27683695",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "donquixote-family",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e9d76183339c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

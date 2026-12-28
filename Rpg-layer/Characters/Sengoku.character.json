@@ -1,0 +1,786 @@
+{
+  "$craft": {
+    "referenceId": "019f3871-778b-7798-b2da-21034486a422"
+  },
+  "hp": 865,
+  "name": "Sengoku",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To maintain absolute stability and peace across the globe by leading the Marines to victory against the world's most dangerous pirate threats, ensuring the safety of everyday citizens under the banner of Justice.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "slow-healing",
+        "referenceId": "393a501a-4019-5df6-a48a-a280c0650ad4",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "daibutsu",
+      "kind": "hybrid",
+      "name": "Hybrid Daibutsu form",
+      "awakened": true,
+      "form_file": {
+        "slug": "daibutsu-form-sengoku",
+        "referenceId": "01a1e485-b02c-77cc-b134-645f72eb8f09",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/5e0de9a7-bc7a-4ace-a4ee-bdc3f57b87bf",
+    "focalPoint": {
+      "x": 0.5246357765002522,
+      "y": 0.22248987547945623
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d4623bc4-15e9-4669-9d05-4382a1e96d4c"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/81db07dd-3872-4a85-a4b1-e3b2c7d89d09"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/88005381-16b2-4416-a2a6-7e348b892724"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/503dc717-c626-4cd7-abaf-528ee39e383e"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5dbe3b6f-1e7e-48f9-8196-1e584d5e1102"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b303d72d-bc1e-447c-848b-8e1499a324b4"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3632e883-d3e9-4ab5-b9eb-f93385b0d074"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cca5bf35-661c-48bc-ba5f-6f90eae75108"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/de3634ed-6457-4578-bb3e-e2493541b810"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/db5b8a8f-cab9-44cb-a0e7-9c6d825a04e2"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9cb48905-978c-4d1f-84cf-57e9b429a33d"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/113c8476-104b-4e43-b6cb-cc16640a2a58"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8a62d279-0b7b-4eba-9db8-7c102e2077c7"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e14e6e66-64dc-4970-8a5a-33f0bc2196fb"
+  },
+  "level": 29,
+  "notes": "",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "ignore-effect",
+        "referenceId": "d5194c8b-50a4-584a-a2f5-af860d01f638",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spirit-sight",
+        "referenceId": "347de87b-b51a-5397-b4fb-cdf803151c3c",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "intimidate",
+        "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Leadership"
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "energy-attacker",
+        "referenceId": "a9e0b842-ab36-551d-9030-87b868aa2494",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 10,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 10,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Strategic",
+    "Authoritative",
+    "Deeply moral",
+    "Easily exasperated (especially by Garp)",
+    "Honorable",
+    "Highly intelligent",
+    "Utterly devoted to global justice"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 3000000,
+    "currency": "Beri"
+  },
+  "epithet": "Sengoku the Buddha",
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "hito-hito-no-mi-model-daibutsu",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-3ac3060339fe",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "observation-haki",
+      "referenceId": "019f9f17-07b0-7756-b6b9-652047864ca8",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "conquerors-haki",
+      "referenceId": "019f9f17-07af-757b-9436-6ba6e28eb35b",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 262,
+  "keywords": [
+    "marines",
+    "fleet-admiral",
+    "world-government",
+    "mythical-zoan",
+    "buddha",
+    "marineford"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "spear",
+        "referenceId": "019fb3a7-d575-77a2-a0f9-051825ff647d",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "marine-admirals-coat",
+        "referenceId": "019fb390-3eeb-77dc-a9af-e3b67b3a1e93",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "He is currently stationed at the pinnacle of the Marine military structure as the active Fleet Admiral. From his office at Marineford, he spends his days strategizing global military deployments, managing the delicate political balance of the Seven Warlords of the Sea, and constantly nursing stress-induced headaches caused by the chaotic actions of pirates and the reckless behavior of his old friend Garp.",
+  "appearance": "Sengoku is a very tall, muscular, broad-chested older man. He has a thick, braided goatee and a prominent mustache. He is almost always seen wearing his official Fleet Admiral uniform, which consists of a pristine white suit, a blue tie, and a long Marine coat draped over his shoulders like a cape, heavily decorated with medals on the left breast. Most notably, he wears a large, round pair of glasses and a unique Marine cap that has a life-sized seagull figure mounted on top. He is perpetually accompanied by his pet goat, who wanders around his office eating important documents.",
+  "attributes": {
+    "guts": 18,
+    "mind": 19,
+    "spirit": 19,
+    "agility": 17,
+    "strength": 36
+  },
+  "background": "Sengoku joined the Marines decades ago alongside his lifelong comrades, Monkey D. Garp and Tsuru. Through sheer tactical brilliance and immense combat power, he rose steadily through the ranks. During the previous era, he fought repeatedly against legendary pirates like Gol D. Roger, Whitebeard, and Shiki, famously teaming up with Garp to destroy half of Marineford in order to capture Shiki. In his personal life, he secretly took in Donquixote Rosinante (Corazon) as a child, raising the boy as his own son and training him to become a Marine Commander, a loss he still deeply mourns.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "daibutsu-golden-buddha",
+        "referenceId": "019fa4ed-346c-743c-981b-fbf56978bf7c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "daibutsu-shockwave-palm",
+        "referenceId": "019fa4ed-346c-743c-981b-fc31ce2dcd56",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "sengoku-buddha-palm",
+        "referenceId": "01a1ea4b-6d2b-75a4-833e-cc3a41a85dfc",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "sengoku-buddhas-shockwave",
+        "referenceId": "01a1ea4b-6d2b-75a4-833e-d0dcd129215e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 4
+    },
+    {
+      "technique": {
+        "slug": "sengoku-daibutsu-wave-splitting-palm",
+        "referenceId": "01a1f3f1-f03a-7339-a32a-7c603d861ae4",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "sengoku-golden-palm-press",
+        "referenceId": "01a1f3f1-f03a-7339-a32a-805405a6576a",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "Sengoku is the reigning Fleet Admiral of the Marines, making him the highest-ranking military officer in the entire World Government military apparatus, subordinate only to the World Government Commander-in-Chief and the Five Elders. He is a legendary figure who stood alongside Monkey D. Garp as one of the primary pillars of the Marines during the era of Gol D. Roger. He has eaten the Human-Human Fruit, Model: Daibutsu (Hito Hito no Mi, Model: Daibutsu), a Mythical Zoan-type Devil Fruit that allows him to transform into a massive, shining golden Buddha capable of launching devastating shockwaves from the palms of his hands.",
+  "factionTies": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "As Fleet Admiral, Sengoku is a stern, serious, and deeply honorable commander. He is a masterful tactician who believes in a balanced, moral form of Justice—he is fiercely dedicated to eradicating piracy and protecting the innocent, but he does not share the sociopathic, bloodthirsty extremism of Akainu's \"Absolute Justice.\" While he commands immense respect from the entire military, his serious nature makes him highly susceptible to stress, particularly regarding the reckless, insubordinate antics of his closest friend, Garp. Despite his intimidating position, he possesses a deep well of compassion, mourning the loss of his subordinates and striving to minimize casualties in warfare.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "legend",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "A Fleet Admiral and the admiral who never says what he thinks",
+      "fear": 0,
+      "trust": 2,
+      "person": {
+        "slug": "borsalino",
+        "referenceId": "019f9f64-e39f-7609-b7ac-8730e633a762",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Sengoku cannot tell what he wants and has stopped trying.",
+      "history": [
+        "Long service under him without a single recorded disagreement, which Sengoku finds more unnerving than argument."
+      ],
+      "respect": 3,
+      "affection": 1,
+      "obligation": 1,
+      "name": "Borsalino"
+    },
+    {
+      "bond": "A Warlord and the Fleet Admiral who knows precisely what he is",
+      "fear": 0,
+      "trust": -4,
+      "person": {
+        "slug": "doflamingo",
+        "referenceId": "019f387b-111f-7c10-ac6a-1e1e45b66882",
+        "fileTypeSlug": "character"
+      },
+      "status": "hostile",
+      "current": "Sengoku loathes him and signs the paperwork anyway, which is the part that costs.",
+      "history": [
+        "Doflamingo's Warlord seat is not something the fleet granted so much as something it could not refuse, and Sengoku has been aware of the leverage from the start."
+      ],
+      "respect": 1,
+      "affection": -4,
+      "obligation": 0,
+      "name": "Doflamingo"
+    },
+    {
+      "bond": "Forty years of the same war, from opposite temperaments",
+      "fear": 0,
+      "trust": 4,
+      "person": {
+        "slug": "garp",
+        "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Sengoku has covered for him for four decades and has never once said the words out loud.",
+      "history": [
+        "They came up together through the Roger era, fought at God Valley on the same side, and have argued about method ever since; Sengoku knows what Garp did with Roger's son and has never reported it."
+      ],
+      "respect": 4,
+      "affection": 4,
+      "obligation": 3,
+      "name": "Garp"
+    },
+    {
+      "bond": "The Commander-in-Chief and the Fleet Admiral under him",
+      "fear": 1,
+      "trust": 2,
+      "person": {
+        "slug": "kong",
+        "referenceId": "019f3871-b968-71f8-81d0-33b9998f482e",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Sengoku manages upward carefully and does not tell him everything.",
+      "history": [
+        "Kong held the fleet before him and moved up to the Government proper; Sengoku inherited both the office and the constraints that come with it."
+      ],
+      "respect": 3,
+      "affection": 1,
+      "obligation": 3,
+      "name": "Kong"
+    },
+    {
+      "bond": "A Fleet Admiral and the admiral who does the least possible",
+      "fear": 0,
+      "trust": 4,
+      "person": {
+        "slug": "kuzan",
+        "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Sengoku trusts his judgement more than his work rate.",
+      "history": [
+        "Long service under him; Kuzan is reliable in a crisis and unreachable the rest of the time, and Sengoku has decided to live with it."
+      ],
+      "respect": 3,
+      "affection": 2,
+      "obligation": 1,
+      "name": "Kuzan"
+    },
+    {
+      "bond": "A Fleet Admiral and the admiral who thinks he is soft",
+      "fear": 1,
+      "trust": 2,
+      "person": {
+        "slug": "sakazuki",
+        "referenceId": "019f9f64-e39f-7609-b7ad-7ffa2121a26e",
+        "fileTypeSlug": "character"
+      },
+      "status": "strained",
+      "current": "Sengoku uses him where absolute force is the answer and worries about the days when it is not.",
+      "history": [
+        "Years of service under him, during which Sakazuki has obeyed every order and disagreed with most of them on principle."
+      ],
+      "respect": 3,
+      "affection": 0,
+      "obligation": 1,
+      "name": "Sakazuki"
+    },
+    {
+      "bond": "Two of the three who came up together",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "tsuru",
+        "referenceId": "019fae64-58f5-7079-8f89-708006993162",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Sengoku brings her the things he cannot decide alone.",
+      "history": [
+        "Long service alongside each other and Garp through the same war; she is the one whose judgement he does not second-guess."
+      ],
+      "respect": 5,
+      "affection": 3,
+      "obligation": 2,
+      "name": "Tsuru"
+    }
+  ],
+  "speech_manner": "Sengoku speaks with a booming, highly authoritative, and commanding voice that demands immediate respect. When delivering orders or strategizing, he is articulate, focused, and unyielding. However, his composure frequently breaks; he is highly prone to suddenly losing his temper, yelling loudly, and comically clutching his head in sheer exasperation when dealing with insubordinate subordinates or disastrous news. Through it all, he will casually stand with his arms crossed while letting his pet goat quietly chew on classified paperwork.",
+  "primaryFaction": {
+    "slug": "marines",
+    "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+    "fileTypeSlug": "faction"
+  },
+  "equipment_effect": {
+    "source_key": "019fb390-3eeb-77dc-a9af-e3b67b3a1e93",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "marine-admirals-coat",
+      "referenceId": "019fb390-3eeb-77dc-a9af-e3b67b3a1e93",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 2,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 2,
+        "skill": {
+          "slug": "resistant",
+          "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "intimidate",
+          "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "personal_attachment": "His oldest, most trusted friends and lifelong comrades are Vice Admiral Monkey D. Garp and Vice Admiral Tsuru. He holds a deep, paternal love for his deceased foster son, Donquixote Rosinante, whose death left a permanent scar on his heart. He is also bizarrely attached to his pet goat, which goes wherever he goes.",
+  "operationAvailability": "available",
+  "conversion_notes": "",
+  "condition_note": "Hale but perpetually stressed; headaches come with the office.",
+  "profile": {
+    "origin": "South Blue",
+    "heightCm": 278,
+    "weightKg": 145,
+    "birth_year": 1445,
+    "aliases": [
+      "Sengoku the Buddha",
+      "Fleet Admiral Sengoku"
+    ]
+  },
+  "equipped": {
+    "weapon": {
+      "slug": "spear",
+      "referenceId": "019fb3a7-d575-77a2-a0f9-051825ff647d",
+      "fileTypeSlug": "equipment"
+    },
+    "worn": {
+      "slug": "marine-admirals-coat",
+      "referenceId": "019fb390-3eeb-77dc-a9af-e3b67b3a1e93",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "hito-hito-no-mi-model-daibutsu",
+        "referenceId": "019f9ec3-2370-75c8-a4c4-3ac3060339fe",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 29: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 29: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "observation-haki",
+        "referenceId": "019f9f17-07b0-7756-b6b9-652047864ca8",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 29: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "conquerors-haki",
+        "referenceId": "019f9f17-07af-757b-9436-6ba6e28eb35b",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 29: tier 3), 3 Dec 2026."
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "battle-analysis",
+        "referenceId": "f1b9875c-0385-552f-aa40-e19b173db750",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "bursting-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-bc810d59e072",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "conquerors-pressure",
+        "referenceId": "01a2323e-aa89-71e8-8e76-1aef13d0fe6b",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "flunky-domination",
+        "referenceId": "b89cf7e6-3581-59c6-bf15-2ca0eb736030",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "quick-to-act",
+        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "h0glnr.37"
+  },
+  "rank_held": "Fleet Admiral"
+}

@@ -1,0 +1,154 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-adda-7188-90be-aacd7325be7b",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 50 - Arrival at Alabasta",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b31d55cd-497a-46ff-8a1d-fc247150af12"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve the actual arrival and what is visible. Preserve earlier exposure, peace, occupation or a different traveler; do not restart the civil crisis."
+    }
+  ],
+  "subject": null,
+  "location": {
+    "slug": "alabasta",
+    "referenceId": "019f2315-9c8f-7f84-aedd-21a60fb34520",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 50,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The desert kingdom is bleeding. Civil war between the Royal Army and the Rebel Army — both played by Crocodile.",
+  "predecessor": {
+    "slug": "par-47-departure-for-alabasta",
+    "referenceId": "019f8b7c-8cf5-7788-9f8e-c0402106b701",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The desert kingdom is bleeding. Civil war between the Royal Army and the Rebel Army — both played by Crocodile.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 50,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve the actual arrival and what is visible. Preserve earlier exposure, peace, occupation or a different traveler; do not restart the civil crisis. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "the-drought-crocodile-sells",
+      "referenceId": "01a01413-2919-74a0-bb50-48696523ec3b",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "causes": [
+    {
+      "condition": "Travelers actually reach a usable Alabastan landing by real route, ship and choice; Vivi’s current location and party membership are checked separately.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - Arrival at Alabasta; re-read Nefertari Vivi, Igaram, Nefertari Cobra, Crocodile and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "The drought, rebellion and Baroque Works scheme persist only as live conditions, not as scenery restored for arrival.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - Arrival at Alabasta; re-read Nefertari Vivi, Igaram, Nefertari Cobra, Crocodile and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "No arriving person gains the secret architect’s identity without actual evidence or communication.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - Arrival at Alabasta; re-read Nefertari Vivi, Igaram, Nefertari Cobra, Crocodile and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "baroque-works",
+      "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "alabasta-royal-family",
+      "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "rebel-army",
+      "referenceId": "019f4744-83d8-70d4-8d42-05136316009c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Canon: The desert kingdom is bleeding. Civil war between the Royal Army and the Rebel Army — both played by Crocodile.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Alabasta"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "smoker",
+        "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+        "fileTypeSlug": "character"
+      },
+      "to": "Alabasta"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "tashigi",
+        "referenceId": "019f09f7-31e3-755c-88fb-30c942d05d1a",
+        "fileTypeSlug": "character"
+      },
+      "to": "Alabasta"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "ace",
+        "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+        "fileTypeSlug": "character"
+      },
+      "to": "Alabasta"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "miss-wednesday",
+      "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-8",
+      "referenceId": "019f331b-50a5-7858-9ca2-4f4e439fd915",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "cobra",
+      "referenceId": "019f4742-fa6e-7724-b4c5-6ca5d4257c7f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "crocodile",
+      "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

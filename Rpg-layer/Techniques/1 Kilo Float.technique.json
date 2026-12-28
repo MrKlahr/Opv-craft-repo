@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "019f33b3-245d-7a50-9288-d472edccc5a3"
+  },
+  "key": "1-kilo-float",
+  "core": "boost",
+  "mode": "technique",
+  "name": "1 Kilo Float",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d3d72f4e-e5b5-4db8-a075-1bcbeb1a65fc"
+  },
+  "effect": "Support Action. Grant Fly rank 1 for three rounds including activation. The purchased grants cost 6 SP, so personal Core Power must be at least 3. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "kilo-kilo-no-mi-kilo-kilo-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-4db8c5bacd89",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 3,
+  "description": "Miss Valentine drops her weight to 1 kilogram and floats upward on air currents, drifting to any position within range. She's weightless, silent, and completely mobile.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Miss Valentine drops her weight down to almost nothing and floats upward into the air — weightless, silent, and able to drift anywhere in range.\n\n**How to use it:** Spend your Support action and 5 Stamina.\n\n**The details:**\n- Grants you Fly rank 1 for three rounds (the round you use it counts).\n- While Flying, only ranged or area attacks can hit you — melee and ground attacks can't reach.\n\n**Good to know:** It only affects you, not allies. If you already have a Boost going, this one replaces it instead of stacking. Requires the Kilo-Kilo Fruit — like all Devil Fruit users, she can't swim.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Kilo Kilo no Mi (Kilo-Kilo Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 3
+}

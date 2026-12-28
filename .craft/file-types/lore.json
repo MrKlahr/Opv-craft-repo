@@ -1,0 +1,622 @@
+{
+  "fileTypeId": "01a18653-746c-7bb4-9509-23c3c25f74a7",
+  "slug": "lore",
+  "name": "Lore",
+  "contentType": "markdown",
+  "designation": null,
+  "schemaHash": "82738786-4151-f4b1-9380-732cd6b73497",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "tags": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Tags"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "content": {
+        "type": "string",
+        "title": "Content"
+      },
+      "authority": {
+        "enum": [
+          "runtime",
+          "rules",
+          "canon",
+          "design",
+          "reference"
+        ],
+        "type": "string",
+        "title": "Authority"
+      },
+      "lifecycle": {
+        "enum": [
+          "draft",
+          "active",
+          "superseded",
+          "archived"
+        ],
+        "type": "string",
+        "title": "Lifecycle"
+      },
+      "subsystem": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Subsystems"
+      },
+      "supersedes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "lore"
+        },
+        "title": "Supersedes"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "effectiveDate": {
+        "type": "string",
+        "title": "Effective Date"
+      },
+      "effectiveVersion": {
+        "type": "string",
+        "title": "Effective Version"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "aspectRatio": "video"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-frame",
+          "state",
+          "pk-frame"
+        ]
+      },
+      "tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "Document",
+              "value": "document"
+            },
+            {
+              "label": "Metadata",
+              "value": "metadata"
+            }
+          ],
+          "bgColor": "transparent",
+          "className": "w-full relative z-10 pt-7 pb-3 px-7",
+          "defaultValue": "document"
+        },
+        "children": [
+          "document-panel",
+          "metadata-panel"
+        ]
+      },
+      "tags": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "tags-gl",
+          "tags-items"
+        ]
+      },
+      "state": {
+        "type": "Grid",
+        "props": {
+          "gap": "md",
+          "columns": 2
+        },
+        "children": [
+          "authority",
+          "lifecycle"
+        ]
+      },
+      "hd-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "hero"
+        ]
+      },
+      "hd-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top-img",
+          "hd-plate"
+        ]
+      },
+      "content": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "content-gl",
+          "content-text"
+        ]
+      },
+      "pk-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "relative",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "pk-tabbar",
+          "tabs"
+        ]
+      },
+      "tags-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "tags-gl-text"
+        ]
+      },
+      "hd-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top",
+          "hd-mid",
+          "hd-bottom"
+        ]
+      },
+      "hd-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-title"
+        ]
+      },
+      "hd-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Lore",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "pk-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "pk-wrap",
+          "pk-bottom"
+        ]
+      },
+      "authority": {
+        "type": "Select",
+        "props": {
+          "label": "Authority",
+          "value": {
+            "$state": "/authority"
+          },
+          "options": [
+            {
+              "label": "Runtime",
+              "value": "runtime"
+            },
+            {
+              "label": "Rules",
+              "value": "rules"
+            },
+            {
+              "label": "Canon",
+              "value": "canon"
+            },
+            {
+              "label": "Design",
+              "value": "design"
+            },
+            {
+              "label": "Reference",
+              "value": "reference"
+            }
+          ]
+        },
+        "children": []
+      },
+      "effective": {
+        "type": "Grid",
+        "props": {
+          "gap": "md",
+          "columns": 2
+        },
+        "children": [
+          "effectiveDate",
+          "effectiveVersion"
+        ]
+      },
+      "hd-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "lifecycle": {
+        "type": "Select",
+        "props": {
+          "label": "Lifecycle",
+          "value": {
+            "$state": "/lifecycle"
+          },
+          "options": [
+            {
+              "label": "Draft",
+              "value": "draft"
+            },
+            {
+              "label": "Active",
+              "value": "active"
+            },
+            {
+              "label": "Superseded",
+              "value": "superseded"
+            },
+            {
+              "label": "Archived",
+              "value": "archived"
+            }
+          ]
+        },
+        "children": []
+      },
+      "pk-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-tabbar": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e5dbb2f-f5f8-43e3-be4f-f0e00aa5ea48",
+          "className": "absolute inset-x-0 top-0 h-16 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "subsystem": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "subsystem-gl",
+          "subsystem-items"
+        ]
+      },
+      "content-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "content-gl-text"
+        ]
+      },
+      "hd-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "supersedes": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/supersedes"
+          },
+          "label": "Supersedes",
+          "columns": 2,
+          "emptyState": "None selected.",
+          "fileTypeSlug": "lore",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "tags-items": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/tags"
+          },
+          "variant": "secondary"
+        },
+        "children": []
+      },
+      "description": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "description-gl",
+          "description-text"
+        ]
+      },
+      "content-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/content"
+          }
+        },
+        "children": []
+      },
+      "subsystem-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "subsystem-gl-text"
+        ]
+      },
+      "tags-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Tags",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "effectiveDate": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Effective Date",
+              {
+                "$state": "/effectiveDate"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "description-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-gl-text"
+        ]
+      },
+      "document-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "description",
+          "content"
+        ]
+      },
+      "metadata-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "tags",
+          "subsystem",
+          "supersedes",
+          "effective"
+        ]
+      },
+      "content-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Content",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "subsystem-items": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/subsystem"
+          },
+          "variant": "secondary"
+        },
+        "children": []
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "effectiveVersion": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Effective Version",
+              {
+                "$state": "/effectiveVersion"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "subsystem-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Subsystems",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "description-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Description",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Anime game item icon in the bold, expressive style of a grand pirate-adventure manga. A single subject, centered and filling most of the frame, clean icon composition. Background is aged sea-chart parchment — warm cream and tan paper texture with faint hand-drawn motifs (compass roses, rolling waves, coiled rope) and a soft darkened vignette at the edges. Bold, confident black anime lineart with thick clean outlines and exaggerated, characterful shapes; flat cel-shaded digital painting with smooth gradients. Warm nautical palette with one or two saturated accent colors and a soft glowing aura or rim light behind the subject. Painterly hand-drawn finish, high detail, crisp and professional like a polished mobile-game asset. Flat background, no border, no frame, no text, no watermark, no UI.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

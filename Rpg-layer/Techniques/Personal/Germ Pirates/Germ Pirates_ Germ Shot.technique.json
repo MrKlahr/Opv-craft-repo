@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "01a236bf-f44b-7084-a878-43d7b3882942"
+  },
+  "key": "germ-pirates-germ-shot",
+  "core": "weaken",
+  "haki": false,
+  "mode": "technique",
+  "name": "Germ Pirates: Germ Shot",
+  "effect": "Use one Support action. Oppose d10 + dexterity with the defender's matching Active Attribute or a legal defensive substitution. \n\nFlaws worth up to Core Power in Skill Points.\n\nOn a hit, for 3 rounds: Weak Defender 3.\n\nRanged: Reaches 3 spaces. Each rank adds 3 more.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "none",
+  "description": "A germ-laced shot or blow: the sick target defends worse for 3 rounds.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "weak-defender",
+        "referenceId": "1a4510df-cf65-53ec-ad56-8fdef6c77393",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 3
+    }
+  ],
+  "plain_words": "**What it does:** A germ-laced shot or blow: the sick target defends worse for 3 rounds.\n\n**How to use it:** Spend your Support action and pay Stamina.\n\n**The details:**\n- Flaws worth up to Core Power in Skill Points\n- Weak Defender 3 for 3 rounds\n- Ranged: Reaches 3 spaces. Each rank adds 3 more.\n",
+  "requirements": "Germ Pirates' personal Technique.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "variant_limits": [],
+  "adaptation_notes": "Fighting-NPC block Technique (2 Dec 2026, briefs/fighting-npcs-plan.md), built with Build Technique's rules.",
+  "variant_modifiers": [],
+  "minimum_core_power": 1
+}

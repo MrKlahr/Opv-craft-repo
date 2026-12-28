@@ -1,0 +1,200 @@
+{
+  "$craft": {
+    "referenceId": "019fbdd3-f600-7136-8082-08887ee834a3",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Kira Kira no Mi (Glint-Glint Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3861ccf3-e732-4311-8770-6f0ef60325c3"
+  },
+  "notes": "IT IS DEFENCE THAT BECOMES OFFENCE. Diamond does not dodge — it stands there and the attack is the thing that breaks. A Kira Kira user who is retreating has already been beaten by something that goes through diamond, and that is worth the party noticing.\n\nBUILT 2026-08-01. This fruit was named on Jozu's character file and had no kit, so that character's Devil Fruit did nothing mechanically. Abilities follow [ABILITY-GEN]'s ABILITY BUDGET.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "kira-kira-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "kira-kira-diamond-body",
+      "referenceId": "019fbdd3-f600-7136-8081-e7d575cc5045",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "kira-kira-brilliant-punk",
+      "referenceId": "019fbdd3-f600-7136-8081-e37cc7821ead",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Kira Kira no Mi (Glint-Glint Fruit) — Paramecia. The user's body becomes diamond: the hardest substance anyone at the table is likely to hit, and heavy enough that being hit by it is its own category of problem.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "damage_traits": [
+    {
+      "type": "slash",
+      "level": "immune",
+      "haki_bypasses": true
+    },
+    {
+      "type": "crush",
+      "level": "immune",
+      "haki_bypasses": true
+    },
+    {
+      "type": "pierce",
+      "level": "immune",
+      "haki_bypasses": true
+    },
+    {
+      "note": "internal shockwaves, overwhelming heat or a master swordsman's steel-cutting strike",
+      "type": "other",
+      "level": "normal"
+    }
+  ],
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. Diamond does not bend or dodge — it stands and the attack breaks on it — so anything that pierces diamond goes straight through a body that cannot move out of the way, and a Kira Kira user who retreats has already lost to whatever outclasses the stone.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Take a battle on the stone's terms — stand where a dodge would have failed and let the attack break.",
+      "unlocks": "Skill Spreading Strikes (Edges Everywhere); Proficiency (Athletic) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Sheathe your whole body in diamond and fight as a fortress.",
+      "unlocks": "Skill Iron Defense; Proficiency (Athletic) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Break what diamond was never meant to lose to — out-fight the thing that outclasses the stone.",
+      "unlocks": "Skill Deeper Power (Unbreakable Edge); Proficiency (Athletic) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — let the diamond claim the ground it stands on.",
+      "unlocks": "Skill Awakening (Kira Kira)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hardened-body",
+        "referenceId": "01a1a868-28bf-7acc-94e7-443e773bf414",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "piercing-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-de729e44d673",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Diamond Fist"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Diamond Fist"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Edges Everywhere",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Unbreakable Edge",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Kira Kira",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

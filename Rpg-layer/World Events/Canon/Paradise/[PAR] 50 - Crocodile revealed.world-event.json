@@ -1,0 +1,132 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-add9-7368-a3ad-e6211d03f615",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 50 - Crocodile revealed",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/dd6433cc-33f5-4243-963d-c91928ca294f"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve the reached audience and its reaction, even before day 50 if earned. Evidence can be incomplete, discredited, suppressed or published; a date cannot disclose GM truth or choose Robin’s cooperation."
+    }
+  ],
+  "subject": {
+    "slug": "crocodile",
+    "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "alabasta",
+    "referenceId": "019f2315-9c8f-7f84-aedd-21a60fb34520",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 50,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Mr. 0 is exposed. The Warlord's plot to seize Pluton and destroy Alabasta comes to light.",
+  "predecessor": {
+    "slug": "par-50-arrival-at-alabasta",
+    "referenceId": "019f8b7c-adda-7188-90be-aacd7325be7b",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Mr. 0 is exposed. The Warlord's plot to seize Pluton and destroy Alabasta comes to light.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 50,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve the reached audience and its reaction, even before day 50 if earned. Evidence can be incomplete, discredited, suppressed or published; a date cannot disclose GM truth or choose Robin’s cooperation. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. Read the Secret “Crocodile Is Mr. 0” for the truth behind the evidence. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "the-drought-crocodile-sells",
+      "referenceId": "01a01413-2919-74a0-bb50-48696523ec3b",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "causes": [
+    {
+      "condition": "Evidence or a credible confession actually links Mr. 0/Crocodile to specific Baroque Works operations.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - Crocodile revealed; re-read Crocodile, Nico Robin, Nefertari Vivi, Igaram, Nefertari Cobra and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "A witness, document or communication path delivers that evidence to a defined audience able to assess it.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - Crocodile revealed; re-read Crocodile, Nico Robin, Nefertari Vivi, Igaram, Nefertari Cobra and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Crocodile/Robin/Vivi know only what their own evidence allows; public revelation is distinct from one infiltrator privately learning the name.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - Crocodile revealed; re-read Crocodile, Nico Robin, Nefertari Vivi, Igaram, Nefertari Cobra and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "baroque-works",
+      "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "alabasta-royal-family",
+      "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "rebel-army",
+      "referenceId": "019f4744-83d8-70d4-8d42-05136316009c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Canon: Mr. 0 is exposed. The Warlord's plot to seize Pluton and destroy Alabasta comes to light.",
+  "danger": {
+    "id": "mr-zero",
+    "scale": "island",
+    "where": "alabasta",
+    "days": 2,
+    "chance": 0,
+    "threat": "Developing",
+    "starts": "happened",
+    "meet": "Crocodile's agents hunt messengers carrying proof that he is Mr. 0",
+    "faction": "Baroque Works",
+    "ended_by": "[PAR] 50 - Luffy defeats Crocodile"
+  },
+  "world_changes": [
+    {
+      "change": "grows",
+      "character": {
+        "slug": "tashigi",
+        "referenceId": "019f09f7-31e3-755c-88fb-30c942d05d1a",
+        "fileTypeSlug": "character"
+      },
+      "level": 8,
+      "why": "Canon growth (Crocodile revealed)."
+    }
+  ],
+  "cast": [
+    {
+      "slug": "robin",
+      "referenceId": "019f33af-f53e-7868-bf13-a54cdf54d0b5",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-wednesday",
+      "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-8",
+      "referenceId": "019f331b-50a5-7858-9ca2-4f4e439fd915",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "cobra",
+      "referenceId": "019f4742-fa6e-7724-b4c5-6ca5d4257c7f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

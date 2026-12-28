@@ -1,0 +1,126 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-f85e-7cbc-ba9f-bedca8927f3e",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 3 - Luffy and Koby arrive at Shell Town",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7cd58daf-61de-40d8-ba02-f82548e2e387"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve only the actual arrival and meeting. Split an arrival from recruitment or combat; another traveler can independently affect Morgan’s rule."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "shell-town",
+    "referenceId": "019eb7e7-b61c-7e80-ad52-c98269499d10",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 3,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Luffy meets Roronoa Zoro. When Helmeppo reveals he never intended to free Zoro, Luffy decides Zoro will join his crew.",
+  "description": "Luffy and Koby arrive at Shell Town. Luffy meets Zoro and decides to recruit him.",
+  "predecessor": {
+    "slug": "eb-3-zoros-30-day-sentence",
+    "referenceId": "019f8b77-f868-70e8-b2da-741a0e326cad",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Luffy meets Roronoa Zoro. When Helmeppo reveals he never intended to free Zoro, Luffy decides Zoro will join his crew.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 3,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve only the actual arrival and meeting. Split an arrival from recruitment or combat; another traveler can independently affect Morgan’s rule. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [],
+  "causes": [
+    {
+      "condition": "Luffy and Koby actually travel to Shell Town by an available route.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 3 - Luffy and Koby arrive at Shell Town; re-read Monkey D. Luffy, Koby, Roronoa Zoro, Helmeppo and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Zoro and Helmeppo remain locally available in the relevant roles, with the sentence/false promise still unresolved.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 3 - Luffy and Koby arrive at Shell Town; re-read Monkey D. Luffy, Koby, Roronoa Zoro, Helmeppo and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Any recruitment intention, offer or acceptance arises in actual interaction; the date cannot choose a PC’s companion.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 3 - Luffy and Koby arrive at Shell Town; re-read Monkey D. Luffy, Koby, Roronoa Zoro, Helmeppo and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "153rd-marine-branch",
+      "referenceId": "019ef118-93ea-737c-ab13-92fe547beb5a",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Shell Town"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "koby",
+        "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+        "fileTypeSlug": "character"
+      },
+      "to": "Shell Town"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "eb-2-luffy-meets-koby",
+      "referenceId": "019f8b77-f849-7e28-813b-a6509d2da083",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "koby",
+      "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "koby",
+      "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "zoro",
+      "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "helmeppo",
+      "referenceId": "019f058d-16f0-7154-a117-c4b755882530",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

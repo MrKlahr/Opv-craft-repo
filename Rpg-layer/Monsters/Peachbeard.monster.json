@@ -1,0 +1,179 @@
+{
+  "$craft": {
+    "referenceId": "01a236ab-4e5a-730a-a91a-277e2f8ae433"
+  },
+  "haki": false,
+  "name": "Peachbeard",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "non-proficient",
+        "referenceId": "b4ba769e-b1dc-5136-bff1-b8e4ba90dbf5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Leadership"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d141364d-aaec-48af-82a7-fe95665bf4bf"
+  },
+  "level": 6,
+  "notes": "Wants now: a rich village with no Marines nearby. With the crew: hinders; he raids the island the crew is on and feigns friendship if they look strong. Fear: his own men turning on him the moment he falls. Hook: his crew is near Lulusia, and a farm girl there is said to have hidden a sack of coins from him.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "members": [
+    {
+      "npc": {
+        "slug": "peachbeard",
+        "referenceId": "01a236ab-4e5a-730a-a91a-72787f47a6c7",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Peachbeard",
+      "note": "A slim man of average height with a long jaw and pointed chin and long wavy hair to his chest; he carries a cutlass. Pirate Captain. Cutlass and pistol.",
+      "image": {
+        "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d141364d-aaec-48af-82a7-fe95665bf4bf"
+      }
+    }
+  ],
+  "behavior": "Sadistic and violent. He orders villagers killed if they resist and fakes sympathy when it helps him. Mock-kind, then vicious.",
+  "keywords": [
+    "pirate",
+    "captain",
+    "blackbeard-subordinate",
+    "lulusia"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 9,
+    "mind": 3,
+    "spirit": 6,
+    "agility": 9,
+    "strength": 13
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "flurry",
+        "referenceId": "019f9e10-2b02-7609-850f-c833f7493da1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "Captain of a small Grand Line pirate crew that raids weak villages. His men obey him out of fear, not loyalty. A slim man of average height with a long jaw and pointed chin and long wavy hair to his chest; he carries a cutlass and a pistol.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Turned from Character into an NPC with this Monster on 2 Dec 2026: canon gives the captain a thin personality or thin abilities. Level, attributes, Skills, Flaws and Techniques kept from the Character sheet (threat rank boss).",
+  "weapon_damage_type": "slash",
+  "home": [
+    {
+      "slug": "grand-line-paradise",
+      "referenceId": "019eacb2-b6e7-73d4-b10c-2b52cadc195a",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    ],
+    "key": "u6ykau.13"
+  }
+}

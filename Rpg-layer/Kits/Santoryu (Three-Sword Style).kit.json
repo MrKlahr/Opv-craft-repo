@@ -1,0 +1,185 @@
+{
+  "$craft": {
+    "referenceId": "019fbf28-3f2b-7353-9b44-9b5d9056a90b",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Santoryu (Three-Sword Style)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c61ce78d-4a19-4806-86c1-357af4a75fb7"
+  },
+  "notes": "",
+  "access": "trained",
+  "traits": [],
+  "keywords": [],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "ittoryu-nigiri",
+      "referenceId": "019f0019-5380-7cfc-9e27-2ba5f078d10f",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "nitoryu-taki-nashi",
+      "referenceId": "019f0018-9f2a-72c0-89b1-c8f1ff193c22",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "santoryu-three-sword-stance",
+      "referenceId": "019f0019-7ac4-76ac-a91a-44ddb003c9c8",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "santoryu-toro-sanpo",
+      "referenceId": "019f0019-2f98-7760-b2b9-c01821d7135d",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "santoryu-onigiri",
+      "referenceId": "019f0018-ee08-7870-9ecd-3215307f13b4",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "santoryu-tatsu-maki",
+      "referenceId": "019f0019-18fd-7f24-ab96-26b2d9746c11",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "sanzen-sekai",
+      "referenceId": "019f0018-9322-770c-8939-dd4780e0dc77",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "The three-sword style Zoro built out of a promise — two blades in the hands, one in the teeth. Every technique here is a way of turning that impossible grip into a cut.",
+  "source_type": "fighting-style",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style.",
+  "weakness_text": "Weapon-bound: every Santoryu Technique requires drawn swords. Full three-blade stances require three; one-handed cuts require at least one. Disarmed, the style is disarmed — bare hands gain nothing from this Source, and the GM may rule improvised weapons cannot substitute.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Invent a cut that didn't exist and name it.",
+      "unlocks": "Skill Reaching Strikes (Flying Slash); Proficiency (Athletic) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Survive a duel against a superior swordsman — learn more than you lose.",
+      "unlocks": "Skill Spreading Strikes (Asura); Proficiency (Athletic) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Cut something no blade should cut — steel, a legend, the impossible.",
+      "unlocks": "Skill Practiced Flow (Fewer Blades, Same Cut); Proficiency (Athletic) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Forge the style into something other swordsmen study.",
+      "unlocks": "Skill Style Mastery (Santoryu)"
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "All Santoryu Techniques require at least one drawn sword; they fail without one"
+    }
+  ],
+  "unlocks_limits": [
+    "sequence-limit"
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Three Blades"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Flying Slash",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Asura",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Fewer Blades, Same Cut",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Santoryu",
+      "tier": 5
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-144f223ba4d1"
+  },
+  "key": "shibo-shibo-juice-blade",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Shibo Shibo: Juice Blade",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb46e69-d58d-4832-a3e6-4017895c23aa"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nAll targeted ground becomes Rough Terrain for the rest of the battle. This is a paid Season 2 modifier.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "shibo-shibo-no-mi-wring-wring-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-6dde2da15928",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "terrain-disruption",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "slash",
+  "description": "The extracted liquid goes back out along the sword edge, under pressure, at speed.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The Shibo Shibo user draws liquid out of things and fires it back along the sword's edge at high pressure, cutting down a long line and turning the ground into mud.\n\n**How to use it:** Spend your Attack action and 8 Stamina.\n\n**The details:**\n- The cut reaches in a line 4 squares long from you; friends in the way get hit too.\n- Roll d10 + Spirit; each target defends. Ties go to you.\n- Damage: 35 + your Spirit attack score, minus each target's Resistance.\n- Every square of ground touched becomes Rough Terrain for the rest of the battle, slowing anyone who moves through it.\n\n**Good to know:** Great for shaping the battlefield as well as hurting enemies. Requires the Shibo Shibo no Mi (Wring-Wring Fruit).",
+  "source_page": 80,
+  "requirements": "Requires actual access to Shibo Shibo no Mi (Wring-Wring Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

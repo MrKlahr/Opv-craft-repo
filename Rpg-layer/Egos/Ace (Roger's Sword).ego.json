@@ -1,0 +1,232 @@
+{
+  "$craft": {
+    "referenceId": "b77167eb-d937-4dbd-a392-479e8740e7e8",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Ace (Roger's Sword)",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Saber",
+      "image": {
+        "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/94a37306-9187-41ea-ac29-580ca251bf0b"
+      },
+      "awakened": true,
+      "appearance": "A heavy, gently curved saber with a cloth-wrapped grip and a brass knuckle guard bent a little out of true.",
+      "communicates": "feelings",
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "image": {
+        "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a1d4ffef-dee4-4a32-a5fa-e7948b4d5bc0"
+      },
+      "notes": "The personification follows the SBS drawing in Volume 108. His teal waistcoat, voice and ability to take this form in play belong to this campaign.",
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-ace-rogers-sword",
+        "referenceId": "fdded471-0eb4-4e83-99b2-4d2727743d94",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "Ace is a middle-aged man with Roger’s broad grin and an upturned black mustache. Dark glasses sit low over his cheekbones. His black hair rises into the ivory-wrapped grip of his saber, with a brass guard curving down beside it. A single black A marks his bare shoulder. He hooks a thumb into a burgundy sash beneath his open teal waistcoat.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/94a37306-9187-41ea-ac29-580ca251bf0b"
+  },
+  "notes": "HIDDEN ON DAY 1. Nobody holds Ace and nobody alive knows what he is. He is in human form in Gold Roger's Bar in Loguetown, the last place Roger stood before he sailed for the Grand Line, and drinks alone at the end of the counter every night. Not even Raoul knows. The Secret \"Roger's Sword\" holds the truth and the clues. Show him only as a stranger until a character finds him out on screen.\n\nWHAT THE SOURCE ESTABLISHES: canon last shows Ace with Roger during the Road Poneglyph voyage, and its later whereabouts are unknown (One Piece Wiki, Ace (Sword)). His place at the bar is this world's own.",
+  "value": 0,
+  "origin": "",
+  "rarity": "legendary",
+  "weight": 4,
+  "category": "weapon",
+  "ego_goal": "Reach a shore his bearer chose for themselves. He takes a special interest in anyone willing to turn back for a crewmate.",
+  "keywords": [
+    "saber",
+    "named-blade",
+    "roger-pirates",
+    "power-weapon",
+    "ego",
+    "living-item"
+  ],
+  "seastone": false,
+  "valor_use": "At synchronization 0–2, Ace grants Physical Attacker 3. At 3–5, his Major package grants Physical Attacker 3, Great Accuracy, Counterattack and Clash. His own Ultimate, Last Laugh, opens at synchronization 5.",
+  "appearance": "A heavy, gently curved saber with a cloth-wrapped grip and a brass knuckle guard bent a little out of true.",
+  "armor_form": "none",
+  "armor_type": "none",
+  "base_level": 16,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 16,
+  "techniques": [],
+  "two_handed": false,
+  "active_form": "human",
+  "damage_type": "slash",
+  "description": "Roger carried this heavy saber to the last island and back. The wrapping has worn smooth where his thumb rested. In human form, Ace still stands with that same thumb hooked into his sash.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 117,
+  "weapon_form": "rending-strike",
+  "communicates": "feelings",
+  "skill_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "As a saber, Ace answers through the grip with a light tug or a warm pulse. In human form he speaks in an easy drawl and calls even Roger “Skipper.”",
+  "ego_techniques": [
+    {
+      "key": "ace-oro-jackson-sweep",
+      "core": "damage",
+      "name": "Ace: Oro Jackson Sweep",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "strength",
+      "modifiers": [
+        {
+          "key": "multiple-targets",
+          "rank": 2
+        }
+      ],
+      "technique": {
+        "slug": "ace-oro-jackson-sweep",
+        "referenceId": "01a26222-8981-73fa-bc90-11bbc12ca3e5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "description": "The wielder swings Ace in one wide, heavy arc, like the Oro Jackson's bow splitting a wave, and cuts through up to three foes.",
+      "level_offset": 2,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 1
+    },
+    {
+      "key": "ace-rearguard-cut",
+      "core": "damage",
+      "name": "Ace: Rearguard Cut",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "strength",
+      "modifiers": [
+        {
+          "key": "dash",
+          "rank": 1
+        },
+        {
+          "key": "reposition",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "ace-rearguard-cut",
+        "referenceId": "01a26222-8981-73fa-bc90-16907421a120",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "description": "Ace pulls the wielder one step to a crewmate's side, and the cut throws the foe back.",
+      "level_offset": 2,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 2
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "thrust",
+        "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "synchronization": 4
+    },
+    {
+      "ultimate": true,
+      "technique": {
+        "slug": "ace-last-laugh",
+        "referenceId": "55cf6b51-5b60-4fe6-aded-a32edf7c341f",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "weapon",
+  "ego_flaw_grants": [],
+  "ego_personality": "A dry old hand with a gambler’s grin. He gives grand speeches a polite silence, then remembers the quiet promise his bearer made to a deckhand.",
+  "ego_major_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "clash",
+        "referenceId": "349cfe63-1a48-50d8-a2a9-ff83a26a64ef",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "saber",
+    "heirloom",
+    "masterwork",
+    "precise",
+    "counter-ready"
+  ],
+  "mechanical_notes": "Campaign Valor adaptation. Ego level 16. The Minor package spends 12 of 16 SP. The Major package spends 29 of 32 SP and replaces the Minor package. Ace’s moves use the wielder’s actions and Stamina. Roger’s Haki and Kamusari belong to Roger.",
+  "blade_grade": "supreme",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

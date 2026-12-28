@@ -1,0 +1,130 @@
+{
+  "$craft": {
+    "referenceId": "019fbdd3-f601-74d3-be79-874960f0279e",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Ori Ori no Mi (Bind-Bind Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/972244f9-cd4d-4702-9bb7-021fa4e4a323"
+  },
+  "notes": "SHE DOES NOT CHASE. The fruit rewards standing still and letting people commit — a Marine captain whose power punishes the charge is a very different encounter from one who closes. Play the patience.\n\nBUILT 2026-08-01. This fruit was named on Hina's character file and had no kit, so that character's Devil Fruit did nothing mechanically. Abilities follow [ABILITY-GEN]'s ABILITY BUDGET.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "ori-ori-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "ori-ori-awase-baori",
+      "referenceId": "019fbdd3-f600-7136-8081-f3ddfe2ceec2",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "ori-ori-cage-body",
+      "referenceId": "019fbdd3-f600-7136-8081-f587771b1cb8",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Ori Ori no Mi (Bind-Bind Fruit) — Paramecia. The user's body is a set of iron restraints. Anything that passes through her comes out the other side shackled, which makes walking towards her the mistake.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The restraints are her body — she never needs to chase, only to be where the enemy is already heading.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Walk into the middle of a charge and walk back out without breaking stride.",
+      "unlocks": "Skill Practiced Flow (Unhurried)"
+    },
+    {
+      "tier": 3,
+      "earns": "Lock a room down so completely that none of it works anymore.",
+      "unlocks": "Skill Bursting Strikes (Iron Sky)"
+    },
+    {
+      "tier": 4,
+      "earns": "Cage an opponent the cage had no business holding.",
+      "unlocks": "Skill Deeper Power (Jailer's Weave)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Ori Ori)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hindering-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d50ebe3d3369",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Iron Judgment"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Iron Judgment"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Unhurried",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bursting-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-bc810d59e072",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Iron Sky",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Jailer's Weave",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Ori Ori",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

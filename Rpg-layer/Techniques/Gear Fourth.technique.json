@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "01a230cf-1480-7204-a1c9-4f837acdc93d"
+  },
+  "key": "gear-fourth",
+  "core": "transformation",
+  "haki": false,
+  "mode": "technique",
+  "name": "Gear Fourth",
+  "effect": "Transformation, Support action, once per scene. Free from the Gear Fourth Skill: no Technique Points, no Ultimate slot. Needs Armament Haki. While transformed gain +1 to every Active Attribute and Physical Attacker rank 1, Iron Defense rank 1, Tireless rank 1. When it ends, no Haki for the rest of the scene.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "gomu-gomu-no-mi-rubber-rubber-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-24331c9722d4",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 14,
+  "damage_type": "none",
+  "description": "Luffy bites his forearm and blows air into muscle wrapped in Armament Haki.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You blow air into Haki-hardened muscle and become a bouncing rubber giant.\n\n**How to use it:** Spend your Support action, once per scene. Run Transform with technique Gear Fourth and form Gear Fourth: Boundman or Snakeman.",
+  "requirements": "The Gear Fourth Skill (Gomu Gomu no Mi, mastery tier 4) and Armament Haki.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "damage_type_2": "none",
+  "catalogue_role": "template",
+  "adaptation_notes": "Kit model pilot (1 Dec 2026): granted free by the Skill Gear Fourth; Core Power follows the holder's level.",
+  "minimum_core_power": 14
+}

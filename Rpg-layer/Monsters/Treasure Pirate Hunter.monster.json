@@ -1,0 +1,89 @@
+{
+  "$craft": {
+    "referenceId": "019fce38-6a07-71b4-b500-1237cae2e6d7"
+  },
+  "name": "Treasure Pirate Hunter",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c1268026-2bc7-456a-963a-6238fb43971d"
+  },
+  "level": 7,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "They work a room the way they work a dig site — in pairs, methodically, one clearing while the other watches the exit. They do not chase, they do not taunt, and they do not die for the job: when the contract is clearly lost they withdraw intact and report it. Nobody here is trying to become a legend.",
+  "keywords": [],
+  "npc_type": "swarm",
+  "attributes": {
+    "guts": 5,
+    "mind": 5,
+    "spirit": 4,
+    "agility": 7,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "treasure-pirate-hunter-salvage-chain-snare",
+        "referenceId": "01a1f047-6040-763c-9a17-71794b3d510a",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Harmless",
+  "description": "Hired salvage muscle out of Mad Treasure’s several dozen. Not pirates by temperament — they took a contract, they are working it, and they will finish it because unfinished work is how a crew like this stops getting hired.",
+  "disposition": "Businesslike. No flag, no grudge, no speeches.",
+  "default_count": 8,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush"
+}

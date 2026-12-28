@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "019f3868-c059-7570-9f4c-8dfcab4caab3"
+  },
+  "key": "tekkai-mushikaku-insect-shell-iron-body",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Tekkai: Mushikaku (Insect-Shell Iron Body)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8fb0ba78-b189-4f8b-8193-ec33916cf8f0"
+  },
+  "effect": "Support Action. Grant Iron Defense rank 1, Nimble Movement rank 1 for three rounds including activation. The purchased grants cost 8 SP, so personal Core Power must be at least 4. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "rokushiki",
+      "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 4,
+  "description": "A modified Tekkai that Kaku developed — hardening his body's outer shell while keeping his core flexible. Kaku can still use Soru and Kami-e while this is active.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Kaku's version of Iron Body — hardening the outer shell while keeping the core limber enough to still use Soru and Kami-e.\n\n**How to use it:** Spend your Support action and Stamina (paid even on a miss). The effect is on you only.\n\n**The details:**\n- You gain **Iron Defense rank 1** and **Nimble Movement rank 1** for three rounds (including the one you use it in).\n- Iron Defense makes you tougher to hurt; Nimble Movement keeps you quick and mobile.\n\n**Good to know:** Requires real training in Rokushiki. Because it only targets yourself, its Stamina cost is reduced, but you can't give it to allies. A newer Boost replaces this one instead of stacking.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Rokushiki. Source ownership alone does not purchase this entry.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 4
+}

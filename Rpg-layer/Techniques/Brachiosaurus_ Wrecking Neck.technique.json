@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ab-56ad70b262f2"
+  },
+  "key": "brachiosaurus-wrecking-neck",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Brachiosaurus: Wrecking Neck",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ecaeb3a8-a77a-430b-a6c1-a2df033c58a6"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nOn a successful hit, target is Prone.\n\nOn a hit, move the target up to 3 spaces. Collisions apply the printed Reposition Damage Increment rules; ordinary damage is not rolled again.\n\nObjects hit suffer 2 additional durability damage. Structures collapse only when their durability/supports actually fail.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "ryu-ryu-no-mi-model-brachiosaurus",
+      "referenceId": "019f9f64-e39f-7609-b7ae-6415fe8904bc",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "reposition",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "crush",
+  "description": "The head comes around at the end of ten metres of neck with all of the weight behind it.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Your long neck whips your head around with all its weight behind it, smashing a corridor of enemies, knocking them down and flinging them about.\n\n**How to use it:** Spend your Attack for the turn and 17 Stamina. It hits a line 4 squares from you plus a 1-square splash around that line.\n\n**The details:**\n- Roll d10 + Muscle vs each target. Damage: 45 + your Strength attack score, minus Defense. Allies in the line get hit too.\n- On a hit they're knocked Prone and pushed up to 3 squares; shoving them into things can add collision damage.\n- Objects caught suffer extra damage.\n\n**Good to know:** Stamina spent even if everyone dodges. Requires the Ryu Ryu no Mi (Brachiosaurus) fruit and being in beast form.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Ryu Ryu no Mi, Model: Brachiosaurus. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 7,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

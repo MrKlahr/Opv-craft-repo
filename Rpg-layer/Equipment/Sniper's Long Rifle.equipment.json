@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "019fb413-20b9-718f-bf93-ed387dc5814c",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Sniper's Long Rifle",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/11ad0c3d-25d3-4657-92f9-061895489b80"
+  },
+  "notes": "",
+  "value": 28000,
+  "origin": "",
+  "rarity": "rare",
+  "weight": 6,
+  "category": "weapon",
+  "keywords": [
+    "firearm",
+    "ranged",
+    "sniper",
+    "finesse-weapon"
+  ],
+  "valor_use": "Select the complete 14-SP sniper package: Great Accuracy adds +1 to attack rolls and Ranged Weapon Wielder 2 adds three spaces to Techniques with Ranged Technique. Use actual suitable ammunition and respect the rifle’s loading state and firing position.",
+  "item_level": 7,
+  "techniques": [],
+  "two_handed": true,
+  "damage_type": "pierce",
+  "description": "A long-barrelled rifle built for one shot taken from somewhere nobody thought to look. Slow to load, heavy to carry and useless in a scrum — all of which is irrelevant, because the whole discipline is about never being in one. In the right hands the range is a rumour rather than a number.",
+  "is_template": false,
+  "power_class": "major",
+  "source_page": 117,
+  "weapon_form": "armor-piercing",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "precision-rifle",
+    "requires-ammunition",
+    "long-barrel"
+  ],
+  "mechanical_notes": "The long barrel and deliberate long-distance firing role support an explicit precision-and-range package instead of an undefined promise to hit anything.\n\nCampaign Valor equipment adaptation. Major level 7; 14/14 SP in the standard package. Range remains finite and depends on the learned Technique; a non-ranged design is not turned into a shot. Great Accuracy conflicts with Great Evasion. The rifle grants no free aimed attack, hidden position, instant reload or cover negation. The selected item Skill package shares the enhancement source with a Boost; it is not added to every other worn item. Granted ranks merge with existing ranks and end when the item is unavailable or its special profile is suppressed.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "reload-limit"
+  ],
+  "unlocks_modifiers": [
+    "indirect-attack"
+  ]
+}

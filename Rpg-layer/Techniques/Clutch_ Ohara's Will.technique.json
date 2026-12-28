@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f548b-91ce-7ef4-9763-7eb9cfd061ca"
+  },
+  "key": "clutch-ohara-s-will",
+  "core": "ultimate-damage",
+  "mode": "technique",
+  "name": "Clutch: Ohara's Will",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4b0f7cb4-7188-43fc-b96a-12b71906dcbb"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nOn a successful hit, Immobilize the target; use Valor’s normal status-removal actions.\n\nRange: 8 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "hana-hana-no-mi-flower-flower-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-2e4d29dacaf6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "crush",
+  "description": "Robin sprouts dozens of arms across the battlefield — clutching, twisting, breaking. The weight of Ohara's knowledge crushes those who would silence the truth. Targets are restrained and damaged simultaneously.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Robin's ultimate move — she erupts arms across the battlefield to clutch, twist, and break her target, the weight of Ohara's knowledge behind it.\n\n**How to use it:** Your Attack action, costing 20 Stamina, and one use of your earned Ultimate slot for the scene.\n\n**The details:**\n- Hits one target up to 8 squares away.\n- Roll d10 + Aura [Spirit]; the target defends. Match or beat them and it hits.\n- Damage: 72 + your Spirit attack score, minus their Resistance [energy toughness].\n- On a hit the target is Immobilized [can't be moved until it spends a Move action].\n\n**Good to know:** One use per scene, and only after you've earned an Ultimate — ordinary points can't buy it early. Needs the Hana Hana (Flower-Flower) Fruit.",
+  "source_page": 94,
+  "requirements": "Requires actual access to Hana Hana no Mi (Flower-Flower Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Arms can bloom within the paid ranged reach. A hit Immobilizes where the modifier is present; it does not automatically break bones, bypass mitigation or permanently disable a target. Reach/movement was explicitly rebuilt from the authored method where the old touch label contradicted a stretching limb, polearm or charging attack. Distances now follow paid Valor modifiers in spaces.",
+  "minimum_core_power": 1
+}

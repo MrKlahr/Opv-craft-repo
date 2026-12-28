@@ -1,0 +1,39 @@
+{
+  "$craft": {
+    "referenceId": "48c8be3b-be6f-5458-852d-f56e9f82dcb8"
+  },
+  "key": "weapon-requirement-strike",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Weapon Requirement Strike",
+  "image": {
+    "generation": {
+      "prompt": "High-contrast stylized manga finisher illustration of the Weapon Requirement Strike technique in One Piece. A melee fighter strikes with the bound weapon as the only tool that can land the blow, momentum and weight driving a decisive close-range hit. Against a pitch-black and charcoal void with explosive sumi-e black brush-ink splatter and jagged kinetic shockwave arcs, a single explosive burst of crimson-and-gold impact sparks erupts at the weapon's point of contact. Ultra-bold black ink linework, dramatic chiaroscuro lighting, dark obsidian edges designed for an ability icon and widescreen banner.",
+      "status": "generating"
+    }
+  },
+  "effect": "An ordinary close weapon strike. It cannot be used without the bound weapon. Its 3-Stamina equipment discount is a real dependency, not free unarmed access.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1,
+      "condition": "The bound weapon must be actually held and functional.",
+      "stamina_reduction": 3
+    }
+  ],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 1,
+  "damage_type": "weapon",
+  "description": "An ordinary close weapon strike. It cannot be used without the bound weapon. Its 3-Stamina equipment discount is a real dependency, not free unarmed access.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A standard close-quarters strike that relies on your bound weapon.\n\n**How to use it:** Spend your Attack for the turn and pay Stamina — it costs 3 less Stamina thanks to the weapon discount.\n\n**The details:**\n- Hits one adjacent target.\n- Roll d10 + Muscle; the target rolls to defend.\n- Damage: 20 + your [Strength] attack score, minus the target's Defense.\n\n**Good to know:** You absolutely must be holding your functional bound weapon to use it — it cannot be used unarmed. Don't get disarmed or you lose access to this.",
+  "source_page": 117,
+  "requirements": "The wielder must learn this Technique and bind its actual equipment/ammunition on their own learned row.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Optional equipment demonstration from Valor printed p117. No free purchase or automatic inventory grant.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,49 @@
+{
+  "$craft": {
+    "referenceId": "01a25a3c-1af5-776c-8a36-5e434208f0d0"
+  },
+  "key": "franky-ultimate-hammer",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Franky: Ultimate Hammer",
+  "owner": {
+    "slug": "franky",
+    "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, in an earned Ultimate slot.\n\nA hit knocks the target Prone unless it is Flying or immune to the hit.\n\nDestruction: objects lose 4 extra durability.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "cyborg-body",
+      "referenceId": "01a1b667-e60f-7438-a24d-90f956f76cc2",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 2
+    }
+  ],
+  "core_power": 17,
+  "damage_type": "crush",
+  "description": "Franky winds his iron right fist all the way back and brings it through with everything his cola tanks have left, flattening the foe and whatever stands behind.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Franky winds his iron right fist all the way back and brings it through with everything his cola tanks have left, flattening the foe and whatever stands behind.\n\n**How to use it:** Spend your Attack action and pay Stamina. It is an Ultimate: once per scene.\n\n**The details:**\n- One all-out iron punch on a foe beside Franky.\n- A hit knocks the target Prone unless it is Flying or immune to the hit.\n- Destruction: objects lose 4 extra durability.\n",
+  "source_page": 94,
+  "requirements": "Franky's Cyborg Body; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 5,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Canon move from before the timeskip (Enies Lobby). Ultimate Damage Core: 2 free Modifier levels, each further 2 Modifier levels cost 1 Core Power. Holds Franky's Ultimate slot 1.",
+  "minimum_core_power": 1
+}

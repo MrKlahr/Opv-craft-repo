@@ -1,0 +1,106 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-6082c605f76e"
+  },
+  "name": "Government Enforcement Officer",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/78f0ed0c-ec80-483d-98f0-9281ec845eca"
+  },
+  "level": 6,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Rarely fights personally. Produces documents, and then Marines. Escalation is the weapon.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "government-enforcement-officer-seal-of-authority",
+        "referenceId": "01a1f047-603f-77a8-a5ce-d40e8946f925",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "government-enforcement-officer-warrant-shot",
+        "referenceId": "01a1f047-603f-77a8-a5ce-da0113da231e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A functionary with authority rather than rank — carrying orders that supersede any local law and a seal nobody argues with.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "members": [
+    {
+      "npc": {
+        "slug": "sukoshiba-kanishitoru",
+        "referenceId": "01a2367e-7501-7123-a221-15ba6d38f268",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Sukoshiba Kanishitoru",
+      "note": "Impel Down guard in cold-weather gear; follows orders and avoids the worst of the cold."
+    },
+    {
+      "npc": {
+        "slug": "lake",
+        "referenceId": "01a2367e-74fd-713d-9986-e64ab775879c",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Lake",
+      "note": "Ruluka Dynamo Team leader with curved sideburns; loves money and talks too freely."
+    }
+  ],
+  "home": [
+    {
+      "slug": "impel-down",
+      "referenceId": "019f2835-4bb3-75ac-a78e-4a78e44e1080",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "mary-geoise",
+      "referenceId": "019f9f33-74bd-72f8-a9e7-eb409e62b24c",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

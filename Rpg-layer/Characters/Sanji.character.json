@@ -1,0 +1,596 @@
+{
+  "$craft": {
+    "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+    "metadata": {
+      "playable": true,
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hp": 250,
+  "name": "Sanji",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To find the All Blue — the legendary sea where all the world's fish gather from every ocean. A dream inherited from Zeff, the man who gave his leg and nearly his life to keep Sanji alive. Sanji will see it with his own eyes and prove that Zeff's sacrifice was not in vain.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "honor-code",
+        "referenceId": "01a1a1b7-243d-73d8-9176-3d4f7076464f",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Chivalry — refuses to strike women, even at lethal cost"
+    },
+    {
+      "flaw": {
+        "slug": "non-proficient",
+        "referenceId": "b4ba769e-b1dc-5136-bff1-b8e4ba90dbf5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Negotiation"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "After the two years",
+      "awakened": false,
+      "form_file": {
+        "slug": "after-the-two-years-sanji",
+        "referenceId": "01a1e62f-5b90-73bb-82a7-85b8e9583994",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "mr-prince",
+      "kind": "identity",
+      "name": "Mr. Prince",
+      "notes": "",
+      "trigger": "A voice on a Den Den Mushi and a pair of glasses, in Alabasta",
+      "awakened": false,
+      "real_name": "Sanji",
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "soba-mask",
+      "kind": "identity",
+      "name": "Soba Mask",
+      "notes": "",
+      "trigger": "The Stealth Black raid suit in Wano",
+      "awakened": false,
+      "real_name": "Sanji",
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2563acf9-d87c-4e40-8efb-cb28e0d84e54",
+    "focalPoint": {
+      "x": 0.4744318181818182,
+      "y": 0.017076788934050232
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/abd66ca2-f85d-47e1-b198-fb332071e6fd"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/802df5b0-ff1f-46aa-b7b0-90ebc394f2b1"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f993da51-9f98-4e56-a376-e4999cdc1338"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5ebb3b7b-389d-4859-a73a-66eff3e14228"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4664b01f-722c-4df4-afcc-8d88a2188ef5"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9b9eb795-3d79-4a8a-bba6-53d7bc201aa4"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b0a30c77-cffa-4f8b-a7b4-7a8ca85d5daa"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b68c9eca-c3e8-42e5-b910-e541125f3deb"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b66cda9a-ecbf-45c9-8120-469fd633511f"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1fc2697f-e372-4ea6-b135-f09355b258c0"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d8324d09-37d9-47b1-81de-ef0616bf48ed"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b4336291-b851-4fd9-a179-832b1b3c89ed"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7347bc39-f4c3-427b-8438-df9767d5ee5a"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f7515fde-94a7-48f6-8a00-81bad2e90a00"
+  },
+  "level": 6,
+  "notes": "",
+  "valor": 0,
+  "voice": "78a495fdbb39",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Knowledge: Cooking"
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "swift-step",
+        "referenceId": "6318c2b0-addb-5612-a2bc-9c5bf37b14d4",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "jump",
+        "referenceId": "d8aa47fb-b909-569a-a097-5d6175789d15",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hearty-cooking",
+        "referenceId": "01a23231-3c5b-75fe-a442-a43732c9cd1b",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "traits": [
+    "Cooking",
+    "Martial Arts",
+    "Kicking Techniques",
+    "Strategic Thinking",
+    "Chivalry",
+    "Black Leg Style kicks"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 3000,
+    "currency": "Beri"
+  },
+  "epithet": "Black Leg",
+  "profile": {
+    "origin": "North Blue",
+    "aliases": [
+      "Vinsmoke Sanji"
+    ],
+    "heightCm": 177,
+    "weightKg": 65,
+    "birth_year": 1503
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "black-leg-style",
+      "referenceId": "019fbf28-3f2b-7353-9b44-765a7ccb4665",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 52,
+  "equipped": {
+    "worn": {
+      "slug": "sanjis-black-suit",
+      "referenceId": "019f1775-4a5f-7354-a1a3-a30bad1ab9b4",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "keywords": [
+    "east-blue",
+    "baratie",
+    "cook",
+    "vinsmoke",
+    "germa-66",
+    "estranged",
+    "black-leg",
+    "north-blue-born",
+    "sous-chef"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "sanjis-black-suit",
+        "referenceId": "019f1775-4a5f-7354-a1a3-a30bad1ab9b4",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Working the galley of the Baratie as sous-chef under Zeff, feeding every hungry sailor who can pay and plenty who cannot.",
+  "appearance": "Lean and tall, with blond hair worn long enough to fall over his left eye and a distinctive curled eyebrow that spirals outward. Always in a crisp black double-breasted suit with a black tie and polished shoes built for kicking. A lit cigarette rests perpetually at the corner of his mouth. He carries himself with a restless, coiled energy — hands often in his pockets, weight balanced on the balls of his feet.",
+  "attributes": {
+    "guts": 6,
+    "mind": 8,
+    "spirit": 6,
+    "agility": 13,
+    "strength": 7
+  },
+  "background": "Born in the North Blue as Vinsmoke Sanji, the third son and fourth child of the Vinsmoke Family (thus, making him a former prince of the Germa Kingdom), he disowned his family. Judge locked him behind an iron mask as a boy and let the world believe the fourth prince had died; his sister Reiju freed him and covered the escape. He escaped and eventually found himself working as a passenger ship's galley boy — a position that ended when the ship was caught in a catastrophic storm. Washed up on a barren rock with the pirate 'Red-Leg' Zeff, Sanji nearly starved to death. Zeff gave every scrap of food to the boy and kept nothing for himself, severing his own leg to survive. The experience forged Sanji's unbreakable code: he will never, ever refuse food to a hungry person, no matter who they are. Zeff raised him, trained him, and gave him a home at the Baratie — the finest floating restaurant in the East Blue. Sanji fights only with his legs because a cook's hands are sacred instruments. His chivalry toward women is absolute, his temper is volcanic, and his loyalty to those he loves is unwavering.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "collier-shoot",
+        "referenceId": "019f1512-e4cd-7f3c-ae72-191a4a7627c8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "concasse",
+        "referenceId": "019f4db3-321e-776c-97e3-8484ee9d1e57",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "sanji-poitrine-shoot",
+        "referenceId": "01a25847-8453-774b-8cf3-799e770b805d",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "sanji-épaule-shoot",
+        "referenceId": "01a25847-8451-750b-a364-ce0b5927c5fc",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "sprint",
+        "referenceId": "019f9e10-2b02-7609-850f-ee314b91a99d",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "sanji-party-table-kick-course",
+        "referenceId": "01a1eb5b-aaf0-73cf-87ed-a360df3f8c77",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 1
+    }
+  ],
+  "description": "Sous-chef of the Baratie, a sharp-tongued chain-smoker who fights only with his legs — a cook's hands are sacred. Chivalrous to a fault, he dreams of the All Blue, the legendary sea where all the world's fish gather. Raised by Zeff after nearly starving as a boy on a barren rock, he carries a debt that can never be repaid. He will never refuse a hungry person food — he understands starvation intimately.",
+  "factionTies": [
+    {
+      "slug": "baratie-cooks",
+      "referenceId": "019fb48a-73f1-72dc-a7de-880cc9415d68",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "germa-kingdom",
+      "referenceId": "019f9f64-e39f-7609-b7ae-1eea47b9359c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "image_brief": {
+    "scene": "The deck or galley of the Baratie, the floating restaurant — warm kitchen light, sea spray over the rail.",
+    "weapon": "None — fights bare-legged; hands in pockets, kicks only.",
+    "clothing": "Crisp black double-breasted suit, black tie, polished black dress shoes.",
+    "demeanor": "Cool and sharp-eyed with a faint smirk; coiled and ready to move; cigarette smoke curling.",
+    "appearance": "Lean, tall 19-year-old man; blond hair covering the left eye; distinctive spiral-curl eyebrow; sharp-featured, lit cigarette at the mouth.",
+    "style_notes": "One Piece anime style; warm cinematic lighting; emphasis on the suit silhouette and the curl of the brow."
+  },
+  "personality": "Hot-tempered and sharp-tongued, especially with men — but unfailingly chivalrous toward women, to the point of self-endangerment. Sanji chain-smokes constantly, has little patience for fools. When it comes to the subject of women, Sanji is extremely amorous and a self-admitted romancer at heart, obsessively flirting with any attractive woman he sees to the point of being labeled a pervert.. Yet his devotion to cooking and feeding the hungry is absolute. Beneath the attitude is a young man who understands what it means to starve and will never let anyone else suffer that fate. Sanji considers himself handsome and charming, often comparing himself to a fairytale prince",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "crew",
+  "canon_status": "canon",
+  "relationships": [
+    {
+      "bond": "Same kitchen, same brawls",
+      "fear": 0,
+      "trust": 2,
+      "person": {
+        "slug": "carne",
+        "referenceId": "019f1513-73d6-7eb4-a67a-a17504ee17c6",
+        "fileTypeSlug": "character"
+      },
+      "status": "strained",
+      "current": "Sanji tolerates him at roughly the level of the furniture.",
+      "history": [
+        "Years in the Baratie kitchen, where an argument about stock is settled with a cleaver."
+      ],
+      "respect": 1,
+      "affection": 1,
+      "obligation": 1,
+      "name": "Carne"
+    },
+    {
+      "bond": "Two cooks who fight in the dining room",
+      "fear": 0,
+      "trust": 2,
+      "person": {
+        "slug": "patty",
+        "referenceId": "019f1513-6ecc-7aac-80a8-2b42a3548ba0",
+        "fileTypeSlug": "character"
+      },
+      "status": "strained",
+      "current": "Sanji thinks he is a hack who cooks for applause.",
+      "history": [
+        "Years in the same Baratie kitchen with knives to hand and no supervision that ever worked."
+      ],
+      "respect": 1,
+      "affection": 1,
+      "obligation": 1,
+      "name": "Patty"
+    },
+    {
+      "bond": "A cook and the man who ate his own leg instead of the food",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "zeff",
+        "referenceId": "019f1513-6415-7338-a301-d6ddc47020ac",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Sanji owes him everything and expresses it entirely through shouting matches in the kitchen.",
+      "history": [
+        "Stranded together on a rock after a wreck; Zeff gave the boy all the food and cut off his own leg to survive, and never mentioned it — Sanji found out years later."
+      ],
+      "respect": 5,
+      "affection": 4,
+      "obligation": 5,
+      "name": "Zeff"
+    }
+  ],
+  "speech_manner": "Cool and smooth — until it isn't. A velvet croon for women, a sharp dismissive bark for men. The cigarette never leaves his mouth; his temper ignites in an instant, hearts in his eyes one second and fire the next. When serious, the performance drops and every word is a promise. He calls Zeff “old geezer,” Sora “Mom” and his siblings by name, and in childhood calls Judge “Father” before rejecting that title as an adult.",
+  "condition_note": "Healthy; a chain-smoker's rasp and restless feet.",
+  "primaryFaction": {
+    "slug": "baratie-cooks",
+    "referenceId": "019fb48a-73f1-72dc-a7de-880cc9415d68",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "dream_milestones": [
+    {
+      "key": "feed-the-starving",
+      "done": false,
+      "step": "Feed someone who is starving, no matter who they are"
+    },
+    {
+      "key": "find-a-sea-of-all-blue",
+      "done": false,
+      "step": "Find a lead to the All Blue"
+    },
+    {
+      "key": "find-the-all-blue",
+      "done": false,
+      "step": "Find the All Blue"
+    }
+  ],
+  "equipment_effect": {
+    "source_key": "019f1775-4a5f-7354-a1a3-a30bad1ab9b4",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "sanjis-black-suit",
+      "referenceId": "019f1775-4a5f-7354-a1a3-a30bad1ab9b4",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "nimble-movement",
+          "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "secondaryFaction": {
+    "slug": "straw-hat-pirates",
+    "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+    "fileTypeSlug": "faction"
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "crew_role": [
+    "Cook"
+  ],
+  "source_mastery": [
+    {
+      "tier": 1,
+      "source": {
+        "slug": "black-leg-style",
+        "referenceId": "019fbf28-3f2b-7353-9b44-765a7ccb4665",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 5: tier 1), 3 Dec 2026."
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "lack-of-control",
+        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1fg2lut.25"
+  }
+}

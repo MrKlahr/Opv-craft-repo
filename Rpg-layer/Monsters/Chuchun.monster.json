@@ -1,0 +1,121 @@
+{
+  "$craft": {
+    "referenceId": "01a1965f-d4f2-7cd8-a22b-b09e50901e0d"
+  },
+  "name": "Chuchun",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7db890d4-020b-4510-b433-a3f2a694001f"
+  },
+  "level": 4,
+  "notes": "The Foxy Pirates' official Davy Back Fight referee and aerial companion to announcer Itomimizu. Reusable Valor encounter template; keep individual encounter state separate from this definition.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Strict, precise, and takes her role with deadly seriousness. Chuchun perches on elevated posts or hovers above the arena with rapid wingbeats to monitor events from every angle, enforcing the rules of the Davy Back Fight with whistle-blowing zeal. In practice, her rulings tend to favor Foxy in close calls because she genuinely believes his interpretations of the rules are correct. Easily flustered when her calls are challenged, she doubles down rather than admitting uncertainty. Her laugh is a crisp \"Chu-chu-chu!\"",
+  "keywords": [
+    "pirate",
+    "foxy-pirates",
+    "referee",
+    "rules-enforcer",
+    "bird-woman",
+    "non-combatant",
+    "paradise"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 3,
+    "mind": 7,
+    "spirit": 6,
+    "agility": 8,
+    "strength": 1
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "chuchun-whistle-stop-peck",
+        "referenceId": "01a1f047-603f-77a8-a5cd-e6386465a2be",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Harmless",
+  "description": "The Whistle of Justice — a tiny, slender bird-woman with the appearance of a swallow or swift, and the Foxy Pirates' official Davy Back Fight referee (as well as Itomimizu's aerial mount above the arena). Covered in sleek, glossy blue-black feathers with a white underbelly, a forked tail, a sharp small beak, and large alert eyes, she wears a miniature black-and-white striped referee's shirt with a whistle around her neck. Knows every rule by heart, enforces them with zeal, and somehow every close call goes Foxy's way.",
+  "disposition": "neutral",
+  "default_count": 1,
+  "conversion_notes": "Converted from Chuchun's character entry into a monster template. Attributes, skills, techniques, and image preserved from the Level 1 Valor V4.2 character adaptation.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "long-ring-long-land",
+      "referenceId": "019ec255-0ddb-7a48-b936-43e9b1e72a66",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    ],
+    "key": "1gwuog2.7"
+  }
+}

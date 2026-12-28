@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fc-4bc25d4e5a53"
+  },
+  "key": "ato-ato-living-canvas",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Ato Ato: Living Canvas",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a82eea26-b0ea-461c-8b3a-5acfd756240f"
+  },
+  "effect": "Support Action. Oppose d10 + Aura against a legal defense; attacker wins ties. On success grant Slow rank 1, totaling 2 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 2. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nOn a successful hit, Immobilize the target; use Valor’s normal status-removal actions.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "ato-ato-no-mi-art-art-fruit",
+      "referenceId": "019fa4e3-a7a3-74b1-88fd-1905983acf91",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "description": "The gallery opens. Everything inside the frame — floor, furniture, crew — begins to flatten and drift.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** The user opens a whole 'gallery' — everything inside the frame (floor, furniture, crew) begins to flatten and drift, pressing enemies into the weird art and pinning them down.\n\n**How to use it:** Spend your Support action and 8 Stamina.\n\n**The details:**\n- Blast: it hits everything in a 1-square radius around a target point (friends in the area are affected too).\n- Roll a d10 and add your Aura against each target. On success they become Slowed (move slower) AND Immobilized (can't move until they spend a Move action to break free), until the end of your turn two turns from now.\n\n**Good to know:** It doesn't permanently capture or dominate anyone — that needs a won scene or a willing/knocked-out target. A new Weaken replaces the old one. Requires the Art-Art Fruit.",
+  "source_page": 81,
+  "requirements": "Requires actual access to Ato Ato no Mi (Art-Art Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 4,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

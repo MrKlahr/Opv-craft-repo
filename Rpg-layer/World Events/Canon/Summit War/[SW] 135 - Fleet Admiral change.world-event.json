@@ -1,0 +1,129 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7d-1b7e-7380-8e55-27c91e5648d8",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 135 - Fleet Admiral change",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/0a5343b5-b638-4876-8900-b091b9759702"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Sengoku resigns, Akainu becomes Fleet Admiral after the ten-day duel, and Aokiji leaves the Marines."
+    }
+  ],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 135,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Sengoku (sengoku) resigns as Fleet Admiral. Akainu and Aokiji duel for the position on Punk Hazard. Akainu wins after ten days of combat. Aokiji leaves the Marines. The world tilts toward absolute justice. Forces: sengoku, marines, world-government.",
+  "predecessor": {
+    "slug": "sw-128-new-era-begins",
+    "referenceId": "019f8b7d-1b69-7424-910b-56ad2111358a",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Sengoku (sengoku) resigns as Fleet Admiral. Akainu and Aokiji duel for the position on Punk Hazard. Akainu wins after ten days of combat. Aokiji leaves the Marines. The world tilts toward absolute justice. Forces: sengoku, marines, world-government.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 135,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Sengoku resigns, Akainu becomes Fleet Admiral after the ten-day duel, and Aokiji leaves the Marines. Fujitora (Issho) and Ryokugyu (Aramaki) join as admirals through the World Military Draft.",
+  "headline": "Akainu succeeded Sengoku as Fleet Admiral",
+  "world_changes": [
+    {
+      "change": "joins_faction",
+      "character": {
+        "slug": "issho",
+        "referenceId": "019f9f64-e39f-7609-b7ac-f4394a47efc6",
+        "fileTypeSlug": "character"
+      },
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "primary": true
+    },
+    {
+      "change": "joins_faction",
+      "character": {
+        "slug": "aramaki",
+        "referenceId": "019f9f64-e39f-7609-b7ac-6d38dd72bb0b",
+        "fileTypeSlug": "character"
+      },
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "primary": true
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "kuzan",
+        "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: New World"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "aramaki",
+      "referenceId": "019f9f64-e39f-7609-b7ac-6d38dd72bb0b",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "issho",
+      "referenceId": "019f9f64-e39f-7609-b7ac-f4394a47efc6",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kuzan",
+      "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sakazuki",
+      "referenceId": "019f9f64-e39f-7609-b7ad-7ffa2121a26e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sengoku",
+      "referenceId": "019f3871-778b-7798-b2da-21034486a422",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "sakazuki",
+      "referenceId": "019f9f64-e39f-7609-b7ad-7ffa2121a26e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kuzan",
+      "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

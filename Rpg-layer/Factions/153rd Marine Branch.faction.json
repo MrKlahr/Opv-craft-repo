@@ -1,0 +1,220 @@
+{
+  "$craft": {
+    "referenceId": "019ef118-93ea-737c-ab13-92fe547beb5a"
+  },
+  "goal": "Maintain Morgan's grip on Shell Town — crush any threat to his authority. Execute pirates publicly. Keep the recruits in line.",
+  "name": "153rd Marine Branch",
+  "seat": {
+    "slug": "shell-town",
+    "referenceId": "019eb7e7-b61c-7e80-ad52-c98269499d10",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Maintain Morgan's grip on Shell Town — crush any threat to his authority. Execute pirates publicly. Keep the recruits in line.",
+      "status": "active",
+      "priority": "primary"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/916ec74e-e652-4ed4-8f2b-148426a914ae"
+  },
+  "notes": "",
+  "ships": [
+    {
+      "slug": "153rd-branch-patrol-ship",
+      "referenceId": "01a19d31-5b09-75dc-a9ab-6df1365d7dc8",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "East Blue"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "morgan",
+        "referenceId": "019eeba8-329a-7b18-934d-6746b7c3a387",
+        "fileTypeSlug": "character"
+      },
+      "status": "available"
+    },
+    {
+      "member": {
+        "slug": "helmeppo",
+        "referenceId": "019f058d-16f0-7154-a117-c4b755882530",
+        "fileTypeSlug": "character"
+      }
+    },
+    {
+      "member": {
+        "slug": "ripper",
+        "referenceId": "01a217e9-a5cb-7333-b2cd-5680d9f74961",
+        "fileTypeSlug": "character"
+      }
+    },
+    {
+      "member": {
+        "slug": "rokkaku",
+        "referenceId": "01a2367e-7500-71a8-9cf6-7c80ef67079e",
+        "fileTypeSlug": "npc"
+      }
+    },
+    {
+      "member": {
+        "slug": "ukkari",
+        "referenceId": "01a2367e-7502-70e8-919f-203b3f40141e",
+        "fileTypeSlug": "npc"
+      }
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "part_of": {
+    "slug": "marines",
+    "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+    "fileTypeSlug": "faction"
+  },
+  "purpose": "Maintain Morgan's grip on Shell Town — crush any threat to his authority. Execute pirates publicly. Keep the recruits in line.",
+  "flagship": {
+    "slug": "153rd-branch-patrol-ship",
+    "referenceId": "01a19d31-5b09-75dc-a9ab-6df1365d7dc8",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "shell-town-marine",
+      "referenceId": "019fae9e-2dc2-7676-be7e-a579fdb04900",
+      "fileTypeSlug": "monster"
+    },
+    {
+      "slug": "marine-sentry",
+      "referenceId": "019ef0ad-e641-7730-8e5c-b6b0118bcdfe",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "",
+  "locations": [
+    {
+      "slug": "shell-town",
+      "referenceId": "019eb7e7-b61c-7e80-ad52-c98269499d10",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "the-marine-penitentiary",
+      "referenceId": "019f22f9-564a-76dc-989c-d265b97d81b2",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "relations": [
+    {
+      "note": "A backwater garrison under Captain 'Axe-Hand' Morgan. Marineford is far away, the reports are clean, and no one up the chain looks too closely at how Shell Town is ruled.",
+      "stance": "vassal",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The law we enforce is written in Mary Geoise. The flag on the mast pays the garrison, and beneath it Morgan's word is law.",
+      "stance": "vassal",
+      "faction": {
+        "slug": "world-government",
+        "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Kuro of a Thousand Plans is officially dead — an execution certificate signed by Morgan himself three years ago. The bounty was collected and the secret sleeps in his ledger.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "black-cat-pirates",
+        "referenceId": "019ef116-a9c6-7338-96ea-0dd27e904dc8",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Buggy's fifteen-million poster hangs on the wall; if the clown's raids ever reach Shell Town, Morgan will make a public spectacle of him.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "buggy-pirates",
+        "referenceId": "019efd64-77d2-77ac-a748-5a398a45bcd3",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A stranger in a straw hat has been seen around the island. No bounty, no file, nothing worth reporting — yet.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Captain Morgan commands absolutely. Helmeppo acts as his unofficial enforcer and mouthpiece.",
+  "reputation": "The Marines of Shell Town are respected by civilians who don't know better, and feared by those who do. Morgan's public executions keep order, but the town lives under a boot.",
+  "description": "The Marine base of Shell Town in the East Blue, commanded by Captain Axe-Hand Morgan. Morgan won his rank by capturing Captain Kuro, a capture Kuro staged to fake his own death. He rules the town through fear, taxes its people for his own use and has raised a statue of himself over the base. His son Helmeppo uses his father's name to bully townsfolk and recruits alike. His own men fear him more than the pirates they are meant to fight. In canon, Morgan is beaten by Luffy and Zoro, and the base turns on him.",
+  "threatLevel": "Dormant",
+  "currentGoals": [],
+  "threat_level": "Dormant",
+  "whatTheyKnow": "",
+  "resource_beri": 400000,
+  "resource_stash": [
+    {
+      "item": {
+        "slug": "marine-standard-saber",
+        "referenceId": "019f2212-f2ce-7050-87a3-7aa25e9f47d7",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 6
+    },
+    {
+      "item": {
+        "slug": "marine-rifle",
+        "referenceId": "019f0aef-2d78-7a98-9eed-6cbad702cb57",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 4
+    },
+    {
+      "item": {
+        "slug": "marine-sentry-uniform",
+        "referenceId": "019f0aef-41fb-72b0-bb3d-40870e4b4f6f",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 6
+    },
+    {
+      "item": {
+        "slug": "baby-den-den-mushi",
+        "referenceId": "01a19e28-b2c2-7b8c-922f-4fae431a7cdc",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 2
+    }
+  ],
+  "authoring_notes": "",
+  "outsider_posture": "Neutral to indifferent",
+  "publicReputation": "The Marines of Shell Town are respected by civilians who don't know better, and feared by those who do. Morgan's public executions keep order, but the town lives under a boot.",
+  "posture_to_player": "Neutral to indifferent — the garrison rules Shell Town under Morgan and has no cause yet to take notice of the straw-hat rookie.",
+  "formation_condition": "",
+  "leadershipStructure": "Captain Morgan commands absolutely. Helmeppo acts as his unofficial enforcer and mouthpiece. Lower officers are too afraid to question orders. The base runs on fear, not loyalty.",
+  "treasury_closed": true,
+  "boss": {
+    "slug": "morgan",
+    "referenceId": "019eeba8-329a-7b18-934d-6746b7c3a387",
+    "fileTypeSlug": "character"
+  }
+}

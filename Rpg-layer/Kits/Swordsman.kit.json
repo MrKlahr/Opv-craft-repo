@@ -1,0 +1,171 @@
+{
+  "$craft": {
+    "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da"
+  },
+  "name": "Swordsman",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ea143273-beb2-4d31-995e-e2a5ee10e98c"
+  },
+  "notes": "Nearly anyone dangerous with a blade holds this Source — including characters who just carry a sword well without a named school. Named-school specialists (Santoryu and the like) take their own kit and use this only as an unremarkable floor. Pace milestones through real duels and hard lessons, not training montages; a swordsman earns each tier against a blade that tests them.",
+  "access": "trained",
+  "traits": [],
+  "keywords": [
+    "swordsman"
+  ],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "slash",
+      "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "cleave",
+      "referenceId": "019f9e10-2b02-7609-850f-be38afe20a97",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "quick-stab",
+      "referenceId": "019f9e10-2b02-7609-850f-d94ace9f42c2",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "thrust",
+      "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "big-knife-slash",
+      "referenceId": "019f501d-7a40-77b0-9b91-284eb5153f82",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Fighting with blades as a real style rather than merely holding one: footwork, edges, guards, and the discipline of a cut thrown with intent. It is the craft beneath a thousand sword schools — most fighters who carry a blade stop here, competent and dangerous, without ever learning one of the great named styles. It folds ordinary blade use in as its floor, so a character who is simply good with a sword without any school is a Swordsman at its lowest tier.",
+  "source_type": "fighting-style",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style. Ordinary, competent blade use without a named school is this Source at its lowest tier; deeper named styles (Santoryu and its kin) are their own kits that build on this floor.",
+  "weakness_text": "Weapon-bound: every real swordsmanship Technique requires a blade in hand. Disarmed, the style is disarmed — bare hands gain nothing from this Source, and the granted Form Restriction Flaw reflects a practitioner whose whole craft leaves with the sword.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Turn a parry into a counter — beat another blade and punish the opening.",
+      "unlocks": "Skill Deeper Power (Even Cut); Proficiency (Athletic) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Face a blade that outclasses you and walk away learning from it.",
+      "unlocks": "Skill Counterattack (Parry Counter); Proficiency (Athletic) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Win a fight with a single honest exchange — cut the waste out of combat.",
+      "unlocks": "Skill Practiced Flow (One Clean Cut); Proficiency (Athletic) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Be recognized as a master other swordsmen study.",
+      "unlocks": "Skill Style Mastery (Swordsman)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Wide Cut"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Even Cut",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "One Clean Cut",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Swordsman",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Swordsmanship Techniques require at least one drawn and usable blade; they fail without one"
+    }
+  ]
+}

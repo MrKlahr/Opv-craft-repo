@@ -1,0 +1,69 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd39-074a8b802a46"
+  },
+  "haki": false,
+  "name": "Slave Catcher",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/7b1afc42-01cf-4008-9b33-fc0b48e98024",
+    "generation": {
+      "prompt": "A pair of ruthless slave catchers charge through a smoke-choked port alley, hunting as a practiced team. In the foreground, a broad-shouldered, hard-eyed brute lunges low, one gloved fist hauling a heavy iron chain taut while the other swings a brutal hooked capture pole; a steel collar dangles from the links. His partner barrels close behind, reaching to flank and pin their unseen quarry. Worn leather, dented metal, patched coats, and practical restraints mark them as factionless predators who thrive where the law looks away. Frame the lead hunter in a dynamic three-quarter view, powerful and intimidating, with the partner sharp enough to read behind him. Ruined warehouses and a shadowed auction-yard gate recede through drifting dust; no captive shown. Premium modern pirate-adventure anime illustration, bold controlled black ink, expressive faces, rich cel-shading, restrained painted transitions, tactile matte textures, dramatic directional firelight against deep blue-black shadows, scattered sparks, cinematic action energy.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 8,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Bellamy Crewman.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Works in pairs to pin one target and drag them off. Drops a prize only when their own freedom is at stake.",
+  "keywords": [
+    "generic",
+    "slaver",
+    "slave catcher",
+    "kidnapper",
+    "auction"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 3,
+    "spirit": 4,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "slave-catcher-chain-and-collar",
+        "referenceId": "01a20ded-09e1-7302-932c-c31515331c62",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Hunters who take people for the auction houses and for anyone who buys. Found wherever the law looks away. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 2,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "crush"
+}

@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019f38fb-09f5-7060-a0b0-ed50274d09ee"
+  },
+  "key": "emergency-medicine",
+  "core": "healing",
+  "mode": "technique",
+  "name": "Emergency Medicine",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/78187af6-e19a-4063-b23d-1226a0a7b270"
+  },
+  "effect": "Support Action. A willing target restores 9 + 3 × personal Core Power + ceil(Guts / 2) Health, capped at maximum. An unwilling target can resist as a Weaken. Limits cannot lower Stamina cost below 2. This uses the printed Value formula, as documented in the edition rulings.\n\nLimit: The user cannot be a target of this Healing Technique.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "ally-limit",
+      "rank": 1,
+      "condition": "The user cannot be a target of this Healing Technique.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 3,
+  "description": "Dr. Kureha produces a hypodermic needle from seemingly nowhere and jabs it into the patient — or ally — with zero warning and less gentleness. The medicine works fast, flooding the bloodstream with healing compounds. 'Hold still, brat. This is going to hurt. GOOD. Pain means you're alive. Stop whining, I'm 139 and I've never complained once in my life!'",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You jab a fast-acting needle into an ally — zero warning, zero gentleness — and their blood floods with healing compounds.\n\n**How to use it:** Spend your **Support action** and 3 Stamina on a willing ally.\n\n**The details:**\n- Target restores **9 + 3 × your Core Power + half your Guts** Health (rounded up), capped at their max.\n- You **cannot** heal yourself with this one.\n\n**Good to know:** Pay Stamina even if it's wasted. An unwilling target can resist it like a Weaken. Requires a plausible body, training or tool (the needle).",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. This build restores Health only. It does not also clear conditions, restore Stamina, increase damage or grant free regeneration. Those require separate paid Skills/Techniques.",
+  "minimum_core_power": 1
+}

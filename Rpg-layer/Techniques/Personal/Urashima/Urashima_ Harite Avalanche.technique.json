@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "01a1f047-6040-763c-9a17-8574d21fcb1f"
+  },
+  "key": "urashima-harite-avalanche",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Urashima: Harite Avalanche",
+  "owner": {
+    "slug": "urashima",
+    "referenceId": "01a18c02-f5a7-7c88-bb85-e482deea2d31",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nA hit Launches the target.\n\nHits everyone in a line of 6 spaces.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "launching-attack",
+      "rank": 1
+    },
+    {
+      "key": "line-attack",
+      "rank": 2
+    }
+  ],
+  "core_power": 17,
+  "damage_type": "crush",
+  "description": "Urashima drives forward with an open-palm sumo thrust that plows through a line of foes and launches them out of the ring.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Urashima drives forward with an open-palm sumo thrust that plows through a line of foes and launches them out of the ring.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Hits everything in a 6-space line, targets hit are sent flying.\n- A hit Launches the target.\n- Hits everyone in a line of 6 spaces.\n",
+  "source_page": 80,
+  "requirements": "Urashima's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Personal Technique replacing Valor Melee Strike (18 Nov 2026). Same Technique level (22); Core Power paid for the effects.",
+  "minimum_core_power": 1
+}

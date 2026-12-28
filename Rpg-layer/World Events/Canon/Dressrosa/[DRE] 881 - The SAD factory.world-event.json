@@ -1,0 +1,92 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-4216-77dc-826a-81bab77b7f3d",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[DRE] 881 - The SAD factory",
+  "saga": "dressrosa",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6aa08b19-ff0e-465f-86aa-dbebeff69486"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 881,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Caesar produces SAD, the precursor to SMILE — artificial Devil Fruits supplied to Doflamingo (donquixote-doflamingo) and Kaido of the Four Emperors (four-emperors). Destroying the factory means war with an Emperor. Luffy doesn't hesitate. Forces: straw-hat-pirates, four-emperors.",
+  "predecessor": {
+    "slug": "dre-881-trafalgar-laws-alliance",
+    "referenceId": "019f8b7c-4204-7b08-9893-33e0693f6cf3",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Caesar produces SAD, the precursor to SMILE — artificial Devil Fruits supplied to Doflamingo (donquixote-doflamingo) and Kaido of the Four Emperors (four-emperors). Destroying the factory means war with an Emperor. Luffy doesn't hesitate. Forces: straw-hat-pirates, four-emperors.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 881,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Caesar produces SAD, the precursor to SMILE — artificial Devil Fruits supplied to Doflamingo and Kaido of the Four Emperors.",
+  "danger": {
+    "id": "sad-cargo",
+    "scale": "route",
+    "where": "punk-hazard+dress-rosa",
+    "days": 2,
+    "chance": 3,
+    "threat": "Critical",
+    "starts": "happened",
+    "meet": "Doflamingo's smugglers seize crews that spot their SAD shipments",
+    "faction": "Donquixote Family"
+  },
+  "requires": [
+    {
+      "slug": "dre-881-trafalgar-laws-alliance",
+      "referenceId": "019f8b7c-4204-7b08-9893-33e0693f6cf3",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "caesar",
+      "referenceId": "019f9f64-e39f-7609-b7ac-8ecad2faeec8",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "four-emperors",
+      "referenceId": "019f3878-ff08-71c8-8e99-bc3bac11fd5d",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "beast-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "donquixote-family",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e9d76183339c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "caesar",
+      "referenceId": "019f9f64-e39f-7609-b7ac-8ecad2faeec8",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

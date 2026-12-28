@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2b-75a4-833c-d09ca5a9f5ac"
+  },
+  "key": "hancock-love-hurricane",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Hancock: Love Hurricane",
+  "owner": {
+    "slug": "hancock",
+    "referenceId": "019f387b-f7d4-7584-9cb2-02929192db9e",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 12 spaces away; can reach Flying targets.\n\nMultiple Targets: up to 5 different targets; never the same target twice.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "mero-mero-no-mi-love-love-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-5742b7af5b12",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 3
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 3
+    }
+  ],
+  "core_power": 16,
+  "damage_type": "none",
+  "description": "A storm of pink hearts fans out from her hands and stones every heart it touches. (invented)",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Ranged hit on up to 3 targets. (invented)\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 152 + your Agility attack score, minus each target's Defense.\n- Ranged: targets up to 12 spaces away; can reach Flying targets.\n- Multiple Targets: up to 5 different targets; never the same target twice.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 16.",
+  "source_page": 94,
+  "requirements": "Hancock must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/952f5a96-5f05-4c27-ad5d-c928c2437ad0"
+  }
+}

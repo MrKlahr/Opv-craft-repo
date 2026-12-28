@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "3572aa91-ba8e-5e67-b21b-18ba27981afb"
+  },
+  "key": "wayfarer-promise-kept",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Wayfarer: Promise Kept",
+  "image": {
+    "generation": {
+      "prompt": "High-contrast stylized manga finisher illustration of the Wayfarer Promise Kept technique in One Piece. A synced blade wielder strikes true and holds the follow-through, emerald wind gleaning off the blade as a kept vow becomes a clean, decisive cut. Against a pitch-black and charcoal void with explosive sumi-e black brush-ink splatter and jagged kinetic shockwave arcs, a single steadfast burst of emerald wind arcs rings out from the solid slash. Ultra-bold black ink linework, dramatic chiaroscuro lighting, dark obsidian edges designed for an ability icon and widescreen banner.",
+      "status": "generating"
+    }
+  },
+  "effect": "Use one Attack Action with Blast Radius rank 1: expand the normally targeted melee area by 1 space. Resolve each target normally with d10 + Dexterity and the applicable defense, dealing 40 + Agility Attack before Defense on a hit. The user is excluded under the Damage Blast rule; other allies are not excluded. It can target Flying characters as printed. Pay 1 Stamina after Synchronization Limit. No Ranged Technique or Smart Area of Effect is granted.",
+  "limits": [
+    {
+      "key": "synchronization-limit",
+      "rank": 4,
+      "condition": "Requires the functional Wayfarer instance with synchronization at least 4.",
+      "stamina_reduction": 8
+    }
+  ],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [
+    {
+      "slug": "wayfarer-ego-weapon-template",
+      "referenceId": "efae595b-f904-5c82-8c00-191fcaa1cf00",
+      "fileTypeSlug": "equipment"
+    }
+  ],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 5,
+  "damage_type": "weapon",
+  "description": "A Technique intrinsic to the noncanon Wayfarer Ego Weapon template. It becomes usable only through the actual wielded item and its synchronization.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A wide sweeping cut from the Wayfarer that hits everyone around where you aim.\n\n**How to use it:** Spend your Attack for the turn and 1 Stamina. Requires Synchronization 4. Uses the Blast Radius modifier.\n\n**The details:**\n- Hit the enemy you target plus every creature in the space around that impact point.\n- Roll d10 + Dexterity for each target; each rolls to defend.\n- Damage on a hit: 40 + your [Agility] attack score, minus the target's Defense.\n- You are never caught by your own blast, but other allies are not so lucky.\n\n**Good to know:** It can hit Flying targets. Aim carefully so you don't clip your friends. It does not gain ranged reach or smart area targeting.",
+  "source_page": 119,
+  "requirements": "Intrinsic item access only. Wield the actual functional Wayfarer instance and meet synchronization 4. Item-granted access does not spend permanent PC TP or a personal Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Noncanon static Ego Weapon level-4 example. Authored Technique Level 7; Synchronization Limit rank 4 reduces Stamina by 8. Its item Core Power is the authored value, not a free player purchase. No additional Weapon Requirement discount is applied.",
+  "minimum_core_power": 5
+}

@@ -1,0 +1,78 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-b9ea125cc895"
+  },
+  "haki": false,
+  "name": "Elite Ninja",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/b0e19a2f-3f25-4e6e-a63b-9bb45dcb55c5",
+    "generation": {
+      "prompt": "A veteran elite shinobi bursts from a roiling cloud of smoke, lean and battle-hardened beneath layered charcoal armor, a weathered hood, and a half-mask that hides all but cold, calculating eyes. Their silhouette is compact and poised for sudden violence, with a battered short sword drawn in a precise, lethal slash; strips of dark cloth and a muted sash whip behind them as they shadow-step toward an unseen target. One gloved hand scatters a handful of blinding powder, splitting their outline into deceptive afterimages. Frame the ninja in a dynamic low-angle three-quarter attack pose, blade sweeping toward the viewer, with faint forms of ruined rooftops and a moonlit alley emerging through smoke and drifting grit. Dramatic amber sparks cut across cool indigo shadows. Premium adventure-anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte fabric and worn metal, crisp directional lighting, intense but disciplined expression. No symbols, lettering, or watermark.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 14,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Cipher Pol Field Agent.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Opens with misdirection, isolates one target and finishes quickly. Uses smoke to break off and never fights to the death unpaid.",
+  "keywords": [
+    "generic",
+    "ninja",
+    "shinobi",
+    "elite",
+    "assassin",
+    "spy"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 10,
+    "strength": 5
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "elite-ninja-shadow-step-slash",
+        "referenceId": "01a20ded-09e1-7302-932c-7cf265ccc6a3",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A veteran shinobi who has served and outlived several masters, selling ninjutsu no school will admit to teaching. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "slash"
+}

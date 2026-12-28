@@ -1,0 +1,608 @@
+{
+  "$craft": {
+    "referenceId": "019fb334-7423-753b-8678-2aca38d88c89"
+  },
+  "hp": 530,
+  "name": "Wanda",
+  "race": {
+    "slug": "mink",
+    "referenceId": "01a18c2b-387b-721c-9fb1-9ce6ae62d882",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To see the day Zou does not have to hide, and to be the one who opens the door.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "despair",
+        "referenceId": "ccab68af-7441-5661-8633-7610bfed55d0",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "sulong",
+      "kind": "power",
+      "name": "Sulong",
+      "awakened": true,
+      "form_file": {
+        "slug": "sulong-wanda",
+        "referenceId": "01a20ad1-5a12-760e-9ed7-db8ee91c3791",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/18fe6a41-650b-4e52-8700-dea6f34b21e1",
+    "focalPoint": {
+      "x": 0.5400332646475438,
+      "y": 0.13960349134072242
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6fe4d51e-2371-46c7-91f5-d6b2ccb71439"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ffdc6cb0-8ac3-4857-ae82-de3d5df6aab6"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2bce077a-6577-4ad9-9f34-3700d49a0518"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1c35d557-c554-4f44-b8be-1bce3f83530f"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/85f7e515-7cc1-4be5-bc03-e164700dd916"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/25126373-e8e5-40d5-901e-77041617f347"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/dd61479e-4174-41a7-a64f-54c64df3c433"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c69f89e8-f6ac-451f-9b1b-17e41e83e8cb"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/adde1712-4ecf-4046-9614-c4329d827a43"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e9ca0dff-fa2d-441f-946d-fe646b6c9d2a"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a7bc6e73-a21d-4a5f-8043-ad97f91caf20"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0d81126f-8944-4052-a022-eecc51c178db"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/28250b55-71cc-4b45-ad65-07f355a55c82"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/76a9f591-837c-48de-a575-d0b1890f9a28"
+  },
+  "level": 19,
+  "notes": "",
+  "valor": 0,
+  "bounty": 0,
+  "gender": "Female",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "darksight",
+        "referenceId": "c094d7e7-2309-50e5-931c-7e0a80c8eea1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Electro",
+    "Riding at speed",
+    "Explaining Zou to people who should not know it exists",
+    "Judging a stranger in one conversation"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 0,
+    "currency": "Beri"
+  },
+  "epithet": "Voice of the Dukedom",
+  "profile": {
+    "origin": "Mokomo Dukedom, Zou",
+    "heightCm": 181,
+    "weightKg": 68,
+    "birth_year": 1495
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "mink-tribe-electro-sulong",
+      "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "swordsman",
+      "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 188,
+  "equipped": {
+    "worn": {
+      "slug": "musketeers-coat",
+      "referenceId": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "marine-rifle",
+      "referenceId": "019f0aef-2d78-7a98-9eed-6cbad702cb57",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "keywords": [
+    "mink",
+    "zou",
+    "musketeers",
+    "canine-mink",
+    "envoy"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "marine-rifle",
+        "referenceId": "019f0aef-2d78-7a98-9eed-6cbad702cb57",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "musketeers-coat",
+        "referenceId": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Rides the pine forests of Zou between the Dukes' audiences, carrying messages no one else is allowed to carry and meeting every stranger at the edge of what outsiders may know.",
+  "appearance": "A canine mink with pale fur and a swordsman’s build, in a Musketeer’s coat worn open. Moves fast even at rest. Speaks to outsiders with her ears forward, which minks read as trust and humans read as nothing at all.",
+  "attributes": {
+    "guts": 11,
+    "mind": 14,
+    "spirit": 16,
+    "agility": 26,
+    "strength": 12
+  },
+  "background": "A Musketeer of the Day, and the mink the Dukes send when someone has to speak to the outside world. Zou has spent generations being a rumour, and Wanda is the one who decides, face to face, whether a stranger gets to stop being told the rumour.\n\nShe carries the whole weight of that in every conversation and has never once let it show as fear.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "electro-strike",
+        "referenceId": "019fb334-7423-753b-8677-d91cb5ca99f7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "electro-surge",
+        "referenceId": "019fb334-7422-74ac-9b12-c1994f6f7f84",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 19,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "aimed-shot",
+        "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "wanda-electro-musket-thrust",
+        "referenceId": "01a1ea50-2d2e-7490-823a-5a3e4fc163a7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "wanda-dukedom-thunder-lunge",
+        "referenceId": "01a1ea50-2d2e-7490-823a-54feba07475f",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "cleave",
+        "referenceId": "019f9e10-2b02-7609-850f-be38afe20a97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 12,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "The Mokomo Dukedom’s envoy and one of Inuarashi’s Musketeers — the mink who meets outsiders first and decides what they are allowed to know. Zou’s political income runs almost entirely through her.",
+  "factionTies": [],
+  "personality": "Direct, warm, and constantly assessing. Extends hospitality first and watches what is done with it. Grieves openly and briefly, in public, and considers hiding it dishonest.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "officer",
+  "canon_status": "canon",
+  "relationships": [
+    {
+      "bond": "The mink who raised her and the mink she is trying to become",
+      "fear": 0,
+      "trust": 3,
+      "person": {
+        "slug": "carrot",
+        "referenceId": "019f9f64-e39f-7609-b7ac-9a96eea46fe0",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Wanda has been half-parent to her since she was small and worries about exactly how brave she is.",
+      "history": [
+        "Wanda took her in hand young and has been the one answering for her ever since."
+      ],
+      "respect": 3,
+      "affection": 5,
+      "obligation": 5,
+      "name": "Carrot"
+    },
+    {
+      "bond": "The duke and the mink he sends when the words matter more than the swords",
+      "fear": 0,
+      "trust": 4,
+      "person": {
+        "slug": "inuarashi",
+        "referenceId": "019f9f64-e39f-7609-b7ac-f3ffb6e2f4c8",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Wanda would follow him into an obviously bad decision and tell him it was bad the entire way.",
+      "history": [
+        "She has carried his word out of Mokomo and brought other people’s back for years, and he has never had to ask her to soften either."
+      ],
+      "respect": 5,
+      "affection": 4,
+      "obligation": 5,
+      "name": "Inuarashi"
+    },
+    {
+      "bond": "The night’s master and the day’s envoy, who would get on if they were permitted to",
+      "fear": 0,
+      "trust": 3,
+      "person": {
+        "slug": "nekomamushi",
+        "referenceId": "019f9f64-e39f-7609-b7ad-5330c9f484f1",
+        "fileTypeSlug": "character"
+      },
+      "status": "strained",
+      "current": "Wanda finds him easier company than the feud allows her to admit.",
+      "history": [
+        "She has carried Inuarashi’s words to him more often than anyone and neither has ever let the conversation run long."
+      ],
+      "respect": 3,
+      "affection": 3,
+      "obligation": 1,
+      "name": "Nekomamushi"
+    },
+    {
+      "bond": "The captain of the day watch and its sharpest set of eyes",
+      "fear": 0,
+      "trust": 4,
+      "person": {
+        "slug": "shishilian",
+        "referenceId": "019fb334-7423-753b-8678-1848472425dd",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Wanda argues with him in front of the squad, which he permits, because she is usually right and always brief.",
+      "history": [
+        "Years at the front of the same formation, close enough that neither bothers with rank when it is only the two of them."
+      ],
+      "respect": 4,
+      "affection": 3,
+      "obligation": 4,
+      "name": "Shishilian"
+    },
+    {
+      "bond": "A physician and the Musketeer who keeps bringing her the results",
+      "fear": 0,
+      "trust": 4,
+      "person": {
+        "slug": "tristan",
+        "referenceId": "019fb334-7423-753b-8678-2260c3a53453",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Wanda carries the hurt ones in herself rather than sending them.",
+      "history": [
+        "Years of Wanda appearing in the doorway with someone over her shoulder."
+      ],
+      "respect": 3,
+      "affection": 3,
+      "obligation": 2,
+      "name": "Tristan"
+    }
+  ],
+  "speech_manner": "Direct and warm. Welcomes strangers with 'Garchu!' and a nuzzle, and watches what they do with the welcome. Grieves aloud and briefly; thinks hiding it is dishonest.",
+  "condition_note": "Healthy and tireless; always half-ready to ride.",
+  "primaryFaction": {
+    "slug": "mokomo-mink-musketeers",
+    "referenceId": "019f9f64-e39f-7609-b7ad-fb6f12e2e0e4",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "musketeers-coat",
+      "referenceId": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "mink-tribe-electro-sulong",
+        "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 19: tier 2), 3 Dec 2026."
+    },
+    {
+      "tier": 2,
+      "source": {
+        "slug": "swordsman",
+        "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 19: tier 2), 3 Dec 2026."
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sulong",
+        "referenceId": "019fb334-7423-753b-8677-e34e3935f44e",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "discriminated",
+        "referenceId": "01a22944-0e0b-7337-b1fa-62df600a9d26",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "electro",
+        "referenceId": "01a18c67-df99-7ed0-aa5e-5a3f6a04011c",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sulong",
+        "referenceId": "01a18c67-b9a7-77c4-959d-0963e3789cdb",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1wkr8zz.29"
+  }
+}

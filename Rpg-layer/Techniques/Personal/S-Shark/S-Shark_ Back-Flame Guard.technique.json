@@ -1,0 +1,76 @@
+{
+  "$craft": {
+    "referenceId": "9386de49-0e0d-5bf7-ae4b-f9bafb989762",
+    "settings": {
+      "contextVisibility": "hidden"
+    }
+  },
+  "key": "s-shark-back-flame-guard",
+  "core": "boost",
+  "mode": "technique",
+  "name": "S-Shark: Back-Flame Guard",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4de2bfa3-6547-42a7-8714-05747099c565"
+  },
+  "owner": {
+    "slug": "s-shark",
+    "referenceId": "5d8dafdf-c7bd-5f3e-a28b-44f9fc0416c2",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Support Action. Self only. Grant Iron Defense rank 3 and Resistant rank 1 for three rounds including activation; these grants cost 12 SP and require personal Core Power at least 6. This Boost replaces any existing Boost. Pay the computed Stamina cost. The listed Defense and Resistance bonuses are the entire benefit; this entry does not grant absolute invulnerability.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "source": {
+    "slug": "seraphim-body",
+    "referenceId": "196191a2-96c7-5c11-9731-a0b5e29e6994",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "seraphim-body",
+      "referenceId": "196191a2-96c7-5c11-9731-a0b5e29e6994",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "based_on": {
+    "slug": "brace",
+    "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+    "fileTypeSlug": "technique"
+  },
+  "attribute": "guts",
+  "modifiers": [],
+  "core_power": 6,
+  "description": "The flame at the back burns steadily while the body holds its ground.",
+  "flaw_grants": [],
+  "plain_words": "The flame at the back burns steadily while the body holds its ground. Use the printed action, opposed roll and cost; pay Stamina even if the attempt misses.",
+  "source_page": 79,
+  "requirements": "Requires the subject to have been born and constructed, its functioning body and actual access to the stated power or equipment. A design record supplies no actor or current abilities.",
+  "skill_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction.",
+  "minimum_core_power": 6
+}

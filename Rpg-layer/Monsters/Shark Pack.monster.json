@@ -1,0 +1,69 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd39-029650bef5f4"
+  },
+  "haki": false,
+  "name": "Shark Pack",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/601f3ebb-fb1a-48b9-923b-3213f72b780b",
+    "generation": {
+      "prompt": "A ravenous pack of ordinary gray reef sharks erupts through blood-dark seawater around a sinking ship, the largest lunging toward the viewer with jaws agape, rows of serrated teeth catching the light as its muscular body twists beneath the foaming surface. Two more sharks circle close behind, their dorsal fins cutting the waves and pale eyes fixed on the injured prey below. Dynamic low-angle underwater encounter composition, with bubbles, torn rigging, and drifting splinters suggesting the wreck above—no humans in focus. Premium dark anime adventure illustration: controlled bold black ink linework, expressive sharp silhouettes, rich cel-shading, restrained painted transitions, tactile matte skin and wet highlights. Cold midnight blues and charcoal water contrast with muted gray bodies and small crimson blood trails; a hard, directional shaft of moonlit light slices through the murk, with deep moody edges and suspended debris. Vivid, tense, predatory action.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 5,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Wild Boar Herd.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Attacks anything in the water and anything bleeding first. Ignores those who stay on deck.",
+  "keywords": [
+    "generic",
+    "shark",
+    "sharks",
+    "sea beast",
+    "pack"
+  ],
+  "npc_type": "swarm",
+  "attributes": {
+    "guts": 6,
+    "mind": 2,
+    "spirit": 3,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "shark-pack-feeding-frenzy",
+        "referenceId": "01a20ded-09e1-7302-932c-bdfeb9a7d73c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Ordinary sharks drawn to blood or a sinking ship, in any sea. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "pierce"
+}

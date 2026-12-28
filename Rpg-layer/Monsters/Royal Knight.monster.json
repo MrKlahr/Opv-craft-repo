@@ -1,0 +1,89 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-fbcbb1439add"
+  },
+  "haki": false,
+  "name": "Royal Knight",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/6803eeeb-7a7c-49ea-a1f2-06b3d4a8c097",
+    "generation": {
+      "prompt": "A formidable Royal Knight charges through smoke and flying grit, a heavily armored elite soldier sworn to defend the crown. Show the knight in a dynamic three-quarter, low-angle mid-strike pose, driving a long lance toward the viewer while bracing behind a broad shield; full sealed helm, layered steel plate, worn leather joints, and a plain deep-crimson cloak, with no faction emblems or readable text. Their imposing silhouette feels disciplined and resolute, not monstrous. One or two armored guards surge behind through the haze as civilians flee toward shelter in the distance, underscoring the knight’s protective duty. Dark, battle-scarred island stronghold at night; sparks and dust catch sharp amber key light against cool blue-black shadows. Premium modern pirate-adventure anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte metal and fabric, coherent directional lighting, dramatic action energy, crisp foreground detail and moody dark edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 14,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Cipher Pol Field Agent.\n\nNamed member: Uholisia (Niho Navy), level 12 on her own, fights with this level 14 block (2 levels up). The GM uses the block for her.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights for the crown first and their own life second. Accepts an honourable duel. Protects civilians even in a losing fight.",
+  "keywords": [
+    "generic",
+    "knight",
+    "royal guard",
+    "soldier",
+    "kingdom",
+    "elite"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "royal-knight-lance-of-the-realm",
+        "referenceId": "01a20ded-09e1-7302-932c-b4beb1976648",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "The sworn elite of some kingdom's army on any island: armoured, honour-bound and well trained. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "members": [
+    {
+      "npc": {
+        "slug": "uholisia",
+        "referenceId": "01a2367e-7502-70e8-919f-1a3cfe594f6b",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Uholisia",
+      "note": "Niho Navy leader's daughter; muscular brawler who beat Sai. Level 12 alone; fights as this level 14 block."
+    }
+  ]
+}

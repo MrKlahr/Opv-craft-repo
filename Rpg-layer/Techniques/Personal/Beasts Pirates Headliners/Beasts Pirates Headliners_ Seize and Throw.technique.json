@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "01a23723-0e78-73f4-9b23-644184459200"
+  },
+  "key": "beasts-pirates-headliners-seize-and-throw",
+  "core": "weaken",
+  "haki": false,
+  "mode": "technique",
+  "name": "Beasts Pirates Headliners: Seize and Throw",
+  "effect": "Use one Support action. Oppose d10 + muscle with the defender's matching Active Attribute or a legal defensive substitution. \n\nFlaws worth up to Core Power in Skill Points.\n\nOn a hit, for 3 rounds: Slow 2, Impaired Evasion 1.\n\nImmobilize: A hit stops the target moving until they break free.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "none",
+  "description": "Jaws, claws or coils grab the target; it cannot move until free.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 2
+    },
+    {
+      "flaw": {
+        "slug": "impaired-evasion",
+        "referenceId": "562456e0-4aa0-554d-82b0-7338f6fbf290",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** Jaws, claws or coils grab the target; it cannot move until free.\n\n**How to use it:** Spend your Support action and pay Stamina.\n\n**The details:**\n- Flaws worth up to Core Power in Skill Points\n- Slow 2, Impaired Evasion 1 for 3 rounds\n- Immobilize: A hit stops the target moving until they break free.\n",
+  "requirements": "Beasts Pirates Headliners' personal Technique.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "variant_limits": [],
+  "adaptation_notes": "Named-Monsters block Technique (2 Dec 2026, briefs/named-monsters-plan.md), built with Build Technique's rules.",
+  "variant_modifiers": [],
+  "minimum_core_power": 1
+}

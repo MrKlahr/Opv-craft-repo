@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019eeddc-588d-7f70-85c0-fcbc1deb9815"
+  },
+  "key": "chiyu-chiyu-no-mi-heal-heal-fruit",
+  "core": "healing",
+  "mode": "technique",
+  "name": "Soothing Palm",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9ac12948-d1a2-45d0-bedc-cde598f277f4"
+  },
+  "effect": "Support Action. A willing target restores 9 + 3 × personal Core Power + ceil(Spirit / 2) Health, capped at maximum. An unwilling target can resist as a Weaken. Limits cannot lower Stamina cost below 2. This uses the printed Value formula, as documented in the edition rulings.\n\nLimit: The user cannot be a target of this Healing Technique.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "ally-limit",
+      "rank": 1,
+      "condition": "The user cannot be a target of this Healing Technique.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "chiyu-chiyu-no-mi-heal-heal-fruit",
+      "referenceId": "019fbf28-3f2b-7353-9b44-78089c55fba9",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 2,
+  "description": "A Paramecia-type Devil Fruit that grants the power to heal others through physical touch. The user can transfer life force into wounded allies, closing wounds and mending flesh. However, the user briefly feels the echo of the pain they are healing — a sharp, phantom ache that passes in seconds. Cannot heal self. Active — Soothing Palm: Touch an adjacent creature to remove one minor condition (stun, daze, exhaustion). No psychic backlash.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You heal another character by touching them, transferring life force to close wounds.\n\n**How to use it:** Your Support action, costing 2 Stamina.\n\n**The details:**\n- A willing target regains Health equal to 9 + 3 × your Core Power + half your Spirit. Example: Core Power 2 and Spirit 8 gives 9 + 6 + 4 = 19 Health. Capped at their maximum.\n- You cannot use it on yourself.\n\n**Good to know:** You feel a brief phantom echo of the pain you heal — just flavor, no mechanical penalty. Requires the Chiyu Chiyu Fruit. The description also mentions a minor touch to cure one small condition (like daze); ask the GM how that part plays out.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Chiyu Chiyu no Mi (Heal-Heal Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. This build restores Health only. It does not also clear conditions, restore Stamina, increase damage or grant free regeneration. Those require separate paid Skills/Techniques.",
+  "minimum_core_power": 1
+}

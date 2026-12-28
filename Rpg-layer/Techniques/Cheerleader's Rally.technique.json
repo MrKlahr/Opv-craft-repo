@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "019f70bb-ed3f-726c-8be6-a2269ae59c89"
+  },
+  "key": "cheerleader-s-rally",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Cheerleader's Rally",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f0831b1e-cfaf-406a-9b9b-d446c8fb7e02"
+  },
+  "effect": "Support Action. Grant Physical Attacker rank 1 for three rounds including activation. The purchased grants cost 6 SP, so personal Core Power must be at least 3. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "description": "Porche raises her pom-poms and launches into an energetic cheer routine, her voice ringing across the arena. Allies who hear it feel a surge of confidence — their morale lifted by her infectious enthusiasm. In the Davy Back Fight, she uses this to keep the crew's spirits high during grueling events. The effect is temporary but potent: allies fight harder, move faster, and believe in victory just a little more because Porche believes it first.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Porche launches into an energetic cheer and gives nearby allies a surge of fighting spirit.\n\n**How to use it:** Your Support action, costing 10 Stamina.\n\n**The details:**\n- Affects allies in a small area (radius 1 square around the target point).\n- Grants them the **Physical Attacker** rank-1 effect for 3 rounds, including the round you use it.\n- A new Boost replaces the previous one — they don't stack.\n\n**Good to know:** Costs a lot of Stamina, and your Core Power must be high enough to grant it. Great to pop before a big push.",
+  "source_page": 79,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. The battlefield build uses its stated Valor area. Island-scale reshaping is a separate established scene objective, never unlimited automatic combat damage.",
+  "minimum_core_power": 3
+}

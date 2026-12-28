@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f34ed-833e-7b10-aa8d-7029d595c916"
+  },
+  "key": "hakoku-warrior-s-cry",
+  "core": "ultimate-damage",
+  "mode": "technique",
+  "name": "Hakoku — Warrior's Cry",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d6ffe863-e961-4e53-a83c-48291beec3b6"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "wind",
+  "description": "The giant inhales until their chest swells like a bellows, then releases everything in a single earth-shattering roar. The shockwave tears through the air, uprooting trees, shattering stone, and hurling enemies backward. This is the war cry of Elbaf — no weapon needed, just the breath of a warrior. Dorry and Brogy have used this technique against each other countless times over the last century, and the jungle still hasn't recovered.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You unleash a giant's earth-shaking roar — a shockwave that tears through enemies in a straight line in front of you, then splashes into the squares around that line.\n\n**How to use it:** Spend your Attack for the turn and 18 Stamina. As an Ultimate, you can only use it once per scene and only after earning an Ultimate slot.\n\n**The details:**\n- Line of 4 squares from you, plus 1 square around that line. Allies in the way get caught too.\n- Roll d10 + Muscle; each target rolls to defend. Match or beat them to hit.\n- Damage: 72 + your Strength attack score, minus each target's Defense.\n\n**Good to know:** You pay the Stamina even if you miss. Flying enemies can be hit. Numbers shown use your learned Core Power of 6.",
+  "source_page": 94,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

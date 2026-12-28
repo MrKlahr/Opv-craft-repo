@@ -1,0 +1,73 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-b40a20a1224a"
+  },
+  "name": "SWORD Operative",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0cbd7b98-0203-454d-98fb-7da37bcfd671"
+  },
+  "level": 16,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Works alone or in pairs, avoids identification, and will abandon a mission rather than be exposed.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "aimed-shot",
+        "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A Marine operating off the books — officially resigned, actually deployed, in an organisation the Marines will deny exists.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "home": [
+    {
+      "slug": "marineford",
+      "referenceId": "019ec255-d054-71c8-a3e3-c6f1f23c6a07",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "haki": true
+}

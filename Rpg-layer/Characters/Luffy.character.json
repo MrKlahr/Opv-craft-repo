@@ -1,0 +1,669 @@
+{
+  "$craft": {
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "metadata": {
+      "playable": true,
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hp": 240,
+  "name": "Luffy",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "Find the One Piece. Become King of the Pirates. Gather a crew of incredible people and sail to the end of the Grand Line. Honor Shanks' promise by returning the straw hat as a great pirate.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Ravenous appetite for meat — must eat now, even mid-fight"
+    },
+    {
+      "flaw": {
+        "slug": "oblivious",
+        "referenceId": "f6d20e94-f381-5858-970f-ea32d852c06b",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "non-proficient",
+        "referenceId": "b4ba769e-b1dc-5136-bff1-b8e4ba90dbf5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Knowledge"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "His normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "gear-second",
+      "kind": "power",
+      "name": "Gear Second",
+      "awakened": false,
+      "form_file": {
+        "slug": "gear-second-luffy",
+        "referenceId": "01a1e485-a32e-70c9-a387-9acafbb54a85",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "gear-fourth-boundman",
+      "kind": "power",
+      "name": "Gear Fourth: Boundman",
+      "awakened": false,
+      "form_file": {
+        "slug": "gear-fourth-boundman-luffy",
+        "referenceId": "01a1e485-a354-7348-863e-4ee7fb709de5",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "gear-fourth-snakeman",
+      "kind": "power",
+      "name": "Gear Fourth: Snakeman",
+      "awakened": false,
+      "form_file": {
+        "slug": "gear-fourth-snakeman-luffy",
+        "referenceId": "01a1e485-a37b-7072-b9e1-470ca779fae5",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "gear-fifth",
+      "kind": "power",
+      "name": "Gear Fifth",
+      "awakened": false,
+      "form_file": {
+        "slug": "gear-fifth-luffy",
+        "referenceId": "01a1e485-a3bf-770c-92d7-9a8ab484ab99",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "After the two years",
+      "awakened": false,
+      "form_file": {
+        "slug": "after-the-two-years-luffy",
+        "referenceId": "01a1e485-a3e5-73ce-a233-1e90a97c8516",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "lucy",
+      "kind": "identity",
+      "name": "Lucy",
+      "notes": "",
+      "trigger": "A gladiator's helmet and a false beard at the Corrida Colosseum",
+      "awakened": false,
+      "real_name": "Luffy",
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f08ef-9232-70ec-a63f-5162580bb444/images/aacf16cc-9852-46cd-8381-9d83e10c1c29",
+    "focalPoint": {
+      "x": 0.46920497276966844,
+      "y": 0.003538179598476837
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/613cab2f-47bb-40de-8542-2c35ded06a49"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f4c9f0c9-28c8-427c-a5ac-7a11557596c8"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a725b035-f300-4dcf-88ed-6c3fe9661775"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7fef00fd-b56e-45b8-8597-2fb217071830"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f3686a1b-36b0-4cec-9a10-de22f3a568ee"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f37dc64c-e5df-453d-a465-683c3792c7e6"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0d9a2adf-b6ff-4fe9-b554-757ebaba4e99"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/311f595f-6121-4ce8-87aa-91eca7b14290"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cb9ebdad-8c14-4a29-80a7-4da581d86ceb"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d50cd92b-8e73-4f21-9101-d312b6cc396f"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/014b6a3b-e7e5-4d59-81d9-941ead6d3925"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/227983e7-5404-453a-a7d5-2fcd23c0a741"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/47fdbdb9-cee1-4b41-a022-a53903147cda"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3a8f53da-ac2e-40a5-99ca-5d1e7c5a1c4b"
+  },
+  "level": 3,
+  "notes": "",
+  "valor": 0,
+  "voice": "78a495fdbb39",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "captains-orders",
+        "referenceId": "01a23352-256b-721a-a98b-17fda4a6ae60",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fast-healing",
+        "referenceId": "8dd6bbc3-740f-51ee-85a2-ca85e92fe4b0",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "crisis",
+        "referenceId": "a0d1c726-edaa-59c9-8da4-b0f53f4fb889",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "duel",
+        "referenceId": "0a1e9e68-117a-5039-ab15-15b2bc225c7e",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Rubber body combat",
+    "Incredible endurance",
+    "Fearless improvisation",
+    "Natural leadership"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 500,
+    "currency": "Beri"
+  },
+  "epithet": "Straw Hat",
+  "profile": {
+    "origin": "Foosha Village",
+    "aliases": [
+      "Monkey D. Luffy"
+    ],
+    "heightCm": 172,
+    "weightKg": 60,
+    "birth_year": 1505
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "gomu-gomu-no-mi-rubber-rubber-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-24331c9722d4",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "will-of-d",
+      "referenceId": "019fbf28-3f2b-7353-9b44-a86b075b7d10",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 50,
+  "equipped": {
+    "worn": {
+      "slug": "straw-hat",
+      "referenceId": "019f0aef-23cc-75d0-9cbe-9a19925887b4",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": null
+  },
+  "keywords": [
+    "rubber",
+    "captain",
+    "east-blue"
+  ],
+  "npc_type": "normal",
+  "crew_role": [
+    "Captain"
+  ],
+  "inventory": [
+    {
+      "item": {
+        "slug": "straw-hat",
+        "referenceId": "019f0aef-23cc-75d0-9cbe-9a19925887b4",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Rowing a tiny boat out of Foosha Village's bay, alone, with no crew and no map, chasing the dream he promised Shanks.",
+  "appearance": "A lean, wiry young man with a wide, irrepressible grin and round dark eyes that shine with reckless joy. His skin is sun-tanned. A thin scar under his left eye curves like a crescent. His black hair is short and wild, sticking out from beneath a worn straw hat with a red ribbon — his most treasured possession. He wears an open red vest, blue shorts, and sandals. He moves with loose, rubbery confidence, as if the world is his playground.",
+  "attributes": {
+    "guts": 9,
+    "mind": 3,
+    "spirit": 8,
+    "agility": 3,
+    "strength": 8
+  },
+  "background": "Born in Foosha Village on Dawn Island and handed to the mountain bandit Curly Dadan to raise, at the arrangement of his grandfather — Marine Vice Admiral Monkey D. Garp, who intended to make a Marine of him and applied that intention with his fists.\n\nThe year that decided everything was the year the Red-Hair Pirates used Foosha as a port. Luffy spent it underfoot in Shanks's crew, demanding to be taken along and being refused. He ate the Gomu Gomu no Mi out of their treasure without knowing what it was, and lost the ability to swim in exchange for a body that does not break the way bodies break.\n\nThen the bandit Higuma took him out to sea to drown him, a Sea King came, and Shanks came after him and lost an arm doing it. Shanks put his straw hat on Luffy's head on the shore afterwards and told him to return it when he had become a great pirate. That was ten years ago. It is not a keepsake — it is an outstanding debt, and the entire voyage is the repayment.\n\nHe left Dawn Island at seventeen in a boat barely bigger than himself, with no crew, no navigator, no map, and no doubt whatsoever.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "gum-gum-pistol",
+        "referenceId": "019ef3d9-77fd-7be8-88e8-88eab61feb0e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "gum-gum-rocket",
+        "referenceId": "019ef3da-2f1f-7690-abd4-1d30239e4641",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "gum-gum-bazooka",
+        "referenceId": "019ef3d9-a8ff-7614-8dee-3493b9713c3f",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "gum-gum-whip",
+        "referenceId": "01a1b65b-397d-7a28-a9b5-a735e0bb103f",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "A 17-year-old boy from Foosha Village who set out to sea in a tiny boat, chasing a dream. He ate the Gomu Gomu no Mi as a child — a Devil Fruit that turned his body into rubber. He carries a worn straw hat given to him by the pirate Red-Haired Shanks, with a promise: return it when you're a great pirate.",
+  "factionTies": [],
+  "image_brief": {
+    "portrait_prompt": "A lean, wiry 17-year-old pirate captain with sun-tanned skin, a wide irrepressible grin, and a thin crescent-shaped scar under his left eye. Short wild black hair pokes from beneath a worn straw hat with a red ribbon. Open red vest, blue shorts, sandals. Loose, rubbery, confident stance — the world is his playground. Chest-up, three-quarter view, dynamic energy. High-end anime style, bold black lineart, cel-shading, dramatic key light, warm saturated palette, sun-drenched nautical backdrop with soft bokeh."
+  },
+  "personality": "Relentlessly cheerful, recklessly brave, and magnetically loyal. Luffy follows his gut and his appetite in equal measure. He appoints friends in seconds, forgives enemies who earn it, and charges headlong into danger with a laugh. Simple-minded but not stupid — he understands people better than he lets on.\n\nLuffy doesn't understand money. He eats what he wants and assumes someone else will pay.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "crew",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "The bandit who raised him under protest",
+      "fear": 0,
+      "name": "Dadan",
+      "trust": 3,
+      "person": {
+        "slug": "dadan",
+        "referenceId": "019fae64-58f5-7079-8f89-49abbc5a080a",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Luffy treats her as furniture he is fond of. He would be genuinely surprised to learn she worried.",
+      "history": [
+        "Garp dumped him on her mountain bandits and made her raise him under threat; she complained for ten years and fed him anyway."
+      ],
+      "respect": 1,
+      "affection": 3,
+      "obligation": 1
+    },
+    {
+      "bond": "Father and son who have never spoken",
+      "fear": 0,
+      "name": "Dragon",
+      "trust": 0,
+      "person": {
+        "slug": "dragon",
+        "referenceId": "019f9f64-e39f-7609-b7ad-4be3134a5157",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Luffy knows the name and nothing else, and has never once been curious enough to chase it. He is not withholding — it genuinely does not occupy him.",
+      "history": [
+        "Dragon left before the boy could remember him and has never explained himself; Luffy learned the man was his father from Garp, in passing, and asked no follow-up questions."
+      ],
+      "respect": 0,
+      "affection": 0,
+      "obligation": 0
+    },
+    {
+      "bond": "Grandfather and grandson, on opposite sides of the same law",
+      "fear": 3,
+      "name": "Garp",
+      "trust": 4,
+      "person": {
+        "slug": "garp",
+        "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Luffy is frightened of him in a way he is of nobody else and loves him without complication. He does not expect the badge to matter and has never thought it through.",
+      "history": [
+        "Garp raised him in the mountains by leaving him with bandits and returning to beat the softness out of him, intending a Marine; the boy chose pirate anyway and Garp has never stopped visiting."
+      ],
+      "respect": 3,
+      "affection": 5,
+      "obligation": 1
+    },
+    {
+      "bond": "Sworn brothers, sake drunk in the woods",
+      "fear": 0,
+      "name": "Ace",
+      "trust": 5,
+      "person": {
+        "slug": "ace",
+        "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Luffy is uncomplicatedly proud of him and assumes he is unbeatable. He does not worry about Ace and it has never occurred to him to.",
+      "history": [
+        "Raised together under the mountain bandits; they exchanged sworn-brother cups with Sabo as children and Ace spent years beating on him before deciding he was worth protecting."
+      ],
+      "respect": 5,
+      "affection": 5,
+      "obligation": 3
+    },
+    {
+      "bond": "The third brother, believed dead for ten years",
+      "fear": 0,
+      "name": "Sabo",
+      "trust": 5,
+      "person": {
+        "slug": "sabo",
+        "referenceId": "019f9f64-e39f-7609-b7ad-784b527093b9",
+        "fileTypeSlug": "character"
+      },
+      "status": "distant",
+      "current": "Luffy believes Sabo is dead and has folded the grief away where it does not slow him down. He says the name easily and rarely.",
+      "history": [
+        "The third of the sworn brothers; his boat was shelled by a Celestial Dragon as he sailed out of Goa Kingdom, and both surviving brothers have believed him dead ever since."
+      ],
+      "respect": 4,
+      "affection": 5,
+      "obligation": 3
+    },
+    {
+      "bond": "The straw hat is a loan against a promise",
+      "fear": 0,
+      "name": "Shanks",
+      "trust": 5,
+      "person": {
+        "slug": "shanks",
+        "referenceId": "019f9f64-e39f-7609-b7ad-920002bd6e1b",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Luffy measures himself against Shanks constantly and would not admit it. The hat is not a keepsake, it is a debt with a date on it, and he intends to hand it back in person.",
+      "history": [
+        "Ten years before the story, Shanks and his crew wintered in Foosha Village. He lost an arm to a Sea King saving Luffy, and left him the straw hat with an instruction to return it when he had become a great pirate."
+      ],
+      "respect": 5,
+      "affection": 5,
+      "obligation": 5
+    },
+    {
+      "bond": "The barmaid who fed him for free and never told him off",
+      "fear": 0,
+      "name": "Makino",
+      "trust": 5,
+      "person": {
+        "slug": "makino",
+        "referenceId": "019fae64-58f5-7079-8f89-6192fe42eecc",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Luffy trusts her without qualification and would come back to that bar for no reason at all.",
+      "history": [
+        "She ran the bar in Foosha Village through his whole childhood, fed him on credit that was never called in, and was the one adult who took his declarations seriously."
+      ],
+      "respect": 3,
+      "affection": 4,
+      "obligation": 1
+    }
+  ],
+  "speech_manner": "Loud, cheerful, blunt, and impulsive. Speaks in short, simple declarations ('I'm gonna go get him!', 'That guy sounds like a jerk!'), never shrewd observations about people's unspoken motives or probing questions. He doesn't ask permission, weigh options, or debate plans — he announces what he's doing and starts moving. Steers conversations toward food, adventure, and whether someone is joining his crew. Ticks: laughs at danger; says people's names with excitement; announces his own actions ('I'm going to eat now!'). Goes quiet only when he's seriously angry. He calls Garp “Grandpa,” his sworn brothers “Ace” and “Sabo” and his guardian “Dadan,” and only speaks of Dragon as “my dad” after Garp tells him who he is.",
+  "condition_note": "Sunburned, grinning, and in perfect health.",
+  "primaryFaction": {
+    "slug": "straw-hat-pirates",
+    "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+    "fileTypeSlug": "faction"
+  },
+  "source_mastery": [
+    {
+      "tier": 1,
+      "source": {
+        "slug": "gomu-gomu-no-mi-rubber-rubber-fruit",
+        "referenceId": "019f9ec3-2370-75c8-a4c4-24331c9722d4",
+        "fileTypeSlug": "kit"
+      },
+      "unlocked_day": "1",
+      "milestone_note": "Innate — granted with the Fruit before play. Tier 2 milestone (a hit that should have ended you — and you stood up anyway) not yet earned in play."
+    },
+    {
+      "tier": 1,
+      "source": {
+        "slug": "will-of-d",
+        "referenceId": "019fbf28-3f2b-7353-9b44-a86b075b7d10",
+        "fileTypeSlug": "kit"
+      },
+      "unlocked_day": "1",
+      "milestone_note": "Heritage. Inherited Will (once per arc, narrative) available from Tier 1."
+    }
+  ],
+  "conversion_notes": "",
+  "dream_milestones": [
+    {
+      "key": "beat-a-warlord",
+      "done": false,
+      "step": "Defeat a Warlord of the Sea"
+    },
+    {
+      "key": "reach-the-new-world",
+      "done": false,
+      "step": "Reach the New World with the whole crew"
+    },
+    {
+      "key": "beat-an-emperor",
+      "done": false,
+      "step": "Defeat one of the Four Emperors"
+    }
+  ],
+  "temporary_effects": [],
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "links": {
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "final-attack",
+        "referenceId": "79339fb4-39ac-53c1-806f-d46ebed9d8a2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "gear-fifth",
+        "referenceId": "01a230cf-1480-7204-a1c9-5f64ff0a7ae2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "gear-fourth",
+        "referenceId": "01a230cf-1480-7204-a1c9-60535564c8c6",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "gear-second",
+        "referenceId": "01a230cf-1480-7204-a1c9-65937990520c",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "rubber-body",
+        "referenceId": "01a1a868-28bd-78b4-bfcc-84058dbaf303",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1bggc26.25"
+  }
+}

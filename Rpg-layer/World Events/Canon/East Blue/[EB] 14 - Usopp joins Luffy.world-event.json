@@ -1,0 +1,82 @@
+{
+  "$craft": {
+    "referenceId": "01a27a72-54af-731e-a666-5b05248924c3"
+  },
+  "name": "[EB] 14 - Usopp joins Luffy",
+  "saga": "east-blue",
+  "causes": [
+    {
+      "status": "intact",
+      "evidence": "Check the live character files, commitments, whereabouts and actual offer and acceptance.",
+      "condition": "Usopp can leave safely and chooses to go to sea. He can set out on his own."
+    },
+    {
+      "status": "intact",
+      "evidence": "Check the live character files, commitments, whereabouts and actual offer and acceptance.",
+      "condition": "Usopp and Luffy meet along a route each can reach. Luffy offers a berth and Usopp freely accepts."
+    },
+    {
+      "status": "intact",
+      "evidence": "Check the live character files, commitments, whereabouts and actual offer and acceptance.",
+      "condition": "If Kuro has already lost and Kaya is safe, a later meeting on Usopp’s own voyage still counts. The Going Merry and the fate of the Usopp Pirates are separate decisions."
+    }
+  ],
+  "status": "scheduled",
+  "subject": {
+    "slug": "usopp",
+    "referenceId": "019f139f-b33f-7bfc-aa8b-684d47d1f581",
+    "fileTypeSlug": "character"
+  },
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "authority": "canon",
+  "start_day": 14,
+  "event_role": "scheduled-world",
+  "description": "Check whether Usopp has chosen this affiliation.",
+  "schedule_type": "one_time",
+  "world_changes": [
+    {
+      "change": "joins_faction",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "primary": true,
+      "character": {
+        "slug": "usopp",
+        "referenceId": "019f139f-b33f-7bfc-aa8b-684d47d1f581",
+        "fileTypeSlug": "character"
+      }
+    }
+  ],
+  "authoring_notes": "",
+  "next_occurrence": 14,
+  "resolution_notes": "Away from the player it happens on its day once the event before it has happened. With the player, or when play changed the people or that event, Do First asks for a ruling. Another crew, a gift or no invitation from the player does not settle it.",
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "eb-12-kuros-attack",
+      "referenceId": "019f8b77-e760-7bd4-9961-3646cb65a781",
+      "fileTypeSlug": "world-event"
+    }
+  ]
+}

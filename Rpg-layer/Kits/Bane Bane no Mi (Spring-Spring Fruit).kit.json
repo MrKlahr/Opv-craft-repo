@@ -1,0 +1,132 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec3-2370-75c8-a4c4-12c4ce8354f5",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Bane Bane no Mi (Spring-Spring Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/27d6ed56-b94b-4c43-bc50-d6bc35b6a390"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "spring-snipe",
+      "referenceId": "019f501d-43d7-7b60-8a7d-4e8614506583",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "spring-death-knock",
+      "referenceId": "019f501d-43d6-720c-9ae5-041f33871926",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Bane Bane no Mi (Spring-Spring Fruit) - Paramecia. Transforms legs into springs for devastating ricochet attacks.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. A spring needs a solid surface to push against — flat footing is the power's strength, and a foe who denies it takes the ricochet away.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Cross a gap or a deck no ordinary step could — ricochet where the field ends.",
+      "unlocks": "Skill Practiced Flow (Coiled Economy)"
+    },
+    {
+      "tier": 3,
+      "earns": "Turn the whole battlefield into your launcher — bounce off walls, masts and faces.",
+      "unlocks": "Skill Swift Step"
+    },
+    {
+      "tier": 4,
+      "earns": "Land a spring-loaded kick that rearranges a fight on contact.",
+      "unlocks": "Skill Deeper Power (Death Knock)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Bane Bane)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Ricochet Kick"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Ricochet Kick"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Coiled Economy",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "swift-step",
+        "referenceId": "6318c2b0-addb-5612-a2bc-9c5bf37b14d4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Death Knock",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Bane Bane",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "launching-attack"
+  ]
+}

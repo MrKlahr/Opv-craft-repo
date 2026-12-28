@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "e6734257-ff55-5c3f-a3eb-5d644952a902",
+    "settings": {
+      "contextVisibility": "hidden"
+    }
+  },
+  "key": "s-hawk-palm-laser",
+  "core": "damage",
+  "mode": "technique",
+  "name": "S-Hawk: Palm Laser",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2f653000-45a5-48e8-bf68-bb0232c70a61"
+  },
+  "owner": {
+    "slug": "s-hawk",
+    "referenceId": "1d153a2f-6130-5a19-a49f-116f8229c974",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.\n\nRange: 4 spaces. This is one Energy attack; the beam grants no additional hit, automatic penetration, ignition or explosion.",
+  "limits": [],
+  "source": {
+    "slug": "seraphim-body",
+    "referenceId": "196191a2-96c7-5c11-9731-a0b5e29e6994",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "seraphim-body",
+      "referenceId": "196191a2-96c7-5c11-9731-a0b5e29e6994",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 5,
+  "damage_type": "fire",
+  "description": "A narrow beam burns a straight bright track from the palm toward one target.",
+  "flaw_grants": [],
+  "plain_words": "A narrow beam burns a straight bright track from the palm toward one target. Use the printed action, opposed roll and cost; pay Stamina even if the attempt misses.",
+  "source_page": 80,
+  "requirements": "Requires the subject to have been born and constructed, its functioning body and actual access to the stated power or equipment. A design record supplies no actor or current abilities.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction.",
+  "minimum_core_power": 1
+}

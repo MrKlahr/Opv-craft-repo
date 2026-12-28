@@ -1,0 +1,138 @@
+{
+  "$craft": {
+    "referenceId": "019fae94-624e-70ef-89e8-0b847eace264",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Bata Bata no Mi (Butter-Butter Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/58a6892a-e8d1-4122-8122-b62c2fd69fec"
+  },
+  "notes": "Galette holds it. It is the least frightening fruit in the family and one of the hardest to fight.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "bata-bata-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "bata-bata-slick-field",
+      "referenceId": "019fae94-624e-70ef-89e7-718aca212e43",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "bata-bata-butter-bind",
+      "referenceId": "019fae94-624d-7698-b584-51ff1dc3a263",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "bata-bata-butter-shield",
+      "referenceId": "019fae94-624e-70ef-89e7-6d92764916f3",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Bata Bata no Mi (Butter-Butter Fruit) — Paramecia. The user creates and controls butter: as a lubricant that removes all footing, as a trap that sets around a limb, and as a shield that absorbs a blow and holds the weapon.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. Butter absorbs and binds better than it injures — it ends fights by stillness, not by hurt, and extreme heat can turn a fortress back to a puddle.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Make an entire deck, dock or corridor the enemy cannot cross without falling.",
+      "unlocks": "Skill Practiced Flow (Soft Touch)"
+    },
+    {
+      "tier": 3,
+      "earns": "Bind a stronger fighter into stillness — their blade stuck, their feet gone.",
+      "unlocks": "Skill Iron Defense"
+    },
+    {
+      "tier": 4,
+      "earns": "Take a panicked rush of attackers out of a fight that never landed a blow.",
+      "unlocks": "Skill Careful Blasts (Buttering the Room)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Bata Bata)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hindering-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d50ebe3d3369",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Slick Field"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Slick Field"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Soft Touch",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "careful-blasts",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c1704bcf9856",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Buttering the Room",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Bata Bata",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_cores": [
+    "barrier"
+  ]
+}

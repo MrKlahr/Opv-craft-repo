@@ -1,0 +1,69 @@
+{
+  "$craft": {
+    "referenceId": "019fb325-fd3f-7571-b939-a2a229aaef2c"
+  },
+  "name": "Kyoshiro Family Soldier",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c95c1e25-dc67-4fe5-8770-5388e287597d"
+  },
+  "level": 6,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights in threes, cheerfully and in the open, and stops the moment a superior says stop. Escalates to blades slowly — a beating is the product, a death is a failure of the collection.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 6,
+    "mind": 3,
+    "spirit": 4,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "kyoshiro-family-soldier-tax-collectors-cut",
+        "referenceId": "01a1f047-6040-763c-9a15-e1352e33448a",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A rank-and-file yakuza of the Kyoshiro Family, in a good kimono paid for by the Shogun’s treasury. The Flower Capital pays on time because of men like this, and the capital broadly approves.",
+  "disposition": "neutral",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "flower-capital",
+      "referenceId": "019f9f64-e39f-7609-b7ae-b275142fb2ad",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "red-light-district",
+      "referenceId": "01a189e8-8245-7a3c-9782-603bfdc3f4de",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

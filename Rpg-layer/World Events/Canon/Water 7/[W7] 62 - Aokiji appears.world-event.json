@@ -1,0 +1,82 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-a752-74b0-b47c-928c754ae305",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[W7] 62 - Aokiji appears",
+  "saga": "water-7",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2333dfff-6a88-4592-8044-fc1f2364ee83"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": null,
+  "requires": [
+    {
+      "slug": "w7-62-arrival-at-long-ring-long-land",
+      "referenceId": "019f8b7c-a6cc-70c4-899d-e0cd46e30152",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "authority": "canon",
+  "start_day": 62,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): After the Davy Back Fight concludes, Marine Admiral Aokiji (Kuzan) confronts the Straw Hats. Tests the crew's strength. Freezes the sea. Spares them for personal reasons — tied to Nico Robin, Garp, and his own lazy justice. Forces: marines, nico-robin, monkey-d-luffy, monkey-d-garp.",
+  "description": "Canon: After the Davy Back Fight concludes, Marine Admiral Aokiji (Kuzan) confronts the Straw Hats.",
+  "predecessor": {
+    "slug": "w7-62-round-3-combat-captain-vs-captain",
+    "referenceId": "019f8b7c-a75c-7768-8a7d-4db0cf4fc223",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): After the Davy Back Fight concludes, Marine Admiral Aokiji (Kuzan) confronts the Straw Hats. Tests the crew's strength. Freezes the sea. Spares them for personal reasons — tied to Nico Robin, Garp, and his own lazy justice. Forces: marines, nico-robin, monkey-d-luffy, monkey-d-garp.",
+  "schedule_type": "one_time",
+  "world_changes": [
+    {
+      "to": "Long Ring Long Land",
+      "change": "goes_to",
+      "character": {
+        "slug": "kuzan",
+        "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+        "fileTypeSlug": "character"
+      }
+    }
+  ],
+  "authoring_notes": "",
+  "next_occurrence": 62,
+  "requires_people": [
+    {
+      "slug": "kuzan",
+      "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "cast": [
+    {
+      "slug": "kuzan",
+      "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "robin",
+      "referenceId": "019f33af-f53e-7868-bf13-a54cdf54d0b5",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

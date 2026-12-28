@@ -1,0 +1,688 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-8919cccc24e0"
+  },
+  "hp": 430,
+  "name": "Brook",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "Return to Laboon at the Twin Capes and keep a fifty-year-old promise.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Skeleton puns and cheerful jokes at the worst moments"
+    },
+    {
+      "flaw": {
+        "slug": "despair",
+        "referenceId": "ccab68af-7441-5661-8633-7610bfed55d0",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "vulnerable-vessel",
+        "referenceId": "01a1a1b7-24aa-7600-b530-0f73d4d18ce0",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Missing shadow — burns in sunlight"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "After the two years",
+      "awakened": false,
+      "form_file": {
+        "slug": "after-the-two-years-brook",
+        "referenceId": "01a1e62f-6a90-730c-9c01-386f3e7466e6",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019fcf27-c851-7e78-ad2d-c0dc436635ff/images/c7d48a9c-4e85-4cc6-bf7c-ce2910df0fca",
+    "focalPoint": {
+      "x": 0.4802911335157852,
+      "y": 0.25851989790433566
+    },
+    "variations": [
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2ba5f81f-db2e-4d47-bd5f-00c5bea0e49d"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/16bf6d05-9df8-48a1-b6b7-0e50ffe61c4c"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/88665530-f030-4bab-bdf8-05f55662ca36"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6faf7f4a-081c-4b4a-bf74-884b7095a29e"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/52e3fba8-6aac-4328-a5aa-b0104a4f98ce"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f33971ca-fb9c-48cb-9b75-40d7e768019e"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/03590eec-fbf8-440e-b567-c0e62582426b"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/54e0a164-52ea-4e60-870e-a457ca3a7dce"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6e8baf0d-7a05-4b54-ac1a-267cd2fcf407"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/21811b04-8b04-4523-936b-e97e3e8c2517"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6b59dafb-b9ed-4b7d-8453-e24b575e138a"
+      },
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/89e4c9bb-872d-4683-bd0c-8c03f11265a5"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/adb862bf-157d-4e7f-b894-18b21493ed8c"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/69128178-d7eb-4513-a7a3-82486c4428f9"
+  },
+  "level": 17,
+  "notes": "",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 33000000,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "surrogate-body",
+        "referenceId": "01a1a868-28e3-7ee8-860b-9318de4f144d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Revived Skeleton Body (Yomi Yomi no Mi — skeletal anatomy takes 0 damage from poison, disease, suffocation, starvation, and bullets/thrusts passing between his ribs; can reattach dislocated bones with milk; light enough to run across water)"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "water-walk",
+        "referenceId": "e6dfc740-d879-5a78-95cb-e9e985dc2eb9",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "quick-to-act",
+        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "jump",
+        "referenceId": "d8aa47fb-b909-569a-a097-5d6175789d15",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Knowledge: Music"
+    }
+  ],
+  "traits": [
+    "Ice-based sword techniques",
+    "Cannot drown, cannot starve, cannot die twice",
+    "Relentlessly polite",
+    "Terrible jokes about being a skeleton"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 500,
+    "currency": "Beri"
+  },
+  "epithet": "Dead Bones",
+  "profile": {
+    "origin": "West Blue — the Rumbar Pirates",
+    "heightCm": 277,
+    "weightKg": 5,
+    "birth_year": 1434
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "yomi-yomi-no-mi-revive-revive-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-8de005a052a4",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "swordsman",
+      "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 180,
+  "equipped": {
+    "worn": {
+      "slug": "crew-officers-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5ddb258c496c",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "katana",
+      "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null
+  },
+  "keywords": [
+    "pirate",
+    "skeleton",
+    "swordsman",
+    "musician",
+    "florian-triangle",
+    "revive-revive-fruit",
+    "living skeleton"
+  ],
+  "npc_type": "normal",
+  "crew_role": [
+    "Musician"
+  ],
+  "inventory": [
+    {
+      "item": {
+        "slug": "katana",
+        "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "crew-officers-coat",
+        "referenceId": "019fb390-3eea-7614-a509-5ddb258c496c",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Drifts the Florian Triangle aboard his derelict ship, playing his violin to no audience and asking strangers about a whale.",
+  "appearance": "A seven-foot skeleton with an enormous black afro that survived death entirely intact. Immaculate frock coat, top hat, cravat, and a slim cane-sword. He moves with a duellist's economy and bows constantly. When he laughs — \"Yohohoho\" — the sound comes from nowhere in particular, since he has no lungs.",
+  "attributes": {
+    "guts": 5,
+    "mind": 13,
+    "spirit": 20,
+    "agility": 24,
+    "strength": 11
+  },
+  "background": "Brook captained the music of the Rumbar Pirates, who took in a baby whale named Laboon and left him at the Twin Capes with a promise to return. They never did — the crew was poisoned, and Brook alone came back through the Yomi Yomi no Mi to find his body a year rotted and his ship adrift in the Florian Triangle. He has been drifting there since, playing to no audience.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "brook-polka-remise",
+        "fileTypeSlug": "technique",
+        "referenceId": "01a25aa8-1133-737a-ae04-468e56cc61d1"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brook-nemuri-uta-flanchet",
+        "referenceId": "01a23950-246b-774b-a1a6-1f259828857c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 19,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brook-aubade-coup-droit",
+        "referenceId": "01a1ea4b-6d2b-75a4-833b-f791b3cf09b2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 19,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "brook-swallow-bond-en-avant",
+        "fileTypeSlug": "technique",
+        "referenceId": "01a25aa8-1133-737a-ae04-4cd857a7476b"
+      },
+      "core_power": 17,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "brook-hanauta-sancho-yahazu-giri",
+        "referenceId": "01a1f3de-9b84-77ae-8746-dc898e807e70",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "brook-gavotte-bond-en-avant",
+        "referenceId": "01a1f3de-9b84-77ae-8746-d4bebff36ef4",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brook-prelude-au-fer",
+        "fileTypeSlug": "technique",
+        "referenceId": "01a25aa8-1133-737a-ae04-48e8b3013a7c"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "A walking skeleton in a top hat and cravat, sword at his hip and violin under his arm. The Yomi Yomi no Mi gave him a second life, but his body had already rotted by the time his soul found its way back — so he came back as bones, alone, and has been alone for fifty years.",
+  "factionTies": [
+    {
+      "slug": "esperia-kingdom",
+      "referenceId": "01a2338e-381b-7068-aae1-386434e393de",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "rumbar-pirates",
+      "referenceId": "1f247c26-c03f-5b43-abe1-2d45d5d9afa1",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Courteous to the point of absurdity, cheerful in a way that is clearly load-bearing, and prone to jokes about his own skeleton that land somewhere between charming and unbearable. Underneath is fifty years of solitude he does not discuss. He asks strangers about a whale more often than is normal.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "crew",
+  "canon_status": "canon",
+  "relationships": [
+    {
+      "bond": "The doctor who took the whale in when the crew sailed on",
+      "fear": 0,
+      "name": "Crocus",
+      "trust": 3,
+      "person": {
+        "slug": "crocus",
+        "referenceId": "019f285c-8dea-7620-ae93-378ae6fb253c",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Brook does not know the man is still alive, or that the whale is.",
+      "history": [
+        "The Rumbar Pirates left Laboon in his care at Twin Capes before entering the Grand Line."
+      ],
+      "respect": 3,
+      "affection": 3,
+      "obligation": 3
+    },
+    {
+      "bond": "A musician and the whale calf who followed the ship",
+      "fear": 0,
+      "name": "Laboon",
+      "trust": 4,
+      "person": {
+        "slug": "laboon",
+        "referenceId": "01a1ad97-df22-7760-ba4f-bb5a585f4a55",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Brook has been dead for decades and has never stopped intending to go back.",
+      "history": [
+        "Laboon followed the Rumbar Pirates from the West Blue and was left at Twin Capes for his own safety with a promise to return; Brook is the only one left who could keep it."
+      ],
+      "respect": 3,
+      "affection": 5,
+      "obligation": 5
+    },
+    {
+      "bond": "A dead man and the Warlord holding his shadow",
+      "fear": 2,
+      "name": "Moria",
+      "trust": -4,
+      "person": {
+        "slug": "moria",
+        "referenceId": "019f387c-e651-78a8-b611-54bc9be2495e",
+        "fileTypeSlug": "character"
+      },
+      "status": "hostile",
+      "current": "Brook wants it back and has been walking towards that ship, slowly, for five years.",
+      "history": [
+        "Moria took his shadow five years ago and has been using it since; Brook escaped the ship without it and cannot go into sunlight."
+      ],
+      "respect": 1,
+      "affection": -3,
+      "obligation": 0
+    }
+  ],
+  "speech_manner": "Courtly old-gentleman speech with constant skeleton jokes ('...though I have no eyes! Skull joke!'). Laughs 'Yohohoho!', bursts into song and asks cheerfully improper questions with perfect manners. Grows soft and grave about his old crew.",
+  "condition_note": "All bone and inexhaustible; fifty years alone and still unfailingly polite.",
+  "primaryFaction": {
+    "slug": "rumbar-pirates",
+    "referenceId": "1f247c26-c03f-5b43-abe1-2d45d5d9afa1",
+    "fileTypeSlug": "faction"
+  },
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "yomi-yomi-no-mi-revive-revive-fruit",
+        "referenceId": "019f9f64-e39f-7609-b7ae-8de005a052a4",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 17: tier 2), 3 Dec 2026."
+    },
+    {
+      "tier": 2,
+      "source": {
+        "slug": "swordsman",
+        "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 17: tier 2), 3 Dec 2026."
+    }
+  ],
+  "conversion_notes": "",
+  "dream_milestones": [
+    {
+      "key": "find-a-crew",
+      "done": false,
+      "step": "Join a crew again"
+    },
+    {
+      "key": "reunite-with-laboon",
+      "done": false,
+      "step": "Reunite with Laboon at Reverse Mountain"
+    },
+    {
+      "key": "play-the-last-song",
+      "done": false,
+      "step": "Play Binks' Sake for Laboon once more"
+    }
+  ],
+  "equipment_effect": {
+    "source_key": "019fb390-3eea-7614-a509-5ddb258c496c",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "crew-officers-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5ddb258c496c",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "proficiency",
+          "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": "Negotiation"
+      }
+    ],
+    "technique_grants": []
+  },
+  "secondaryFaction": {
+    "slug": "straw-hat-pirates",
+    "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+    "fileTypeSlug": "faction"
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "own_kit": [
+    {
+      "kind": "modifier",
+      "key": "debilitating-strike",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "hindering-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d50ebe3d3369",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "10by33n.37"
+  }
+}

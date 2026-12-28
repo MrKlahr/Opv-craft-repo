@@ -1,0 +1,95 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-4c712163abfe"
+  },
+  "name": "Enel’s Priest",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b649f38a-3568-4ad6-9259-4f3bfbb23af7"
+  },
+  "level": 13,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    }
+  ],
+  "behavior": "Fights inside a prepared Ordeal ground of its own choosing and refuses to leave it. Uses Mantra to read attacks before they land.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "enels-priest-ordeal-judgement",
+        "referenceId": "01a1f047-603f-77a8-a5ce-5aec87e4da09",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "dial-volley",
+        "referenceId": "019f6628-26ac-7528-b11a-bb41b4f4006f",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "One of the four priests of Skypiea, administering an Ordeal in God's name with a survival rate nobody publishes.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "skypiea",
+      "referenceId": "01a1f470-139e-727f-9bb8-b95a9027bd0b",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "gods-shrine",
+      "referenceId": "019f4e08-499e-7ec4-96ff-2cc50ad715cd",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

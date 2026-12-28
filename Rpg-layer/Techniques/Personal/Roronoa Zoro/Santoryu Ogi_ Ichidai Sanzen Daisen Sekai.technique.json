@@ -1,0 +1,59 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-70df9fd120d3"
+  },
+  "key": "santoryu-ogi-ichidai-sanzen-daisen-sekai",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Santoryu Ogi: Ichidai Sanzen Daisen Sekai",
+  "owner": {
+    "slug": "zoro",
+    "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRange: 3 spaces.\n\nDestruction: objects lose 6 extra durability.\n\nKnock Down: each target hit becomes Prone.\n\nNeeds a Weapon: three swords equipped.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1,
+      "condition": "three swords equipped",
+      "stamina_reduction": 3
+    }
+  ],
+  "sources": [
+    {
+      "slug": "santoryu-three-sword-style",
+      "referenceId": "019fbf28-3f2b-7353-9b44-9b5d9056a90b",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 3
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 22,
+  "damage_type": "slash",
+  "damage_type_2": "none",
+  "description": "Three-Sword Style Secret Technique: Great Thousand Worlds. Zoro hardens all three blades with Haki and spins into one enormous turning cut, the grown-up form of Sanzen Sekai. It cut Pica and his stone giant in Dressrosa.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Zoro's greatest three-sword finisher: a giant spinning cut that splits stone and steel.\n\n**How to use it:** Spend your Attack for the turn and 51 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 200 + your Strength attack score, minus each target's Defense.\n- Range: 3 spaces.\n- Destruction: objects lose 6 extra durability.\n- Knock Down: each target hit becomes Prone.\n- Needs a Weapon: three swords equipped.\n\n**Good to know:** Needs all three swords. You pay the Stamina even on a miss.",
+  "requirements": "Requires actual access to Santoryu (Three-Sword Style), three swords and an earned Ultimate slot. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Dressrosa, the final blow on Pica), added 3 Dec 2026. Takes the place of Santoryu: Sanzen Sekai. Technique Level 25 (Core Power 22, Modifier levels 7), built for Zoro at level 25 ([DRE] 887 - Departure from Dressrosa).",
+  "minimum_core_power": 1
+}

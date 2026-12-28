@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019f3869-5f5a-7624-906e-dfb64ad9aca8"
+  },
+  "key": "seimei-kikan-life-return",
+  "core": "healing",
+  "mode": "technique",
+  "name": "Seimei Kikan: Life Return",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6b9430c3-e71e-44da-97cc-3b092c7e2749"
+  },
+  "effect": "Support Action. A willing target restores 9 + 3 × personal Core Power + ceil(Spirit / 2) Health, capped at maximum. An unwilling target can resist as a Weaken. Limits cannot lower Stamina cost below 2. This uses the printed Value formula, as documented in the edition rulings.\n\nLimit: Only the user can receive this Healing Technique.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can receive this Healing Technique.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 4,
+  "description": "Kumadori uses the ancient art of Life Return (Seimei Kikan) — full conscious control over every cell and organ in his body. He can manipulate his hair into prehensile weapons, control his digestive system to dissolve ingested poisons, stop his own bleeding by constricting blood vessels, and increase his body mass for more powerful strikes.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Kumadori uses total control over his own body to accelerate healing, restoring his own wounds mid-fight.\n\n**How to use it:** Spend your Support action and 4 Stamina. It can only heal the user (Kumadori himself) — this technique can't target anyone else.\n\n**The details:**\n- Restores 21 + half your Spirit stat (round up) Health, up to your maximum (your core is 4, so 9 + 12 = 21).\n- No roll needed on a willing target; it just works.\n\n**Good to know:** A self-only heal. You pay the Stamina even if the heal is wasted (for example, at full Health). This is the same body-mastery art Kumadori uses to control his hair and hold in blood.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. This build restores Health only. It does not also clear conditions, restore Stamina, increase damage or grant free regeneration. Those require separate paid Skills/Techniques.",
+  "minimum_core_power": 1
+}

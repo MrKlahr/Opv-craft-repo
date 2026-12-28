@@ -1,0 +1,60 @@
+{
+  "$craft": {
+    "referenceId": "019f141d-439d-7240-89ff-ee3d3e476e3f",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Jango's Chakram",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a43b63b1-8c16-4e2d-8321-fc1bd8587009"
+  },
+  "notes": "",
+  "value": 5000,
+  "origin": "",
+  "rarity": "common",
+  "weight": 2.5,
+  "category": "weapon",
+  "keywords": [
+    "finesse-weapon"
+  ],
+  "valor_use": "Select this chakram for Ranged Weapon Wielder 1, extending a learned Technique with Ranged Technique by 2 spaces. Its leather grip also permits a real close cutting method, while a throw puts the physical ring at its resolved location.",
+  "item_level": 4,
+  "techniques": [
+    {
+      "slug": "slash",
+      "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "damage_type": "slash",
+  "description": "A perfectly balanced steel chakram — a bladed throwing ring with a diameter of roughly 30 cm. The outer edge is razor-sharp; the inner ring is wrapped in dark leather for a sure grip. Weighted to return on its arc when thrown with the right spin — a skill Jango has mastered over years. The steel gleams faintly, polished to a mirror finish, and the ring hums as it cuts through the air. Deceptively simple, lethally effective.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "weapon_form": "ranged-weapon",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "throwing-ring",
+    "precision-balance",
+    "recoverable"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Minor level 4: Ranged Weapon Wielder 1 [4 SP]; 4/4 SP used.\n\nThe precision-balanced named ring receives the same restrained range build as its equivalent Chakram Ring Blade record.\n\nThe linked Slash is not made ranged for free. A return arc depends on a feasible throw/retrieval or an actual return rule; the named weapon grants neither Jango's hypnotism nor a guaranteed catch. Carrying both equivalent ring records cannot stack their packages. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules.",
+  "unlocks_modifiers": [
+    "chain-attack"
+  ]
+}

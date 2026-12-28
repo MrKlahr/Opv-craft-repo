@@ -1,0 +1,201 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ae-16518ace207f"
+  },
+  "boss": {
+    "slug": "drake",
+    "referenceId": "019f9f64-e39f-7609-b7ad-d6afef269e84",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Get inside the Emperors' crews and bring them down from within, without the Government's knowledge.",
+  "name": "SWORD",
+  "seat": {
+    "slug": "g-14-branch",
+    "referenceId": "019f86c9-e831-76a8-b85b-a42ea1436f9f",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Get inside the Emperors' crews and bring them down from within, without the Government's knowledge.",
+      "status": "active",
+      "priority": "primary"
+    },
+    {
+      "goal": "Maintain Drake's position inside the Beast Pirates",
+      "status": "active",
+      "priority": "normal"
+    },
+    {
+      "goal": "Map the SMILE supply chain to its source",
+      "status": "active",
+      "priority": "normal"
+    },
+    {
+      "goal": "Identify which Marine officers are compromised",
+      "status": "active",
+      "priority": "normal"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6c2b8bce-7b34-4b57-8aeb-67d205117b2e"
+  },
+  "notes": "DAY 1: inactive — a late reveal — Drake is simply a Marine on Day 1. A canon world event switches this on.\n\nPART_OF SET 2026-07-30: SWORD declared no parent, and it was the only Government-side faction that did not — Marines, Cipher Pol, the Five Elders, the Knights of God, the World Nobles and the Warlords all point at the World Government. SWORD is a covert MARINE unit whose members resign on paper so the Marines can disown them, so its parent is the Marines rather than the Government directly. That indirection is the point of it.\n\nAUDIT 2026-07-30 (second pass).\n\nTSURU ADDED as `face`, overriding the `intel` on her file. Political income was ZERO while Quiet Word costs 10 political, and a one-man unit cannot fund two columns — Drake’s intelligence covers Deep Cover and Disavow and there was nothing left for the third card.\n\nWHY A HANDLER RATHER THAN A SECOND OPERATIVE. Read what Quiet Word actually does: \"pass intelligence to a crew rather than to the Marines\". That is not a field action. Somebody has to DECIDE the Marines are not told, and be senior enough that the decision holds — it is a handler’s card, which is why it was the political one. Drake cannot play it from inside Onigashima; he is the source, not the authority.\n\nWHY TSURU SPECIFICALLY. This faction’s own GM TRUTH says SWORD exists \"because senior Marines no longer trust the World Government’s intentions and want an instrument of their own\", and that Drake is inside on \"a mandate nobody senior enough is left to confirm\". Her file reads \"The plan behind fifty years of Marine operations\" and \"Tells Fleet Admirals they are wrong, in front of people\". She is the one Marine in the project with both the standing to authorise this and the demonstrated willingness to do it over her superiors’ heads. SHE IS THE MANDATE.\n\nSHE SERVES BOTH AND IS ROSTERED ON BOTH, the same as Vergo on the Marines and the Donquixote Family, and Drake on the Beast Pirates and here. IF SWORD IS EVER EXPOSED, taking her off the Marines roster is what that costs her.\n\nTHIS DOES NOT SWITCH SWORD ON. Day 1 is still inactive and heat is still 0 — a handler on a roster is not an operation. If anything the late reveal lands harder: when SWORD surfaces, the answer to \"who authorised this\" is already on the sheet.\n\nSTATUS 2026-07-30: `status: not_formed` — does not exist yet at Day 1. This faction was previously carrying `threatLevel: Dormant` to mean this, which is the wrong axis: Dormant is supposed to mean QUIET, not GONE, and the World Nobles and the Skypiea Citizens were sharing that value while being perfectly real. The two are now separate.\n\nRELATIONS SEEDED 2026-07-30. Every row here is traceable to something already written in this project — this faction’s own goal, description, posture or notes — rather than invented for the occasion. Rows are DIRECTIONAL: this is how this faction sees the other one, and the other file may say something completely different on purpose. These can shift during play, so treat the seed as a starting position rather than a fixed map.",
+  "ships": [
+    {
+      "slug": "garps-warship",
+      "referenceId": "01a19d31-5b2c-7f38-87a9-829d38f471dc",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "Global"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "drake",
+        "referenceId": "019f9f64-e39f-7609-b7ad-d6afef269e84",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Rear Admiral, undercover"
+    },
+    {
+      "member": {
+        "slug": "tsuru",
+        "referenceId": "019fae64-58f5-7079-8f89-708006993162",
+        "fileTypeSlug": "character"
+      },
+      "codename": "The Great Staff Officer — handler"
+    }
+  ],
+  "status": "not_formed",
+  "history": [],
+  "part_of": {
+    "slug": "marines",
+    "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+    "fileTypeSlug": "faction"
+  },
+  "purpose": "Get inside the Emperors' crews and bring them down from within, without the Government's knowledge.",
+  "flagship": {
+    "slug": "garps-warship",
+    "referenceId": "01a19d31-5b2c-7f38-87a9-829d38f471dc",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "sword-operative",
+      "referenceId": "019fae9e-2dc2-7676-be7e-b40a20a1224a",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "The Beast Pirates' internal structure from the inside. Which flag officers are on the Donquixote payroll. The gap between what the Marines are told and what the World Government does.",
+  "locations": [
+    {
+      "slug": "g-14-branch",
+      "referenceId": "019f86c9-e831-76a8-b85b-a42ea1436f9f",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "new-marineford",
+      "referenceId": "019f812b-a6c9-7a58-83de-d1162364ef61",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "egghead",
+      "referenceId": "019f9f33-74bd-72f8-a9e7-dabfd023deec",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "pirate-island-hachinosu",
+      "referenceId": "019f86cf-8995-7d50-b6ff-06873582cfb3",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "prisoners": [],
+  "relations": [
+    {
+      "note": "A Marine unit struck off the rolls — every operative resigns on paper so the flag can disown us. Tsuru keeps the real list and the mandate.",
+      "stance": "vassal",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "We exist because senior Marines stopped trusting what Mary Geoise intends. We report up the Marine chain, never to the Government.",
+      "stance": "wary",
+      "faction": {
+        "slug": "world-government",
+        "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "CP answers to the Five Elders, not to the Marines. We are the instrument the Marines hold back from them.",
+      "stance": "wary",
+      "faction": {
+        "slug": "cipher-pol",
+        "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "X Drake is inside the crew on a mandate nobody senior enough is left to confirm.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "beast-pirates",
+        "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Our files name the flag officers who take Doflamingo's money — Vice Admiral Vergo at G-5 among them. That payroll is a war waiting to be opened.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "donquixote-family",
+        "referenceId": "019f9f64-e39f-7609-b7ad-e9d76183339c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A rookie with no bounty; no operative has heard the name. Drake's mission is the Beast Pirates, not the East Blue.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Cell-based and deliberately thin. Members are struck from the rolls on joining. There is no headquarters and no roster held anywhere in writing.",
+  "reputation": "None. SWORD does not appear in any record, and its members appear only as deserters and criminals.",
+  "description": "A covert Marine unit whose members are struck off the official rolls so that the Government can disavow them entirely. SWORD operatives resign on paper, go into criminal organisations, and report to a chain of command that will deny they exist if they are caught. They are the Marines' answer to the fact that Cipher Pol answers to the World Government rather than to the Marines.",
+  "threatLevel": "Emerging",
+  "currentGoals": [
+    "Maintain Drake's position inside the Beast Pirates",
+    "Map the SMILE supply chain to its source",
+    "Identify which Marine officers are compromised"
+  ],
+  "threat_level": "Emerging",
+  "whatTheyKnow": "The Beast Pirates' internal structure from the inside. Which flag officers are on the Donquixote payroll. The gap between what the Marines are told and what the World Government does.",
+  "authoring_notes": "",
+  "outsider_posture": "Secretive and opportunistic. Operatives avoid revealing affiliation, but may quietly recruit, use, warn, or cooperate with outsiders they judge trustworthy when official Marine channels cannot be used.",
+  "publicReputation": "None. SWORD does not appear in any record, and its members appear only as deserters and criminals.",
+  "posture_to_player": "Invisible, and desperate. A SWORD operative who identifies a party as trustworthy will use them, because there is nobody else to use.",
+  "formation_condition": "",
+  "leadershipStructure": "Cell-based and deliberately thin. Members are struck from the rolls on joining. There is no headquarters and no roster held anywhere in writing.",
+  "treasury_closed": true
+}

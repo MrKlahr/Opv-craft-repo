@@ -1,0 +1,162 @@
+{
+  "$craft": {
+    "referenceId": "01a236bf-f44a-715a-8ba4-52efde72ba4b"
+  },
+  "haki": false,
+  "home": [
+    {
+      "slug": "impel-down",
+      "referenceId": "019f2835-4bb3-75ac-a78e-4a78e44e1080",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "impel-down-level-2-wild-beast-hell",
+      "referenceId": "01a18695-59f3-78dc-bc83-e017b7133459",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "name": "Impel Down Convicts",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "weak-willed",
+        "referenceId": "afb34429-2551-5406-91c2-a516da0cf6ce",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ecbcbbc0-4b16-4d2f-a3df-2e2834350e31",
+    "generation": {
+      "prompt": "A shackled convict in a striped uniform swinging his chains mid-lunge, two prisoners charging behind him down a torch-lit stone corridor of Impel Down.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.728Z",
+      "finishedAt": "2026-12-11T10:42:09.634Z"
+    }
+  },
+  "level": 7,
+  "notes": "Named group of 3: Bellett, An Zengaiina and Jean Goen. Each has a row in Members with a note and their NPC file. The GM picks which member it is; use one or a few, and promote one to a Character only if the story needs them alone.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    }
+  ],
+  "members": [
+    {
+      "npc": {
+        "slug": "bellett",
+        "referenceId": "01a2367e-74fc-7509-bb12-ee708312c4cf",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Bellett",
+      "note": "Ex-prince turned pirate; fires a bazooka; hates Ivankov."
+    },
+    {
+      "npc": {
+        "slug": "an-zengaiina",
+        "referenceId": "01a2367e-74fc-7509-bb12-774e369186c0",
+        "fileTypeSlug": "npc"
+      },
+      "name": "An Zengaiina",
+      "note": "Level 2 prisoner (over 15,000,000) who fears the Sphinx."
+    },
+    {
+      "npc": {
+        "slug": "jean-goen",
+        "referenceId": "01a2367e-74fd-713d-9985-d5e42d27b56e",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Jean Goen",
+      "note": "Level 1 prisoner who knows the prison's gossip."
+    }
+  ],
+  "behavior": "Desperate and opportunistic. They follow whoever is breaking out and turn on the weak. They beg the strong and run from guards.",
+  "keywords": [
+    "impel-down",
+    "prisoner",
+    "convict"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 13,
+    "mind": 3,
+    "spirit": 3,
+    "agility": 10,
+    "strength": 14
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "impel-down-convicts-shackle-swing",
+        "referenceId": "01a236bf-f44b-7084-a878-50b74ec92921",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "impel-down-convicts-desperate-lunge",
+        "referenceId": "01a236bf-f44b-7084-a878-4a3d44500fc6",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "impel-down-convicts-mob-up",
+        "referenceId": "01a236bf-f44b-7084-a878-4d413b6c0b56",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Prisoners of Impel Down's upper levels in striped uniforms and shackles, jailed for bounties under 20,000,000.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Fighting-NPC block made on 2 Dec 2026 (briefs/fighting-npcs-plan.md). Shared soldier stat block at level 7: attributes 43/43, Skill Points 32/32, Technique Points 20/20.",
+  "weapon_damage_type": "crush"
+}

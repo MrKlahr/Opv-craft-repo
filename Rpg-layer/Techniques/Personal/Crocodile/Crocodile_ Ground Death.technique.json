@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "0980d377-3e76-573f-8fb4-87dab402c023"
+  },
+  "key": "crocodile-ground-death",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Crocodile: Ground Death",
+  "owner": {
+    "slug": "crocodile",
+    "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Use one Attack action. Ultimate: once per fight. Oppose d10 + aura with the defender's matching Active Attribute or a legal defensive substitution. \n\nDamage 252 (24 + 8 × Core Power + your Attack).\n\nBlast: Hits everyone within 1 space of the target, allies too. Each rank adds 1.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "suna-suna-no-mi-sand-sand-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-70e4534a902e",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 18,
+  "damage_type": "crush",
+  "description": "Crocodile presses his palm to the earth. The soil dries, cracks and collapses in a ring around him.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Crocodile presses his palm to the earth. The soil dries, cracks and collapses in a ring around him.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Damage 252 (24 + 8 × Core Power + your Attack)\n- Blast: Hits everyone within 1 space of the target, allies too. Each rank adds 1.\n",
+  "requirements": "Requires the Suna Suna no Mi and solid ground.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "variant_limits": [],
+  "adaptation_notes": "One Piece: Valor authored build. Built and checked with Build Technique.",
+  "variant_modifiers": [],
+  "minimum_core_power": 1
+}

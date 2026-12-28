@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ab-e76cfbc1d305"
+  },
+  "key": "oto-oto-tatakau-music",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Oto Oto: Tatakau Music",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/71746a3d-6423-4316-9745-c383c35b7067"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 7 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "oto-oto-no-mi-tune-tune-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-5549a8f363bc",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "wind",
+  "description": "He goes into the chorus, and the chorus detonates.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Apoo hits the chorus and the music detonates, blasting a long lane of enemies and a ring around it.\n\n**How to use it:** Spend your Attack that turn and the Stamina cost.\n\n**The details:**\n- Hits everything in a line 7 squares long from you, plus 1 square around that line. Friends in there get hit too.\n- Roll d10 + Aura; each target rolls to defend. Match or beat them and they're hit.\n- Damage is 45 + your Spirit attack score, minus their Resistance.\n\n**Good to know:** You pay the Stamina even if you miss. Requires the Oto Oto no Mi (Tune-Tune Fruit). Watch your allies' positioning.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Oto Oto no Mi (Tune-Tune Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

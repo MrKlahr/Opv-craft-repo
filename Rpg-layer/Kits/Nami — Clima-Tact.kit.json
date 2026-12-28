@@ -1,0 +1,165 @@
+{
+  "$craft": {
+    "referenceId": "019fbf28-3f2b-7353-9b44-8ed77f189a70",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Nami — Clima-Tact",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bec10d00-2880-443b-987e-2d61beeedb3d"
+  },
+  "notes": "",
+  "access": "trained",
+  "traits": [],
+  "keywords": [],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "mirage-tempo",
+      "referenceId": "019f4db3-1eb9-7548-9611-492310e38f34",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Weather made portable. A navigator who reads the sky well enough to reproduce small pieces of it on demand.",
+  "source_type": "fighting-style",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style.",
+  "weakness_text": "The Clima-Tact is a machine of pockets: every storm runs on dials, vials and charge that must be counted and restocked, and a weather artist with an empty satchel has no answer at all. The granted Fuel Dependency reflects that the whole arsenal leans on its consumables.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Shape a storm to the battlefield and cash it in exactly where it hurts.",
+      "unlocks": "Skill Careful Blasts (Skies Answered); Proficiency (Observation) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Steer a full supercell through a fight — weather as a disciplined ally.",
+      "unlocks": "Skill Bursting Strikes (The Thunderhead); Proficiency (Observation) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Win a battle with a storm you called and a satchel fast running empty.",
+      "unlocks": "Skill Deeper Power (Full Gale); Proficiency (Observation) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Be the navigator who brings the sky to heel — weather worked like a navigator's chart.",
+      "unlocks": "Skill Style Mastery (Nami — Clima-Tact)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Sky Reading"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "careful-blasts",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c1704bcf9856",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Skies Answered",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bursting-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-bc810d59e072",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "The Thunderhead",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Full Gale",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Nami — Clima-Tact",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "fuel-dependency",
+        "referenceId": "01a1a1b7-246e-777c-8d8f-02fe1338bc0f",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_damage_types": [
+    "lightning",
+    "wind",
+    "water"
+  ],
+  "unlocks_limits": [
+    "ammunition-limit"
+  ],
+  "unlocks_modifiers": [
+    "indirect-attack"
+  ],
+  "unlocks_cores": [
+    "weather"
+  ]
+}

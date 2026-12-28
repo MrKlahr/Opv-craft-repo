@@ -1,0 +1,408 @@
+{
+  "$craft": {
+    "referenceId": "01a2286b-e7b7-763d-85f7-802535b8d4d8"
+  },
+  "name": "Five Years Undercover In Water 7",
+  "hooks": [
+    {
+      "hook": "A foreman lets a pigeon on his shoulder do all his talking, and nobody at Dock One has ever seen him hurt.",
+      "source": "Lucci at Dock One",
+      "available": false,
+      "availability_condition": "The crew visits Dock One or has a ship looked at by Galley-La."
+    },
+    {
+      "hook": "Men in sunglasses and loud shirts ask who brought gold into the city, and the crew's money is gone by nightfall.",
+      "source": "The Franky Family strikes",
+      "available": false,
+      "availability_condition": "The crew carries a visible sum of money through the city and has not shown the Franky Family that it is dangerous."
+    },
+    {
+      "hook": "An old mermaid at the sea-train station drinks from the bottle and goes quiet at the name Tom.",
+      "source": "Kokoro at Shift Station",
+      "available": false,
+      "availability_condition": "The crew takes or asks about the Puffing Tom at Shift Station."
+    },
+    {
+      "hook": "Everyone says Aqua Laguna comes soon, and the outer city is boarding up its windows.",
+      "source": "Aqua Laguna warning",
+      "available": false,
+      "availability_condition": "The crew is in Water 7 in the days before Aqua Laguna (canon Day 65)."
+    },
+    {
+      "hook": "Galley-La's headquarters burns at night, and the city says the mayor was shot by an outsider.",
+      "source": "The night of the attack",
+      "available": false,
+      "availability_condition": "CP9 has carried out the attack on Iceburg."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/954d6730-961f-4cb9-879f-39fff0fa8e67",
+    "focalPoint": {
+      "x": 0.4158010322062395,
+      "y": 0.17307692307692307
+    }
+  },
+  "scale": "saga-pressure",
+  "truth": "GM-ONLY.\n\n1. ORIGIN (years before Day 1): the fish-man Tom built the Oro Jackson for Gol D. Roger and, with Tom's Workers, the sea train Puffing Tom that saved Water 7. He also kept the blueprints of Pluton, passed down among Water 7's master shipwrights so a counter-weapon could be built if Pluton ever woke. Spandam of Cipher Pol wanted them. He used Cutty Flam's battleships to frame Tom for an attack on Government officials. Tom was taken to Enies Lobby and executed. Cutty Flam threw himself in front of the Puffing Tom to stop the escort and was believed dead from that day, twelve years before Day 1.\n\n2. THE BLUEPRINTS: before his arrest Tom gave the plans to his apprentice Iceburg. Iceburg later gave them to Cutty Flam, who had rebuilt himself from scrap as the cyborg Franky. Franky keeps the real blueprints. Iceburg keeps a decoy, because he expects the Government to come for them; he does not know who. Iceburg and Franky do not speak, and each goes quiet at Tom's name. The Secret The Pluton Blueprints Are With a Dead Man holds who knows this.\n\n3. THE CELL (five years before Day 1): CP9 placed four agents in Water 7. Rob Lucci (with his pigeon Hattori, who 'talks' for him) and Kaku are Dock One foremen at the Galley-La Company. Kalifa is Iceburg's secretary. Blueno keeps a bar. All four are trusted and liked. They feel nothing for the friends they made. The Secret Cipher Pol Is Inside Galley-La holds who knows this.\n\n4. THE CITY: Iceburg merged the seven shipbuilding companies into Galley-La and is mayor. Paulie, Lulu and Tilestone are Dock One foremen beside the agents. Water 7 is slowly sinking, and once a year the great tide Aqua Laguna floods the outer city. Kokoro, once Tom's secretary, keeps Shift Station with her granddaughter Chimney and the cat-rabbit Gonbe. Franky's Family (Zambai, the Square Sisters Kiwi and Mozu, and the dismantlers) strips ships in the harbour and robs visitors; Franky is saving to buy Adam wood for a dream ship.\n\n5. WHERE IT STANDS NOW (Day 1): the cell has searched for five years and found only Iceburg's decoy. Spandam's patience is running out. Canon order: the cell moves on Day 64 to 65, the night before Aqua Laguna. They shoot Iceburg, search the Galley-La headquarters, take Franky, burn the building and leave on the Puffing Tom for Enies Lobby, framing an outsider for the attack. In canon the outsider is Nico Robin, who goes with them to save her crew (Secret Robin's Betrayal Is a Bargain).\n\n6. WHAT EACH SIDE WANTS: CP9 wants the blueprints and a clean exit. Spandam wants the credit. Iceburg wants Water 7 safe and the plans kept from the Government. Franky wants Tom's dream ship and never to see the plans used. The Franky Family wants money. Kokoro wants Franky and Iceburg to make peace.\n\n7. IF NOBODY ACTS: the cell reveals itself, Iceburg is shot, Franky is carried to Enies Lobby with the blueprints, and Water 7 believes an outsider did it.\n\n8. NEVER DECIDED: whether the blueprints reach the Government, whether Franky burns them first, whether Iceburg lives, who is framed, and whether anyone at Dock One sees through the four before the night comes.",
+  "actors": [
+    {
+      "goal": "Find the Pluton blueprints and bring them to Enies Lobby.",
+      "actor": {
+        "slug": "lucci",
+        "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Five years of Dock One gossip, the decoy, and that Iceburg is hiding the real plans with someone.",
+      "limit": "He follows orders and the mission. He drops his cover only when the order comes or the mission demands it.",
+      "assumes": "Nobody in Water 7 can stop CP9 once it moves.",
+      "current_plan": "Keep the cover, let Hattori talk for him, and wait for Spandam's order."
+    },
+    {
+      "goal": "Finish the mission and go home to Enies Lobby.",
+      "actor": {
+        "slug": "kaku",
+        "referenceId": "019f386a-2fbd-78dc-88f3-aad1a7b45e21",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The docks, the ships in the yard and every foreman's routine.",
+      "limit": "He likes the work more than he admits.",
+      "assumes": "A shipwright's eye sees everything in a harbour.",
+      "current_plan": "Inspect visiting ships, keep the foremen's trust and report to Lucci."
+    },
+    {
+      "goal": "Get into Iceburg's papers and find where the plans are.",
+      "actor": {
+        "slug": "kalifa",
+        "referenceId": "019f386b-1c95-7008-99f3-f45a8064a47b",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Iceburg's schedule, visitors and every document that crosses his desk.",
+      "limit": "She has never found the real plans in his papers.",
+      "assumes": "Iceburg will keep the plans close to him.",
+      "current_plan": "Run his office, watch his visitors and search his rooms when he sleeps."
+    },
+    {
+      "goal": "Hear what Water 7 says after dark.",
+      "actor": {
+        "slug": "blueno",
+        "referenceId": "019f386a-c04c-7e48-bae5-fefc96c536c6",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Every rumour spoken at his bar, including talk from the Franky House.",
+      "limit": "His bar is a cover; he cannot be seen fighting.",
+      "assumes": "Drink loosens every tongue.",
+      "current_plan": "Pour drinks, keep the books and pass the night's talk to Lucci."
+    },
+    {
+      "goal": "Take the Pluton blueprints and win promotion.",
+      "actor": {
+        "slug": "spandam",
+        "referenceId": "019f386c-245b-7f48-89a5-557fa8a83f8d",
+        "fileTypeSlug": "character"
+      },
+      "knows": "That Tom's plans went to Iceburg, and what his agents report.",
+      "limit": "He is a coward with no fighting skill. His power is his rank and the agents.",
+      "assumes": "Iceburg has the plans and will break under pressure.",
+      "current_plan": "Push the cell harder and give the order to move before Aqua Laguna."
+    },
+    {
+      "goal": "Keep Water 7 alive and the plans out of Government hands.",
+      "actor": {
+        "slug": "iceburg",
+        "referenceId": "019f75dd-c54d-707c-bf51-9ce9d28f885a",
+        "fileTypeSlug": "character"
+      },
+      "knows": "That the plans were Tom's and that the Government wants them. He suspects spies but not whom.",
+      "limit": "He is no fighter and trusts his foremen.",
+      "assumes": "The decoy will satisfy whoever comes.",
+      "current_plan": "Run Galley-La and the city, keep the decoy close and say nothing of Franky."
+    },
+    {
+      "goal": "Build a dream ship worthy of Tom and keep Pluton from ever being built.",
+      "actor": {
+        "slug": "franky",
+        "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+        "fileTypeSlug": "character"
+      },
+      "knows": "He holds the real blueprints and why they must never be used.",
+      "limit": "His back is the one part of him he could not rebuild. Guilt over Tom.",
+      "assumes": "The Government believes Cutty Flam is dead.",
+      "current_plan": "Run the Franky Family, buy Adam wood with any money he can get and stay away from Iceburg."
+    },
+    {
+      "goal": "Keep Dock One working and dodge his creditors.",
+      "actor": {
+        "slug": "paulie",
+        "referenceId": "019f75de-a520-7204-8b49-09fd3cb6e30f",
+        "fileTypeSlug": "character"
+      },
+      "knows": "His foremen and his city; nothing of CP9.",
+      "limit": "He trusts Lucci and Kaku with his life.",
+      "assumes": "The Franky Family is the city's only real threat.",
+      "current_plan": "Fight off the Franky Family, guard Iceburg and lose his pay at the tables."
+    },
+    {
+      "goal": "Make money from every ship in the harbour.",
+      "actor": {
+        "slug": "franky-family",
+        "referenceId": "019f75db-115a-7528-a195-8835f2584d94",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "Which crews are rich and which ships can be stripped.",
+      "limit": "They obey Franky first and fear Galley-La's foremen.",
+      "assumes": "A visitor's money is fair game.",
+      "current_plan": "Rob newcomers, dismantle unguarded ships and bring the money to Franky."
+    },
+    {
+      "goal": "See Franky and Iceburg make peace and keep Tom's memory safe.",
+      "actor": {
+        "slug": "kokoro",
+        "referenceId": "01a280e7-2c2f-748e-87a7-68236f96932d",
+        "fileTypeSlug": "npc"
+      },
+      "knows": "Tom's Workers' whole story, and that Franky was Cutty Flam.",
+      "limit": "She is old and keeps secrets until she trusts someone.",
+      "assumes": "Drink and gruffness keep strangers away.",
+      "current_plan": "Run Shift Station, raise Chimney, and tell the truth only to someone worth it."
+    }
+  ],
+  "places": [
+    {
+      "slug": "water-7",
+      "referenceId": "019ec250-5c8d-7e90-a921-e89e32bef5d1",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "dock-one",
+      "referenceId": "01a1ff9e-eef2-77f9-a96e-cb9f087d50f0",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "franky-house",
+      "referenceId": "019f75e2-d428-7ed4-b397-844d5b58d329",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "puffing-tom",
+      "referenceId": "01a19d31-36c3-7418-b1ae-76951571004c",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "status": "developing",
+  "premise": "Water 7, the city of shipwrights, loves its mayor Iceburg and fears the Franky Family. Neither knows that four of its best-liked people are CP9 agents, five years into a hunt for the blueprints of the Ancient Weapon Pluton.",
+  "purpose": "mixed",
+  "factions": [
+    {
+      "slug": "cipher-pol",
+      "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "galley-la-company",
+      "referenceId": "019f75da-ac2d-7990-a9e1-4bb92b81f86b",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "franky-family",
+      "referenceId": "019f75db-115a-7528-a195-8835f2584d94",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "toms-workers",
+      "referenceId": "17f9d44b-19d0-5089-82e9-3556081684f2",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Canon place in the story: [W7] 63 to 72 (Arrival at Water 7, the Franky Family, the Going Merry judged, Iceburg shot, Aqua Laguna, Franky joins, the Thousand Sunny, departure). Canon is a clock, not a script: every step needs its own cause. Pace 15.\n\nHIDDEN TRUTHS: the Secrets Cipher Pol Is Inside Galley-La, The Pluton Blueprints Are With a Dead Man and Robin's Betrayal Is a Bargain hold who knows what. Record every disclosure there.\n\nSTATS: the four agents are far stronger than any shipwright. They hide it until the order. Crowds: Galley-La Shipwright, Franky Family Dismantler, Cipher Pol Field Agent (Monsters).\n\nCHAIN: backer the Five Elders through Spandam; enforcers the CP9 cell; victims Iceburg, Franky and whoever is framed; keepers Kokoro and Tom's Workers. Sister Adventures: Spandam's Prize At Enies Lobby (where the Puffing Tom takes the prisoners) and Foxy's Davy Back Fight On Long Ring Long Land (the island before).\n\nIF FRANKY JOINS: he is a canon shipwright. Add him to the crew only if the story has him join. A new ship is a Ship Project, not a gift.",
+  "characters": [
+    {
+      "slug": "lucci",
+      "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kaku",
+      "referenceId": "019f386a-2fbd-78dc-88f3-aad1a7b45e21",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kalifa",
+      "referenceId": "019f386b-1c95-7008-99f3-f45a8064a47b",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "blueno",
+      "referenceId": "019f386a-c04c-7e48-bae5-fefc96c536c6",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "spandam",
+      "referenceId": "019f386c-245b-7f48-89a5-557fa8a83f8d",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "iceburg",
+      "referenceId": "019f75dd-c54d-707c-bf51-9ce9d28f885a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "franky",
+      "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "paulie",
+      "referenceId": "019f75de-a520-7204-8b49-09fd3cb6e30f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kokoro",
+      "referenceId": "01a280e7-2c2f-748e-87a7-68236f96932d",
+      "fileTypeSlug": "npc"
+    },
+    {
+      "slug": "zambai",
+      "referenceId": "019f75e1-3309-72f4-b53a-10bd7185143f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kiwi",
+      "referenceId": "019f75e0-cb70-7800-ba2c-f80f2f35a262",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "description": "Four Government assassins have lived as honest townsfolk in the city of shipwrights for five years, waiting to take the plans of an Ancient Weapon.",
+  "source_kind": "authored",
+  "canon_events": [
+    {
+      "slug": "w7-63-arrival-at-water-7",
+      "referenceId": "019f8b7c-a768-7bb0-a647-e44872c0bb69",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-63-meeting-the-galley-la-shipwrights",
+      "referenceId": "019f8b7c-a771-7458-bb96-3180cce89fed",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-63-the-franky-family-strikes",
+      "referenceId": "019f8b7c-a780-70b0-9b84-e2cb5bc34be0",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-64-going-merry-declared-unseaworthy",
+      "referenceId": "019f8b7c-a789-79f8-9a32-ea471ee3a5e2",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-65-iceburg-shot-cp9-revealed",
+      "referenceId": "019f8b7c-dea0-70f4-bb5e-080fd15eff65",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-65-robins-apparent-betrayal",
+      "referenceId": "019f8b7c-deb1-7f0c-b237-87073c4b7922",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-65-aqua-laguna-hits",
+      "referenceId": "019f8b7c-dec0-7a58-a2c0-46d70dc0a4a5",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-67-franky-joins-the-crew",
+      "referenceId": "019f8b7d-0048-7448-a8f6-0389fe0258e3",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-67-the-thousand-sunny-launches",
+      "referenceId": "019f8b7d-004d-7cfc-aa9c-32e42e8ddaf2",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-72-departure-from-water-7",
+      "referenceId": "019f8b7c-fca3-7560-8d28-edaff41bc375",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Record what money and ship parts the Franky Family took and whether they were returned.",
+    "Record the crew's ship's judged condition. A ship past repair can still sail once, at risk.",
+    "Record whom the cell framed. Water 7 believes the frame until someone shows proof.",
+    "Iceburg's life, Franky's capture and who boarded the Puffing Tom are played and recorded. Nothing happens to them off-screen except what the canon order above sets.",
+    "If the blueprints reach Spandam, record it on the Secret. Pluton is not built by that alone.",
+    "Record the flood damage to the outer city and to the crew's ship after Aqua Laguna."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "franky-family",
+        "referenceId": "019f75db-115a-7528-a195-8835f2584d94",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The Franky Family robs the crew of its money or strips its unguarded ship.",
+      "status": "prepared",
+      "condition": "The crew shows money or leaves its ship unguarded in Water 7 (canon Day 63).",
+      "consequence": "A fight or chase to the Franky House. Use Franky Family Dismantler (Monster) as flunkies; Zambai, Kiwi and Mozu have files."
+    },
+    {
+      "actor": {
+        "slug": "galley-la-company",
+        "referenceId": "019f75da-ac2d-7990-a9e1-4bb92b81f86b",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Dock One's foremen inspect the crew's ship and tell the truth about her.",
+      "status": "prepared",
+      "condition": "The crew asks Galley-La to repair or judge its ship (canon Day 64 for the Going Merry).",
+      "consequence": "The crew learns its ship's condition and meets Lucci, Kaku and Paulie. A ship past repair is said so plainly."
+    },
+    {
+      "actor": {
+        "slug": "spandam",
+        "referenceId": "019f386c-245b-7f48-89a5-557fa8a83f8d",
+        "fileTypeSlug": "character"
+      },
+      "action": "Spandam orders the cell to move: find the plans, end the cover and bring a scapegoat.",
+      "status": "prepared",
+      "condition": "Canon Day 64 to 65 comes and the cell still holds its cover.",
+      "consequence": "The four agents act together. If Nico Robin is in Water 7, they offer her the bargain of the Secret Robin's Betrayal Is a Bargain."
+    },
+    {
+      "actor": {
+        "slug": "cipher-pol",
+        "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The cell shoots Iceburg in his rooms, takes Franky, burns Galley-La's headquarters and frames an outsider.",
+      "status": "prepared",
+      "condition": "The order has come and nobody has exposed the agents first.",
+      "consequence": "Iceburg's survival is played, not assumed. The frame falls on whoever the cell names. The agents leave on the Puffing Tom for Enies Lobby with Franky and anyone else they took."
+    },
+    {
+      "actor": {
+        "slug": "galley-la-company",
+        "referenceId": "019f75da-ac2d-7990-a9e1-4bb92b81f86b",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Aqua Laguna floods the outer city. Galley-La and the Franky Family move to the high ground.",
+      "status": "prepared",
+      "condition": "Canon Day 65 comes.",
+      "consequence": "The outer city is under water for a night. Ships in the open harbour are wrecked unless moved. The Puffing Tom still runs once that night."
+    },
+    {
+      "actor": {
+        "slug": "franky",
+        "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+        "fileTypeSlug": "character"
+      },
+      "action": "Franky decides what to do with the blueprints and with Tom's dream.",
+      "status": "prepared",
+      "condition": "Franky has been taken, freed or told the truth by Iceburg.",
+      "consequence": "If he is freed, he can burn the plans. If he trusts the crew, he may build them a ship of Adam wood."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1
+}

@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019fae94-624e-70ef-89e7-be70fb2b9cc6"
+  },
+  "key": "netsu-netsu-boiling-sea",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Netsu Netsu: Boiling Sea",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d59858c1-ed50-40ad-97f8-0c12449335ba"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 2 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nRange: 4 spaces.\n\nObjects hit suffer 2 additional durability damage. Structures collapse only when their durability/supports actually fail.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "netsu-netsu-no-mi-heat-heat-fruit",
+      "referenceId": "019fae94-624e-70ef-89e8-25f9420355dc",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "fire",
+  "description": "He puts a hand in the water and the harbour begins to cook.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You put a hand into water or a surface and cook it — superheating a wide area so everything in it takes heat damage, and structures take real wear.\n\n**How to use it:** Spend your Attack for the turn and 14 Stamina.\n\n**The details:**\n- Blast radius 2 squares around the target point, which can be up to 4 squares away; allies in the area are hit too (you're excluded).\n- Roll d10 + Spirit; each target takes 45 + your Spirit attack score, minus their Resistance.\n- Structures hit also take 2 extra durability damage.\n\n**Good to know:** Pay Stamina even on a miss. Watch your teammates in that big area. Needs the Heat-Heat Fruit; swimming weakness applies.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Netsu Netsu no Mi (Heat-Heat Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 4,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

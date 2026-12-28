@@ -1,0 +1,86 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-8caa-7270-a5f9-ec893eb6b899",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 44 - Baroque Works intervention",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5db8e754-57c3-4c94-88f5-97478ae8497d"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": {
+    "slug": "little-garden",
+    "referenceId": "019ec254-be21-714c-a072-dbcdc514469c",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 44,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Mr. 3 and Miss Goldenweek arrived to eliminate the Straw Hats — and were captured instead. First Baroque Works officers taken prisoner.",
+  "predecessor": {
+    "slug": "par-44-dorry-and-brogys-duel",
+    "referenceId": "019f8b7c-8c89-7f18-9d24-7c07348abb22",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Mr. 3 and Miss Goldenweek arrived to eliminate the Straw Hats — and were captured instead. First Baroque Works officers taken prisoner.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 44,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Mr. 3 and Miss Goldenweek arrived to eliminate the Straw Hats — and were captured instead.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "mr-3",
+        "referenceId": "019f33b0-5143-7910-a49a-9b3bfd730873",
+        "fileTypeSlug": "character"
+      },
+      "to": "Alabasta"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "par-44-arrival-at-little-garden",
+      "referenceId": "019f8b7c-8ca0-786c-86f4-b4a61bcfa6c6",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "mr-3",
+      "referenceId": "019f33b0-5143-7910-a49a-9b3bfd730873",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "miss-goldenweek",
+      "referenceId": "019f33b1-a119-7c84-ab8f-948fa21efa84",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-3",
+      "referenceId": "019f33b0-5143-7910-a49a-9b3bfd730873",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "baroque-works",
+      "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

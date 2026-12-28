@@ -1,0 +1,153 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-421d-75bc-a7e8-06e6bad6b502",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[DRE] 882 - Departure for Dressrosa",
+  "saga": "dressrosa",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e87b7843-75a7-4a57-b98e-3623008b8d54"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 882,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The alliance sails for the Kingdom of Passion and Toys. Doflamingo's throne awaits. The Warlord's trap is already set. Forces: straw-hat-pirates.",
+  "predecessor": {
+    "slug": "dre-882-monet-and-vergo",
+    "referenceId": "019f8b7c-4231-73f8-a2db-41c5cfa85d00",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The alliance sails for the Kingdom of Passion and Toys. Doflamingo's throne awaits. The Warlord's trap is already set. Forces: straw-hat-pirates.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 882,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: The alliance sails for the Kingdom of Passion and Toys.",
+  "world_changes": [
+    {
+      "change": "grows",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "level": 23,
+      "why": "Canon crew growth (Departure for Dressrosa).",
+      "moves": [
+        {
+          "technique": {
+            "slug": "gum-gum-red-hawk",
+            "referenceId": "01a23950-246b-774b-a1a6-500dbaf64917",
+            "fileTypeSlug": "technique"
+          },
+          "replaces": {
+            "slug": "gum-gum-bazooka",
+            "referenceId": "019ef3d9-a8ff-7614-8dee-3493b9713c3f",
+            "fileTypeSlug": "technique"
+          }
+        },
+        {
+          "technique": {
+            "slug": "gum-gum-elephant-gatling",
+            "referenceId": "01a23950-246b-774b-a1a6-3ce3a4e9abbd",
+            "fileTypeSlug": "technique"
+          },
+          "replaces": {
+            "slug": "gum-gum-gatling",
+            "referenceId": "019f14c9-be16-7c84-bf90-7f3f1f4ab353",
+            "fileTypeSlug": "technique"
+          }
+        }
+      ]
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: New World"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "caesar",
+        "referenceId": "019f9f64-e39f-7609-b7ac-8ecad2faeec8",
+        "fileTypeSlug": "character"
+      },
+      "to": "crew"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "kinemon",
+        "referenceId": "019f9f64-e39f-7609-b7ad-1b33c64de238",
+        "fileTypeSlug": "character"
+      },
+      "to": "crew"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "momonosuke",
+        "referenceId": "019f9f64-e39f-7609-b7ad-2a1526ab6d6f",
+        "fileTypeSlug": "character"
+      },
+      "to": "crew"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "smoker",
+        "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: New World"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "tashigi",
+        "referenceId": "019f09f7-31e3-755c-88fb-30c942d05d1a",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: New World"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "dre-881-trafalgar-laws-alliance",
+      "referenceId": "019f8b7c-4204-7b08-9893-33e0693f6cf3",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

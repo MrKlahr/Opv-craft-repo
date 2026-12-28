@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "01a1f047-603f-77a8-a5ce-ce25e6580d94"
+  },
+  "key": "goldberg-butchers-cleave",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Goldberg: Butcher's Cleave",
+  "owner": {
+    "slug": "goldberg",
+    "referenceId": "019fb3bb-4abe-72d8-8b02-8bddc9cee93b",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nHits up to 3 targets.\n\nA hit knocks the target Prone.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 17,
+  "damage_type": "slash",
+  "description": "Goldberg chops with his war axe like he's portioning meat for thirty, calm and even.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Goldberg chops with his war axe like he's portioning meat for thirty, calm and even.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Hits up to 3 enemies and knocks the target Prone.\n- Hits up to 3 targets.\n- A hit knocks the target Prone.\n",
+  "source_page": 80,
+  "requirements": "Goldberg's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Personal Technique replacing Valor Melee Strike (18 Nov 2026). Same Technique level (22); Core Power paid for the effects.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1ac08bb8-02a7-492e-9241-478af6d7afc0"
+  }
+}

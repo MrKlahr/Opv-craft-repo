@@ -1,0 +1,82 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-89eacaa5ee84"
+  },
+  "name": "Red-Hair Crewman",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a5e81bef-70bd-4b83-b9c5-1f9098dad780"
+  },
+  "level": 18,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Prefers not to fight and is extremely good at it. Will absorb insults indefinitely and react instantly to a threat against a crewmate.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "red-hair-crewman-haki-edged-cutlass",
+        "referenceId": "01a1f047-6040-763c-9a16-c4b102b12c2b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "red-hair-crewman-lazy-deck-volley",
+        "referenceId": "01a1f047-6040-763c-9a16-c9a4d23471b8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 12,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "Crew of the Red Force — relaxed, hard-drinking, and capable of ending most fights before they have properly started.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "red-force",
+      "referenceId": "019fa38e-eb8c-77cf-b1e6-09c3f30ff460",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "haki": true
+}

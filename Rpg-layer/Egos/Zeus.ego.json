@@ -1,0 +1,318 @@
+{
+  "$craft": {
+    "referenceId": "8bee0661-0575-55cc-ac98-971128509d76"
+  },
+  "name": "Zeus",
+  "slot": "misc",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Thundercloud",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3a719b62-59c2-4a90-b1b4-765b5504d6ec"
+      },
+      "awakened": true,
+      "appearance": "A living grey thundercloud with a face, crackling with lightning.",
+      "unlock_level": 1
+    },
+    {
+      "key": "clima-tact",
+      "kind": "hybrid",
+      "name": "Sorcery Clima-Tact fusion",
+      "awakened": false,
+      "unlock_level": 1,
+      "appearance": "Zeus sinks into the wielder's Sorcery Clima-Tact. His face peers out of the staff's storm orb and lightning crawls along the shaft; his thunder fires from the staff.",
+      "notes": "Zeus first travels with Nami at Whole Cake Island. His soul fuses with her Sorcery Clima-Tact during the raid on Onigashima in Wano, when Nami tries to save him from Hera. If the campaign takes another path, open this form when Zeus willingly fuses with a wielder’s Sorcery Clima-Tact. At the moment of fusion, run Transform with {\"character\":\"Zeus\",\"form\":\"clima-tact\",\"unlock\":true}. While fused, he stays in the wielder’s hand.",
+      "image": {
+        "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/94bacb10-6994-475e-9f5a-d25013cb9082"
+      }
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-zeus",
+        "referenceId": "01a1e485-c664-7019-a992-a7c83cf6b928",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A lean young man with a huge cloud of curly silver-white hair, round glasses, pink cheeks, a calm closed-mouth smile and a red-and-white cap. He wears a white robe with a crimson, gold-trimmed mantle, a collar of white cloud, gold lightning-bolt clasps, and carries a gold staff topped with a lightning bolt. Static crackles on his fingers, and he is always eating something sweet.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3a719b62-59c2-4a90-b1b4-765b5504d6ec",
+    "focalPoint": {
+      "x": 0.4890474650873572,
+      "y": 0.007130639941052732
+    },
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/75bc40c8-b270-4df2-b014-98d000b75696"
+  },
+  "notes": "WHAT THE SOURCE ESTABLISHES: Zeus the Thundercloud is a homie summoned from Big Mom's left hand, made from her own soul; he was later fused with Nami's Sorcery Clima-Tact — which is canon proof that he can be taken off her and made to serve someone else.\n\n**THAT IS THE MOST USEFUL FACT ON THIS FILE.** One of the strongest characters in the world carries a weapon that can be bribed. A party facing Big Mom that works this out has found the only door in the room, and a GM should let them — it happened in the manga and it should be reachable here.",
+  "value": 0,
+  "origin": "",
+  "rarity": "legendary",
+  "weight": 0,
+  "category": "gear",
+  "ego_goal": "Stay fed and stay safe, and serve whoever truly treats him well.",
+  "keywords": [
+    "homie",
+    "totto-land",
+    "soru-soru-no-mi",
+    "ego",
+    "living-item"
+  ],
+  "valor_use": "Secure Zeus’s actual cooperation before readying him as an Ego storm focus. His Minor package supports ranged energy; his Major replacement adds accuracy, observation and a charged-cloud screen. Use his synchronized attacks or concealment with the wielder’s actual actions and Stamina.",
+  "appearance": "A dark grey thundercloud with a broad face, heavy brows and a toothy grin, crackling with blue-white lightning.",
+  "base_level": 16,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 16,
+  "techniques": [
+    {
+      "slug": "zeus-thunder-lance",
+      "referenceId": "01a1f04f-761b-735e-849b-5d7ddf314c99",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "concussive-blast",
+      "referenceId": "019f64ad-1c3b-7878-af09-1e300e1cafe6",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "smoke-star",
+      "referenceId": "019f1365-0f95-76e4-b45b-8c429c21eddf",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "zeus-heavenly-thunderstorm",
+      "referenceId": "01a1f04f-761b-735e-849b-5bb57630263e",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "active_form": "item",
+  "damage_type": "lightning",
+  "description": "A thundercloud homie summoned from Big Mom's left hand, and the weak point in a set of three. Zeus wants things — sweets, mostly — and wanting things is not a quality her other soul-homies have.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 118,
+  "weapon_form": "disrupting",
+  "communicates": "speaks",
+  "skill_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "energy-attacker",
+        "referenceId": "a9e0b842-ab36-551d-9030-87b868aa2494",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "enhanced-range",
+        "referenceId": "a97eafc1-e902-5a79-9556-d4223cafe18e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "Whiny, greedy and nervous. Grumbles, begs for sweets, flatters whoever is feeding him and squeaks \"M-Mama!\" when he has failed her.",
+  "ego_techniques": [
+    {
+      "key": "zeus-thunder-lance",
+      "core": "damage",
+      "name": "Zeus: Thunder Lance",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "spirit",
+      "modifiers": [
+        {
+          "key": "ranged-technique",
+          "rank": 1
+        },
+        {
+          "key": "line-attack",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "zeus-thunder-lance",
+        "referenceId": "01a1f04f-761b-735e-849b-5d7ddf314c99",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "description": "Zeus grins and spits a spear of lightning that runs through everyone in a line.",
+      "level_offset": 2,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 1
+    },
+    {
+      "key": "concussive-blast",
+      "core": "damage",
+      "name": "Concussive Blast",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "spirit",
+      "modifiers": [
+        {
+          "key": "blast-radius",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "concussive-blast",
+        "referenceId": "019f64ad-1c3b-7878-af09-1e300e1cafe6",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "description": "The Surprise Ball ruptures in a violent burst of concussive force. Shrapnel and pressure slam outward in a small radius — the payload everyone fears.",
+      "level_offset": 2,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 2
+    },
+    {
+      "key": "smoke-star",
+      "core": "weaken",
+      "name": "Smoke Star",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "mind",
+      "modifiers": [
+        {
+          "key": "blast-radius",
+          "rank": 1
+        },
+        {
+          "key": "darkness-zone",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "smoke-star",
+        "referenceId": "019f1365-0f95-76e4-b45b-8c429c21eddf",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "description": "Usopp fires a special pellet that bursts into a thick cloud of smoke on impact, creating a screen of concealment. Allies inside or behind the smoke become hidden from enemy sight, ideal for escapes, repositioning, or covering a retreat.",
+      "level_offset": 4,
+      "stamina_base": 1,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 4
+    },
+    {
+      "key": "zeus-heavenly-thunderstorm",
+      "core": "ultimate-damage",
+      "name": "Zeus: Heavenly Thunderstorm",
+      "limits": [],
+      "ultimate": true,
+      "attribute": "spirit",
+      "modifiers": [
+        {
+          "key": "ranged-technique",
+          "rank": 1
+        },
+        {
+          "key": "blast-radius",
+          "rank": 2
+        }
+      ],
+      "technique": {
+        "slug": "zeus-heavenly-thunderstorm",
+        "referenceId": "01a1f04f-761b-735e-849b-5bb57630263e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 17,
+      "description": "Zeus darkens the sky and drops a storm of bolts over the target and everyone near it.",
+      "level_offset": 2,
+      "stamina_base": 4,
+      "stamina_rate": 2,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "focus",
+  "ego_flaw_grants": [],
+  "ego_personality": "A cowardly, greedy and childish thundercloud. He loves sweets, fears punishment and flatters whoever feeds him. A master who threatens to eat him loses him; one who treats him kindly and keeps him fed earns his loyalty.",
+  "ego_major_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "energy-attacker",
+        "referenceId": "a9e0b842-ab36-551d-9030-87b868aa2494",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "enhanced-range",
+        "referenceId": "a97eafc1-e902-5a79-9556-d4223cafe18e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "homie",
+    "animate",
+    "summoned",
+    "suggestible",
+    "sentient",
+    "storm-focus"
+  ],
+  "mechanical_notes": "Campaign Ego adaptation, static level 16: Minor 16/16 SP (Energy Attacker 3,12; Enhanced Range 2,4). Major replacement 32/32 SP (Energy Attacker 3,12; Enhanced Range 3,6; Great Accuracy 1,8; Proficiency: Observation 1,2; Resistant 1,4). Select one Skill enhancement source; never add both profiles or a Boost. Existing ranks combine under the real Skill rules, without a second copied bonus. Great Accuracy retains its overwrite interaction with Great Evasion.\n\nIntrinsic unlocks: synchronization 1 — Valor Energy Strike, CP15/TL16,18 Stamina;2—Concussive Blast, CP15/TL17,19 Stamina;4—Smoke Star numerical template, CP4/TL8,9 Stamina, described as a concealing thundercloud: Mind-based Weaken, Impaired Accuracy 1, radius 1 Blast and the existing Darkness Zone;5—Valor Energy Finisher, CP19/TL19,42 Stamina, one item Ultimate per scene. The utility unlock deliberately retains CP4 because its fixed 4-SP Flaw grant does not improve by wasting more Core Power. Source Attributes, opposed rolls, visibility and friendly-fire rules still govern. None of these designs has a Synchronization Limit discount.\n\nExisting sweets and persuasion can matter to his allegiance; they are choices and consequences, not guaranteed ownership. No new Soru-Soru powers, Fruit ownership, permanent weather control, wielder flight or independent extra turn are granted. Keep the authored possibility of changed service, and apply actual functionality, suppression and synchronization to the willing owner’s instance.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

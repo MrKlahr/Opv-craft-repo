@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05"
+  },
+  "key": "armament-black-fist",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Armament: Black Fist",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ccfaf674-377b-4d55-8825-a447580a597a"
+  },
+  "effect": "Support Action. Grant Physical Attacker rank 1, Iron Defense rank 1 for three rounds including activation. The purchased grants cost 10 SP, so personal Core Power must be at least 5. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 5,
+  "description": "Garp hardens his fists (or forearms) with full-body Armament Haki, turning them jet-black and diamond-hard.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Garp hardens his forearms and fists jet-black with Armament Haki, becoming a physically tougher and stronger fighter all at once.\n\n**How to use it:** Spend your Support action and 9 Stamina.\n\n**The details:**\n- For three rounds (the round you use it counts) you gain Physical Attacker rank 1 (hits harder at close range) and Iron Defense rank 1 (tough against physical attacks).\n- A new Boost replaces any previous Boost rather than stacking.\n\n**Good to know:** It only affects you — you can't put this on allies. Requires Armament Haki.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Armament Haki. Source ownership alone does not purchase this entry. Fictional prerequisites: Armament Haki. These permissions grant no unpurchased numerical bonus.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 5
+}

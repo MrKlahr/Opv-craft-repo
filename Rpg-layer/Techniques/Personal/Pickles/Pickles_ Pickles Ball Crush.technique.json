@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2b-75a4-833e-49b0118c2d9a"
+  },
+  "key": "pickles-pickles-ball-crush",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Pickles: Pickles Ball Crush",
+  "owner": {
+    "slug": "pickles",
+    "referenceId": "019f708e-a346-7e2c-9d31-fdd72f7c2f10",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRush: combine with the Move Action; move through enemies, ignore their Zones of Control, then target every space moved through.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "rush-attack",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 9,
+  "damage_type": "crush",
+  "description": "Pickles tucks his body into a ball and rolls over anything in front of him.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A rolling charge that knocks one target down.\n\n**How to use it:** Spend your Attack for the turn and 20 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 96 + your Strength attack score, minus each target's Defense.\n- Rush: combine with the Move Action; move through enemies, ignore their Zones of Control, then target every space moved through.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 9.",
+  "source_page": 94,
+  "requirements": "Pickles must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Core Power +3 keeps the same Technique level.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/754ceff9-f619-4e9d-ab4f-af71395edb14"
+  }
+}

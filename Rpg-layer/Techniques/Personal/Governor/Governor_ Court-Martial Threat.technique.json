@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "01a26146-bdd4-715b-b671-1653811026b6"
+  },
+  "name": "Governor: Court-Martial Threat",
+  "key": "governor-court-martial-threat",
+  "haki": false,
+  "mode": "technique",
+  "core": "boost",
+  "attribute": "mind",
+  "core_power": 3,
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 1
+    }
+  ],
+  "variant_modifiers": [],
+  "limits": [
+    {
+      "key": "ally-limit",
+      "rank": 1,
+      "condition": "Never works on you.",
+      "stamina_reduction": 1
+    }
+  ],
+  "variant_limits": [],
+  "equipment": [],
+  "sources": [],
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "flaw_grants": [],
+  "description": "Governor screams that anyone who falls back will be court-martialled. Two of his men attack harder out of fear.",
+  "requirements": "Governor's personal Technique.",
+  "minimum_level": 1,
+  "minimum_core_power": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Personal Technique built with Build Technique's rules. The name is descriptive: canon shows no named move for this.",
+  "damage_type": "none",
+  "damage_type_2": "none",
+  "effect": "Use one Support action. \n\nSkills worth up to 2 × Core Power in Skill Points.\n\nLends for 3 rounds: Physical Attacker 1.\n\nMultiple Targets: One more target. Each rank adds one.\n\nAllies Only (Limit): Never works on you.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "plain_words": "**What it does:** Governor screams that anyone who falls back will be court-martialled. Two of his men attack harder out of fear.\n\n**How to use it:** Spend your Support action and pay Stamina.\n\n**The details:**\n- Skills worth up to 2 × Core Power in Skill Points\n- Physical Attacker 1 for 3 rounds\n- Multiple Targets: One more target. Each rank adds one.\n- Limit, Allies Only: Never works on you.\n",
+  "owner": {
+    "slug": "governor",
+    "referenceId": "01a26050-64b9-77ad-a3b2-434856cacb22",
+    "fileTypeSlug": "character"
+  }
+}

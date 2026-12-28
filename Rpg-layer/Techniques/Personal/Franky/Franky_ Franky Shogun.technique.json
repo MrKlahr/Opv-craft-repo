@@ -1,0 +1,78 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-229bde5afa92"
+  },
+  "key": "franky-franky-shogun",
+  "core": "transformation",
+  "haki": false,
+  "mode": "technique",
+  "name": "Franky: Franky Shogun",
+  "owner": {
+    "slug": "franky",
+    "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Transformation, Support Action, once per scene; it needs an earned Ultimate slot. Restore 10 × character Level Health up to maximum; while transformed gain +1 to every Active Attribute and Increased Size rank 2, Iron Defense rank 2, Physical Attacker rank 1, Tough rank 1 (21 SP). Lasts the scene unless ended early. It cannot be Nullified.\n\nUpkeep: costs 1 Stamina at the start of each of the user's turns; it ends when that cannot be paid.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "upkeep-limit",
+      "rank": 1,
+      "stamina_reduction": 4
+    }
+  ],
+  "sources": [
+    {
+      "slug": "cyborg-body",
+      "referenceId": "01a1b667-e60f-7438-a24d-90f956f76cc2",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 14,
+  "damage_type": "none",
+  "damage_type_2": "none",
+  "description": "Franky's giant samurai robot: the Brachio Tank and his other machines join with Franky at the controls. First shown at Punk Hazard.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Franky climbs into his giant robot: much bigger, tougher and harder-hitting for the scene.\n\n**How to use it:** Spend your Support action and 38 Stamina. Once per scene; it uses an Ultimate slot.\n\n**The details:**\n- Heals 10 × your level in Health.\n- For the scene: +1 to every active attribute, and Increased Size rank 2, Iron Defense rank 2, Physical Attacker rank 1, Tough rank 1.\n- Upkeep: costs 1 Stamina at the start of each of the user's turns; it ends when that cannot be paid.\n\n**Good to know:** Once per scene. It burns 1 Stamina at the start of each of his turns (cola). Other Transformations do not stack with it.",
+  "requirements": "Franky's Cyborg Body and the Franky Shogun machines; an earned Ultimate slot.",
+  "skill_grants": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 20,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Punk Hazard and Dressrosa), added 3 Dec 2026. Transformation Core like Monster Point: Guardian Form; no Form file. Technique Level 14 (Core Power 14, Modifier levels 0), built for Franky at level 22 ([DRE] 887 - Departure from Dressrosa).",
+  "minimum_core_power": 1
+}

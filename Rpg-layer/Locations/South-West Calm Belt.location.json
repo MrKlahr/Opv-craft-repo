@@ -1,0 +1,112 @@
+{
+  "$craft": {
+    "referenceId": "019eb39d-4457-7394-852a-2b89de05dce0",
+    "metadata": {
+      "map": {
+        "grid": null,
+        "areas": [],
+        "scale": null,
+        "walls": [],
+        "points": [
+          {
+            "id": "0116aa9e-5318-586b-97de-82c2b525c33f",
+            "kind": "pin",
+            "label": "Wrecked Hull",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.16,
+              "y": 0.73
+            },
+            "fileReferenceId": null
+          }
+        ],
+        "terrain": [
+          {
+            "id": "33d11471-4949-5254-b60b-c945d8e91b33",
+            "note": "No wind or steady current drives a sailing ship here. Use a craft capable of the Calm Belt crossing. Wrecks and Sea Kings can move.",
+            "type": "custom",
+            "color": "#477e91",
+            "label": "Becalmed water",
+            "shape": [
+              [
+                [
+                  {
+                    "x": 0,
+                    "y": 1
+                  },
+                  {
+                    "x": 1,
+                    "y": 1
+                  },
+                  {
+                    "x": 1,
+                    "y": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0
+                  }
+                ]
+              ]
+            ],
+            "locked": true,
+            "movement": "normal"
+          }
+        ],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/06413e5a-783f-48e1-bfda-66ab5c80a71e",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1536,
+          "height": 1024
+        },
+        "useParentMap": false,
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "relations": [
+        {
+          "id": "7ae272d4-f6e2-4098-8b7d-ccd08a1309f4",
+          "to": "019eac7a-bff8-7cd4-b3e9-6101fe00b35e",
+          "type": "inside"
+        },
+        {
+          "id": "7218a604-ddfc-422f-bf35-5d326711e44b",
+          "to": "019eac9b-0803-7ac8-941b-89f703adf78c",
+          "kind": "other",
+          "type": "connects",
+          "direction": "south"
+        }
+      ],
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "name": "South-West Calm Belt",
+  "type": "Sea",
+  "hooks": [
+    "Becalmed on the southwest flank — no wind means oars, a Sea King tow, or nothing",
+    "Anything loud enough to be heard through a hull attracts something larger than the hull",
+    "The Marines cross the southern belts at will, and everyone knows how, and nobody else has the plating"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/788b3823-4c2c-4d7b-b4f7-7ae6b2e5cf61"
+  },
+  "notes": "The South-West Calm Belt is a vast, eerie expanse of water characterized by its complete lack of wind and currents, creating a deceptive tranquility. This region serves as a natural barrier to the Grand Line, isolating it from the Four Blues and housing massive Sea Kings that pose a significant threat to any vessel that dares to traverse its still waters.",
+  "atmosphere": "A vast, glassy surface reflecting the sky, with occasional ripples hinting at the lurking dangers beneath.",
+  "description": "The South-West Calm Belt is a vast, eerie expanse of water characterized by its complete lack of wind and currents, creating a deceptive tranquility. This region serves as a natural barrier separating the New World from West Blue, housing massive Sea Kings that pose a significant threat to any vessel that dares to traverse its still waters.",
+  "currentState": "Day 1. Dead flat. No wind, no current, no waves — and the water underneath is not empty.",
+  "placeMemoryState": "",
+  "pointsOfInterest": [
+    "The flat water — no wave has broken here in living memory",
+    "The shapes underneath — visible from the rail on a clear day, and enormous",
+    "Wrecks that never sank, still floating, still crewed by nobody"
+  ]
+}

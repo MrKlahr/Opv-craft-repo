@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f3868-e8c3-73b0-a588-9a82a1a0ba2c"
+  },
+  "key": "rankyaku-roga-bomber-wolf-fang-bomb",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Rankyaku: Roga Bomber (Wolf-Fang Bomb)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7dfdaf62-2174-48ec-8536-2ecbc04a6470"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 12 + 4 × personal Core Power + ceil(Attack / 2); Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 2 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nIgnore Defense and Resistance. The lower Special Attack damage formula already pays for this benefit.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "piercing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "slash",
+  "description": "Jabra's signature Rankyaku variant. Rather than a standard crescent blade, Jabra releases a spiraling, drilling air projectile that bores through defenses like a cannon shell. The spinning air blade travels in a straight line, shredding everything in its path and ignoring partial cover.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You launch a spiraling, drilling air projectile that bores through enemies in a straight line — a cannon shell of wind that ignores armor.\n\n**How to use it:** Costs your Attack for the turn and Stamina.\n\n**The details:**\n- Roll d10 + Muscle; each target rolls to defend.\n- Hits a line 2 squares long; friends and Flying targets in it are hit too.\n- Damage = 28 + about half your Strength attack score. Crucially, this attack ignores the target's Defense AND Resistance outright.\n\n**Good to know:** The damage is a touch lower because it punches clean through defenses. Pay Stamina even on a miss.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

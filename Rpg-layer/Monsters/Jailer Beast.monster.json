@@ -1,0 +1,171 @@
+{
+  "$craft": {
+    "referenceId": "b9c2cf70-4120-5fc4-ad3c-eb7e8547eea8"
+  },
+  "haki": false,
+  "name": "Jailer Beast",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "oblivious",
+        "referenceId": "f6d20e94-f381-5858-970f-ea32d852c06b",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Mindless; acts only on the Chief Guard's commands"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/1f056ee7-0a7d-4873-96be-2233804b4563",
+    "generation": {
+      "prompt": "A hulking Jailer Beast, an enormous round-bodied awakened beast-man with a blunt animal muzzle, small blank eyes, heavy limbs, and a mindless, relentless stare. It charges through a shattered prison corridor, swinging a mast-long spiked club in a brutal diagonal arc; the weapon dominates the foreground, its iron spikes catching sparks as stone bursts beneath its stride. Sell its deceptive speed and immense weight with a low-angle three-quarter view, dust and debris whipping around its bulk. Dark, oppressive fortress shadows and broken ironwork recede behind it. Premium modern pirate-adventure anime illustration: controlled bold black ink lineart, rich cel-shading, restrained painted transitions, tactile matte fur, hide, and battered metal, coherent directional firelight against cool charcoal shadows, subtle action streaks and impact sparks, moody dark edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 15,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide. Impel Down has four: Minotaurus, Minorhinoceros, Minokoala and Minozebra. Never field more than four, and name each one in play. Sadi commands them with her whip.",
+  "skills": [
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "shrug-off",
+        "referenceId": "77634baf-1588-52cf-8965-012538e0d34d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Silent and far faster than its bulk suggests. It appears beside an escaped prisoner and swings its spiked club before they finish turning. It never speaks, never tires and never shows pain. Knocked down, it stands back up and comes again. It obeys Sadi's whip and voice; with her gone it keeps hunting whoever it was last set on.",
+  "keywords": [
+    "impel-down",
+    "jailer",
+    "world-government",
+    "awakened-zoan",
+    "beast"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 20,
+    "mind": 3,
+    "spirit": 7,
+    "agility": 10,
+    "strength": 18
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "bash",
+        "referenceId": "019f9e10-2b02-7609-850f-b568201f8ea2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "primal-charge",
+        "referenceId": "019f501d-14c5-7cc0-bff2-04860a810aef",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 17,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "jailer-beast-awakened-jailers-crush",
+        "referenceId": "01a1f047-603f-77a8-a5cf-35e0da467720",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 1
+    }
+  ],
+  "threatRank": "Major",
+  "description": "One of Impel Down's four demon guards: a giant, round-bodied beast-man with an animal's head and blank eyes, carrying a spiked club as long as a mast. Each is an Awakened Zoan user, with strength and stamina beyond anything a normal fighter has.",
+  "disposition": "Hostile to any prisoner out of a cell and to intruders. Obeys Sadi and the Warden.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "members": [
+    {
+      "npc": {
+        "slug": "minochihuahua",
+        "referenceId": "01a2367e-74fe-77fb-91ad-f83b429d869e",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Minochihuahua",
+      "note": "Jailer Beast of Impel Down, a giant chihuahua Zoan; violent maul that prisoners fear."
+    }
+  ],
+  "home": [
+    {
+      "slug": "impel-down",
+      "referenceId": "019f2835-4bb3-75ac-a78e-4a78e44e1080",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

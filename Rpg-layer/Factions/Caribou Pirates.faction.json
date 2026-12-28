@@ -1,0 +1,168 @@
+{
+  "$craft": {
+    "referenceId": "019fb48a-73f1-72dc-a7de-9215a756a1a9"
+  },
+  "boss": {
+    "slug": "caribou",
+    "referenceId": "019f9f64-e39f-7609-b7ac-9471f8913c43",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Kill Marines, take what is portable, and be forgiven for it — Caribou prays after every murder and appears to believe the prayers work.",
+  "name": "Caribou Pirates",
+  "seat": null,
+  "goals": [
+    {
+      "goal": "Kill Marines, take what is portable, and be forgiven for it — Caribou prays after every murder and appears to believe the prayers work.",
+      "status": "active",
+      "priority": "primary"
+    },
+    {
+      "goal": "Take another Marine ship",
+      "status": "active",
+      "priority": "normal"
+    },
+    {
+      "goal": "Get inside somewhere valuable by surrendering to it",
+      "status": "active",
+      "priority": "normal"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b4be0d56-9431-4b8e-a532-a627d5a8ae67"
+  },
+  "notes": "ROSTER IS THIN BECAUSE CANON IS THIN, NOT BECAUSE THE FILE IS UNFINISHED. The Caribou Pirates have one other named member in canon — CORIBOU, his brother — who does not exist in this project. He is the obvious next character if you want the crew to have two voices; I have not created him unasked.\n\nSTANDARD FORCES ADDED 2026-07-30. This faction previously had none and could not hold ground, garrison, blockade or raid anything — it could only send officers. It now fields a standard force that is on the board when the party arrives.",
+  "ships": [
+    {
+      "slug": "numabou",
+      "referenceId": "01a19d31-1e7b-7f78-8e20-87603cfa0c52",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "New World"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "caribou",
+        "referenceId": "019f9f64-e39f-7609-b7ac-9471f8913c43",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Wet-Haired Caribou"
+    },
+    {
+      "member": {
+        "slug": "coribou",
+        "referenceId": "019fb832-e455-7560-afc1-ff09eab36eb8",
+        "fileTypeSlug": "character"
+      },
+      "status": "",
+      "codename": ""
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "part_of": null,
+  "purpose": "Kill Marines, take what is portable, and be forgiven for it — Caribou prays after every murder and appears to believe the prayers work.",
+  "flagship": {
+    "slug": "numabou",
+    "referenceId": "01a19d31-1e7b-7f78-8e20-87603cfa0c52",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "caribou-pirate",
+      "referenceId": "019fb4ec-3a69-71aa-b2df-4a792019b2c6",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "Which Marine patrols run where, because he hunts them.",
+  "locations": [],
+  "prisoners": [],
+  "relations": [
+    {
+      "note": "He hunts Marine patrols for the joy of it and weeps over the bodies afterwards; every dead officer is a prayer offered to a god who is not listening.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The fish-men who will one day catch him are not on his horizon; neither side knows the other exists yet.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "new-fish-man-pirates",
+        "referenceId": "019fb48a-73f1-72dc-a7de-a7662c68f3bc",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A boy in a straw hat is months and a sea away; Caribou has not heard the name.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Caribou and his brother run it between them. Nobody else’s opinion is recorded.",
+  "reputation": "A rookie with a bounty and a habit of begging for his life, which has worked often enough that he keeps doing it.",
+  "description": "A small, vicious crew led by Wet-Haired Caribou, bounty 210,000,000 Beri, and his brother Coribou. Caribou eats the Swamp-Swamp Fruit, a Logia, and swallows his victims into his body. He kills for sport and pretends to grieve afterwards, and surrenders whenever it suits him without ever meaning it.",
+  "threatLevel": "Emerging",
+  "currentGoals": [
+    "Take another Marine ship",
+    "Get inside somewhere valuable by surrendering to it"
+  ],
+  "threat_level": "Emerging",
+  "whatTheyKnow": "Which Marine patrols run where, because he hunts them.",
+  "authoring_notes": "",
+  "outsider_posture": "Grovelling, deceptive, and opportunistic when outmatched; predatory when advantage appears. Surrender, tears, prayer, and friendliness may all be tactical performances, and mercy can become an opening for betrayal.",
+  "publicReputation": "A rookie with a bounty and a habit of begging for his life, which has worked often enough that he keeps doing it.",
+  "posture_to_player": "Grovelling, tearful, and entirely false. He will surrender in the first exchange, apologise at length, and take the first back that turns. A party that kills him outright is being sensible; a party that shows him mercy should be punished for it once, memorably.",
+  "formation_condition": "",
+  "leadershipStructure": "Caribou and his brother run it between them. Nobody else’s opinion is recorded.",
+  "resource_beri": 400000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "019fb3a7-d575-77a2-a0f8-e4d51272824c",
+        "fileTypeSlug": "equipment",
+        "slug": "cutlass"
+      },
+      "quantity": 3
+    },
+    {
+      "item": {
+        "referenceId": "019f0e41-c305-7454-9e30-fd84789e545f",
+        "fileTypeSlug": "equipment",
+        "slug": "flintlock-pistol"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "referenceId": "019f0e41-cf89-7924-b123-3558aef0a489",
+        "fileTypeSlug": "equipment",
+        "slug": "lead-balls-pouch"
+      },
+      "quantity": 3
+    },
+    {
+      "item": {
+        "referenceId": "019f0cd1-bd15-7584-8866-4a7d2d11b49f",
+        "fileTypeSlug": "equipment",
+        "slug": "rum-bottles-6"
+      },
+      "quantity": 2
+    }
+  ]
+}

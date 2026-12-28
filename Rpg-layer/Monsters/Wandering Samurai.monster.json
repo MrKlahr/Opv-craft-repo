@@ -1,0 +1,78 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd39-1c68f817be42"
+  },
+  "haki": false,
+  "name": "Wandering Samurai",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/cb91d73d-97af-40d0-aa14-d5d5de0e21f4",
+    "generation": {
+      "prompt": "A battle-hardened wandering samurai lunges through windblown dust, captured in a dynamic three-quarter pose as he unleashes a swift, powerful katana cut. His patched, travel-worn kimono snaps around his sturdy frame; straw sandals grip broken ground, and a weathered kasa hat shades his proud, stern face. No clan colors or insignia—only a plain scabbard, frayed cloth, and the quiet resolve of a masterless swordsman. One or two distant silhouettes charge through the smoke behind him. Dark, ruined Wano street under a storm-heavy night sky, embers and grit streaking past. Premium modern anime adventure illustration, bold controlled black ink linework, rich cel-shading with restrained painted transitions, tactile matte fabric and scuffed steel, dramatic directional light glinting along the katana, warm sparks against cool charcoal shadows, subtle action lines, moody dark edges. My exact phrasing note: no lord, faction marks, or text.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 10,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Royal Guard of Alubarna.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Proud and formal: names himself before he fights. Cuts down the dishonourable without warning. Can be hired with a meal and a cause.",
+  "keywords": [
+    "generic",
+    "samurai",
+    "ronin",
+    "wano",
+    "swordsman",
+    "wanderer"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "wandering-samurai-passing-stroke",
+        "referenceId": "01a20ded-09e1-7302-932c-d7432fdb160d",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A ronin in straw sandals and a patched kimono, found in Wano and wherever its exiles have drifted. Serves no lord at present. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "slash"
+}

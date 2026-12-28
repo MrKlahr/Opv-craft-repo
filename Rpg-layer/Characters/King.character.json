@@ -1,0 +1,698 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ad-1e710eeba4f5"
+  },
+  "hp": 945,
+  "name": "King",
+  "race": {
+    "slug": "lunarian",
+    "referenceId": "01a18c2f-b1fd-7254-85b1-97a2ef29a043",
+    "fileTypeSlug": "race"
+  },
+  "dream": "None he has stated. Whatever Kaido is building, King intends to be standing beside it.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Kills anyone who sees him unmasked — abandons the current fight to silence a witness"
+    },
+    {
+      "flaw": {
+        "slug": "vulnerable-vessel",
+        "referenceId": "01a1a1b7-24aa-7600-b530-0f73d4d18ce0",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Lunarian invulnerability drops when his back-flame is extinguished"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid Pteranodon form",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-pteranodon-form-king",
+        "referenceId": "01a1e485-a126-7741-a236-22750bbaf3c1",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full pteranodon",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-pteranodon-king",
+        "referenceId": "01a1e485-a14e-738a-8ba2-74d6da403d54",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/5814d846-406a-485d-95da-2960c2940441",
+    "focalPoint": {
+      "x": 0.6352941176470588,
+      "y": 0.03529411764705882
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1bdebb43-d6ae-46f5-8e1c-b6c4f9ed816b"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/39a3d7c1-5928-47df-a65f-bfbc952f111c"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/426719b6-5355-4f43-8129-8f029611c922"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0ce69dc7-eaeb-4445-a449-a760ab55fd99"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0940d18b-f6c5-4dc0-8495-3c8f84dd1749"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/508d4c97-6c35-42bf-81d1-a7abf695005c"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/76fba0e7-34fb-42e3-886e-59b102ca3980"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3af99959-22c3-4e7b-8412-091944db0924"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/440c808b-c9d2-4dd2-92c2-ed6b3cd97bc2"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4ed30e31-29a2-45ed-b0b0-43cfeac3232f"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/005df364-5c9a-4967-a0bf-83da96f738c2"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/87eadf83-bdf6-4cba-835a-0bd534d5b12d"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/343c8757-d3ae-45cb-8d6d-50267427285d"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/38f0fa67-f40c-4868-9238-d68ea404487c"
+  },
+  "level": 28,
+  "links": {
+    "key": "579qqa.39",
+    "files": [
+      {
+        "slug": "discriminated",
+        "referenceId": "01a22944-0e0b-7337-b1fa-62df600a9d26",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "hot-blooded",
+        "referenceId": "01a1a1b7-2485-74ec-a769-cb683574b950",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "battle-analysis",
+        "referenceId": "f1b9875c-0385-552f-aa40-e19b173db750",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "fast-healing",
+        "referenceId": "8dd6bbc3-740f-51ee-85a2-ca85e92fe4b0",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "living-flame",
+        "referenceId": "01a18c68-1962-7338-b9e9-3f07f8d1d3f7",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "long-reach",
+        "referenceId": "41dc8cac-7b10-5b1e-82e2-ec9d874324d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "powerful-blow",
+        "referenceId": "9b3047ef-34be-5dbe-893c-f73f2b32f450",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "quick-to-act",
+        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "regeneration",
+        "referenceId": "10d9d10c-0629-5972-909f-9bc4fe33f2b7",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
+  "notes": "",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 1390000000,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spirit-sight",
+        "referenceId": "347de87b-b51a-5397-b4fb-cdf803151c3c",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 10,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 10,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "violent-aura",
+        "referenceId": "078c6a0f-1002-5aa2-9ed1-1d3bf43e99d6",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Flame on his back; while it burns, almost nothing hurts him",
+    "Never removes the mask",
+    "Answers to Kaido and to nobody else, including Queen",
+    "Kills anyone who sees his face beneath the mask"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 20000000,
+    "currency": "Beri"
+  },
+  "epithet": "King the Conflagration",
+  "own_kit": [
+    {
+      "day": "",
+      "key": "violent-aura",
+      "why": "Held before Day 1.",
+      "kind": "skill"
+    }
+  ],
+  "profile": {
+    "origin": "The Red Line — Lunarian, from the top of the world",
+    "heightCm": 388,
+    "weightKg": 320,
+    "birth_year": 1475
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "ryu-ryu-no-mi-model-pteranodon",
+      "referenceId": "019f9f64-e39f-7609-b7ae-697cfbb15445",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "observation-haki",
+      "referenceId": "019f9f17-07b0-7756-b6b9-652047864ca8",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "lunarian-body",
+      "referenceId": "01a1b667-e610-7348-9859-bb4b7bbf3a76",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 246,
+  "equipped": {
+    "worn": {
+      "slug": "beast-pirates-hide-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "kings-flame-blade",
+      "referenceId": "019fb3ad-ad24-76e1-9713-84d44ab39360",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null
+  },
+  "keywords": [
+    "beast-pirates",
+    "all-star",
+    "lunarian",
+    "ryu-ryu-no-mi-pteranodon",
+    "ancient-zoan",
+    "wano"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "kings-flame-blade",
+        "referenceId": "019fb3ad-ad24-76e1-9713-84d44ab39360",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "beast-pirates-hide-coat",
+        "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Holding Onigashima in order for Kaido, and disapproving of how much of it Queen finds funny.",
+  "appearance": "Enormous and winged, in a black bodysuit and a horned mask he has never been seen without. Black wings, dark skin, and a flame that ignites along his spine when he means it. Carries a segmented blade that behaves like a whip.",
+  "attributes": {
+    "guts": 35,
+    "mind": 14,
+    "spirit": 18,
+    "agility": 19,
+    "strength": 20
+  },
+  "background": "Taken from the Red Line as a child and experimented on by the World Government as one of the last of his race, King was broken out by Kaido and has served him without question since. Whatever Kaido did that day, King has never considered any debt to be repaid.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "pteranodon-wing-form",
+        "referenceId": "019f9f64-e39f-7609-b7ac-061f453a5462",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "pteranodon-wildfire-strike",
+        "referenceId": "019f9f64-e39f-7609-b7ac-0211d5ac2f2c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pteranodon-hybrid-form",
+        "referenceId": "05b8ced6-e94d-5454-973b-c944cc1de231",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "king-bandersnatch",
+        "referenceId": "01a1ea50-2d2e-7490-8238-21b5cfc2d735",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "king-lunarian-inferno",
+        "referenceId": "01a1ea50-2d2e-7490-8238-277b37e138da",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 4
+    },
+    {
+      "technique": {
+        "slug": "king-coiling-flame-lash",
+        "referenceId": "01a1f413-193c-775b-8f06-41f2137771e8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "Kaido's right hand and the strongest of the three All-Stars. King is a Lunarian — a race the World Government hunted to the edge of extinction, and he may be the last of them — with a fire on his back that hardens his body while it burns. He is also an Ancient Zoan pteranodon, which is almost the least interesting thing about him.",
+  "factionTies": [
+    {
+      "slug": "beast-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Silent, contemptuous, and violently intolerant of disorder. He does not banter, does not explain, and openly despises Queen for treating any of this as entertainment.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "legend",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "The captain who freed him and his right hand",
+      "fear": 1,
+      "name": "Kaido",
+      "trust": 5,
+      "person": {
+        "slug": "kaido",
+        "referenceId": "019f9f64-e39f-7609-b7ad-086fbdd2a36d",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "King would follow Kaido anywhere and believes he is the one who can change the world.",
+      "history": [
+        "Kaido broke him out of a Government laboratory on Punk Hazard and gave him a name and a place."
+      ],
+      "respect": 5,
+      "affection": 4,
+      "obligation": 5
+    },
+    {
+      "bond": "Fellow All-Stars who cannot stand each other",
+      "fear": 0,
+      "name": "Queen",
+      "trust": 2,
+      "person": {
+        "slug": "queen",
+        "referenceId": "019f9f64-e39f-7609-b7ad-6b4300dd30dd",
+        "fileTypeSlug": "character"
+      },
+      "status": "strained",
+      "current": "King thinks Queen is a loud fool and says so. He trusts him only to fight.",
+      "history": [
+        "They have traded insults across Kaido's table for decades."
+      ],
+      "respect": 3,
+      "affection": -3,
+      "obligation": 1
+    }
+  ],
+  "speech_manner": "Rarely speaks. Low, cold and contemptuous when he does, with no banter and no explanations. Open disdain for Queen's clowning.",
+  "condition_note": "Woundless and cold; the fire along his spine burns low but never goes out.",
+  "primaryFaction": {
+    "slug": "beast-pirates",
+    "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+    "fileTypeSlug": "faction"
+  },
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "ryu-ryu-no-mi-model-pteranodon",
+        "referenceId": "019f9f64-e39f-7609-b7ae-697cfbb15445",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 28: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 28: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "observation-haki",
+        "referenceId": "019f9f17-07b0-7756-b6b9-652047864ca8",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 28: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "lunarian-body",
+        "referenceId": "01a1b667-e610-7348-9859-bb4b7bbf3a76",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 28: tier 3), 3 Dec 2026."
+    }
+  ],
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eea-7614-a509-5007dc38506b",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "beast-pirates-hide-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available"
+}

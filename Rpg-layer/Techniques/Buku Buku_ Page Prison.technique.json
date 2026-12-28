@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "019fae94-624e-70ef-89e7-7c3f53c46ade"
+  },
+  "key": "buku-buku-page-prison",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Buku Buku: Page Prison",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/23134aba-3bf3-4f9f-b706-565e1d68fb05"
+  },
+  "effect": "Support Action. Oppose d10 + Aura against a legal defense; attacker wins ties. On success grant Slow rank 1, totaling 2 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 2. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nRange: 8 spaces.\n\nOn a successful hit, Immobilize the target; use Valor’s normal status-removal actions.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "buku-buku-no-mi-book-book-fruit",
+      "referenceId": "019fae94-624e-70ef-89e8-0d46d9235d0e",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "description": "The book opens, the page turns, and the room is one person emptier.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** A book opens and a page turns, and a distant enemy is trapped inside — stuck in place and slowed down.\n\n**How to use it:** Spend your Support action and 8 Stamina. You can target someone up to 8 squares away.\n\n**The details:**\n- Roll d10 + Aura (Spirit); the target rolls to defend. Tie goes to you.\n- On a hit they're Immobilized (can't move until they spend a Move to escape) and slowed.\n- Lasts until the end of your turn two turns after you use it.\n\n**Good to know:** It can't permanently capture a fighting target — only a willing or knocked-out one. Stamina is spent even if it misses. Requires the Buku Buku no Mi (Book-Book Fruit).",
+  "source_page": 81,
+  "requirements": "Requires actual access to Buku Buku no Mi (Book-Book Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 4,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

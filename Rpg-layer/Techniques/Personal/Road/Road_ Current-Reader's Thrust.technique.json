@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "01a1f047-6040-763c-9a16-d28ebdced8f2"
+  },
+  "key": "road-current-readers-thrust",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Road: Current-Reader's Thrust",
+  "owner": {
+    "slug": "road",
+    "referenceId": "019fb3bb-4abe-72d8-8b02-aea2be9847d3",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nHits everyone in a line of 6 spaces.\n\n+2 to the attack roll.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 16,
+  "damage_type": "pierce",
+  "description": "Road reads the fight like a sea current and drives his spear straight down the gap.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Road reads the fight like a sea current and drives his spear straight down the gap.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Hits everything in a 6-space line, +2 to hit.\n- Hits everyone in a line of 6 spaces.\n- +2 to the attack roll.\n",
+  "source_page": 80,
+  "requirements": "Road's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Personal Technique replacing Valor Melee Strike (18 Nov 2026). Same Technique level (22); Core Power paid for the effects.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6bd6d42b-45d3-4b8c-a7ec-4e2c5f8d6f10"
+  }
+}

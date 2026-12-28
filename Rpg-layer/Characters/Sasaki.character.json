@@ -1,0 +1,661 @@
+{
+  "$craft": {
+    "referenceId": "019faa6e-0abb-7d94-8c2c-82a7458f80bc"
+  },
+  "hp": 740,
+  "name": "Sasaki",
+  "race": {
+    "slug": "fishman",
+    "referenceId": "01a18c2b-385e-7f04-a22a-0700f4866fca",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To depose one of the three All-Stars (King, Queen, or Jack) through combat and claim their position as one of Kaido's right-hand men.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Formation keeper — will break off any attack to check on his division and hold the line"
+    },
+    {
+      "flaw": {
+        "slug": "non-proficient",
+        "referenceId": "b4ba769e-b1dc-5136-bff1-b8e4ba90dbf5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Negotiation"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid Triceratops form",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-triceratops-form-sasaki",
+        "referenceId": "01a1e485-aee9-71dd-88df-a579c34771c5",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full triceratops",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-triceratops-sasaki",
+        "referenceId": "01a1e485-af15-752c-8c54-da41f9d87967",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/15e65d5a-2e99-47b0-a3e0-aa0a9515498e",
+    "focalPoint": {
+      "x": 0.4719153269554784,
+      "y": 0.01010711935997543
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/56efa69e-8c6d-41a9-84f9-7b44a6e21984"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/af6358ec-dd74-444f-bb59-c9b7b9f700cd"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f758402d-6d88-45a4-82dd-e48d2b8ccf80"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c7027a3c-1dd1-40a1-80bd-53dfca0af6da"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/60043aae-6b8f-401c-a253-a05dcece5d0d"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5e9dc97a-4a16-4e94-bd10-be9d648e8d3c"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1f2ba149-917c-45e7-aa9d-0d2360e1ec45"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7a22668d-4483-416a-92c7-5ea50ae9a690"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2f966d9c-1192-47d9-903e-1e70b66d7d2d"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f5722ca0-160b-41d3-803b-058011e626b6"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/86e9ff62-deaa-454a-8bed-ffca1b2e70ea"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3ce513eb-a8d6-4ecf-85ec-827e8b8aa407"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e743edba-561d-42f7-941a-5a07c48c04dd"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0999c9cf-1a2b-4118-b652-e45380c723ee"
+  },
+  "level": 22,
+  "notes": "",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 472000000,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Leadership"
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 8,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "wallcrasher",
+        "referenceId": "01a1ca74-0042-73bc-830e-3da26e4d54e4",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Ambitious",
+    "Confident",
+    "Highly competitive",
+    "Relaxed when not in combat",
+    "Respectful of true strength (Kaido)",
+    "Highly insubordinate toward immediate superiors"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 20000000,
+    "currency": "Beri"
+  },
+  "epithet": "Tobiroppo",
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "ryu-ryu-no-mi-model-triceratops",
+      "referenceId": "019fae87-6d3e-72af-a456-d61c2ecfc29e",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "swordsman",
+      "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 192,
+  "keywords": [
+    "beast-pirates",
+    "tobiroppo",
+    "ancient-zoan",
+    "ryu-ryu-no-mi-triceratops",
+    "armored-division",
+    "wano"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "katana",
+        "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "beast-pirates-hide-coat",
+        "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "In 1522, as the Great Pirate Era booms, Sasaki is securely entrenched in the New World as a high-ranking officer of the Beasts Pirates. He is actively commanding his Armored Division, hoarding strength, and awaiting the perfect opportunity — or Kaido's permission — to challenge the All-Stars in a battle for supremacy.",
+  "appearance": "A massive, towering Fish-Man with a portly, barrel-chested build (estimated around 400 kg / 881 lbs). He has light skin, sharp fanged teeth with two long lower canines that jut out even when his mouth is shut, and shaggy yellowish-green hair down to the middle of his back. He wears a dark, peaked captain's cap with the Beasts Pirates Jolly Roger, a pair of small sunglasses, and traditional Japanese wooden sandals (geta). A black tattoo of curved, wing-like shapes spreads over his shoulders, upper arms, chest and back. He typically wears a light-colored, open jacket draped over his shoulders and dark, baggy trousers held up by a sash.",
+  "attributes": {
+    "guts": 19,
+    "mind": 12,
+    "spirit": 14,
+    "agility": 14,
+    "strength": 29
+  },
+  "background": "Originally from the Grand Line, Sasaki made a name for himself as the captain of his own independent crew, the Sasaki Pirates. Eventually, his crew was absorbed into the Beasts Pirates. Through his immense strength and Ancient Zoan abilities, he quickly rose through the ranks to become one of the Tobi Roppo and the leader of the Armored Division.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "triceratops-full-beast",
+        "referenceId": "019fae87-6d3e-72af-a456-becb730f2fde",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "triceratops-triple-horn-charge",
+        "referenceId": "019fae87-6d3e-72af-a456-c3affd30ff49",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "triceratops-frill-guard",
+        "referenceId": "019fae87-6d3e-72af-a456-b92adbd932a1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 16,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 21,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "triceratops-hybrid-form",
+        "referenceId": "5a86e800-5845-5e66-a077-9253347ce816",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "sasaki-armored-horn-rampage",
+        "referenceId": "01a1ea50-2d2e-7490-8239-94b3ab1cc98f",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "sasaki-helicoceratops",
+        "referenceId": "01a1ea50-2d2e-7490-8239-9b36bec52ac1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 21,
+      "ultimate_slot": 4
+    }
+  ],
+  "active_form": "base",
+  "description": "One of the Tobi Roppo (Flying Six), the strongest six Shinuchi serving directly under the Emperor Kaido. Uniquely, he is a Fish-Man who has eaten a Devil Fruit — the Ryu Ryu no Mi, Model: Triceratops, an Ancient Zoan-type fruit. This combination of Fish-Man physiology and Ancient Zoan durability makes him an incredibly resilient and physically devastating opponent. In combat, he relies on his dinosaur transformations and wields a specialized mechanical drill-sword called the Karakuri Rasento. He commands the Beasts Pirates' heavy-duty Armored Division.",
+  "factionTies": [
+    {
+      "slug": "beast-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Highly ambitious and actively plots to overthrow Kaido's top three commanders, the All-Stars, to claim a spot for himself. Because of this, he acts insubordinate toward them and ignores their orders unless Kaido's name is attached to them. Despite this treacherous ambition, he holds immense, genuine respect for Kaido and grows openly angry if the Emperor is insulted. Outside of battle, he is a heavy drinker who enjoys lounging, but in combat, he is ruthless, arrogant, and fully willing to execute his own brainwashed subordinates without a second thought.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "speech_manner": "Sasaki speaks with a deep, gruff, and casual tone. He carries himself with extreme confidence and laziness, often preferring to be carried into battle on a palanquin or throne by his subordinates. He frequently drinks from a large sake cup. In combat, his demeanor shifts to aggressive boasting, though he sometimes comically misfires his bizarre dinosaur abilities (such as accidentally launching himself backward) and attempts to play off his blunders as strategic retreats.",
+  "primaryFaction": {
+    "slug": "beast-pirates",
+    "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+    "fileTypeSlug": "faction"
+  },
+  "equipment_effect": {
+    "source_key": "019fb390-3eea-7614-a509-5007dc38506b",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "beast-pirates-hide-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "personal_attachment": "He is deeply loyal to Kaido, viewing him as a master worthy of respect. He shares a competitive, somewhat friendly camaraderie with his fellow Tobi Roppo, particularly Who's-Who, as they share the same ambition to usurp the All-Stars.",
+  "operationAvailability": "available",
+  "threat_rank": "officer",
+  "relationships": [
+    {
+      "bond": "Captain and Tobi Roppo",
+      "fear": 2,
+      "trust": 3,
+      "person": {
+        "slug": "kaido",
+        "referenceId": "019f9f64-e39f-7609-b7ad-086fbdd2a36d",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Sasaki serves Kaido and eyes an All-Star seat.",
+      "history": [
+        "He was a pirate captain before Kaido folded his crew into the Beast Pirates."
+      ],
+      "respect": 5,
+      "affection": 1,
+      "obligation": 2,
+      "name": "Kaido"
+    },
+    {
+      "bond": "Rival Tobi Roppo",
+      "fear": 0,
+      "trust": 1,
+      "person": {
+        "slug": "whos-who",
+        "referenceId": "019faa6c-dcf0-7a3c-ae3e-a846e812f93e",
+        "fileTypeSlug": "character"
+      },
+      "status": "strained",
+      "current": "Sasaki and Who's-Who watch each other for the first chance to climb.",
+      "history": [
+        "Both were captains in their own right before joining Kaido."
+      ],
+      "respect": 3,
+      "affection": -2,
+      "obligation": 0,
+      "name": "Who's-Who"
+    }
+  ],
+  "conversion_notes": "",
+  "condition_note": "Hale and heavy; his Ancient Zoan durability keeps him in fighting form.",
+  "profile": {
+    "origin": "Grand Line",
+    "heightCm": 318,
+    "weightKg": 400,
+    "birth_year": 1488,
+    "aliases": [
+      "\"Overflowing\" Sasaki"
+    ]
+  },
+  "equipped": {
+    "weapon": {
+      "slug": "katana",
+      "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null,
+    "worn": {
+      "slug": "beast-pirates-hide-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "ryu-ryu-no-mi-model-triceratops",
+        "referenceId": "019fae87-6d3e-72af-a456-d61c2ecfc29e",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 22: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 22: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "swordsman",
+        "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 22: tier 3), 3 Dec 2026."
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "discriminated",
+        "referenceId": "01a22944-0e0b-7337-b1fa-62df600a9d26",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "water-born",
+        "referenceId": "01a18c67-b9be-7b4c-85b3-3e8a19c0ac12",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "mzb1gy.37"
+  }
+}

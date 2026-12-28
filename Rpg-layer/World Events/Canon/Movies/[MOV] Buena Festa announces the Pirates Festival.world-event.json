@@ -1,0 +1,65 @@
+{
+  "$craft": {
+    "referenceId": "019fb900-4958-722c-abfb-2242ec154b6e",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[MOV] Buena Festa announces the Pirates Festival",
+  "saga": "movies",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/49e16f41-3ab7-406a-80a4-6d4f1ab17574"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "The Festival Pirates faction becomes active."
+    },
+    {
+      "kind": "narrative_hook",
+      "text": "Buena Festa announces the Pirates Festival and invites every crew that matters to Delta Island."
+    }
+  ],
+  "location": {
+    "slug": "delta-island",
+    "referenceId": "019fb905-2213-745e-849d-c23c1ed89165",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 340,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): FILM MATERIAL. Placed on a far day deliberately — the exact date is invented, the EVENT is not. Move it to where your campaign wants it; what matters is that a formation event exists at all, so the faction has a way to become real other than a GM deciding it has.",
+  "description": "The invitations go out. Every crew that matters is coming, which is the trap.",
+  "predecessor": null,
+  "source_notes": "Original story (canon, not this game): FILM MATERIAL. Placed on a far day deliberately — the exact date is invented, the EVENT is not. Move it to where your campaign wants it; what matters is that a formation event exists at all, so the faction has a way to become real other than a GM deciding it has.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 340,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "headline": "Buena Festa invited pirate crews to Delta Island for the Pirates Festival",
+  "danger": {
+    "id": "festas-hunters",
+    "scale": "sea",
+    "where": "new_world",
+    "days": 6,
+    "chance": 2,
+    "threat": "Emerging",
+    "starts": "happened",
+    "meet": "Festa's hired hunters capture pirate crews that turn down his invitation",
+    "faction": "Festival Pirates"
+  },
+  "subject": {
+    "slug": "festa",
+    "referenceId": "01a236ab-4e5a-730a-a91a-4c3a124f3f64",
+    "fileTypeSlug": "npc"
+  },
+  "factions": [
+    {
+      "slug": "festival-pirates",
+      "referenceId": "019fb900-4958-722c-abfb-0bb03c3414f2",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

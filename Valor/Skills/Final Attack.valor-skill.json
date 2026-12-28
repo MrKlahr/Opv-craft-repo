@@ -1,0 +1,32 @@
+{
+  "$craft": {
+    "referenceId": "79339fb4-39ac-53c1-806f-d46ebed9d8a2"
+  },
+  "key": "final-attack",
+  "name": "Final Attack",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ff6136ac-a877-4c25-a0a4-02d57601b33e"
+  },
+  "action": "",
+  "effect": "Once per scene if an enemy Technique reduces your Health to a level incapacitates you, you can instantaneously use any one Technique, ignoring all Stamina costs and Limits before becoming Incapacitated as normal. Ultimate Techniques cannot be used in this manner.",
+  "season": 2,
+  "special": "",
+  "category": "reaction",
+  "level_up": "",
+  "description": "With a final defiant surge of strength you can make one last attack before you lose consciousness.",
+  "plain_words": "**What it does:** When you're about to be knocked out, you get one last defiant strike in before you go down.\n\n**How to use it:** Automatic reaction when an enemy's attack drops you to 0 Health. Once per scene.\n\n**The details:**\n- The moment an enemy technique would incapacitate you, you instantly use any one technique of yours — ignoring its Stamina cost and all its Limits.\n- Then you pass out (become Incapacitated) as normal.\n\n**Good to know:** You can't use an Ultimate technique this way. Save it for when you're cornered and still have something worth throwing.",
+  "in_play": "By itself: once a scene, dropped by a foe, you strike back free; your card picks the move.",
+  "progression": "Fixed",
+  "source_page": 57,
+  "availability": "purchasable",
+  "initial_cost": 6,
+  "upgrade_cost": 0,
+  "prerequisites": "",
+  "stat_adjustments": [],
+  "triggers": [
+    {
+      "when": "falls",
+      "does": "final"
+    }
+  ]
+}

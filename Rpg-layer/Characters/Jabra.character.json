@@ -1,0 +1,628 @@
+{
+  "$craft": {
+    "referenceId": "019f386a-796a-708c-bb37-c56f495ca896"
+  },
+  "hp": 575,
+  "name": "Jabra",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To surpass Rob Lucci. To prove — to himself, to the World Government, to everyone — that the wolf is stronger than the leopard. Everything else is secondary.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "hot-blooded",
+        "referenceId": "01a1a1b7-2485-74ec-a769-cb683574b950",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Rivalry with Kaku and Lucci, or being mocked/outsmarted"
+    },
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Compulsive deception — lies about everything, even trivialities, as naturally as breathing"
+    },
+    {
+      "flaw": {
+        "slug": "violent",
+        "referenceId": "f7eb6c30-dfb4-54fb-9efd-bac7a37fdf2a",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid Wolf form",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-wolf-form-jabra",
+        "referenceId": "01a1e485-9bcb-7698-bd7f-6c94109d3ec1",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full wolf",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-wolf-jabra",
+        "referenceId": "01a1e485-9c5b-76a3-87aa-3b81dff25fd8",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019fcf27-c851-7e78-ad2d-c0dc436635ff/images/6e6255d4-b68b-480e-a24a-e336fdfad28a",
+    "focalPoint": {
+      "x": 0.4301675977653631,
+      "y": 0.22599511173184358
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/442752e0-0090-4ceb-adcc-072c9e020675"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a2868751-326f-43a0-b1b2-be036bf0a924"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3211bf31-e3ac-4868-9a50-90496f613a2d"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/67cd3934-c033-4c1d-8c89-ed2a9d80458a"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/43ad717f-4022-4b5a-a180-6f4eb69959d5"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/99c01744-5896-4663-97a7-2c2e55fbf94f"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/09897860-813c-4db1-970e-b21af47f7c7f"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7b9b0637-1a5a-4aab-89de-ffc025e49a96"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e4b17065-3de9-4fa3-a2b7-53c0e9d818f0"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/fdc9af79-b02c-4c2e-8e5c-adb88c6e7860"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b7da78a0-3a9e-4efc-a46b-13fd9eff4b14"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a6637af9-3d3c-4028-b415-7a6a62692f88"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/87895919-176e-420c-8336-de512e37233e"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/437291d9-a4f9-41b8-8430-09a2a31ca3b9"
+  },
+  "level": 17,
+  "notes": "",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Knowledge: Survival"
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "dirty-trick",
+        "referenceId": "861cb30b-54bf-5712-aef1-1068942bb70e",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "intimidate",
+        "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Rokushiki — all six techniques",
+    "Tekkai Kenpo — the only moving Iron Body technique",
+    "Wolf Zoan mastery — hybrid form combat specialization",
+    "Rankyaku: Roga Bomber — spiraling Tempest Kick variant",
+    "Wolf Claw techniques — raking strikes with Zoan claws",
+    "Scent tracking — can follow prey by smell",
+    "Compulsive deception — lies are so natural they're indistinguishable from truth in interrogation"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 300000,
+    "currency": "Beri"
+  },
+  "epithet": "The Howling Wolf",
+  "profile": {
+    "origin": "Unknown (Cipher Pol recruit)",
+    "heightCm": 195,
+    "weightKg": 90,
+    "birth_year": 1485
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "inu-inu-no-mi-model-wolf",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-42d75a2e2210",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "rokushiki",
+      "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 150,
+  "equipped": {
+    "worn": {
+      "slug": "cipher-pol-black-suit",
+      "referenceId": "019fb390-3eea-7614-a509-5b8463337bad",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "keywords": [
+    "cp9",
+    "cipher-pol",
+    "world-government",
+    "rokushiki",
+    "zoan",
+    "wolf",
+    "tekkai-kenpo",
+    "liar"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "smoke-bomb",
+        "referenceId": "019f1231-8f58-7c10-9da4-272faa3f6066",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "cipher-pol-black-suit",
+        "referenceId": "019fb390-3eea-7614-a509-5b8463337bad",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Drills Rokushiki in the CP9 quarters at Enies Lobby and trades boasts with the rest of the pack between assignments.",
+  "appearance": "A dark-skinned, muscular man with a predatory sneer, a moustache, a pointed goatee and long black hair bound in one thick braid like a scorpion's tail, with a scar running diagonally across his left eye. He wears small pointed sunglasses pushed up on his forehead, hoop earrings, and an open black-and-white kung fu jacket with a black tie over his bare chest, a red sash and black trousers. In his hybrid wolf form he becomes a towering werewolf with a huge tail and snout, bristling fur and long claws.",
+  "attributes": {
+    "guts": 13,
+    "mind": 10,
+    "spirit": 12,
+    "agility": 14,
+    "strength": 24
+  },
+  "background": "Jabra has been a killer for as long as he can remember. Recruited into Cipher Pol as a teenager, he quickly distinguished himself through sheer savagery — where Lucci kills with precision, Jabra kills with fury. He developed Tekkai Kenpo, the only technique that allows Iron Body to be used while moving, through sheer stubborn refusal to accept limitations. He ate the Inu Inu no Mi, Model: Wolf, and the Devil Fruit amplified what was already there: a predator's instinct and a pack animal's vicious loyalty. He resents Lucci for always being stronger, but his hatred is the hatred of a wolf who hasn't yet challenged the alpha — one day, he will.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "tekkai-kenpo-iron-body-fist",
+        "referenceId": "019f3868-cea7-73a8-98fe-bdd76a4252bb",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "rankyaku-roga-bomber-wolf-fang-bomb",
+        "referenceId": "019f3868-e8c3-73b0-a588-9a82a1a0ba2c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 19,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "shigan-finger-pistol",
+        "referenceId": "019f3868-42fc-7dc8-9d6b-1e7ee0fe556b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "soru-shave",
+        "referenceId": "019f3868-358f-7df4-add6-fee6d5a0b0e2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "rankyaku-tempest-kick",
+        "referenceId": "019f3868-5489-7db8-ba95-82f64f361f28",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 16,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "kami-e-paper-art",
+        "referenceId": "019f3868-5f90-7994-ac22-27d2c11145d1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "tekkai-iron-body",
+        "referenceId": "019f3868-6dd8-7460-b14b-ae324df5885e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "jabra-rokuren",
+        "referenceId": "01a1ea4b-6d2b-75a4-833d-16cb2e27e39d",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 17,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "jabra-hogan",
+        "referenceId": "01a1ea4b-6d2b-75a4-833d-118b86c29165",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 3
+    }
+  ],
+  "active_form": "base",
+  "description": "The third-strongest CP9 agent and the only one capable of using Tekkai while moving — a technique he calls Tekkai Kenpo. Jabra is a predator through and through: aggressive, cunning, and pathologically competitive. His Wolf Zoan amplifies his already ferocious nature, giving him claws, fangs, and a hunter's instinct that makes his combat style the most savage in CP9. He lies constantly, even about trivial things, because deception is as natural to him as breathing.",
+  "factionTies": [],
+  "personality": "Loud, aggressive, and a compulsive liar. Jabra will lie about anything — what he ate for breakfast, how many enemies he's killed, whether it's raining outside — simply because he can. It is not malicious; it is instinct, like a wolf marking territory. He is fiercely loyal to CP9 as his 'pack' but nurses a burning rivalry with Lucci that he masks with bravado. In combat, he fights with savage joy, howling as he tears into enemies.\n\nJabra doesn't care about money. He cares about status, dominance, and the respect of his pack. Wealth is just another way to measure those things.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "boss",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "Rival for the top of CP9",
+      "fear": 1,
+      "name": "Lucci",
+      "trust": 2,
+      "person": {
+        "slug": "lucci",
+        "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+        "fileTypeSlug": "character"
+      },
+      "status": "strained",
+      "current": "Jabra cannot stand that Lucci is rated above him.",
+      "history": [
+        "They have competed since training."
+      ],
+      "respect": 4,
+      "affection": -2,
+      "obligation": 1
+    },
+    {
+      "bond": "Agent and chief",
+      "fear": 0,
+      "name": "Spandam",
+      "trust": 2,
+      "person": {
+        "slug": "spandam",
+        "referenceId": "019f386c-245b-7f48-89a5-557fa8a83f8d",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Jabra does what Spandam says and laughs at him behind his back.",
+      "history": [
+        "He is stationed at Enies Lobby."
+      ],
+      "respect": 1,
+      "affection": 0,
+      "obligation": 2
+    }
+  ],
+  "speech_manner": "A growl wrapped in words. Jabra speaks loudly and fast, with an edge of aggression even in casual conversation. He lies constantly and convincingly — his tone never changes whether he is telling the truth or fabricating something from whole cloth. When angry, his voice drops to a low, dangerous rumble. When he howls, the sound chills blood.",
+  "condition_note": "Peak condition; restless between missions.",
+  "primaryFaction": {
+    "slug": "cipher-pol",
+    "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
+    "fileTypeSlug": "faction"
+  },
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "rokushiki",
+        "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+        "fileTypeSlug": "kit"
+      },
+      "unlocked_day": "1",
+      "milestone_note": "Day 1: full Six Powers user, Geppou included; no Rokuogan in canon."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "inu-inu-no-mi-model-wolf",
+        "referenceId": "019f9ec3-2370-75c8-a4c4-42d75a2e2210",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 17: tier 2), 3 Dec 2026. Raised to 3: own form opens there."
+    }
+  ],
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eea-7614-a509-5b8463337bad",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "cipher-pol-black-suit",
+      "referenceId": "019fb390-3eea-7614-a509-5b8463337bad",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "proficiency",
+          "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": "Stealth"
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "links": {
+    "files": [
+      {
+        "slug": "lack-of-control",
+        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "swift-step",
+        "referenceId": "6318c2b0-addb-5612-a2bc-9c5bf37b14d4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1li02c5.33"
+  },
+  "rank_held": "CP9 Agent"
+}

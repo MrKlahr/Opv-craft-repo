@@ -1,0 +1,61 @@
+{
+  "$craft": {
+    "referenceId": "019f1083-0e6e-7854-8880-e5aae27fb561",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Beast Tamer's Whip",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c9903ca4-0016-478e-b446-765b8b172d1e"
+  },
+  "notes": "",
+  "value": 5000,
+  "origin": "",
+  "rarity": "common",
+  "weight": 1.5,
+  "category": "weapon",
+  "keywords": [
+    "finesse-weapon"
+  ],
+  "valor_use": "The selected whip package grants Long Reach: a Technique without targeting Modifiers can strike one space beyond the user's Zone of Control. Its lash can also supply the physical method for the linked learned Snare or for a supported handling attempt with a beast.",
+  "item_level": 6,
+  "techniques": [
+    {
+      "slug": "snare",
+      "referenceId": "019f9e10-2b02-7609-850f-ea349b1094af",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "damage_type": "slash",
+  "description": "A braided leather whip with a worn oak handle — Mohji's tool of trade. Cracked across lion hides and pirate decks alike. The leather is oiled and supple from years of use, the grip wrapped with faded red cord. Not a lethal weapon, but it bites. Reach: can strike at 10 feet.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "weapon_form": "disrupting",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "long-reach",
+        "referenceId": "41dc8cac-7b10-5b1e-82e2-ec9d874324d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "flexible-lash",
+    "reach",
+    "beast-handling-tool"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Minor level 6: Long Reach 1 [6 SP]; 6/6 SP used.\n\nThe flexible lash has genuine reach but does not provide obedience, an extra attack, or an automatic snare.\n\nLong Reach does not extend the existing Snare, which already has Ranged Technique and its own range. Snare's paid hit and Pull/Reposition rules determine whether something is dragged; a crack of the whip cannot force an animal or person to obey. The ten-foot description is fictional scale, not an independent tactical range bonus. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules.",
+  "unlocks_modifiers": [
+    "chain-attack",
+    "line-variation"
+  ]
+}

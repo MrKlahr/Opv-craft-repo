@@ -1,0 +1,172 @@
+{
+  "$craft": {
+    "referenceId": "01a1d44a-5994-7b6c-b95b-3343d544e120"
+  },
+  "name": "Oars",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "vulnerable-vessel",
+        "referenceId": "01a1a1b7-24aa-7600-b530-0f73d4d18ce0",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Zombie animated by stolen shadow — purified by salt"
+    },
+    {
+      "flaw": {
+        "slug": "oblivious",
+        "referenceId": "f6d20e94-f381-5858-970f-ea32d852c06b",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2d8e5230-e476-4ef5-9560-47a6ca166ffc"
+  },
+  "level": 18,
+  "notes": "Reusable Valor encounter template for Oars on Thriller Bark. There is only one Oars: never field more than one. Create separate participant state per encounter; never write encounter damage into this definition.",
+  "skills": [
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "intimidate",
+        "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Frozen and motionless until Moria puts a shadow into it. Once animated, it takes on the shadow owner's temperament and fights with a giant's raw strength, smashing through buildings to reach its target. It ignores pain. Salt in its mouth expels the shadow and returns the corpse to stillness.",
+  "keywords": [
+    "zombie",
+    "giant",
+    "thriller-bark",
+    "moria-ace-card"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 22,
+    "mind": 6,
+    "spirit": 10,
+    "agility": 7,
+    "strength": 22
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "power-slam",
+        "referenceId": "019efb90-d912-7c34-997a-fd75c4eac426",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "crushing-sweep",
+        "referenceId": "019f2704-9c71-7610-8991-86924da5f045",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "bash",
+        "referenceId": "019f9e10-2b02-7609-850f-b568201f8ea2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "oars-demon-giant-hammer-fist",
+        "referenceId": "01a1f047-6040-763c-9a16-74f98d30e3d5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 3
+    }
+  ],
+  "threatRank": "Legendary",
+  "description": "The corpse of Oars, a demon-giant from 500 years ago, repaired by Dr. Hogback and kept frozen as Gecko Moria's ultimate weapon. It stays still until it is given a shadow strong enough to move it.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "weapon_damage_type": "crush"
+}

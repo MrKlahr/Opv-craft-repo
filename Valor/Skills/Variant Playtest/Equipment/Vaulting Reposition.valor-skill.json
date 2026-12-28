@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "01a1ca71-551b-7668-8669-75d9c2de4325"
+  },
+  "key": "vaulting-reposition",
+  "name": "Vaulting Reposition",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/45e5a95a-7cc0-4c3b-8df7-124a9c2eb0e3"
+  },
+  "action": "",
+  "effect": "You may use Weapon Reposition free whenever you use Vault.",
+  "season": 2,
+  "special": "A weapon is set when a Weapon Toss Technique leaves it in the ground; see the Valor Variant Rules - Expanded Equipment file. Campaign note: the source gives no Level Up text; this Level Up is the campaign's ruling. From the Valor Variant Rules V0.2, in use in every game.",
+  "category": "combat-style",
+  "level_up": "The free Weapon Reposition moves the weapon 2 more spaces.",
+  "description": "Vaulting lets you move your set weapon for free.",
+  "plain_words": "**What it does:** Every Vault also moves your set weapon at no extra cost.\n\n**How to use it:** Always on — passive. It triggers whenever you use Vault.\n\n**The details:**\n- You may use Weapon Reposition free whenever you use Vault.\n- Each extra rank lets that free Weapon Reposition move the weapon 2 more spaces.\n\n**Good to know:** Slow progression, 4 SP for the first rank and 2 SP per extra rank, from Season 2. You need Weapon Reposition and Vault first. It pairs the two skills so your weapon follows you around the battlefield.",
+  "progression": "Slow",
+  "availability": "purchasable",
+  "initial_cost": 4,
+  "upgrade_cost": 2,
+  "prerequisites": "Weapon Reposition and Vault",
+  "requires": {
+    "skills": [
+      {
+        "slug": "weapon-reposition",
+        "referenceId": "01a1ca71-5543-7a3c-835a-aa8c92ee3b6e",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "vault",
+        "referenceId": "01a1ca71-551c-78f4-8cab-9ff183cd6aa7",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": []
+}

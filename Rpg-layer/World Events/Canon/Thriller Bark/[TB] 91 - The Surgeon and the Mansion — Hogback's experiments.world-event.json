@@ -1,0 +1,75 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-a35e-736c-aae0-e068aa57678e",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[TB] 91 - The Surgeon and the Mansion — Hogback's experiments",
+  "saga": "thriller-bark",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/87043bcb-6b10-4ec5-b75c-57359a07a3f4"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Hogback's mansion houses zombies stitched from corpses and stolen shadows, including elite General Zombies."
+    }
+  ],
+  "subject": null,
+  "location": {
+    "slug": "thriller-bark",
+    "referenceId": "01a19d31-309a-7268-844b-7110d5495ccc",
+    "fileTypeSlug": "ship"
+  },
+  "authority": "canon",
+  "start_day": 91,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The crew discovers Dr. Hogback, a once-renowned surgeon who serves Moria, patching zombies together from corpses and shadows. His mansion houses the General Zombies — elite corpses animated by the shadows of powerful fighters. Forces: dr-hogback.",
+  "predecessor": {
+    "slug": "tb-91-arrival-at-thriller-bark",
+    "referenceId": "019f8b7c-a369-74b4-b0ca-3ee34f0cdf8c",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The crew discovers Dr. Hogback, a once-renowned surgeon who serves Moria, patching zombies together from corpses and shadows. His mansion houses the General Zombies — elite corpses animated by the shadows of powerful fighters. Forces: dr-hogback.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 91,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Hogback's mansion houses zombies stitched from corpses and stolen shadows, including elite General Zombies.",
+  "requires": [
+    {
+      "slug": "tb-91-arrival-at-thriller-bark",
+      "referenceId": "019f8b7c-a369-74b4-b0ca-3ee34f0cdf8c",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "hogback",
+      "referenceId": "019fa2ea-0fd9-7e04-99e1-889adc8b6cfe",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "thriller-bark-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ae-19162d3399d6",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "hogback",
+      "referenceId": "019fa2ea-0fd9-7e04-99e1-889adc8b6cfe",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

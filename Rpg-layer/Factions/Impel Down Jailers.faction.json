@@ -1,0 +1,224 @@
+{
+  "$craft": {
+    "referenceId": "59a38b35-a532-5973-8605-02291ab3c211"
+  },
+  "boss": {
+    "slug": "magellan",
+    "referenceId": "019f9f64-e39f-7609-b7ad-3fc734f80fb4",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Hold every prisoner the World Government sends, for as long as the sentence says, and let none out.",
+  "name": "Impel Down Jailers",
+  "seat": {
+    "slug": "impel-down",
+    "referenceId": "019f2835-4bb3-75ac-a78e-4a78e44e1080",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Keep every prisoner inside. The prison's record of one escape in its history must not become two.",
+      "status": "active",
+      "priority": "primary"
+    },
+    {
+      "goal": "Keep Level 6 and its prisoners unknown to the public.",
+      "status": "active",
+      "priority": "high"
+    }
+  ],
+  "notes": "DAY 1 (1522): active and unbreached since Shiki. Shiryu is on Level 6 awaiting execution.\nPRISONERS listed here are the Level 6 inmates who have files. Add others as the story sends them.\nGM TRUTH: Level 5.5, Newkama Land, hides inside the walls, and the staff do not know.",
+  "ships": [],
+  "region": [
+    "Calm Belt"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "magellan",
+        "referenceId": "019f9f64-e39f-7609-b7ad-3fc734f80fb4",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Warden"
+    },
+    {
+      "member": {
+        "slug": "hannyabal",
+        "referenceId": "019f9f64-e39f-7609-b7ac-e2683ce8a477",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Vice Warden"
+    },
+    {
+      "member": {
+        "slug": "shiryu",
+        "referenceId": "019f9f64-e39f-7609-b7ad-9adac8c49788",
+        "fileTypeSlug": "character"
+      },
+      "status": "neutralized",
+      "codename": "Head Jailer"
+    },
+    {
+      "member": {
+        "slug": "sadi",
+        "referenceId": "cb35e6f7-988e-50db-969e-a1b0b1d5818d",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Chief Guard"
+    },
+    {
+      "member": {
+        "slug": "saldeath",
+        "referenceId": "569d9eb6-5417-59ed-a212-03f44d543db0",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Blugori Commander"
+    },
+    {
+      "member": {
+        "slug": "domino",
+        "referenceId": "25e1a83e-b4a9-53c1-bfd4-96b2e79729e9",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Vice Chief Guard"
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "part_of": {
+    "slug": "world-government",
+    "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+    "fileTypeSlug": "faction"
+  },
+  "purpose": "Hold every prisoner the World Government sends, for as long as the sentence says, and let none out.",
+  "flagship": null,
+  "monsters": [
+    {
+      "slug": "blugori",
+      "referenceId": "c551a1c3-8468-560b-97a2-c479304098a9",
+      "fileTypeSlug": "monster"
+    },
+    {
+      "slug": "jailer-beast",
+      "referenceId": "b9c2cf70-4120-5fc4-ad3c-eb7e8547eea8",
+      "fileTypeSlug": "monster"
+    },
+    {
+      "slug": "basilisk",
+      "referenceId": "01a22d42-e47a-764c-a878-c5203724e91b",
+      "fileTypeSlug": "monster"
+    },
+    {
+      "slug": "sphinx",
+      "referenceId": "01a22d42-e47a-764c-a878-f1c2c391e9ca",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "Who is held on every level, including Level 6. Guard rotations, the lift, the Tarai Current schedule to Marineford and Enies Lobby. It does not know that prisoners who vanish from Level 5 are alive.",
+  "prisoners": [
+    {
+      "slug": "devon",
+      "held_at": "Level 6 — Eternal Hell",
+      "taken_turn": 0
+    },
+    {
+      "slug": "pizarro",
+      "held_at": "Level 6 — Eternal Hell",
+      "taken_turn": 0
+    },
+    {
+      "slug": "vasco",
+      "held_at": "Level 6 — Eternal Hell",
+      "taken_turn": 0
+    },
+    {
+      "slug": "wolf",
+      "held_at": "Level 6 — Eternal Hell",
+      "taken_turn": 0
+    }
+  ],
+  "relations": [
+    {
+      "note": "The prison is the Government's own. Orders come from Mary Geoise and are not questioned.",
+      "stance": "vassal",
+      "faction": {
+        "slug": "world-government",
+        "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The fleet delivers prisoners through the Gates of Justice and is the first call if anything goes wrong.",
+      "stance": "allied",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Shiki is the one prisoner who ever got out. The prison has not forgiven it.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "golden-lion-pirates",
+        "referenceId": "019fb4a1-1a9e-75fb-8a6a-7f706c84fb93",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Warden Magellan holds absolute authority inside the walls and answers to the World Government. Vice Warden Hannyabal runs daily business and wants the top job. Sadi commands the Jailer Beasts, Saldeath the Blugori, and Domino the guard watch. Head Jailer Shiryu is himself locked on Level 6 for killing prisoners.",
+  "reputation": "The prison nobody leaves. Pirates speak of it as the end of the story; most people only know it is somewhere in the Calm Belt and that Sea Kings circle it.",
+  "description": "The staff of Impel Down, the World Government's great prison under the Calm Belt. Six levels of worsening punishment hold the worst criminals, and the lowest, Level 6, officially does not exist. Warden Magellan holds full authority. Vice Warden Hannyabal runs daily business and wants Magellan's post. Sadi commands the Jailer Beasts, Saldeath the Blugori, and Domino the guards. The former head jailer Shiryu is locked on Level 6 for killing prisoners.",
+  "threatLevel": "Dormant",
+  "threat_level": "Dormant",
+  "whatTheyKnow": "Who is held on every level, including Level 6. Guard rotations, the lift, the Tarai Current schedule to Marineford and Enies Lobby. It does not know that prisoners who vanish from Level 5 are alive.",
+  "outsider_posture": "No visitors without Government papers. Anyone found inside without them is treated as an escapee or an intruder, and the staff do not distinguish.",
+  "publicReputation": "The prison nobody leaves. Pirates speak of it as the end of the story; most people only know it is somewhere in the Calm Belt and that Sea Kings circle it.",
+  "posture_to_player": "None until they are sent there or try to break in. After that, every officer treats them as a mark against the prison's record.",
+  "formation_condition": "",
+  "leadershipStructure": "Warden Magellan holds absolute authority inside the walls and answers to the World Government. Vice Warden Hannyabal runs daily business and wants the top job. Sadi commands the Jailer Beasts, Saldeath the Blugori, and Domino the guard watch. Head Jailer Shiryu is himself locked on Level 6 for killing prisoners.",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c8f9ad89-e432-4980-bbbc-d41a8cb91109"
+  },
+  "resource_beri": 40000000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "019fb390-3eeb-77dc-a9b0-0d7aac871510",
+        "fileTypeSlug": "equipment",
+        "slug": "warders-coat"
+      },
+      "quantity": 10
+    },
+    {
+      "item": {
+        "referenceId": "01a19e29-7fbf-7148-9efc-0678ab8a235c",
+        "fileTypeSlug": "equipment",
+        "slug": "seastone-handcuffs"
+      },
+      "quantity": 10
+    },
+    {
+      "item": {
+        "referenceId": "019fb3a7-d575-77a2-a0f8-eb2879ada556",
+        "fileTypeSlug": "equipment",
+        "slug": "halberd"
+      },
+      "quantity": 8
+    },
+    {
+      "item": {
+        "referenceId": "01a19e28-b333-72cc-9954-a3ce02283054",
+        "fileTypeSlug": "equipment",
+        "slug": "black-den-den-mushi"
+      },
+      "quantity": 2
+    }
+  ],
+  "treasury_closed": true
+}

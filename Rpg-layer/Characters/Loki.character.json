@@ -1,0 +1,672 @@
+{
+  "$craft": {
+    "referenceId": "019fb3bb-4abe-72d8-8b02-a2418dc19d90"
+  },
+  "hp": 765,
+  "name": "Loki",
+  "race": {
+    "slug": "giant",
+    "referenceId": "01a18c2b-3885-770c-9709-21739872e5b6",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To break free from his massive chains and bring about the complete and utter destruction of the current world, reigning over the resulting chaos as the true Sun God.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "malevolent-entity",
+        "referenceId": "7d5d2cda-7a06-5bd0-8b14-d2d04c688621",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Answers questions with questions and pleasant lies — cannot give a straight answer"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full Nidhöggr form",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-nidhöggr-form-loki",
+        "referenceId": "01a1e485-a1d8-760f-8b92-a17f6e948a61",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid Nidhöggr",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-nidhöggr-loki",
+        "referenceId": "01a1e605-1461-73ec-8b2a-f7827dd2f4b4",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/2791e786-c357-4783-a2af-1006e07d6699",
+    "focalPoint": {
+      "x": 0.6133250624691862,
+      "y": 0.21971833529292706
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7036db74-4378-4e19-b8cf-dec7746ed457"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7bd38a51-b88b-4400-98e4-5481b4dc8197"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/26bd8fe7-6181-4da4-b2ce-472e351c36bf"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5a653d2c-13aa-46be-8b7e-70e9a07a5e6a"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ccceca5d-f203-40ab-9416-d515b65c7c72"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/60e3d50b-bd55-4abc-a069-94e46a25737d"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b238a866-b89c-494a-8ee7-64e62d16941e"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/65329cec-f3f8-4f86-8620-34835bbd8190"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1be69aa2-b386-4bfc-8cfa-d40d673b4444"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0c4f0edb-cca7-4742-b6bd-d4e4e43da365"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4328cf39-516e-4297-8a2d-215d5afb2c74"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e7f8dfc2-24e2-48a1-89b4-927e160272dc"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/21adb9d7-0d94-40e6-bec8-e0b09938de93"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7ba8c52b-6a1a-474f-9c6c-ca9c06f4acf0"
+  },
+  "level": 26,
+  "notes": "",
+  "valor": 0,
+  "bounty": 2600000000,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "energy-attacker",
+        "referenceId": "a9e0b842-ab36-551d-9030-87b868aa2494",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 9,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 9,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "unstoppable",
+        "referenceId": "e64cd24f-e078-50d5-a7d2-4f1b29cd2162",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "destructive-stride",
+        "referenceId": "01a1ca74-0d7c-7ad0-9ebb-fc177b848f77",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Megalomaniacal",
+    "Deceitful",
+    "Highly manipulative",
+    "Arrogant",
+    "Vastly powerful",
+    "Remorseless",
+    "Theatrical"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 0,
+    "currency": "Beri"
+  },
+  "epithet": "Shame of Elbaph",
+  "profile": {
+    "origin": "Elbaf, New World",
+    "aliases": [
+      "The Accursed Prince",
+      "Shame of Elbaf",
+      "The Sun God (self-proclaimed)"
+    ],
+    "age_note": "63 years old at the start of the game in 1522.",
+    "heightCm": 6000,
+    "weightKg": 0,
+    "birth_year": 1459
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "giant-body",
+      "referenceId": "01a1b667-68da-74b4-8720-3f7b499f6b19",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "ryu-ryu-no-mi-model-nidhöggr",
+      "referenceId": "01a1e606-1933-757c-8612-70389828af59",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 262,
+  "equipped": {
+    "worn": null,
+    "weapon": {
+      "slug": "ragnir",
+      "referenceId": "01a1d4fb-5340-7c1c-973e-0ca4dbf09a92",
+      "fileTypeSlug": "ego"
+    }
+  },
+  "keywords": [
+    "elbaf",
+    "giant",
+    "prince",
+    "prisoner",
+    "warland-kingdom"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "key": "ragnir",
+      "item": {
+        "slug": "ragnir",
+        "referenceId": "01a1d4fb-5340-7c1c-973e-0ca4dbf09a92",
+        "fileTypeSlug": "ego"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Loki remains a highly dangerous prisoner in the freezing Underworld of Elbaf. Bound tightly to the World Tree with gigantic chains and a blindfold, he is completely immobilized but entirely unbroken in spirit. He bides his time in the snow, waiting for an opportunity — or a foolish intruder — to help him break his restraints so he can unleash Ragnarok upon the world.",
+  "appearance": "A colossal giant, towering even over standard giants and reaching sizes comparable to the ancient giant Oars. He has a lean but highly muscular build, with long, unkempt magenta hair, the front of which is styled into two thick braids. He sports a goatee and prominent red tattoos covering his long arms. He typically wears Viking-inspired attire, including a black helmet with two long, protruding horns, a large purple cape, and a wide belt bearing a unique, crown-wearing Jolly Roger buckle. Currently his eyes are heavily wrapped in bandages, and he has a habit of letting his exceptionally long tongue hang out of his mouth. Height unknown — estimated over 6,000 cm. Weight unknown — estimated in the thousands of tons.",
+  "attributes": {
+    "guts": 19,
+    "mind": 14,
+    "spirit": 33,
+    "agility": 14,
+    "strength": 20
+  },
+  "background": "Born into the royal family as the son of King Harald, Loki was expected to rule Elbaf, but his deceitful nature made him an outcast. Years ago, he famously fell in love at first sight with Big Mom's daughter, Charlotte Lola. His proposal could have mended the bitter, centuries-old feud between Big Mom and the Giants, but Lola fled to marry for love, ruining the alliance. Eventually, Loki's malice reached a boiling point when he assassinated his father to consume the kingdom's closely guarded Mythical Zoan Devil Fruit. For this horrific betrayal, he was branded the Shame of Elbaf, overwhelmed by his countrymen, and dragged into the snowy Underworld, where he was chained to the World Tree in massive seastone chains.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "nidhöggr-hybrid-form",
+        "referenceId": "bb2ec7ee-06d3-531e-9c7c-7065323f76eb",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "loki-ragnir-thunder-crash",
+        "referenceId": "01a1ea50-2d2e-7490-8238-7f98ae68059c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "loki-ragnir-thunder-throw",
+        "referenceId": "01a1f40b-900b-70e9-859e-894f353e454b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "loki-accursed-hammer-spin",
+        "referenceId": "01a1f40b-900b-70e9-859e-828125d5ceac",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "loki-forked-bolts",
+        "referenceId": "01a1f40b-900b-70e9-859e-87a731dff45d",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "The prince of the giant kingdom of Elbaf and one of the most dangerous entities in the world. Universally known by his people as the Accursed Prince and the Shame of Elbaf, he committed the ultimate taboo by murdering his own father, King Harald, to steal the legendary Devil Fruit passed down through the royal family — the Ryu Ryu no Mi, Model: Nidhöggr, a Mythical Zoan that grants him the terrifying power of a mythical dragon. Possessing world-shaking strength and a staggering bounty, it took the combined might of Elbaf's greatest warriors to subdue him. He is currently immobilized in the freezing depths of Elbaf, bound by massive seastone chains.",
+  "factionTies": [
+    {
+      "slug": "warland-kingdom",
+      "referenceId": "019fb3bb-4abe-72d8-8b02-c88df018dc57",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gear_status": {
+    "ragnir": {
+      "item": "ego/ragnir",
+      "attunement": "accepted",
+      "functional": true,
+      "nullified_turns": 0,
+      "synchronization": 5
+    }
+  },
+  "personality": "Unlike the honorable, straightforward warriors typically celebrated in Elbaf culture, Loki is deeply wicked, cunning, and selfish. From a young age he was known for pulling dangerous pranks and manipulating others with countless lies, showing no hesitation to harm even his friends. He is completely remorseless about committing patricide, viewing his father's death as merely a necessary step to claim absolute power. He possesses extreme arrogance and a terrifying superiority complex, proudly declaring himself the true Sun God who is destined to destroy the world, laughing in the face of his own imprisonment.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "legend",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "Son and the father he is accused of killing",
+      "fear": 0,
+      "trust": 2,
+      "person": {
+        "slug": "harald",
+        "referenceId": "01a236bf-f44a-715a-8ba4-ba3e99f696ce",
+        "fileTypeSlug": "npc"
+      },
+      "status": "ended",
+      "current": "Loki says nothing about the night his father died.",
+      "history": [
+        "He has been chained in Elbaf's underworld as the king's murderer."
+      ],
+      "respect": 4,
+      "affection": 3,
+      "obligation": 1,
+      "name": "Harald"
+    },
+    {
+      "bond": "Half-brothers",
+      "fear": 0,
+      "trust": 1,
+      "person": {
+        "slug": "hajrudin",
+        "referenceId": "019fb3bb-4abe-72d8-8b02-8c8fa21b8737",
+        "fileTypeSlug": "character"
+      },
+      "status": "strained",
+      "current": "Loki mocks Hajrudin from his chains.",
+      "history": [
+        "They share a father, King Harald."
+      ],
+      "respect": 2,
+      "affection": 2,
+      "obligation": 0,
+      "name": "Hajrudin"
+    }
+  ],
+  "speech_manner": "Loki possesses a distinct, booming, malevolent laugh: \"Dogahaha!\" (or \"Ttegahahaha!\"). He speaks with extreme theatricality and immense arrogance, completely unbothered by his heavy restraints. He constantly wears a sinister, wide grin, with his long tongue lolling out of his mouth while he talks. He casually mocks the honorable traditions of Elbaf and speaks of global destruction not as a mere threat, but as an absolute, inevitable promise. He calls Harald “Father,” his mother “Mother” and his older half-brother “Hajrudin.”",
+  "condition_note": "Immobilized in seastone chains in the freezing dark; his spirit entirely unbroken.",
+  "primaryFaction": {
+    "slug": "warland-kingdom",
+    "referenceId": "019fb3bb-4abe-72d8-8b02-c88df018dc57",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "temporary_effects": [],
+  "advancement_history": [],
+  "personal_attachment": "He holds virtually no genuine, positive emotional bonds, viewing others only as pawns or victims. He is universally despised by his half-brother Hajrudin and the rest of the giant race, and famously held an intense, unrequited infatuation with Charlotte Lola.",
+  "operationAvailability": "captured",
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 26: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "giant-body",
+        "referenceId": "01a1b667-68da-74b4-8720-3f7b499f6b19",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 26: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "ryu-ryu-no-mi-model-nidhöggr",
+        "referenceId": "01a1e606-1933-757c-8612-70389828af59",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 26: tier 3), 3 Dec 2026."
+    }
+  ],
+  "own_kit": [
+    {
+      "kind": "element",
+      "key": "lightning",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "bash",
+        "referenceId": "019f9e10-2b02-7609-850f-b568201f8ea2",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "concussive-blast",
+        "referenceId": "019f64ad-1c3b-7878-af09-1e300e1cafe6",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "ragnir-elbaf-quake",
+        "referenceId": "01a1f04f-761b-735e-849b-47e32ae9281f",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "ragnir-giants-hammer-drop",
+        "referenceId": "01a1f04f-761b-735e-849b-4803c9fceadb",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "discriminated",
+        "referenceId": "01a22944-0e0b-7337-b1fa-62df600a9d26",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "impaired-evasion",
+        "referenceId": "562456e0-4aa0-554d-82b0-7338f6fbf290",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "earth-shaker",
+        "referenceId": "01a18c67-b9c3-77c8-86e1-3826ae7bb847",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "expanded-reach",
+        "referenceId": "bc2a7d9b-a2e7-50c1-a288-bed8c5c55209",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "polearm-wielder",
+        "referenceId": "df35ca3a-de7b-5ef2-8b83-c94b22679d16",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "powerful-blow",
+        "referenceId": "9b3047ef-34be-5dbe-893c-f73f2b32f450",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "m0m3y1.35"
+  }
+}

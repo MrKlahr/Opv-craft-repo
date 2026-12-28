@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-5114aada2319"
+  },
+  "name": "Foxy Crewman",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/62619111-1852-4a51-babd-37d0993b3bcd"
+  },
+  "level": 5,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Cheats constantly and openly. Fights only when the cheating fails, and badly.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 3,
+    "spirit": 4,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "foxy-crewman-rigged-game-ambush",
+        "referenceId": "01a1f047-603f-77a8-a5ce-6f0457d5086d",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A member of the Foxy Pirates, a crew that collects other crews through rigged games and considers this a legitimate business model.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "long-ring-long-land",
+      "referenceId": "019ec255-0ddb-7a48-b936-43e9b1e72a66",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

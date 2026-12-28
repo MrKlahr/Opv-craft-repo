@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019fbd8f-ec40-77c2-86e0-56bf81078ea5"
+  },
+  "name": "Karakuri Soldier",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/30eef4e7-36d6-4bb8-b245-d5f5ed4dfe7c"
+  },
+  "level": 5,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "MACHINES, SO THE SOCIAL LAYER IS SIMPLY ABSENT — no intimidation, no persuasion, no bond-assist reaction from them, and a party that leans on talking will find the round wasted. That is the encounter's texture: not that they are strong, but that everything a clever party normally does is off the table.\n\nTHEY DO NOT TIRE AND THEY DO NOT STOP CHASING. A party that runs is followed. The way to end it is Ratchet, or the mechanism, and never attrition.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 6,
+    "mind": 3,
+    "spirit": 3,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "karakuri-soldier-clockwork-piston-punch",
+        "referenceId": "01a1f047-6040-763c-9a15-addd03935101",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Clockwork infantry built by Dr. Ratchet, who rules Mecha Island and believes his intelligence entitles him to rule considerably more than that. They are well made. That is the problem with them.",
+  "disposition": "None. They are machines and the file says so plainly: no morale, no fear, no negotiation, no surrender, and nothing a party says to them lands. They stop when they are broken or when whoever is winding them stops.",
+  "default_count": 6,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "mecha-island",
+      "referenceId": "01a19d31-71f1-75ec-9807-b7924348f7da",
+      "fileTypeSlug": "ship"
+    }
+  ]
+}

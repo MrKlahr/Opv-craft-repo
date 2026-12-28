@@ -1,0 +1,97 @@
+{
+  "$craft": {
+    "referenceId": "019f34ee-7212-7f7c-9b17-49afc5aee171"
+  },
+  "name": "Raptor Pack",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1c092254-594e-4a4a-aa23-9635a2285459"
+  },
+  "level": 7,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Pack hunters. Three to six raptors work together — one draws attention while others flank. The pack knows Pack Flanking, an Attack Action resolved using its learned build. Target isolated or wounded prey first. If outmatched, they scatter and regroup — they're too smart to die for nothing.",
+  "keywords": [],
+  "npc_type": "swarm",
+  "attributes": {
+    "guts": 6,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 10,
+    "strength": 7
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "raptor-pack-sickle-claw-pounce",
+        "referenceId": "01a1f047-6040-763c-9a16-c2fdaf4edde9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pack-flanking",
+        "referenceId": "019f34ed-9cea-73d0-b40f-9bdecd108a10",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "A pack of sleek, intelligent predators that hunt in coordinated groups. Each raptor is about the size of a large man — fast, razor-clawed, and unsettlingly clever. They communicate with chirps and clicks, circling prey and striking from multiple angles at once. A single raptor is a nuisance. A pack of six is a nightmare. They get smarter the longer a fight goes on, adapting to their prey's patterns.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "threatRank": "Moderate"
+}

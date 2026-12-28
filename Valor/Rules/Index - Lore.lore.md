@@ -1,0 +1,438 @@
+---
+name: Index - Lore
+$craft:
+  referenceId: 01a23718-165c-7330-aa00-55c450b36eef
+  settings:
+    contextVisibility: searchable
+---
+
+Every visible rules and lore page, one line per page and per heading. Built by opv-tests/build-index.py; do not edit by hand.
+Each line: kind | Name [file] | places | tags | hook | weight.
+
+- lore | Current Story So Far [current-story-so-far] |  | current story | Campaign not yet initialized. | 5
+- lore | Development - Brook [development-brook] |  | development brook | Brook's level in canon after each island. | 5
+- lore | Development - Chopper [development-chopper] |  | development chopper | Chopper's level in canon after each island. | 5
+- lore | Development - Franky [development-franky] |  | development franky | Franky's level in canon after each island. | 5
+- lore | Development - Jinbe [development-jinbe] |  | development jinbe | Jinbe's level in canon after each island. | 5
+- lore | Development - Luffy [development-luffy] |  | development luffy | Luffy's level in canon after each island. | 5
+- lore | Development - Nami [development-nami] |  | development nami | Nami's level in canon after each island. | 5
+- lore | Development - Robin [development-robin] |  | development robin | Robin's level in canon after each island. | 5
+- lore | Development - Sanji [development-sanji] |  | development sanji | Sanji's level in canon after each island. | 5
+- lore | Development - Usopp [development-usopp] |  | development usopp | Usopp's level in canon after each island. | 5
+- lore | Development - Zoro [development-zoro] |  | development zoro | Zoro's level in canon after each island. | 5
+- lore | One Piece - Technology and Navigation [one-piece-technology-and-navigation] |  | piece technology navigation | This reference governs how everyday technology, communication, navigation and specialized… | 5
+- lore | One Piece - Valor Adaptation [one-piece-valor-adaptation] |  | piece valor adaptation | This campaign uses the May 2023 Valor V4.2 rules. | 5
+- lore | One Piece - Valor Equipment [one-piece-valor-equipment] |  | piece valor equipment | Rule authority and scope Use the supplied Valor V4.2 May 2023 text, printed pp116-120. | 5
+- lore | Quest Ledger [quest-ledger] |  | quest ledger | Closed objectives, moved here from the Objectives tracker (the quest log). | 5
+- lore | Valor Rules - Attribution and Rulings [valor-rules-attribution-and-rulings] |  | valor rules attribution rulings | - Attribution, license and extraction method. - Which rules govern this campaign. - Expli… | 5
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | valor rules challenge scenes | Source: **Valor: The Heroic Roleplay System**, by Liana MacKenzie and Quinn Gordon, Valor… | 5
+- lore | Valor Rules - Character Progression [valor-rules-character-progression] |  | valor rules character progression | Source: **Valor: The Heroic Roleplay System**, by Liana MacKenzie and Quinn Gordon, Valor… | 5
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | valor rules core combat | Source: **Valor: The Heroic Roleplay System**, by Liana MacKenzie and Quinn Gordon, Valor… | 5
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | valor rules fight effects | Technique effects, one heading each. | 5
+- lore | Valor Rules - Fight Effects 2 [valor-rules-fight-effects-2] |  | valor rules fight effects | Structures, Cover, the One Piece clauses and Dangerous Terrain, one heading each. | 5
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | valor rules guide | Source: **Valor: The Heroic Roleplay System**, by Liana MacKenzie and Quinn Gordon, Valor… | 5
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | valor rules skills flaws | Source: **Valor: The Heroic Roleplay System**, by Liana MacKenzie and Quinn Gordon, Valor… | 5
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | valor rules technique construction | Source: **Valor: The Heroic Roleplay System**, by Liana MacKenzie and Quinn Gordon, Valor… | 5
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | valor variant rules cores modifiers limits | > **In use in every game.** These rules come from the Valor Variant Rules (V0.2 early acc… | 5
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | valor variant rules expanded equipment | > **In use in every game.** These rules come from the Valor Variant Rules (V0.2 early acc… | 5
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | valor variant rules statuses field effects | > **In use in every game.** These rules come from the Valor Variant Rules (V0.2 early acc… | 5
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | valor variant rules upgrades progression variants | > **In use in every game.** These rules come from the Valor Variant Rules (V0.2 early acc… | 5
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | valor variant rules weather | > **In use in every game.** These rules come from the Valor Variant Rules (V0.2 early acc… | 5
+- lore | Veilcraft and the Closed Instrument [veilcraft-and-the-closed-instrument] |  | veilcraft closed instrument | The science of the Veiled Countries, and the one law that governs it. **Introduced 2026-0… | 5
+- lore | One Piece - Technology and Navigation [one-piece-technology-and-navigation] |  | den mushi transponder snails | 1. Den Den Mushi (Transponder Snails) | 4
+- lore | One Piece - Technology and Navigation [one-piece-technology-and-navigation] |  | navigation seas | 3. Navigation on the Seas | 4
+- lore | One Piece - Technology and Navigation [one-piece-technology-and-navigation] |  | news post currency | 2. News, Post and Currency | 4
+- lore | One Piece - Technology and Navigation [one-piece-technology-and-navigation] |  | seastone kairoseki sabaody resin | 5. Seastone (Kairoseki) and Sabaody Resin | 4
+- lore | One Piece - Technology and Navigation [one-piece-technology-and-navigation] |  | sky island dials | 4. Sky Island Dials | 4
+- lore | One Piece - Technology and Navigation [one-piece-technology-and-navigation] |  | valor mechanical rules world tech | 6. Valor V4.2 Mechanical Rules for World Tech | 4
+- lore | One Piece - Valor Adaptation [one-piece-valor-adaptation] |  | adventure | The adventure | 4
+- lore | One Piece - Valor Adaptation [one-piece-valor-adaptation] |  | attributes growth | Attributes and growth | 4
+- lore | One Piece - Valor Adaptation [one-piece-valor-adaptation] |  | barrage overdrive | Barrage Overdrive | 4
+- lore | One Piece - Valor Adaptation [one-piece-valor-adaptation] |  | design notes | Design notes | 4
+- lore | One Piece - Valor Adaptation [one-piece-valor-adaptation] |  | flourish clause | Flourish clause | 4
+- lore | One Piece - Valor Adaptation [one-piece-valor-adaptation] |  | rules references attribution | Rules references and attribution | 4
+- lore | One Piece - Valor Adaptation [one-piece-valor-adaptation] |  | signature moments scale one piece combat rulings | Signature moments and scale (One Piece combat rulings) | 4
+- lore | One Piece - Valor Adaptation [one-piece-valor-adaptation] |  | slayer clause | Slayer clause | 4
+- lore | One Piece - Valor Adaptation [one-piece-valor-adaptation] |  | sources purchased abilities | Sources and purchased abilities | 4
+- lore | One Piece - Valor Adaptation [one-piece-valor-adaptation] |  | space equipment combat | Space, equipment and combat | 4
+- lore | One Piece - Valor Adaptation [one-piece-valor-adaptation] |  | state recovery temporary effects | State, recovery and temporary effects | 4
+- lore | One Piece - Valor Adaptation [one-piece-valor-adaptation] |  | weak point clause | Weak Point clause | 4
+- lore | Valor Rules - Attribution and Rulings [valor-rules-attribution-and-rulings] |  | adopted interpretation decisions | Adopted interpretation decisions | 4
+- lore | Valor Rules - Attribution and Rulings [valor-rules-attribution-and-rulings] |  | attribution license | Attribution and license | 4
+- lore | Valor Rules - Attribution and Rulings [valor-rules-attribution-and-rulings] |  | campaign exceptions | Campaign exceptions | 4
+- lore | Valor Rules - Attribution and Rulings [valor-rules-attribution-and-rulings] |  | exception banking level-up | Exception 1 — XP banking on level-up | 4
+- lore | Valor Rules - Attribution and Rulings [valor-rules-attribution-and-rulings] |  | exception position fight | Exception 2 — Position in a fight | 4
+- lore | Valor Rules - Attribution and Rulings [valor-rules-attribution-and-rulings] |  | full source chapters | Full source chapters | 4
+- lore | Valor Rules - Attribution and Rulings [valor-rules-attribution-and-rulings] |  | navigation | Navigation | 4
+- lore | Valor Rules - Attribution and Rulings [valor-rules-attribution-and-rulings] |  | one piece adaptation | One Piece adaptation | 4
+- lore | Valor Rules - Attribution and Rulings [valor-rules-attribution-and-rulings] |  | rule authority | Rule authority | 4
+- lore | Valor Rules - Attribution and Rulings [valor-rules-attribution-and-rulings] |  | technique interpretation decisions | Technique interpretation decisions | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | assist action | Assist Action | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | athletic | Athletic | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | challenge scenes | Challenge Scenes | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | empathy | Empathy | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | engineering | Engineering | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | healing | Healing | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | knowledge | Knowledge | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | leadership | Leadership | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | legerdemain | Legerdemain | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | meter result | Meter Result | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | meter value | Meter Value | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | minimum maximum value | Minimum/Maximum Value | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | mystic arts | Mystic Arts | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | navigation | Navigation | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | negotiation | Negotiation | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | observation | Observation | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | obstacles | Obstacles | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | other actions | Other Actions | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | participants | Participants | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | printed page | Printed page 17 | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | printed page | Printed page 18 | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | printed page | Printed page 19 | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | printed page | Printed page 20 | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | printed page | Printed page 21 | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | starting value | Starting Value | 4
+- lore | Valor Rules - Challenge Scenes [valor-rules-challenge-scenes] |  | stealth | Stealth | 4
+- lore | Valor Rules - Character Progression [valor-rules-character-progression] |  | character progression | Character Progression | 4
+- lore | Valor Rules - Character Progression [valor-rules-character-progression] |  | navigation | Navigation | 4
+- lore | Valor Rules - Character Progression [valor-rules-character-progression] |  | printed page | Printed page 22 | 4
+- lore | Valor Rules - Character Progression [valor-rules-character-progression] |  | printed page | Printed page 23 | 4
+- lore | Valor Rules - Character Progression [valor-rules-character-progression] |  | printed page | Printed page 24 | 4
+- lore | Valor Rules - Character Progression [valor-rules-character-progression] |  | season | The Season | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | agility dexterity | Agility and Dexterity | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | agility | Agility | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | agility | Agility | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | agility | Agility | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | agility | Agility | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | base active attributes | Base and Active Attributes | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | combat statistics | Combat Statistics | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | creating character | Creating a Character | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | guts resolve | Guts and Resolve | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | guts | Guts | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | guts | Guts | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | guts | Guts | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | guts | Guts | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | introduction | Introduction | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | mind intuition | Mind and Intuition | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | mind | Mind | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | mind | Mind | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | mind | Mind | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | mind | Mind | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | navigation | Navigation | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | printed page | Printed page 1 | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | printed page | Printed page 2 | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | printed page | Printed page 3 | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | printed page | Printed page 4 | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | printed page | Printed page 5 | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | printed page | Printed page 6 | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | printed page | Printed page 7 | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | printed page | Printed page 8 | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | printed page | Printed page 9 | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | spirit aura | Spirit and Aura | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | spirit | Spirit | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | spirit | Spirit | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | spirit | Spirit | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | spirit | Spirit | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | strength attack | Strength Attack | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | strength muscle | Strength and Muscle | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | strength | Strength | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | strength | Strength | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | strength | Strength | 4
+- lore | Valor Rules - Core and Combat [valor-rules-core-and-combat] |  | strength | Strength | 4
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | creation | Creation | 4
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | hypnosis strike | Hypnosis Strike | 4
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | mark challenge | Mark of Challenge | 4
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | mark vulnerability | Mark of Vulnerability | 4
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | marks | Marks | 4
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | mimic | Mimic | 4
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | move | Move | 4
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | repelling mark | Repelling Mark | 4
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | revealing mark | Revealing Mark | 4
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | sealing strike | Sealing Strike | 4
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | shield | Shield | 4
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | summons | Summons | 4
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | targeting mark | Targeting Mark | 4
+- lore | Valor Rules - Fight Effects 1 [valor-rules-fight-effects-1] |  | ultimate healing | Ultimate Healing | 4
+- lore | Valor Rules - Fight Effects 2 [valor-rules-fight-effects-2] |  | breaking structures | Breaking structures | 4
+- lore | Valor Rules - Fight Effects 2 [valor-rules-fight-effects-2] |  | cover | Cover | 4
+- lore | Valor Rules - Fight Effects 2 [valor-rules-fight-effects-2] |  | dangerous terrain | Dangerous Terrain | 4
+- lore | Valor Rules - Fight Effects 2 [valor-rules-fight-effects-2] |  | defense resistance | Defense and Resistance | 4
+- lore | Valor Rules - Fight Effects 2 [valor-rules-fight-effects-2] |  | durability | Durability | 4
+- lore | Valor Rules - Fight Effects 2 [valor-rules-fight-effects-2] |  | flourish | Flourish | 4
+- lore | Valor Rules - Fight Effects 2 [valor-rules-fight-effects-2] |  | interacting structures objects | Interacting with Structures and Objects | 4
+- lore | Valor Rules - Fight Effects 2 [valor-rules-fight-effects-2] |  | slayer | Slayer | 4
+- lore | Valor Rules - Fight Effects 2 [valor-rules-fight-effects-2] |  | weak point | Weak Point | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | battle damage | Battle Damage | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | beyond season | Beyond Season 4 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | cardinal game master rules | Cardinal Game Master Rules | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | combat scene difficulty | Combat Scene Difficulty | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | constructing npcs | Constructing NPCs | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | crafting campaign | Crafting a Campaign | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | elaborate actions | Elaborate Actions | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | experience progression | Experience and PC Progression | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | game master guide | Game Master’s Guide | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | game master guide | Game Master’s Guide | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | game master guide | Game Master’s Guide | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | going beyond rules | Going Beyond the Rules | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | invisibility season | Invisibility — Season3 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | navigation | Navigation | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | non-player characters npcs | Non-Player Characters (NPCs) | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | npc skills flaws | NPC Skills and Flaws | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | npc technique limit | NPC Technique Limit | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | npc types | NPC Types | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 100 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 101 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 102 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 103 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 104 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 105 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 106 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 107 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 108 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 109 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 110 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 111 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 97 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 98 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | printed page | Printed page 99 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | resolving challenge scenes | Resolving Challenge Scenes | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | revive season | Revive — Season2 | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | sacrifice limit | Sacrifice Limit | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | scenes | Scenes | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | special combat features | Special Combat Features | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | valor mechanics game | Valor Mechanics in the Game | 4
+- lore | Valor Rules - GM Guide [valor-rules-gm-guide] |  | working meters | Working with Meters | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | aggravated wounds | Aggravated Wounds | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | berserker | Berserker | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | compulsion | Compulsion | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | despair | Despair | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | energy vulnerability | Energy Vulnerability | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | feeble | Feeble | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | flaws | Flaws | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | form restriction | Form Restriction | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | fragile | Fragile | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | lack control | Lack of Control | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | malevolent entity | Malevolent Entity | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | navigation | Navigation | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | non-proficient | Non-proficient | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | oblivious | Oblivious | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | printed page | Printed page 25 | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | printed page | Printed page 26 | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | printed page | Printed page 27 | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | printed page | Printed page 28 | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | printed page | Printed page 29 | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | printed page | Printed page 30 | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | printed page | Printed page 31 | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | printed page | Printed page 32 | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | printed page | Printed page 33 | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | printed page | Printed page 34 | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | printed page | Printed page 35 | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | printed page | Printed page 36 | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | printed page | Printed page 37 | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | printed page | Printed page 38 | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | skills flaws | Skills and Flaws | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | skills flaws | Skills and Flaws | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | skills flaws | Skills and Flaws | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | slow act | Slow to Act | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | slow healing | Slow Healing | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | slow | Slow | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | uncoordinated | Uncoordinated | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | unthreatening | Unthreatening | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | violent | Violent | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | weak aura | Weak Aura | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | weak energy attacker | Weak Energy Attacker | 4
+- lore | Valor Rules - Skills and Flaws [valor-rules-skills-and-flaws] |  | weak physical attacker | Weak Physical Attacker | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | barrier core | Barrier Core | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | blast radius season | Blast Radius — Season1 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | boost core | Boost Core | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | building technique | Building a Technique | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | chain attack season | Chain Attack — Season2 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | cores | Cores | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | damage core | Damage Core | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | healing core | Healing Core | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | indirect attack season | Indirect Attack — Season2 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | line attack season | Line Attack — Season1 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | line variation season | Line Variation — Season2 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | mimic core | Mimic Core | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | modifiers | Modifiers | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | multiple targets season | Multiple Targets — Season1 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | navigation | Navigation | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 68 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 69 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 70 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 71 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 72 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 73 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 74 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 75 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 76 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 77 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 78 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 79 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 80 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 81 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 82 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 83 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | printed page | Printed page 84 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | ranged technique season | Ranged Technique — Season1 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | rush attack season | Rush Attack — Season1 | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | summoning core | Summoning Core | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | target modifiers | Target Modifiers | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | techniques | Techniques | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | techniques | Techniques | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | techniques | Techniques | 4
+- lore | Valor Rules - Technique Construction [valor-rules-technique-construction] |  | weaken core | Weaken Core | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | alteration modifiers | Alteration modifiers | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | bounce | Bounce | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | breakable walls | Breakable Walls | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | cleansing | Cleansing | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | close distance | Close the Distance | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | creation core | Creation Core | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | creation modifiers | Creation modifiers | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | delaying strike | Delaying Strike | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | dive | Dive | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | door | Door | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | extra floor | Extra Floor | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | furnishings | Furnishings | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | grappling attack | Grappling Attack | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | hollow creation | Hollow Creation | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | hypnosis strike | Hypnosis Strike | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | interior walls | Interior Walls | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | mark challenge | Mark of Challenge | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | mark vulnerability | Mark of Vulnerability | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | marks | Marks | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | move core | Move Core | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | navigation | Navigation | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | new cores | New cores | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | nullifying technique | Nullifying Technique | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | permanent creation core | Permanent Creation Core | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | protective healing | Protective Healing | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | regenerating shield | Regenerating Shield | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | repelling mark | Repelling Mark | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | revealing mark | Revealing Mark | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | reviving heal | Reviving Heal | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | sapping escalation | Sapping Escalation | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | sealing strike | Sealing Strike | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | shattering strike | Shattering Strike | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | shield core | Shield Core | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | shield healing modifiers | Shield and healing modifiers | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | sustained recovery | Sustained Recovery | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | targeting mark | Targeting Mark | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | ultimate healing core | Ultimate Healing Core | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | unlimited variation | Unlimited Variation | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | versatile grappling attack | Versatile Grappling Attack | 4
+- lore | Valor Variant Rules - Cores, Modifiers and Limits [valor-variant-rules-cores-modifiers-and-limits] |  | versatile shield | Versatile Shield | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | accessories trinkets | Accessories and trinkets | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | accessories trinkets | Accessories and trinkets | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | armor | Armor | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | armor | Armor | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | attribution | Attribution | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | blast weapon modifier | Blast Weapon (modifier) | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | building enemies | Building enemies | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | building enemies | Building enemies | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | campaign notes | Campaign notes | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | combat style modifiers limit | Combat style modifiers and limit | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | damage types | Damage types | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | damage types | Damage types | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | equipment skill catalogue | Equipment skill catalogue | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | how this fits campaign equipment rules | How this fits the campaign's equipment rules | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | navigation | Navigation | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | sole weapon limit | Sole Weapon (limit) | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | weapon toss modifier | Weapon Toss (modifier) | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | weapons | Weapons | 4
+- lore | Valor Variant Rules - Expanded Equipment [valor-variant-rules-expanded-equipment] |  | weapons | Weapons | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | ablaze | Ablaze | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | aflame | Aflame | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | attribution | Attribution | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | campaign notes | Campaign notes | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | combustible | Combustible | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | drenching | Drenching | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | electrified | Electrified | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | electrifying | Electrifying | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | field effect modifiers | Field effect modifiers | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | field effects | Field effects | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | fire | On Fire | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | flammable | Flammable | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | frost over | Frost Over | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | held | Held | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | holding | Holding | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | hypnosis | Hypnosis | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | icy | Icy | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | ignite | Ignite | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | invoking | Invoking | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | navigation | Navigation | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | new status effects | New status effects | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | overgrown | Overgrown | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | overgrowth | Overgrowth | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | sealed | Sealed | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | volatile coating | Volatile Coating | 4
+- lore | Valor Variant Rules - Statuses and Field Effects [valor-variant-rules-statuses-and-field-effects] |  | wet | Wet | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | abundant creation | Abundant Creation | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | ammunition limit | Ammunition Limit | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | area shield | Area Shield | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | asset | Asset | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | attribution | Attribution | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | aura strike dexterous intuitive muscular | Aura Strike, Dexterous Strike, Intuitive Strike and Muscular Strike | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | blast radius | Blast Radius | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | campaign notes | Campaign notes | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | challenge points | Challenge Points | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | challenge technique | Challenge Technique | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | clone limit | Clone Limit | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | cooldown limit | Cooldown Limit | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | feint | Feint | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | immobile limit | Immobile Limit | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | indirect attack | Indirect Attack | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | initiative limit | Initiative Limit | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | language skills | Language skills | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | limit upgrades | Limit upgrades | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | line attack | Line Attack | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | modifier upgrades | Modifier upgrades | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | navigation | Navigation | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | piercing attack | Piercing Attack | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | proficiency | Proficiency | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | progression variants off default | Progression variants (off by default) | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | quick act | Quick to Act | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | ranged attack | Ranged Attack | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | reload limit | Reload Limit | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | reposition | Reposition | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | scaling starting valor | Scaling Starting Valor | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | sequence limit | Sequence Limit | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | skill upgrades | Skill upgrades | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | smart area effect | Smart Area of Effect | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | swift step | Swift Step | 4
+- lore | Valor Variant Rules - Upgrades and Progression Variants [valor-variant-rules-upgrades-and-progression-variants] |  | vitality limit | Vitality Limit | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | attribution | Attribution | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | blizzard | Blizzard | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | blizzard | Blizzard | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | campaign notes | Campaign notes | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | enlarged tornado | Enlarged Tornado | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | extended area | Extended Area | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | extended duration | Extended Duration | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | fast tornado | Fast Tornado | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | hailstorm | Hailstorm | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | how weather works | How weather works | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | hurricane | Hurricane | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | increased power | Increased Power | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | lightning storm | Lightning Storm | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | navigation | Navigation | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | rain | Rain | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | rain | Rain | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | tornado | Tornado | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | weather core | Weather Core | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | weather core | Weather Core | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | weather effects | Weather effects | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | weather modifiers | Weather modifiers | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | wind | Wind | 4
+- lore | Valor Variant Rules - Weather [valor-variant-rules-weather] |  | wind | Wind | 4
+- lore | Veilcraft and the Closed Instrument [veilcraft-and-the-closed-instrument] |  |  | For the GM | 4
+- lore | Veilcraft and the Closed Instrument [veilcraft-and-the-closed-instrument] |  | doctrine closed instrument | The Doctrine of the Closed Instrument | 4
+- lore | Veilcraft and the Closed Instrument [veilcraft-and-the-closed-instrument] |  | how actually done figure exchange housing | HOW IT IS ACTUALLY DONE — the figure, the exchange, the housing | 4
+- lore | Veilcraft and the Closed Instrument [veilcraft-and-the-closed-instrument] |  | one figure | One — THE FIGURE | 4
+- lore | Veilcraft and the Closed Instrument [veilcraft-and-the-closed-instrument] |  | sounding finding thing | Sounding — finding a thing | 4
+- lore | Veilcraft and the Closed Instrument [veilcraft-and-the-closed-instrument] |  | three housing | Three — THE HOUSING | 4
+- lore | Veilcraft and the Closed Instrument [veilcraft-and-the-closed-instrument] |  | two exchange | Two — THE EXCHANGE | 4
+- lore | Veilcraft and the Closed Instrument [veilcraft-and-the-closed-instrument] |  | two halves | The two halves | 4
+- lore | Veilcraft and the Closed Instrument [veilcraft-and-the-closed-instrument] |  | warding hiding thing | Warding — hiding a thing | 4
+- lore | Veilcraft and the Closed Instrument [veilcraft-and-the-closed-instrument] |  | what | What it is | 4
+- lore | Veilcraft and the Closed Instrument [veilcraft-and-the-closed-instrument] |  | why this matters beyond one country | Why this matters beyond one country | 4
+- lore | Veilcraft and the Closed Instrument [veilcraft-and-the-closed-instrument] |  | yun seiran | Yun Seiran | 4

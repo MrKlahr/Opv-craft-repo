@@ -1,0 +1,304 @@
+{
+  "$craft": {
+    "referenceId": "01a2286b-e7b7-763d-85f7-8601263acdbd"
+  },
+  "name": "Foxy's Davy Back Fight On Long Ring Long Land",
+  "hooks": [
+    {
+      "hook": "An old man in a nightcap sits beside a long white horse with a bleeding leg and asks whether the newcomers are pirates too.",
+      "source": "Tonjit and Shelly",
+      "available": false,
+      "availability_condition": "The Foxy Pirates have landed and shot Shelly, and the crew meets Tonjit on the grass."
+    },
+    {
+      "hook": "A huge ship with a fox's head for a prow is anchored in the bay, and music and cheering come from its deck.",
+      "source": "The Sexy Foxy at anchor",
+      "available": false,
+      "availability_condition": "The Foxy Pirates' flotilla is anchored at Long Ring Long Land when the crew arrives."
+    },
+    {
+      "hook": "A stranger with a long nose and a split hairstyle walks up smiling and offers a game for the crew's flag.",
+      "source": "Foxy's challenge",
+      "available": false,
+      "availability_condition": "Foxy is on the island and has seen the crew's ship or flag."
+    },
+    {
+      "hook": "Half of Foxy's crew wear patched flags of other crews under their fox colours.",
+      "source": "Won crewmates",
+      "available": false,
+      "availability_condition": "Anyone talks with Foxy Pirates crewmen or looks closely at their clothes."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e34dae8c-e2e5-4047-ab2f-dd775605b90d",
+    "focalPoint": {
+      "x": 0.5114185587651292,
+      "y": 0.1590909090909091
+    }
+  },
+  "scale": "adventure",
+  "truth": "GM-ONLY.\n\n1. ORIGIN (years before Day 1): Foxy, captain of the Foxy Pirates, has made the Davy Back Fight his whole way of life. It is an old pirate game said to come from Pirate Island: two captains agree on one, three or five games, and after each game the winner takes one member of the loser's crew or the loser's Jolly Roger. A taken member swears to the new captain and cannot go back by choice. A crew that loses its flag may never fly that mark again. Foxy claims 920 wins and no losses. Most of his crew are people he won.\n\n2. THE CHEATING: Foxy wins because his crew rigs every game. In the Donut Race their boat has hidden help, their shark Monda swims for them and the crowd shoots at rivals. In the Groggy Ring the referee looks away while Hamburg, Pickles and Big Pan foul. In the captains' combat Foxy uses the Noro Noro no Mi: his Noro Noro Beam slows whatever it hits for 30 seconds, and his Noro Noro Beam Mirror bounces it back. Itomimizu commentates from the bird Chuchun and calls every foul a fair play. Porche cheers, and in the Donut Race she hurls sabotage from the deck.\n\n3. THE WEAK POINT: Foxy is easily hurt by words. A plain insult about his face or his record can put him on his knees for a moment, and his crew rushes to comfort him. He is not a killer: he wants the loser alive and wearing his colours. Hamburg, Pickles and Big Pan are strong; Big Pan is the strongest of them.\n\n4. THE ISLAND: Long Ring Long Land is a ring of grass islands where every animal is long: long horses, long bamboo, long-necked foxes. The islands join only at a low tide that comes once every few years. Ten years ago Tonjit climbed his tall stilts and could not get down; when the tide joined the islands, his nomad tribe moved on without him. He waits with his white horse Shelly for the tide that lets him follow them.\n\n5. WHERE IT STANDS NOW (Day 1): the Foxy Pirates sail the first stretch of Paradise and hunt crews fresh from the start of the Grand Line. In canon they reach Long Ring Long Land in time to meet the Straw Hats on Day 62. On arrival they shoot Shelly when she runs at their landing party.\n\n6. THE ADMIRAL: Admiral Kuzan (Aokiji) comes to Long Ring Long Land on Day 62 in canon because the crew there carries Nico Robin, whom he let escape from Ohara twenty years ago. He arrives only if a crew on the island carries her or another person he has personal cause to inspect. He freezes the sea for Tonjit's tribe, then decides about the visitors.\n\n7. WHAT EACH SIDE WANTS: Foxy wants another win and the crew's best fighter, cook or navigator in his colours. His crew wants a feast and a fair-looking show. Tonjit wants his tribe and a healthy horse. The player wants to keep the crew together.\n\n8. NEVER DECIDED: whether the crew accepts the challenge, who is taken, whether Foxy is beaten, and whether anyone exposes the cheating to his own crew. A lost member can be won back only by winning a later game and choosing them.",
+  "actors": [
+    {
+      "goal": "Win another Davy Back Fight and take the visiting crew's best member.",
+      "actor": {
+        "slug": "foxy",
+        "referenceId": "019f708d-f3e3-7668-8cdf-1bc40edeec5a",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The rules of the game, the tricks of his crew and his own fruit. He knows nothing of the visitors until he watches them.",
+      "limit": "A plain insult about his face or his record breaks his nerve for a moment. He will not kill a beaten rival.",
+      "assumes": "Every proud crew accepts a challenge, and a cheated crew blames itself.",
+      "current_plan": "Anchor off Long Ring Long Land, challenge the first crew that lands, choose three games and take whoever looks most useful."
+    },
+    {
+      "goal": "Win the games for Foxy and keep the show shining.",
+      "actor": {
+        "slug": "porche",
+        "referenceId": "019f708e-6b80-7714-ba80-43c51eb87b1f",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Every rigged trick of the Donut Race and where the crowd's guns are hidden.",
+      "limit": "She is no match for a strong fighter at close range.",
+      "assumes": "Pom-poms and a smile disarm a rival crew.",
+      "current_plan": "Lead the cheering, pick a rival she likes the look of, and sabotage the race from the deck."
+    },
+    {
+      "goal": "Win the Groggy Ring as captain of the Groggy Monsters.",
+      "actor": {
+        "slug": "hamburg",
+        "referenceId": "019f708e-2bd8-7e94-b47a-8a916bec9332",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The ring's fouls the referee ignores.",
+      "limit": "He relies on Big Pan and Pickles; alone he is beatable.",
+      "assumes": "A three-on-three ball game is won by whoever fouls first.",
+      "current_plan": "Field the Groggy Monsters with Pickles and Big Pan and break the rival team's goal-carrier."
+    },
+    {
+      "goal": "Crush whoever stands in the Groggy Ring.",
+      "actor": {
+        "slug": "big-pan",
+        "referenceId": "019f708e-e553-78fc-91d5-2a9c92a1dc83",
+        "fileTypeSlug": "character"
+      },
+      "knows": "His own size and the team's set plays.",
+      "limit": "He is slow and follows Hamburg's calls.",
+      "assumes": "Nobody can move him.",
+      "current_plan": "Anchor the Groggy Monsters and flatten the strongest rival."
+    },
+    {
+      "goal": "Make every game sound fair and exciting.",
+      "actor": {
+        "slug": "itomimizu",
+        "referenceId": "01a280e7-2c2f-748e-87a7-67bc64e42e39",
+        "fileTypeSlug": "npc"
+      },
+      "knows": "The fouls; he calls them clean.",
+      "limit": "He is a commentator, not a fighter.",
+      "assumes": "The crowd believes what he shouts.",
+      "current_plan": "Commentate from Chuchun's back and cover every cheat with noise."
+    },
+    {
+      "goal": "Rejoin his tribe and keep Shelly alive.",
+      "actor": {
+        "slug": "tonjit",
+        "referenceId": "01a217e9-a5cb-7333-b2cd-89bdc6fe2d74",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The tide that joins the islands, the land's long animals and where his tribe went.",
+      "limit": "He is old and has just come down after ten years on stilts.",
+      "assumes": "Strangers on his island are probably pirates.",
+      "current_plan": "Nurse Shelly, wait for the tide and beg any kind visitor for help."
+    },
+    {
+      "goal": "See for himself what has become of a person he spared long ago.",
+      "actor": {
+        "slug": "kuzan",
+        "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Whatever Marine reports say about crews and bounties near him.",
+      "limit": "He acts on his own sense of justice, not on orders, and is slow to start.",
+      "assumes": "The danger he once let go has grown up dangerous.",
+      "current_plan": "Drift between postings on his bicycle and come to Long Ring Long Land only if a crew there carries Nico Robin or another person he has cause to inspect."
+    }
+  ],
+  "places": [
+    {
+      "slug": "long-ring-long-land",
+      "referenceId": "019ec255-0ddb-7a48-b936-43e9b1e72a66",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "sexy-foxy",
+      "referenceId": "01a19d31-1eaa-7580-a21b-ac40bd5923f1",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "status": "developing",
+  "premise": "Foxy the Silver Fox anchors the Sexy Foxy off Long Ring Long Land and challenges every crew that lands to a Davy Back Fight. The prize is not money: it is the loser's crewmates, flag and pride, and Foxy cheats to win.",
+  "purpose": "rivalry",
+  "factions": [
+    {
+      "slug": "foxy-pirates",
+      "referenceId": "019f7063-19ad-7ee4-a129-4f4b8a693003",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Canon place in the story: [W7] 62 (Arrival at Long Ring Long Land, Davy Back Fight declared, the three rounds, Aokiji appears). Canon is a clock, not a script: every step needs its own cause. Long Ring Long Land is on the Log Pose route between Jaya and Water 7 (pace 15).\n\nGAMES: play one game per scene. Donut Race is a boat race around the island; Groggy Ring is three on three, with a ball that is a person; Combat is captain against captain. The crew picks its players. Let the player catch the cheating with a check. Exposing a cheat to the crowd does not stop the game; it can shame Foxy.\n\nSTATS: the crowd is Foxy Crewman (Monster), fought as flunkies. Monda the shark has a Monster file; Chuchun the bird has an NPC file. The officers have Character files. Foxy's slow beam is a 30-second slow.\n\nCHAIN: no backer. Foxy is his own boss and the Foxy Pirates are his crew. Victims: every crew that loses to him, and Tonjit's horse. Kuzan is a separate pressure: link to Five Years Undercover In Water 7 if Nico Robin is with the crew, because CP9's Water 7 cell is the next to want her.\n\nIF A CREWMATE IS TAKEN: move them to the Foxy Pirates in their file and on the On Ship tracker. They stay a person with their own will, not a prisoner.",
+  "characters": [
+    {
+      "slug": "foxy",
+      "referenceId": "019f708d-f3e3-7668-8cdf-1bc40edeec5a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "porche",
+      "referenceId": "019f708e-6b80-7714-ba80-43c51eb87b1f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "hamburg",
+      "referenceId": "019f708e-2bd8-7e94-b47a-8a916bec9332",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "pickles",
+      "referenceId": "019f708e-a346-7e2c-9d31-fdd72f7c2f10",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "big-pan",
+      "referenceId": "019f708e-e553-78fc-91d5-2a9c92a1dc83",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "itomimizu",
+      "referenceId": "01a280e7-2c2f-748e-87a7-67bc64e42e39",
+      "fileTypeSlug": "npc"
+    },
+    {
+      "slug": "capote",
+      "referenceId": "019f708f-1934-775c-adb6-1dee92f4a115",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "tonjit",
+      "referenceId": "01a217e9-a5cb-7333-b2cd-89bdc6fe2d74",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kuzan",
+      "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "description": "A pirate who has never lost a Davy Back Fight is waiting on the long grass for a crew proud enough to bet its own people.",
+  "source_kind": "authored",
+  "canon_events": [
+    {
+      "slug": "w7-62-arrival-at-long-ring-long-land",
+      "referenceId": "019f8b7c-a6cc-70c4-899d-e0cd46e30152",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-62-davy-back-fight-declared",
+      "referenceId": "019f8b7c-a730-785c-a4f6-88234fe4663d",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-62-round-1-donut-race",
+      "referenceId": "019f8b7c-a738-75ac-8827-00c2a08c4f30",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-62-round-2-groggy-ring",
+      "referenceId": "019f8b7c-a746-775c-98d6-99604524ff41",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-62-round-3-combat-captain-vs-captain",
+      "referenceId": "019f8b7c-a75c-7768-8a7d-4db0cf4fc223",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-62-aokiji-appears",
+      "referenceId": "019f8b7c-a752-74b0-b47c-928c754ae305",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Record each game's winner and who changed crews. A taken crewmate stays with Foxy until won back.",
+    "A lost flag may never be flown again: record it on the crew's ship.",
+    "If Foxy loses to the crew, his crew sails away with less than it came with, and the crew gains a rival who wants a rematch.",
+    "Shelly's health and whether Tonjit reaches his tribe depend only on what the crew does.",
+    "Kuzan's verdict on the crew is recorded as a relationship. It does not decide a later fight."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "foxy-pirates",
+        "referenceId": "019f7063-19ad-7ee4-a129-4f4b8a693003",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The Foxy Pirates land, shoot the horse Shelly when she runs at them, and set up their arena on the grass.",
+      "status": "prepared",
+      "condition": "The Foxy Pirates reach Long Ring Long Land (canon Day 62) and nobody stops their landing.",
+      "consequence": "Shelly is lamed until treated. Tonjit has a reason to hate pirates and to help anyone who fights Foxy."
+    },
+    {
+      "actor": {
+        "slug": "foxy",
+        "referenceId": "019f708d-f3e3-7668-8cdf-1bc40edeec5a",
+        "fileTypeSlug": "character"
+      },
+      "action": "Foxy challenges the crew to a Davy Back Fight of three games: Donut Race, Groggy Ring and Combat between captains.",
+      "status": "prepared",
+      "condition": "Foxy meets the crew and the crew's captain has not refused in a way that leaves Foxy no pretext.",
+      "consequence": "Play each game as one scene. The winner of each game takes one crewmate or the flag. Use Foxy Crewman (Monster) for the crowd."
+    },
+    {
+      "actor": {
+        "slug": "foxy",
+        "referenceId": "019f708d-f3e3-7668-8cdf-1bc40edeec5a",
+        "fileTypeSlug": "character"
+      },
+      "action": "If the crew refuses, Foxy blocks the harbour and mocks them until they accept or run.",
+      "status": "prepared",
+      "condition": "The crew's captain refuses the challenge.",
+      "consequence": "The crew can leave only by beating the blockade or sailing under insult. No game means nobody is taken."
+    },
+    {
+      "actor": {
+        "slug": "foxy",
+        "referenceId": "019f708d-f3e3-7668-8cdf-1bc40edeec5a",
+        "fileTypeSlug": "character"
+      },
+      "action": "Foxy takes the visitors' most useful member and dresses them in fox colours.",
+      "status": "prepared",
+      "condition": "Foxy wins a game.",
+      "consequence": "The taken crewmate is aboard the Sexy Foxy and plays for Foxy until won back in a later game."
+    },
+    {
+      "actor": {
+        "slug": "kuzan",
+        "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+        "fileTypeSlug": "character"
+      },
+      "action": "Admiral Kuzan arrives, freezes a path across the sea for Tonjit's tribe and turns his attention to the visitors.",
+      "status": "prepared",
+      "condition": "The games are over and a crew on the island carries Nico Robin or another person Kuzan has personal cause to inspect (canon Day 62).",
+      "consequence": "A meeting with an Admiral. He may let them go, warn them or fight. A level 29 Admiral is far above a crew at this pace: Start a Fight refuses him unless the player overrides it."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1
+}

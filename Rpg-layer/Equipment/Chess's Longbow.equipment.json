@@ -1,0 +1,66 @@
+{
+  "$craft": {
+    "referenceId": "019f38fa-9499-78c8-bb46-26284b1fedf4",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Chess's Longbow",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8df3dedd-8ead-4c60-a131-3b36a0178add",
+    "generation": {
+      "prompt": "Dramatic close-up hero showcase of Chess's Longbow in One Piece resting diagonally across a dark teak armory rack in a moody candle-lit chamber. Finely crafted recurve longbow of polished dark yew wood with a black leather-wrapped grip, taut waxed bowstring, and steel-tipped arrows beside it. Warm amber candlelight reflections, high-end dark anime illustration, bold black ink lineart, rich cel-shading, moody dark vignette edges.",
+      "status": "success",
+      "startedAt": "2026-11-02T21:35:18.641Z",
+      "finishedAt": "2026-11-02T21:35:57.984Z"
+    }
+  },
+  "notes": "",
+  "value": 5000,
+  "origin": "",
+  "rarity": "common",
+  "weight": 3,
+  "category": "weapon",
+  "keywords": [
+    "finesse-weapon"
+  ],
+  "valor_use": "Selecting this longbow grants Ranged Weapon Wielder 1, extending already-ranged learned Techniques by 2 spaces. A real arrow and a usable string are required for each shot; the bow can supply the weapon dependency of an approved personal shot.",
+  "item_level": 4,
+  "techniques": [
+    {
+      "slug": "aimed-shot",
+      "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": true,
+  "damage_type": "pierce",
+  "description": "A finely crafted longbow of dark yew, polished to a dull gleam. The grip is wrapped in black leather, the string replaced recently and waxed. Chess maintains it with the same cold precision he applies to everything. This bow has killed more rebels and pirates than Chess bothers to count — he stopped keeping score years ago.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "weapon_form": "ranged-weapon",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "longbow",
+    "fine-yew",
+    "maintained-string"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Minor level 4: Ranged Weapon Wielder 1 [4 SP]; 4/4 SP used.\n\nIts fine yew construction and carefully maintained string justify a restrained range benefit.\n\nAimed Shot retains its actual stationary condition, action, Stamina and accurate-strike modifier. Maintenance does not make shots automatic, buy the Technique, create arrows or turn a non-ranged move into a ranged one. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules.",
+  "unlocks_modifiers": [
+    "indirect-attack"
+  ]
+}

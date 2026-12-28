@@ -1,0 +1,117 @@
+{
+  "$craft": {
+    "referenceId": "c6804e02-ad91-53b8-b2cd-5eca5f929c93"
+  },
+  "name": "Iku Iku no Mi (Grow-Grow Fruit)",
+  "notes": "Iku Iku works in the user's territory, the Owl Library. There the user enlarges nonliving objects, such as books and shelves, to a size giant readers can use. An enlarged object returns to its size when it leaves the territory. In a fight the fruit acts through its Techniques (Giant Tome Drop, Shelf Shove) and the Kit's Skills. Enlarging a living creature takes an opposed scene objective.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "iku-iku-giant-tome-drop",
+      "referenceId": "01a28639-5edb-727b-bd40-0bcaf82ebc92",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "iku-iku-shelf-shove",
+      "referenceId": "01a28639-5edc-7075-9c8a-bc9a3d6b7137",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "A Paramecia that enlarges nonliving objects inside the user's established territory. Books, shelving and visiting objects can become large enough for giant readers; leaving the territory releases the enlargement.",
+  "source_type": "devil-fruit",
+  "requirements": "Requires having consumed this Devil Fruit or an explicitly established artificial copy of its power.",
+  "weakness_text": "The user cannot swim. Knee-deep standing water or direct Seastone contact suppresses the power and imposes Sea-Cursed.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 1,
+      "tier": 5,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Iku Iku"
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8101b079-fef6-4406-9d38-a6373eec1945"
+  },
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Grow a whole shelf of books for giant readers in one night.",
+      "unlocks": "Proficiency (Engineering) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Grow one plank into a bridge a giant can cross.",
+      "unlocks": "Proficiency (Engineering) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Make a whole hall of your territory fit for giants.",
+      "unlocks": "Proficiency (Engineering) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Iku Iku)"
+    }
+  ]
+}

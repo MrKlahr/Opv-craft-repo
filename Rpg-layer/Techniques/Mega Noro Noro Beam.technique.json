@@ -1,0 +1,60 @@
+{
+  "$craft": {
+    "referenceId": "019f70bc-14f5-799c-a660-727f304ac3a2"
+  },
+  "key": "mega-noro-noro-beam",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Mega Noro Noro Beam",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4ff0f449-9fdc-4377-ac2f-2a82fe19e08b"
+  },
+  "effect": "Support Action. Oppose d10 + Aura against a legal defense; attacker wins ties. On success grant Slow rank 1, Slow To Act rank 1, totaling 3 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 3. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nLine: 6 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "noro-noro-no-mi-slow-slow-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-6f87ece0620a",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "description": "Foxy unleashes a wide-angle blast of Noro Noro Photons, sweeping the beam in a broad arc that catches multiple opponents at once. The beam fans out in a shimmering cone, freezing everyone in its path for the full 30-second duration. Foxy uses this when outnumbered or when he wants to make a dramatic point — a whole squad of enemies, suddenly frozen mid-charge, is exactly the kind of spectacle he lives for. After firing, he often pulls out his hand mirror to check his smile before casually strolling through the frozen tableau.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    },
+    {
+      "flaw": {
+        "slug": "slow-to-act",
+        "referenceId": "1cb00256-12de-541b-9f0f-5010c75e9414",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** Foxy fires a wide-angle cone of Slow-Slow photons that fans out and freezes a whole squad of enemies mid-charge.\n\n**How to use it:** Spend a Support action and 8 Stamina.\n\n**The details:**\n- Line: 6 squares from you, plus a 1-square-radius splash around it. Allies in the area get caught too.\n- Roll d10 + Aura vs. each target's defense; ties go to you.\n- Success grants Slow 1 and Slow To Act 1 (they lag and act sluggishly) until the end of your turn two turns from now.\n- Weaken effects don't stack with a similar one already on a target.\n\n**Good to know:** It looks like sleep or petrification, but in combat only those listed penalties apply — permanent conversion or capture needs the scene objective won or a willing/incapacitated target, not a free one-touch win. Requires the Noro Noro no Mi (Slow-Slow Fruit).",
+  "source_page": 81,
+  "requirements": "Requires actual access to Noro Noro no Mi (Slow-Slow Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 4,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 3
+}

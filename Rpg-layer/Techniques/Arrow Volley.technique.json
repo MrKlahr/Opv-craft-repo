@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f38fa-86bf-72e4-b459-f4830c46ce0f"
+  },
+  "key": "arrow-volley",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Arrow Volley",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/cc8360ef-415c-47d8-9c18-44e0dfa80f63"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 2 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "pierce",
+  "description": "Chess looses three arrows in rapid succession, fanning them out to cover a wide arc. Each arrow is aimed at a different target — or the same one, if they're foolish enough to stand still. 'One for warning, one for pain, one for the grave. Count them if you can.'",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Chess looses three arrows in one rapid volley, fanning them out to tear through enemies in a short strip ahead of him.\n\n**How to use it:** Spend your Attack and 8 Stamina.\n\n**The details:**\n- Hits everything in a straight line 2 squares long from you, plus a 1-square splash around that line. Friends in the path get hit too; it can reach flying enemies.\n- Roll a d10 and add your Dexterity. Each target rolls to defend; match or beat them and they're hit.\n- Damage: 30 + your Agility attack score, minus each target's Defense.\n\n**Good to know:** You pay the Stamina even if you miss. Watch where your allies stand.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,621 @@
+{
+  "$craft": {
+    "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+    "metadata": {
+      "playable": true,
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hp": 625,
+  "name": "Franky",
+  "race": {
+    "slug": "cyborgs",
+    "referenceId": "01a18c33-b7e2-773c-8032-bb38b6b027ec",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To build and sail on the ship of dreams — the vessel that will carry the Pirate King to the end of the Grand Line. Tom's dream, reborn. Franky doesn't talk about it in words. He'll show it with his hands.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "aggravated-wounds",
+        "referenceId": "9f388355-b74f-5c9c-a10c-daf7ab215367",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Must strike his SUPER pose before launching a finishing attack"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "After the two years",
+      "awakened": false,
+      "form_file": {
+        "slug": "after-the-two-years-franky",
+        "referenceId": "01a1e62f-605b-7039-94cb-da89ce4f423e",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/c1bc87fe-5329-4964-aaea-6d3611cfbb63",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.1
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8fcd170d-1f92-4531-880b-82b0d79a21fc"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8a2184cf-de89-4eb4-8249-1cafbcc53241"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/83a7706f-9780-4a3a-b00d-17ebf9992841"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/46cdd885-d0a8-498c-80de-eaea7f57b616"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/42449cb0-b8af-4c41-bd8a-cd215963178f"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4a4c2e9e-47b8-44cc-a3d3-5b50ac56f2b1"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6e865046-149e-45bc-89a9-feaf970ae1f5"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/92bee08d-d7a3-4a67-8bc3-e007b9dcdf06"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/773930b7-5627-4a57-9a42-dd78141ac94f"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1a94e3d2-585f-426e-9720-9c8fb5922a47"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/522614f6-de4b-489d-bc9a-3659fd45a116"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/86084430-cc51-4c6d-ba2f-1087c5bd682e"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ab7e0b7a-0390-47e8-b6ff-a2a905087298"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2aea5fc1-2dc9-4992-9b39-417e726d0e03"
+  },
+  "level": 16,
+  "notes": "",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Knowledge: Marksmanship"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Leadership"
+    }
+  ],
+  "traits": [
+    "Master shipwright — trained by Tom, equal to Iceburg",
+    "Cyborg combat — internal weapons system (Strong Right, Strong Left, Weapons Left)",
+    "Coup de Vent — compressed air cannon",
+    "Franky Boxing — devastating close-quarters brawling",
+    "Engineering genius — can build or repair anything mechanical",
+    "Ship dismantling — expert at identifying valuable parts",
+    "Cola-based energy management — different colas produce different effects",
+    "Leadership — commands absolute loyalty from his gang"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 300000,
+    "currency": "Beri"
+  },
+  "epithet": "Cyborg",
+  "profile": {
+    "origin": "Water 7 (abandoned by pirate parents)",
+    "heightCm": 225,
+    "weightKg": 150,
+    "birth_year": 1488
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "cyborg-body",
+      "referenceId": "01a1b667-e60f-7438-a24d-90f956f76cc2",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 164,
+  "equipped": {
+    "worn": {
+      "slug": "shipwrights-leathers",
+      "referenceId": "019fb390-3eeb-77dc-a9af-fece739111e0",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "keywords": [
+    "water-7",
+    "franky-family",
+    "cyborg",
+    "shipwright",
+    "cutty-flam",
+    "pluton",
+    "tom",
+    "battle-frankies",
+    "cola"
+  ],
+  "npc_type": "normal",
+  "crew_role": [
+    "Shipwright"
+  ],
+  "inventory": [
+    {
+      "item": {
+        "slug": "powder-horn",
+        "referenceId": "019f0e41-c8d0-7424-86d7-4ad74e3d1f38",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "shipwrights-leathers",
+        "referenceId": "019fb390-3eeb-77dc-a9af-fece739111e0",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Runs the Franky Family out of the Franky House on Scrap Island, dismantling ships for parts, brawling in Water 7's canals, and keeping his cola fridge stocked.",
+  "appearance": "A powerfully built man over seven feet tall with bright blue hair swept up at the front, an angular iron nose, and blue star tattoos on his enormous forearms. His front half is rebuilt in steel hidden under artificial skin, so he looks like a man of flesh; only his iron nose shows metal. His back is unmodified, and his arms hide built-in weapons. He wears a red speedo, a Hawaiian shirt that he never buttons, and thick chains around his neck. A pair of black sunglasses completes the look. When he powers up, steam vents from his shoulders. In a fight his left wrist hinges open to fire like a cannon, and his right fist shoots out on a chain. He is completely, unapologetically SUPER.",
+  "attributes": {
+    "guts": 23,
+    "mind": 8,
+    "spirit": 15,
+    "agility": 8,
+    "strength": 16
+  },
+  "background": "Born Cutty Flam, Franky was abandoned by his pirate parents at a young age and taken in by the legendary shipwright Tom. Under Tom's tutelage, he and Iceburg learned everything about shipbuilding. But Cutty Flam had another passion: weapons. He built the Battle Frankies — a fleet of combat ships — and when the World Government used those ships to frame Tom for piracy, Cutty Flam tried to stop them. He failed. Badly. He was struck by the Puffing Tom sea train and presumed dead.\n\nHe wasn't dead. He rebuilt himself from scrap metal and sheer force of will, transforming his broken body into a cyborg arsenal. Calling himself Franky, he formed a gang of ship-dismantling thugs and carved out a place in Water 7's underworld. He hasn't spoken to Iceburg in years — the guilt is too heavy, the bridge too burned. But he still carries Tom's dream. And he still carries the Pluton blueprints, sewn away where no one from the Government will ever find them.\n\nFranky is loud. Franky is violent. Franky is a criminal. But beneath the metal and the machismo is a man who would die for his friends, who carries unimaginable guilt, and who builds ships that carry dreams.\n\nNone. Franky cannot eat a Devil Fruit — his body is cybernetically enhanced and he refuses to lose his ability to swim. Everything he can do comes from engineering, cola, and sheer force of personality.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "grapple",
+        "referenceId": "019f9e10-2b02-7609-850f-d3750697b44b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "shove",
+        "referenceId": "019f9e10-2b02-7609-850f-e289cde6066a",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "aim",
+        "referenceId": "019f9e10-2b01-712f-9fc1-b0423a4b65ad",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "take-cover",
+        "referenceId": "019f9e10-2b02-7609-850f-f283f6e235af",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "franky-strong-right",
+        "referenceId": "01a1eb5b-aaf0-73cf-87ed-91658ac700cb",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 19,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "franky-coup-de-vent",
+        "referenceId": "01a1eb5b-aaf0-73cf-87ed-8e9a72d576a8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 17,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "franky-weapons-left",
+        "referenceId": "01a23950-246b-774b-a1a6-2a4a595d9c47",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "franky-ultimate-hammer",
+        "fileTypeSlug": "technique",
+        "referenceId": "01a25a3c-1af5-776c-8a36-5e434208f0d0"
+      },
+      "core_power": 17,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "franky-fresh-fire",
+        "fileTypeSlug": "technique",
+        "referenceId": "01a25a3c-1af5-776c-8a36-5613d7d7b57d"
+      },
+      "core_power": 16,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "franky-strong-hammer",
+        "fileTypeSlug": "technique",
+        "referenceId": "01a25a3c-1af5-776c-8a36-584c349c86d0"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "franky-beans-left",
+        "fileTypeSlug": "technique",
+        "referenceId": "01a25a3c-1af5-776c-8a36-52bae48628be"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "The self-proclaimed \"SUPER\" cyborg shipwright of Water 7. Franky is a walking arsenal — a cola-powered combat machine with rocket launchers in his forearms, iron fists, and a devastating air cannon called the Coup de Vent. He's also the estranged apprentice of Tom, the guardian of the Pluton blueprints (or what's left of them), and one of the most fiercely loyal men on the Grand Line. He leads the Franky Family — a gang of fifty ship-dismantling thugs who would follow him into hell. Loud, crude, and explosive, Franky hides his pain behind a wall of bravado thicker than his iron plating.",
+  "factionTies": [
+    {
+      "slug": "franky-family",
+      "referenceId": "019f75db-115a-7528-a195-8835f2584d94",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "image_brief": {
+    "portrait_prompt": "Massive shirtless cyborg man with blue pompadour hairstyle, metal jaw, star tattoos on massive shoulders, iron plating on chest and arms. Red speedo, open Hawaiian shirt, black sunglasses, thick chains. Cola bottle in hand. SUPER confident pose. Water 7 backdrop."
+  },
+  "personality": "BRASH. LOUD. SUPER!!! Franky does everything at maximum volume and minimum shame. He cries openly, laughs harder, and fights like a hurricane. His emotional range is binary — either \"SUPER!\" or \"NOT SUPER AT ALL\" — and he switches between them in seconds. He poses. A lot. His signature move is crossing his forearms above his head to form a star.\n\nUnderneath the spectacle is a man with deep loyalty and deeper guilt. He blames himself for Tom's death. He blames himself for everything the Battle Frankies were used for. His entire cyborg body is an apology and a penance — he rebuilt himself into a weapon so that he could protect what matters, not destroy it. He will never admit this. Not out loud. But his actions prove it every single day.\n\nFranky steals, dismantles, and sells. He has plenty of money but spends it on cola, metal, and his family. He has no savings and no interest in wealth beyond what it takes to keep Franky House running and his cola fridge stocked.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "crew",
+  "canon_status": "canon",
+  "relationships": [
+    {
+      "bond": "Two apprentices who blamed each other and were both wrong",
+      "fear": 0,
+      "name": "Iceburg",
+      "trust": 2,
+      "person": {
+        "slug": "iceburg",
+        "referenceId": "019f75dd-c54d-707c-bf51-9ce9d28f885a",
+        "fileTypeSlug": "character"
+      },
+      "status": "strained",
+      "current": "Franky thinks the man sold out and stays away because of what he thinks he did.",
+      "history": [
+        "Both trained under Tom; after his execution Iceburg took the company respectable and Franky took the scrapyard, and neither has spoken properly since."
+      ],
+      "respect": 2,
+      "affection": 3,
+      "obligation": 2
+    },
+    {
+      "bond": "The old secretary and the boy she watched wreck himself",
+      "fear": 1,
+      "name": "Kokoro",
+      "trust": 4,
+      "person": {
+        "slug": "kokoro",
+        "referenceId": "01a280e7-2c2f-748e-87a7-68236f96932d",
+        "fileTypeSlug": "npc"
+      },
+      "status": "active",
+      "current": "Franky avoids her for exactly that reason.",
+      "history": [
+        "She has known him since the yard and watched him rebuild his own body out of scrap after the train."
+      ],
+      "respect": 3,
+      "affection": 3,
+      "obligation": 2
+    },
+    {
+      "bond": "The shipwright who took in a scrapyard kid and went to the scaffold",
+      "fear": 0,
+      "name": "Tom",
+      "trust": 5,
+      "person": {
+        "slug": "tom",
+        "referenceId": "01a236bf-f44b-7084-a877-d14f59ab847e",
+        "fileTypeSlug": "npc"
+      },
+      "status": "ended",
+      "current": "Franky has spent his adult life believing he killed him and building things that cannot sink.",
+      "history": [
+        "Tom took him off the streets, taught him to build, and was executed for having built the Oro Jackson — after taking the blame for a train Franky's own weapon designs had been used to attack."
+      ],
+      "respect": 5,
+      "affection": 5,
+      "obligation": 5
+    }
+  ],
+  "speech_manner": "LOUD and gravelly, with a drawl that stretches vowels into attitude. Every sentence ends with an implied exclamation point, and he says \"SUPER!\" as punctuation. When he's serious, the volume drops and the gravel deepens — that's when you should worry. He cries in a wailing, dramatic fashion that would embarrass anyone else. He doesn't care. He calls his foster father “Tom-san,” his fellow apprentice “Iceburg” and their caretaker “Kokoro,” and he calls Kiwi, Mozu and Zambai by name.",
+  "condition_note": "Loud, cola-fuelled and running hot; the metal hums when he laughs.",
+  "primaryFaction": {
+    "slug": "franky-family",
+    "referenceId": "019f75db-115a-7528-a195-8835f2584d94",
+    "fileTypeSlug": "faction"
+  },
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "cyborg-body",
+        "referenceId": "01a1b667-e60f-7438-a24d-90f956f76cc2",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 16: tier 2), 3 Dec 2026."
+    }
+  ],
+  "conversion_notes": "",
+  "dream_milestones": [
+    {
+      "key": "build-a-dream-ship",
+      "done": false,
+      "step": "Build a ship worthy of a dream"
+    },
+    {
+      "key": "keep-the-ship-whole",
+      "done": false,
+      "step": "Keep that ship sailing through the Grand Line"
+    },
+    {
+      "key": "sail-to-the-end",
+      "done": false,
+      "step": "Sail his ship to the end of the world"
+    }
+  ],
+  "equipment_effect": {
+    "source_key": "019fb390-3eeb-77dc-a9af-fece739111e0",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "shipwrights-leathers",
+      "referenceId": "019fb390-3eeb-77dc-a9af-fece739111e0",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "own_kit": [
+    {
+      "kind": "core",
+      "key": "transformation",
+      "why": "Held before Day 1.",
+      "day": ""
+    },
+    {
+      "kind": "element",
+      "key": "fire",
+      "why": "Held before Day 1.",
+      "day": ""
+    },
+    {
+      "kind": "element",
+      "key": "wind",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "fuel-dependency",
+        "referenceId": "01a1a1b7-246e-777c-8d8f-02fe1338bc0f",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "hardened-body",
+        "referenceId": "01a1a868-28bf-7acc-94e7-443e773bf414",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1e1h3a9.34"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "$craft": {
+    "referenceId": "019fbd7f-4395-73b1-8592-dc221d673279"
+  },
+  "name": "Animated Red Arrow",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c702e2f8-e330-4035-baf5-8bdf149c099e"
+  },
+  "level": 12,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "FIGHTING THEM IS THE SAME TRAP AS FIGHTING THE ROOT — DO NOT LET IT READ AS PROGRESS. They can be dropped: 34 hp, ordinary pirate competence, nothing exotic. It achieves nothing. They are animated by the Lily Carnation and it makes them again, and a party that spends a scene winning here has spent a scene. The island's whole architecture is 'you are attacking the wrong thing', and this file is the second place that lands after the volcano root.\n\nTHE SHRIVEL IS THE TELL AND IT IS THE BEST ONE YOU HAVE. When the Lily Carnation is hungry these bodies wither — mid-sentence, mid-pour, mid-welcome. Play it once, early, small, in front of one player and nobody else. It is the only clue the island gives for free, it explains everything in retrospect, and it costs nothing to place. Do not explain it afterwards.\n\nCOUNT IS 4 BECAUSE THE FOUR WISE MEN ARE A SET — Kerojii, Keroko, Keroshot, Kerodeek. Muchigoro, DJ Gappa and Kotetsu are separate individuals: use this same stat line and change the name, or promote one to elite if the fiction has made them matter. `is_squad` is false on purpose. They are people with names, they behave differently from one another, and collapsing them into one token throws away the thing that makes the reveal hurt.\n\nWHEN THEY STOP: the true body of the Lily Carnation dying stops all of them at once, everywhere, mid-action. Nothing else does. They have no morale, no rout and no surrender — not because they are fearless but because there is nobody in there to frighten.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 9,
+    "mind": 7,
+    "spirit": 3,
+    "agility": 8,
+    "strength": 13
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "arrow-volley",
+        "referenceId": "019f38fa-86bf-72e4-b459-f4830c46ce0f",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Major",
+  "description": "The Baron's crew, running his island: the Four Wise Men — Kerojii, Keroko, Keroshot and Kerodeek — along with Muchigoro, DJ Gappa and Kotetsu. They greet the boat, explain the rules, keep score and hand out prizes, and they are warm about it. They are also dead, and what a guest is talking to is the Lily Carnation wearing them, fuelled by the life it has taken off previous crews. Use this file for any of them; they were real people once and each has a name, so use the names.",
+  "disposition": "Hosts before anything else. They are not guarding the island and they do not start fights — they run the games, and the games are how the island kills you. Cheerful, attentive, individually distinct, and completely incurious about what happened to the last crew. Cornered or accused they deflect rather than attack. They only fight if a guest makes it unavoidable, and they are visibly reluctant even then, because a brawl is not what they are for.",
+  "default_count": 4,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce",
+  "home": [
+    {
+      "slug": "omatsuri-island",
+      "referenceId": "019fb909-2d6e-71dd-aa3b-0e9d6175c39a",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

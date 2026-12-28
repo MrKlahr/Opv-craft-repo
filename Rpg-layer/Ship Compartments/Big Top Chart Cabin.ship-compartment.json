@@ -1,0 +1,63 @@
+{
+  "$craft": {
+    "referenceId": "01a1c0ac-dbb3-73e4-a51c-6165aaedd389",
+    "metadata": {
+      "relations": [
+        {
+          "id": "70477ff7-c116-4d97-bf20-89b7f36fd3c5",
+          "to": "019fa38e-eb8c-77cf-b1e5-efd0ea3610f5",
+          "type": "inside"
+        },
+        {
+          "id": "cc9b2031-0f80-44fa-acf7-437cfda9a6da",
+          "to": "019fa38e-eb8c-77cf-b1e5-efd0ea3610f5",
+          "kind": "hatch",
+          "type": "connects",
+          "direction": "up"
+        },
+        {
+          "id": "53ab23ad-a3df-4fbb-8745-f8721d3b5890",
+          "to": null,
+          "kind": "stairs",
+          "type": "connects",
+          "direction": "up"
+        }
+      ],
+      "schemaVersionId": "file-designation-metadata:v12"
+    }
+  },
+  "name": "Big Top Chart Cabin",
+  "ship": {
+    "slug": "big-top",
+    "referenceId": "019fa38e-eb8c-77cf-b1e5-efd0ea3610f5",
+    "fileTypeSlug": "ship"
+  },
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/33f69e32-4abf-4792-af94-fe0de49ab84d"
+  },
+  "notes": "Replaces the old location file 'Buggy's chart cabin'. GM TRUTH: holds every route Buggy has stolen, though he can read only half of them; navigational tools he cannot calibrate; the chair is bolted down since he tipped backward in a fit of grandiosity. Cabaji keeps unicycle parts in the corner. Hooks: forged logs on the desk point toward dangerous shallows; a bag of split pennies explodes with confetti if untied.",
+  "deck_type": "Captain's Cabin",
+  "atmosphere": "Heavy ink, rolling brass compasses and damp parchment against salt air.",
+  "durability": 3,
+  "description": "Buggy's chart cabin: floorboards groaning under oversized maps and stolen sea journals, cedar chart racks along the bulkheads, and a massive mahogany table covered in red wax seals, dividers and half-eaten fruit.",
+  "currentState": "",
+  "frequentNPCs": [
+    {
+      "slug": "buggy",
+      "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "cabaji",
+      "referenceId": "019efb60-1621-76b8-b4e1-52f97cb54910",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "combat_scale_m": 6,
+  "pointsOfInterest": [
+    "The navigation table and charts",
+    "The locked treasure drawer",
+    "Buggy's vanity mirror",
+    "The bookshelf of sea logs"
+  ]
+}

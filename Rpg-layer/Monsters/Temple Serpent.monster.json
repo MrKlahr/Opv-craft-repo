@@ -1,0 +1,86 @@
+{
+  "$craft": {
+    "referenceId": "01a1f12a-3f4c-7404-b6e0-69d5a7f1a8ad"
+  },
+  "haki": false,
+  "name": "Temple Serpent",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/19ee660f-bb04-4b61-aeab-f4fa40bb704f",
+    "generation": {
+      "prompt": "A colossal Temple Serpent surges through a shattered jungle shrine, its thick body looping around ancient stone columns as naturally as if the ruins were its shell. Moss-green scales overlap with worn old-gold plates, slick with rain and flecked with lichen. Its broad head lunges toward the viewer, jaws bared and fangs gleaming, while its coils crush fallen masonry and send dust, leaves, and stone chips flying. A small abandoned offering bowl at the shrine gate hints at the islanders’ vanished worship. Dynamic low-angle encounter illustration, the serpent’s head and forward coils in sharp focus, immense body receding through the temple corridors. Premium modern pirate-adventure anime aesthetic: controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte stone and scale textures, coherent directional lighting. Deep jungle greens, antique gold, charcoal shadows; dramatic warm light catches the fangs and scales against cool, moody ruin shadows, with subtle impact sparks and action lines.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 10,
+  "notes": "Reusable Valor encounter template for the Uncharted Isles. Built at the lowest level of its sea. Create separate participant state per individual; never write encounter damage into this definition.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Guards the shrine and ignores anyone who leaves an offering at the gate. Thieves it hunts through every corridor, constricting one at a time. It retreats into the temple's well when badly hurt.",
+  "keywords": [
+    "paradise",
+    "beast",
+    "serpent",
+    "ruins",
+    "uncharted-isles"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 12,
+    "mind": 4,
+    "spirit": 6,
+    "agility": 9,
+    "strength": 12
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "temple-serpent-coiling-crush",
+        "referenceId": "01a1f3a1-fd3a-734e-bbc0-9c6af5b661c7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "crushing-bite",
+        "referenceId": "019f34ed-893d-7ba4-9931-44489f00a3c5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Major",
+  "description": "A great jungle serpent, scaled in moss green and old gold, that coils through the ruined temple as if it were its shell. The island's last people worshipped it, and it still expects offerings.",
+  "disposition": "neutral",
+  "default_count": 1,
+  "conversion_notes": "Original beast for the Uncharted Isles (19 Nov 2026).",
+  "weapon_damage_type": "crush"
+}

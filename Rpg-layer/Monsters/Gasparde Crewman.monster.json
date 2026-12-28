@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019fbd8f-ec40-77c2-86e0-52d3dd8d8bb5"
+  },
+  "name": "Gasparde Crewman",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d75041c8-0adb-4cd2-8d31-cdf78935186c"
+  },
+  "level": 7,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "MARINE DRILL ON A PIRATE SHIP. They cover each other, they retreat in order, and they do not chase a fleeing party into bad ground. A party used to pirates behaving like pirates will misread them for one round, which is the round that costs something.\n\nTHEY WILL NOT SAVE THEIR CAPTAIN AND DO NOT EXPECT TO. Gasparde is a Logia and does not need them; they know it. Nothing they do is in his defence, so a party trying to draw them off him is solving a problem that does not exist.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 6,
+    "mind": 3,
+    "spirit": 3,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "gasparde-crewman-drilled-boarding-strike",
+        "referenceId": "01a1f047-603f-77a8-a5ce-91565b319d8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Crew of a former Marine turned pirate, and they carry themselves like it — this is a ship run on rank, not on shouting. A named subordinate, Needles, sits above them.",
+  "disposition": "Professional and unbothered. They have watched their captain take hits that should have killed him and stop mattering, and it has made them calm in a way that is genuinely unsettling to fight. They do not gloat and they do not panic.",
+  "default_count": 6,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce",
+  "home": [
+    {
+      "slug": "saint-gourmain",
+      "referenceId": "019f86bb-b018-78ac-a9f3-74d0e399eeab",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

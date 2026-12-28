@@ -1,0 +1,54 @@
+{
+  "$craft": {
+    "referenceId": "019f0e41-c305-7454-9e30-fd84789e545f",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Flintlock Pistol",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/84521184-43ae-46c9-a96a-764646a6be9d"
+  },
+  "notes": "",
+  "value": 4500,
+  "origin": "",
+  "rarity": "common",
+  "weight": 3,
+  "category": "weapon",
+  "keywords": [
+    "finesse-weapon",
+    "firearm",
+    "gun",
+    "pistol",
+    "ranged"
+  ],
+  "valor_use": "Load one complete compatible shot, ready the pistol in a hand and use the owner's learned shooting Technique. It can bind the real weapon dependency of an approved build; its old workmanship and condition can be examined as evidence from the chest.",
+  "item_level": 1,
+  "techniques": [
+    {
+      "slug": "aimed-shot",
+      "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "damage_type": "pierce",
+  "description": "One of a matched pair found in the boathouse sea chest. Blued steel barrel, dark hardwood grip crosshatched for hold, worn smooth at the heel from someone's palm. Well-maintained — not a speck of rust after ten years in the dark.",
+  "is_template": false,
+  "power_class": "ordinary",
+  "source_page": 117,
+  "skill_grants": [],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "flintlock",
+    "one-handed",
+    "sea-chest-provenance"
+  ],
+  "mechanical_notes": "Reviewed as ordinary equipment: no Skill package or SP budget. The stored level 1 is a schema placeholder, not a mechanical item level.\n\nThe well-preserved sea-chest pistol is ordinary functional hardware with meaningful load and provenance, not a free precision artifact.\n\nA second matching pistol is a second physical loaded weapon, not an extra Attack Action. Resolve actual loading conditions and ammunition expenditure; one inventory pistol is not one unit of ammunition. The linked Aimed Shot keeps its own paid accuracy and stationary condition.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "reload-limit"
+  ]
+}

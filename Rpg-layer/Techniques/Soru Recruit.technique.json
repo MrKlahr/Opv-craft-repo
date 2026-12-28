@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "01a1751e-7434-74e0-8496-b653d26dcb61"
+  },
+  "key": "soru-recruit",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Soru Recruit",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/db750d2a-d3ec-46bc-b99b-71c52d5b03b9"
+  },
+  "effect": "Support Action. Grant Swift Step rank 1 for three rounds including activation. The purchased grants cost 4 SP, so personal Core Power must be at least 2. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nAfter activation, Swift Step still requires a separate Support or Move Action and 1–4 additional Stamina at rank 1 to move that many spaces; normal Zones of Control apply. No teleportation, automatic surprise or opportunity-attack immunity is granted.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "rokushiki",
+      "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 2,
+  "description": "A Rokushiki technique taught to Marine recruits. The user kicks off the ground ten times in an instant to cross a short distance so fast the eye cannot follow, appearing to vanish and reappear. This rapid acceleration costs stamina, and level 1 Marines cannot sustain more than a step or two of it.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You use the Marine-recruit version of the Rokushiki Shave — kicking the ground ten times in an instant to cross a short distance so fast you seem to vanish and reappear.\n\n**How to use it:** Spend your Support action to turn on the Swift Step buff for the next 3 rounds. It only works on yourself.\n\n**The details:**\n- New Marine trainees can only sustain a step or two of it at a time, so each short dart still costs a separate Support or Move action plus 1–4 Stamina.\n- Zones of control still apply; it's not teleporting, and it gives no surprise bonus or opportunity-attack immunity.\n- Needs actual Rokushiki training (the fictional prerequisite for this entry), not just owning the Source.\n\n**Good to know:** A new Boost replaces an old one instead of stacking. Level 1 recruits can only manage a couple of these steps per burst.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Rokushiki. Source ownership alone does not purchase this entry. Fictional prerequisites: Rokushiki. These permissions grant no unpurchased numerical bonus.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "swift-step",
+        "referenceId": "6318c2b0-addb-5612-a2bc-9c5bf37b14d4",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

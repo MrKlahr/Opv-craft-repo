@@ -1,0 +1,231 @@
+{
+  "$craft": {
+    "referenceId": "01a01412-fd21-7108-9828-7c74a5b122b4"
+  },
+  "name": "Teach Waits For The Fruit",
+  "hooks": [
+    {
+      "hook": "A sailor identifies Teach as the man wanted by his former Whitebeard crewmates.",
+      "source": "A witness or report concerning the historical betrayal",
+      "available": false,
+      "availability_condition": "A credible sailor with that knowledge actually speaks to the listener; do not expose the murder through a generic present-list entry. Required sign: A sailor identifies Teach as the man wanted by his former Whitebeard crewmates."
+    },
+    {
+      "hook": "Someone who actually knew Thatch speaks about his murder in 1521 and Ace’s ongoing hunt.",
+      "source": "Established witness or informed Whitebeard contact",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Someone who actually knew Thatch speaks about his murder in 1521 and Ace’s ongoing hunt."
+    },
+    {
+      "hook": "Reports or visible damage identify a real clash involving Teach and his pursuer at Banaro or another reached island.",
+      "source": "stage 3 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Reports or visible damage identify a real clash involving Teach and his pursuer at Banaro or another reached island."
+    },
+    {
+      "hook": "A crew nobody had heard of is received at a Marine base rather than fired upon.",
+      "source": "stage 4 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: A crew nobody had heard of is received at a Marine base rather than fired upon."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f98c4bbd-8012-43bb-9530-b8bfa0c48ceb"
+  },
+  "scale": "saga-pressure",
+  "truth": "GM-ONLY. A standalone Grand Line conspiracy: Teach’s plan is real, but its backer is a seat, not a person, and the Government stays offstage.\n\n1. ORIGIN — 1521, completed before Day 1: Teach served aboard Whitebeard’s ship for decades doing nothing in particular, waiting for the Yami Yami no Mi. Thatch (Fourth Division commander, the cook) found it in a haul. The same night Teach killed Thatch for it, ate the fruit and deserted. Ace, Second Division commander, went after him against Whitebeard’s advice — a commander does not let a crewmate’s murderer walk. The Fourth Division has had no commander since, and the crew does not discuss it. This is history; there is no window to undo it, refound the crew or kill Thatch again.\n2. WHERE IT STANDS — Day 1: Teach is a rogue with the stolen fruit, a handful of men (Burgess, Van Augur, Doc Q, Laffitte) and no territory. Ace is already hunting him across Paradise, asking everyone who has seen a crew nobody knows. The Government does not yet see a problem worth a seat.\n3. PLAN (no fixed day): Teach intends to build a dangerous crew and buy political access. His lever is a valuable actual captive delivered to the World Government in exchange for a Warlord seat. Ace — the Pirate King’s son — is the perfect price, and Teach’s evasion has quietly become a trap for the hunter: the more leads Ace follows, the closer he walks to the bait.\n4. ESCALATION (real travel, no scheduled rendezvous; canon convergence at Banaro expected day 74): Ace follows credible reports and chooses when and how to confront Teach. Teach recruits, hides and sharpens the bait while staying ahead of the pursuit. Day 70 marks the approach — Teach’s leads and Ace’s converge and Banaro becomes a possible meeting point, never a summons or an assured capture. Nothing is certified by a date.\n5. COVER-UP / PRESSURE: Whitebeard keeps the murder a guarded wound — it is not aired openly, and Ace’s position is only known where communication genuinely reaches. Teach and crew keep their target secret. The Government, offstage, has offered nothing yet; nothing becomes public until a real clash and a real handover. Officials stay in order, never as characters a party can bargain with early.\n6. WINNER / FATE — unresolved: the meeting, its winner, the identity of any captive and the Government’s acceptance are all open. Canon ends with Ace captured and delivered to the Government (which is what starts the war at Marineford), but that is not a promise — Teach can lose, Ace can escape or win, the bargain can fall through and a different captive or no captive is delivered.\n7. WHAT EACH SIDE WANTS: Teach wants the fruit, a crew, a captive and a seat; Ace wants an accounting for Thatch and to bring Teach in dead or to judgement; the Whitebeard Pirates want Ace safe and the desertion answered without further loss; the Government wants a value for a seat and grants it only through an actual accepted handover. If nobody acts, Teach keeps running and recruiting and Ace keeps chasing; the meeting finds them whenever real travel and intelligence actually bring them together.\n8. POSSIBLE ENDINGS (never decided): Teach catches Ace and delivers him for a Warlord seat (canon); Teach loses the fight and flees or is taken; Ace captures Teach for Whitebeard’s justice; the two stalemate and part; the bargain fails and Teach hunts a different prize. Any capture requires real defeat/surrender and secured custody; the Government accepts nothing without a feasible handover and an official choice. The player controls any actor selected as the PC.",
+  "actors": [
+    {
+      "goal": "Build a dangerous crew and obtain political access through leverage.",
+      "actor": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      },
+      "knows": "He knows the fruit he stole, his murder of Thatch, his flight and his own plan; he knows Ace’s position only through real reports.",
+      "limit": "Ace and other capable opponents can defeat him; Government acceptance is a separate negotiation.",
+      "assumes": "A sufficiently valuable delivery may buy him a Warlord seat.",
+      "current_plan": "Recruit available people and seek actionable leads toward a valuable target while avoiding the pursuit."
+    },
+    {
+      "goal": "Find Teach and hold him accountable for Thatch’s murder.",
+      "actor": {
+        "slug": "ace",
+        "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+        "fileTypeSlug": "character"
+      },
+      "knows": "He knows Thatch was killed and Teach fled; sightings and reports give leads, not a scheduled location or outcome.",
+      "limit": "He must travel, verify leads and survive the confrontation; he is not already captured.",
+      "assumes": "He believes he can catch Teach and force an accounting.",
+      "current_plan": "Follow credible current leads; choose whether and how to confront Teach when actually reached."
+    },
+    {
+      "goal": "Continue operating after the betrayal and protect their people.",
+      "actor": {
+        "slug": "whitebeard-pirates",
+        "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "The relevant commanders know the established murder and desertion; knowledge of Ace’s whereabouts/captivity requires communication.",
+      "limit": "Distance, uncertainty and competing obligations constrain response.",
+      "assumes": "Ace remains on the hunt unless news says otherwise.",
+      "current_plan": "Act on actual reports rather than preparing for an execution that has not been ordered."
+    },
+    {
+      "goal": "Grow around Teach and support a feasible bargain for political protection.",
+      "actor": {
+        "slug": "blackbeard-pirates",
+        "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "Each member knows assignments and events actually shared; no automatic knowledge of Ace’s route or Government decisions.",
+      "limit": "They need real recruits, a ship, supplies and a valuable actual offer.",
+      "assumes": "A Warlord position may open access that force alone cannot.",
+      "current_plan": "Support recruitment, travel and a chosen target using available means."
+    },
+    {
+      "goal": "Secure Teach’s route to a Government seat by finding and pitching the right authorities.",
+      "actor": {
+        "slug": "laffitte",
+        "referenceId": "019f9f64-e39f-7609-b7ad-3be574e7dc2d",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The crew’s plan to trade a valuable captive for a Warlord seat, and that Ace is the target of the wider hunt.",
+      "limit": "He can talk his way into rooms, but the Government accepts nothing without a real captive and an actual handover.",
+      "assumes": "A delivered high-value prisoner is enough to buy the seat.",
+      "current_plan": "Watch for authorities worth approaching and prepare the pitch once Teach has a captive under real control."
+    }
+  ],
+  "places": [
+    {
+      "slug": "banaro-island",
+      "referenceId": "019f281e-b0f5-7f00-9a6e-6b9979160290",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "developing",
+  "premise": "Thatch was murdered in 1521. Teach already possesses the Yami Yami no Mi and has deserted Whitebeard; Ace is pursuing him while Teach assembles a crew and looks for a route to a Warlord seat.",
+  "factions": [
+    {
+      "slug": "blackbeard-pirates",
+      "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "whitebeard-pirates",
+      "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Historical baseline: Thatch was murdered in 1521, Teach ate the Yami Yami no Mi and deserted, and Ace is already hunting him. Stages 1–2 record that prehistory without rerunning it; the live aim begins with the pursuit and Teach’s search for political access. No day-70 holding wake exists. Banaro is a possible convergence after real travel and intelligence, never a summons or assured capture. A Government bargain requires a valuable actual captive, a feasible handover and officials who accept it; any required PC choice remains with the player.\n\nStages are conditional milestones: completed baseline rows are not reapplied. Check each pending row’s own causes even if an independent earlier branch was invalidated. `progress` counts completed rows; it is not permission to execute a consequence. Preserve actual owners, witnesses and one-time transfers. Source label preserves migration provenance only.\n\nAdventure actor rows are bounded starting models. Re-read current Character, Relationship and Fact Sheet for relevant knowledge; goals/assumptions do not reveal GM truth. The player controls any canon actor selected as PC.\n\nCHAIN: standalone (no sister Adventure). Backer: the World Government’s Warlord vacancy and standing willingness to seat a pirate in exchange for a captured high-value prisoner — kept offstage, never a named admiral or Elder, acting only through eventual orders and an accepted handover (canon-adjacent; do not put Marines/Government on screen). Middleman: Laffitte (the pitch and access). Enforcers: Jesus Burgess, Van Augur and Doc Q as crew muscle, with Teach himself the one who takes Ace. Victim: Portgas D. Ace (leverage). Witness/keeper: the Whitebeard Pirates, who know the murder and do not discuss it openly. No new Character, Location or Faction file is needed — the Blackbeard five and Ace all exist. Secret ‘Teach Killed Thatch’ is NOT created: it is completed, known history (Ace already knows) and there is no protected hidden truth to reveal.",
+  "characters": [
+    {
+      "slug": "teach",
+      "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "ace",
+      "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "burgess",
+      "referenceId": "019f9f64-e39f-7609-b7ad-01deeebed8bf",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "augur",
+      "referenceId": "019f4fcf-a9f0-77a8-bf6d-effd858309d4",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "doc-q",
+      "referenceId": "019f4fcf-aa03-7194-a99a-d9f228a0a266",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "laffitte",
+      "referenceId": "019f9f64-e39f-7609-b7ad-3be574e7dc2d",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "marco",
+      "referenceId": "019f9f64-e39f-7609-b7ad-409a02dfd0d3",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "newgate",
+      "referenceId": "019f9f64-e39f-7609-b7ac-c68530f4c089",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "thatch",
+      "referenceId": "01a236bf-f44b-7084-a877-c61e6d2b2f86",
+      "fileTypeSlug": "npc"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "hidden",
+  "source_kind": "migrated-redthread",
+  "consequences": [
+    "Record the actual victory, escape, bargain or stalemate. Ace becomes captured only after actual defeat/surrender and secured custody; Teach can lose. A date or encounter never chooses a winner.",
+    "Record actual political recognition and custody transfer. Ace is not invented as captive if someone else was delivered. Whitebeard reacts only to information actually received; an execution date or war requires subsequent official/actor decisions."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      },
+      "action": "Preserve the history of Teach’s long wait aboard Whitebeard’s crew.",
+      "status": "occurred",
+      "condition": "Historical fact: Teach spent decades with Whitebeard waiting for the Yami Yami no Mi before the campaign.",
+      "consequence": "Already established before Day 1; acknowledgment only. History acknowledged only; no present return to the crew or repeated waiting phase."
+    },
+    {
+      "actor": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      },
+      "action": "Preserve the completed theft, murder and desertion that caused Ace’s pursuit.",
+      "status": "occurred",
+      "condition": "Historical fact: Thatch was killed in 1521; Teach acquired the Yami Yami no Mi, fled and is now being pursued by Ace.",
+      "consequence": "Already established before Day 1; acknowledgment only. Already completed before Day 1. Do not kill Thatch again, revoke/regrant the fruit, re-form an existing crew or charge historical losses."
+    },
+    {
+      "actor": {
+        "slug": "ace",
+        "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+        "fileTypeSlug": "character"
+      },
+      "action": "Survive the pursuit and obtain leverage for a Government bargain.",
+      "status": "prepared",
+      "condition": "Teach and Ace actually converge, at Banaro or elsewhere, and the confrontation is resolved with its real outcome.",
+      "consequence": "Record the actual victory, escape, bargain or stalemate. Ace becomes captured only after actual defeat/surrender and secured custody; Teach can lose. A date or encounter never chooses a winner."
+    },
+    {
+      "actor": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      },
+      "action": "Trade a politically valuable actual captive for a Warlord seat.",
+      "status": "prepared",
+      "condition": "Teach has a valuable captive under real control, negotiates with authorized officials, completes the handover, and receives the seat.",
+      "consequence": "Record actual political recognition and custody transfer. Ace is not invented as captive if someone else was delivered. Whitebeard reacts only to information actually received; an execution date or war requires subsequent official/actor decisions."
+    }
+  ],
+  "canon_relation": "canon-adjacent",
+  "last_changed_day": 1,
+  "canon_events": [
+    {
+      "slug": "par-74-banaro-island-ace-finds-blackbeard",
+      "referenceId": "019fa38e-eb8d-761f-959d-77311c416ac9",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "description": "Thatch was murdered in 1521 and Teach has deserted Whitebeard with the Yami Yami no Mi. Ace is hunting him while Teach gathers a crew and looks for his next opportunity."
+}

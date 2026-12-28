@@ -1,0 +1,74 @@
+{
+  "$craft": {
+    "referenceId": "01a1b661-c288-7440-8f47-18f46c522a6d"
+  },
+  "key": "haru-tekkai",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Haru: Tekkai",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f597c40f-add9-4623-ade1-dd40886950bc"
+  },
+  "owner": {
+    "slug": "haru",
+    "referenceId": "019f9bc5-1e20-781c-a45f-e1328e8488ce",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Support Action. Grant Iron Defense rank 1 and Resistant rank 1 for three rounds including activation. The purchased grants cost 8 SP, so personal Core Power must be at least 4. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nSource: Rokushiki. Six Powers (Tier 1) reduces its Stamina cost by 1.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "source": {
+    "slug": "rokushiki",
+    "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "rokushiki",
+      "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "based_on": {
+    "slug": "tekkai-iron-body",
+    "referenceId": "019f3868-6dd8-7460-b14b-ae324df5885e",
+    "fileTypeSlug": "technique"
+  },
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 4,
+  "description": "Every muscle locks at once and the slight dockhand becomes a bollard: blows ring off him. Light as he is, Iron Body roots him to the planks.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Every muscle locks at once and the slight dockhand becomes a bollard — blows ring off him. Haru roots himself to the planks.\n\n**How to use it:** Spend a Support action and 6 Stamina. It affects only Haru.\n\n**The details:**\n- Grants **Iron Defense** and **Resistant** for 3 rounds.\n\n**Good to know:** A new Boost replaces the old one — don't expect two Iron Bodies to stack. Needs Rokushiki. With Rokushiki (Tier 1), the Stamina cost drops by 1.",
+  "source_page": 79,
+  "requirements": "Haru's personal Technique. Requires the Rokushiki Source.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Personal rebuild of Tekkai (Iron Body) for Haru (Phase 7). His Core Power 6 had been paid for but only 8 of the 12 SP it allows were used; the spare 4 SP now buy Unmovable, which suits Iron Body and covers his light frame. Carries source: rokushiki so Six Powers applies. 18 Nov 2026 review: Haru has Core Power 4 and 1 Technique point left, so Unmovable was dropped; Iron Defense and Resistant cost 8 SP, which Core Power 4 covers.",
+  "minimum_core_power": 6
+}

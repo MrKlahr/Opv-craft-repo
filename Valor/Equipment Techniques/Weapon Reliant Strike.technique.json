@@ -1,0 +1,39 @@
+{
+  "$craft": {
+    "referenceId": "258f717e-81c0-50ff-bd60-d92f54643cda"
+  },
+  "key": "weapon-reliant-strike",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Weapon Reliant Strike",
+  "image": {
+    "generation": {
+      "prompt": "High-contrast stylized manga finisher illustration of the Weapon Reliant Strike technique in One Piece. A fighter lands a heavy strike with a fully bound weapon swinging at full force, the attack optimized and driven by trust in the blade at hand. Against a pitch-black and charcoal void with explosive sumi-e black brush-ink splatter and jagged kinetic shockwave arcs, a single explosive burst of crimson-and-gold impact sparks erupts around the weapon's crushing arc. Ultra-bold black ink linework, dramatic chiaroscuro lighting, dark obsidian edges designed for an ability icon and widescreen banner.",
+      "status": "generating"
+    }
+  },
+  "effect": "A fighting method optimized for the bound weapon. It remains usable without it for 10 less damage, and costs 1 less Stamina.",
+  "limits": [
+    {
+      "key": "weapon-reliant-limit",
+      "rank": 1,
+      "condition": "Without the bound weapon, subtract 10 damage.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 1,
+  "damage_type": "weapon",
+  "description": "A fighting method optimized for the bound weapon. It remains usable without it for 10 less damage, and costs 1 less Stamina.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A fighting style built around your specific bound weapon.\n\n**How to use it:** Spend your Attack for the turn and pay Stamina — it costs 1 less Stamina thanks to the weapon discount.\n\n**The details:**\n- Hits one adjacent target.\n- Roll d10 + Muscle; the target rolls to defend.\n- Damage: 20 + your [Strength] attack score, minus the target's Defense.\n\n**Good to know:** It still works without the weapon, but you do 10 less damage when unarmed. Best used when you expect to hold your weapon all fight.",
+  "source_page": 117,
+  "requirements": "The wielder must learn this Technique and bind its actual equipment/ammunition on their own learned row.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Optional equipment demonstration from Valor printed p117. No free purchase or automatic inventory grant.",
+  "minimum_core_power": 1
+}

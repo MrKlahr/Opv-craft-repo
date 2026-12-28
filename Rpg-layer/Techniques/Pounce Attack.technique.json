@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f141f-fc6c-7774-ac83-ffe9712fd2c8"
+  },
+  "key": "pounce-attack",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Pounce Attack",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ac5a2bf1-1b4a-429a-a7c4-3755af73518e"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nOn a successful hit, target is Prone.\n\nMove 1 extra spaces before or after the attack; this does not ignore Zones of Control.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "dash",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "weapon",
+  "description": "Buchi crouches low, haunches coiled, then launches his entire body weight at the target — a full-force pounce that hits like a falling boulder. The impact deals heavy bludgeoning damage and knocks the target Prone on a hit.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Buchi coils up and launches his whole body at the target — a crushing pounce that knocks them down.\n\n**How to use it:** Spend your Attack that turn and the Stamina cost.\n\n**The details:**\n- You may move 1 extra square before or after the hit (this doesn't dodge enemy reach).\n- Roll d10 + Muscle against their defense; match or beat to hit.\n- Damage is 30 + your Strength attack score, minus their Defense.\n- A hit also knocks them Prone (half move, −1 to defend until they get up).\n\n**Good to know:** You pay the Stamina even on a miss.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Reach/movement was explicitly rebuilt from the authored method where the old touch label contradicted a stretching limb, polearm or charging attack. Distances now follow paid Valor modifiers in spaces.",
+  "minimum_core_power": 1
+}

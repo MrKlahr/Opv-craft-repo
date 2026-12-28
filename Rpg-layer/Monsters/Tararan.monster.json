@@ -1,0 +1,168 @@
+{
+  "$craft": {
+    "referenceId": "d7bf7e5f-a8f6-579d-8589-06c73c204c19"
+  },
+  "name": "Tararan",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "battle-damage",
+        "referenceId": "56fa05c6-430e-559f-ab54-2cfaa1e53ccf",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "vulnerable-vessel",
+        "referenceId": "01a1a1b7-24aa-7600-b530-0f73d4d18ce0",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Zombie animated by stolen shadow — purified by salt"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/04c5efbe-6223-448d-b67e-9b4e75e19f62",
+    "generation": {
+      "prompt": "Tararan, a single grotesque zombie stitched from a gigantic spider’s hulking body and a monkey’s head and long, powerful arms, lunges toward the viewer in a low-angle mid-attack pose. His patchwork flesh is pallid and bruised, seams and crude stitches crossing his scarred torso; wild monkey features twist into a snarling grin as several thick spider legs rear behind him. He flings a glistening web-net toward the foreground, sticky strands catching the light, while tiny spider-legged mice skitter through smoke and dust at his heels. Frame him three-quarter, imposing and sharply focused, with his web-filled domain of Thriller Bark’s decaying stonework fading into shadow. Premium dark pirate-adventure anime illustration: controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte textures, coherent dramatic directional lighting, deep charcoal and muted violet shadows with warm ember highlights, subtle action streaks and impact sparks. No text.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 11,
+  "notes": "Reusable Valor encounter template for the spider-monkey zombie Tararan on Thriller Bark. There is only one Tararan: never field more than one. For his Spider Mice, use <@thriller-bark-zombie.monster> flunkies described as mice with spider legs. Net Toss and Snare are his webs. Create separate participant state per encounter; never write encounter damage into this definition.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "flunky-domination",
+        "referenceId": "b89cf7e6-3581-59c6-bf15-2ca0eb736030",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "team-tactics",
+        "referenceId": "49d2ecf2-f485-51ec-a777-dae97d62c5f7",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "dirty-trick",
+        "referenceId": "861cb30b-54bf-5712-aef1-1068942bb70e",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "acrobatic-dodge",
+        "referenceId": "01a1b5a0-e059-7a4c-9aa1-71f7436067f7",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Ambushes from ceilings, walls and bridges, and prefers to web a target fast and carry it off instead of fighting it down. Chatters and gloats in monkey noises (\"Monkey, monkey!\") and sends Spider Mice in first when he can. Strong and quick, but he panics once the web stops working. Immobilised and purified at once if salt is forced into his mouth: the shadow leaves and the stitched body drops inert.",
+  "keywords": [
+    "thriller-bark",
+    "zombie",
+    "spider-monkey",
+    "spider-mice",
+    "webs"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 9,
+    "mind": 5,
+    "spirit": 6,
+    "agility": 11,
+    "strength": 6
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "net-toss",
+        "referenceId": "019efb90-b4e0-7884-8926-429ca7bb31d5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "snare",
+        "referenceId": "019f9e10-2b02-7609-850f-ea349b1094af",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 12,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "tararan-silk-cocoon-crush",
+        "referenceId": "01a1f047-6040-763c-9a17-5994867c4e83",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 12,
+      "ultimate_slot": 1
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A zombie Dr. Hogback stitched together from a giant spider's body and a monkey's head and arms, animated with a stolen shadow by Gecko Moria. Tararan commands the Spider Mice of Thriller Bark and catches intruders in sticky web for his masters.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign Valor adaptation of the Wild Zombie commander Tararan (Level 5 Normal NPC); not official statistics.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "thriller-bark",
+      "referenceId": "01a19d31-309a-7268-844b-7110d5495ccc",
+      "fileTypeSlug": "ship"
+    }
+  ]
+}

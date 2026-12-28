@@ -1,0 +1,86 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-f10b-73c0-baf7-facb22b86a07",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 62 - Departure from Skypiea",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6eea0f28-a362-4301-9676-e344387fcc8e"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": {
+    "slug": "angel-island",
+    "referenceId": "019f4e07-d0de-78ac-8f6b-7d660a008e6b",
+    "fileTypeSlug": "location"
+  },
+  "requires": [
+    {
+      "slug": "par-59-heavens-gate",
+      "referenceId": "019f8b7c-d5d7-7360-9e6c-e39071a9b371",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "authority": "canon",
+  "start_day": 62,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The Straw Hats departed Skypiea. Golden Bell rung. Shandians and Skypieans at peace. The compass-needle points to the next island.",
+  "description": "Canon: The Straw Hats departed Skypiea. Golden Bell rung. Shandians and Skypieans at peace. The compass-needle points to the next island.",
+  "predecessor": {
+    "slug": "par-61-victory-feast-shandians-and-straw-hats",
+    "referenceId": "019f8b7c-f0f4-7d9c-bd08-e5ecd30040ef",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The Straw Hats departed Skypiea. Golden Bell rung. Shandians and Skypieans at peace. The compass-needle points to the next island.",
+  "schedule_type": "one_time",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    }
+  ],
+  "authoring_notes": "",
+  "next_occurrence": 62,
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "factions": [
+    {
+      "slug": "shandian-warriors",
+      "referenceId": "019f4e09-137d-73c0-ba93-267557931faf",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "skypiea-citizens",
+      "referenceId": "019f4e09-4a9c-7988-b2d4-8fe8fa7dec1e",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

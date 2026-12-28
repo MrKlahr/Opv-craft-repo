@@ -1,0 +1,134 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fd-227d4111f539",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Buki Buki no Mi (Arms-Arms Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/fbd87a4c-d512-4d35-8d40-2045b6431ee8"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "buki-buki-weapon-limb",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-61f6bc32b2fc",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "buki-buki-scythe-sweep",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-5d242160f65a",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "buki-buki-full-armament",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-597bb9fd1a82",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Buki Buki no Mi (Arms-Arms Fruit) — Paramecia-type. The user can turn any part of their body — or all of it — into any weapon: blades, gun barrels, scythes, cannons, a missile. There is no disarming someone who is the armoury.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The body is the armoury — there is no disarming it — but blades and barrels made of the user are as vulnerable to direct force as any weapon, and prolonged armament drains hard.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Turn a fist into a blade mid-swing and make the guard who caught it regret it doubly.",
+      "unlocks": "Skill Practiced Flow (Arsenal Body)"
+    },
+    {
+      "tier": 3,
+      "earns": "Become one overwhelming weapon itself — a body turned wholly to armament.",
+      "unlocks": "Skill Bursting Strikes (Full Armament)"
+    },
+    {
+      "tier": 4,
+      "earns": "Settle a fight with a single limb a whole ship's arsenal could barely match.",
+      "unlocks": "Skill Deeper Power (Forged Heavier)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Buki Buki)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Weapon Limb"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Weapon Limb"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Arsenal Body",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bursting-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-bc810d59e072",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Full Armament",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Forged Heavier",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Buki Buki",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

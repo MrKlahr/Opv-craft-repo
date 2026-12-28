@@ -1,0 +1,143 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fd-3b5b9800def4",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Horu Horu no Mi (Hormone-Hormone Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/cb5c71a8-0a6b-4998-9f0a-2a43ffa6ac48"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "horu-horu-healing-hormones",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-a7aba565059f",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "horu-horu-tension-hormone",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-a969fe9d1a4e",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "horu-horu-emporio-reversal",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-a0385afaf02c",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Horu Horu no Mi (Hormone-Hormone Fruit) — Paramecia-type. The user generates any hormone and injects it by needle-tipped fingers, rewriting a body on the spot: sex, growth, adrenaline, or an emergency that trades tomorrow’s life for today’s survival.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. Each pinprick needs the needle-fingers to touch flesh — a body kept out of reach, or sheathed in Armor Haki, is simply never dosed.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Pull a companion back from the edge — or push a body past what it could do yesterday.",
+      "unlocks": "Skill Practiced Flow (A Doctor's Economy)"
+    },
+    {
+      "tier": 3,
+      "earns": "Trade a measured piece of tomorrow's life to win the fight of today.",
+      "unlocks": "Skill Dig Deep"
+    },
+    {
+      "tier": 4,
+      "earns": "Keep yourself and yours in the fight past every ordinary limit of a body.",
+      "unlocks": "Skill Draining Strikes (Tension Hormone)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Horu Horu)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hindering-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d50ebe3d3369",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Malaise Injection"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Malaise Injection"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "A Doctor's Economy",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "dig-deep",
+        "referenceId": "7a982c2d-a1d4-5295-b376-043cf0ff30db",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "draining-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d18f7178bc36",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Tension Hormone",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Horu Horu",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_limits": [
+    "health-limit"
+  ],
+  "unlocks_modifiers": [
+    "transform-ally"
+  ],
+  "unlocks_cores": [
+    "healing"
+  ]
+}

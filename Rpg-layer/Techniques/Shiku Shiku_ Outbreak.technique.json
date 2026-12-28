@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "01a28639-5edc-7075-9c8a-c79fa0bf3436"
+  },
+  "key": "shiku-shiku-outbreak",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Shiku Shiku: Outbreak",
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "shiku-shiku-no-mi-sick-sick-fruit",
+      "referenceId": "01a2330e-1a94-7189-bf7f-1ec18b265203",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "poison",
+  "description": "The user breathes a sickness into the air over the enemy: everyone in the cloud starts to cough, shake and fall.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You release a sickness over an area. Everyone in it is struck.\n\n**How to use it:** Spend your Attack action. Costs Stamina (paid even on a miss).\n\n**The details:**\n- Target a point up to 4 squares away; everyone within 1 square of it is a target, allies too.\n- Roll d10 + Aura vs. each target; damage 30 + your Spirit attack score, minus their Resistance.\n\n**Good to know:** Requires the Sick-Sick Fruit. Keep your friends out of the cloud.",
+  "requirements": "Requires actual access to Shiku Shiku no Mi (Sick-Sick Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 3,
+  "catalogue_role": "template",
+  "adaptation_notes": "Catalogue design for the Sick-Sick Fruit: Ranged Technique 1 (4 spaces for a Spirit move) and Blast Radius 1, Poison damage (the Kit opens it). It carries no Special Attack of its own: the holder's Fever (Lingering Harm) adds Persistent Effect on the sheet, and one Special Attack is the most a Technique may carry. No canon move name is known; the name says what it does.",
+  "minimum_core_power": 1
+}

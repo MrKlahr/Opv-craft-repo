@@ -1,0 +1,136 @@
+{
+  "$craft": {
+    "referenceId": "01a2330e-1a94-7189-bf7f-1ec18b265203"
+  },
+  "name": "Shiku Shiku no Mi (Sick-Sick Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7fce7c84-dc9e-4c03-8f3b-3bdb5629423c",
+    "generation": {
+      "prompt": "A mottled Devil Fruit wreathed in a drifting cloud of sickness, a grinning figure exhaling the plague toward two people collapsing behind him, their bodies warping with fever.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:45:27.179Z",
+      "finishedAt": "2026-12-11T10:45:45.571Z"
+    }
+  },
+  "notes": "Day 1: Teach holds it (DF-5, Teach's sea chest). Canon: Doc Q eats it ([SW] 135 - MILESTONE: THE TWO-YEAR GAP). If anyone else eats it first, Doc Q stays a sick man with poisoned apples and no plague.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "shiku-shiku-fever-touch",
+      "referenceId": "01a28639-5edc-7075-9c8a-c0df7ab892e1",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "shiku-shiku-outbreak",
+      "referenceId": "01a28639-5edc-7075-9c8a-c79fa0bf3436",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Shiku Shiku no Mi (Sick-Sick Fruit) — Paramecia. Infects others with diseases the user makes: fevers, weakness, strange changes of the body. A disease can spread from one victim to those around them.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The user is often sick too; the diseases take time to bite and a doctor can cure them.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "dual_damage_types": false,
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Lay a whole ward low without being seen.",
+      "unlocks": "Skill Practiced Flow (Incubation)"
+    },
+    {
+      "tier": 3,
+      "earns": "Make one sickness jump through a crowd.",
+      "unlocks": "Skill Spreading Strikes (Contagion)"
+    },
+    {
+      "tier": 4,
+      "earns": "Drain a champion until they cannot lift a blade.",
+      "unlocks": "Skill Deeper Power (Wasting Sickness)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Shiku Shiku)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Fever"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Fever"
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Incubation"
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Contagion"
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Wasting Sickness"
+    },
+    {
+      "rank": 1,
+      "tier": 5,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Shiku Shiku"
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_damage_types": [
+    "poison"
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "$craft": {
+    "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20"
+  },
+  "hp": 135,
+  "name": "Koby",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To become a real Marine and stand for justice.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "weak-willed",
+        "referenceId": "afb34429-2551-5406-91c2-a516da0cf6ce",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "unthreatening",
+        "referenceId": "71d119db-4b10-53fb-ae2d-10a846b0be33",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "uncoordinated",
+        "referenceId": "0b3329e5-f634-5d23-8618-e49d2e9f4874",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "His normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "marine-recruit",
+      "kind": "era",
+      "name": "Marine recruit",
+      "awakened": false,
+      "form_file": {
+        "slug": "marine-recruit-koby",
+        "referenceId": "01a275b7-1588-7a14-b758-0f551303615b",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "After the two years",
+      "awakened": false,
+      "form_file": {
+        "slug": "after-the-two-years-koby",
+        "referenceId": "01a275b7-160e-74f8-812c-22ee48fc8320",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/231624dd-e8ce-4930-b8be-3ab00cea24c7",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.1
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/99fc1e91-fc70-4843-9c39-871d9f1e6f1e"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/baaa5d9c-3ad6-423a-b225-04a0403e3580"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c3e50ead-327a-4e05-9758-91c722c5b4a2"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3fb41c35-0bcb-4b2f-bdda-f8ff3b07a5d0"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b617a2ca-c40c-4542-89b4-b1572e84026f"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/afd12e3c-390a-408d-b53b-24349e79c3ce"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d62c5724-8a39-4fea-a2ba-262ab5745907"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/bb45cfab-2159-48bb-b80f-94dd1b56a879"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/74691955-6a8b-42b0-9087-0c3b50e8094e"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b7c7f233-9725-4be4-9f42-ff4fb59c5cf4"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b1dc182b-dd19-4028-96f3-742c66de3f60"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c3d61f96-fd09-4207-9fbc-0fd13a591a8b"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4acd71c6-bf96-4bc1-ba09-a386aafef3f1"
+      }
+    ]
+  },
+  "level": 1,
+  "links": {
+    "key": "y5onn5.13",
+    "files": [
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
+  "notes": "",
+  "valor": 0,
+  "voice": "78a495fdbb39",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "traits": [
+    "Apologizes before he finishes thinking",
+    "Keeps going after the fear arrives",
+    "Recites Marine ideals from pamphlets he has read a hundred times"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 3000,
+    "currency": "Beri"
+  },
+  "epithet": "",
+  "profile": {
+    "origin": "East Blue — a quiet fishing village",
+    "age_note": "Fifteen",
+    "heightCm": 155,
+    "weightKg": 42,
+    "birth_year": 1507
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 52,
+  "equipped": {
+    "worn": {
+      "slug": "chore-boy-uniform",
+      "referenceId": "019f0aef-29ed-725c-bc37-82f8eb7ca469",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "flintlock-pistol-second",
+      "referenceId": "019f0e41-ee04-7780-9281-d4d7cc922c68",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "keywords": [
+    "alvida-pirates",
+    "east-blue",
+    "chore-boy",
+    "marine-ideal"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "flintlock-pistol-second",
+        "referenceId": "019f0e41-ee04-7780-9281-d4d7cc922c68",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "chore-boy-uniform",
+        "referenceId": "019f0aef-29ed-725c-bc37-82f8eb7ca469",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Alvida's cabin boy aboard her ship near Goat Island, two years into his servitude.",
+  "appearance": "A timid boy of about 15 or 16, small and chubby. His face is round and earnest, with bright pink hair and large round glasses that dominate his features. His skin is pale, perpetually nervous. No distinguishing marks. His hair is bright pink and messy. His eyes are wide and earnest behind oversized lenses.",
+  "attributes": {
+    "guts": 4,
+    "mind": 8,
+    "spirit": 8,
+    "agility": 4,
+    "strength": 1
+  },
+  "background": "He went out in a fishing boat and boarded the wrong ship. That is the entire origin — a boy from a quiet village who made one navigational mistake and found himself aboard Alvida's vessel, where the choice offered was chore boy or overboard.\n\nTwo years of it. He scrubbed decks, took the beatings, apologised for existing, and did not attempt to leave, because Alvida told him the sea was full of monsters and he had no evidence otherwise. He kept one thing through all of it, which was the Marines — not the Marines as they are, which he has never seen, but the Marines as an idea, filed away where it could not be taken off him.\n\nHe has no training, no rank, no record and no combat history. What he has is two years of practice at being frightened and continuing anyway, which is a rarer education than the Marines usually get.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "equipment": {
+        "slug": "flintlock-pistol-second",
+        "referenceId": "019f0e41-ee04-7780-9281-d4d7cc922c68",
+        "fileTypeSlug": "equipment"
+      },
+      "technique": {
+        "slug": "koby-eyes-shut-shot",
+        "referenceId": "01a1f047-6040-763c-9a15-bc9174d79748",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "equipment": {
+        "slug": "flintlock-pistol-second",
+        "referenceId": "019f0e41-ee04-7780-9281-d4d7cc922c68",
+        "fileTypeSlug": "equipment"
+      },
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "A timid, pink-haired boy who spent two years as Alvida's unwilling cabin boy, dreaming of the Marines the whole time. Scared of everything and quits at nothing — the kind of courage that doesn't know its own name yet.",
+  "factionTies": [
+    {
+      "slug": "alvida-pirates",
+      "referenceId": "019f09fe-9d14-7730-a457-0f60b4ba5870",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Timid, earnest, and hopelessly idealistic. He dreams of becoming a real Marine — not for glory, but because he believes in justice. He is scared of everything: Alvida, the open sea, his own shadow. But beneath the fear is a stubborn refusal to give up. He apologizes constantly, trips over his own feet, and still somehow keeps showing up. There is a quiet courage in him that he does not recognize himself.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "soldier",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "A captain and the chore boy who got on the wrong boat",
+      "fear": 4,
+      "name": "Alvida",
+      "trust": -3,
+      "person": {
+        "slug": "alvida",
+        "referenceId": "019f09fe-e64a-7bc8-9f77-3de3c26ac876",
+        "fileTypeSlug": "character"
+      },
+      "status": "hostile",
+      "current": "Koby has spent two years being told he is worthless by someone who hits him, and believes it.",
+      "history": [
+        "He asked a fishing boat for directions two years ago, boarded a pirate ship by mistake, and has scrubbed her decks in terror ever since."
+      ],
+      "respect": 0,
+      "affection": -3,
+      "obligation": 0
+    }
+  ],
+  "speech_manner": "Stammering, earnest, apologetic. Starts most sentences with 'I'm sorry' or 'Um,' and runs them together when nervous — which is always. Raises his voice at the end of statements like questions. Steers conversations toward what is right and what Marines should be. Ticks: apologizes for existing; repeats facts from Marine manuals as reassurance; goes silent and wide-eyed when authority figures speak.",
+  "condition_note": "Healthy, bruised, and permanently nervous.",
+  "primaryFaction": {
+    "slug": "alvida-pirates",
+    "referenceId": "019f09fe-9d14-7730-a457-0f60b4ba5870",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "temporary_effects": [],
+  "advancement_history": [],
+  "operationAvailability": "available"
+}

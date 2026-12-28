@@ -1,0 +1,128 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-7ac7d7c35322"
+  },
+  "home": [
+    {
+      "slug": "amazon-lily",
+      "referenceId": "019f9f64-e39f-7609-b7ae-9a8c97cf1eff",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "name": "Kuja Warrior",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/84968d0b-5531-4cd6-ac89-443ef8dcb7e6"
+  },
+  "level": 12,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "members": [
+    {
+      "npc": {
+        "slug": "blue-fan",
+        "referenceId": "01a2367e-74fc-7509-bb13-2ac332120591",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Blue Fan",
+      "note": "Short, chubby Kuja warrior; snake-bow archer who always smiles."
+    },
+    {
+      "npc": {
+        "slug": "daisy",
+        "referenceId": "01a2367e-74fd-713d-9983-aac9ddf857aa",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Daisy",
+      "note": "Slim Kuja warrior with bushy orange hair; laughs after every sentence and every arrow."
+    },
+    {
+      "npc": {
+        "slug": "yamabuki",
+        "referenceId": "01a2367e-7502-70e8-919f-7f59fdb2972d",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Yamabuki",
+      "note": "Young Kuja archer; fires Haki-charged arrows from her snake bow at any man on the island."
+    },
+    {
+      "npc": {
+        "slug": "nerine",
+        "referenceId": "01a2367e-7500-71a8-9cf5-7d772532d10f",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Nerine",
+      "note": "Kuja warrior who writes memos about everything; Haki kicks and a snake bow."
+    },
+    {
+      "npc": {
+        "slug": "pansy",
+        "referenceId": "01a2367e-7500-71a8-9cf5-d17aa6284d40",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Pansy",
+      "note": "Large Kuja warrior who adores the Gorgon Sisters; heavy Haki-backed blows."
+    },
+    {
+      "npc": {
+        "slug": "poppy",
+        "referenceId": "01a2367e-7500-71a8-9cf6-155dbd2606ca",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Poppy",
+      "note": "Thin, barefoot Kuja warrior with bandaged arms; quick Haki kicks, distrusts men."
+    }
+  ],
+  "behavior": "Fights at range with arrows that shatter stone, coordinated in disciplined volleys. Will not be drawn into melee.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "precision-shot",
+        "referenceId": "019f38fa-7373-7ed4-a839-5ff7934ce165",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A warrior of Amazon Lily, trained from childhood in Haki-infused archery, on an island no man is permitted to set foot on.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce"
+}

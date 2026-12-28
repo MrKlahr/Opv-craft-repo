@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "01a1f3cc-2bcb-70e8-a29d-d53778aca15e"
+  },
+  "key": "krieg-armor-gun-volley",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Krieg: Armor Gun Volley",
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nHits up to 4 different targets.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "pierce",
+  "description": "Hatches in Krieg's golden shoulder armor snap open and hidden guns roar, spraying bullets across the deck.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Hatches in Krieg's golden shoulder armor snap open and hidden guns roar, spraying bullets across the deck.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Ranged gunfire from his armor that hits up to 4 different targets.\n- Range: 4 spaces.\n- Hits up to 4 different targets.\n",
+  "source_page": 80,
+  "requirements": "Krieg's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "owner": {
+    "slug": "krieg",
+    "referenceId": "019f1514-a70d-7f10-9eb5-1e60887fc43e",
+    "fileTypeSlug": "character"
+  },
+  "adaptation_notes": "New personal Technique (19 Nov 2026 review): spends Krieg's unspent Technique Points, level 6.",
+  "minimum_core_power": 1
+}

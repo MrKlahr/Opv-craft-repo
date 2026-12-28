@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f34ed-65f2-7b3c-800f-8801f81e4c01"
+  },
+  "key": "giant-sword-slash",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Giant Sword Slash",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6b0cf15a-e537-412f-b093-58b33ca081ef"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nObjects hit suffer 2 additional durability damage. Structures collapse only when their durability/supports actually fail.\n\nRange: 2 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "dorry-giant-warrior",
+      "referenceId": "019fbf28-3f2b-7353-9b44-7ed59d974b41",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "destruction",
+      "rank": 1
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "slash",
+  "description": "Dorry brings his colossal longsword down in a devastating vertical slash. The blade is the size of a ship's mast, and when it falls, the earth splits. A single clean cut — no wasted movement, no flourish. A century of dueling compressed into one perfect strike. 'Eat this, Brogy! Ge-ge-ge-ge!'",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A mast-sized longsword comes down in one clean vertical slash that splits the earth and smashes structures — no wasted movement from Dorry.\n\n**How to use it:** Spend your Attack for the turn and 8 Stamina.\n\n**The details:**\n- Range 2 squares.\n- Roll d10 + Muscle; the target defends, you win ties.\n- Damage: 35 + your Strength attack score, minus their Defense.\n- Deals 2 extra \"durability\" damage to objects, but buildings only collapse when their supports actually fail.\n\n**Good to know:** Stamina is paid even on a miss. Requires Dorry — Giant Warrior.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Dorry — Giant Warrior. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Reach/movement was explicitly rebuilt from the authored method where the old touch label contradicted a stretching limb, polearm or charging attack. Distances now follow paid Valor modifiers in spaces.",
+  "minimum_core_power": 1
+}

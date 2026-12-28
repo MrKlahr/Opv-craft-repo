@@ -1,0 +1,196 @@
+{
+  "$craft": {
+    "referenceId": "019f4e09-137d-73c0-ba93-267557931faf"
+  },
+  "boss": {
+    "slug": "wiper",
+    "referenceId": "019f4e0a-3e3a-776c-9fc9-4815897f9d8b",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Reclaim Upper Yard — the sacred vearth stolen by Skypieans 400 years ago and now occupied by Enel. Drive out the priests. Ring the Golden Bell to prove Shandora's light still burns. Honor the memory of Calgara and the promise he made to Mont Blanc Noland.",
+  "name": "Shandian Warriors",
+  "seat": {
+    "slug": "shandora",
+    "referenceId": "019f4e08-24fa-7dfc-9a04-e3940ef7021f",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Reclaim Upper Yard — the sacred vearth stolen by Skypieans 400 years ago and now occupied by Enel. Drive out the priests. Ring the Golden Bell to prove Shandora's light still burns. Honor the memory of Calgara and the promise he made to Mont Blanc Noland.",
+      "status": "active",
+      "priority": "primary"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ecd5c166-aa33-470c-90a2-3908b56b6641"
+  },
+  "notes": "Also called: Shandian Tribe.",
+  "ships": [
+    {
+      "slug": "shandian-dial-canoe",
+      "referenceId": "01a19d31-36b3-7044-af86-653cc5fbe177",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "Sky"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "wiper",
+        "referenceId": "019f4e0a-3e3a-776c-9fc9-4815897f9d8b",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Wiper — War Chief"
+    },
+    {
+      "member": {
+        "slug": "aisa",
+        "referenceId": "019f4e0a-cf06-74ac-968f-e0e3ea46d862",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Aisa — Mantra Scout"
+    },
+    {
+      "member": {
+        "slug": "kamakiri",
+        "referenceId": "019f4e0c-2382-7970-8be6-8579e29ba368",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Kamakiri — Veteran Warrior"
+    },
+    {
+      "member": {
+        "slug": "laki",
+        "referenceId": "019f4e0b-f0a0-7c98-9362-7a4d70f55b7b",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Laki — Warrior"
+    },
+    {
+      "member": {
+        "slug": "braham",
+        "referenceId": "019f64fc-d158-723c-aff3-252acc1defe5",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Braham — Flash Gun Warrior"
+    },
+    {
+      "member": {
+        "slug": "genbo",
+        "referenceId": "019f64fc-96b2-7e38-8f82-e44083575112",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Genbo — Heavy Warrior"
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "purpose": "Reclaim Upper Yard — the sacred vearth stolen by Skypieans 400 years ago and now occupied by Enel. Drive out the priests. Ring the Golden Bell to prove Shandora's light still burns. Honor the memory of Calgara and the promise he made to Mont Blanc Noland.",
+  "flagship": {
+    "slug": "shandian-dial-canoe",
+    "referenceId": "01a19d31-36b3-7044-af86-653cc5fbe177",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "shandian-fighter",
+      "referenceId": "019fae9e-2dc2-7676-be7e-a35c50f1fc82",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "",
+  "locations": [
+    {
+      "slug": "shandora",
+      "referenceId": "019f4e08-24fa-7dfc-9a04-e3940ef7021f",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "hiddencloud-village",
+      "referenceId": "019f530a-12df-7874-a758-66383abebf79",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "upper-yard",
+      "referenceId": "019f4e07-f9e0-7224-bb4a-5719ba66dc60",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "relations": [
+    {
+      "note": "Enel squats on the vearth Calgara's people bled for and his priests hunt us through the jungle; the war for Upper Yard runs through their trials.",
+      "stance": "at_war",
+      "faction": {
+        "slug": "gods-army",
+        "referenceId": "019f4e08-da7d-7b28-80d1-741de68f4b3f",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The balloon-folk have lived on the vearth the Knock-Up Stream tore from our ancestors four hundred years ago; every warrior's oath is to take Upper Yard back from them and their god alike.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "skypiea-citizens",
+        "referenceId": "019f4e09-4a9c-7988-b2d4-8fe8fa7dec1e",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "No Blue Sea crew has reached the white sea yet; Wiper will assume every outsider is another thief of vearth until they prove otherwise.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Tribal warrior hierarchy: Wiper (War Chief) leads the fighters. Kamakiri, Braham, Genbo, and Laki are veteran warriors. Aisa provides early warning with her Mantra. Every able-bodied Shandian fights. There are no civilians in this war.",
+  "reputation": "The Skypieans see the Shandians as violent savages who refuse to accept peace. Enel's propaganda paints them as terrorists. The truth — that Upper Yard is their ancestral homeland and they are fighting an occupying tyrant — is unknown to most Skypieans.",
+  "description": "The descendants of the ancient Shandian civilization, now guerrilla fighters waging a war on two fronts: against the Skypieans who drove them from Upper Yard generations ago, and against Enel — the tyrant who claimed their sacred land as his personal domain. Led by Wiper, the warriors use guerrilla tactics, Dial-based weaponry (Burn Bazooka, Impact Dials, Reject Dials), and intimate knowledge of Upper Yard's jungle. They are outmatched by Enel's power — but they will never stop fighting. The promise of Calgara to Noland — to ring the Golden Bell — has been passed down for 400 years. They don't intend to break it now.",
+  "threatLevel": "Developing",
+  "currentGoals": [],
+  "threat_level": "Developing",
+  "whatTheyKnow": "",
+  "authoring_notes": "",
+  "outsider_posture": "Hostile to untrusted outsiders by default after generations of war. Wiper is pragmatic: proven enemies of Enel can become battlefield allies, while trespass on sacred vearth or collaboration with occupiers is answered violently.",
+  "publicReputation": "The Skypieans see the Shandians as violent savages who refuse to accept peace. Enel's propaganda paints them as terrorists. The truth — that Upper Yard is their ancestral homeland and they are fighting an occupying tyrant — is unknown to most Skypieans.",
+  "posture_to_player": "Hostile to all outsiders by default — Blue Sea people and Skypieans alike have only brought war to the Shandians. But Wiper is pragmatic. If the Straw Hats prove themselves enemies of Enel, the Shandians will fight beside them. If the Straw Hats touch the vearth without permission, they die like everyone else.",
+  "formation_condition": "",
+  "leadershipStructure": "Tribal warrior hierarchy: Wiper (War Chief) leads the fighters. Kamakiri, Braham, Genbo, and Laki are veteran warriors. Aisa provides early warning with her Mantra. Every able-bodied Shandian fights. There are no civilians in this war.",
+  "resource_beri": 40000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "019fb3a7-d575-77a2-a0f9-051825ff647d",
+        "fileTypeSlug": "equipment",
+        "slug": "spear"
+      },
+      "quantity": 6
+    },
+    {
+      "item": {
+        "referenceId": "019f9092-22de-7208-b0ae-22d1003d40ac",
+        "fileTypeSlug": "equipment",
+        "slug": "jet-boots"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "referenceId": "019f6628-50b8-7864-a478-d3bf9c300012",
+        "fileTypeSlug": "equipment",
+        "slug": "flame-dial"
+      },
+      "quantity": 2
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2a-762b-8eab-16dd50da2804"
+  },
+  "key": "absalom-clear-clear-rampage",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Absalom: Clear Clear Rampage",
+  "owner": {
+    "slug": "absalom",
+    "referenceId": "019f9f64-e39f-7609-b7ac-6b6a819104f6",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nMultiple Targets: up to 4 different targets; never the same target twice.\n\nDestruction: objects lose 4 extra durability.\n\nAccurate: +2 to attack rolls.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "suke-suke-no-mi-clear-clear-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-7b677fb320b3",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 3
+    },
+    {
+      "key": "destruction",
+      "rank": 2
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 14,
+  "damage_type": "crush",
+  "description": "Bear arms and elephant hide pound away from nowhere, and no one sees the next blow coming.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) Invisible blows hit up to 4 foes surely and break their guard.\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 136 + your Strength attack score, minus each target's Defense.\n- Multiple Targets: up to 4 different targets; never the same target twice.\n- Destruction: objects lose 4 extra durability.\n- Accurate: +2 to attack rolls.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 14.",
+  "source_page": 94,
+  "requirements": "Absalom must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9d0e6a68-5fad-412b-a0d9-f2430f8d4267"
+  }
+}

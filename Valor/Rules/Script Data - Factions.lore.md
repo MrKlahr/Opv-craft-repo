@@ -1,0 +1,200 @@
+---
+name: Script Data - Factions
+$craft:
+  referenceId: 01a23691-993d-7538-bc2a-18cf3a10fa2c
+  settings:
+    contextVisibility: searchable
+---
+
+Read by Meet (find with kind faction): every Faction, one line each. Each line: name [their Faction file] — kind, home (seas), leader. Built from the Faction files by opv-tests/build-factions-index.py; do not edit by hand.
+
+- 153rd Marine Branch [153rd-marine-branch] — Marine unit, Shell Town (East Blue), led by Morgan
+- 16th Marine Branch [16th-marine-branch] — Marine unit, 16th Branch (East Blue), led by Nezumi
+- Acumate Pirates [acumate-pirates] — pirate crew, destroyed, no fixed home (Paradise), Dias gives the orders
+- Alabasta Royal Family [alabasta-royal-family] — kingdom, Alubarna (Paradise), led by Cobra
+- Alvida Pirates [alvida-pirates] — pirate crew, no fixed home (East Blue), led by Alvida
+- Aoi Kingdom [aoi-kingdom] — kingdom, destroyed, Aoi Kingdom (Paradise), A monarchy
+- Arlong Pirates [arlong-pirates] — pirate crew, Arlong Park (East Blue), led by Arlong
+- Ballywood Kingdom [ballywood-kingdom] — kingdom, Bollywood Kingdom (West Blue), King Ham Burger rules (no file)
+- Baratie Cooks [baratie-cooks] — business, no fixed home (East Blue), led by Zeff
+- Barbar Pirates [barbar-pirates] — pirate crew, Alabasta (Paradise), led by Barbarossa
+- Baron Omatsuri’s Island [baron-omatsuris-island] — group, Omatsuri Island (Paradise), led by Baron Omatsuri
+- Baroque Works [baroque-works] — band, Alabasta (Paradise), led by Crocodile
+- Barto Club [barto-club] — band, no fixed home (East Blue), led by Bartolomeo
+- Beast Pirates [beast-pirates] — pirate crew, Onigashima (New World), led by Kaido
+- Beautiful Pirates [beautiful-pirates] — pirate crew, no fixed home (Paradise/New World), led by Cavendish
+- Beef Kingdom [beef-kingdom] — kingdom, Beef Kingdom (unknown sea), King Stroganoff rules (no file)
+- Bellamy Pirates [bellamy-pirates] — pirate crew, Jaya (Paradise), led by Bellamy
+- Bestland Kingdom [bestland-kingdom] — kingdom, Bestland Kingdom (unknown sea), Queen Lemoncheese rules (no file)
+- Big Helmet Pirates [big-helmet-pirates] — pirate crew, Water 7 (Paradise), led by Mikazuki
+- Big Mom Pirates [big-mom-pirates] — pirate crew, Totto Land (New World), led by Charlotte Linlin
+- Black Cat Pirates [black-cat-pirates] — pirate crew, Syrup Village (East Blue), led by Klahadore
+- Blackbeard Pirates [blackbeard-pirates] — pirate crew, not formed, no fixed home (New World), led by Teach
+- Bluejam Pirates [bluejam-pirates] — pirate crew, destroyed, Goa Kingdom (East Blue), Bluejam gives the orders
+- Bonney Pirates [bonney-pirates] — pirate crew, no fixed home (Paradise), led by Bonney
+- Bourgeois Kingdom [bourgeois-kingdom] — kingdom, Bourgeois Kingdom (Paradise/New World), A monarchy
+- Briss Kingdom [briss-kingdom] — kingdom, Briss Kingdom (South Blue), A monarchy
+- Brownbeard Pirates [brownbeard-pirates] — pirate crew, no fixed home (Paradise), led by Brownbeard
+- Buggy Pirates [buggy-pirates] — pirate crew, Orange Town (East Blue), led by Buggy
+- Bunt Kingdom [bunt-kingdom] — kingdom, Bunt Kingdom (New World), A monarchy
+- Cameron Kingdom [cameron-kingdom] — kingdom, Cameron Kingdom (unknown sea), King Couran rules (no file)
+- Candy Pirates [candy-pirates] — pirate crew, Grand Line Paradise (Paradise), led by Candy
+- Caribou Pirates [caribou-pirates] — pirate crew, no fixed home (New World), led by Caribou
+- Centaur Patrol Unit [centaur-patrol-unit] — fighting unit, not formed, Punk Hazard (New World), led by Brownbeard
+- Cipher Pol [cipher-pol] — Cipher Pol unit, Enies Lobby (Global), led by Spandam
+- Count Battler’s Expedition [count-battlers-expedition] — group, Crown Island (Paradise), led by Count Battler
+- Cross Guild [cross-guild] — business, not formed, Karai Bari-Island (New World), led by Buggy
+- Czacho Kingdom [czacho-kingdom] — kingdom, Czach Kingdom (unknown sea), King Mari rules (no file)
+- Dadan Family [dadan-family] — family or gang, Goa Kingdom (East Blue), led by Dadan
+- Deul Kingdom [deul-kingdom] — kingdom, Deul Kingdom (North Blue), King Chap rules
+- Divine Squad [divine-squad] — fighting unit, remnant, Upper Yard (Sky), led by Gan Fall
+- Doerena Kingdom [doerena-kingdom] — kingdom, Doerena Kingdom (New World), A monarchy
+- Donquixote Family [donquixote-family] — family or gang, Dress Rosa (Paradise/New World), led by Doflamingo
+- Drake Pirates [drake-pirates] — pirate crew, not formed, no fixed home (Paradise/New World), led by Drake
+- Eigis Kingdom [eigis-kingdom] — kingdom, Eigisu Kingdom (Paradise/New World), King Tea IV rules (no file)
+- Eldoraggo Pirates [eldoraggo-pirates] — pirate crew, Woonan's Island (East Blue), led by Eldoraggo
+- Elegia Kingdom [elegia-kingdom] — kingdom, remnant, Elegia (Paradise), led by Gordon
+- Endurance Curry Pirates [endurance-curry-pirates] — pirate crew, Grand Line New World (New World), led by Hippie
+- Esperia Kingdom [esperia-kingdom] — kingdom, destroyed, Esperia Kingdom (West Blue), None now
+- Fallen Monk Pirates [fallen-monk-pirates] — pirate crew, no fixed home (New World), led by Urouge
+- Fanged Toad Pirates [fanged-toad-pirates] — pirate crew, disbanded, no fixed home (Paradise), Kibagaeru gives the orders
+- Festival Pirates [festival-pirates] — pirate crew, not formed, Delta Island (New World), led by Festa
+- Figarland Family [figarland-family] — family or gang, Mary Geoise (Red Line), led by Garling
+- Fire Tank Pirates [fire-tank-pirates] — pirate crew, no fixed home (West Blue), led by Bege
+- Five Families of the West [five-families-of-the-west] — title of the great powers, Five Great Families of the West Gathering Mansion (West Blue), Five family heads, equal at the Gathering Mansion's round table
+- Flying Fish Riders [flying-fish-riders] — fighting unit, not formed, Sabaody Archipelago (Paradise), led by Duval
+- Flying Pirates [flying-pirates] — pirate crew, Fish-Man District (Fish-Man Island), no leader on file
+- Four Emperors [four-emperors] — title of the great powers, no fixed home (Global), led by Newgate
+- Foxy Pirates [foxy-pirates] — pirate crew, Long Ring Long Land (Paradise), led by Foxy
+- Franky Family [franky-family] — family or gang, Franky House (Paradise), led by Franky
+- Frauce Kingdom [frauce-kingdom] — kingdom, Frauce Kingdom (East Blue), Queen Ban Dedessinée rules (no file)
+- Freedom Fighters [freedom-fighters] — group, disbanded, no fixed home (Global), Was led by Dragon, with Ivankov
+- Funk Brothers [funk-brothers] — band, Mogaro Kingdom (New World), led by Kelly Funk
+- G-5 [g-5] — Marine unit, G-5 Branch (New World), led by Vergo
+- G-8 [g-8] — Marine unit, G-8 Branch (Paradise), led by Jonathan
+- Galley-La Company [galley-la-company] — business, Water 7 (Paradise), led by Iceburg
+- Gasparde Pirates [gasparde-pirates] — pirate crew, Saint-Gourmain (Paradise), led by Gasparde
+- Germ Pirates [germ-pirates] — pirate crew, Grand Line Paradise (Paradise), led by Sukare Tainen
+- Germa Kingdom [germa-kingdom] — kingdom, no fixed home (Nomadic/North Blue), led by Judge
+- Giant Warrior Pirates [giant-warrior-pirates] — pirate crew, remnant, Little Garden (Paradise), led by Dorry
+- Goa Kingdom [goa-kingdom] — kingdom, Goa Kingdom (East Blue), A monarchy
+- God's Army [gods-army] — army, God's Shrine (Sky), led by Enel
+- Golden Lion Pirates [golden-lion-pirates] — pirate crew, Merveille (New World), led by Shiki
+- Goldfish Empire [goldfish-empire] — kingdom, Goldfish Empire (unknown sea), The Goldfish Princess rules (no file)
+- Gran Tesoro Government [gran-tesoro-government] — government, not formed, Gran Tesoro (Paradise/New World), led by Tesoro
+- Great Kingdom [great-kingdom] — kingdom, destroyed, no fixed home (Global), Unknown
+- Gyro Pirates [gyro-pirates] — pirate crew, South Blue (South Blue), led by Gyro
+- Happo Navy [happo-navy] — Marine unit, Kano Country (New World/West Blue), led by Sai
+- Hawkins Pirates [hawkins-pirates] — pirate crew, no fixed home (Paradise), led by Hawkins
+- Heart Pirates [heart-pirates] — pirate crew, no fixed home (New World), led by Law
+- Hound Pets [hound-pets] — fighting unit, Sabaody Archipelago (Paradise), led by Peterman
+- Human Auctioning House [human-auctioning-house] — business, The Human Auction House (Paradise), led by Disco
+- Ideo Pirates [ideo-pirates] — pirate crew, not formed, no fixed home (New World), led by Ideo
+- Ilisia Kingdom [ilisia-kingdom] — kingdom, Ilisia Kingdom (West Blue), A monarchy (Thalassa Lucas, then Cezar
+- Impel Down Jailers [impel-down-jailers] — fighting unit, Impel Down (Calm Belt), led by Magellan
+- International Charity Federation [international-charity-federation] — organisation, International Charity Federation Temple (New World), A High Priest leads the monks
+- Jambalaya Kingdom [jambalaya-kingdom] — kingdom, Jambalaya Kingdom (unknown sea), King Sauce rules (no file)
+- Jellyfish Pirates [jellyfish-pirates] — pirate crew, no fixed home (New World), led by Eboshi
+- Kamabakka Kingdom [kamabakka-kingdom] — kingdom, Kamabakka Kingdom (Paradise), led by Ivankov
+- Kid Pirates [kid-pirates] — pirate crew, no fixed home (New World), led by Kid
+- Kingdom of Prodence [kingdom-of-prodence] — kingdom, Prodence Kingdom (New World), led by Elizabello
+- Knights of God [knights-of-god] — army, Mary Geoise (Global), led by Garling
+- Koala Mercenaries [koala-mercenaries] — band, Rain Dinners (Paradise), led by Crocodile
+- Kouzuki Family [kouzuki-family] — family or gang, Kuri (New World), led by Momonosuke
+- Krieg Pirates [krieg-pirates] — pirate crew, no fixed home (East Blue), led by Krieg
+- Kuja Pirates [kuja-pirates] — pirate crew, Amazon Lily (Paradise), led by Hancock
+- Kurozumi Family [kurozumi-family] — family or gang, Orochi Castle (New World), led by Orochi
+- Kyoshiro Family [kyoshiro-family] — family or gang, Red Light District (New World), led by Kyoshiro
+- Long Long Pirates [long-long-pirates] — pirate crew, no fixed home (New World), led by Long Long
+- Lulusia Kingdom [lulusia-kingdom] — kingdom, Lulusia Kingdom (Paradise), A monarchy
+- Lvneel Kingdom [lvneel-kingdom] — kingdom, Lvneel Kingdom (North Blue), A monarchy
+- Macro Pirates [macro-pirates] — pirate crew, Sabaody Archipelago (Paradise), led by Macro
+- MADS [mads] — organisation, destroyed, no fixed home (Global), led by Vegapunk
+- Maelstrom Spider Pirates [maelstrom-spider-pirates] — pirate crew, no fixed home (New World), led by Squard
+- Marine 8th Branch [marine-8th-branch] — Marine unit, no fixed home (East Blue), led by Nelson
+- Marines [marines] — Marine unit, Marineford (Global), led by Sengoku
+- Mogaro Kingdom [mogaro-kingdom] — kingdom, Mogaro Kingdom (New World), A monarchy
+- Mokomo Dukedom [mokomo-dukedom] — kingdom, Zou (New World), led by Nekomamushi
+- Mokomo Mink Musketeers [mokomo-mink-musketeers] — army, Zou (New World), led by Inuarashi
+- Mustache Pirates [mustache-pirates] — pirate crew, remnant, Omatsuri Island (Paradise), led by Brief
+- Naguri Pirates [naguri-pirates] — pirate crew, remnant, no fixed home (East Blue), led by Naguri
+- NEO MADS [neo-mads] — organisation, not formed, no fixed home (New World), led by Judge
+- Neo Marines [neo-marines] — Marine unit, not formed, no fixed home (Global), led by Zephyr
+- New Fish-Man Pirates [new-fish-man-pirates] — pirate crew, Fish-Man District (Fish-Man Island), led by Hody
+- New Giant Warrior Pirates [new-giant-warrior-pirates] — pirate crew, not formed, Elbaf (New World), led by Hajrudin
+- Night Butterfly Pirates [night-butterfly-pirates] — pirate crew, Grand Line New World (New World), led by Linaria
+- Niho Navy [niho-navy] — Marine unit, Kano Country (New World), led by Chichilisia
+- Nine Red Scabbards [nine-red-scabbards] — fighting unit, not formed, Kuri (New World), led by Kin'emon
+- Ninja-Pirate-Mink-Samurai Alliance [ninja-pirate-mink-samurai-alliance] — pirate crew, not formed, no fixed home (New World), led by Momonosuke
+- Nox Pirates [nox-pirates] — pirate crew, disbanded, no fixed home (New World), Pedro gives the orders
+- On Air Pirates [on-air-pirates] — pirate crew, Onigashima (Paradise), led by Apoo
+- Organ Dealing Assassination Group [organ-dealing-assassination-group] — group, Totto Land (New World), led by Jigra
+- Oykot Kingdom [oykot-kingdom] — kingdom, Oykot Kingdom (East Blue), A monarchy
+- Peachbeard Pirates [peachbeard-pirates] — pirate crew, Grand Line Paradise (Paradise), led by Peachbeard
+- Pepe Kingdom [pepe-kingdom] — kingdom, Pepe Kingdom (unknown sea), A monarchy
+- Porco Kingdom [porco-kingdom] — kingdom, Porco Kingdom (Paradise/New World), A monarchy
+- Puddle Pirates [puddle-pirates] — pirate crew, Grand Line New World (New World), led by Gerotini
+- Pumpkin Pirates [pumpkin-pirates] — pirate crew, remnant, no fixed home (Paradise), led by Rapanui
+- Ratchet's Regime [ratchets-regime] — kingdom, Mecha Island (Paradise), led by Ratchet
+- Rebel Army [rebel-army] — army, Yuba (Paradise), led by Koza
+- Red-Hair Pirates [red-hair-pirates] — pirate crew, no fixed home (New World), led by Shanks
+- Revolutionary Army [revolutionary-army] — army, Baltigo (Global), led by Dragon
+- Riku Family [riku-family] — family or gang, Corrida Colosseum (New World), led by Doldo
+- Ringo Kingdom [ringo-kingdom] — kingdom, Ringo Kingdom (unknown sea), King Nashi rules (no file)
+- Rocks Pirates [rocks-pirates] — pirate crew, destroyed, Pirate Island Hachinosu (Global), led by Xebec
+- Roger Pirates [roger-pirates] — pirate crew, disbanded, Loguetown (Nomadic), led by Rayleigh
+- Rommel Kingdom [rommel-kingdom] — kingdom, Rommel Kingdom (unknown sea), A monarchy
+- Roshio Pirates [roshio-pirates] — pirate crew, Mock Town (Paradise), led by Roshio
+- Roshwan Kingdom [roshwan-kingdom] — kingdom, Rushwan Kingdom (South Blue), King Beer VI rules (no file)
+- Ruluka Government [ruluka-government] — government, no fixed home (Paradise), led by Wetton
+- Rumbar Pirates [rumbar-pirates] — pirate crew, remnant, Florian Triangle (Paradise), led by Brook
+- Ryugu Kingdom [ryugu-kingdom] — kingdom, Fish-Man Island (Fish-Man Island), led by Neptune
+- Saga’s Company [sagas-company] — business, Asuka Island (Paradise), led by Saga
+- Sakura Kingdom [sakura-kingdom] — kingdom, not formed, Drum Island (Paradise), led by Dalton
+- Samba Kingdom [samba-kingdom] — kingdom, Samba Kingdom (South Blue), King Moqueca rules (no file)
+- Sankan Kingdom [sankan-kingdom] — kingdom, Sankan Kingdom (unknown sea), A monarchy
+- Saruyama Alliance [saruyama-alliance] — band, Jaya (Paradise), led by Cricket
+- Seven Warlords of the Sea [seven-warlords-of-the-sea] — title of the great powers, Mary Geoise (Global), led by Sengoku
+- Shandian Warriors [shandian-warriors] — army, Shandora (Sky), led by Wiper
+- Shimotsuki Family [shimotsuki-family] — family or gang, remnant, Ringo (New World/East Blue), No head on Day 1
+- Shishano Kingdom [shishano-kingdom] — kingdom, Shishano Kingdom (unknown sea), King Tacos rules (no file)
+- Skypiea Citizens [skypiea-citizens] — group, Angel Island (Sky), led by Gan Fall
+- Smoker's Pursuit [smokers-pursuit] — unit of Marines, not formed, Loguetown (East Blue), led by Smoker
+- Sorbet Kingdom [sorbet-kingdom] — kingdom, Sorbet Kingdom (South Blue), A monarchy under the World Government
+- South Fire Kingdom [south-fire-kingdom] — kingdom, South Fire Kingdom (unknown sea), King Jeep rules (no file)
+- Space Pirates [space-pirates] — pirate crew, no fixed home (Sky), led by Seamars
+- Spade Pirates [spade-pirates] — pirate crew, disbanded, no fixed home (Paradise/New World), led by Ace
+- Special Science Group [special-science-group] — organisation, Egghead (New World/Global), led by Vegapunk
+- Standing Kingdom [standing-kingdom] — kingdom, Standing Kingdom (New World), A monarchy
+- Straw Hat Grand Fleet [straw-hat-grand-fleet] — band, not formed, no fixed home (New World), led by Luffy
+- Straw Hat Pirates [straw-hat-pirates] — pirate crew, Foosha Village (East Blue), led by Luffy
+- Sun Pirates [sun-pirates] — pirate crew, remnant, Fish-Man Island (Fish-Man Island), led by Jinbe
+- SWORD [sword] — unit of Marines, not formed, G-14 Branch (Global), led by Drake
+- Tajine Kingdom [tajine-kingdom] — kingdom, Tajine Kingdom (unknown sea), Queen Mororon rules (no file), with a robed bodyguard
+- Takotopus Pirates [takotopus-pirates] — pirate crew, Grand Line New World (New World), led by Karma
+- Taya Kingdom [taya-kingdom] — kingdom, Taya Kingdom (South Blue), A monarchy
+- Tearoom Pirates [tearoom-pirates] — pirate crew, Grand Line Paradise (Paradise), led by Ochanoma Papa
+- Tehna Gehna Kingdom [tehna-gehna-kingdom] — kingdom, Armsbelong Kingdom (Paradise), A monarchy
+- Thriller Bark Pirates [thriller-bark-pirates] — pirate crew, no fixed home (Paradise), led by Moria
+- Tom's Workers [toms-workers] — organisation, disbanded, Water 7 (Paradise), led by Tom
+- Tontatta Kingdom [tontatta-kingdom] — kingdom, Green Bit (New World), led by Leo
+- Torino Kingdom [torino-kingdom] — kingdom, Torino Kingdom (South Blue), A tribal kingdom
+- Treasure Pirates [treasure-pirates] — pirate crew, no fixed home (Paradise/New World), led by Mad Treasure
+- Trump Pirates [trump-pirates] — pirate crew, Clockwork Island (East Blue), led by Bear King
+- Tulip Pirates [tulip-pirates] — pirate crew, East Blue (East Blue), led by Yurikah
+- Umit Shipping [umit-shipping] — organisation, UMIT Shipping HQ (New World), led by Umit
+- Usopp Pirates [usopp-pirates] — pirate crew, Syrup Village (East Blue), led by Usopp
+- Vespa Kingdom [vespa-kingdom] — kingdom, Vespa Kingdom Territory (South Blue), A monarchy with appointed governors in its territories
+- Vodka Kingdom [vodka-kingdom] — kingdom, Vodka Kingdom (Paradise/New World), A monarchy
+- Wapol's Regime [wapols-regime] — kingdom, Drum Island (Paradise), led by Wapol
+- Warland Kingdom [warland-kingdom] — kingdom, Elbaf (New World), led by Jarul
+- Wetton Pirates [wetton-pirates] — pirate crew, remnant, no fixed home (Paradise), led by Wetton
+- Whitebeard Pirates [whitebeard-pirates] — pirate crew, Sphinx (New World), led by Newgate
+- Whiteland Kingdom [whiteland-kingdom] — kingdom, Whiteland Kingdom (North Blue), King Iwatobi rules (no file)
+- World Economy News Paper [world-economy-news-paper] — organisation, World Economic Newspaper headquarters  (Global), led by Morgans
+- World Government [world-government] — government, Mary Geoise (Global), led by Imu
+- World Nobles [world-nobles] — government, Mary Geoise (Global), led by Garling
+- World Pirates [world-pirates] — pirate crew, no fixed home (New World), led by Byrnndi World
+- Yes Pirates [yes-pirates] — pirate crew, Loguetown (East Blue), led by Billy the Orca Killer
+- Yonta Maria Grand Fleet [yonta-maria-grand-fleet] — band, no fixed home (Nomadic), led by Orlumbus
+- Zenny Pirates [zenny-pirates] — pirate crew, not formed, Goat Island (Paradise), led by Zenny

@@ -1,0 +1,127 @@
+{
+  "$craft": {
+    "referenceId": "db16b631-ddd7-5ba2-a966-258049601e58"
+  },
+  "haki": true,
+  "name": "Rocks Pirate Veteran",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/0f96a7c1-6174-4006-9951-ba6f61c974e6",
+    "generation": {
+      "prompt": "A battle-hardened Rocks Pirate veteran, a hulking grey survivor well past sixty, lunges from the smoke with a brutal, off-angle strike. His weathered face is deeply scarred, one eye narrowed beneath a heavy brow; a ragged old pirate coat, battered armor, and tarnished remnants of crew insignia hang from his thick, powerful frame. White hair and beard are streaked with soot, his posture patient and predatory rather than reckless. He swings a massive, chipped cutlass in the foreground, blade catching a hard ember-orange glint; behind him, a ruined harbor burns beneath a storm-dark sky, ash and sparks whipping through the air. His wary gaze cuts sideways toward an unseen former crewmate, suggesting he trusts no one and will flee if the odds turn. Dynamic low-angle three-quarter combat composition, bold controlled black ink lineart, rich cel-shading, restrained painted transitions, tactile matte fabrics and scarred steel, dramatic directional firelight against deep blue-black shadows, sharp anime action energy and moody dark edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 20,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide. The crew was destroyed at God Valley thirty-eight years before Day 1. Use for an old survivor who never became famous; the famous ones have their own files.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Old, patient and without scruple. Avoids a fair fight, strikes first and from behind, and uses hostages or fire without a second thought. Trusts nobody, least of all an old crewmate. If the odds turn, leaves at once and remembers the face.",
+  "keywords": [
+    "rocks-pirates",
+    "god-valley",
+    "veteran",
+    "old-era"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 8,
+    "mind": 5,
+    "spirit": 7,
+    "agility": 7,
+    "strength": 13
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "rocks-pirate-veteran-old-age-terror-blow",
+        "referenceId": "01a1f047-6040-763c-9a16-d99cc57cf132",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Major",
+  "description": "A grey survivor of the most feared crew of the last age, scarred and well past sixty. That crew held together only through fear of its captain, and its survivors still treat each other as enemies.",
+  "disposition": "Suspicious and self-serving. Dangerous to anyone who recognises the old flag.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "links": {
+    "files": [
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    ],
+    "key": "1xz1h9n.9"
+  }
+}

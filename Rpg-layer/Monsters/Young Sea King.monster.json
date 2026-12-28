@@ -1,0 +1,77 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd39-2c1eaa827bfb"
+  },
+  "haki": false,
+  "name": "Young Sea King",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/2d32cd7f-994d-4528-a26a-9d69b31c7bbd",
+    "generation": {
+      "prompt": "A colossal juvenile Sea King surges from the storm-black ocean, its serpentine body still vastly larger than the battered ship beneath it. In a low-angle three-quarter view, the beast lunges to crush the vessel in its massive snapping jaws—blunt, uneven teeth framing a cavernous mouth, whisker-like feelers whipping through the spray, and ridged scales glistening with seawater. Its youthful proportions hint at a creature not yet fully grown, but its armored hide and immense weight make it terrifying. Waves explode around its coiling neck as sailors and splintered rigging shrink against its scale; no faction markings or adornments. Dark, moody anime creature concept art with controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte scale texture, and coherent directional lighting. Cold blue-black shadows contrast with warm amber flashes from lanterns and scattered sparks, catching the Sea King’s eye and the spray; smoky storm clouds, dynamic action lines, dramatic impact and deep, moody edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 14,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Reef Sea King.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Attacks ships as food. Dives when badly hurt. Flees from a larger Sea King and from Conqueror's Haki.",
+  "keywords": [
+    "generic",
+    "sea king",
+    "sea monster",
+    "sea beast",
+    "serpent"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 12,
+    "mind": 3,
+    "spirit": 5,
+    "agility": 7,
+    "strength": 13
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "young-sea-king-crushing-bite",
+        "referenceId": "01a20ded-09e1-7302-932c-e740223b4e6a",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A juvenile Sea King that has strayed out of the Calm Belt: small for its kind, and still bigger than a ship. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "crush"
+}

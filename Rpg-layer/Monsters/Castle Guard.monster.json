@@ -1,0 +1,88 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-b43be5b68f87"
+  },
+  "haki": false,
+  "name": "Castle Guard",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/b293f728-af44-4f6e-9649-16bfa5f88002",
+    "generation": {
+      "prompt": "A drilled line of three hostile castle guards surges forward through a smoke-choked palace gate, the foremost soldier in sharp focus, lunging low with a long pike leveled directly toward the viewer. Sturdy, human household troops in practical steel-and-leather armor, matching dark uniforms, simple crested helmets, and scuffed shields—generic kingdom colors, no faction insignia. Two comrades charge close behind in disciplined formation, pikes angled together, refusing to break ranks. Their faces are tense and resolute, loyal fighters guarding the unseen lord beyond the gate. Low-angle three-quarter action composition, strong foreshortening, pike points driving the eye into the scene. Ruined stone arches and drifting dust recede into shadow; sparks and grit catch warm amber light against cool slate-blue darkness. Premium modern anime adventure illustration, controlled bold black ink linework, rich cel shading, restrained painted transitions, tactile matte metal and leather, dramatic directional lighting, crisp foreground silhouette, subtle action streaks and impact sparks.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 5,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Whisky Peak Agent.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Holds gates and corridors in ranks. Never breaks formation to chase. Fights hardest in front of its own lord.",
+  "keywords": [
+    "generic",
+    "guard",
+    "soldier",
+    "royal guard",
+    "palace",
+    "kingdom"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 4,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "castle-guard-pike-line",
+        "referenceId": "01a20ded-09e1-7302-932c-7969847cb5ae",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Household soldiers of a kingdom, a noble or a rich merchant on any island: drilled, uniformed and loyal to the pay. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 3,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "pierce",
+  "members": [
+    {
+      "npc": {
+        "slug": "eggplant-soldier",
+        "referenceId": "01a2367e-74fd-713d-9984-257d48cae28e",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Eggplant Soldier",
+      "note": "Eggplant-headed chateau guard in purple armour; cheerful, careless spearman."
+    }
+  ],
+  "home": [
+    {
+      "slug": "whole-cake-chateau",
+      "referenceId": "01a1b09c-bb79-74ac-9bbd-f78311ffa64e",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

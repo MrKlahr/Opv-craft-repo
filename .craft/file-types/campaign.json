@@ -1,0 +1,1630 @@
+{
+  "fileTypeId": "01a18656-b792-73d4-9044-171d0b41999f",
+  "slug": "campaign",
+  "name": "Campaign",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "950fa9f6-ba74-43bb-69f6-2365e2ffbdeb",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "stakes": {
+        "type": "string",
+        "title": "Long-term stakes",
+        "format": "textarea",
+        "description": "What the accepted characters value, what could change, and why pursuing the question matters."
+      },
+      "status": {
+        "enum": [
+          "draft",
+          "active",
+          "resolved",
+          "abandoned"
+        ],
+        "type": "string",
+        "title": "Campaign status"
+      },
+      "premise": {
+        "type": "string",
+        "title": "Campaign premise",
+        "format": "textarea",
+        "description": "The player-facing promise of this particular voyage; grounded in what the player has accepted."
+      },
+      "gm_notes": {
+        "type": "string",
+        "title": "GM planning notes",
+        "format": "textarea",
+        "description": "Intent, hidden connections and conditional possibilities. This is not a transcript, memory archive or separate tracker."
+      },
+      "active_arc": {
+        "type": "string",
+        "title": "Active major Arc",
+        "referencedFileTypeSlug": "arc"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "open_threads": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string",
+              "title": "Thread key"
+            },
+            "status": {
+              "enum": [
+                "open",
+                "resolved",
+                "abandoned"
+              ],
+              "type": "string",
+              "title": "Thread status"
+            },
+            "question": {
+              "type": "string",
+              "title": "Unanswered question",
+              "format": "textarea"
+            },
+            "next_sign": {
+              "type": "string",
+              "title": "Next discoverable sign",
+              "format": "textarea",
+              "description": "A plausible clue or opportunity, not a compulsory next scene."
+            },
+            "connection": {
+              "type": "string",
+              "title": "Connection to an anchor, recurring force or central question",
+              "format": "textarea"
+            }
+          }
+        },
+        "title": "Open story threads"
+      },
+      "seed_template": {
+        "type": "boolean",
+        "title": "Prepared template",
+        "default": false,
+        "description": "A reusable unbound scaffold; it is not an active player campaign."
+      },
+      "player_anchors": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "anchor": {
+              "type": "string",
+              "title": "Dream, attachment or commitment",
+              "format": "textarea",
+              "description": "Use an accepted player-authored anchor; do not invent an obligation for the player."
+            },
+            "character": {
+              "type": "string",
+              "title": "Character",
+              "referencedFileTypeSlug": "character"
+            }
+          }
+        },
+        "title": "Player anchors"
+      },
+      "season_outline": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "focus": {
+              "type": "string",
+              "title": "Major phase focus",
+              "format": "textarea"
+            },
+            "season": {
+              "type": "integer",
+              "title": "Season",
+              "maximum": 4,
+              "minimum": 1
+            },
+            "status": {
+              "enum": [
+                "prepared",
+                "active",
+                "resolved",
+                "diverged"
+              ],
+              "type": "string",
+              "title": "Phase status"
+            },
+            "expected_change": {
+              "type": "string",
+              "title": "What could change",
+              "format": "textarea",
+              "description": "A direction or possibility, not a mandatory player outcome."
+            },
+            "central_question": {
+              "type": "string",
+              "title": "Season question",
+              "format": "textarea"
+            },
+            "provisional_climax": {
+              "type": "string",
+              "title": "Possible climax",
+              "format": "textarea",
+              "description": "A contingent confrontation, discovery or decision; revise when causes change."
+            }
+          }
+        },
+        "title": "Season / major Arc outline",
+        "maxItems": 4
+      },
+      "central_conflict": {
+        "type": "string",
+        "title": "Central conflict",
+        "format": "textarea",
+        "description": "An enduring tension involving goals and forces that can recur across Adventures."
+      },
+      "recurring_forces": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "actor": {
+              "type": "string",
+              "title": "Person or faction",
+              "reference": {
+                "targets": [
+                  {
+                    "fileTypeSlug": "character"
+                  },
+                  {
+                    "fileTypeSlug": "faction"
+                  },
+                  {
+                    "fileTypeSlug": "npc"
+                  }
+                ]
+              }
+            },
+            "purpose": {
+              "type": "string",
+              "title": "What this force wants",
+              "format": "textarea"
+            },
+            "connection": {
+              "type": "string",
+              "title": "Connection to the campaign question",
+              "format": "textarea"
+            }
+          }
+        },
+        "title": "Recurring people and factions"
+      },
+      "campaign_question": {
+        "type": "string",
+        "title": "Campaign question",
+        "format": "textarea",
+        "description": "A meaningful central question with several possible answers, not a prescribed ending."
+      },
+      "player_characters": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "title": "Player character",
+          "referencedFileTypeSlug": "character"
+        },
+        "title": "Player characters"
+      },
+      "starting_location": {
+        "type": "string",
+        "title": "Starting location",
+        "referencedFileTypeSlug": "location"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "aspectRatio": "video"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-frame",
+          "status",
+          "pk-frame"
+        ]
+      },
+      "tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "Overview",
+              "value": "overview"
+            },
+            {
+              "label": "Seasons",
+              "value": "seasons"
+            },
+            {
+              "label": "Threads",
+              "value": "threads"
+            },
+            {
+              "label": "People & details",
+              "value": "people"
+            }
+          ],
+          "bgColor": "transparent",
+          "className": "w-full relative z-10 pt-7 pb-3 px-7",
+          "defaultValue": "overview"
+        },
+        "children": [
+          "overview-panel",
+          "seasons-panel",
+          "threads-panel",
+          "people-panel"
+        ]
+      },
+      "hd-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "hero"
+        ]
+      },
+      "hd-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top-img",
+          "hd-plate"
+        ]
+      },
+      "stakes": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "stakes-gl",
+          "stakes-text"
+        ]
+      },
+      "status": {
+        "type": "Select",
+        "props": {
+          "label": "Campaign status",
+          "value": {
+            "$state": "/status"
+          },
+          "options": [
+            {
+              "label": "Draft",
+              "value": "draft"
+            },
+            {
+              "label": "Active",
+              "value": "active"
+            },
+            {
+              "label": "Resolved",
+              "value": "resolved"
+            },
+            {
+              "label": "Abandoned",
+              "value": "abandoned"
+            }
+          ]
+        },
+        "children": []
+      },
+      "pk-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "relative",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "pk-tabbar",
+          "tabs"
+        ]
+      },
+      "players": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "items": {
+            "$state": "/player_characters"
+          },
+          "label": "Player characters",
+          "columns": 2,
+          "fileTypeSlug": "character",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "premise": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "premise-gl",
+          "premise-text"
+        ]
+      },
+      "conflict": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "conflict-gl",
+          "conflict-text"
+        ]
+      },
+      "gm-notes": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "gm-notes-gl",
+          "gm-notes-text"
+        ]
+      },
+      "hd-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top",
+          "hd-mid",
+          "hd-bottom"
+        ]
+      },
+      "hd-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-title"
+        ]
+      },
+      "hd-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Campaign",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "pk-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "pk-wrap",
+          "pk-bottom"
+        ]
+      },
+      "question": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "question-gl",
+          "question-text"
+        ]
+      },
+      "force-row": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "force-row-gl",
+          "force-actor",
+          "force-purpose",
+          "force-connection"
+        ]
+      },
+      "hd-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-tabbar": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e5dbb2f-f5f8-43e3-be4f-f0e00aa5ea48",
+          "className": "absolute inset-x-0 top-0 h-16 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "stakes-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "stakes-gl-text"
+        ]
+      },
+      "active-arc": {
+        "type": "Select",
+        "props": {
+          "label": "Active major Arc",
+          "value": {
+            "$state": "/active_arc"
+          },
+          "fileTypeSlug": "arc"
+        },
+        "children": []
+      },
+      "anchor-row": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "anchor-row-gl",
+          "anchor-character",
+          "anchor-text"
+        ]
+      },
+      "force-rows": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/recurring_forces"
+        },
+        "children": [
+          "force-row"
+        ]
+      },
+      "hd-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "premise-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "premise-gl-text"
+        ]
+      },
+      "season-row": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "season-row-gl",
+          "season-number",
+          "season-focus",
+          "season-central_question",
+          "season-expected_change",
+          "season-provisional_climax",
+          "season-status"
+        ]
+      },
+      "thread-key": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "key"
+          },
+          "variant": "code"
+        },
+        "children": []
+      },
+      "thread-row": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "thread-row-gl",
+          "thread-key",
+          "thread-question",
+          "thread-connection",
+          "thread-next_sign",
+          "thread-status"
+        ]
+      },
+      "anchor-rows": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/player_anchors"
+        },
+        "children": [
+          "anchor-row"
+        ]
+      },
+      "anchor-text": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "anchor-text-gl",
+          "anchor-text-text"
+        ]
+      },
+      "author-fold": {
+        "type": "Collapsible",
+        "props": {
+          "title": "GM / author planning",
+          "defaultOpen": false
+        },
+        "children": [
+          "seed-template",
+          "gm-notes"
+        ]
+      },
+      "conflict-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "conflict-gl-text"
+        ]
+      },
+      "description": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "description-gl",
+          "description-text"
+        ]
+      },
+      "force-actor": {
+        "type": "Select",
+        "props": {
+          "label": "Person or faction",
+          "value": {
+            "$item": "actor"
+          },
+          "fileTypeSlugs": [
+            "character",
+            "faction",
+            "npc"
+          ]
+        },
+        "children": []
+      },
+      "forces-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "forces-card-gl",
+          "force-rows"
+        ]
+      },
+      "gm-notes-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "gm-notes-gl-text"
+        ]
+      },
+      "question-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "question-gl-text"
+        ]
+      },
+      "season-rows": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "key": "season",
+          "statePath": "/season_outline"
+        },
+        "children": [
+          "season-row"
+        ]
+      },
+      "stakes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/stakes"
+          }
+        },
+        "children": []
+      },
+      "start-place": {
+        "type": "Select",
+        "props": {
+          "label": "Starting location",
+          "value": {
+            "$state": "/starting_location"
+          },
+          "fileTypeSlug": "location"
+        },
+        "children": []
+      },
+      "thread-rows": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "key": "key",
+          "statePath": "/open_threads"
+        },
+        "children": [
+          "thread-row"
+        ]
+      },
+      "anchors-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "anchors-card-gl",
+          "anchor-rows"
+        ]
+      },
+      "force-row-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "force-row-gl-text"
+        ]
+      },
+      "people-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "players",
+          "start-place",
+          "anchors-card",
+          "forces-card",
+          "author-fold"
+        ]
+      },
+      "premise-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/premise"
+          }
+        },
+        "children": []
+      },
+      "season-focus": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "season-focus-gl",
+          "season-focus-text"
+        ]
+      },
+      "season-guide": {
+        "type": "Text",
+        "props": {
+          "text": "Each Season frames a major phase. Keep later phases provisional; level progression does not decide a story outcome.",
+          "variant": "muted"
+        },
+        "children": []
+      },
+      "seasons-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "seasons-card-gl",
+          "season-guide",
+          "season-rows"
+        ]
+      },
+      "threads-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "threads-card-gl",
+          "thread-rows"
+        ]
+      },
+      "anchor-row-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "anchor-row-gl-text"
+        ]
+      },
+      "conflict-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/central_conflict"
+          }
+        },
+        "children": []
+      },
+      "force-purpose": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "force-purpose-gl",
+          "force-purpose-text"
+        ]
+      },
+      "gm-notes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/gm_notes"
+          }
+        },
+        "children": []
+      },
+      "question-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/campaign_question"
+          }
+        },
+        "children": []
+      },
+      "season-number": {
+        "type": "Stepper",
+        "props": {
+          "max": 4,
+          "min": 1,
+          "label": "Season",
+          "value": {
+            "$item": "season"
+          }
+        },
+        "children": []
+      },
+      "season-row-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "season-row-gl-text"
+        ]
+      },
+      "season-status": {
+        "type": "Select",
+        "props": {
+          "label": "Phase status",
+          "value": {
+            "$item": "status"
+          },
+          "options": [
+            {
+              "label": "Prepared",
+              "value": "prepared"
+            },
+            {
+              "label": "Active",
+              "value": "active"
+            },
+            {
+              "label": "Resolved",
+              "value": "resolved"
+            },
+            {
+              "label": "Diverged",
+              "value": "diverged"
+            }
+          ]
+        },
+        "children": []
+      },
+      "seasons-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "seasons-card"
+        ]
+      },
+      "seed-template": {
+        "type": "Toggle",
+        "props": {
+          "label": "Prepared, unbound template",
+          "value": {
+            "$state": "/seed_template"
+          },
+          "variant": "checkbox"
+        },
+        "children": []
+      },
+      "thread-row-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "thread-row-gl-text"
+        ]
+      },
+      "thread-status": {
+        "type": "Select",
+        "props": {
+          "label": "Thread status",
+          "value": {
+            "$item": "status"
+          },
+          "options": [
+            {
+              "label": "Open",
+              "value": "open"
+            },
+            {
+              "label": "Resolved",
+              "value": "resolved"
+            },
+            {
+              "label": "Abandoned",
+              "value": "abandoned"
+            }
+          ]
+        },
+        "children": []
+      },
+      "threads-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "threads-card"
+        ]
+      },
+      "anchor-text-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "anchor-text-gl-text"
+        ]
+      },
+      "description-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-gl-text"
+        ]
+      },
+      "forces-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "forces-card-gl-text"
+        ]
+      },
+      "overview-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "description",
+          "premise",
+          "question",
+          "conflict",
+          "stakes",
+          "active-arc"
+        ]
+      },
+      "stakes-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Long-term stakes",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "anchors-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "anchors-card-gl-text"
+        ]
+      },
+      "premise-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Campaign premise",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "season-focus-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "season-focus-gl-text"
+        ]
+      },
+      "seasons-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "seasons-card-gl-text"
+        ]
+      },
+      "thread-question": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "thread-question-gl",
+          "thread-question-text"
+        ]
+      },
+      "threads-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "threads-card-gl-text"
+        ]
+      },
+      "anchor-character": {
+        "type": "Select",
+        "props": {
+          "label": "Character",
+          "value": {
+            "$item": "character"
+          },
+          "fileTypeSlug": "character"
+        },
+        "children": []
+      },
+      "anchor-text-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "anchor"
+          }
+        },
+        "children": []
+      },
+      "conflict-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Central conflict",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "force-connection": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "force-connection-gl",
+          "force-connection-text"
+        ]
+      },
+      "force-purpose-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "force-purpose-gl-text"
+        ]
+      },
+      "gm-notes-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "GM planning notes — contains spoilers",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "question-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Campaign question",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "thread-next_sign": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "thread-next_sign-gl",
+          "thread-next_sign-text"
+        ]
+      },
+      "force-row-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Recurring force",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "season-focus-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "focus"
+          }
+        },
+        "children": []
+      },
+      "thread-connection": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "thread-connection-gl",
+          "thread-connection-text"
+        ]
+      },
+      "anchor-row-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Player anchor",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "force-purpose-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "purpose"
+          }
+        },
+        "children": []
+      },
+      "season-row-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Season / major Arc",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "thread-question-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "thread-question-gl-text"
+        ]
+      },
+      "thread-row-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Open story thread",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "anchor-text-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Accepted dream, attachment or commitment",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "description-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Description",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "force-connection-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "force-connection-gl-text"
+        ]
+      },
+      "forces-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Recurring people and factions",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "thread-next_sign-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "thread-next_sign-gl-text"
+        ]
+      },
+      "anchors-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Player anchors",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "season-focus-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Major phase focus",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "seasons-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Season outline",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "thread-connection-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "thread-connection-gl-text"
+        ]
+      },
+      "thread-question-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "question"
+          }
+        },
+        "children": []
+      },
+      "threads-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Open story threads",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "force-connection-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "connection"
+          }
+        },
+        "children": []
+      },
+      "force-purpose-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "What this force wants",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "thread-next_sign-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "next_sign"
+          }
+        },
+        "children": []
+      },
+      "season-expected_change": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "season-expected_change-gl",
+          "season-expected_change-text"
+        ]
+      },
+      "thread-connection-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "connection"
+          }
+        },
+        "children": []
+      },
+      "season-central_question": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "season-central_question-gl",
+          "season-central_question-text"
+        ]
+      },
+      "thread-question-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Unanswered question",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "force-connection-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Connection to the campaign question",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "thread-next_sign-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Next discoverable sign",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "season-expected_change-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "season-expected_change-gl-text"
+        ]
+      },
+      "season-provisional_climax": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "season-provisional_climax-gl",
+          "season-provisional_climax-text"
+        ]
+      },
+      "thread-connection-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Connection to the campaign",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "season-central_question-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "season-central_question-gl-text"
+        ]
+      },
+      "season-expected_change-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "expected_change"
+          }
+        },
+        "children": []
+      },
+      "season-central_question-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "central_question"
+          }
+        },
+        "children": []
+      },
+      "season-provisional_climax-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "season-provisional_climax-gl-text"
+        ]
+      },
+      "season-expected_change-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "What could change",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "season-provisional_climax-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "provisional_climax"
+          }
+        },
+        "children": []
+      },
+      "season-central_question-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Season question",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "season-provisional_climax-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Possible climax",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Premium modern One Piece pirate-adventure anime illustration with controlled bold black ink, rich cel-shading, restrained painted transitions, tactile matte materials and coherent directional lighting. Use a strong central silhouette, clear focal hierarchy and cinematic depth, readable in a square profile crop. Create expansive key art expressing the campaign's central promise, recurring forces and sense of a larger journey. Favor a strong foreground anchor leading toward several related layers of the wider world, all within one coherent cinematic scene. Use emotionally vivid light, deep atmospheric perspective and a palette appropriate to the campaign's actual premise. For an unbound planning template, keep the image open-ended and inviting. A vessel or small anonymous party may provide scale when relevant, but do not impose a famous crew, existing hero, predetermined destination or ending. Convey the scope of an ongoing story rather than one combat, literal planning board, journal or world map. Preserve the actual designs, colors and details described by the entry. No title, captions, UI frame, watermark, external branding or flat parchment-map background. Canonical in-world insignia may appear when relevant",
+  "showCoverImage": true,
+  "creationFlow": null
+}

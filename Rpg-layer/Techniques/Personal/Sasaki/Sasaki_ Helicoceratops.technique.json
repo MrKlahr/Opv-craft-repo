@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-2d2e-7490-8239-9b36bec52ac1"
+  },
+  "key": "sasaki-helicoceratops",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Sasaki: Helicoceratops",
+  "owner": {
+    "slug": "sasaki",
+    "referenceId": "019faa6e-0abb-7d94-8c2c-82a7458f80bc",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nWhirlwind: attacks every enemy in the user's Zone of Control.\n\nRanged: targets up to 6 spaces away; can reach Flying targets.\n\nDestruction: objects lose 4 extra durability.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "ryu-ryu-no-mi-model-triceratops",
+      "referenceId": "019fae87-6d3e-72af-a456-d61c2ecfc29e",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "whirlwind-attack",
+      "rank": 1
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 3
+    },
+    {
+      "key": "destruction",
+      "rank": 2
+    }
+  ],
+  "core_power": 21,
+  "damage_type": "slash",
+  "description": "He spins his bladed frill like a rotor, flies, and shreds everything around him.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Spinning flight attack that hits all around and at range.\n\n**How to use it:** Spend your Attack for the turn and 50 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 192 + your Strength attack score, minus each target's Defense.\n- Whirlwind: attacks every enemy in the user's Zone of Control.\n- Ranged: targets up to 6 spaces away; can reach Flying targets.\n- Destruction: objects lose 4 extra durability.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 21.",
+  "source_page": 94,
+  "requirements": "Sasaki must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/861a8ddf-d785-46fc-b457-39c3dd0ed98f"
+  }
+}

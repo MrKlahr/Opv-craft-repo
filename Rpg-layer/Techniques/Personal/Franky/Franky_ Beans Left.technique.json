@@ -1,0 +1,49 @@
+{
+  "$craft": {
+    "referenceId": "01a25a3c-1af5-776c-8a36-52bae48628be"
+  },
+  "key": "franky-beans-left",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Franky: Beans Left",
+  "owner": {
+    "slug": "franky",
+    "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 8 spaces.\n\nHits up to 4 different targets.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "cyborg-body",
+      "referenceId": "01a1b667-e60f-7438-a24d-90f956f76cc2",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    }
+  ],
+  "core_power": 10,
+  "damage_type": "pierce",
+  "description": "Franky flips his left hand open at the wrist and sprays a burst of small shot from the barrel inside the arm. Shown at Enies Lobby.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Franky flips his left hand open at the wrist and sprays a burst of small shot from the barrel inside the arm. Shown at Enies Lobby.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- A burst of shot from the left arm rakes several foes at range.\n- Range: 8 spaces.\n- Hits up to 4 different targets.\n",
+  "source_page": 80,
+  "requirements": "Franky's Cyborg Body; the learned row supplies personal Core Power.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move from before the timeskip (Enies Lobby). Technique Level 14 (Core Power 10, Modifier levels 4), built for Franky at level 16.",
+  "minimum_core_power": 1
+}

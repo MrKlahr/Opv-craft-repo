@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f501d-1b08-7658-9fc8-2ac35e059b53"
+  },
+  "key": "black-world",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Black World",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/37628566-41c7-4a45-bea1-3f47e5754811"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nThe affected spaces become dark terrain for the battle; use normal visibility penalties, not disadvantage.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "yami-yami-no-mi-dark-dark-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-9960cfc2dd58",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "darkness-zone",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "crush",
+  "description": "Blackbeard spreads his arms and an expanding sphere of absolute darkness erupts around him, swallowing light, sound, and hope. Everything caught inside is crushed by gravitational force and blinded by the void.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Blackbeard spreads his arms and an expanding sphere of absolute darkness swallows light and hope, crushing and blinding whatever it touches.\n\n**How to use it:** Spend your Attack for the turn and 10 Stamina. It bursts in a radius 1 square around a target.\n\n**The details:**\n- Roll d10 + Aura (Spirit) vs each target's defense. Damage: 35 + your Spirit attack score, minus Resistance. Min 0.\n- Allies in the blast are caught too.\n- The space becomes dark terrain for the rest of the battle, with the usual visibility penalties.\n\n**Good to know:** Stamina is spent even if it misses. Requires the Yami Yami no Mi (Dark-Dark Fruit).",
+  "source_page": 80,
+  "requirements": "Requires actual access to Yami Yami no Mi (Dark-Dark Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

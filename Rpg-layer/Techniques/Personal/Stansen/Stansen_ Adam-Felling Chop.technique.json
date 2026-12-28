@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "01a1f047-6040-763c-9a17-4435f163a17c"
+  },
+  "key": "stansen-adam-felling-chop",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Stansen: Adam-Felling Chop",
+  "owner": {
+    "slug": "stansen",
+    "referenceId": "019fb3bb-4abe-72d8-8b02-b3b2c6b5e0cb",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nHits everyone in a line of 6 spaces.\n\nA hit Launches the target.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "launching-attack",
+      "rank": 1
+    }
+  ],
+  "core_power": 17,
+  "damage_type": "slash",
+  "description": "Stansen swings his Elbaf war axe in the long, level stroke he uses to fell Adam trees, cleaving a line and sending everyone in it flying.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Stansen swings his Elbaf war axe in the long, level stroke he uses to fell Adam trees, cleaving a line and sending everyone in it flying.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Hits everything in a 6-space line, targets hit are sent flying.\n- Hits everyone in a line of 6 spaces.\n- A hit Launches the target.\n",
+  "source_page": 80,
+  "requirements": "Stansen's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Personal Technique replacing Valor Melee Strike (18 Nov 2026). Same Technique level (22); Core Power paid for the effects.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/dabbbd4a-988a-400b-804a-377d38d4d1b3"
+  }
+}

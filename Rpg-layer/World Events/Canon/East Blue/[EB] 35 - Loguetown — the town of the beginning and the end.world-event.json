@@ -1,0 +1,148 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-bbc5-7528-92c4-fc90f39acc48",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 35 - Loguetown — the town of the beginning and the end",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d8dd421b-0841-4c74-b9d2-13291485a8a7"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve the parts of the convergence that actually occur, independently. Existing harbor authority is context, not a regional registration regime or a universal exit ban."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "loguetown",
+    "referenceId": "019eb7e7-9ae2-7394-b232-12a740834713",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 35,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Where Gold Roger was born and where he was executed. The last East Blue port before Reverse Mountain. Captain Smoker of the Marines awaits rookie pirates here. Buggy and Alvida seek revenge. Zoro acquires the cursed sword Sandai Kitetsu and Yubashiri from Ipponmatsu's shop.",
+  "predecessor": {
+    "slug": "eb-30-arlong-park-falls",
+    "referenceId": "019f8b77-bbab-73a0-9228-435f0aa47062",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Where Gold Roger was born and where he was executed. The last East Blue port before Reverse Mountain. Captain Smoker of the Marines awaits rookie pirates here. Buggy and Alvida seek revenge. Zoro acquires the cursed sword Sandai Kitetsu and Yubashiri from Ipponmatsu's shop.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 35,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve the parts of the convergence that actually occur, independently. Existing harbor authority is context, not a regional registration regime or a universal exit ban. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [],
+  "causes": [
+    {
+      "condition": "Each relevant crew or actor actually reaches Loguetown; missing participants do not get summoned.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 35 - Loguetown — the town of the beginning and the end; re-read Smoker, Tashigi, Buggy, Alvida, Roronoa Zoro, Ipponmatsu and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Smoker has available forces and knowledge of a target; Buggy/Alvida need an actual grudge, target lead and cooperation.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 35 - Loguetown — the town of the beginning and the end; re-read Smoker, Tashigi, Buggy, Alvida, Roronoa Zoro, Ipponmatsu and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Zoro’s sword acquisition requires a real visit, available swords, Ipponmatsu’s terms and acceptance; it is not part of compulsory arrival.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 35 - Loguetown — the town of the beginning and the end; re-read Smoker, Tashigi, Buggy, Alvida, Roronoa Zoro, Ipponmatsu and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "buggy-pirates",
+      "referenceId": "019efd64-77d2-77ac-a748-5a398a45bcd3",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "alvida-pirates",
+      "referenceId": "019f09fe-9d14-7730-a457-0f60b4ba5870",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Canon: Where Gold Roger was born and where he was executed.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Loguetown"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "buggy",
+        "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+        "fileTypeSlug": "character"
+      },
+      "to": "Loguetown"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "alvida",
+        "referenceId": "019f09fe-e64a-7bc8-9f77-3de3c26ac876",
+        "fileTypeSlug": "character"
+      },
+      "to": "Loguetown"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "smoker",
+      "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "tashigi",
+      "referenceId": "019f09f7-31e3-755c-88fb-30c942d05d1a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "buggy",
+      "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "alvida",
+      "referenceId": "019f09fe-e64a-7bc8-9f77-3de3c26ac876",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "zoro",
+      "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "ipponmatsu",
+      "referenceId": "019f2530-b124-73f0-a17a-e46de7ff3c23",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

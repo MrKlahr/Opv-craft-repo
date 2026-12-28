@@ -1,0 +1,99 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-79c7-73dc-ba5d-9f1f8eac5620",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[DRE] 885 - King Kong Gun",
+  "saga": "dressrosa",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8c98e9b5-9e0f-4311-a03f-e1448dabc5fa"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": null,
+  "authority": "canon",
+  "start_day": 885,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Luffy's final technique shatters Doflamingo's strings and drives him underground. A Warlord falls. The Birdcage vanishes. Dressrosa erupts in cheers. Forces: monkey-d-luffy, donquixote-doflamingo, seven-warlords-of-the-sea.",
+  "predecessor": {
+    "slug": "dre-885-gear-fourth-boundman",
+    "referenceId": "019f8b7c-75c3-7b98-8eae-e1ecd79b858b",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Luffy's final technique shatters Doflamingo's strings and drives him underground. A Warlord falls. The Birdcage vanishes. Dressrosa erupts in cheers. Forces: monkey-d-luffy, donquixote-doflamingo, seven-warlords-of-the-sea.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 885,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Luffy's final technique shatters Doflamingo's strings and drives him underground.",
+  "headline": "Dressrosa cheered as Doflamingo fell and the Birdcage vanished",
+  "ends_danger": [
+    "birdcage"
+  ],
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "doflamingo",
+        "referenceId": "019f387b-111f-7c10-ac6a-1e1e45b66882",
+        "fileTypeSlug": "character"
+      },
+      "to": "Impel Down"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "vergo",
+        "referenceId": "019f9f64-e39f-7609-b7ad-bebe27683695",
+        "fileTypeSlug": "character"
+      },
+      "to": "gone"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "dre-885-gear-fourth-boundman",
+      "referenceId": "019f8b7c-75c3-7b98-8eae-e1ecd79b858b",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "doflamingo",
+      "referenceId": "019f387b-111f-7c10-ac6a-1e1e45b66882",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "doflamingo",
+      "referenceId": "019f387b-111f-7c10-ac6a-1e1e45b66882",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "donquixote-family",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e9d76183339c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "seven-warlords-of-the-sea",
+      "referenceId": "019f3877-9116-7768-9d26-4e3c2c5cb694",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "019fbdd3-f600-7136-8081-e7d575cc5045"
+  },
+  "key": "kira-kira-diamond-body",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Kira Kira: Diamond Body",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f848fb78-c899-47f4-916a-23d58b83aefd"
+  },
+  "effect": "Support Action. Grant Iron Defense rank 1, Resistant rank 1 for three rounds including activation. The purchased grants cost 8 SP, so personal Core Power must be at least 4. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "kira-kira-no-mi-glint-glint-fruit",
+      "referenceId": "019fbdd3-f600-7136-8082-08887ee834a3",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 4,
+  "description": "The skin goes to brilliant, faceted stone. Blades stop being relevant.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Your skin hardens into brilliant, faceted stone — cutlery-grade diamond. Blades basically stop being relevant for a while.\n\n**How to use it:** Spend your Support action and 7 Stamina.\n\n**The details:**\n- Grants you Iron Defense rank 1 and Resistant rank 1 for 3 rounds (the round you activate plus the two after). Great against both physical and energy attacks.\n- Only works on yourself.\n- Costs Stamina once per use.\n\n**Good to know:** A new Boost replaces your old one; they don't stack. Needs your personal Core Power at 4 or higher. It's a timed protection, so pop it before the hits start flying.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Kira Kira no Mi (Glint-Glint Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 4
+}

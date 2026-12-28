@@ -1,0 +1,61 @@
+{
+  "$craft": {
+    "referenceId": "019f2704-6a53-7428-aaf1-bbe3e9ce5b5e",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Iron Mace",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/09c424ae-2ee9-45e9-9c25-fe065f08bfbb"
+  },
+  "notes": "",
+  "value": 150000,
+  "origin": "",
+  "rarity": "rare",
+  "weight": 16,
+  "category": "weapon",
+  "keywords": [
+    "power-weapon",
+    "signature"
+  ],
+  "valor_use": "Selecting the mace grants Powerful Blow: Damage Techniques gain the ability to reposition targets by 1 space, or extend an existing reposition by 1. Use the mace's real mass as the method of the learned strike.",
+  "item_level": 6,
+  "techniques": [
+    {
+      "slug": "bash",
+      "referenceId": "019f9e10-2b02-7609-850f-b568201f8ea2",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": true,
+  "damage_type": "crush",
+  "description": "A brutal iron mace — Alvida's signature weapon. The head is a jagged sphere of blackened iron, pitted and scarred from countless crushed hulls, shattered bones, and splintered deck planks. The haft is thick oak wrapped in worn leather, long enough for a two-handed grip. It weighs as much as a small cannonball and hits like one too. Slow to swing, but whatever it connects with doesn't get back up. The Iron Mace is less a weapon and more a statement: Alvida doesn't need finesse when she can flatten you.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "weapon_form": "heavy-blow",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "powerful-blow",
+        "referenceId": "9b3047ef-34be-5dbe-893c-f73f2b32f450",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "mace",
+    "heavy-impact",
+    "jagged-head"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Minor level 6: Powerful Blow 1 [6 SP]; 6/6 SP used.\n\nThe unusually heavy, jagged iron head has a distinctive displacement benefit instead of a generic damage die.\n\nReposition follows its actual rule and does not create an extra full damage application. The linked Bash's knockdown belongs to the learned Technique, not every touch of the iron head. Its reputation does not make a hit automatic or guarantee that a target cannot get up. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules.",
+  "unlocks_modifiers": [
+    "launching-attack"
+  ]
+}

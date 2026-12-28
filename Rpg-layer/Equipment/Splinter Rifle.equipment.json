@@ -1,0 +1,78 @@
+{
+  "$craft": {
+    "referenceId": "019f9092-1ac0-71cc-9c35-87b730216f92",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Splinter Rifle",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c759f5c5-368e-45b7-a902-72a8d7182dc9"
+  },
+  "notes": "",
+  "value": 150000,
+  "origin": "",
+  "rarity": "rare",
+  "weight": 4,
+  "category": "weapon",
+  "keywords": [
+    "shandian",
+    "heirloom",
+    "rifle",
+    "flame-dial",
+    "finesse-weapon",
+    "unique"
+  ],
+  "valor_use": "Select the 15-SP heirloom-rifle package: Physical Attacker 2 adds +9 physical Attack from no prior rank, and Ranged Weapon Wielder 2 adds three spaces to Ranged Techniques. Fire actual suitable sharpened vearth shards through the functioning Dial system rather than assuming gunpowder cartridges fit.",
+  "item_level": 8,
+  "techniques": [
+    {
+      "slug": "aimed-shot",
+      "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": true,
+  "damage_type": "pierce",
+  "description": "A Shandian weapon passed from father to son — a long-barreled rifle carved from cloud-hardened vearthwood, banded with brass and inlaid with obsidian splinters along the stock. It was custom-built by Zain's father for hunting sky serpents and piercing Divine Soldier armor at range. The firing mechanism uses a modified Flame Dial — not gunpowder — propelling a shard of sharpened vearth with enough force to punch through clay and iron. After the father's death, the rifle was stored away. It hasn't been fired in years. The obsidian inlay catches firelight like old blood.",
+  "is_template": false,
+  "power_class": "major",
+  "source_page": 117,
+  "weapon_form": "ranged-weapon",
+  "skill_grants": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "dial-propelled",
+    "requires-ammunition",
+    "heirloom"
+  ],
+  "mechanical_notes": "A modified Flame Dial propulsion system, hardened barrel and purpose-built armor-hunting role support increased projectile force and usable range.\n\nCampaign Valor equipment adaptation. Major level 8; 15/16 SP in the standard package. One of 16 SP remains unspent. Inspect and service a rifle that has not fired in years before treating it as functional. The profile does not ignore Defense, create ammunition or make Aimed Shot free; actual Piercing or other special effects require their own paid build. The selected item Skill package shares the enhancement source with a Boost; it is not added to every other worn item. Granted ranks merge with existing ranks and end when the item is unavailable or its special profile is suppressed.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "reload-limit"
+  ],
+  "unlocks_modifiers": [
+    "indirect-attack"
+  ]
+}

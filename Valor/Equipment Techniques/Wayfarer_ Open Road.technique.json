@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "403f568a-e72a-5950-9f15-507caf2ceb3a"
+  },
+  "key": "wayfarer-open-road",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Wayfarer: Open Road",
+  "image": {
+    "generation": {
+      "prompt": "High-contrast stylized manga finisher illustration of the Wayfarer Open Road technique in One Piece. A synced blade wielder slashes open a free lane forward, emerald wind parting everything in the road and opening a straight, unwinding path ahead. Against a pitch-black and charcoal void with explosive sumi-e black brush-ink splatter and jagged kinetic shockwave arcs, a single expansive burst of emerald wind arcs sweeps along the opened road. Ultra-bold black ink linework, dramatic chiaroscuro lighting, dark obsidian edges designed for an ability icon and widescreen banner.",
+      "status": "generating"
+    }
+  },
+  "effect": "Combine one Attack Action with the normal Move Action using Rush Attack rank 1. Move through enemies, ignoring their Zones of Control, then target all spaces moved through as printed. Resolve each attack with d10 + Dexterity and the legal defense, dealing 25 + Agility Attack before Defense on a hit. Pay 4 Stamina after Synchronization Limit. This cannot combine with Swift Step and grants neither teleportation nor an extra action.",
+  "limits": [
+    {
+      "key": "synchronization-limit",
+      "rank": 1,
+      "condition": "Requires the functional Wayfarer instance with synchronization at least 1.",
+      "stamina_reduction": 2
+    }
+  ],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [
+    {
+      "slug": "wayfarer-ego-weapon-template",
+      "referenceId": "efae595b-f904-5c82-8c00-191fcaa1cf00",
+      "fileTypeSlug": "equipment"
+    }
+  ],
+  "modifiers": [
+    {
+      "key": "rush-attack",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "damage_type": "weapon",
+  "description": "A Technique intrinsic to the noncanon Wayfarer Ego Weapon template. It becomes usable only through the actual wielded item and its synchronization.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You dash across the battlefield with the Wayfarer, striking every enemy you pass.\n\n**How to use it:** Spend your Attack for the turn (combined with your normal Move action) and 4 Stamina. Requires Synchronization 1. This uses the Rush Attack modifier.\n\n**The details:**\n- Move through enemies, ignoring their Zone of Control [the squares beside them that normally slow you down]. Hit each enemy you move past.\n- Roll d10 + Dexterity for each target; each rolls to defend separately.\n- Damage on a hit: 25 + your [Agility] attack score, minus the target's Defense.\n\n**Good to know:** It can't combine with Swift Step, and it doesn't teleport you or grant an extra action. Watch out for moving into danger.",
+  "source_page": 119,
+  "requirements": "Intrinsic item access only. Wield the actual functional Wayfarer instance and meet synchronization 1. Item-granted access does not spend permanent PC TP or a personal Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Noncanon static Ego Weapon level-4 example. Authored Technique Level 4; Synchronization Limit rank 1 reduces Stamina by 2. Its item Core Power is the authored value, not a free player purchase. No additional Weapon Requirement discount is applied.",
+  "minimum_core_power": 2
+}

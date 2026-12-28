@@ -1,0 +1,103 @@
+{
+  "$craft": {
+    "referenceId": "01a1a899-d536-74e8-aa9d-de70b6c84423"
+  },
+  "name": "White Berets",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/826af40c-39c5-4bc9-8eb3-9cd85f9203dd",
+    "generation": {
+      "prompt": "A squad of White Berets, Skypiea’s agile uniformed police, surges into a low-angle action scene on Angel Island’s cloud-built streets. In the foreground, a stern officer in a crisp white beret and pale uniform lunges forward, flinging a capture net as luminous Milky Dial cloud ribbons coil around the target; two fellow officers charge close behind through swirling vapor and kicked-up dust. Show compact, athletic builds, alert faces, practical restraint gear, and a determined but nonlethal law-enforcement demeanor. Dynamic three-quarter view, strong readable silhouettes, dramatic foreshortening, no guns. Dark high-end anime illustration with bold black ink linework, rich cel-shading, smoky indigo shadows, muted ivory and cool blue-gray palette, sharp dramatic highlights, subtle action strokes and glowing impact sparks.",
+      "status": "success",
+      "startedAt": "2026-11-04T22:09:43.199Z",
+      "finishedAt": "2026-11-04T22:10:08.396Z"
+    }
+  },
+  "level": 8,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Opens by citing the exact Class of crime, demanding heavy Extol fines, and attempting to contain suspects with Milky Dial cloud ribbons and capture nets rather than lethal force. If resisted, they escalate offender status step-by-step toward Upper Yard deportation.",
+  "keywords": [
+    "skypiea",
+    "white-berets",
+    "angel-island",
+    "police",
+    "gods-army"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 4,
+    "mind": 5,
+    "spirit": 4,
+    "agility": 8,
+    "strength": 7
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "white-berets-jet-ski-ram",
+        "referenceId": "01a1f047-6040-763c-9a17-b5fbc0218624",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "net-toss",
+        "referenceId": "019efb90-b4e0-7884-8926-429ca7bb31d5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Skypiea's uniformed law enforcement unit, commanded by Captain McKinley on Angel Island. Dressed in white berets and crisp patrol uniforms, they ride Jet Skis and Milky Dial cloud-roads to police Blue Sea 'illegal immigrants' and enforce the eleven classes of Skypiean law before infractions escalate to the Upper Yard and draw Enel's judgment.",
+  "disposition": "By-the-book — strict and procedural on the surface, though ultimately motivated by keeping Angel Island peaceful and out of Enel's crosshairs.",
+  "default_count": 3,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "angel-island",
+      "referenceId": "019f4e07-d0de-78ac-8f6b-7d660a008e6b",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "upper-yard",
+      "referenceId": "019f4e07-f9e0-7224-bb4a-5719ba66dc60",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "skypiea",
+      "referenceId": "01a1f470-139e-727f-9bb8-b95a9027bd0b",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

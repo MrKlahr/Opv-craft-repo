@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-c51204395fd7"
+  },
+  "name": "Western Family Soldier",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/85d08b2a-3e1e-4a79-8df0-3a69d5093a69"
+  },
+  "level": 10,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Professional, unhurried, and will not act without instruction. Fights to a contract and stops when it ends.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "western-family-soldier-family-business-beatdown",
+        "referenceId": "01a1f047-6040-763c-9a17-ad30a9ddf9f6",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Hired muscle of one of the five criminal houses of the West Blue, working under a truce he does not understand and would not break.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "five-great-families-of-the-west-gathering-mansion",
+      "referenceId": "019f871b-b551-7c00-bf1d-75fdf3b97bf6",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

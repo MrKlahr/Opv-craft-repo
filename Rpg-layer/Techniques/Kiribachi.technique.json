@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f09fa-f321-7104-be93-61bb6534b1d4"
+  },
+  "key": "kiribachi",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Kiribachi",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bc5bc5b-04fa-4887-8e11-728bc76c3fd8"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "slash",
+  "description": "Arlong's signature technique using his kiribachi — a massive saw-blade sword shaped like a shark's tooth. He swings it in a devastating arc, cleaving through stone and steel alike. This weapon embodies his philosophy: sharks are the strongest creatures in the sea.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Arlong's signature move with his kiribachi — a huge saw-blade sword shaped like a shark's tooth. He swings it in a devastating arc that cleaves through stone and steel, embodying his belief that sharks are the strongest in the sea.\n\n**How to use it:** Spend your Attack action and 12 Stamina.\n\n**The details:**\n- The swing is a line 4 squares long from you, plus a 1-square splash around that line.\n- Everyone in the area (allies included) gets hit and may defend. Flying targets can be hit.\n- Roll d10 + Muscle (Strength) against each target; you win ties.\n- Each hit deals 45 + your Strength attack score physical damage, minus their Defense.\n\n**Good to know:** Aim it so your friends aren't in the line of fire — they get clipped too. Pay the Stamina even if some targets dodge.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

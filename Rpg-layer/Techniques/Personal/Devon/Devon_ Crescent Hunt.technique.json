@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2b-75a4-833c-48d06d45be19"
+  },
+  "key": "devon-crescent-hunt",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Devon: Crescent Hunt",
+  "owner": {
+    "slug": "devon",
+    "referenceId": "019f9f64-e39f-7609-b7ac-9cc1fcdf22ee",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nMultiple Targets: up to 5 different targets; never the same target twice.\n\nAccurate: +2 to attack rolls.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "inu-inu-no-mi-model-nine-tailed-fox",
+      "referenceId": "019f9f64-e39f-7609-b7ae-302721c5e2c7",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 3
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 16,
+  "damage_type": "slash",
+  "description": "Nine tails flash under a crescent moon and the hunter takes everyone she wants. (invented)",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Dashes through and hits up to 3 targets with a sure strike. (invented)\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 152 + your Agility attack score, minus each target's Defense.\n- Multiple Targets: up to 5 different targets; never the same target twice.\n- Accurate: +2 to attack rolls.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 16.",
+  "source_page": 94,
+  "requirements": "Devon must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Rush Attack removed (not allowed with Line, Multiple Targets or Ranged); Core Power +1 keeps the same Technique level.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e51ce588-2923-4233-87df-230929b100f1"
+  }
+}

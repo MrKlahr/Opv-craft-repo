@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019fbdd3-f600-7136-8081-ebac8aa8d661"
+  },
+  "key": "moa-moa-hundredfold-shot",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Moa Moa: Hundredfold Shot",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ec64aebe-152a-49c5-854d-8274510a3c41"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 8 spaces.\n\nOn a hit, move the target up to 2 spaces. Collisions apply the printed Reposition Damage Increment rules; ordinary damage is not rolled again.\n\nAll targeted ground becomes Rough Terrain for the rest of the battle. This is a paid Season 2 modifier.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "moa-moa-no-mi-more-more-fruit",
+      "referenceId": "019fbdd3-f601-74d3-be79-81d99bab4042",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "reposition",
+      "rank": 1
+    },
+    {
+      "key": "terrain-disruption",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "crush",
+  "description": "Something small he was holding arrives very large. The trajectory was always going to be fine; the size was the surprise.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You take something small and fling it very large at a target, dropping a huge blow on them from across the field.\n\n**How to use it:** Spend your Attack for the turn and 12 Stamina.\n\n**The details:**\n- Range 8 squares.\n- Roll d10 + Agility; on a hit, damage is 45 + your Agility attack score, minus the target's Defense.\n- The target is knocked back up to 2 squares; a bad collision can add extra hurt.\n- The ground where it lands turns into rough terrain for the rest of the battle.\n\n**Good to know:** Pay the Stamina even on a miss. Needs the More-More Fruit; swimming weakness still applies.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Moa Moa no Mi (More-More Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

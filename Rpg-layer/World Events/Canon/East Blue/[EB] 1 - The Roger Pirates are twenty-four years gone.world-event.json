@@ -1,0 +1,60 @@
+{
+  "$craft": {
+    "referenceId": "019fa38e-eb8c-77cf-b1e6-1043162e5d39",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 1 - The Roger Pirates are twenty-four years gone",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/05d245f0-c5e0-4804-b361-22464850fe07"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve as an acknowledgment of history with no new death, faction action, recruitment or movement."
+    }
+  ],
+  "location": {
+    "slug": "loguetown",
+    "referenceId": "019eb7e7-9ae2-7394-b232-12a740834713",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 1,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Keeps the Roger Pirates permanently inactive. The faction exists as a record of who knows what, not as a force that takes turns. Rayleigh is on Sabaody, Crocus is at the Twin Capes, Shanks and Buggy captain their own crews — none of them acts as a Roger Pirate.",
+  "description": "A standing fact rather than an event: the crew that reached the end of the Grand Line disbanded a year before its captain was executed, and has never sailed since.",
+  "source_notes": "Original story (canon, not this game): Keeps the Roger Pirates permanently inactive. The faction exists as a record of who knows what, not as a force that takes turns. Rayleigh is on Sabaody, Crocus is at the Twin Capes, Shanks and Buggy captain their own crews — none of them acts as a Roger Pirate.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 1,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve as an acknowledgment of history with no new death, faction action, recruitment or movement. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [],
+  "causes": [
+    {
+      "condition": "Roger’s execution and the crew’s prior disbanding remain established history.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 1 - The Roger Pirates are twenty-four years gone; re-read Gol D. Roger, Silvers Rayleigh, Crocus, Shanks, Buggy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "The surviving former members act through their current lives and affiliations, not a resurrected Roger Pirates command.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 1 - The Roger Pirates are twenty-four years gone; re-read Gol D. Roger, Silvers Rayleigh, Crocus, Shanks, Buggy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "roger-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ae-06ed127abf12",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "subject": {
+    "slug": "gold-roger",
+    "referenceId": "01a236bf-f44a-715a-8ba4-b4cbf2532c7c",
+    "fileTypeSlug": "npc"
+  }
+}

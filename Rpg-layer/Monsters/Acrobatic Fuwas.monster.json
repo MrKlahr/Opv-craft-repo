@@ -1,0 +1,95 @@
+{
+  "$craft": {
+    "referenceId": "019efb99-ebe6-7bf0-a7ff-d06591f94f6d"
+  },
+  "name": "Acrobatic Fuwas",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ec64308a-3db6-4e20-9ec7-d0e2f1302fb4"
+  },
+  "level": 2,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "They use coordinated aerial attacks — one flips over the target while another strikes from the side. They chain tumbling moves to stay mobile and avoid being pinned down. They target isolated opponents and flee from direct confrontations, preferring hit-and-run acrobatics.",
+  "keywords": [],
+  "npc_type": "swarm",
+  "attributes": {
+    "guts": 5,
+    "mind": 5,
+    "spirit": 5,
+    "agility": 6,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "acrobatic-fuwas-big-top-tumble",
+        "referenceId": "01a1f047-603f-77a8-a5cd-0afad0a1d5de",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "A troupe of nimble acrobats from the Buggy Pirates. Lithe, flexible performers with matching circus costumes featuring bold striped fabrics and gold buttons. They specialize in tumbling, flipping, and coordinated aerial maneuvers — treating every fight like a show.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "threatRank": "Minor",
+  "home": [
+    {
+      "slug": "orange-town",
+      "referenceId": "019ec250-2b79-7cdc-adc9-8c9867247eac",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

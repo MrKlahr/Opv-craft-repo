@@ -1,0 +1,225 @@
+{
+  "$craft": {
+    "referenceId": "019f75da-ac2d-7990-a9e1-4bb92b81f86b"
+  },
+  "boss": {
+    "slug": "iceburg",
+    "referenceId": "019f75dd-c54d-707c-bf51-9ce9d28f885a",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Build the finest ships that sail the Grand Line. Galley-La is the greatest shipbuilding company in the world, and Iceburg intends to keep it that way — through quality, integrity, and the sweat of the finest shipwrights on the sea.",
+  "name": "Galley-La Company",
+  "seat": {
+    "slug": "water-7",
+    "referenceId": "019ec250-5c8d-7e90-a921-e89e32bef5d1",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Build the finest ships that sail the Grand Line. Galley-La is the greatest shipbuilding company in the world, and Iceburg intends to keep it that way — through quality, integrity, and the sweat of the finest shipwrights on the sea.",
+      "status": "active",
+      "priority": "primary"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bd09aab7-0337-407c-acfc-9a25f6d04c63"
+  },
+  "notes": "",
+  "ships": [
+    {
+      "slug": "puffing-tom",
+      "referenceId": "01a19d31-36c3-7418-b1ae-76951571004c",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "Paradise"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "iceburg",
+        "referenceId": "019f75dd-c54d-707c-bf51-9ce9d28f885a",
+        "fileTypeSlug": "character"
+      },
+      "codename": "President Iceburg"
+    },
+    {
+      "member": {
+        "slug": "paulie",
+        "referenceId": "019f75de-a520-7204-8b49-09fd3cb6e30f",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Foreman Paulie"
+    },
+    {
+      "member": {
+        "slug": "lulu",
+        "referenceId": "019f75de-92d2-7398-b968-53a282455477",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Foreman Lulu"
+    },
+    {
+      "member": {
+        "slug": "tilestone",
+        "referenceId": "019f75de-eb74-7548-8001-6d3156386000",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Foreman Tilestone"
+    },
+    {
+      "member": {
+        "slug": "kaku",
+        "referenceId": "019f386a-2fbd-78dc-88f3-aad1a7b45e21",
+        "fileTypeSlug": "character"
+      },
+      "status": "deployed",
+      "codename": "Foreman Kaku — CP9 PLANT (unbeknownst to Galley-La)"
+    },
+    {
+      "member": {
+        "slug": "lucci",
+        "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+        "fileTypeSlug": "character"
+      },
+      "status": "deployed",
+      "codename": "Foreman Rob Lucci — CP9 PLANT (unbeknownst to Galley-La)"
+    },
+    {
+      "member": {
+        "slug": "kalifa",
+        "referenceId": "019f386b-1c95-7008-99f3-f45a8064a47b",
+        "fileTypeSlug": "character"
+      },
+      "status": "",
+      "codename": ""
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "purpose": "Build the finest ships that sail the Grand Line. Galley-La is the greatest shipbuilding company in the world, and Iceburg intends to keep it that way — through quality, integrity, and the sweat of the finest shipwrights on the sea.",
+  "flagship": {
+    "slug": "puffing-tom",
+    "referenceId": "01a19d31-36c3-7418-b1ae-76951571004c",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "galley-la-shipwright",
+      "referenceId": "019fae9e-2dc2-7676-be7e-5885fae6787f",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "",
+  "locations": [
+    {
+      "slug": "water-7",
+      "referenceId": "019ec250-5c8d-7e90-a921-e89e32bef5d1",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "relations": [
+    {
+      "note": "Tom's two apprentices divided his legacy — Dock One builds and the Family tears down. They brawl in public and cover for each other in private, and neither half will admit the other is family.",
+      "stance": "rival",
+      "faction": {
+        "slug": "franky-family",
+        "referenceId": "019f75db-115a-7528-a195-8835f2584d94",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Iceburg has suspected for years that the Government seeded spies in Water 7 and screens every hire; he does not know that three of his own staff — two of his best foremen and the woman at his office door — have been Cipher Pol agents for five years.",
+      "stance": "wary",
+      "faction": {
+        "slug": "cipher-pol",
+        "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Iceburg refused the Government the Pluton blueprints and knows no refusal ever closed a dossier; every official visitor to Water 7 is assumed to be looking for something.",
+      "stance": "wary",
+      "faction": {
+        "slug": "world-government",
+        "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A boy in a straw hat sailing a dinghy out of the East Blue is not a name at Dock One; that changes the first time a pirate crew needs a shipwright.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Iceburg is President and Mayor — all authority flows from him. Below him are the five foremen of Dock One, each managing a team of shipwrights. The foremen operate with significant autonomy on their projects but defer to Iceburg on matters of policy, pricing, and external relations.",
+  "reputation": "The pride of Water 7 — the finest shipwrights on the Grand Line. Galley-La is trusted, respected, and essential to the city's identity. Iceburg is beloved as both president and mayor.",
+  "description": "The greatest shipbuilding company in the world, headquartered in the canal city of Water 7. Galley-La's Dock One is where the finest ships are born — massive galleons, sleek cutters, and everything in between. Under President Iceburg's leadership, the company has grown into an institution that defines Water 7's economy and culture.\n\nThe five foremen of Dock One are the best shipwrights alive, each with their own unique specialty and fighting style. The company's reputation is built on quality and integrity — Iceburg refuses to build warships or take contracts that would bring harm to innocents.",
+  "threatLevel": "Developing",
+  "currentGoals": [],
+  "threat_level": "Developing",
+  "whatTheyKnow": "",
+  "authoring_notes": "",
+  "outsider_posture": "Neutral and professional. Visitors with legitimate shipwright business are customers first, while pirates receive prudent scrutiny. Iceburg and senior workers judge individuals by conduct rather than granting automatic trust or hostility.",
+  "publicReputation": "The pride of Water 7 — the finest shipwrights on the Grand Line. Galley-La is trusted, respected, and essential to the city's identity. Iceburg is beloved as both president and mayor.",
+  "posture_to_player": "Neutral and professional. The Straw Hats are potential customers. If they need ship repairs, Galley-La will provide them — for a fair price. Iceburg is suspicious of pirates by default, but he judges individuals on their character. If the crew proves themselves trustworthy, they may find allies here.",
+  "formation_condition": "",
+  "leadershipStructure": "Iceburg is President and Mayor — all authority flows from him. Below him are the five foremen of Dock One, each managing a team of shipwrights. The foremen operate with significant autonomy on their projects but defer to Iceburg on matters of policy, pricing, and external relations.",
+  "resource_beri": 400000000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "01a1a1bd-d7fa-7550-bc2a-2fe5efa41442",
+        "fileTypeSlug": "equipment",
+        "slug": "masterwork-shipwright-toolset"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "referenceId": "01a1a1bd-d7da-7c08-a74b-7d28072848ad",
+        "fileTypeSlug": "equipment",
+        "slug": "reinforced-keel-timber"
+      },
+      "quantity": 3
+    },
+    {
+      "item": {
+        "referenceId": "01a1a1bd-d810-7818-9b32-7c08686bf254",
+        "fileTypeSlug": "equipment",
+        "slug": "precision-steering-assembly"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "referenceId": "01a1a1bd-d7c3-75bc-b71c-be8be2dfacf3",
+        "fileTypeSlug": "equipment",
+        "slug": "heavy-cannon-breech"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "referenceId": "019fb390-3eeb-77dc-a9af-fece739111e0",
+        "fileTypeSlug": "equipment",
+        "slug": "shipwrights-leathers"
+      },
+      "quantity": 10
+    }
+  ],
+  "treasury_closed": true
+}

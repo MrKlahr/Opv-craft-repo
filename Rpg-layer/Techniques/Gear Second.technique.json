@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "01a230cf-1480-7204-a1c9-5315bab06206"
+  },
+  "key": "gear-second",
+  "core": "transformation",
+  "haki": false,
+  "mode": "technique",
+  "name": "Gear Second",
+  "effect": "Transformation, Support action, once per scene. Free from the Gear Second Skill: no Technique Points, no Ultimate slot. While transformed gain +1 to every Active Attribute and Physical Attacker rank 1, Sprinter rank 1. Lasts the scene unless ended early.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "gomu-gomu-no-mi-rubber-rubber-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-24331c9722d4",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 4,
+  "damage_type": "none",
+  "description": "Luffy pumps his legs and his blood races: pink, steaming skin and blows too fast to see.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Steam pours off you and you move too fast to follow.\n\n**How to use it:** Spend your Support action, once per scene. Run Transform with technique Gear Second and form Gear Second.",
+  "requirements": "The Gear Second Skill (Gomu Gomu no Mi, mastery tier 3).",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "damage_type_2": "none",
+  "catalogue_role": "template",
+  "adaptation_notes": "Kit model pilot (1 Dec 2026): granted free by the Skill Gear Second; Core Power follows the holder's level.",
+  "minimum_core_power": 4
+}

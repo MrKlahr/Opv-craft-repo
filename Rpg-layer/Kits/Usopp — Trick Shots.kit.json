@@ -1,0 +1,168 @@
+{
+  "$craft": {
+    "referenceId": "019fbf28-3f2b-7353-9b44-a0a808425212",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Usopp — Trick Shots",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b562f195-8ac7-4d92-a76c-e36486b3bc01"
+  },
+  "notes": "Personal signature Source, standing on top of the generic floor kit. A holder of this kit also holds the generic Marksman kit (marksman) — this kit supplies the trick-shot specialization, the generic kit supplies weapon handling, range discipline and its tiered Traits (agreed 2026: 'both, cross-linked'). Read both Kits' Traits only through the one-Source-per-Technique rule: a Technique names a single source.",
+  "access": "trained",
+  "traits": [],
+  "keywords": [],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "blizzard-star",
+      "referenceId": "019f3eb6-ca6c-72cc-b0bc-84b09c773034",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "jet-dial-shot",
+      "referenceId": "019f7065-bccf-75c0-94f8-46cf3a356c12",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "A slingshot, a satchel of pellets, and a great deal of nerve. Nothing here is strength; all of it is preparation and aim.",
+  "source_type": "fighting-style",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style.",
+  "weakness_text": "Everything about the trick shot is preparation and aim — there is no strength behind the slingshot to fall back on. Launched from a set position and caught off-guard at close quarters, the trick has no answer. The granted Feeble flaw reflects that physical frailty.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Land a shot that had to arc over cover and drop where it wasn't aimed.",
+      "unlocks": "Skill Curving Strikes (The Trick Angle); Proficiency (Legerdemain) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Beat a stronger opponent with preparation and aim alone — a slingshot against a fighter.",
+      "unlocks": "Skill Dirty Trick; Proficiency (Legerdemain) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Turn a front line into a rout with tricks rather than raw strength.",
+      "unlocks": "Skill Deeper Power (Mean Pellet); Proficiency (Legerdemain) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Be known as the captain whose shots out-think every enemy in the New World.",
+      "unlocks": "Skill Style Mastery (Usopp — Trick Shots)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Quick Aim"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Legerdemain"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "curving-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-cd594503ac02",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "The Trick Angle",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Legerdemain"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "dirty-trick",
+        "referenceId": "861cb30b-54bf-5712-aef1-1068942bb70e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Legerdemain"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Mean Pellet",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Legerdemain"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Usopp — Trick Shots",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "feeble",
+        "referenceId": "a273c03f-1272-5390-b8f5-e865056db311",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_damage_types": [
+    "fire"
+  ],
+  "unlocks_limits": [
+    "ammunition-limit",
+    "reload-limit"
+  ],
+  "unlocks_modifiers": [
+    "indirect-attack",
+    "chain-attack",
+    "line-variation"
+  ]
+}

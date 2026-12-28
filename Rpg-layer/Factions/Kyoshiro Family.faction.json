@@ -1,0 +1,178 @@
+{
+  "$craft": {
+    "referenceId": "019fb30f-d591-7460-821b-d8311db1ebfb"
+  },
+  "boss": {
+    "slug": "kyoshiro",
+    "referenceId": "019f9f64-e39f-7609-b7ac-bb640fce5abd",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Publicly: keep the Flower Capital paying, quiet and entertained on the Shogun’s behalf. Actually: convert twenty years of Orochi’s money into an army that will be standing on the wrong side of him when the day comes.",
+  "name": "Kyoshiro Family",
+  "seat": {
+    "slug": "red-light-district",
+    "referenceId": "01a189e8-8245-7a3c-9782-603bfdc3f4de",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Publicly: keep the Flower Capital paying, quiet and entertained on the Shogun’s behalf. Actually: convert twenty years of Orochi’s money into an army that will be standing on the wrong side of him when the day comes.",
+      "status": "active",
+      "priority": "primary"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8517c743-9e0a-4846-aa25-286557d8a911"
+  },
+  "notes": "MECHANICALLY: this is where Orochi’s military actually comes from. If the party ever expose Kyoshiro, this faction’s military does not vanish — it moves. Reassign it to the Kouzuki Family in the same pass and let the story resolve what a shogun with no soldiers does next.\n\nHOOK: Kyoshiro will visibly do something monstrous in front of the party, and it will be a lie. Do not soften it and do not wink at the table.\n\nAUDIT 2026-07-30.\n\nDENJIRO IS `face` HERE, overriding the `muscle` this roster previously forced on him (his own file says `intel`, which is the Nine Red Scabbards reading). Political income was zero while Make An Example costs 10 political.\n\nThe override is the whole point of the disguise. \"Kyoshiro\" is not a swordsman doing swordsman things — he is a loud, rich yakuza boss who owns the pleasure district and drinks with Orochi, and being pleasant company to a shogun for years IS the operation. That is a face by any definition. Kyoshiro-kaku carries the military column alone, which is what a bodyguard is for.\n\nTHE THREE READINGS OF THIS MAN ARE ALL CORRECT AND ALL DIFFERENT — `intel` on his file as Denjiro, `face` here as Kyoshiro, and whatever the Scabbards need when they rise. This is exactly what role overrides are for.\n\nRELATIONS SEEDED 2026-07-30. Every row here is traceable to something already written in this project — this faction’s own goal, description, posture or notes — rather than invented for the occasion. Rows are DIRECTIONAL: this is how this faction sees the other one, and the other file may say something completely different on purpose. These can shift during play, so treat the seed as a starting position rather than a fixed map.",
+  "ships": [
+    {
+      "slug": "habu-port-smuggling-junk",
+      "referenceId": "01a19d31-4cb5-7914-8a90-d8f649ca1dee",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "New World"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "kyoshiro",
+        "referenceId": "019f9f64-e39f-7609-b7ac-bb640fce5abd",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Boss Kyoshiro"
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "purpose": "Publicly: keep the Flower Capital paying, quiet and entertained on the Shogun’s behalf. Actually: convert twenty years of Orochi’s money into an army that will be standing on the wrong side of him when the day comes.",
+  "flagship": {
+    "slug": "habu-port-smuggling-junk",
+    "referenceId": "01a19d31-4cb5-7914-8a90-d8f649ca1dee",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "kyoshiro-family-soldier",
+      "referenceId": "019fb325-fd3f-7571-b939-a2a229aaef2c",
+      "fileTypeSlug": "monster"
+    },
+    {
+      "slug": "kyoshiro-family-thugs",
+      "referenceId": "01a232b0-c399-717d-b021-ae8a843f7b1e",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "",
+  "locations": [
+    {
+      "slug": "red-light-district",
+      "referenceId": "01a189e8-8245-7a3c-9782-603bfdc3f4de",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "flower-capital",
+      "referenceId": "019f9f64-e39f-7609-b7ae-b275142fb2ad",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "wano-country",
+      "referenceId": "019ec255-c367-7920-92eb-0a74958bed64",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "relations": [
+    {
+      "note": "Kyoshiro drinks with the shogun and runs his errands. Denjiro is inside that relationship for a reason.",
+      "stance": "vassal",
+      "faction": {
+        "slug": "kurozumi-family",
+        "referenceId": "019fb307-21a6-7dd4-9da1-23eaf6e9b566",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Twenty years of Orochi's treasury have been banked under a yakuza's name; the army it buys is pointed at Onigashima, and Hiyori has lived under this roof while it was built.",
+      "stance": "allied",
+      "faction": {
+        "slug": "kouzuki-family",
+        "referenceId": "019fafa8-dc8b-77d8-a4d6-5f7426505376",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Denjiro is one of the nine, wearing a dead man's face and waiting for the rally — he has kept the capital's night ready for them for twenty years.",
+      "stance": "allied",
+      "faction": {
+        "slug": "nine-red-scabbards",
+        "referenceId": "019f9f64-e39f-7609-b7ad-fd9a35947086",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The Emperor who burned Oden alive is why this disguise exists; every toast Kyoshiro raises to the Beasts is a lie and a countdown.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "beast-pirates",
+        "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Boss Kyoshiro at the top, absolutely, with no council and no consultation. Kaku commands the street, Suke commands the information, Kuni commands the money, and none of the three has ever met the other two’s full picture. That compartmentation looks like ordinary yakuza discipline. It is not — it is a cell structure, and only the boss holds all three threads.",
+  "reputation": "The most respectable criminals in Wano. The Flower Capital genuinely likes them: they keep the peace the Shogun’s law cannot, they pay for festivals, and the oiran district runs safely because they run it. Nobody outside the family has ever wondered why a yakuza family this large has never once lost a fight it did not choose to lose.",
+  "description": "The largest yakuza family in the Flower Capital of Wano, led by Boss Kyoshiro. Shogun Orochi funds it from his treasury to keep his capital quiet, and Kyoshiro serves as his trusted bodyguard. It is the only body of fighting men in Wano that Orochi believes he owns. He does not own it: Kyoshiro is Denjiro of the Nine Red Scabbards, who changed his face and name after Oden's death and has waited close to twenty years for the day of revenge.",
+  "threatLevel": "Developing",
+  "threat_level": "Developing",
+  "resource_beri": 40000000,
+  "resource_stash": [
+    {
+      "item": {
+        "slug": "yakuza-family-kimono",
+        "referenceId": "019fb390-3eeb-77dc-a9b0-1293e72c5e6a",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 10
+    },
+    {
+      "item": {
+        "slug": "katana",
+        "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 6
+    },
+    {
+      "item": {
+        "slug": "naginata",
+        "referenceId": "019fb3a7-d575-77a2-a0f8-f61b2d19bb08",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 4
+    },
+    {
+      "item": {
+        "slug": "rum-bottles-6",
+        "referenceId": "019f0cd1-bd15-7584-8866-4a7d2d11b49f",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 6
+    }
+  ],
+  "authoring_notes": "",
+  "outsider_posture": "Transactional and unhurried. The family does not care who an outside crew are until they cost it money or attention, at which point Kaku arrives with two men and a reasonable proposal. Kyoshiro himself will be courteous, generous, and will do something appalling in front of them at the first opportunity — on purpose.",
+  "publicReputation": "The most respectable criminals in Wano. The Flower Capital genuinely likes them: they keep the peace the Shogun’s law cannot, they pay for festivals, and the oiran district runs safely because they run it. Nobody outside the family has ever wondered why a yakuza family this large has never once lost a fight it did not choose to lose.",
+  "posture_to_player": "Transactional and unhurried. The family does not care who the party are until they cost it money or attention, at which point Kaku arrives with two men and a reasonable proposal. Kyoshiro himself will be courteous, generous, and will do something appalling in front of them at the first opportunity — on purpose.",
+  "formation_condition": "",
+  "leadershipStructure": "Boss Kyoshiro at the top, absolutely, with no council and no consultation. Kaku commands the street, Suke commands the information, Kuni commands the money, and none of the three has ever met the other two’s full picture. That compartmentation looks like ordinary yakuza discipline. It is not — it is a cell structure, and only the boss holds all three threads."
+}

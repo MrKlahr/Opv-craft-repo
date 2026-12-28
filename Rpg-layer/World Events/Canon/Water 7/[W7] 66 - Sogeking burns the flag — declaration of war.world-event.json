@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-ded8-7ac0-879d-63d511c93f9a",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[W7] 66 - Sogeking burns the flag — declaration of war",
+  "saga": "water-7",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/16572ba7-cfaf-4633-9e04-d6d9c7c7c25e"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": {
+    "slug": "usopp",
+    "referenceId": "019f139f-b33f-7bfc-aa8b-684d47d1f581",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "enies-lobby",
+    "referenceId": "019ec255-2865-7720-bda4-e1a6938959e7",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 66,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Usopp (as Sogeking) shoots the World Government flag from the Tower of Law. The Straw Hats declare war on the entire World Government for one crewmate. Forces: usopp, world-government.",
+  "predecessor": {
+    "slug": "w7-66-arrival-at-enies-lobby",
+    "referenceId": "019f8b7c-deca-7b38-bd00-7c028fe6c265",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Usopp (as Sogeking) shoots the World Government flag from the Tower of Law. The Straw Hats declare war on the entire World Government for one crewmate. Forces: usopp, world-government.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 66,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Usopp (as Sogeking) shoots the World Government flag from the Tower of Law.",
+  "headline": "The World Government's flag went up in flames over Enies Lobby",
+  "danger": {
+    "id": "lobby-picket",
+    "scale": "route",
+    "where": "water-7+enies-lobby",
+    "days": 2,
+    "chance": 3,
+    "threat": "Developing",
+    "starts": "happened",
+    "meet": "Marine cutters turn back ships trying to take fugitives off Enies Lobby",
+    "faction": "Marines"
+  },
+  "requires": [
+    {
+      "slug": "w7-66-arrival-at-enies-lobby",
+      "referenceId": "019f8b7c-deca-7b38-bd00-7c028fe6c265",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

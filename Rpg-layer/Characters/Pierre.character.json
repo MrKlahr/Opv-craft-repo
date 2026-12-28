@@ -1,0 +1,434 @@
+{
+  "$craft": {
+    "referenceId": "019f4e0a-f9d4-7024-acdb-6b872c14ef25"
+  },
+  "hp": 430,
+  "name": "Pierre",
+  "race": {
+    "slug": "animal",
+    "referenceId": "01a18c2f-b21a-73e4-9b4d-0cf6e24c3979",
+    "fileTypeSlug": "race"
+  },
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "oblivious",
+        "referenceId": "f6d20e94-f381-5858-970f-ea32d852c06b",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid pegasus",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-pegasus-pierre",
+        "referenceId": "01a1e485-acf2-729a-a6ed-c691b772e9de",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full horse",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-horse-pierre",
+        "referenceId": "01a1e485-ad17-7038-a0b9-6cdbfee2310a",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f08ef-9232-70ec-a63f-5162580bb444/images/ffaa2630-4ee4-47f4-80d0-e2b944102eee",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.1
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/daf5f99d-bf10-4bc7-acc8-25b5bf9e25ea"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f35fe821-f2d1-4c0b-8261-665ce85b5f85"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/098a7497-18ac-4fee-9d1d-c0c2faacaa37"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/94871bb7-1c8c-46c9-817d-7d9b96ffce0e"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/aeb252e6-6755-4e3f-bf2f-941d2e081574"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9151bc6c-c509-4d86-ba43-04ca4a311738"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1a722c40-be83-47f2-95a6-7103a0af20ef"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/890c40e5-2996-4589-a9c1-fd5906a29aed"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/343c2f0b-ad45-42b1-b0e5-328ad90db591"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/09e19ee3-6b0f-4d0e-95b4-1700a599d72e"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7b602dd7-c213-40b6-8de3-ea96c0c1a5a1"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/61ffaee5-d3cd-4efc-af0a-59f99305007e"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4f392627-6782-4259-8f9c-c1a6741a4b13"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a0f6540f-3369-46df-be0c-d1db6f5e4c99"
+  },
+  "level": 10,
+  "notes": "",
+  "valor": 0,
+  "bounty": 0,
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Flight (bird form and hybrid)",
+    "Aerial combat with mounted rider",
+    "Rapid transformation between bird, horse, and hybrid forms",
+    "Carrying passengers through the White Sea"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 3000,
+    "currency": "Beri"
+  },
+  "epithet": "The Sky Steed",
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "uma-uma-no-mi-model-horse",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-870d11b0514d",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 94,
+  "keywords": [
+    "skypiea",
+    "bird",
+    "zoan",
+    "uma-uma-no-mi-model-horse",
+    "pegasus",
+    "gan-fall",
+    "steed",
+    "horse (uma uma no mi - bird model)"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "sea-plums-provisions",
+        "referenceId": "019f1332-030f-7504-b856-589be7ab5720",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "sky-island-wing-cloak",
+        "referenceId": "019fb390-3eeb-77dc-a9b0-032ba04ab1da",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Circles the White Sea above Angel Island with Gan Fall on his back, watching for Enel's priests and for anyone below who needs rescuing.",
+  "appearance": "A large pink bird covered in red polka dots, with red horn-like ears, a yellow beak and bandages wrapped around his body. When transformed by the Uma Uma no Mi (Model: Horse), his body shifts — his neck thickens, his legs become equine, and he takes on the proportions of a winged horse. As a bird he is a large pink bird with red polka dots and a yellow beak; as a horse he keeps the pink polka-dot body, with a horse's face and white-feathered wings. Gan Fall rides him with a lance. Together, they are the Knight of the Sky.",
+  "attributes": {
+    "guts": 12,
+    "mind": 1,
+    "spirit": 9,
+    "agility": 13,
+    "strength": 17
+  },
+  "background": "A Southern Bird who ate the Uma Uma no Mi, Model: Horse — a Zoan-type Devil Fruit that allows him to transform into a horse (and horse-bird hybrid). He has been Gan Fall's companion for over a decade, carrying the former God through the White Sea as his loyal steed. Pierre is simple, loyal, and brave — he doesn't understand politics or divinity. He understands that Gan Fall is his friend, and friends protect each other.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "pierre-skyborne-trample",
+        "referenceId": "01a1f047-6040-763c-9a16-96ba570ae8e6",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pierre-rearing-hoof-launch",
+        "referenceId": "01a1f3d8-7ffa-717f-bcde-e02e7df9b1da",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "pierre-southern-bird-gale",
+        "referenceId": "01a1f3d8-7ffa-717f-bcde-e40ed57c4417",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "pierre-wingbeat-buffet",
+        "referenceId": "01a1f3d8-7ffa-717f-bcde-ea80db5be99c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pierre-diving-hoof-strike",
+        "referenceId": "01a1f3d8-7ffa-717f-bcde-ddf4df05fcc9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "Gan Fall's loyal steed — a bird who ate the Uma Uma no Mi (Model: Horse), allowing him to transform into a pegasus-like creature. Pierre is more than a mount; he's Gan Fall's partner and oldest friend. Together they soar through the White Sea as the Knight of the Sky, rescuing those who need help and vanishing before Enel's priests can find them.",
+  "factionTies": [
+    {
+      "slug": "skypiea-citizens",
+      "referenceId": "019f4e09-4a9c-7988-b2d4-8fe8fa7dec1e",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Simple, loyal, and pure-hearted. Pierre doesn't speak (he's a bird-horse) but communicates through body language and sounds. He's brave enough to charge into lightning and wise enough to trust Gan Fall's judgment. He likes apples. He doesn't understand why Enel is so mean.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "soldier",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "speech_manner": "A bird-horse: does not speak. Calls with a loud 'Pieee!' and shows his meaning through body language. Brave, loyal and fond of apples.",
+  "primaryFaction": {
+    "slug": "skypiea-citizens",
+    "referenceId": "019f4e09-4a9c-7988-b2d4-8fe8fa7dec1e",
+    "fileTypeSlug": "faction"
+  },
+  "temporary_effects": [],
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "relationships": [
+    {
+      "bond": "Steed and knight",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "gan-fall",
+        "referenceId": "019f4e0a-0125-7880-9006-2473cbe6013c",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Pierre carries Gan Fall wherever he is needed.",
+      "history": [
+        "The bird has carried him since he was god."
+      ],
+      "respect": 5,
+      "affection": 5,
+      "obligation": 4,
+      "name": "Gan Fall"
+    }
+  ],
+  "image_brief": {
+    "portrait_prompt": "Large magnificent bird with pink and white plumage, transformed into a pegasus-like winged horse. Loyal, sturdy, battle-ready. White cloud sky background."
+  },
+  "conversion_notes": "",
+  "condition_note": "Strong-winged and tireless; never far from his rider's call.",
+  "profile": {
+    "heightCm": 120,
+    "weightKg": 25,
+    "birth_year": 1512
+  },
+  "equipped": {
+    "worn": {
+      "slug": "sky-island-wing-cloak",
+      "referenceId": "019fb390-3eeb-77dc-a9b0-032ba04ab1da",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "uma-uma-no-mi-model-horse",
+        "referenceId": "019f9ec3-2370-75c8-a4c4-870d11b0514d",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 10: tier 2), 3 Dec 2026. Raised to 3: own form opens there."
+    }
+  ],
+  "own_kit": [
+    {
+      "kind": "element",
+      "key": "wind",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "taken-for-a-pet",
+        "referenceId": "01a2b82a-5bcf-7641-b628-f7ad5ae45166",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1jmr9x.19"
+  }
+}

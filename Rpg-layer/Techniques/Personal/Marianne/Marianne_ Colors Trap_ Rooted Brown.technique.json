@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1f3ba-f112-764d-8608-1ea3f6b9c7e9"
+  },
+  "key": "marianne-colors-trap-rooted-brown",
+  "core": "weaken",
+  "haki": false,
+  "mode": "technique",
+  "name": "Marianne: Colors Trap: Rooted Brown",
+  "owner": {
+    "slug": "miss-goldenweek",
+    "referenceId": "019f33b1-a119-7c84-ab8f-948fa21efa84",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Support Action. Oppose d10 + Intuition against a legal defense; attacker wins ties. On success grant Slow rank 2, Weak Physical Attacker rank 1, totaling 6 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 6. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "none",
+  "description": "A muddy brown stroke makes every limb feel heavy as wet clay: steps drag and blows land soft.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 2
+    },
+    {
+      "flaw": {
+        "slug": "weak-physical-attacker",
+        "referenceId": "e385be28-d449-552c-aa4e-0c291201f5cf",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** A muddy brown stroke makes every limb feel heavy as wet clay: steps drag and blows land soft.\n\n**How to use it:** Your Support action and Stamina.\n\n**The details:**\n- Weaken: Move -2 and Strength and Agility Attack -6 for everyone caught.\n- Affects everyone within 1 space of a point beside her; allies in the area are affected too.\n- Lasts until the end of her turn two turns after she uses it.\n",
+  "source_page": 81,
+  "requirements": "Marianne's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 6,
+  "catalogue_role": "personal",
+  "adaptation_notes": "New personal Weaken (19 Nov 2026 review): spends Marianne's unspent Technique Points, level 8.",
+  "minimum_core_power": 6
+}

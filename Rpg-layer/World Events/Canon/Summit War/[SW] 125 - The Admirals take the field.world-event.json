@@ -1,0 +1,128 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-fcbe-7e64-98c6-45c7399df7a7",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 125 - The Admirals take the field",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/15b88d1a-2171-4aea-a06d-832f8a147855"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Akainu, Aokiji, and Kizaru unleash the Marines' full Admiral power at Marineford."
+    }
+  ],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 125,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The Marines' three Admirals — Akainu / Sakazuki, Aokiji / Kuzan, Kizaru / Borsalino — unleash their full Devil Fruit power on the pirate forces. Absolute justice. Forces: marines, world-government.",
+  "predecessor": {
+    "slug": "sw-125-luffy-falls-from-the-sky",
+    "referenceId": "019f8b7c-fcae-71b4-b7a6-36882a182796",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The Marines' three Admirals — Akainu / Sakazuki, Aokiji / Kuzan, Kizaru / Borsalino — unleash their full Devil Fruit power on the pirate forces. Absolute justice. Forces: marines, world-government.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 125,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Akainu, Aokiji, and Kizaru unleash the Marines' full Admiral power at Marineford.",
+  "headline": "All three Marine admirals took the field at Marineford",
+  "danger": {
+    "id": "admirals-line",
+    "scale": "island",
+    "where": "marineford",
+    "days": 1,
+    "chance": 0,
+    "threat": "Developing",
+    "starts": "happened",
+    "meet": "Aokiji freezes ships carrying reinforcements for Whitebeard",
+    "faction": "Marines",
+    "ended_by": "[SW] 125 - Whitebeard's last stand"
+  },
+  "requires": [
+    {
+      "slug": "sw-125-the-execution-platform",
+      "referenceId": "019f8b7d-007b-7e48-a645-259335e967e7",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "borsalino",
+      "referenceId": "019f9f64-e39f-7609-b7ac-8730e633a762",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kuzan",
+      "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sakazuki",
+      "referenceId": "019f9f64-e39f-7609-b7ad-7ffa2121a26e",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "world_changes": [
+    {
+      "change": "grows",
+      "character": {
+        "slug": "koby",
+        "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+        "fileTypeSlug": "character"
+      },
+      "level": 8,
+      "why": "Canon growth (The Admirals take the field).",
+      "moves": [
+        {
+          "technique": {
+            "slug": "observation-presence-sense",
+            "referenceId": "019f9f17-07af-757b-9436-61e9d429d185",
+            "fileTypeSlug": "technique"
+          }
+        }
+      ]
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "smoker",
+        "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+        "fileTypeSlug": "character"
+      },
+      "level": 14,
+      "why": "Canon growth (The Admirals take the field)."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "tashigi",
+        "referenceId": "019f09f7-31e3-755c-88fb-30c942d05d1a",
+        "fileTypeSlug": "character"
+      },
+      "level": 10,
+      "why": "Canon growth (The Admirals take the field)."
+    }
+  ]
+}

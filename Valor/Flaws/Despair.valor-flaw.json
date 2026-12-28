@@ -1,0 +1,33 @@
+{
+  "$craft": {
+    "referenceId": "ccab68af-7441-5661-8633-7610bfed55d0"
+  },
+  "key": "despair",
+  "name": "Despair",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/0bcbca9a-381d-4045-8cf5-4157633466bc"
+  },
+  "action": "",
+  "effect": "Whenever one of your allies is reduced to 0 Health or less by an enemy, you lose 2 Valor.",
+  "season": 1,
+  "special": "You only lose Valor the first time an ally is reduced to 0 Health or less in a scene. You do not lose Valor if the ally was created by a Summoning Technique. You cannot have both Despair and Revenge. Any Soldier-class allies only reduce Valor by 1. Despair only causes 1 Valor loss for Soldier or Summon allies, and 0 Valor loss for Flunky allies",
+  "category": "flaw",
+  "level_up": "",
+  "description": "The loss of an ally disheartens you in the thick of battle.",
+  "plain_words": "**What it means:** Seeing a comrade drop in combat rattles your spirit badly.\n\n**When it kicks in:** Whenever an enemy drops one of your allies to 0 Health or less. It only triggers once per scene, and summoned allies (from Summoning techniques) don't set it off.\n\n**The downside:** You lose **2 Valor** (fighting spirit) when it happens — enough to knock you out of the danger zone of that resource.\n\n**Why take it:** Gives you 4 bonus Skill Points. It's risky in fights where you're protecting weak allies; safer if you fight alone or your allies rarely fall. You can't also take Revenge, and how much you lose depends on the ally's type — ask the GM how it applies to your group's allies.",
+  "in_play": "When an ally falls to a foe, lose 2 Valor, once a scene.",
+  "progression": "Fixed",
+  "source_page": 35,
+  "availability": "purchasable",
+  "initial_cost": 4,
+  "upgrade_cost": 0,
+  "prerequisites": "You only lose Valor the first time an ally is reduced to 0 Health or less in a scene. You do not lose Valor if the ally was created by a Summoning Technique. You cannot have both Despair and Revenge. Any Soldier-class allies only reduce Valor by 1. Despair only causes 1 Valor loss for Soldier or Summon allies, and 0 Valor loss for Flunky allies",
+  "stat_adjustments": [],
+  "triggers": [
+    {
+      "when": "ally_falls",
+      "does": "valor",
+      "amount": -2
+    }
+  ]
+}

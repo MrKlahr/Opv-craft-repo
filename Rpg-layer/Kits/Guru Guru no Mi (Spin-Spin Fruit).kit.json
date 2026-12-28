@@ -1,0 +1,134 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fd-2efe224ea957",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Guru Guru no Mi (Spin-Spin Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7551ad7a-b9c2-4719-9291-858f1f3fe6e9"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "guru-guru-rotor-flight",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-82a6d8f390db",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "guru-guru-spin-slash",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-85919edd4f52",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "guru-guru-cyclone-carry",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-7f24600bf15d",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Guru Guru no Mi (Spin-Spin Fruit) — Paramecia-type. The user can spin any part of their body like a rotor — arms as propellers, torso as a blade, the whole body as an aircraft capable of carrying passengers and cargo between islands without a ship.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. Spin is constant expenditure: keeping a rotor going drains the legs and arms it is built from, and a body flung into full rotation trades away balance the moment a blade or a blow arrives.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Carry passengers across open water on your own spinning — a crossing the sea refused you the ship for.",
+      "unlocks": "Skill Practiced Flow (Always Spinning)"
+    },
+    {
+      "tier": 3,
+      "earns": "Fly — lift yourself free of the ground and fight, move, or flee entirely in the air.",
+      "unlocks": "Skill Fly"
+    },
+    {
+      "tier": 4,
+      "earns": "Cut through something built to stop blades.",
+      "unlocks": "Skill Deeper Power (Deeper Cut)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — let the spin whip the world into your storm.",
+      "unlocks": "Skill Awakening (Guru Guru)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Rotor Slash"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Rotor Slash"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Always Spinning",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Deeper Cut",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Guru Guru",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

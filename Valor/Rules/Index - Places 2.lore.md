@@ -1,0 +1,294 @@
+---
+name: Index - Places 2
+$craft:
+  referenceId: 01a23718-165c-7330-aa00-67cb196c7069
+  settings:
+    contextVisibility: searchable
+---
+
+Every place: Locations, Ships and Ship Compartments. places = island;parent. Last column: People region;aliases. Built by opv-tests/build-index.py; do not edit by hand.
+Each line: kind | Name [file] | places | tags | hook | weight.
+
+- place | Lulusia Kingdom [lulusia-kingdom] | lulusia-kingdom | paradise kingdom port | Close enough to Mary Geoise that Celestial Dragons pass through | 7 | Lulusia Kingdom
+- place | Lvneel Kingdom [lvneel-kingdom] | lvneel-kingdom | blues kingdom port | A national children’s story is a libel against a man who was telling the truth | 7 | North Blue
+- place | Mammoth [mammoth] | mammoth | ship | The Beast Pirates' dreadnought, a colossal galleon built in the shape of a mammoth: a gre… | 6 | Mammoth
+- place | Margarine Island [margarine-island] | margarine-island | new-world island port totto-land big-mom-pirates butter | A shipment cart is stranded after a minor landslip closed a passage through the butter bl… | 7 | Totto Land
+- place | Marine Headquarters Battleship [marine-headquarters-battleship] | marine-headquarters-battleship | paradise ship | The Marineford Flagship-class dreadnought, a steel-grey leviathan the length of a small i… | 6 | Marineford
+- place | Marineford Town [marineford-town] | marineford | paradise town marineford marines | Marineford Town is the town behind Marine Headquarters on Marineford, where the families… | 5 | Marineford;Marineford town
+- place | Marineford [marineford] | marineford | paradise fortress | The bay is ringed by walls and a sea-gate that only opens outward | 5 | Marineford
+- place | Marine Headquarters Upper Terraces [marine-headquarters-upper-terraces] | marineford | paradise landmark marineford fight-spot | The top terraces of the Marine Headquarters fortress at Marineford: stone courtyards and… | 3 | Marineford
+- place | Marineford Bay [marineford-bay] | marineford | paradise landmark port marineford fight-spot | The crescent bay of Marineford below the harbour wall. | 3 | Marineford
+- place | Marineford Execution Platform [marineford-execution-platform] | marineford | paradise landmark marineford fight-spot | The top of the tall steel-and-timber scaffold above Oris Plaza: a broad plank platform wi… | 3 | Marineford
+- place | Oris Plaza [oris-plaza] | marineford | paradise landmark marineford fight-spot | The huge flagstone plaza of Marineford between the bay and the fortress steps, with canno… | 3 | Marineford
+- place | Mary Geoise [mary-geoise] | mary-geoise | red-line city market world-government celestial-dragons holy-land seat-of-power | A slave with a royal brand can name a kingdom that will pay for their return. | 6 | Mary Geoise;The Holy Land;Pangaea Castle;The Red Line summit;Holy Land Mary Geoise;HOLYLAND MARY GEOISE
+- place | Pangaea Castle [pangaea-castle] | mary-geoise | red-line fortress | Pangaea Castle stands in the northern half of Mary Geoise and houses the leaders of the W… | 4 | Mary Geoise
+- place | Maxim [maxim] | maxim | ship | The Maxim is God Enel's flying ark, a vast golden vessel beaten from Shandora's accumulat… | 6 | Maxim
+- place | Ark Maxim Deck [ark-maxim-deck] | maxim | ship maxim fight-spot | The main deck of the golden flying ark Maxim: polished gold plating, a giant golden face… | 5 | Maxim
+- place | Mecha Island [mecha-island] | mecha-island | ship | A colossal, thousand-year-old sea turtle grown so immense that its back is an island — fo… | 6 | Mecha Island
+- place | Merveille [merveille] | merveille | paradise island strong-world floating-island golden-lion-pirates grand-line-paradise | An untouched ecosystem worth a fortune to the wrong buyer | 7 | Merveille
+- place | Shiki’s Royal Palace [shikis-royal-palace] | merveille | paradise fortress | Shiki commands the floating archipelago from an ornate royal palace on its highest winter… | 4 | Merveille
+- place | Micqueot [micqueot] | micqueot | blues town port | Somebody important came from here and the town’s version is not the official one | 6 | North Blue
+- place | Milenge Island [milenge-island] | milenge-island | new-world island totto-land big-mom-pirates meringue | A path to a hillside settlement has become difficult to cross after a soft section of mer… | 7 | Totto Land
+- place | Minion Island [minion-island] | minion-island | blues island | A town emptied in a hurry and nobody ever came back for the belongings | 7 | North Blue
+- place | Minion Island’s Deserted Town [minion-islands-deserted-town] | minion-island | blues ruins port | Diez Barrels used this abandoned North Blue town as his base. | 3 | North Blue
+- place | Mirro World Mirror Floor [mirro-world-mirror-floor] | mirro-world-mirror-floor | new-world landmark mirro-world fight-spot | A wide stretch of the endless checkered floor inside Mirro World, in pastel fog: floating… | 4 | Totto Land
+- place | Mirrorball Island [mirrorball-island] | mirrorball-island | east-blue island | Anyone can look like anyone here and nobody finds that strange | 7 | Clockwork Island
+- place | Miss Love Duck [miss-love-duck] | miss-love-duck | ship | Alvida's ship, painted with a heart and a duck's head, terrorising the shipping lanes aro… | 6 | Miss Love Duck
+- place | Miss Love Duck Main Deck [miss-love-duck-main-deck] | miss-love-duck | ship miss-love-duck fight-spot | The open main deck of Alvida's pink pirate ship: scrubbed planks, rails on every side and… | 5 | Miss Love Duck
+- place | Moby Dick [moby-dick] | moby-dick | ship | Whitebeard's flagship: a vast whale-headed galleon, the safest deck in the New World and… | 6 | Moby Dick
+- place | Mogaro Kingdom [mogaro-kingdom] | mogaro-kingdom | new-world kingdom port | They watch Dressrosa from a tower and do not say why | 7 | Mogaro Kingdom
+- place | Momoiro Island [momoiro-island] | momoiro-island | paradise island doctor port kamabakka okama revolutionary-army sanctuary | Someone dying arrives and Ivankov names the price of saving them | 7 | Momoiro Island;The Kamabakka Kingdom;Attack of the Okama Way
+- place | Kamabakka Kingdom [kamabakka-kingdom] | momoiro-island | paradise kingdom port | A Revolutionary commander rules an island the Government has never touched | 6 | Momoiro Island
+- place | Kamabakka Royal Palace [kamabakka-royal-palace] | momoiro-island;kamabakka-kingdom | paradise landmark doctor | The royal castle of the Kamabakka Kingdom stands at the centre of Momoiro Island beneath… | 3 | Momoiro Island
+- place | Mountsword Island [mountsword-island] | mountsword-island | paradise island longarm-tribe | They are treated as freaks everywhere else and have noticed | 7 | Mountsword Island;Kenzan Island;Sword Mountain Island
+- place | Mt. Kintoki [mt-kintoki] | mt-kintoki | paradise island | The mountain is the only defence and it has been sufficient so far | 7 | Mt. Kintoki
+- place | Mt. Mauri [mt-mauri] | mt-mauri | blues landmark | The soil is worth the risk right up until it is not | 4 | West Blue
+- place | Mystoria Island [mystoria-island] | mystoria-island | new-world island | A village with rules about the fog that nobody will explain to outsiders | 7 | Mystoria Island
+- place | Nagagutsu Kingdom [nagagutsu-kingdom] | nagagutsu-kingdom | east-blue kingdom world-government royalty | The prince is more afraid of the court than of pirates | 7 | Nagagutsu Kingdom;Galosh Kingdom
+- place | Naglfar [naglfar] | naglfar | ship | Hajrudin's Elbaf longship, a bone-and-timber hull finished with a horned skull prow and s… | 6 | Naglfar
+- place | Nakrowa [nakrowa] | nakrowa | new-world other | A legendary place in a world where the legendary places keep turning out to exist | 4 | Nakrowa
+- place | Navarone [navarone] | navarone | paradise island grand-line-paradise anime-only filler g-8 marine-base | G-8's commodore boasts no pirate has ever left Navarone alive | 7 | Navarone;Navarone Island;G-8 island
+- place | Nebulandia [nebulandia] | nebulandia | new-world island special-nebulandia devil-fruit-null caldera | After nightfall the basin fills with mist that suppresses Devil Fruit powers. The high ri… | 7 | Nebulandia
+- place | New Marineford [new-marineford] | new-marineford | paradise fortress | The Marines are building something enormous in the New World and will not say why | 5 | Marineford
+- place | New Witch's Tongue [new-witchs-tongue] | new-witchs-tongue | ship | The New Witch's Tongue is Bellamy the Hyena's galleon, a blunt, cocky vessel fit for its… | 6 | New Witch's Tongue
+- place | Noah [noah] | noah | ship | The Ark of Promise, a vessel half the size of Fish-Man Island itself, resting untouched i… | 6 | Noah
+- place | Noah Deck [noah-deck] | noah | landmark noah fight-spot | The open deck of the ancient ark Noah, resting on the sea floor near Fish-Man Island: wea… | 3 | Noah
+- place | Noko Island [noko-island] | noko-island | new-world island totto-land big-mom-pirates fruit | A fruit-topped rooftop ornament has rolled loose and is blocking a busy lane; its owner w… | 7 | Totto Land
+- place | North Pole [north-pole] | north-pole | red-line wilderness | Nobody comes here, which is precisely why something is here | 4 | Mary Geoise
+- place | Nostra Castello [nostra-castello] | nostra-castello | ship | The Nostra Castello is Capone 'Gang' Bege's amphibious fortress-ship, a squat ironclad wh… | 6 | Nostra Castello
+- place | Nothing Island [nothing-island] | nothing-island | paradise island feces-of-island-eater | An island every chart dismisses in three words | 7 | Nothing Island
+- place | Notice [notice] | notice | blues town port | The town produced somebody the world knows and will not discuss them | 6 | North Blue
+- place | Numabou [numabou] | numabou | ship | The Numabou is a grim, stained galleon that suits the swamp-man who commands it: a heavy… | 6 | Numabou
+- place | Numancia Flamingo [numancia-flamingo] | numancia-flamingo | ship | Doflamingo's flagship, an ornate pink galleon whose prow is carved into the head of a fla… | 6 | Numancia Flamingo
+- place | Nuts Island [nuts-island] | nuts-island | new-world island totto-land big-mom-pirates walnut | A giant walnut has shifted and blocked a well-used lane; residents need help clearing a s… | 7 | Totto Land
+- place | Ohara [ohara] | ohara | blues ruins | Ohara, also known as 'Island of Archeology Ohara' (考古学の島オハラ), and sometimes 'Island of Sc… | 4 | West Blue
+- place | Ohara Library Ruins [ohara-library-ruins] | ohara | blues ruins | Ohara’s scholars kept their library inside the Tree of Knowledge. | 3 | West Blue
+- place | Omatsuri Island [omatsuri-island] | omatsuri-island | paradise island movie | A holiday island that invites pirate crews, and only crews | 7 | Omatsuri Island
+- place | Omatsuri Trial Grounds [omatsuri-trial-grounds] | omatsuri-island | paradise landmark | Baron Omatsuri invites visiting pirate crews to compete in the Trials of Hell at his isla… | 3 | Omatsuri Island
+- place | Omatsuri Resort Ferry [omatsuri-resort-ferry] | omatsuri-resort-ferry | ship | the festive pleasure-steamer that serves Baron Omatsuri's island resort, all paint and pr… | 6 | Omatsuri Resort Ferry
+- place | Organ Archipelago [organ-archipelago] | organ-archipelago | east-blue island port canon | Ships bound between the Gecko Archipelago and Shell Town call here or pass close by | 7 | Organ Archipelago;Organ Islands
+- place | Orange Town [orange-town] | organ-archipelago | east-blue town bar shop market port | The citrus groves fill the air with scent and draw traders at harvest time | 5 | Orange Town
+- place | Drinker Pub [drinker-pub] | organ-archipelago;orange-town | east-blue settlement bar shop | Everything the crew took from the town is under one roof | 4 | Orange Town
+- place | Drinker pub - rooftop [drinker-pub-rooftop] | organ-archipelago;drinker-pub | east-blue landmark bar | He can see the whole town from here, which cuts both ways | 3 | Orange Town
+- place | Orange Town Ruined Main Street [orange-town-ruined-main-street] | organ-archipelago;orange-town | east-blue landmark orange-town fight-spot | The wide cobbled main street of Orange Town, emptied by Buggy's cannon. | 3 | Orange Town
+- place | Pet Food Shop [pet-food-shop] | organ-archipelago;orange-town | east-blue landmark shop | A dog is defending a shop against a pirate crew and winning on stubbornness | 3 | Orange Town
+- place | Oykot Kingdom [oykot-kingdom] | oykot-kingdom | east-blue kingdom | The war is nineteen years old and nobody official will say who started it | 7 | Oykot Kingdom
+- place | Package Island [package-island] | package-island | new-world island market port totto-land big-mom-pirates gift-boxes | A shipment of presents has been delivered to the wrong island, and the dockmaster asks vi… | 7 | Totto Land
+- place | Panda Island [panda-island] | panda-island | new-world island | A hiding place that several crews independently believe is theirs alone | 7 | Panda Island
+- place | Pantz Hazard [pantz-hazard] | pantz-hazard | paradise island | Things wash ashore here that no ship ever carried | 7 | Pantz Hazard
+- place | Partia [partia] | partia | paradise town port movie | A race no authority knows about, with a purse worth the crossing | 6 | Partia
+- place | Pepe Kingdom [pepe-kingdom] | pepe-kingdom | blues kingdom market | A thousand people starve here every year and the figure is official | 7 | North Blue
+- place | Piepie Island [piepie-island] | piepie-island | new-world island totto-land big-mom-pirates pie | A section of the pastry lattice has collapsed, opening a passage into the island’s hollow… | 7 | Totto Land
+- place | Pirate Island Hachinosu [pirate-island-hachinosu] | pirate-island-hachinosu | new-world island bar | Hachinosu (translating to 'Beehive'), also known by its alias of Kaizokujima (translating… | 7 | Hachinosu
+- place | Hachinosu Sealed Chambers [hachinosu-sealed-chambers] | pirate-island-hachinosu;hachinosu-skull-fortress | new-world fortress | A guarded stair behind the throne dais descends to the rooms where the Commodore keeps Ha… | 4 | Hachinosu
+- place | Hachinosu Skull Fortress [hachinosu-skull-fortress] | pirate-island-hachinosu | new-world fortress shop hachinosu blackbeard-pirates skull | After Teach takes the island, a Titanic Captain keeps disappearing into a sealed chamber… | 4 | Hachinosu;The Fortress;Hachinosu Castle;Blackbeard's Fortress;The Skull of Hachinosu
+- place | Hachinosu Cave Warren [hachinosu-cave-warren] | pirate-island-hachinosu | new-world wilderness | The Cave Warren lies within the rocky pirate island of Hachinosu. | 3 | Hachinosu
+- place | Piriodo [piriodo] | piriodo | new-world island grand-line-new-world movie film-z endpoint | The island trembles more each week | 7 | Piriodo
+- place | Polar Tang [polar-tang] | polar-tang | ship | The Heart Pirates' yellow submarine. | 6 | Polar Tang
+- place | Pole Star Archipelago [pole-star-archipelago] | pole-star-archipelago | east-blue island port | The last place to buy anything before the Grand Line, and everyone knows it | 7 | Pole Star Archipelago
+- place | Loguetown Pursuit Brigantine [loguetown-pursuit-brigantine] | pole-star-archipelago;loguetown | east-blue ship | Captain Smoker's fast pursuit brigantine, a rakish Grand Line-rated vessel built for one… | 5 | Loguetown
+- place | Loguetown [loguetown] | pole-star-archipelago | east-blue town bar shop port marine-base grand-line-gateway | Every crew bound for the Grand Line outfits here, which makes it the best place to be cau… | 5 | Loguetown
+- place | Oro Jackson [oro-jackson] | pole-star-archipelago;loguetown | east-blue ship | The legendary galleon of Gol D. Roger, built by Tom from the indestructible Treasure Tree… | 5 | Loguetown
+- place | Loguetown Marine Base [loguetown-marine-base] | pole-star-archipelago;loguetown | east-blue fortress marine-base port | The walled Marine base on the hill above Loguetown, commanded by Captain Smoker with Tash… | 4 | Loguetown
+- place | Gold Roger's Bar [gold-rogers-bar] | pole-star-archipelago;loguetown | east-blue landmark bar port loguetown tavern drinking-house gold-roger | Roger drank here the night before he sailed, and told this bar's owner he would conquer t… | 3 | Loguetown;The Gold Roger
+- place | Ipponmatsu's Weapon Shop [ipponmatsus-weapon-shop] | pole-star-archipelago;loguetown | east-blue landmark shop loguetown weapon-shop swordsmith arms-shop | It is the last shop a crew visits before the Grand Line, and the last chance to buy a bla… | 3 | Loguetown;The Loguetown Arms Shop;Ipponmatsu's Arms Shop
+- place | Loguetown Execution Plaza [loguetown-execution-plaza] | pole-star-archipelago;loguetown | east-blue landmark market loguetown fight-spot | The large paved square in the middle of Loguetown with the tall timber scaffold where Gol… | 3 | Loguetown
+- place | Loguetown Harbour Road [loguetown-harbour-road] | pole-star-archipelago;loguetown | east-blue landmark port loguetown fight-spot | A straight cobbled street that runs downhill from the town to the docks. | 3 | Loguetown
+- place | Porco Kingdom [porco-kingdom] | porco-kingdom | east-blue kingdom port | A four-year-old was taken from this quay and the yard is still standing | 7 | Porco Kingdom
+- place | Poripori Island [poripori-island] | poripori-island | new-world island totto-land big-mom-pirates beans | A crack has appeared in one of the giant beans after a recent tremor; nearby residents wa… | 7 | Totto Land
+- place | Port Chibaralta Island [port-chibaralta-island] | port-chibaralta-island | new-world island port grand-line-new-world whitebeard-territory novel | Whitebeard's flag no longer flies over the harbour, and someone wants it back | 7 | Port Chibaralta Island;Port Chibaralta
+- place | Port Mogura Raid Trawler [port-mogura-raid-trawler] | port-mogura-raid-trawler | ship port | The lead of a hidden fleet of raid vessels that wear fisherman's plainness like a disguis… | 6 | Port Mogura Raid Trawler
+- place | Potato Island [potato-island] | potato-island | new-world island totto-land big-mom-pirates vegetables | A section of the irrigation channels has stopped flowing, and farmers need someone to fin… | 7 | Totto Land
+- place | Prodence Kingdom [prodence-kingdom] | prodence-kingdom | new-world kingdom | The king can destroy a castle with one punch and needs one hour to charge it | 7 | Dressrosa
+- place | Pucci [pucci] | pucci | paradise town | A whole country you can walk across in a morning | 6 | Pucci
+- place | Puffing Tom [puffing-tom] | puffing-tom | paradise ship | Puffing Tom is the Sea Train, the world's first and only coal-fired iron road upon the wa… | 6 | Water 7
+- place | Sea Train Carriages [sea-train-carriages] | puffing-tom | paradise ship puffing-tom fight-spot | The line of passenger carriages of the sea train Puffing Tom: long narrow cars with rows… | 5 | Water 7
+- place | Punk Hazard [punk-hazard] | punk-hazard | new-world island port | A light in the sealed institute is visible from the abandoned port | 7 | Punk Hazard
+- place | Third Research Institute (PH-006) [third-research-institute-ph-006] | punk-hazard | new-world fortress punk-hazard laboratory research caesar mad-scientist | The gas fills whole corridors without warning, and nobody treats the alarms as urgent | 4 | Punk Hazard;Caesar's Lab;The Research Facility;Caesar Clown's Laboratory
+- place | Raijin Island [raijin-island] | raijin-island | new-world island | An island nobody can approach, which is exactly why something is on it | 7 | Raijin Island
+- place | Rakesh [rakesh] | rakesh | blues town port | Every crew in the region passes through and talks in the same three taverns | 6 | North Blue
+- place | Rare Animal Island [rare-animal-island] | rare-animal-island | east-blue island | Everything here is worth money to somebody with no scruples | 7 | Clockwork Island;Island of Rare Animals
+- place | Red Force [red-force] | red-force | ship | Shanks' flagship. | 6 | Red Force
+- place | Red port East [red-port-east] | red-port-east | red-line landmark port | Nothing reaches the Holy Land without being opened here first | 4 | Mary Geoise
+- place | Red port West [red-port-west] | red-port-west | red-line landmark port | The two Red Ports do not talk to each other directly and never have | 4 | Mary Geoise
+- place | Reverse mountain [reverse-mountain] | reverse-mountain | paradise landmark | The only safe way into the Grand Line is up a mountain, and the current does the climbing | 4 | Reverse Mountain
+- place | Ringo Kingdom [ringo-kingdom] | ringo-kingdom | new-world kingdom | Their ships are welcome in harbours that would search anyone else | 7 | Wano Country
+- place | Risky Red Island [risky-red-island] | risky-red-island | new-world island | A profitable mine with a mortality rate nobody publishes | 7 | Risky Red Island
+- place | Rocks Flagship [rocks-flagship] | rocks-flagship | ship | Rocks D. Xebec's dreadnought, launched out of Hachinosu and scarred by a hundred battles. | 6 | Rocks Flagship
+- place | Rokumitsu Island [rokumitsu-island] | rokumitsu-island | new-world island totto-land big-mom-pirates honey | A delivery of rare honey has gone missing between the comb terraces; local keepers suspec… | 7 | Totto Land
+- place | Rommel Kingdom [rommel-kingdom] | rommel-kingdom | paradise kingdom | An elegant city that bolts its doors at dusk and will not say why | 7 | Rommel Kingdom
+- place | Royal Gondola [royal-gondola] | royal-gondola | ship | King Neptune's royal gondola, a long-necked vessel of living-white coral kept stiff with… | 6 | Royal Gondola
+- place | Rubeck Island [rubeck-island] | rubeck-island | blues island | Off the lanes, which is the only thing recommending it | 7 | North Blue
+- place | Ruluka Island [ruluka-island] | ruluka-island | paradise island grand-line-paradise anime-only filler rainbow-mist marine-base | The mayor's tax collectors take more each month for a tower nobody asked for | 7 | Ruluka Island;Ruluka;Luluka Island
+- place | Rum Wolf Labour Camps [rum-wolf-labour-camps] | rum-wolf | blues settlement | Rum Wolf’s workers live on terraces below the overseers’ compound. | 4 | West Blue
+- place | Rum Wolf [rum-wolf] | rum-wolf | blues landmark | Rum Wolf runs across the southern reaches, and the work has outlived everyone who ordered… | 4 | West Blue
+- place | Rushwan Kingdom [rushwan-kingdom] | rushwan-kingdom | blues kingdom world-government royalty levely | A minor king who has attended every Reverie and forgotten nothing said at them | 7 | South Blue;Roshwan Kingdom
+- place | Rusukaina [rusukaina] | rusukaina | paradise island wilderness training sea-kings uninhabited | A character who has been beaten badly enough to want to change comes here for two years | 7 | Amazon Lily;The Island of Beasts
+- place | Sabaody Archipelago [sabaody-archipelago] | sabaody-archipelago | paradise island bar market marine-base | No ship reaches Fish-Man Island without a coating, and coating takes days | 7 | Sabaody Archipelago
+- place | Marine Base G-1 [marine-base-g-1] | sabaody-archipelago | paradise fortress marine-base sabaody marines | Marine Base G-1 is the Marine base on Grove 66 of the Sabaody Archipelago, a white stone… | 4 | Sabaody Archipelago;G-1;G-1 Branch
+- place | Sabaody Grove 12 [sabaody-grove-12] | sabaody-archipelago | paradise landmark sabaody-archipelago fight-spot | Mossy ground between the colossal striped roots of Grove 12 in Sabaody's lawless zone. | 3 | Sabaody Archipelago
+- place | Sabaody Grove 24 [sabaody-grove-24] | sabaody-archipelago | paradise landmark sabaody-archipelago fight-spot | An open grassy ground under the giant mangrove arches of Grove 24 on Sabaody. | 3 | Sabaody Archipelago
+- place | Sabaody Park [sabaody-park] | sabaody-archipelago | paradise landmark sabaody amusement-park | Sabaody Park is the amusement park of the Sabaody Archipelago, with a Ferris wheel and a… | 3 | Sabaody Archipelago
+- place | Shakky's Rip-off Bar [shakkys-rip-off-bar] | sabaody-archipelago | paradise landmark bar sabaody | Shakky's Rip-off Bar is a bar on Grove 13 of the Sabaody Archipelago, run by Shakuyaku, c… | 3 | Sabaody Archipelago;Shakky's Bar
+- place | The Human Auction House [the-human-auction-house] | sabaody-archipelago | paradise landmark market | A domed auction hall on Grove 1 of Sabaody where slaves are sold openly to World Nobles a… | 3 | Sabaody Archipelago
+- place | Saber of Xebec [saber-of-xebec] | saber-of-xebec | ship | Teach's flagship is less a ship than a fortress lashed together from whole felled timbers… | 6 | Saber of Xebec
+- place | Saint-Gourmain [saint-gourmain] | saint-gourmain | paradise town movie dead-end-adventure | A port that services crews headed for the Dead End Race without asking names | 6 | Saint-Gourmain;Saint-Gourmain
+- place | Salamander [salamander] | salamander | ship | General Gasparde's flagship, a coal-fired iron-armored steam paddle warship engineered wi… | 6 | Salamander
+- place | Samba Kingdom [samba-kingdom] | samba-kingdom | blues kingdom port | Masked crowds most days of the year, and nobody finds that strange | 7 | South Blue
+- place | Samuwanai Island [samuwanai-island] | samuwanai-island | blues island | An island that is warm for no reason anyone has bothered to establish | 7 | South Blue
+- place | San Faldo [san-faldo] | san-faldo | paradise town | A city where everyone is masked and nobody finds that suspicious | 6 | San Faldo
+- place | Sandora River Rebel Dhow [sandora-river-rebel-dhow] | sandora-river-rebel-dhow | paradise ship | A shallow-draft river dhow built for the desert's green season and kept busy in the droug… | 6 | Alabasta
+- place | Sankan Kingdom [sankan-kingdom] | sankan-kingdom | blues kingdom | The country’s entire defence is a system it has no say in | 7 | West Blue
+- place | Sanshoku Island [sanshoku-island] | sanshoku-island | new-world island totto-land big-mom-pirates three-color-dessert | A visiting confectioner is searching for a clear view of all three colors at sunset; help… | 7 | Totto Land
+- place | Sea Beast Town [sea-beast-town] | sea-beast-town | new-world town port | These people have mapped what lives under the route and nobody has asked them | 6 | Sea Beast Town
+- place | Sea Beast Hunters’ Port [sea-beast-hunters-port] | sea-beast-town | new-world town port | The human port above Sea Beast Town trades the meat, hide, oil and bone of sea beasts. | 5 | Sea Beast Town
+- place | Secon Island [secon-island] | secon-island | new-world island grand-line-new-world movie film-z hot-springs | The volcano town is full of tourists, and the springs are full of gossip | 7 | Secon Island;Second Island
+- place | Sexy Foxy [sexy-foxy] | sexy-foxy | ship | The Sexy Foxy is an enormous fox-prowed galleon that serves as Foxy the Silver Fox's floa… | 6 | Sexy Foxy
+- place | Sexy Foxy Contest Deck [sexy-foxy-contest-deck] | sexy-foxy | landmark sexy-foxy fight-spot | The cluttered main deck of the Sexy Foxy, fitted out as a boxing arena: a roped ring in t… | 3 | Sexy Foxy
+- place | Shade Port [shade-port] | shade-port | paradise town port market | The port does its real business between midnight and dawn | 6 | Shade Port
+- place | Shandian Dial Canoe [shandian-dial-canoe] | shandian-dial-canoe | paradise ship | A sleek, dark war canoe built low to the cloud by the Shandian raiders, armed and driven… | 6 | Skypiea
+- place | Shark Superb [shark-superb] | shark-superb | ship | Arlong's personal warship — a massive galleon with a saw-toothed shark figurehead jutting… | 6 | Shark Superb
+- place | Shell Town [shell-town] | shell-town | east-blue town shop marine-base starting-location | The Marines here are the criminals and everyone in town knows it | 6 | Shell Town;Marine base yard;fortress yard;the execution yard;Execution Ground;Shell Town Foot;foot of the seawall steps
+- place | Marine 153rd Branch - Interior [marine-153rd-branch-interior] | shell-town | east-blue fortress port shell-town marines marine-base interior | Inside the green-roofed headquarters above Shell Town, a Marine at the duty desk records… | 4 | Shell Town;Marine 153rd Branch;Shell Town Marine Base;Marine Base 153;153rd Marine Branch;153rd Branch;Morgan's Headquarters
+- place | Morgan's Tower Roof [morgans-tower-roof] | shell-town;marine-153rd-branch-interior | east-blue landmark marine-153rd-branch fight-spot | The flat stone roof of Captain Morgan's tower, ringed by a low parapet with the sea far b… | 3 | Shell Town
+- place | Shell Town Rooftop Eaves [shell-town-rooftop-eaves] | shell-town | east-blue landmark port marine-base rooftop | Marine patrols pass below while boots scrape against loose tiles | 3 | Shell Town;the rooftop eaves;Shell Town Rooftop Eaves
+- place | Shimotsuki Village [shimotsuki-village] | shimotsuki-village | east-blue village | A dojo here taught the East Blue’s most feared swordsman and does not brag about it | 5 | Shimotsuki Village
+- place | Shimotsuki Dojo [shimotsuki-dojo] | shimotsuki-village | east-blue landmark | Koshiro's sword school: a large hall with a polished training floor, the dojo compound be… | 3 | Shimotsuki Village
+- place | Shipbuilding Island [shipbuilding-island] | shipbuilding-island | east-blue island | A ship can be renamed, re-papered and repainted here in a week | 7 | Shipbuilding Island
+- place | Shishano Kingdom [shishano-kingdom] | shishano-kingdom | blues kingdom market | The graveyard is bigger than the country and nobody finds that grim | 7 | West Blue
+- place | Shogun's Pleasure Barge [shoguns-pleasure-barge] | shoguns-pleasure-barge | ship | Shogun Kurozumi Orochi's pleasure barge, gilded from stem to stern and crowned with a gre… | 6 | Shogun's Pleasure Barge
+- place | Silver Mine [silver-mine] | silver-mine | new-world island grand-line-new-world anime-only filler silver-pirate-alliance mine | Ships sent to the island for silver do not come back | 7 | Silver Mine
+- place | Sixis [sixis] | sixis | east-blue island | One building on an empty island and nobody will say who built it | 7 | Sixis
+- place | Skypiea [skypiea] | skypiea | paradise kingdom sky-island | A kingdom in the upper White-White Sea. | 7 | Skypiea
+- place | Angel Island [angel-island] | skypiea | paradise sky-island skypiea white-sea cloud settlement | A local family will help you and will be killed for it if seen | 6 | Skypiea
+- place | Upper Yard [upper-yard] | skypiea | paradise sky-island skypiea shandia shandora sacred-ground jungle battlefield | The sacred ground everyone is dying over is somebody else’s stolen country | 6 | Skypiea
+- place | God's Shrine [gods-shrine] | skypiea;upper-yard | paradise fortress skypiea enel throne-room gods-army | Whatever you say on this island, the man at the top has already heard it | 4 | Skypiea
+- place | Hiddencloud Village [hiddencloud-village] | skypiea | paradise village | A people four hundred years into a war they are losing by attrition | 4 | Skypiea
+- place | Golden Belfry Cloud [golden-belfry-cloud] | skypiea;upper-yard | paradise landmark upper-yard fight-spot | A small island cloud high beside the top of the giant beanstalk. | 3 | Skypiea
+- place | Ordeal of Balls [ordeal-of-balls] | skypiea;upper-yard | paradise landmark upper-yard fight-spot | A stretch of Upper Yard's giant forest crossed by a looping river of cloud. | 3 | Skypiea
+- place | Pagaya's Home [pagayas-home] | skypiea;angel-island | paradise landmark skypiea angel-island lovely-street dial-technology workshop home | The house has been locked since Enel took the shrine, and Pagaya still opens it to whoeve… | 3 | Skypiea;Conis and Pagaya's Home;The Dial Engineer's House;Pagaya's Dial Workshop
+- place | Shandora [shandora] | skypiea;upper-yard | paradise ruins skypiea golden-city ancient-ruins shandia poneglyph | A city of gold that everyone below is diving for is four miles above them | 3 | Skypiea
+- place | Upper Yard Sacrificial Altar [upper-yard-sacrificial-altar] | skypiea;upper-yard | paradise landmark upper-yard fight-spot | A stepped stone altar that rises from a cloud lake in the giant jungle of Upper Yard. | 3 | Skypiea
+- place | Snapper Head [snapper-head] | snapper-head | ship | A crimson galleon built in the shape of a great sea-bream, its wide, blunt prow a scarlet… | 6 | Snapper Head
+- place | Somewhere Kingdom [somewhere-kingdom] | somewhere-kingdom | blues kingdom | No two charts place this kingdom in the same water | 7 | West Blue
+- place | Sorbet Kingdom [sorbet-kingdom] | sorbet-kingdom | blues kingdom port | The Sorbet Kingdom is a Government affiliated monarchy somewhere in the South Blue. | 7 | South Blue
+- place | South Fire Kingdom [south-fire-kingdom] | south-fire-kingdom | blues kingdom | The soil is worth the risk right up until it is not | 7 | South Blue
+- place | South Pole [south-pole] | south-pole | red-line wilderness | Government survey ships came here and the reports were never published | 4 | Mary Geoise
+- place | Spa Island [spa-island] | spa-island | paradise island port hot-springs leisure | A guest checks in under a false name and has paid for the most expensive suite in advance | 7 | Spa Island;The Spa Isle
+- place | Sphinx [sphinx] | sphinx | new-world island doctor port | Sphinx is an island located somewhere in the New World. | 7 | Sphinx
+- place | Hidden Village of Sphinx [hidden-village-of-sphinx] | sphinx | new-world village doctor | A small farming village lies sheltered inside Sphinx’s hollow mountain. | 4 | Sphinx
+- place | Spider Miles [spider-miles] | spider-miles | blues settlement | Anything stolen from a ship in this region is for sale here within a week | 5 | North Blue
+- place | St. Poplar [st-poplar] | st-poplar | paradise city | One rail journey from Water 7, and the train runs on a schedule | 6 | St. Poplar
+- place | Standing Kingdom [standing-kingdom] | standing-kingdom | new-world kingdom port | Fifty-six hulls answer to one admiral who is not the king | 7 | Standing Kingdom
+- place | Stay Tune [stay-tune] | stay-tune | ship | The Stay Tune is Scratchmen Apoo's Grand Line galleon, a floating instrument tuned for bo… | 6 | Stay Tune
+- place | Swallow Island [swallow-island] | swallow-island | blues island port | A meeting was arranged here that was never meant to happen, and someone died of it | 7 | North Blue
+- place | Swanda Express [swanda-express] | swanda-express | ship | A flamboyant paddle-steamer crowned with a great swan figurehead — slender neck arched, p… | 6 | Swanda Express
+- place | Tajine Kingdom [tajine-kingdom] | tajine-kingdom | new-world kingdom | The covered souk hides a meeting from the guards watching from above. | 7 | Tajine Kingdom
+- place | Tanega Island [tanega-island] | tanega-island | new-world island port totto-land big-mom-pirates sunflower-seeds | A sudden blight threatens the seed fields, and growers need help tracing it before the ne… | 7 | Totto Land
+- place | Taya Kingdom [taya-kingdom] | taya-kingdom | blues kingdom market port | A man was taken out of that cell and made a Marine, and the town remembers | 7 | South Blue
+- place | Tequila Wolf [tequila-wolf] | tequila-wolf | east-blue landmark | A public works project seven hundred years old with no completion date | 4 | Tequila Wolf
+- place | The Marine Penitentiary [the-marine-penitentiary] | the-marine-penitentiary | paradise fortress port | Somebody the crew needs is in here and is not on any list | 5 | The Marine Penitentiary
+- place | Thousand Sunny [thousand-sunny] | thousand-sunny | ship | The second ship of the Straw Hat Pirates — a brigantine-class "ship of dreams" built from… | 6 | Thousand Sunny
+- place | Thriller Bark [thriller-bark] | thriller-bark | paradise ship | Gecko Moria's fortress-island, the largest ship in the world — an entire West Blue island… | 6 | Thriller Bark
+- place | Hogback's Laboratory Rooftop [hogbacks-laboratory-rooftop] | thriller-bark | paradise landmark thriller-bark fight-spot | The stone rooftop of the mansion tower above Dr. Hogback's laboratory on Thriller Bark, w… | 3 | Thriller Bark
+- place | Mast Mansion Forecourt [mast-mansion-forecourt] | thriller-bark | paradise landmark thriller-bark fight-spot | The vast stone forecourt before the Mast Mansion on Thriller Bark, under the ship-sized m… | 3 | Thriller Bark
+- place | Perona's Wonder Garden [peronas-wonder-garden] | thriller-bark | paradise landmark thriller-bark fight-spot | A walled garden in the gloom beside the mansion of Thriller Bark. | 3 | Thriller Bark
+- place | Thriller Bark Graveyard [thriller-bark-graveyard] | thriller-bark | paradise landmark thriller-bark fight-spot | A foggy graveyard on a slope below the mansion of Thriller Bark. | 3 | Thriller Bark
+- place | Thriller Bark Wedding Chapel [thriller-bark-wedding-chapel] | thriller-bark | paradise landmark thriller-bark fight-spot | A dim chapel hall in the mansion of Thriller Bark. | 3 | Thriller Bark
+- place | Topping Island [topping-island] | topping-island | new-world island market totto-land big-mom-pirates candy | A delivery of rare sweets has vanished between the docks and the mound’s market; the stal… | 7 | Totto Land
+- place | Torino Kingdom [torino-kingdom] | torino-kingdom | blues kingdom | The Torino Kingdom, translating to Kingdom of Birds, is a monarchy somewhere in the South… | 7 | South Blue
+- place | Toroa [toroa] | toroa | blues town | The town sells the story and denies the story simultaneously | 6 | West Blue
+- place | Trazou [trazou] | trazou | new-world ship | Mad Treasure's dreadnought is less a ship than a fortress hauled through the sea. | 6 | Zou
+- place | Tumi [tumi] | tumi | blues town | The war ended with Kuma’s help. Whoever controls today’s relief shipments can still buy t… | 6 | South Blue
+- place | One-Man Resort [one-man-resort] | twin-capes | paradise settlement doctor | The patient is the building, and the building is in pain | 4 | Reverse Mountain
+- place | Twin Capes [twin-capes] | twin-capes | paradise landmark lighthouse | The only safe entrance to the Grand Line is a mountain that water climbs | 4 | Reverse Mountain
+- place | Twinsnakes Island [twinsnakes-island] | twinsnakes-island | blues island | Both sides will host you and both will assume you have chosen | 7 | West Blue
+- place | Ukkari Hot-Spring Island [ukkari-hot-spring-island] | ukkari-hot-spring-island | paradise island | A truce that holds because everyone benefits from it holding | 7 | Ukkari Hot-Spring Island
+- place | UMIT Shipping HQ [umit-shipping-hq] | umit-shipping-hq | new-world landmark port | This building knows the position of several hundred ships | 4 | UMIT Shipping HQ
+- place | Uncharted Isle: Jungle Isle [uncharted-isle--jungle-isle] | uncharted-isle--jungle-isle | island | An overgrown pirate camp with a captain's log and a buried chest | 7 | Uncharted Isle: Jungle Isle
+- place | Uncharted Isle: Palm Atoll [uncharted-isle--palm-atoll] | uncharted-isle--palm-atoll | island | A castaway's hut with a carved calendar of 2,000 days and a stash under the floor | 7 | Uncharted Isle: Palm Atoll
+- place | Uncharted Isle: Ruined Temple [uncharted-isle--ruined-temple] | uncharted-isle--ruined-temple | island | Offerings of gold and old coins heaped before the shrine | 7 | Uncharted Isle: Ruined Temple
+- place | Uncharted Isle: Sea-Stack Rocks [uncharted-isle--sea-stack-rocks] | uncharted-isle--sea-stack-rocks | island | A gull nest woven out of a smuggler's ledger | 7 | Uncharted Isle: Sea-Stack Rocks
+- place | Uncharted Isle: Storm Crag [uncharted-isle--storm-crag] | uncharted-isle--storm-crag | island | A vault door fused shut by lightning | 7 | Uncharted Isle: Storm Crag
+- place | Uncharted Isle: Winter Isle [uncharted-isle--winter-isle] | uncharted-isle--winter-isle | island | A merchant ship frozen in the ice with its cargo hold sealed | 7 | Uncharted Isle: Winter Isle
+- place | Uncharted Isle: Wreck Reef [uncharted-isle--wreck-reef] | uncharted-isle--wreck-reef | island | The galleon's captain's cabin is still dry | 7 | Uncharted Isle: Wreck Reef
+- place | Unique Island [unique-island] | unique-island | new-world island totto-land big-mom-pirates patterned-gardens | A gardener asks visitors to help locate a missing set of planting markers before the next… | 7 | Totto Land
+- place | Utan Sonar [utan-sonar] | utan-sonar | ship | Masira's salvage galleon, a hulking monkey-prowed workboat bristling with heavy diving be… | 6 | Utan Sonar
+- place | Vespa Kingdom Territory [vespa-kingdom-territory] | vespa-kingdom-territory | blues kingdom port | Two architectures on one island, and only one of them is local | 7 | South Blue
+- place | Victoria Punk [victoria-punk] | victoria-punk | ship | A scrap-clad monstrosity bolted together from whatever metal Eustass Kid dragged out of t… | 6 | Victoria Punk
+- place | Vira [vira] | vira | paradise island | A small country that has survived by being useful to everyone larger | 7 | Vira
+- place | Vodka Kingdom [vodka-kingdom] | vodka-kingdom | new-world kingdom | This country sold a thirteen-year-old to the Government and got a Reverie seat for him | 7 | Vodka Kingdom
+- place | Vodka Wolf [vodka-wolf] | vodka-wolf | blues landmark | Vodka Wolf runs across the western reaches, and the work has outlived everyone who ordere… | 4 | North Blue
+- place | Wano Country [wano-country] | wano-country | new-world kingdom | A closed country cannot be entered by sea except by a waterfall nobody survives | 7 | Wano Country
+- place | Bakura Town [bakura-town] | wano-country;kuri | new-world town market wano bakura beast-pirates headliner company-town | The village's stolen harvest is stored here and someone intends to take it back | 5 | Wano Country;The Beast Pirates' Town
+- place | Ebisu Town [ebisu-town] | wano-country;flower-capital | new-world town wano ebisu smile poverty flower-capital-slum | Someone here is a former daimyo and is the only person who can name Orochi's crimes publi… | 5 | Wano Country;The Town of Smiles
+- place | Flower Capital [flower-capital] | wano-country | new-world city wano capital shogun orochi geisha beast-pirates | An outsider must get into a banquet where the Shogun is drinking | 5 | Wano Country;Wano no Kuni — the Flower Capital
+- place | Okobore Town [okobore-town] | wano-country;kuri | new-world town | Residents of this poor settlement in Kuri live on leftovers from neighbouring Bakura Town. | 5 | Wano Country
+- place | Amigasa Village [amigasa-village] | wano-country;kuri | new-world village wano kuri amigasa farming-village beast-pirates-occupied | The river runs poison from the factories upriver, the children are sick, and the factorie… | 4 | Wano Country;Amigasa
+- place | Bakura Governor's House [bakura-governors-house] | wano-country;bakura-town | new-world fortress market | The Beast Pirates' Headliner holds court in a walled residence above Bakura Town's market. | 4 | Wano Country
+- place | Hakumai [hakumai] | wano-country | new-world settlement port wano province | A shipment arrives at the port that the authorities insist never existed. | 4 | Wano Country;Hakumai Region
+- place | Kuri [kuri] | wano-country | new-world settlement wano oden-territory wilderness okobore kouzuki | An outsider is fed by people who have nothing and must decide what they owe | 4 | Wano Country;The Kuri Region
+- place | Onigashima [onigashima] | wano-country | new-world fortress shop wano beast-pirates kaido | A Gifter offers to open a door in exchange for being taken off the island. | 4 | Wano Country;The Skull Dome;Oni Island
+- place | Orochi Castle [orochi-castle] | wano-country;orochi-castles-grounds | new-world fortress wano flower-capital shogun orochi beast-pirates | A servant asks for help carrying a concealed message through the guarded inner halls befo… | 4 | Wano Country;Shogun's Castle;Orochi's Castle
+- place | Rasetsu Town Prison [rasetsu-town-prison] | wano-country;flower-capital | new-world fortress | Rasetsu Town in the Flower Capital holds prisoners seized under Shogun Orochi. | 4 | Wano Country
+- place | Ringo [ringo] | wano-country | new-world settlement wano snow swords graveyard shimotsuki | A named blade is buried here and someone has come for it | 4 | Wano Country;The Land of Eternal Snow;Northern Cemetery
+- place | The Excavation Pit [the-excavation-pit] | wano-country;udon-prison-complex | new-world fortress wano udon prison mine quarry beast-pirates | The deepest tunnels run toward caverns the guards won't enter — a rumour worth testing | 4 | Wano Country;The Excavation Pit;Udon Quarry;The Prisoner Mine Workings
+- place | The Skull Dome [the-skull-dome] | wano-country;onigashima | new-world fortress wano onigashima beast-pirates kaido | A feast masks a tense dispute between members of the Tobiroppo and the All-Stars. | 4 | Wano Country;Skull Dome
+- place | Udon Prison Complex [udon-prison-complex] | wano-country;udon | new-world fortress wano udon prison beast-pirates queen labour-camp | A character thrown in here has to find the old man everyone respects — and he is in the C… | 4 | Wano Country;The Prisoner Mine Interior;Udon Labour Camp Complex
+- place | Udon [udon] | wano-country | new-world fortress wano prison beast-pirates queen labour-camp | A character is thrown in here and has to find the old man everyone respects | 4 | Wano Country;The Prisoner Mine;Udon Excavation Labour Camp
+- place | Bakura Town Main Street [bakura-town-main-street] | wano-country;bakura-town | new-world landmark bakura-town fight-spot | The wide earthen main street of Bakura Town, the officials' town in Kuri. | 3 | Wano Country
+- place | Kibi [kibi] | wano-country | new-world wilderness wano province countryside | A village asks for help after a Beast Pirates patrol takes its stores. | 3 | Wano Country;Kibi Region
+- place | Mount Fuji [mount-fuji] | wano-country | new-world landmark wano mountain sacred-site | A hidden route climbs the mountain, but its entrance is known only to a local guide. | 3 | Wano Country;Mt. Fuji
+- place | Oden Castle Ruins [oden-castle-ruins] | wano-country;kuri | new-world ruins | The remains of Kouzuki Oden's burned castle stand above Kuri. | 3 | Wano Country
+- place | Oihagi Bridge [oihagi-bridge] | wano-country;ringo | new-world landmark ringo fight-spot | A long arched wooden bridge with red railings over a frozen river in Ringo. | 3 | Wano Country
+- place | Okobore Town Square [okobore-town-square] | wano-country;okobore-town | new-world landmark okobore-town fight-spot | The bare earth square in the west of Okobore Town, a poor farming village in Kuri. | 3 | Wano Country
+- place | Orochi Castle’s grounds [orochi-castles-grounds] | wano-country;flower-capital | new-world landmark wano flower-capital orochi castle beast-pirates | A delivery cart is held at an outer checkpoint after a guard finds a sealed parcel that i… | 3 | Wano Country;Orochi Castle Courtyard
+- place | Port Mogura [port-mogura] | wano-country;hakumai | new-world landmark port | Port Mogura is the concealed harbour beneath Hakumai. | 3 | Wano Country
+- place | Queen's Residence [queens-residence] | wano-country;udon-prison-complex | new-world landmark wano udon beast-pirates queen residence laboratory | A prisoner has spotted a guarded transfer from the residence and begs the party to find o… | 3 | Wano Country;Queen's quarters
+- place | Rasetsu Execution Ground [rasetsu-execution-ground] | wano-country;rasetsu-town-prison | new-world landmark rasetsu-town-prison fight-spot | The walled execution yard of the prison in Rasetsu Town, in the Flower Capital. | 3 | Wano Country
+- place | Red Light District [red-light-district] | wano-country;flower-capital | new-world landmark wano flower-capital entertainment teahouses geisha | A teahouse attendant slips a warning to a guest before a patrol arrives to search the dis… | 3 | Wano Country;Oiran District;Pleasure District
+- place | Skull Dome Rooftop [skull-dome-rooftop] | wano-country;the-skull-dome | new-world landmark | The exposed crown of the Skull Dome overlooks Onigashima. | 3 | Wano Country
+- place | Sumo Inferno [sumo-inferno] | wano-country;udon-prison-complex | new-world landmark wano udon prison sumo beast-pirates queen | Win the ring and the arena side of the yard is yours for a night — including the way to Q… | 3 | Wano Country;The Sumo Ring;Udon's Arena
+- place | The Deep Tunnels [the-deep-tunnels] | wano-country;the-excavation-pit | new-world other | Mine shafts run into the mountain below Udon's prisoner quarry. | 3 | Wano Country
+- place | Warship Island [warship-island] | warship-island | east-blue island | The island is shaped like a battleship, and it is where the Sennenryu come to die and be… | 7 | Warship Island;Battleship Island
+- place | Water 7 [water-7] | water-7 | paradise city bar shipwright port | A crew needs a shipwright and this is the only city that can supply one | 6 | Water 7
+- place | Franky House [franky-house] | water-7 | paradise fortress bar | A demolition gang runs the waterfront and takes any theft personally | 4 | Water 7
+- place | Dock One Shipyard Floor [dock-one-shipyard-floor] | water-7;dock-one | paradise landmark shipwright port dock-one fight-spot | The great stone working floor of Galley-La's Dock One inside its high walls: a half-built… | 3 | Water 7
+- place | Dock One [dock-one] | water-7 | paradise landmark shipwright port | Dock One is the flagship shipyard of the Galley-La Company, where its best foremen such a… | 3 | Water 7
+- place | Franky House Bar Room [franky-house-bar-room] | water-7;franky-house | paradise landmark bar franky-house fight-spot | The main hall of the Franky House, a warehouse built of scrap on a rocky shore of Water 7. | 3 | Water 7
+- place | Galley-La Company Headquarters [galley-la-company-headquarters] | water-7 | paradise landmark shipwright water-7 shipwrights galley-la | Galley-La Company Headquarters is the mansion and head office of the Galley-La Company in… | 3 | Water 7;Iceburg's mansion;Galley-La HQ
+- place | Water 7 Cape Shore [water-7-cape-shore] | water-7 | paradise landmark water-7 fight-spot | A flat rocky shore on a cape outside Water 7: wet stone ground, tide pools and a few boul… | 3 | Water 7
+- place | Weatheria [weatheria] | weatheria | paradise sky-island | These people can put a thunderstorm in a jar and think of it as research | 7 | Weatheria
+- place | Cactus Island [cactus-island] | whisky-peak | paradise island whisky-peak | Three cactus-shaped rock spires rise behind Whisky Peak. | 6 | Whisky Peak
+- place | White Tiger [white-tiger] | white-tiger | ship | The black-sailed flagship of the Neo Marines, a battleship built for the Marine Corps and… | 6 | White Tiger
+- place | Whiteland Kingdom [whiteland-kingdom] | whiteland-kingdom | blues kingdom port | They can travel in weather that stops a Marine expedition | 7 | North Blue
+- place | Whole Cake Island [whole-cake-island] | whole-cake-island | new-world island | Every homie in the country is a piece of somebody’s stolen lifespan, and they all watch | 7 | Totto Land
+- place | Queen Mama Chanter [queen-mama-chanter] | whole-cake-island | new-world ship | Big Mom's flagship, a singing vessel crewed as much by homies as by people. | 5 | Totto Land
+- place | Sweet City [sweet-city] | whole-cake-island | new-world city port totto-land whole-cake-island big-mom-pirates capital homies | A wedding is being planned and the guest list is an execution list | 5 | Totto Land;The Capital of Totto Land
+- place | Whole Cake Chateau [whole-cake-chateau] | whole-cake-island;sweet-city | new-world fortress totto-land whole-cake-island sweet-city big-mom-pirates poneglyph charlotte-family | A Road Poneglyph sits inside the Room of Treasure—and there is only one door in or out | 4 | Totto Land;Whole Cake Château;Big Mom's Castle;The Royal Chateau of Totto Land
+- place | Seducing Woods Biscuit Ground [seducing-woods-biscuit-ground] | whole-cake-island;seducing-woods | new-world landmark seducing-woods fight-spot | A clearing in the Seducing Woods on Whole Cake Island: pink ground, trees with faces and… | 3 | Totto Land
+- place | Seducing Woods [seducing-woods] | whole-cake-island | new-world wilderness | The forest that surrounds Sweet City on Whole Cake Island, where every tree and flower is… | 3 | Totto Land
+- place | Whole Cake Island Roadside Meadow [whole-cake-island-roadside-meadow] | whole-cake-island | new-world landmark whole-cake-island fight-spot | An open meadow beside the road that leads out from Sweet City on Whole Cake Island. | 3 | Totto Land
+- place | Wind Granma [wind-granma] | wind-granma | ship | The windjammer of the Revolutionaries, a long black galleon with a dragon prow that rides… | 6 | Wind Granma
+- place | Winner Island [winner-island] | winner-island | new-world island | The games are rigged and proving it is the dangerous part | 7 | Winner Island
+- place | Woonan's Island [woonans-island] | woonans-island | east-blue island movie woonan-s-island film-1 treasure | A treasure everyone has heard of and nobody has found | 7 | Woonan's Island;Gold Island
+- place | World Economic Newspaper headquarters [world-economic-newspaper-headquarters] | world-economic-newspaper-headquarters | east-blue ship | The floating headquarters of the World Economic News, the world's largest paper — founded… | 6 | Conomi Islands
+- place | World Government Judicial Ship [world-government-judicial-ship] | world-government-judicial-ship | ship | A towering white-and-gold dreadnought of the World Government, massive beyond any warship… | 6 | World Government Judicial Ship
+- place | Yakigashi Island [yakigashi-island] | yakigashi-island | new-world island totto-land big-mom-pirates pastry | A baker’s prized oven has gone cold just before a major island-wide baking, and the crew… | 7 | Totto Land
+- place | Yano Country [yano-country] | yano-country | paradise kingdom | A country that looks like Wano and is not, and is rougher for it | 7 | Yano Country
+- place | Yari [yari] | yari | paradise other | Two readers agree on the name in the damaged account and disagree on which bearing it rec… | 4 | Yari
+- place | Yukiryu Island [yukiryu-island] | yukiryu-island | new-world island | Deserted, apart from the tracks | 7 | Yukiryu Island
+- place | Zunesha [zunesha] | zunesha | new-world ship | An elephant taller than the clouds — over ten thousand meters — walking the sea floor wit… | 6 | Zou
+- place | Kurau City [kurau-city] | zunesha;zou | new-world city zou mink-tribe capital mokomo-dukedom electro | The city changes rulers at dawn and dusk and a visitor must deal with both | 5 | Zou;The Mink Capital;Clou City;Kurau
+- place | Saganda [saganda] | zunesha;zou | new-world settlement | The ground you are standing on is an animal, and it is walking | 4 | Zou
+- place | Sajiri [sajiri] | zunesha;zou | new-world settlement | The ground you are standing on is an animal, and it is walking | 4 | Zou
+- place | Ubara Fortress [ubara-fortress] | zunesha;ubara | new-world fortress | An old Mink settlement stands deep in Ubara Forest. | 4 | Zou
+- place | Ubara [ubara] | zunesha;zou | new-world settlement | The ground you are standing on is an animal, and it is walking | 4 | Zou
+- place | Uganda [uganda] | zunesha;zou | new-world settlement | The ground you are standing on is an animal, and it is walking | 4 | Zou
+- place | Ushilly [ushilly] | zunesha;zou | new-world settlement | The ground you are standing on is an animal, and it is walking | 4 | Zou
+- place | Kurau City Plaza [kurau-city-plaza] | zunesha;kurau-city | new-world landmark kurau-city fight-spot | The round stone plaza at the heart of Kurau City, the minks' city on the back of the grea… | 3 | Zou
+- place | Sahara [sahara] | zunesha;zou | new-world wilderness | The whole district is one building and a forest, and the building is not accounted for | 3 | Zou
+- place | Whale Forest Guardians' Clearing [whale-forest-guardians-clearing] | zunesha;whale-forest | new-world landmark whale-forest fight-spot | A clearing among thick roots below the whale-shaped giant tree of the Whale Forest. | 3 | Zou
+- place | Whale Forest [whale-forest] | zunesha;zou | new-world wilderness zou mink-tribe nekomamushi poneglyph guardians forest | A stone in this forest is one of four that lead to Laugh Tale | 3 | Zou;The Whale Forest of Zou
+- place | Whale Tree Interior [whale-tree-interior] | zunesha;whale-forest | new-world landmark | A concealed door in the Whale Tree's tail opens onto a long stair inside the tree. | 3 | Zou
+- place | Zou [zou] | zunesha | new-world compartment | Zou, translating simply to 'Elephant', is the name of a wandering island that roams the N… | 3 | Zou

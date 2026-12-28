@@ -1,0 +1,95 @@
+{
+  "$craft": {
+    "referenceId": "019efb9a-0200-75e4-978e-6ba1d044667f"
+  },
+  "name": "Superhuman Domingos",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/21e0c0e4-fae2-4912-9664-b72a8ec9e403"
+  },
+  "level": 3,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "They charge straight in and overpower opponents with brute force. They grab and slam targets, using their massive strength to pin and crush. Slow but incredibly tough — they absorb punishment that would drop others and keep swinging. They don't retreat; they're too proud for that.",
+  "keywords": [],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 5,
+    "mind": 5,
+    "spirit": 5,
+    "agility": 6,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "superhuman-domingos-strongman-double-clothesline",
+        "referenceId": "01a1f047-6040-763c-9a17-516d24360021",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "A troupe of massive strongmen from the Buggy Pirates. Broad-shouldered, heavily muscled men in flamboyant circus strongman outfits with gold trim and leopard-print accents. They bend steel, lift impossible weights, and take hits that would fell ordinary men. Raw power over finesse.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "threatRank": "Moderate",
+  "home": [
+    {
+      "slug": "orange-town",
+      "referenceId": "019ec250-2b79-7cdc-adc9-8c9867247eac",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

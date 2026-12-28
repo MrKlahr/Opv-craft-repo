@@ -1,0 +1,125 @@
+{
+  "$craft": {
+    "referenceId": "019fbdd3-f600-7136-8081-fc89cee59053",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Fuwa Fuwa no Mi (Float-Float Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/442a1cc3-f4a4-4eeb-a35d-5083c790a2be"
+  },
+  "notes": "IT DOES NOT WORK ON PEOPLE, AND THAT LIMIT IS THE ENCOUNTER. He cannot lift the party. He can lift everything they are standing on, everything they are holding, and the building behind them — and the fight becomes about what is loose in the room. A Fuwa Fuwa user in an empty field is far less frightening than one in a shipyard.\n\nBUILT 2026-08-01. This fruit was named on Shiki's character file and had no kit, so that character's Devil Fruit did nothing mechanically. Abilities follow [ABILITY-GEN]'s ABILITY BUDGET.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "fuwa-fuwa-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "fuwa-fuwa-lift-the-ground",
+      "referenceId": "019fbdd3-f5ff-72aa-8022-82d43f4e8e74",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "fuwa-fuwa-sky-walk",
+      "referenceId": "019fbdd3-f600-7136-8081-cefb57b1111b",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Fuwa Fuwa no Mi (Float-Float Fruit) — Paramecia. The user makes non-living things float and steers them: a sword, a boulder, a warship, an island. He can float himself, which is the only living exception the fruit allows.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The fruit floats everything without a will of its own and never living people — the only living thing it can lift is the user himself.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Make a battlefield yours from the air — lift the ground the fight was standing on.",
+      "unlocks": "Skill Practiced Flow (Sky Walk)"
+    },
+    {
+      "tier": 3,
+      "earns": "Take a whole structure into the sky and command it from above.",
+      "unlocks": "Skill Fly"
+    },
+    {
+      "tier": 4,
+      "earns": "Win a fight with gravity itself — a strike that lands like a falling sky.",
+      "unlocks": "Skill Deeper Power (Harnessed Gravity)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Fuwa Fuwa)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Object Levitation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Sky Walk",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Harnessed Gravity",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Fuwa Fuwa",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_limits": [
+    "airborne-limit",
+    "drop-limit"
+  ]
+}

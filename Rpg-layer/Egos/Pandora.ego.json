@@ -1,0 +1,278 @@
+{
+  "$craft": {
+    "referenceId": "01a26134-0ff9-75e6-bbdb-50ed96d596e4"
+  },
+  "name": "Pandora",
+  "slot": "misc",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Small living sun",
+      "awakened": true,
+      "appearance": "A very small sun of packed flame with a face, about the size of a human head. She can shrink to an ember or swell larger.",
+      "unlock_level": 1,
+      "image": {
+        "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/21919d93-4c3e-4957-a4ad-25b851222677"
+      }
+    }
+  ],
+  "notes": "HIDDEN ON DAY 1. Nobody holds Pandora and nobody alive knows she still burns. She waits as an ember in the cold hearth of the old Sheep's House on Elbaf. The Secret \"Mother Carmel's Little Sun\" holds the truth and the clues. Show her only when a character finds that hearth on screen.\n\nWHAT THE SOURCE ESTABLISHES: Pandora is a sun homie. Mother Carmel made her by putting a part of her own soul into a fire on Elbaf. She is a mass of packed flame shaped like a very small sun, about the size of Carmel's head, and her size can shift. She is loyal to Carmel, follows her and lights her cigarettes. Big Mom's later sun homie Prometheus mirrors her design. The source does not say what became of her after Carmel died.\n\nSHE IS A COMPANION FIRST. She is small, warm and quiet. She fights only when the one she follows asks. She goes with a finder by her own choice: picking up the ember does not win her service.",
+  "value": 0,
+  "origin": "Elbaf. Mother Carmel put a part of her own soul into a fire there.",
+  "rarity": "rare",
+  "weight": 0,
+  "category": "gear",
+  "ego_goal": "Stay at the side of the one she follows, as she did with Mother Carmel, and keep a light burning for them. A new bond grows through play; it is not given on pickup.",
+  "keywords": [
+    "homie",
+    "soru-soru-no-mi",
+    "elbaf",
+    "sun",
+    "ego",
+    "living-item"
+  ],
+  "seastone": false,
+  "valor_use": "Win Pandora's cooperation before readying her as an Ego fire focus. Synchronization 0-2 gives Energy Attacker 1 and Darksight. Synchronization 3-5 gives the Major package instead. Her attacks use the wielder's actions and Stamina. She never takes her own turn.",
+  "appearance": "A very small sun of packed flame with a calm face, about the size of a human head, hovering at shoulder height. Her glow is warm and steady.",
+  "armor_form": "none",
+  "armor_type": "none",
+  "base_level": 10,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 10,
+  "techniques": [
+    {
+      "slug": "pandora-ember-shot",
+      "referenceId": "01a26134-0ff9-75e6-bbdb-59a3144c0dd0",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "concussive-blast",
+      "referenceId": "019f64ad-1c3b-7878-af09-1e300e1cafe6",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "pearl-fire",
+      "referenceId": "019f1513-0487-7e98-84a4-59f4dda0b7c7",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "pandora-little-sun",
+      "referenceId": "01a26134-0ff9-75e6-bbdb-5da24ad01d76",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "active_form": "item",
+  "blade_grade": "none",
+  "damage_type": "fire",
+  "description": "A small living sun that Mother Carmel made from a part of her own soul and a fire on Elbaf. Pandora followed Carmel everywhere and lit her cigarettes. She is quiet, warm and loyal.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 118,
+  "weapon_form": "wounding-weapon",
+  "communicates": "sounds",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "energy-attacker",
+        "referenceId": "a9e0b842-ab36-551d-9030-87b868aa2494",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "darksight",
+        "referenceId": "c094d7e7-2309-50e5-931c-7e0a80c8eea1",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "Never speaks. Warm and silent. She answers with flickers: a bright flare for yes, a low gutter for no, a soft crackle when she is content.",
+  "ego_techniques": [
+    {
+      "key": "pandora-ember-shot",
+      "core": "damage",
+      "name": "Pandora: Ember Shot",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "spirit",
+      "modifiers": [
+        {
+          "key": "ranged-technique",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "pandora-ember-shot",
+        "referenceId": "01a26134-0ff9-75e6-bbdb-59a3144c0dd0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "description": "Pandora spits one bright ember at a target.",
+      "level_offset": 1,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 1
+    },
+    {
+      "key": "concussive-blast",
+      "core": "damage",
+      "name": "Concussive Blast",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "spirit",
+      "modifiers": [
+        {
+          "key": "blast-radius",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "concussive-blast",
+        "referenceId": "019f64ad-1c3b-7878-af09-1e300e1cafe6",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "description": "The Surprise Ball ruptures in a violent burst of concussive force. Shrapnel and pressure slam outward in a small radius — the payload everyone fears.",
+      "level_offset": 2,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 2
+    },
+    {
+      "key": "pearl-fire",
+      "core": "damage",
+      "name": "Pearl Fire",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "mind",
+      "modifiers": [
+        {
+          "key": "line-attack",
+          "rank": 1
+        },
+        {
+          "key": "blast-radius",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "pearl-fire",
+        "referenceId": "019f1513-0487-7e98-84a4-59f4dda0b7c7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "description": "Pearl sprays flame from vents built into his iron shields. He only unleashes this when panicked — usually the moment he sees his own blood.",
+      "level_offset": 3,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 4
+    },
+    {
+      "key": "pandora-little-sun",
+      "core": "ultimate-damage",
+      "name": "Pandora: Little Sun",
+      "limits": [],
+      "ultimate": true,
+      "attribute": "spirit",
+      "modifiers": [
+        {
+          "key": "ranged-technique",
+          "rank": 1
+        },
+        {
+          "key": "blast-radius",
+          "rank": 2
+        }
+      ],
+      "technique": {
+        "slug": "pandora-little-sun",
+        "referenceId": "01a26134-0ff9-75e6-bbdb-5da24ad01d76",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "description": "Pandora swells from a head-sized flame into a blazing sun and drops on the target and everyone near it.",
+      "level_offset": 2,
+      "stamina_base": 4,
+      "stamina_rate": 2,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "focus",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ],
+  "ego_flaw_grants": [],
+  "ego_personality": "Quiet, warm and loyal. She followed Mother Carmel everywhere and lit her cigarettes. She does not boast. She stays close to the one she follows and burns brighter when they are in danger.",
+  "ego_major_grants": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "energy-attacker",
+        "referenceId": "a9e0b842-ab36-551d-9030-87b868aa2494",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "darksight",
+        "referenceId": "c094d7e7-2309-50e5-931c-7e0a80c8eea1",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Knowledge: Survival"
+    }
+  ],
+  "equipment_traits": [
+    "homie",
+    "animate",
+    "sentient",
+    "fire-focus",
+    "loyal"
+  ],
+  "mechanical_notes": "Campaign Ego adaptation, level 10. Minor 10/10 SP (Energy Attacker 1, 6; Darksight 1, 4). Major replacement 20/20 SP (Energy Attacker 2, 9; Resistant 1, 4; Darksight 1, 4; Proficiency: Knowledge: Survival 2, 3). Use one package, Minor or Major, never both, and never with a Boost. Granted ranks merge with owned ranks; do not add a flat bonus twice.\n\nIntrinsic unlocks: synchronization 1, Pandora: Ember Shot, CP9/TL10, 12 Stamina. 2, Concussive Blast, CP9/TL11, 13 Stamina, described as a burst of heat. 4, Pearl Fire numerical template, CP10/TL13, 15 Stamina, described as a fan of flame from Pandora. 5, Pandora: Little Sun, CP11/TL13, 30 Stamina, one item Ultimate per scene. The linked Attributes, opposed rolls, area and friendly-fire rules apply. No Synchronization Limit discount. The Ultimate is item access, not a personal Ultimate purchase.\n\nPandora never takes her own turn. This grants no Soru-Soru power, no soul creation, no fire immunity and no flight for the wielder. Her light is real: she lights a dark room and a cigarette without a roll. The normal Ego rules apply.",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/21919d93-4c3e-4957-a4ad-25b851222677"
+  }
+}

@@ -1,0 +1,423 @@
+{
+  "$craft": {
+    "referenceId": "019fa38e-eb8c-77cf-b1e6-0293e5517573",
+    "metadata": {
+      "map": {
+        "grid": {
+          "mode": "square",
+          "color": "#d1d5db",
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "opacity": 0.3,
+          "cellSize": {
+            "unit": "m",
+            "value": 2
+          },
+          "snapTokens": true
+        },
+        "areas": [
+          {
+            "id": "d26ec88a-cdd4-5fd4-8c67-e403097f4608",
+            "label": "Conning Tower",
+            "style": {
+              "fillColor": "#806849",
+              "fillOpacity": 0,
+              "strokeColor": "#806849",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.25,
+                "y": 0.3
+              },
+              {
+                "x": 0.29,
+                "y": 0.25
+              },
+              {
+                "x": 0.35,
+                "y": 0.24
+              },
+              {
+                "x": 0.39,
+                "y": 0.27
+              },
+              {
+                "x": 0.4,
+                "y": 0.33
+              },
+              {
+                "x": 0.38,
+                "y": 0.41
+              },
+              {
+                "x": 0.32,
+                "y": 0.45
+              },
+              {
+                "x": 0.27,
+                "y": 0.43
+              },
+              {
+                "x": 0.24,
+                "y": 0.38
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 40
+        },
+        "walls": [
+          {
+            "id": "b80eb2fa-f4d6-4dc0-acf3-5cffaf4165e9",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.47,
+                "y": 0.239
+              },
+              {
+                "x": 0.75,
+                "y": 0.241
+              },
+              {
+                "x": 0.775,
+                "y": 0.265
+              },
+              {
+                "x": 0.81,
+                "y": 0.319
+              },
+              {
+                "x": 0.83,
+                "y": 0.372
+              },
+              {
+                "x": 0.85,
+                "y": 0.416
+              },
+              {
+                "x": 0.865,
+                "y": 0.443
+              },
+              {
+                "x": 0.865,
+                "y": 0.456
+              },
+              {
+                "x": 0.865,
+                "y": 0.532
+              },
+              {
+                "x": 0.85,
+                "y": 0.576
+              },
+              {
+                "x": 0.83,
+                "y": 0.612
+              },
+              {
+                "x": 0.81,
+                "y": 0.656
+              },
+              {
+                "x": 0.775,
+                "y": 0.71
+              },
+              {
+                "x": 0.75,
+                "y": 0.732
+              },
+              {
+                "x": 0.47,
+                "y": 0.745
+              }
+            ]
+          },
+          {
+            "id": "444ec344-595b-4517-8d52-e3f2447bbaa2",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.42,
+                "y": 0.7481
+              },
+              {
+                "x": 0.26,
+                "y": 0.758
+              },
+              {
+                "x": 0.21,
+                "y": 0.754
+              },
+              {
+                "x": 0.165,
+                "y": 0.736
+              },
+              {
+                "x": 0.13,
+                "y": 0.683
+              },
+              {
+                "x": 0.115,
+                "y": 0.612
+              },
+              {
+                "x": 0.1125,
+                "y": 0.505
+              },
+              {
+                "x": 0.115,
+                "y": 0.399
+              },
+              {
+                "x": 0.125,
+                "y": 0.328
+              },
+              {
+                "x": 0.15,
+                "y": 0.283
+              },
+              {
+                "x": 0.19,
+                "y": 0.252
+              },
+              {
+                "x": 0.26,
+                "y": 0.239
+              },
+              {
+                "x": 0.42,
+                "y": 0.239
+              }
+            ]
+          }
+        ],
+        "points": [
+          {
+            "id": "491192a2-d2cf-5e98-9b1a-8eeffb002334",
+            "kind": "pin",
+            "label": "Tower Hatch",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.45,
+              "y": 0.5
+            },
+            "fileReferenceId": null
+          },
+          {
+            "id": "0f3a0606-c2f2-52c3-bc6c-32974a699e4a",
+            "kind": "pin",
+            "label": "Forward Deck Hatch",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.19,
+              "y": 0.38
+            },
+            "fileReferenceId": null
+          }
+        ],
+        "terrain": [
+          {
+            "id": "f6a8e3a1-5af1-5fe7-b0a3-ca2ac3706b9a",
+            "note": "Deep water: moving here costs double. Only fish-men, merfolk, or someone with underwater breathing or a sealed craft leaves the hull. Devil Fruit users sink. Run Fight with field {mover, effect:\"wet\", spaces} on entry.",
+            "type": "custom",
+            "color": "#387c94",
+            "label": "Water surrounding the submarine",
+            "shape": [
+              [
+                [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 1,
+                    "y": 0
+                  },
+                  {
+                    "x": 1,
+                    "y": 1
+                  },
+                  {
+                    "x": 0,
+                    "y": 1
+                  }
+                ],
+                [
+                  {
+                    "x": 0.04,
+                    "y": 0.51
+                  },
+                  {
+                    "x": 0.07,
+                    "y": 0.6
+                  },
+                  {
+                    "x": 0.12,
+                    "y": 0.67
+                  },
+                  {
+                    "x": 0.18,
+                    "y": 0.73
+                  },
+                  {
+                    "x": 0.26,
+                    "y": 0.76
+                  },
+                  {
+                    "x": 0.69,
+                    "y": 0.74
+                  },
+                  {
+                    "x": 0.78,
+                    "y": 0.68
+                  },
+                  {
+                    "x": 0.83,
+                    "y": 0.6
+                  },
+                  {
+                    "x": 0.86,
+                    "y": 0.54
+                  },
+                  {
+                    "x": 0.86,
+                    "y": 0.46
+                  },
+                  {
+                    "x": 0.84,
+                    "y": 0.38
+                  },
+                  {
+                    "x": 0.8,
+                    "y": 0.31
+                  },
+                  {
+                    "x": 0.74,
+                    "y": 0.27
+                  },
+                  {
+                    "x": 0.66,
+                    "y": 0.25
+                  },
+                  {
+                    "x": 0.43,
+                    "y": 0.25
+                  },
+                  {
+                    "x": 0.41,
+                    "y": 0.22
+                  },
+                  {
+                    "x": 0.35,
+                    "y": 0.22
+                  },
+                  {
+                    "x": 0.31,
+                    "y": 0.26
+                  },
+                  {
+                    "x": 0.21,
+                    "y": 0.28
+                  },
+                  {
+                    "x": 0.13,
+                    "y": 0.32
+                  },
+                  {
+                    "x": 0.08,
+                    "y": 0.37
+                  },
+                  {
+                    "x": 0.05,
+                    "y": 0.45
+                  }
+                ]
+              ]
+            ],
+            "locked": true,
+            "movement": "normal"
+          }
+        ],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5572d835-1180-420e-a267-e21c822df2bd",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1672,
+          "height": 941
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "transport": {
+        "kind": "ship",
+        "speed": {
+          "unit": "km/h",
+          "value": 6
+        },
+        "travels": "water",
+        "capacity": 21
+      },
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hull": 100,
+  "name": "Polar Tang",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7994d23d-f5cd-444e-84fb-6239c8634792",
+    "focalPoint": {
+      "x": 0.11079545454545454,
+      "y": 0.5795222767597146
+    }
+  },
+  "notes": "Crew aboard on Day 1: Trafalgar Law, Bepo, Shachi, Penguin.",
+  "captain": {
+    "slug": "law",
+    "referenceId": "019f9f64-e39f-7609-b7ad-aa29c00c09b0",
+    "fileTypeSlug": "character"
+  },
+  "faction": {
+    "slug": "heart-pirates",
+    "referenceId": "019f9f64-e39f-7609-b7ad-ecdd8f620bb6",
+    "fileTypeSlug": "faction"
+  },
+  "heading": "",
+  "capacity": 21,
+  "supplies": {
+    "ammo": 20,
+    "food": 30,
+    "water": 30
+  },
+  "condition": "Excellent",
+  "ship_type": "Submarine",
+  "base_speed": 6,
+  "description": "The Heart Pirates' yellow submarine. Runs deeper than any surface crew can follow, which is most of why they are still alive.",
+  "destination": "",
+  "currentState": "Day 1. The Grand Line — submerged.",
+  "hull_profile": {
+    "slug": "large-hull",
+    "referenceId": "01a1a1bf-1bdb-7cb0-8b5d-c4ad9ed63470",
+    "fileTypeSlug": "ship-hull-profile"
+  },
+  "ship_materials": 0,
+  "current_location": "The Grand Line — submerged"
+}

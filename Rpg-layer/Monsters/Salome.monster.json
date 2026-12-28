@@ -1,0 +1,104 @@
+{
+  "$craft": {
+    "referenceId": "019fb3fb-9032-709a-a3b4-600699e07e93"
+  },
+  "name": "Salome",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/788aa033-38c3-4ab5-a944-a916f75e68c6"
+  },
+  "level": 12,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Coils rather than strikes, and strikes only when Hancock is threatened or bored. Will carry her at speed across broken ground. Does not pursue, does not flee, and cannot be provoked by anything except a move toward its mistress.",
+  "keywords": [],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 11,
+    "mind": 2,
+    "spirit": 7,
+    "agility": 7,
+    "strength": 13
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "tail-sweep",
+        "referenceId": "019f34ed-97d3-7c84-9135-cb17f3a671c1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 12,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Major",
+  "description": "Boa Hancock’s enormous pet snake, ridden as often as walked beside, wearing a skull mask that Hancock put on her because she thought it looked better that way. Salome is placid, extremely large, and entirely lethal about exactly one subject.",
+  "disposition": "neutral",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "amazon-lily",
+      "referenceId": "019f9f64-e39f-7609-b7ae-9a8c97cf1eff",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "$craft": {
+    "referenceId": "01a2bc12-a6f2-71e5-bde5-3a7715cf3914"
+  },
+  "name": "[SW] 125 - Shanks ends the war",
+  "saga": "summit-war",
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Shanks and the Red-Hair Pirates step between the fleets at Marineford, and Sengoku agrees to end the war."
+    }
+  ],
+  "subject": {
+    "slug": "shanks",
+    "referenceId": "019f9f64-e39f-7609-b7ad-920002bd6e1b",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "marineford",
+    "referenceId": "019ec255-d054-71c8-a3e3-c6f1f23c6a07",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 125,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Koby stands before Sakazuki and shouts that the fighting must stop. Shanks blocks Sakazuki's blow with his sword. He tells both sides that anyone who still wants to fight will face him and his crew. Beckman holds Borsalino at gunpoint. Shanks asks to bury Whitebeard and Ace himself, and Sengoku orders the Marines to stand down. The Red-Hair Pirates sail back to the New World the same day.",
+  "source_notes": "Original story (canon, not this game): Koby stands before Sakazuki and shouts that the fighting must stop. Shanks blocks Sakazuki's blow with his sword. He tells both sides that anyone who still wants to fight will face him and his crew. Beckman holds Borsalino at gunpoint. Shanks asks to bury Whitebeard and Ace himself, and Sengoku orders the Marines to stand down. The Red-Hair Pirates sail back to the New World the same day.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 125,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Shanks and the Red-Hair Pirates step between the fleets at Marineford, and Sengoku agrees to end the war.",
+  "headline": "Red-Haired Shanks sailed into Marineford and ended the war",
+  "requires": [
+    {
+      "slug": "sw-125-whitebeard-enters-the-war",
+      "referenceId": "019f8b7c-fcc8-7f80-99bb-fdcd0d34f8f4",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "shanks",
+      "referenceId": "019f9f64-e39f-7609-b7ad-920002bd6e1b",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "beckman",
+      "referenceId": "019fae52-02c1-739a-a3cb-9172781b6885",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "yasopp",
+      "referenceId": "019fae52-02c1-739a-a3cb-9da97f0cd418",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "lucky-roux",
+      "referenceId": "019fae52-02c1-739a-a3cb-9949131d3731",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "koby",
+      "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sakazuki",
+      "referenceId": "019f9f64-e39f-7609-b7ad-7ffa2121a26e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "borsalino",
+      "referenceId": "019f9f64-e39f-7609-b7ac-8730e633a762",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sengoku",
+      "referenceId": "019f3871-778b-7798-b2da-21034486a422",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "red-hair-pirates",
+      "referenceId": "019f86d1-b335-7014-ba2b-3ab1b284723f",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "whitebeard-pirates",
+      "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "predecessor": {
+    "slug": "sw-125-law-saves-luffy",
+    "referenceId": "019f8b7c-fcfb-71c0-bafc-b8fd5bc55fed",
+    "fileTypeSlug": "world-event"
+  }
+}

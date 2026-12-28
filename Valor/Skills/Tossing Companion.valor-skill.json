@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "b4087d79-aa08-5904-8989-8fcd0e707289"
+  },
+  "key": "tossing-companion",
+  "name": "Tossing Companion",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5b78e1e0-aa54-4bac-ad4c-4631397fdf00"
+  },
+  "action": "",
+  "effect": "One of your Companions (your choice upon selection of the Skill) can use the Toss Skill.",
+  "season": 2,
+  "special": "You must have the Companion Skill and Toss Skill to take this Skill.",
+  "category": "companion",
+  "level_up": "One more Companion (your choice upon level up of the Skill) can use the Toss Skill.",
+  "description": "Your companion can quickly reposition an ally.",
+  "plain_words": "**What it does:** One of your Companions learns the Toss skill so it can fling allies around too.\n\n**How to use it:** The Companion uses its own Support action to Toss, just like you would.\n\n**The details:**\n- When you take this skill, pick one Companion — that one now knows Toss.\n- Each rank lets you pick one more Companion to toss.\n\n**Good to know:** Costs 3 Skill Points (1 more per rank after, slow progression). You must already have both the Companion and Toss skills. Handy when you have a big or pushy companion.",
+  "in_play": "GM's call: one Companion can Toss allies. One more Companion a rank.",
+  "progression": "Slow",
+  "source_page": 64,
+  "availability": "purchasable",
+  "initial_cost": 3,
+  "upgrade_cost": 1,
+  "prerequisites": "You must have the Companion Skill and Toss Skill to take this Skill.",
+  "requires": {
+    "skills": [
+      {
+        "slug": "companion",
+        "referenceId": "2d0488a7-3199-5838-ad69-c4b06cac0aca",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "toss",
+        "referenceId": "666144e6-73c4-51ea-9809-fbccee5806e9",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": []
+}

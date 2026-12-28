@@ -1,0 +1,163 @@
+{
+  "$craft": {
+    "referenceId": "01a1b667-68da-74b4-8720-3f7b499f6b19"
+  },
+  "name": "Giant Body",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/0bbc3185-7445-4adb-ab09-a3dc0fc7f67a"
+  },
+  "notes": "Gianthood is the body itself, not a purchase: only a character actually born or grown to giant scale carries this kit, acquired when that giant becomes part of the party. It cannot be bought, taught or trained into. Every Trait assumes the scale is real and always present, so let ordinary challenges, doors, rooftops and lines of sight react to it — and pace the higher tiers as the giant's control over that scale comes out in play.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "giant"
+  ],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "giant-axe-cleave",
+      "referenceId": "019f34ed-7463-783c-98d6-feda3d962edd",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "giant-sword-slash",
+      "referenceId": "019f34ed-65f2-7b3c-800f-8801f81e4c01",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "four-ton-grand-slam",
+      "referenceId": "019f33b3-4b16-77ec-ab1a-1352872a7d53",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "A giant-scale frame: legs that clear rooftops, hands that wrap around a man, reach that redefines what close combat means. Scale changes reach, leverage, carrying, terrain interaction, and what ordinary opponents can physically contest — a whole squad treats a single giant as ground it cannot hold.",
+  "source_type": "body-source",
+  "requirements": "Represents the body itself and cannot be bought or trained into.",
+  "weakness_text": "A frame that big is a frame that easy to hit: the same scale that wins every contest of reach leaves no room to slip out of the way, and ordinary blows land on a target the size of a building. The impaired-evasion granted Flaw reflects it.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Take and hold ground that would stop an ordinary body — plant yourself in a fight ordinary fighters cannot contest.",
+      "unlocks": "Skill Unmovable; Proficiency (Athletic) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Put that reach to work — strike a target no ordinary arm could reach, or catch something carried out of normal grasp.",
+      "unlocks": "Skill Expanded Reach; Proficiency (Athletic) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Put the whole mass behind a single blow and let a structure or a squad feel it.",
+      "unlocks": "Skill Deeper Power (Colossal Force); Proficiency (Athletic) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Be recognized as a master of giant scale, worth the ground you stand on.",
+      "unlocks": "Skill Style Mastery (Giant Body)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "expanded-reach",
+        "referenceId": "bc2a7d9b-a2e7-50c1-a288-bed8c5c55209",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Colossal Force",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Giant Body",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "impaired-evasion",
+        "referenceId": "562456e0-4aa0-554d-82b0-7338f6fbf290",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "launching-attack"
+  ]
+}

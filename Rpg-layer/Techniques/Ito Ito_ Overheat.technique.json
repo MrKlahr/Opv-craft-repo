@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019fa4ed-346d-75fa-9527-a20bccbcb807"
+  },
+  "key": "ito-ito-overheat",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Ito Ito: Overheat",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3493ff4a-90c1-44e3-89db-5c74050bf578"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nObjects hit suffer 2 additional durability damage. Structures collapse only when their durability/supports actually fail.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "ito-ito-no-mi-string-string-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-4622ebf793df",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "slash",
+  "description": "A whip of white-hot string that goes through a building without slowing down.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You lash a whip of white-hot thread that tears straight through a row of space — through walls, buildings and bodies without slowing down.\n\n**How to use it:** Spend your Attack for the turn and 8 Stamina.\n\n**The details:**\n- **Line, 4 squares long** starting at you. Everyone in the strip is a target (allies included), and it can reach Flying foes.\n- Roll d10 + Spirit against each target's defense; ties go to you.\n- Damage = 35 + your [Spirit] attack score, minus each target's Resistance.\n- Objects it passes through take 2 extra durability damage — structures only fall when their durability actually gives out.\n\n**Good to know:** You pay the Stamina even if you miss. Needs the String-String Fruit. Line attacks don't discriminate, so watch the angles.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Ito Ito no Mi (String-String Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

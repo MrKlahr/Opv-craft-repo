@@ -1,0 +1,73 @@
+{
+  "$craft": {
+    "referenceId": "c9c6c8db-1cfe-54a4-93e4-621160391753"
+  },
+  "key": "collun-stubborn-guard",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Collun: Stubborn Guard",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3d95e28e-98ac-4176-bb8b-77a9b8ac99d4"
+  },
+  "owner": {
+    "slug": "collun",
+    "referenceId": "17747d3f-36d6-5029-a3b4-0778e5ff106f",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Support Action. Grant Iron Defense rank 1, Unmovable rank 1 for three rounds including activation. The purchased grants cost 8 SP, so personal Core Power must be at least 4. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "source": {
+    "slug": "giant-body",
+    "referenceId": "01a1b667-68da-74b4-8720-3f7b499f6b19",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "giant-body",
+      "referenceId": "01a1b667-68da-74b4-8720-3f7b499f6b19",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "based_on": {
+    "slug": "brace",
+    "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+    "fileTypeSlug": "technique"
+  },
+  "attribute": "guts",
+  "modifiers": [],
+  "core_power": 4,
+  "description": "He braces himself, sets his jaw and makes a loud point of staying on his feet.",
+  "flaw_grants": [],
+  "plain_words": "He braces himself, sets his jaw and makes a loud point of staying on his feet. Use the printed action, opposed roll and cost; pay Stamina even if the attempt misses.",
+  "source_page": 79,
+  "requirements": "Collun must have the stated training, tools and access; the learned row supplies personal Core Power.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction.",
+  "minimum_core_power": 4
+}

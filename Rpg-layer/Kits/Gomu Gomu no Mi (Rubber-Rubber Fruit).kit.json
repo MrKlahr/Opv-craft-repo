@@ -1,0 +1,221 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec3-2370-75c8-a4c4-24331c9722d4",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Gomu Gomu no Mi (Rubber-Rubber Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/37ec0f72-6f01-451c-9c57-11c641804135"
+  },
+  "notes": "THE FRUIT OWNS THE TECHNIQUES, NOT THE MAN. Every Gomu-Gomu move lives on this kit and reaches a character through possession of the fruit; nothing here is written onto Luffy’s own `abilities` array. Access is paced by each ability’s `requires_level` — Pistol, Rocket and Bazooka at level 1, Gatling at level 3 — so the full repertoire can sit here from the start without handing a level-1 character his late-arc moves.\n\nWIRED 2026-08-01. Pistol was the only ability on this kit; Bazooka, Gatling and Rocket existed as authored files attached to nothing. The [EB] 7 GROWTH event then “noted” Pistol and Bazooka as a sentence in Luffy’s `notes` while his usable set stayed at one move (design §43). The abilities were never missing — the reference was.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "gum-gum-pistol",
+      "referenceId": "019ef3d9-77fd-7be8-88e8-88eab61feb0e",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "gum-gum-rocket",
+      "referenceId": "019ef3da-2f1f-7690-abd4-1d30239e4641",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "gum-gum-bazooka",
+      "referenceId": "019ef3d9-a8ff-7614-8dee-3493b9713c3f",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "gum-gum-gatling",
+      "referenceId": "019f14c9-be16-7c84-bf90-7f3f1f4ab353",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "rubber-man",
+      "referenceId": "019f101e-8029-7290-b02a-a71aea45994a",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "gum-gum-balloon",
+      "referenceId": "019ef3da-0cf1-7c10-8917-931ba255373d",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Gomu Gomu no Mi (Rubber-Rubber Fruit) — turns the user's body into rubber. Immune to blunt attacks and bullets. Stretchy limbs for ranged attacks.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "damage_traits": [
+    {
+      "note": "also round bullets and cannonballs",
+      "type": "crush",
+      "level": "immune",
+      "haki_bypasses": true
+    },
+    {
+      "type": "lightning",
+      "level": "immune",
+      "haki_bypasses": false
+    },
+    {
+      "note": "internal shockwaves such as Rokuogan or an Impact Dial, for half damage",
+      "type": "other",
+      "level": "normal"
+    }
+  ],
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers and body immunities while contact lasts. Blades, piercing attacks, fire and poison cut normally; Armament Haki bypasses the rubber body.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Win a fight the rubber body alone couldn't win — outthink, not outlast.",
+      "unlocks": "Skill Spreading Strikes (Rubber Recoil); Proficiency (Athletic) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Survive an opponent who outclassed you — and keep fighting.",
+      "unlocks": "Skill Gear Second (free Gear Second Technique; form Gear Second); Proficiency (Athletic) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Land a blow the sea remembers — one strike with lasting consequence.",
+      "unlocks": "Skills Deeper Power (Gear Third) and Gear Fourth (free Technique; forms from level 14); Proficiency (Athletic) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Gear Fifth (free Technique, the awakening)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "rubber-body",
+        "referenceId": "01a1a868-28bd-78b4-bfcc-84058dbaf303",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Elastic Reach"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Rubber Recoil"
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "gear-second",
+        "referenceId": "01a230cf-1480-7204-a1c9-65937990520c",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Gear Third"
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "gear-fourth",
+        "referenceId": "01a230cf-1480-7204-a1c9-60535564c8c6",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "tier": 5,
+      "skill": {
+        "slug": "gear-fifth",
+        "referenceId": "01a230cf-1480-7204-a1c9-5f64ff0a7ae2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "chain-attack",
+    "line-variation",
+    "launching-attack"
+  ]
+}

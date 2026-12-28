@@ -1,0 +1,77 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-dcbeb078f905"
+  },
+  "haki": false,
+  "name": "Mercenary Sniper",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/43e9c9a6-20e4-4622-afa6-f672b1001b01",
+    "generation": {
+      "prompt": "A ruthless mercenary sniper crouches on a rain-slick rooftop ledge, caught mid-shot as his long-barreled rifle recoils toward the viewer. A lean, battle-hardened human in practical, faction-neutral leathers and a weathered half-cloak; a plain scarf masks his lower face, and a battered brimmed hat shadows sharp, watchful eyes. No insignia, banners, or allegiance. His compact stance and taut gloved hands show trained precision, while one boot is already pivoted toward an escape route. Far below, a smoky port city dissolves into darkness; wind tugs at loose fabric as muzzle flash, drifting sparks, and kicked-up grit cut through the night. Dynamic low-angle three-quarter encounter art, rifle dominating the foreground, with the sniper’s focused face crisp in view. Premium modern pirate-adventure anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte leather and worn metal, coherent directional firelight against cool blue-black shadows, subtle action streaks, moody dark edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 9,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Royal Guard of Alubarna.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Shoots from far and high, then moves. Flees the moment someone reaches its perch.",
+  "keywords": [
+    "generic",
+    "sniper",
+    "marksman",
+    "assassin",
+    "rifleman"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 10,
+    "strength": 5
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "mercenary-sniper-long-shot",
+        "referenceId": "01a20ded-09e1-7302-932c-9b22ca2df8cf",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A hired rifle with no flag, found wherever someone important needs to stop breathing. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "pierce"
+}

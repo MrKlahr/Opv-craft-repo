@@ -1,0 +1,151 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-e777-7a40-b496-e3e6bf100840",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 14 - The Going Merry",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a413cc93-cec9-4033-a46a-e86fa4b791f5"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve the actual gift, ownership and recruitment decisions separately. A different rescuer or refusal changes recipients; no duplicate ship or compelled gratitude."
+    }
+  ],
+  "subject": {
+    "slug": "kaya",
+    "referenceId": "019f0334-5bfe-72bc-824d-6f9e41c5eb91",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "syrup-village",
+    "referenceId": "019eb7f7-5e1b-73dc-aa44-5e93bda67de4",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 14,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Kaya, grateful for her rescue, gifts the Straw Hats a caravel — the Going Merry. Usopp joins the crew as their sniper.",
+  "predecessor": {
+    "slug": "eb-12-kuros-attack",
+    "referenceId": "019f8b77-e760-7bd4-9961-3646cb65a781",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Kaya, grateful for her rescue, gifts the Straw Hats a caravel — the Going Merry. Usopp joins the crew as their sniper.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 14,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve the actual gift, ownership and recruitment decisions separately. A different rescuer or refusal changes recipients; no duplicate ship or compelled gratitude. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. If villagers witness the gift, include who received the ship in Meet's scene.place_saw. The effects and authoring_notes are not commands.",
+  "related_adventures": [],
+  "causes": [
+    {
+      "condition": "Kaya is alive, free to dispose of her property and has a concrete reason to offer a ship to the actual rescuers.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 14 - The Going Merry; re-read Kaya, Usopp, Merry, Monkey D. Luffy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "The Going Merry exists, remains under legitimate available control and is seaworthy; it is not already gifted or taken.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 14 - The Going Merry; re-read Kaya, Usopp, Merry, Monkey D. Luffy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "The actual recipients accept the ship.",
+      "status": "intact",
+      "evidence": "Check the owner, the recipients and the ship's current custody."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Canon: Kaya, grateful for her rescue, gifts the Straw Hats a caravel — the Going Merry.",
+  "world_changes": [
+    {
+      "change": "grows",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "level": 6,
+      "why": "Canon crew growth (The Going Merry).",
+      "moves": [
+        {
+          "technique": {
+            "slug": "gum-gum-balloon",
+            "referenceId": "019ef3da-0cf1-7c10-8917-931ba255373d",
+            "fileTypeSlug": "technique"
+          }
+        }
+      ]
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "zoro",
+        "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+        "fileTypeSlug": "character"
+      },
+      "level": 7,
+      "why": "Canon crew growth (The Going Merry).",
+      "moves": [
+        {
+          "technique": {
+            "slug": "santoryu-sanzen-sekai",
+            "referenceId": "01a1f025-9d3a-7498-9ccd-8748f73fd5c9",
+            "fileTypeSlug": "technique"
+          },
+          "ultimate_slot": 1
+        }
+      ]
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: East Blue"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "eb-12-kuros-attack",
+      "referenceId": "019f8b77-e760-7bd4-9961-3646cb65a781",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "kaya",
+      "referenceId": "019f0334-5bfe-72bc-824d-6f9e41c5eb91",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "merry",
+      "referenceId": "019f0334-8f19-7d90-b5c1-e7a2c82b4145",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

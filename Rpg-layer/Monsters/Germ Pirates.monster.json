@@ -1,0 +1,150 @@
+{
+  "$craft": {
+    "referenceId": "01a236bf-f44a-715a-8ba4-4c5b78c5e6e1"
+  },
+  "haki": false,
+  "name": "Germ Pirates",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "weak-willed",
+        "referenceId": "afb34429-2551-5406-91c2-a516da0cf6ce",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1d06f147-091d-4dde-856f-a2b47ccd409d",
+    "generation": {
+      "prompt": "A Germ Pirate mid-lunge punching forward with a sickly green germ cloud bursting from his fist, a second pirate firing a pistol trailing the same green mist behind him.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.716Z",
+      "finishedAt": "2026-12-11T10:42:12.310Z"
+    }
+  },
+  "level": 5,
+  "notes": "Named group of 3: Mezasuzowan Pisuo, Shikon Kettai and Sukare Karehosui. Each has a row in Members with a note and their NPC file. The GM picks which member it is; use one or a few, and promote one to a Character only if the story needs them alone.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "intimidate",
+        "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    }
+  ],
+  "members": [
+    {
+      "npc": {
+        "slug": "mezasuzowan-pisuo",
+        "referenceId": "01a2367e-74fe-77fb-91ad-d5a3173383cd",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Mezasuzowan Pisuo",
+      "note": "Huge, blank-faced brute who lifts a man in one hand."
+    },
+    {
+      "npc": {
+        "slug": "shikon-kettai",
+        "referenceId": "01a2367e-7501-7123-a220-97bddb41afc7",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Shikon Kettai",
+      "note": "Likes fear more than hurting."
+    },
+    {
+      "npc": {
+        "slug": "sukare-karehosui",
+        "referenceId": "01a2367e-7501-7123-a221-104c9edb4a42",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Sukare Karehosui",
+      "note": "Two pistols that shoot the Kiss-Kiss Germ."
+    }
+  ],
+  "behavior": "Cruel for fun. They infect, mock the sick and run from anyone who fights back hard.",
+  "keywords": [
+    "germ-pirates",
+    "pirate",
+    "germ"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 8,
+    "mind": 2,
+    "spirit": 5,
+    "agility": 11,
+    "strength": 11
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "germ-pirates-germ-shot",
+        "referenceId": "01a236bf-f44b-7084-a878-43d7b3882942",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "germ-pirates-bully-grip",
+        "referenceId": "01a236bf-f44b-7084-a878-3ef0e6c71df2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "germ-pirates-pistol-pair",
+        "referenceId": "01a236bf-f44b-7084-a878-47748d72552e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Sukare Tainen's Germ Pirates, who spread the Kiss-Kiss Germ from pistols and fists.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Fighting-NPC block made on 2 Dec 2026 (briefs/fighting-npcs-plan.md). Shared soldier stat block at level 5: attributes 37/37, Skill Points 26/26, Technique Points 14/14.",
+  "weapon_damage_type": "pierce"
+}

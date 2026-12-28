@@ -1,0 +1,59 @@
+{
+  "$craft": {
+    "referenceId": "019fb334-7423-753b-8677-e34e3935f44e"
+  },
+  "key": "sulong",
+  "core": "transformation",
+  "mode": "technique",
+  "name": "Sulong",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3b1d0c64-6346-4647-96e7-163165025264"
+  },
+  "effect": "Transformation, Support Action, once per scene. Every Mink has it free from the Sulong Skill: no Technique Points, no Ultimate slot. Only under a full moon they can see; Transform refuses it otherwise. Restore 10 × character Level Health up to maximum; while transformed gain +1 to every Active Attribute and Physical Attacker rank 1, Sprinter rank 1, Tireless rank 1. Lasts the scene unless ended early. It cannot be Nullified. Other Transformations do not stack Active Attribute or Skill bonuses without Consecutive Transformation.\n\nPay the computed Stamina cost once for each activation; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "mink-tribe-electro-sulong",
+      "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 8,
+  "description": "The moon does it, not the mink. Under a full moon a mink becomes the thing the Whale Forest is actually afraid of — white-furred, enormously strong, and frequently no longer anyone you can talk to. Zou fights at night. Zou also plans its wars around the lunar calendar, and outsiders never work out why.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The moon does it, not the mink. Under a full moon you become the Sulong form — white-furred, enormously strong, and often no longer someone you can talk to. Zou's warriors plan their wars around the lunar calendar.\n\n**How to use it:** Spend your Support action, once per scene. It is free with the Sulong Skill every Mink has: no Technique Points, no Ultimate slot.\n\n**The details:**\n- Instantly heal 10 × your level in Health (up to max).\n- While transformed: +1 to every Active Attribute, plus Physical Attacker, Sprinter, and Tireless bonus ranks. Lasts the scene unless ended early.\n- Can't be canceled by Nullify.\n\n**Good to know:** Works only when a full moon is up and you can see it. Transformations don't stack attribute or Skill bonuses with each other.",
+  "source_page": 94,
+  "requirements": "The Sulong Skill (every Mink has it). A full moon they can see.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 8
+}

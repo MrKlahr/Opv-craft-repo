@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "019f3be5-efd7-7590-8b55-2417ca339bea"
+  },
+  "name": "Wapol's Crewman",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5c3b558f-c4a0-466b-8377-447443c74528"
+  },
+  "level": 5,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Swarm tactics. These crewmen fight in numbers — they'll gang up on isolated targets, flank, and try to pull stronger fighters down through sheer weight of bodies. They're not brave individually but gain courage from numbers. If half their number falls, they break and flee.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 6,
+    "mind": 5,
+    "spirit": 3,
+    "agility": 7,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "wapols-crewman-exiles-boarding-axe",
+        "referenceId": "01a1f047-6040-763c-9a17-9cc155e1ade2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "The common sailors and enforcers who crew Wapol's warship. These men sailed with the deposed king into exile and back — less out of loyalty than because they had nowhere else to go. They wear heavy winter coats, wield cutlasses and boarding axes, and follow orders without question. They're not elite fighters, but they're desperate, cold, and willing to hurt anyone who stands between their king and his throne.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "threatRank": "Minor",
+  "home": [
+    {
+      "slug": "drum-island",
+      "referenceId": "019ec250-45d7-7700-916c-1bdc8233d55c",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

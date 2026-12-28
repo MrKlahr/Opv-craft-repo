@@ -1,0 +1,81 @@
+{
+  "$craft": {
+    "referenceId": "019fb4ec-3a69-71aa-b2df-5bc8fa19ec22"
+  },
+  "name": "Merveille Beast",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/595a2e4e-1cec-4214-a6e9-1b414257741d"
+  },
+  "level": 12,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Charges without self-preservation and does not rout. Fights in packs; the pack does not scatter when one falls, because they were bred not to.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 8,
+    "mind": 1,
+    "spirit": 7,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "merveille-beast-chimera-gore",
+        "referenceId": "01a1f047-6040-763c-9a16-036b8f5a9d99",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "crushing-bite",
+        "referenceId": "019f34ed-893d-7ba4-9931-44489f00a3c5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A thing bred on the floating islands — too large, wrongly proportioned, and carrying features from two animals that should never have shared a cage.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "merveille",
+      "referenceId": "019f283f-8aa4-7544-aa2e-b0906e978dd2",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "$craft": {
+    "referenceId": "01a1a86f-aac1-791c-a37d-24eb42585cd2"
+  },
+  "name": "Muscle Turtle",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6dbe07bf-e044-4815-9859-cb42eb9fca4b",
+    "generation": {
+      "prompt": "A hulking Muscle Turtle powers through a gold-plated avenue at a full sprint, absurdly overdeveloped limbs flexing beneath a glossy emerald shell, tiny head thrust forward beneath sleek black sunglasses. Its toothy grin and flared nostrils broadcast pure showman confidence as it strains into a harness of polished brass, hauling a lavish Turtle Car behind it. One enormous foreleg stomps toward the viewer, kicking up dust, sparks, and scattered gold coins; its shell gleams with engraved ornament and hard highlights. Frame the creature in a dynamic low-angle three-quarter action pose, with the gilded towers and blazing casino lights of Gran Tesoro blurred behind it. Dark anime creature concept art, bold black ink linework, rich cel-shading, muscular anatomy pushed to comical extremes, warm gold key light against deep blue-black shadows, gritty texture, dramatic contrast, energetic impact streaks.",
+      "status": "success",
+      "startedAt": "2026-11-04T21:23:38.915Z",
+      "finishedAt": "2026-11-04T21:23:38.915Z"
+    }
+  },
+  "level": 4,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Flexes, poses in dark sunglasses, and sprints at alarming speed on its hind legs or spins treadmills to drive Turtle Cars and casino machinery. In a scuffle it bowls straight through obstacles and bystanders alike unless its handler or driver redirects it.",
+  "keywords": [
+    "gran-tesoro",
+    "film-gold",
+    "beast",
+    "muscle-turtle"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 8,
+    "mind": 3,
+    "spirit": 4,
+    "agility": 6,
+    "strength": 9
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "muscle-turtle-flex-sprint-tackle",
+        "referenceId": "01a1f047-6040-763c-9a16-35b53517a3d6",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "The absurdly muscular, sunglasses-wearing turtles that power everything on Gran Tesoro — from the high-speed Turtle Cars on the golden avenues to the massive paddle mechanisms and VIP elevators. Bred and trained for stamina and showmanship, they treat every sprint like a bodybuilding finals stage.",
+  "disposition": "Boisterous and competitive. Easily riled into a race or a flexing contest, and loyal to whoever holds the reins or feeds them first.",
+  "default_count": 4,
+  "conversion_notes": "Campaign-selected Level and NPC type for Gran Tesoro's iconic Muscle Turtles; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "gran-tesoro",
+      "referenceId": "01a19c70-12c2-7920-9f78-a96f0fe28b0b",
+      "fileTypeSlug": "ship"
+    }
+  ]
+}

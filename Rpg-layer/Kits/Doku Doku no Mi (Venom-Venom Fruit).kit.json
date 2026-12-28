@@ -1,0 +1,159 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fd-2447d0c2e078",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Doku Doku no Mi (Venom-Venom Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/39204503-b964-4949-84ce-83fb5c7121c8"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "doku-doku-venom-road",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-6d79f8fe499f",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "doku-doku-hydra",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-646191ca023a",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "doku-doku-venom-demon",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-6b37972fe589",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Doku Doku no Mi (Venom-Venom Fruit) — Paramecia-type. The user generates and controls poison of any potency, from a paralysing mist to a corrosive sludge that eats stone. The user is immune to all of it, and can become poison entirely.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "damage_traits": [
+    {
+      "type": "poison",
+      "level": "immune",
+      "haki_bypasses": false
+    }
+  ],
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The user is immune to every poison, their own or another's, but a body made of venom is a hazard to any ally who touches it, and fierce heat can burn the poison-air thin.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Poison a battlefield no conventional blade could take — and drink an antidote meant for a navy.",
+      "unlocks": "Skill Practiced Flow (Venom Well)"
+    },
+    {
+      "tier": 3,
+      "earns": "Become poison entirely — a living hazard no one can safely touch.",
+      "unlocks": "Skill Violent Aura"
+    },
+    {
+      "tier": 4,
+      "earns": "End a fight with venom that was already delivering when the first fist connected.",
+      "unlocks": "Skill Deeper Power (Corrosive Dosage)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Doku Doku)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hazard-body",
+        "referenceId": "01a1a868-28d6-74c4-8646-7882792f3ca6",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "venom"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Lingering Venom"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Lingering Venom"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Venom Well",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "violent-aura",
+        "referenceId": "078c6a0f-1002-5aa2-9ed1-1d3bf43e99d6",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Corrosive Dosage",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Doku Doku",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_damage_types": [
+    "poison"
+  ],
+  "unlocks_modifiers": [
+    "violent-barrier"
+  ],
+  "unlocks_cores": [
+    "transformation"
+  ]
+}

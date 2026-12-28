@@ -1,0 +1,77 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-e6bb44a5af6a"
+  },
+  "haki": false,
+  "name": "Ninja",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/daed61db-3b42-4ad3-b329-e6dab363f0a3",
+    "generation": {
+      "prompt": "A lone freelance shinobi bursts from a billowing smoke cloud in a three-quarter, low-angle combat pose, lean and wiry beneath layered matte-black wraps, face partly hidden by a dark cloth mask and narrowed, watchful eyes. One hand fans razor-edged shuriken toward the viewer while the other grips a short, weathered blade; smoke bombs hang at his belt, and torn strips of cloth whip with the motion. No clan crest or faction markings—only the suggestion of a sealed contract tucked away. Ruined rooftops and a narrow alley recede behind him through dust and smoke, with a few distant pursuers blurred in the gloom. Dynamic anime encounter art, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile fabric and steel, coherent directional lighting. A cold moonlit rim outlines his silhouette against warm sparks and a sharp amber key light; moody dark edges, crisp focus on the shinobi, subtle action streaks and impact flecks.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 7,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Marine Pursuit Trooper.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Strikes from hiding, throws and vanishes. Avoids a standing fight. Leaves when the contract is done or hopeless.",
+  "keywords": [
+    "generic",
+    "ninja",
+    "shinobi",
+    "spy",
+    "infiltrator"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 10,
+    "strength": 5
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "ninja-shuriken-fan",
+        "referenceId": "01a20ded-09e1-7302-932c-a3ccd4bd13cf",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A shinobi for hire, of no named clan: black wraps, smoke bombs, and a contract he will not discuss. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "pierce"
+}

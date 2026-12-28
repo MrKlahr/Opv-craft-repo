@@ -1,0 +1,78 @@
+{
+  "$craft": {
+    "referenceId": "01a1f12a-3f4c-7404-b6e0-6e5f51dcc970"
+  },
+  "haki": false,
+  "name": "Wild Boar Herd",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/1ecbcb0c-4560-4d83-8968-281b1ef84587",
+    "generation": {
+      "prompt": "A pony-sized wild boar herd surges as a wall of hooves and tusks through a tropical palm grove, led by a massive scarred boar with bristling black-brown mane, mud-caked hide, and curved ivory tusks. Its snout is lowered in a furious charge; smaller boars crowd behind, tearing through ferns and scattering palm fronds as dust, soil, and sparks of broken branches burst around them. Low-angle three-quarter action view, the lead beast dominating the foreground, its coarse bristles and thick hide rendered with tactile detail. Dark, moody island twilight, deep charcoal shadows and muted earthy greens, with warm firelit highlights catching tusks and flying debris. Premium modern anime adventure illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, dramatic directional lighting, subtle action streaks, and a tense, ferocious mood.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 3,
+  "notes": "Reusable Valor encounter template for the Uncharted Isles. Built at the lowest level of its sea. Create separate participant state per individual; never write encounter damage into this definition.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "The herd charges whatever comes near the grove. The biggest boar leads; if it falls, the rest scatter into the brush and wait. They give up a chase quickly but come back at night for food.",
+  "keywords": [
+    "east-blue",
+    "beast",
+    "animal",
+    "boar",
+    "uncharted-isles"
+  ],
+  "npc_type": "swarm",
+  "attributes": {
+    "guts": 6,
+    "mind": 2,
+    "spirit": 3,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "primal-charge",
+        "referenceId": "019f501d-14c5-7cc0-bff2-04860a810aef",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "crushing-bite",
+        "referenceId": "019f34ed-893d-7ba4-9931-44489f00a3c5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A herd of bristle-backed island boars, each the size of a pony, with tusks that can open a man's leg to the bone. Alone they bluster; together they charge in a wall of hooves and tusks, and they defend the palm groves they root in as if they owned the island.",
+  "disposition": "neutral",
+  "default_count": 1,
+  "conversion_notes": "Original beast for the Uncharted Isles (19 Nov 2026).",
+  "weapon_damage_type": "crush"
+}

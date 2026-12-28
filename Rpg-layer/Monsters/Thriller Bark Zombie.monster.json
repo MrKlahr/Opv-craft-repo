@@ -1,0 +1,120 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-b9a6c1f33a53"
+  },
+  "name": "Thriller Bark Zombie",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7362eb55-f4f2-4b09-8995-a1fad01afa43"
+  },
+  "level": 8,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights with the abilities of its shadow’s original owner. Immobilised by salt in the mouth, which frees the shadow.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "thriller-bark-zombie-stitched-haymaker",
+        "referenceId": "01a1f047-6040-763c-9a17-6b9f61625173",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A corpse stitched together by Hogback and animated with a stolen shadow, fighting with the skills of whoever the shadow belonged to.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "members": [
+    {
+      "npc": {
+        "slug": "hippo-gentleman",
+        "referenceId": "01a2367e-74fd-713d-9985-4454a17bd183",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Hippo Gentleman",
+      "note": "Hippo-headed vice commander of the Wild Zombies; brutal blows, protects his fellow zombies."
+    },
+    {
+      "npc": {
+        "slug": "buhichuck",
+        "referenceId": "01a2367e-74fc-7509-bb13-649462aeef54",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Buhichuck",
+      "note": "Pig-head Surprise Zombie swordsman hiding in a wall frame; ambush cuts from the dining room wall."
+    },
+    {
+      "npc": {
+        "slug": "cerberus",
+        "referenceId": "01a2367e-74fc-7509-bb13-9d948223aba9",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Cerberus",
+      "note": "Three-headed dog-and-fox Wild Zombie; three bites at once, cowers when threatened."
+    },
+    {
+      "npc": {
+        "slug": "unigaro",
+        "referenceId": "01a2367e-7502-70e8-919f-28ce008b27e6",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Unigaro",
+      "note": "Bandaged unicorn Wild Zombie; horn charge, easily scared."
+    },
+    {
+      "npc": {
+        "slug": "mocdonald",
+        "referenceId": "01a2367e-74fe-77fb-91ae-12d57efd5847",
+        "fileTypeSlug": "npc"
+      },
+      "name": "MocDonald",
+      "note": "Tree Wild Zombie on root legs; grabs with human hands, easily scared."
+    },
+    {
+      "npc": {
+        "slug": "gyoro-nin-and-bao",
+        "referenceId": "01a2367e-74fd-713d-9984-e8c136085349",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Gyoro, Nin, and Bao",
+      "note": "Child-sized Soldier Zombie trio: a one-eyed samurai, an archer and a third; attack together."
+    }
+  ],
+  "home": [
+    {
+      "slug": "thriller-bark",
+      "referenceId": "01a19d31-309a-7268-844b-7110d5495ccc",
+      "fileTypeSlug": "ship"
+    }
+  ]
+}

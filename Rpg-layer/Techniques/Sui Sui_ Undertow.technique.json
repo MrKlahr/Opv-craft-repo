@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fc-ffc43b609317"
+  },
+  "key": "sui-sui-undertow",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Sui Sui: Undertow",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/59372d3d-3b57-4de9-88f8-9b512027c5d8"
+  },
+  "effect": "Support Action. Oppose d10 + Aura against a legal defense; attacker wins ties. On success grant Slow rank 1, totaling 2 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 2. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nRange: 4 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "sui-sui-no-mi-swim-swim-fruit",
+      "referenceId": "019fa4e3-a7a3-74b1-88fd-55670a55b4b1",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "description": "A hand closes on an ankle from below, and the pavement takes them.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** A hand closes on an ankle from below and the pavement takes them — you drag a target under the ground to slow them down.\n\n**How to use it:** Spend your Support action, from up to 4 spaces away (plus Stamina, paid even on a miss). It doesn't deal damage.\n\n**The details:**\n- Roll d10 + [Spirit] against a legal defense.\n- On success the target gets the Slow penalty, lasting until the end of your turn two turns from now.\n\n**Good to know:** Requires the Swim-Swim Fruit. This is a debuff, not a capture — permanent imprisonment or defeat needs you to win the fight's goal, not a one-touch grab. Like all such effects it doesn't stack with the same slow applied again.",
+  "source_page": 81,
+  "requirements": "Requires actual access to Sui Sui no Mi (Swim-Swim Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

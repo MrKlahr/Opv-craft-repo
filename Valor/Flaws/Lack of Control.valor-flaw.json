@@ -1,0 +1,32 @@
+{
+  "$craft": {
+    "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba"
+  },
+  "key": "lack-of-control",
+  "name": "Lack of Control",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2efa5f87-555d-4272-86cd-d5d3902b4605"
+  },
+  "action": "",
+  "effect": "Maximum Stamina is reduced by 8.",
+  "season": 1,
+  "special": "If this is applied to a target via a Weaken Core, it does not reduce their current Stamina unless their current Stamina is above what their new maximum Stamina would be. If Lack of Control causes Stamina to be lost in this manner, it is regained when the Weaken expires.",
+  "category": "flaw",
+  "level_up": "Maximum Stamina is reduced by a further 6.",
+  "description": "You have difficulty controlling your power and expend more than is necessary.",
+  "plain_words": "**What it means:** You have trouble managing your power and burn through your energy pool (Stamina) faster than you'd like.\n\n**When it kicks in:** Always — it's a flat stat penalty.\n\n**The downside:** Your max Stamina (the resource your special moves draw from) drops by **8**. Each rank (this upgrades fast) drops it another **6**, so a second rank takes 14 off your energy.\n\n**Why take it:** Gives you 2 Skill Points, upgrades cheaply for more. Real cost if you spam special techniques — you'll run dry sooner and run out mid-fight. Better for low-tech, no-flashy-moves fighters who barely spend Stamina. Ask the GM to confirm how much your build leans on Stamina.",
+  "in_play": "Max Stamina -8, -6 more a rank.",
+  "progression": "Fast",
+  "source_page": 36,
+  "availability": "purchasable",
+  "initial_cost": 2,
+  "upgrade_cost": 1,
+  "prerequisites": "",
+  "stat_adjustments": [
+    {
+      "stat": "max_stamina",
+      "initial": -8,
+      "per_rank": -6
+    }
+  ]
+}

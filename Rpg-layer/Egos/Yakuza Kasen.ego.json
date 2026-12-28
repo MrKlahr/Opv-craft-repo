@@ -1,0 +1,191 @@
+{
+  "$craft": {
+    "referenceId": "1322f3c7-31a5-535f-8af7-0cf69c9ab920",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Yakuza Kasen",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Sword cane",
+      "image": {
+        "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/211d5a66-d93e-4026-9324-ccbbadfe0404"
+      },
+      "awakened": true,
+      "appearance": "A plain honey-brown walking cane. A fine seam below the grip is the only sign of the straight blade inside.",
+      "communicates": "feelings",
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "image": {
+        "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/09ff74e3-b126-4df3-950f-e37724821fb5"
+      },
+      "notes": "When the bearer has grounds to draw but chooses to hear a vulnerable stranger out first, the ferryman asks what they heard. The sword cane is identified in the Volume 109 SBS. Its ferryman persona and awakening are original to Valor.",
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-yakuza-kasen",
+        "referenceId": "ceffcd6e-7c72-5cfe-8575-8c59bffb4089",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A weathered middle-aged ferryman in an indigo boat coat. A violet braided sash holds a short loop of mooring cord. His eyes stay open and attentive as he listens.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/211d5a66-d93e-4026-9324-ccbbadfe0404"
+  },
+  "notes": "The sword cane is identified in the Volume 109 SBS. Its ferryman persona and awakening are original to Valor.",
+  "value": 0,
+  "origin": "",
+  "rarity": "legendary",
+  "weight": 2,
+  "category": "weapon",
+  "ego_goal": "See a bearer give a frightened stranger time to make their own choice.",
+  "keywords": [
+    "named-blade",
+    "supreme-grade",
+    "ego",
+    "living-item",
+    "sword-cane"
+  ],
+  "seastone": false,
+  "valor_use": "At synchronization 0–2 use the Minor package. At 3–5 the Major package replaces it. Last Ferry opens at synchronization 5.",
+  "appearance": "A plain honey-brown walking cane. A fine seam below the grip is the only sign of the straight blade inside.",
+  "armor_form": "none",
+  "armor_type": "none",
+  "base_level": 12,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 12,
+  "techniques": [],
+  "two_handed": false,
+  "active_form": "item",
+  "damage_type": "slash",
+  "description": "Issho’s unadorned walking stick makes an ordinary sound on a dock. Sometimes, after he stops, it gives a single quiet tap in reply.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 117,
+  "weapon_form": "rending-strike",
+  "communicates": "feelings",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Legerdemain"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "The cane answers with the rhythm of a boat pole on timber. In human form the ferryman asks one question, then waits for the whole answer.",
+  "ego_techniques": [
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "quick-stab",
+        "referenceId": "019f9e10-2b02-7609-850f-d94ace9f42c2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "synchronization": 1
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "thrust",
+        "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "synchronization": 2
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "synchronization": 4
+    },
+    {
+      "ultimate": true,
+      "technique": {
+        "slug": "yakuza-kasen-last-ferry",
+        "referenceId": "38a86d5a-b482-5163-a7bc-9509a2d2c072",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "weapon",
+  "ego_flaw_grants": [],
+  "ego_personality": "A ferryman who waits for the passenger running late. He listens to both sides of a quarrel and lets silence do some of the work.",
+  "ego_major_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Legerdemain"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "supreme-grade",
+    "concealed-blade",
+    "walking-cane"
+  ],
+  "mechanical_notes": "Level 12 Ego. Its intrinsic techniques use the bearer’s actions and Stamina. Gravity powers belong to Issho.",
+  "blade_grade": "supreme",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

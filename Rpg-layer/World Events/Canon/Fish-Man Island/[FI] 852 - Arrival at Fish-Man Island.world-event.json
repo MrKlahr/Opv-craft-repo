@@ -1,0 +1,86 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-2d1e-77b8-9e19-daeb40f2ecf7",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[FI] 852 - Arrival at Fish-Man Island",
+  "saga": "fish-man-island",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/cfcb6308-e4e1-4c0d-b8ac-6644415366de"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 852,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The crew reaches the undersea paradise within the roots of the Sunlight Tree Eve. Gyojin and ningyo coexist in the only civilization beneath the sea. Forces: straw-hat-pirates.",
+  "predecessor": {
+    "slug": "fi-851-descent-to-the-depths",
+    "referenceId": "019f8b7c-2cee-7f14-a031-8fefb05a1026",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The crew reaches the undersea paradise within the roots of the Sunlight Tree Eve. Gyojin and ningyo coexist in the only civilization beneath the sea. Forces: straw-hat-pirates.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 852,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: The crew reaches the undersea paradise within the roots of the Sunlight Tree Eve.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Fish-Man Island"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "jinbe",
+        "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+        "fileTypeSlug": "character"
+      },
+      "to": "Fish-Man Island"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "fi-851-descent-to-the-depths",
+      "referenceId": "019f8b7c-2cee-7f14-a031-8fefb05a1026",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "camie",
+      "referenceId": "c8b9e3dd-7663-5a19-acf7-49dd5670b313",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

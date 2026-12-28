@@ -1,0 +1,69 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-e8e4db36b395"
+  },
+  "haki": false,
+  "name": "Pirate Deckhand",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/21f2bf0a-7dde-4b9e-aa5b-62c3a55907cb",
+    "generation": {
+      "prompt": "A rough rookie pirate deckhand lunges toward the viewer in a desperate cutlass swing, rope-burned hands gripping a nicked blade, salt-stiff shirt and battered vest snapping in the wind. Give him a scrappy, broad-shouldered silhouette, a wary scowl, and mismatched bits of scavenged gear—no famous insignia, just a plain ragged bandanna. Two fellow deckhands charge behind him through smoke and splintered planks, their bravado visibly wavering as danger closes in. Frame the lead fighter in a dynamic low-angle three-quarter view, cutlass sweeping across the foreground; suggest a cramped ship deck at night with rigging, drifting sea spray, and a dark storm beyond. Premium modern pirate-adventure anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte fabric and weathered steel, coherent directional lantern-and-moonlight, sparks and subtle action streaks, moody dark edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 2,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Shell Town Marine.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Rushes in a yelling mob. Loses heart as soon as the captain or the ship is in danger.",
+  "keywords": [
+    "generic",
+    "pirate",
+    "crewman",
+    "deckhand",
+    "rookie pirate"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 3,
+    "spirit": 4,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "pirate-deckhand-cutlass-swing",
+        "referenceId": "01a20ded-09e1-7302-932c-a48ed415414e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Harmless",
+  "description": "Rank-and-file of any small pirate crew that flies no famous flag: rope-burned hands, a cutlass and a share of nothing much. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 3,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "slash"
+}

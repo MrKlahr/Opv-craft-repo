@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "01a1f3fe-6192-70f8-bf8e-ae433b07e361"
+  },
+  "key": "psycho-p-erratic-haymakers",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Psycho P: Erratic Haymakers",
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nHits up to 3 different targets.\n\nA hit knocks the target Prone unless it is Flying or immune to the hit.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 15,
+  "damage_type": "crush",
+  "description": "He swings at whoever he happens to be looking at, then at someone else, and three people hit the deck in no order at all.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** He swings at whoever he happens to be looking at, then at someone else, and three people hit the deck in no order at all.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Punches hit up to 3 different targets and knock each one hit Prone.\n- Hits up to 3 different targets.\n- A hit knocks the target Prone unless it is Flying or immune to the hit.\n",
+  "source_page": 80,
+  "requirements": "Psycho P's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "owner": {
+    "slug": "psycho-p",
+    "referenceId": "019fb933-db16-7359-a8fd-b350e93668bb",
+    "fileTypeSlug": "character"
+  },
+  "adaptation_notes": "New personal Technique (19 Nov 2026 review): spends Psycho P's unspent Technique Points, level 20.",
+  "minimum_core_power": 1
+}

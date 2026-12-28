@@ -1,0 +1,133 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-e76c-7e10-8b32-b7e15649d02c",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 10 - Syrup Village — Captain Kuro",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a6f631a0-fe62-46c6-a1f1-c85a4b714019"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Acknowledge the existing infiltration and bounded suspicion; do not reset a revealed Kuro or manufacture a forged will."
+    }
+  ],
+  "subject": {
+    "slug": "klahadore",
+    "referenceId": "019eeba8-6fb8-78ec-bfb7-20d5e1011079",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "syrup-village",
+    "referenceId": "019eb7f7-5e1b-73dc-aa44-5e93bda67de4",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 10,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): In a quiet village, a sickly girl named Kaya is tended to by her butler Klahadore. But Klahadore is Captain Kuro — a pirate who faked his death three years ago to infiltrate Kaya's estate. His plan: kill Kaya, inherit her fortune, and vanish. Usopp, the village liar and Kaya's friend, is the only one who suspects.",
+  "predecessor": {
+    "slug": "eb-7-nami-appears",
+    "referenceId": "019f8b77-e742-7f30-bc98-d18315a83f6a",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): In a quiet village, a sickly girl named Kaya is tended to by her butler Klahadore. But Klahadore is Captain Kuro — a pirate who faked his death three years ago to infiltrate Kaya's estate. His plan: kill Kaya, inherit her fortune, and vanish. Usopp, the village liar and Kaya's friend, is the only one who suspects.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 10,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Acknowledge the existing infiltration and bounded suspicion; do not reset a revealed Kuro or manufacture a forged will. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. Read the Secret “Klahadore Is Captain Kuro” for the butler's identity and plan. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "kuros-retirement",
+      "referenceId": "01a01412-ef41-7200-a82e-ea7dbd3dac0d",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "causes": [
+    {
+      "condition": "Kuro’s established Klahadore cover remains credible and he retains actual access to Kaya.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 10 - Syrup Village — Captain Kuro; re-read Kuro, Kaya, Usopp, Jango, Merry and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Kaya is alive and still controls the estate; Merry and Usopp retain the access and knowledge the live records give them.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 10 - Syrup Village — Captain Kuro; re-read Kuro, Kaya, Usopp, Jango, Merry and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "A signature or raid requires Jango/crew action; the existing suspicion does not prove either was completed.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 10 - Syrup Village — Captain Kuro; re-read Kuro, Kaya, Usopp, Jango, Merry and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "black-cat-pirates",
+      "referenceId": "019ef116-a9c6-7338-96ea-0dd27e904dc8",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Canon: In a quiet village, a sickly girl named Kaya is tended to by her butler Klahadore.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Syrup Village"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "eb-1-monkey-d-luffy-sets-sail-from-foosha-village",
+      "referenceId": "019f8b77-f833-70d8-a859-5dbd24154d3c",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "klahadore",
+      "referenceId": "019eeba8-6fb8-78ec-bfb7-20d5e1011079",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "kaya",
+      "referenceId": "019f0334-5bfe-72bc-824d-6f9e41c5eb91",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "usopp",
+      "referenceId": "019f139f-b33f-7bfc-aa8b-684d47d1f581",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "jango",
+      "referenceId": "019f13c4-a8d2-71f0-9b73-41c4b7b616ff",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "merry",
+      "referenceId": "019f0334-8f19-7d90-b5c1-e7a2c82b4145",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

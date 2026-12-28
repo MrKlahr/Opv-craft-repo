@@ -1,0 +1,73 @@
+{
+  "$craft": {
+    "referenceId": "096dca50-eb91-5489-9247-e044bde6eaa5"
+  },
+  "key": "abdullah-butchers-hunch",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Abdullah: Butcher's Hunch",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5d865be3-cbae-467c-8af2-00ade106a234"
+  },
+  "owner": {
+    "slug": "abdullah",
+    "referenceId": "7fab221d-5ad3-5ead-833f-fc2d2f8e46b6",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Support Action. Grant Iron Defense rank 1, Unmovable rank 1 for three rounds including activation. The purchased grants cost 8 SP, so personal Core Power must be at least 4. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "source": {
+    "slug": "universal-kit",
+    "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "based_on": {
+    "slug": "brace",
+    "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+    "fileTypeSlug": "technique"
+  },
+  "attribute": "guts",
+  "modifiers": [],
+  "core_power": 4,
+  "description": "Abdullah folds his arms and shoulders inward, keeping the dangerous end of the forks close while he absorbs the rush.",
+  "flaw_grants": [],
+  "plain_words": "Abdullah folds his arms and shoulders inward, keeping the dangerous end of the forks close while he absorbs the rush. Use the printed action, opposed roll and cost; pay Stamina even if the attempt misses.",
+  "source_page": 79,
+  "requirements": "Abdullah must have the stated training, tools and access; the learned row supplies personal Core Power.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction.",
+  "minimum_core_power": 4
+}

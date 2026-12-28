@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "16164c37-53d3-59e1-8f75-ddad01ffeb3f"
+  },
+  "key": "ally-mount",
+  "name": "Ally Mount",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/47e319fd-a2f8-420a-854f-866ce1cc6a1c"
+  },
+  "action": "",
+  "effect": "If a Companion can be ridden, an Ally may ride instead of you, expending a Support Action to mount it as normal.",
+  "season": 2,
+  "special": "You must have the Companion and Mount Skills to take this Skill.",
+  "category": "companion",
+  "level_up": "Another Companion capable of being ridden may be ridden by an ally.",
+  "description": "Your Companion will allow allies to ride it.",
+  "plain_words": "**What it does:** Your mountable Companion is generous — it lets your friends ride it, not just you.\n\n**How to use it:** It's always available; an ally just rides the Companion like you would.\n\n**The details:**\n- If a Companion can be ridden, one of your allies may mount it by spending a Support action, exactly like you do.\n- On each rank (each upgrade), one more riding-capable Companion of yours can also be ridden by an ally.\n\n**Good to know:** Requires the Companion and Mount Skills first. Costs 3 Skill Points plus 1 per upgrade, so it grows slowly. Handy for keeping tanky melee allies mobile.",
+  "in_play": "GM's call: a crew mate can ride your Companion. One more rideable Companion a rank.",
+  "progression": "Slow",
+  "source_page": 62,
+  "availability": "purchasable",
+  "initial_cost": 3,
+  "upgrade_cost": 1,
+  "prerequisites": "You must have the Companion and Mount Skills to take this Skill.",
+  "requires": {
+    "skills": [
+      {
+        "slug": "companion",
+        "referenceId": "2d0488a7-3199-5838-ad69-c4b06cac0aca",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "mount",
+        "referenceId": "5857f171-b8dd-5630-ad59-f7ce3a35b6ee",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": []
+}

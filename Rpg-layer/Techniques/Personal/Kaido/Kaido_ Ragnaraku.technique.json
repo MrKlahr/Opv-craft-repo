@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "01a1f413-193c-775b-8f06-2ffebedfb025"
+  },
+  "key": "kaido-ragnaraku",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Kaido: Ragnaraku",
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: everyone within 1 space(s) of a point beside the user; allies in the area are hit too.\n\nA hit knocks the target Prone unless it is Flying or immune to the hit.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 15,
+  "damage_type": "crush",
+  "description": "Kaido leaps, whirls Hassaikai overhead and brings it crashing down beside him and the impact bursts outward in a shockwave that flattens everything close.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Kaido leaps, whirls Hassaikai overhead and brings it crashing down beside him and the impact bursts outward in a shockwave that flattens everything close.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Targets everyone except Kaido within 1 space of a square beside him and knocks each one hit Prone; allies in the area are hit too.\n- Blast: everyone within 1 space(s) of a point beside the user; allies in the area are hit too.\n- A hit knocks the target Prone unless it is Flying or immune to the hit.\n",
+  "source_page": 80,
+  "requirements": "Kaido's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "owner": {
+    "slug": "kaido",
+    "referenceId": "019f9f64-e39f-7609-b7ad-086fbdd2a36d",
+    "fileTypeSlug": "character"
+  },
+  "adaptation_notes": "New personal Technique (19 Nov 2026 review): spends Kaido's unspent Technique Points, level 20.",
+  "minimum_core_power": 1
+}

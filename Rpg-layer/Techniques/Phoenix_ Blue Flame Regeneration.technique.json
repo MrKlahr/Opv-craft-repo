@@ -1,0 +1,41 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ab-f3d4f9215a0c"
+  },
+  "key": "phoenix-blue-flame-regeneration",
+  "core": "healing",
+  "mode": "technique",
+  "name": "Phoenix: Blue Flame Regeneration",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c81d1b33-c286-48e9-a744-8b3bef42385f"
+  },
+  "effect": "Support Action. A willing target restores 9 + 3 × personal Core Power + ceil(Spirit / 2) Health, capped at maximum. An unwilling target can resist as a Weaken. Limits cannot lower Stamina cost below 2. This uses the printed Value formula, as documented in the edition rulings.\n\nLimit: Only the user can receive this Healing Technique.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can receive this Healing Technique.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "tori-tori-no-mi-model-phoenix",
+      "referenceId": "019f9f64-e39f-7609-b7ae-7d09d763d850",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 4,
+  "description": "The wound closes in cold blue fire that does not hurt and does not scar. He does not stop talking while it happens.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Marco's cold blue flame stops his wounds — they close without pain or scarring.\n\n**How to use it:** Spend your Support action and the Stamina cost.\n\n**The details:**\n- Restores 21 + your Spirit attack score worth of Health (Health = 9 + 3×your Core Power + half your Spirit). Can't go over your max.\n- This one only works on the user — it's a self-heal.\n- An unwilling target could try to resist, but normally it's just you.\n\n**Good to know:** Stamina cost can't drop below 2. Requires the Tori Tori no Mi, Model: Phoenix. Handy to keep yourself up between hits.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Tori Tori no Mi, Model: Phoenix. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. This build restores Health only. It does not also clear conditions, restore Stamina, increase damage or grant free regeneration. Those require separate paid Skills/Techniques.",
+  "minimum_core_power": 1
+}

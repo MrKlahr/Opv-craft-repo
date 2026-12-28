@@ -1,0 +1,102 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-8f4d894eba50"
+  },
+  "name": "Revolutionary Cadre",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5a162c48-6bcc-43b6-84a4-0c7c629c7834"
+  },
+  "level": 12,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights to escape and to protect the cell above all. Destroys documents before drawing a weapon.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "snare",
+        "referenceId": "019f9e10-2b02-7609-850f-ea349b1094af",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "An operative of Dragon's army, working under a false name in a country that does not know it has a cell.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "members": [
+    {
+      "npc": {
+        "slug": "bunny-joe",
+        "referenceId": "01a2367e-74fc-7509-bb13-742483dfa7ee",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Bunny Joe",
+      "note": "Revolutionary who freed the slaves of Tequila Wolf; fast, decisive strikes to free captives."
+    },
+    {
+      "npc": {
+        "slug": "raise-max",
+        "referenceId": "01a2367e-7500-71a8-9cf6-4408cab53410",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Raise Max",
+      "note": "The Legendary Gambler of the Revolutionary Army; bold, reads a foe's bluff and strikes on the tell."
+    }
+  ],
+  "home": [
+    {
+      "slug": "tequila-wolf",
+      "referenceId": "019ef5d8-3d3d-7e44-9465-0139d699f1c0",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "gran-tesoro",
+      "referenceId": "01a19c70-12c2-7920-9f78-a96f0fe28b0b",
+      "fileTypeSlug": "ship"
+    },
+    {
+      "slug": "baltigo",
+      "referenceId": "019f280a-fb42-78cc-a333-a5aed418e4a1",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

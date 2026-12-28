@@ -1,0 +1,133 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ae-2dbc224970d5",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Horo Horo no Mi (Hollow-Hollow Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/edbb09cf-adfa-4e31-b72e-24046ee94887"
+  },
+  "notes": "Negative Hollows do nothing to a target whose self-image is already at the bottom — Usopp shrugged one off because it had nothing to tell him he did not already believe. Astral projection leaves the body completely defenceless, and that is where the whole fight is.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "horo-horo-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "horo-horo-mini-hollow",
+      "referenceId": "019f9f64-e39f-7609-b7ab-7927e65ab7dc",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "horo-horo-negative-hollow",
+      "referenceId": "019f9f64-e39f-7609-b7ab-7c3d2b39271a",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "horo-horo-astral-projection",
+      "referenceId": "019f9f64-e39f-7609-b7ab-77b5129f699f",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Horo Horo no Mi (Hollow-Hollow Fruit) — Paramecia. Produces ghosts. Some explode. The important ones do not: a Negative Hollow passes through a person and takes with it every reason they had for standing up, leaving them on their knees apologising for having been born. It is one of the few powers in the world that wins a fight without touching anyone.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. Astral projection leaves the body behind, fully defenceless — knock the empty shell and the ghost answers to no one.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Win a fight without touching anyone at all — the hollows did the heavy lifting.",
+      "unlocks": "Skill Hindering Strikes (Negative Hollow)"
+    },
+    {
+      "tier": 3,
+      "earns": "Leave the body behind and move through the world as a ghost.",
+      "unlocks": "Skill Phasing"
+    },
+    {
+      "tier": 4,
+      "earns": "Stand a fighter who had never been afraid wrong in front of everyone.",
+      "unlocks": "Skill Deeper Power (Ghosts Made To Break)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Horo Horo)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Ghost Reach"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hindering-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d50ebe3d3369",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negative Hollow",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "phasing",
+        "referenceId": "2df2dc81-bf7e-5f19-8731-543b375ada38",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Ghosts Made To Break",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Horo Horo",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "phasing-attack",
+    "quick-summon"
+  ],
+  "unlocks_cores": [
+    "summoning"
+  ]
+}

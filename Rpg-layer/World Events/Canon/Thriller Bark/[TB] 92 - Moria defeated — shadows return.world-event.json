@@ -1,0 +1,93 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-cacf-7d74-8e5d-3f1188c78bb5",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[TB] 92 - Moria defeated — shadows return",
+  "saga": "thriller-bark",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/197579f2-0685-4f26-8da5-a72ddff2b02e"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Moria is defeated, Oz is destroyed, and the crew's shadows return as dawn breaks."
+    }
+  ],
+  "subject": null,
+  "location": {
+    "slug": "thriller-bark",
+    "referenceId": "01a19d31-309a-7268-844b-7110d5495ccc",
+    "fileTypeSlug": "ship"
+  },
+  "authority": "canon",
+  "start_day": 92,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The combined effort of the crew brings down Gecko Moria. Oz is destroyed. Moria's Shadows Asgard — absorbing every shadow on Thriller Bark into himself — is his final, desperate gambit. It fails. The crew's shadows return to their owners. Dawn breaks. Forces: gecko-moria, straw-hat-pirates, seven-warlords-of-the-sea.",
+  "predecessor": {
+    "slug": "tb-92-nightmare-luffy-a-hundred-shadows",
+    "referenceId": "019f8b7c-cacd-707c-bc8b-b14bc6f5ce85",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The combined effort of the crew brings down Gecko Moria. Oz is destroyed. Moria's Shadows Asgard — absorbing every shadow on Thriller Bark into himself — is his final, desperate gambit. It fails. The crew's shadows return to their owners. Dawn breaks. Forces: gecko-moria, straw-hat-pirates, seven-warlords-of-the-sea.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 92,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Moria is defeated, Oz is destroyed, and the crew's shadows return as dawn breaks.",
+  "ends_danger": [
+    "shadow-hunt"
+  ],
+  "requires": [
+    {
+      "slug": "tb-91-arrival-at-thriller-bark",
+      "referenceId": "019f8b7c-a369-74b4-b0ca-3ee34f0cdf8c",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "moria",
+      "referenceId": "019f387c-e651-78a8-b611-54bc9be2495e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "moria",
+      "referenceId": "019f387c-e651-78a8-b611-54bc9be2495e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "thriller-bark-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ae-19162d3399d6",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "seven-warlords-of-the-sea",
+      "referenceId": "019f3877-9116-7768-9d26-4e3c2c5cb694",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

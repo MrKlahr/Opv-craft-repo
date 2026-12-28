@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019f7065-bccf-75c0-94f8-46cf3a356c12"
+  },
+  "key": "jet-dial-shot",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Jet Dial Shot",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ac490392-f336-41bd-9db5-ce67962c3b6b"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "usopp-trick-shots",
+      "referenceId": "019fbf28-3f2b-7353-9b44-a0a808425212",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "pierce",
+  "description": "Usopp loads a custom ammunition shell housing a salvaged Jet Dial.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Usopp loads a salvaged Jet Dial into a custom shell and fires it — a crackling range attack that hits from a safe distance.\n\n**How to use it:** Spend your Attack for the turn and 6 Stamina. Range 4 squares.\n\n**The details:**\n- Roll d10 + Dexterity; the target rolls to defend, and ties go to you.\n- Damage = 30 + your [Agility] attack score, minus the target's Defense.\n\n**Good to know:** You pay the Stamina even if you miss. Requires Usopp's Trick Shots access — the Jet Dial is the ammunition. A solid, dependable skirmisher tool for shooting and scooting.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Usopp — Trick Shots. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

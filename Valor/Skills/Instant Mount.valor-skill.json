@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "77780573-2318-59f9-9b39-8fc730ce06da"
+  },
+  "key": "instant-mount",
+  "name": "Instant Mount",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a6cdc486-81b0-40a0-8098-ae938b207051"
+  },
+  "action": "",
+  "effect": "If you start the battle adjacent to your Companion, you may instead start the battle already riding them as a mount. You can mount your Companion during your turn without expending an action. The Companion must be capable of being ridden.",
+  "season": 3,
+  "special": "You must have the Mount Skill to take this Skill. Dismounting still requires a Support Action.",
+  "category": "companion",
+  "level_up": "",
+  "description": "You can instantly mount your Companion on the battlefield.",
+  "plain_words": "**What it does:** You can hop onto your Companion mid-fight without wasting your turn, and even start battles already riding.\n\n**How to use it:** No action needed to mount during your turn (as long as your Companion can be ridden).\n\n**The details:**\n- If you and your Companion start the battle adjacent, you can begin the fight already on their back.\n- At any time on your turn you can mount them without spending an action.\n\n**Good to know:** Requires the Mount Skill. Dismounting still costs a Support action, so jumping off in a hurry isn't free. Costs 3 Skill Points and has one rank.",
+  "in_play": "Opens the Quick Summon Extra. GM's call: mount your Companion with no action.",
+  "progression": "Fixed",
+  "source_page": 63,
+  "availability": "purchasable",
+  "initial_cost": 3,
+  "upgrade_cost": 0,
+  "prerequisites": "You must have the Mount Skill to take this Skill. Dismounting still requires a Support Action.",
+  "requires": {
+    "skills": [
+      {
+        "slug": "mount",
+        "referenceId": "5857f171-b8dd-5630-ad59-f7ce3a35b6ee",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": [],
+  "unlocks_modifiers": [
+    "quick-summon"
+  ]
+}

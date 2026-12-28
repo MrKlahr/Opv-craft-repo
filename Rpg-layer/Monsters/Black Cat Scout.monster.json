@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "019f1427-bfbc-718c-936b-34f6c472e0d1"
+  },
+  "name": "Black Cat Scout",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a1508d07-898c-4499-b2a5-6c91df7159b2"
+  },
+  "level": 3,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 3,
+    "mind": 8,
+    "spirit": 6,
+    "agility": 10,
+    "strength": 4
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "black-cat-scout-bird-call-ambush",
+        "referenceId": "01a1f047-603f-77a8-a5cd-8580bcca8222",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "Kuro's eyes in the trees — quick, quiet archers who signal in bird-calls, fire from cover, and are gone before the arrow lands. Each carries a flare to summon the main force.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce",
+  "threatRank": "Minor",
+  "home": [
+    {
+      "slug": "syrup-village",
+      "referenceId": "019eb7f7-5e1b-73dc-aa44-5e93bda67de4",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

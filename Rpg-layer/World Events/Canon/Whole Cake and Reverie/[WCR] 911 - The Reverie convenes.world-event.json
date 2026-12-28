@@ -1,0 +1,107 @@
+{
+  "$craft": {
+    "referenceId": "019f8b80-a3a9-71a0-8ef5-8487353168b3",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[WCR] 911 - The Reverie convenes",
+  "saga": "whole-cake-and-reverie",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e3cb142d-6492-4985-b573-d10129e1a933"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "location": {
+    "slug": "mary-geoise",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-eb409e62b24c",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 911,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Kings and queens of the World Government gather at Mary Geoise. Cobra (nefertari-cobra) and Vivi (nefertari-vivi) attend. The empty throne holds a secret. Forces: world-government, world-nobles, nefertari-cobra, nefertari-vivi.",
+  "predecessor": null,
+  "source_notes": "Original story (canon, not this game): Kings and queens of the World Government gather at Mary Geoise. Cobra (nefertari-cobra) and Vivi (nefertari-vivi) attend. The empty throne holds a secret. Forces: world-government, world-nobles, nefertari-cobra, nefertari-vivi.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 911,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Kings and queens of the World Government gather at Mary Geoise.",
+  "headline": "Kings and queens gathered at Mary Geoise for the Reverie",
+  "world_changes": [
+    {
+      "change": "dead",
+      "character": {
+        "slug": "absalom",
+        "referenceId": "019f9f64-e39f-7609-b7ac-6b6a819104f6",
+        "fileTypeSlug": "character"
+      },
+      "whereabouts": "Killed by Shiryu of the Blackbeard Pirates, who took his fruit."
+    },
+    {
+      "change": "eats_fruit",
+      "fruit": "Suke Suke no Mi (Clear-Clear Fruit)",
+      "character": {
+        "slug": "shiryu",
+        "referenceId": "019f9f64-e39f-7609-b7ad-9adac8c49788",
+        "fileTypeSlug": "character"
+      },
+      "person": {
+        "slug": "absalom",
+        "referenceId": "019f9f64-e39f-7609-b7ac-6b6a819104f6",
+        "fileTypeSlug": "character"
+      },
+      "moves": [
+        {
+          "technique": {
+            "slug": "suke-suke-unseen-strike",
+            "referenceId": "019f9f64-e39f-7609-b7ac-365061a6e8de",
+            "fileTypeSlug": "technique"
+          },
+          "core_power": 23,
+          "ultimate_slot": 0
+        },
+        {
+          "technique": {
+            "slug": "shiryu-clear-rain-execution",
+            "referenceId": "01a1ea4b-6d2c-708f-8dd6-f015dd8e4a9f",
+            "fileTypeSlug": "technique"
+          },
+          "core_power": 23,
+          "ultimate_slot": 3
+        }
+      ]
+    }
+  ],
+  "cast": [
+    {
+      "slug": "cobra",
+      "referenceId": "019f4742-fa6e-7724-b4c5-6ca5d4257c7f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-wednesday",
+      "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-nobles",
+      "referenceId": "019f386e-212d-75cc-aabf-9e2a0e4f9860",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "alabasta-royal-family",
+      "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

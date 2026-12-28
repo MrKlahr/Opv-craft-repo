@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2b-75a4-833c-edeea035e498"
+  },
+  "key": "hawkins-straw-sword",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Hawkins: Straw Sword",
+  "owner": {
+    "slug": "hawkins",
+    "referenceId": "019f9f64-e39f-7609-b7ac-791ea42e2587",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Intellect against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Mind + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 3 spaces away; can reach Flying targets.\n\nAccurate: +2 to attack rolls.\n\nMultiple Targets: up to 2 different targets; never the same target twice.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "wara-wara-no-mi-straw-straw-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-8a55b58fe20f",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 1
+    }
+  ],
+  "core_power": 11,
+  "damage_type": "pierce",
+  "description": "Straw wraps his arm into a long, sharp blade.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Sure reaching slashes on up to 2 foes.\n\n**How to use it:** Spend your Attack for the turn and 30 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Intellect (Mind); each target rolls to defend. Match or beat them to hit.\n- Damage: 112 + your Mind attack score, minus each target's Resistance.\n- Ranged: targets up to 3 spaces away; can reach Flying targets.\n- Accurate: +2 to attack rolls.\n- Multiple Targets: up to 2 different targets; never the same target twice.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 11.",
+  "source_page": 94,
+  "requirements": "Hawkins must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 10,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/45885e16-b5aa-4074-81e9-5366ab6c9c65"
+  }
+}

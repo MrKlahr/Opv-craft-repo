@@ -1,0 +1,668 @@
+{
+  "$craft": {
+    "referenceId": "019f3864-7a14-7a00-9fde-5aec6b837c39"
+  },
+  "hp": 895,
+  "name": "Warcury",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To permanently uphold the absolute, unquestioned supremacy of the World Government, completely erase the history of the Void Century, and extinguish any \"lights\" (rebellious figures) that threaten the established order of the world.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "battle-damage",
+        "referenceId": "56fa05c6-430e-559f-ab54-2cfaa1e53ccf",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "hot-blooded",
+        "referenceId": "01a1a1b7-2485-74ec-a769-cb683574b950",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Cannot tolerate defiance or insult — must answer any challenge with immediate force"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full Fengxi form",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-fengxi-form-warcury",
+        "referenceId": "01a1e485-b29c-7562-a8eb-01d1325c96c5",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid Fengxi form",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-fengxi-form-warcury",
+        "referenceId": "01a1f31b-946a-74ea-b31a-ed32a68c371f",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/e87ed52a-bf24-42a8-bb56-04a31dc7c1f8",
+    "focalPoint": {
+      "x": 0.5551227185520733,
+      "y": 0.12825750913746384
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6b782fe7-0f70-48a9-8753-5c371587212c"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d5d66f25-21d3-4ef9-9095-f04df218090b"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/05014efb-9979-443a-8da8-354fed7809a2"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2dbd7e14-235b-404d-962a-6cec36eff53a"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1182a74e-17ea-4a64-b4a4-b580f64ddc43"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8437e8a3-4b28-4f27-afca-a777dfe193ae"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3f307c19-6829-4dd9-a395-ca6537eabfcf"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/30f27877-b417-497e-b204-6d11c9cc4b1a"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a39ae676-180e-40e5-a526-ee7e0695838a"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/459d1886-d831-40c7-8401-bb4cd8ed53ea"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3e2269e2-cd1f-420e-bd6e-eabb2afd5b48"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3e94616e-ccb8-4801-aed8-03fcba2ea4ed"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cbe66e82-e471-4225-9daa-49e5d072b0c7"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/67ce7a07-8e18-4767-84c7-97625d5ab6c5"
+  },
+  "level": 29,
+  "notes": "",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spirit-sight",
+        "referenceId": "347de87b-b51a-5397-b4fb-cdf803151c3c",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "intimidate",
+        "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Leadership"
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "energy-attacker",
+        "referenceId": "a9e0b842-ab36-551d-9030-87b868aa2494",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 10,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 10,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "surrogate-body",
+        "referenceId": "01a1a868-28e3-7ee8-860b-9318de4f144d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Abyssal Undying Body & Iron Boar Hide (Fengxi — hides deflect even Haki punches for 0 damage from the front and regenerates wounds at round end unless overcome by supreme Conqueror's Haki)"
+    }
+  ],
+  "traits": [
+    "Authoritarian",
+    "Elitist",
+    "Patient",
+    "Immensely durable",
+    "Ruthless",
+    "Deeply loyal to Imu",
+    "Possesses overwhelming Conqueror's Haki"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 300000000,
+    "currency": "Beri"
+  },
+  "epithet": "The Godhead of Justice",
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "inu-inu-no-mi-model-fengxi",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-3ce0ef18a9d5",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "observation-haki",
+      "referenceId": "019f9f17-07b0-7756-b6b9-652047864ca8",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "conquerors-haki",
+      "referenceId": "019f9f17-07af-757b-9436-6ba6e28eb35b",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 264,
+  "subrace": {
+    "slug": "celestial-dragons",
+    "referenceId": "01a18c33-5999-7d68-9a11-cd7e0be62d4d",
+    "fileTypeSlug": "race"
+  },
+  "keywords": [
+    "five-elders",
+    "celestial-dragon",
+    "world-government",
+    "justice",
+    "buster-call",
+    "mythical-zoan",
+    "celestial dragon"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "celestial-finery",
+        "referenceId": "019fb390-3eea-7614-a509-56ef319102e3",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Warcury sits comfortably in the highest echelons of power. Operating from the Room of Authority in Mary Geoise, he monitors global threats, manages the delicate political balance of the Seven Warlords and the Marines, and secretly awaits the decrees of Imu to manipulate the course of history from behind the scenes.",
+  "appearance": "In his human form, Warcury is a stout, bald, elderly man with a very large, prominent white mustache. He has distinct birthmark spots across his forehead and right cheek (resembling a nevus flammeus). He dresses formally in a black suit with a black tie and a white button-up shirt. When transformed into his Fengxi state, he becomes a gigantic, terrifying demonic boar with sharp, incredibly dense tusks, capable of dwarfing giant warriors and shrugging off immense blunt-force impacts. Estimated around 175 cm in his human form; massively colossal in his Fengxi form. Estimated around 90 kg in his human form; hundreds of tons in his Fengxi form.",
+  "attributes": {
+    "guts": 21,
+    "mind": 16,
+    "spirit": 23,
+    "agility": 13,
+    "strength": 36
+  },
+  "background": "Warcury has stood at the pinnacle of the World Government for an unknown, potentially centuries-long period alongside the other Five Elders. Operating from the Room of Authority in Mary Geoise, he has directly authorized some of the most horrific atrocities in history to protect the secrets of the Void Century, including the Buster Call on the scholars of Ohara. He secretly bows only to Imu, the hidden sovereign of the world, carrying out their dark will from the shadows while presenting a facade of public governance to the citizens of the world.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "fengxi-fengxi-form",
+        "referenceId": "019fa4ed-346c-743c-981c-0659a1afc346",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "fengxi-crushing-jaws",
+        "referenceId": "019fa4ed-346c-743c-981c-00197c785dad",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "fengxi-unstoppable-charge",
+        "referenceId": "019fa4ed-346c-743c-981c-0b21d1cff543",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "warcury-justice-tusk-gore",
+        "referenceId": "01a1ea50-2d2e-7490-823a-6ab94c0043ce",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "warcury-buster-call-stampede",
+        "referenceId": "01a1ea50-2d2e-7490-823a-62ab48a2a377",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "warcury-godhead-earthquake",
+        "referenceId": "01a1ea50-2d2e-7490-823a-67be379fef25",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 4
+    }
+  ],
+  "active_form": "base",
+  "description": "Saint Topman Warcury is a World Noble and one of the Five Elders (Gorosei), the highest-ranking public authorities of the World Government. He officially holds the title of \"Warrior God of Justice.\" He possesses a terrifying, demonic transformation — he can turn into a Fengxi, a colossal, nightmarish boar with massive tusks. In this form, he is virtually indestructible, completely shrugging off the strongest physical attacks and powerful flames. Furthermore, like the other Elders, he possesses incredible regenerative abilities and devastatingly powerful Conqueror's Haki, which he can unleash through a deafening roar.",
+  "factionTies": [
+    {
+      "slug": "world-nobles",
+      "referenceId": "019f386e-212d-75cc-aabf-9e2a0e4f9860",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Warcury is deeply committed to maintaining the global balance of the Three Great Powers and preserving the absolute authority of the World Government. While he can be patient — often advocating to observe volatile situations rather than acting impulsively — he is utterly ruthless when the World Government's secrets are threatened. He holds extreme contempt for those bearing the \"D\" initial and views the lives of ordinary citizens as entirely expendable. However, he is the only Elder who briefly showed a shred of hesitation regarding the destruction of the Lulusia Kingdom due to its population, though he instantly dismissed his own concern the moment Imu finalized the decision.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "legend",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "speech_manner": "He speaks with a gruff, dignified, and supremely elitist tone. He is often seen sitting calmly with his arms crossed in the Room of Authority, analyzing reports with a stern, unbothered expression. He does not panic, carrying the absolute confidence of an immortal ruler. In combat (in his Beast form), his mannerisms become far more aggressive and monstrous; he utilizes his voice as a literal weapon, unleashing devastating roars infused with Conqueror's Haki that are so loud they can physically blow away enemies and knock out soldiers miles away.",
+  "primaryFaction": {
+    "slug": "world-government",
+    "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+    "fileTypeSlug": "faction"
+  },
+  "equipment_effect": {
+    "source_key": "019fb390-3eea-7614-a509-56ef319102e3",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "celestial-finery",
+      "referenceId": "019fb390-3eea-7614-a509-56ef319102e3",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "proficiency",
+          "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": "Negotiation"
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "personal_attachment": "His absolute and unquestioning loyalty belongs solely to Imu. He also shares a deep, collaborative bond with his fellow Five Elders, connected to them via telepathy and a shared, immortal burden to rule the world.",
+  "operationAvailability": "available",
+  "relationships": [
+    {
+      "bond": "Sovereign and Elder",
+      "fear": 5,
+      "trust": 5,
+      "person": {
+        "slug": "imu",
+        "referenceId": "019f385e-5733-7f58-9971-2f4758fcdb07",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Warcury obeys Imu absolutely.",
+      "history": [
+        "He is one of the Five Elders."
+      ],
+      "respect": 5,
+      "affection": 1,
+      "obligation": 5,
+      "name": "Imu"
+    }
+  ],
+  "conversion_notes": "",
+  "condition_note": "Unchanged for ages; vigorous and immovable, his monstrous body immune to decay.",
+  "profile": {
+    "origin": "Mary Geoise, Red Line",
+    "heightCm": 175,
+    "weightKg": 90,
+    "birth_year": 1445,
+    "age_note": "Unknown — estimated around 1445, making him roughly 77 years old in 1522, though his demonic abilities heavily imply he is immortal and centuries older.",
+    "aliases": [
+      "Warrior God of Justice",
+      "Saint Topman Warcury"
+    ]
+  },
+  "equipped": {
+    "weapon": null,
+    "worn": {
+      "slug": "celestial-finery",
+      "referenceId": "019fb390-3eea-7614-a509-56ef319102e3",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "inu-inu-no-mi-model-fengxi",
+        "referenceId": "019f9ec3-2370-75c8-a4c4-3ce0ef18a9d5",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 29: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 29: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "observation-haki",
+        "referenceId": "019f9f17-07b0-7756-b6b9-652047864ca8",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 29: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "conquerors-haki",
+        "referenceId": "019f9f17-07af-757b-9436-6ba6e28eb35b",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 29: tier 3), 3 Dec 2026."
+    }
+  ],
+  "own_kit": [
+    {
+      "kind": "element",
+      "key": "earth",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "battle-analysis",
+        "referenceId": "f1b9875c-0385-552f-aa40-e19b173db750",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "celestial-privilege",
+        "referenceId": "01a18c68-197a-79fc-922a-4eab1eea381c",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "conquerors-pressure",
+        "referenceId": "01a2323e-aa89-71e8-8e76-1aef13d0fe6b",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "flunky-domination",
+        "referenceId": "b89cf7e6-3581-59c6-bf15-2ca0eb736030",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "quick-to-act",
+        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "ol5pp0.38"
+  }
+}

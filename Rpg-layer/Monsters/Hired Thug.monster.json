@@ -1,0 +1,107 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-d1714d1ae89f"
+  },
+  "haki": false,
+  "name": "Hired Thug",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/f86a3861-1b38-46b6-ab9f-54b8b30e74c4",
+    "generation": {
+      "prompt": "A nameless hired thug barrels toward the viewer through a smoke-choked dockside street, a broad, stocky bruiser in a battered work coat, loose scarf, and scuffed boots. His face is rough and ordinary—crooked nose, stubble, clenched teeth—more swagger than courage, with panic beginning to show in his eyes. He swings a heavy wooden cudgel in a two-handed arc, its battered grain catching the light. One or two fellow toughs crowd behind him, charging through dust and flying splinters, their mismatched street clothes marking them as disposable hired muscle rather than members of any faction. Low-angle three-quarter action composition, foreground thug in sharp focus, dynamic foreshortening, ruined harbor buildings and scattered crates fading into shadow. Premium pirate-adventure anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte fabric and wood, deep charcoal and muted navy shadows, warm amber firelight and sparks against cool night tones, dramatic directional lighting, subtle impact lines, moody dark edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 1,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Shell Town Marine.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Crowds one target in twos and threes and talks big. Runs or begs when half his group is down or his boss leaves.",
+  "keywords": [
+    "generic",
+    "thug",
+    "hired muscle",
+    "tough",
+    "bully",
+    "collector",
+    "fixer"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 3,
+    "spirit": 4,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "hired-thug-alley-cudgel",
+        "referenceId": "01a20de4-9979-77fd-8511-3cc89a1c5cba",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Harmless",
+  "description": "Nameless hired muscle found in any sea: a street thug, a dockside tough, a tribute collector's man, a tavern bully. Works for whoever pays or frightens him. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 2,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "members": [
+    {
+      "npc": {
+        "slug": "bungo",
+        "referenceId": "01a2367e-74fc-7509-bb13-73521f939b40",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Bungo",
+      "note": "Old Ebisu Town arsonist; sets buildings ablaze with people inside, proud and foolish."
+    },
+    {
+      "npc": {
+        "slug": "bongo",
+        "referenceId": "01a2367e-74fc-7509-bb13-497b6cf5dfdd",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Bongo",
+      "note": "Ex-lumber dealer con man of Ebisu Town; fires and a club for anyone in his way."
+    },
+    {
+      "npc": {
+        "slug": "bingo",
+        "referenceId": "01a2367e-74fc-7509-bb13-0a164cb719ee",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Bingo",
+      "note": "Ex-priest casket seller of Ebisu Town; swindler who fights with a cudgel when caught."
+    }
+  ],
+  "home": [
+    {
+      "slug": "ebisu-town",
+      "referenceId": "019f9f64-e39f-7609-b7ae-a81634c09534",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

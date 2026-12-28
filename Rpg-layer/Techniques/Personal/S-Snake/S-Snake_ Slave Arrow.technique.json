@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-2d2e-7490-8239-7caa4d979362"
+  },
+  "key": "s-snake-slave-arrow",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "S-Snake: Slave Arrow",
+  "owner": {
+    "slug": "s-snake",
+    "referenceId": "24316b9c-bac4-5a9e-b251-547897e917de",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 12 spaces away; can reach Flying targets.\n\nMultiple Targets: up to 4 different targets; never the same target twice.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "mero-mero-no-mi-love-love-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-5742b7af5b12",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 3
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 3
+    }
+  ],
+  "core_power": 16,
+  "damage_type": "pierce",
+  "description": "A heart drawn in the air looses a storm of pink arrows.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Ranged arrows that strike up to several foes.\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Aura (Spirit); each target rolls to defend. Match or beat them to hit.\n- Damage: 152 + your Spirit attack score, minus each target's Resistance.\n- Ranged: targets up to 12 spaces away; can reach Flying targets.\n- Multiple Targets: up to 4 different targets; never the same target twice.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 16.",
+  "source_page": 94,
+  "requirements": "S-Snake must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1e911eaa-8297-40e4-9613-f9969f91f057"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4f-408f-778e-a489-34dd12c0c09b"
+  },
+  "key": "yasopp-chasers-long-shot",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Yasopp: Chaser's Long Shot",
+  "owner": {
+    "slug": "yasopp",
+    "referenceId": "019fae52-02c1-739a-a3cb-9da97f0cd418",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 16 spaces away; can reach Flying targets.\n\nLine: 9 spaces in a straight line; allies in the line are hit too.\n\nAccurate: +2 to attack rolls.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "marksman",
+      "referenceId": "01a1b668-6bf5-7f94-9863-4bb296d584bc",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 4
+    },
+    {
+      "key": "line-attack",
+      "rank": 3
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 14,
+  "damage_type": "pierce",
+  "description": "One bullet from the far horizon passes through everyone standing in line with it.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A very long sure shot that pierces a whole line.\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 136 + your Agility attack score, minus each target's Defense.\n- Ranged: targets up to 16 spaces away; can reach Flying targets.\n- Line: 9 spaces in a straight line; allies in the line are hit too.\n- Accurate: +2 to attack rolls.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 14.",
+  "source_page": 94,
+  "requirements": "Yasopp must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1
+}

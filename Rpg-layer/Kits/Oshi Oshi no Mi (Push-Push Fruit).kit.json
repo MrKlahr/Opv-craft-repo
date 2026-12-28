@@ -1,0 +1,137 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fd-4f0d58e202eb",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Oshi Oshi no Mi (Push-Push Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1537dafb-cf18-4ecf-8bba-2d9177c73de8"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "oshi-oshi-ground-push",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-e2b291dcaef3",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "oshi-oshi-bore-through",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-dfef753fd86e",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "oshi-oshi-terrain-crush",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-e4b82566a135",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Oshi Oshi no Mi (Push-Push Fruit) — Paramecia-type. The user pushes the ground itself like clay — folding streets, tunnelling through bedrock, and rolling terrain over an enemy army. At scale it reshapes a battlefield faster than an army can cross one.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The push acts on terrain, not flesh — it can crush a man flat under what it moves, but it does less to a fighter who keeps to the open air.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Reshape enough ground that the enemy's battle plan no longer describes this battlefield.",
+      "unlocks": "Skill Practiced Flow (Ground Work)"
+    },
+    {
+      "tier": 3,
+      "earns": "Turn an open field into a fortified avenue of your own making, mid-fight.",
+      "unlocks": "Skill Bursting Strikes (Battlefield Cartography)"
+    },
+    {
+      "tier": 4,
+      "earns": "Crush an opponent under ground that had no business moving.",
+      "unlocks": "Skill Deeper Power (The Crushing Wave)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Oshi Oshi)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "line-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d8ace3075496",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Folded Earth"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Folded Earth"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Ground Work",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bursting-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-bc810d59e072",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Battlefield Cartography",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "The Crushing Wave",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Oshi Oshi",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "launching-attack"
+  ]
+}

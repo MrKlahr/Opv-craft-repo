@@ -1,0 +1,254 @@
+{
+  "$craft": {
+    "referenceId": "019f2840-6b40-7f20-a75e-b9f132f6a0a7",
+    "metadata": {
+      "map": {
+        "grid": {
+          "mode": "square",
+          "color": "#d1d5db",
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "opacity": 0.15,
+          "cellSize": {
+            "unit": "m",
+            "value": 10
+          },
+          "snapTokens": true
+        },
+        "areas": [
+          {
+            "id": "cbc6efd2-7cce-5712-ab8d-3d7bfae3c379",
+            "label": "Fort courtyard",
+            "style": {
+              "fillColor": "#897658",
+              "fillOpacity": 0,
+              "strokeColor": "#897658",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.421,
+                "y": 0.337
+              },
+              {
+                "x": 0.568,
+                "y": 0.338
+              },
+              {
+                "x": 0.619,
+                "y": 0.451
+              },
+              {
+                "x": 0.557,
+                "y": 0.562
+              },
+              {
+                "x": 0.457,
+                "y": 0.57
+              },
+              {
+                "x": 0.396,
+                "y": 0.477
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "5d685472-654c-5cfa-81f1-52d440848955",
+            "label": "Signal tower",
+            "style": {
+              "fillColor": "#897658",
+              "fillOpacity": 0,
+              "strokeColor": "#897658",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.464,
+                "y": 0.059
+              },
+              {
+                "x": 0.528,
+                "y": 0.043
+              },
+              {
+                "x": 0.565,
+                "y": 0.123
+              },
+              {
+                "x": 0.539,
+                "y": 0.223
+              },
+              {
+                "x": 0.48,
+                "y": 0.229
+              },
+              {
+                "x": 0.446,
+                "y": 0.155
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "b59f7967-773c-57f4-ae95-c18df3368eeb",
+            "exit": {
+              "to": "019eacb2-b6e7-73d4-b10c-2b52cadc195a",
+              "kind": "dock",
+              "main": true,
+              "arriveAt": "5efc291c-0aa1-4428-b5e0-4c4b6d14eb16",
+              "direction": "out"
+            },
+            "label": "Patrol berths",
+            "style": {
+              "fillColor": "#897658",
+              "fillOpacity": 0,
+              "strokeColor": "#897658",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.346,
+                "y": 0.612
+              },
+              {
+                "x": 0.756,
+                "y": 0.609
+              },
+              {
+                "x": 0.798,
+                "y": 0.775
+              },
+              {
+                "x": 0.595,
+                "y": 0.813
+              },
+              {
+                "x": 0.409,
+                "y": 0.792
+              },
+              {
+                "x": 0.337,
+                "y": 0.747
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "855f98f9-f4fc-5ddd-acc4-f74ab5a3f935",
+            "exit": {
+              "to": "019eacb2-b6e7-73d4-b10c-2b52cadc195a",
+              "kind": "bridge",
+              "main": false,
+              "arriveAt": "5efc291c-0aa1-4428-b5e0-4c4b6d14eb16",
+              "direction": "out"
+            },
+            "label": "Western approach bridge",
+            "style": {
+              "fillColor": "#897658",
+              "fillOpacity": 0,
+              "strokeColor": "#897658",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.077,
+                "y": 0.757
+              },
+              {
+                "x": 0.139,
+                "y": 0.594
+              },
+              {
+                "x": 0.198,
+                "y": 0.568
+              },
+              {
+                "x": 0.192,
+                "y": 0.669
+              },
+              {
+                "x": 0.118,
+                "y": 0.82
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 350
+        },
+        "walls": [],
+        "points": [],
+        "terrain": [],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8d248d39-3b0d-4b53-943a-6fa4379fc3ba",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1536,
+          "height": 1024
+        },
+        "useParentMap": false,
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "relations": [
+        {
+          "id": "5509c620-c95c-4027-91c4-1e1cdee7c4e6",
+          "to": "019eacb2-b6e7-73d4-b10c-2b52cadc195a",
+          "type": "inside"
+        }
+      ],
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "name": "G-2 Branch",
+  "type": "Fortress",
+  "hooks": [
+    "Patrols out of G-2 sweep the eastern Paradise lanes, and they log every unfamiliar sail",
+    "Convoy escorts stage from here, and their schedules are worth money",
+    "A branch commander will bend the law to protect his own record, in either direction"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/282a855a-e87b-47a8-83b6-74b5f34ec253",
+    "generation": {
+      "prompt": "Cinematic establishing shot of the G-2 Marine Branch fortress, a formidable stone stronghold perched upon a jagged, low rocky islet in the middle of a sparkling turquoise sea. The architecture is imposing and utilitarian, featuring high grey stone walls, heavy corner bastions, and a towering signal tower broadcasting from the highest peak. At the base, a structured stone dock with slipways holds several sleek Marine cutter ships. The scene is rendered in a bold, expressive anime style with thick, confident black lineart and vibrant cel-shading. The palette consists of crisp Marine whites, slate blues, and weathered grey stone, set against a brilliant tropical sky. Lighting is bright and cinematic with a soft glowing aura reflecting off the water, creating a polished mobile-game asset aesthetic. High detail, professional digital painting, no text, no labels, no UI.",
+      "status": "success",
+      "finishedAt": "2026-08-05T13:36:15.570Z"
+    }
+  },
+  "notes": "GM TRUTH: branch bases answer to Marine Headquarters but are staffed by career officers with local loyalties and local corruptions. A branch will not move against a Warlord, will not investigate a Celestial Dragon, and will absolutely seize a rookie crew to pad its numbers. What it reports upward is edited for how it makes the branch look.",
+  "description": "G-2 is the Marine G.L. 2nd Branch found somewhere in Paradise, commanded by Vice-Admiral Comil.",
+  "image_brief": "Hand-drawn top-down fantasy map on aged parchment, inked linework, muted watercolour wash, no text labels, no people. A Marine fort on a low rocky islet, a forward posting close enough to matter. Layout: a stone fort with corner bastions filling the CENTRE and UPPER half; a stepped dock with cutter berths and a slipway at the LOWER CENTRE, two berths occupied and three empty; a cell block with narrow high windows built into the seaward wall at the CENTRE RIGHT; a signal tower at the highest point of the fort at the UPPER CENTRE, wires strung down to the keep; a commander’s office in a separate wing with its own stair at the CENTRE LEFT; a cleared field of fire and one approach causeway at the edges; Marine white, slate blue, and cut grey stone.",
+  "currentState": "Day 1. Standing garrison, routine patrols. A forward posting, close enough to the Grand Line to matter.",
+  "placeMemoryState": "",
+  "pointsOfInterest": [
+    "The dock and cutter berths — where patrols launch",
+    "The holding cells — usually full of the wrong people",
+    "The signal room — Den Den Mushi lines to Headquarters",
+    "Vice-Admiral Comil's office — where the paperwork is edited"
+  ],
+  "frequentNPCs": [
+    {
+      "slug": "kadar",
+      "referenceId": "01a22d42-e47a-764c-a877-28bc1414d894",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

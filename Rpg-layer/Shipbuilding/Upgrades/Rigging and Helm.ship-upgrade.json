@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "01a1a1bf-1c73-7074-96f9-7b9edcff531a"
+  },
+  "key": "rigging-and-helm",
+  "name": "Rigging and Helm",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1b686120-fd12-430b-a91d-95e6f8a04ffe"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "effects": [],
+      "cost_beri": 50000,
+      "work_days": 1,
+      "cost_materials": 2,
+      "component_quantity": 0,
+      "specialist_requirement": "A competent shipwright or rigger."
+    },
+    {
+      "tier": 2,
+      "effects": [
+        {
+          "kind": "speed_bonus",
+          "amount": 2,
+          "material_cost": 0,
+          "uses_per_scene": 0,
+          "extra_ammo_cost": 0
+        }
+      ],
+      "cost_beri": 200000,
+      "work_days": 3,
+      "cost_materials": 6,
+      "component_quantity": 0,
+      "specialist_requirement": "A competent shipwright or experienced rigger."
+    },
+    {
+      "tier": 3,
+      "effects": [
+        {
+          "kind": "speed_bonus",
+          "amount": 4,
+          "material_cost": 0,
+          "uses_per_scene": 0,
+          "extra_ammo_cost": 0
+        }
+      ],
+      "cost_beri": 800000,
+      "work_days": 7,
+      "cost_materials": 12,
+      "component_quantity": 1,
+      "required_component": {
+        "slug": "precision-steering-assembly",
+        "referenceId": "01a1a1bd-d810-7818-9b32-7c08686bf254",
+        "fileTypeSlug": "equipment"
+      },
+      "specialist_requirement": "A shipwright or rigger with established steering and rigging expertise."
+    }
+  ],
+  "description": "Balanced sail plans, high-tension cordage and responsive helm linkages that improve effective cruising and pursuit speed. Tier I establishes standard helm and rigging trim; Tier II increases effective speed by +2 km/h; Tier III increases effective speed by +4 km/h.",
+  "suggested_roles": [
+    "Navigator",
+    "Helmsman"
+  ],
+  "requires_dockyard": true,
+  "suggested_deck_type": "Quarterdeck & Helm",
+  "requires_enclosed_room": false,
+  "allowed_specializations": [
+    "none"
+  ]
+}

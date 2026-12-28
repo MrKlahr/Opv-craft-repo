@@ -1,0 +1,69 @@
+{
+  "$craft": {
+    "referenceId": "019f141d-557e-73f8-af93-e7a8b47d505f",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Silver Hypnosis Pendulum",
+  "slot": "misc",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e027b5e5-3b9f-4d2b-98fb-84ae50857280"
+  },
+  "notes": "",
+  "value": 5000,
+  "origin": "",
+  "rarity": "common",
+  "weight": 0.3,
+  "category": "gear",
+  "keywords": [
+    "signature"
+  ],
+  "valor_use": "Hold the pendulum ready and select Proficiency (Negotiation)1 and Proficiency (Legerdemain)1. Its controlled swing and reflected light provide a concrete focus for suggestions, distractions and practiced hypnosis methods.",
+  "item_level": 4,
+  "techniques": [
+    {
+      "slug": "reverse-hypnosis",
+      "referenceId": "019f141d-4b60-777c-b5ab-c40e7c9083c2",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "self-hypnosis-berserk",
+      "referenceId": "019f141d-308b-7288-bd6c-590be00a170a",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "description": "A small, gleaming silver disc suspended from a fine silver chain — Jango's instrument of hypnosis. The disc catches and bends light hypnotically as it swings, drawing the eye with an almost gravitational pull. Years of use have worn the chain smooth to the touch; the silver itself is untarnished, polished daily as a ritual. Without this, Jango is still dangerous. With it, he's inevitable. This pendulum is the source of his epithet and the cornerstone of every plan Kuro has ever trusted him with.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Legerdemain"
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "focus",
+  "equipment_traits": [
+    "hypnotic-focus",
+    "reflective",
+    "handheld"
+  ],
+  "mechanical_notes": "Campaign adaptation: Minor level 4, 4/4 SP for two different Proficiency groups at 2 SP each. Use the printed +2 for the relevant challenge group, not a bonus to all Aura/Intuition rolls or a duplicated identical Fixed Proficiency. Reverse Hypnosis and Self-Hypnosis: Berserk remain separately learned Hypnotism builds with their real actions, costs and Boost rules. Merely showing the disc grants no unconsciousness, obedience or Source ownership."
+}

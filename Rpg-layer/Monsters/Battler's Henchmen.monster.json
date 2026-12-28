@@ -1,0 +1,155 @@
+{
+  "$craft": {
+    "referenceId": "01a236bf-f448-7618-9095-c1d747aa739e"
+  },
+  "haki": false,
+  "home": [
+    {
+      "slug": "crown-island",
+      "referenceId": "019fb909-2d6e-71dd-aa3b-07d6f814880b",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "name": "Battler's Henchmen",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "hubris",
+        "referenceId": "01a1a1b7-247e-72ec-8855-6313ac292487",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cb6451c9-75c0-4fc3-8ba3-56d238e80a3d",
+    "generation": {
+      "prompt": "Two boisterous generals attacking together: a scarred grey-whiskered old man driving a barefoot kick forward, and a vain matador in an ornate tight costume snapping a whip-sword, a lamplit expedition camp behind them.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.661Z",
+      "finishedAt": "2026-12-11T10:42:06.052Z"
+    }
+  },
+  "level": 11,
+  "notes": "Named group of 2: Hotdog and Heaby. Each has a row in Members with a note and their NPC file. The GM picks which member it is; use one or a few, and promote one to a Character only if the story needs them alone.",
+  "skills": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    }
+  ],
+  "members": [
+    {
+      "npc": {
+        "slug": "hotdog",
+        "referenceId": "01a2367e-74fd-713d-9985-7c02353d3547",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Hotdog",
+      "note": "Old kick-fighter (4,000,000); steel-shattering spinning flying kick."
+    },
+    {
+      "npc": {
+        "slug": "heaby",
+        "referenceId": "01a2367e-74fd-713d-9985-1f83897d57c8",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Heaby",
+      "note": "Matador (4,200,000) with a chain sword that turns into a whip; afterimage step."
+    }
+  ],
+  "behavior": "Vain and cruel. They show off, torment animals and the weak and fight hardest when the Count is watching.",
+  "keywords": [
+    "count-battlers-expedition",
+    "film"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 12,
+    "mind": 3,
+    "spirit": 7,
+    "agility": 18,
+    "strength": 15
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "battlers-henchmen-steel-breaker",
+        "referenceId": "01a236bf-f44b-7084-a877-f0a602dfd6c7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "battlers-henchmen-afterimage-step",
+        "referenceId": "01a236bf-f44b-7084-a877-eee5ebc7b340",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "battlers-henchmen-whip-reach",
+        "referenceId": "01a236bf-f44b-7084-a877-f6f6c4050c43",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "Count Battler's boastful generals: a scarred old kicker and a vain matador with a whip-sword.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Fighting-NPC block made on 2 Dec 2026 (briefs/fighting-npcs-plan.md). Shared soldier stat block at level 11: attributes 55/55, Skill Points 43/43, Technique Points 32/32.",
+  "weapon_damage_type": "slash"
+}

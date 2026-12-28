@@ -1,0 +1,37 @@
+{
+  "$craft": {
+    "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672"
+  },
+  "key": "reaching-strikes",
+  "name": "Reaching Strikes",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/fdb2ac34-ea71-4f2c-ae73-6531ad02488a",
+    "generation": {
+      "prompt": "A pirate fighter's arm stretched impossibly far across the frame to land a blow on a distant foe.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.975Z",
+      "finishedAt": "2026-12-11T10:42:09.133Z"
+    }
+  },
+  "action": "Passive",
+  "effect": "Passive: each of your Damage and Ultimate Damage Techniques gains one free rank of Ranged Technique (no Technique Level, no Technique Points) and costs 1 less Stamina, down to its floor.",
+  "season": 1,
+  "special": "",
+  "category": "Source (Kit)",
+  "description": "A power that carries every blow across the distance.",
+  "plain_words": "**What it does:** Your attacks reach further than your arms: stretching limbs, thrown fire, limbs that bloom across the room.\n\n**How to use it:** Always on. The sheet adds the range and the Stamina saving to every attacking Technique; buy no Ranged rank for it.",
+  "progression": "Fixed",
+  "availability": "gm-approval",
+  "initial_cost": 0,
+  "upgrade_cost": 0,
+  "prerequisites": "Granted by a Source Kit",
+  "stat_adjustments": [],
+  "dual_damage_types": false,
+  "technique_bonuses": [
+    {
+      "applies_to": "damage",
+      "free_modifier": "ranged-technique",
+      "stamina_reduction": 1
+    }
+  ]
+}

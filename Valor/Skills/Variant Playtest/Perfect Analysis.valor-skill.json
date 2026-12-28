@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "01a1ca74-0dd8-7680-a259-8e24aa73dc9d"
+  },
+  "key": "perfect-analysis",
+  "name": "Perfect Analysis",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/cb20c713-af38-43dd-94e1-f4965e73f292"
+  },
+  "action": "",
+  "effect": "Make an Intuition roll against a foe, opposed by its Intuition or Dexterity. On success, gain the effects of both Battle Analysis and Exploit Weakness against that foe.",
+  "season": 4,
+  "special": "Counts as using both skills for their once-per-scene limits. From the Valor Variant Rules V0.2, in use in every game.",
+  "category": "situational",
+  "level_up": "",
+  "description": "You can perfectly analyze a foe's offenses and defenses.",
+  "plain_words": "**What it does:** One sharp read of an enemy unlocks both your Battle Analysis and Exploit Weakness benefits against them at the same time.\n\n**How to use it:** Make an Intuition roll against a foe, opposed by its Intuition or Dexterity. On success, gain the effects of both skills against that foe.\n\n**The details:**\n- The roll is Intuition versus the foe's Intuition or Dexterity.\n- On success you gain the effects of both Battle Analysis and Exploit Weakness against that foe.\n- It counts as using both skills for their once-per-scene limits.\n\n**Good to know:** Fixed, 3 SP, one rank only, from Season 4. You need Battle Analysis and Exploit Weakness first. Best for perceptive tacticians who want one roll instead of two.",
+  "progression": "Fixed",
+  "availability": "purchasable",
+  "initial_cost": 3,
+  "upgrade_cost": 0,
+  "prerequisites": "Battle Analysis and Exploit Weakness",
+  "requires": {
+    "skills": [
+      {
+        "slug": "battle-analysis",
+        "referenceId": "f1b9875c-0385-552f-aa40-e19b173db750",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "exploit-weakness",
+        "referenceId": "04377ef4-e1fe-55cd-90f7-75ab28b2a33e",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": []
+}

@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "019f3868-cea7-73a8-98fe-bdd76a4252bb"
+  },
+  "key": "tekkai-kenpo-iron-body-fist",
+  "core": "transformation",
+  "mode": "technique",
+  "name": "Tekkai Kenpo (Iron Body Fist)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d781d7ef-faa8-45f7-9b0b-9e993d6a206e"
+  },
+  "effect": "Ultimate Transformation, Support Action, once per scene using an earned Ultimate slot. Restore 10 × character Level Health up to maximum; while transformed gain +1 to every Active Attribute and Iron Defense rank 1, Physical Attacker rank 1. Grants cost 10 SP; personal Core Power must be at least 5. Duration is the scene unless ended early. It cannot be Nullified. Other Transformations do not stack Active Attribute or Skill bonuses without Consecutive Transformation.\n\nThe ordinary cosmetic/species form can exist outside combat, but these combat benefits require the paid Ultimate. It never copies an ally’s whole sheet or grants every Source catalogue Technique.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 5,
+  "description": "Jabra's signature technique — the only Rokushiki master capable of moving while Tekkai is active. Unlike standard Iron Body which roots the user in place, Tekkai Kenpo allows Jabra to fight, dodge, and use other techniques at full capacity while his body is hardened like iron. Full mobility maintained. Stacks with Wolf Zoan transformation bonuses.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Jabra hardens his whole body to iron while keeping full speed — moving, dodging, and fighting as normal. This is a big transformation with an instant heal.\n\n**How to use it:** Spend your Support action and Stamina, and burn one earned Ultimate slot. If you don't have an Ultimate yet, you can't use this.\n\n**The details:**\n- Restores 10 × your Level in Health (up to your max).\n- While transformed you get +1 to all four active attributes, plus Iron Defense rank 1 and Physical Attacker rank 1.\n- Lasts the whole scene unless you end it early, and it can't be cancelled.\n\n**Good to know:** Requires plausible training. One Ultimate per scene. Other transformations don't stack their bonuses on top of this unless you have the Consecutive Transformation rule. The combat bonuses need the paid Ultimate — the cosmetic form alone gives nothing.",
+  "source_page": 94,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 5
+}

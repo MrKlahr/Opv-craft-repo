@@ -1,0 +1,75 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7d-13bc-7840-9211-dfb9414c4f45",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[WAN] 944 - Yasuie's execution",
+  "saga": "wano",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5d2eece1-3d31-4b21-8ecd-669eca34ea6b"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Yasuie's execution galvanizes Wano's rebellion while protecting the Scabbards' secret."
+    }
+  ],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 944,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The daimyo of Hakumai, Yasuie (no file yet), smiles as he is executed before the Flower Capital. He dies to protect the alliance. The crowd laughs — SMILE-mutated citizens can only express joy. The cruelty of Wano is laid bare. Forces: straw-hat-pirates.",
+  "predecessor": {
+    "slug": "wan-942-luffy-in-the-prison-mines",
+    "referenceId": "019f8b7d-13a4-75ac-bfae-20bf67f65fad",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The daimyo of Hakumai, Yasuie (no file yet), smiles as he is executed before the Flower Capital. He dies to protect the alliance. The crowd laughs — SMILE-mutated citizens can only express joy. The cruelty of Wano is laid bare. Forces: straw-hat-pirates.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 944,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Yasuie's execution galvanizes Wano's rebellion while protecting the Scabbards' secret.",
+  "danger": {
+    "id": "ferry-mourners",
+    "scale": "island",
+    "where": "wano-country",
+    "days": 5,
+    "chance": 0,
+    "threat": "Escalating",
+    "starts": "happened",
+    "meet": "Orochi's patrols arrest travelers who honor Yasuie as a loyal retainer",
+    "faction": "Kurozumi Family"
+  },
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "nine-red-scabbards",
+      "referenceId": "019f9f64-e39f-7609-b7ad-fd9a35947086",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "tonoyasu",
+      "referenceId": "b240f3dd-2e40-5a60-938c-e5ab00fedc7e",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "tonoyasu",
+      "referenceId": "b240f3dd-2e40-5a60-938c-e5ab00fedc7e",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

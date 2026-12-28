@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "9059f7f1-b30d-5de4-8dd1-3bfc6cb3fc3b"
+  },
+  "key": "charlotte-pudding-memo-memo-lost-step",
+  "core": "weaken",
+  "haki": false,
+  "mode": "technique",
+  "name": "Charlotte Pudding: Memo Memo: Lost Step",
+  "owner": {
+    "slug": "charlotte-pudding",
+    "referenceId": "019f9f64-e39f-7609-b7ac-b2a041b96d08",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Use one Support action. Oppose d10 + aura with the defender's matching Active Attribute or a legal defensive substitution. \n\nFlaws worth up to 9 Skill Points.\n\nOn a hit, for 3 rounds: Slow 3, Impaired Accuracy 1.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "memo-memo-no-mi-memo-memo-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-406550de195e",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 9,
+  "damage_type": "none",
+  "description": "Pudding pulls just enough film to blur her pursuer's last step. They have to find their footing and take aim again.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 3
+    },
+    {
+      "flaw": {
+        "slug": "impaired-accuracy",
+        "referenceId": "dca442fb-7eb8-5ad6-8627-da1c22640fbd",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** Pudding pulls just enough film to blur her pursuer's last step. They have to find their footing and take aim again.\n\n**How to use it:** Spend your Support action and pay Stamina.\n\n**The details:**\n- Flaws worth up to 9 Skill Points\n- Slow 3, Impaired Accuracy 1 for 3 rounds\n",
+  "requirements": "Pudding needs the Memo Memo no Mi and must be able to reach the target.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "variant_limits": [],
+  "adaptation_notes": "One Piece: Valor authored build. Built and checked with Build Technique.",
+  "variant_modifiers": [],
+  "minimum_core_power": 1
+}

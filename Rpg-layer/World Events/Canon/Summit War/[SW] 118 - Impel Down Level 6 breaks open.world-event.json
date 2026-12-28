@@ -1,0 +1,265 @@
+{
+  "$craft": {
+    "referenceId": "019fa38e-eb8d-761f-959d-78d522277328",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 118 - Impel Down Level 6 breaks open",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/915563a2-6363-4b6d-bd86-ef30309c4931"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Level 6 inmates break out; five join the Blackbeard Pirates, while Byrnndi World returns to the World Pirates and their threat rises."
+    }
+  ],
+  "subject": {
+    "slug": "teach",
+    "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "impel-down",
+    "referenceId": "019f2835-4bb3-75ac-a78e-4a78e44e1080",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 118,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Shiryu, Catarina Devon, Avalo Pizarro, Vasco Shot and Sanjuan Wolf are Level 6 inmates until this fires — that is why they sit in Impel Down on Day 1 rather than on a deck. Firing this converts five prisoners into Titanic Captains in one stroke. Byrnndi World is a sixth Level 6 inmate released by this same breach (TV special 3D2Y) — he is `captured` until this fires and `available` after, which is the only thing standing between the World Pirates and a 500,000,000 captain.",
+  "description": "Teach walks into the deepest level of Impel Down and walks out with the worst prisoners in the world behind him.",
+  "source_notes": "Original story (canon, not this game): Shiryu, Catarina Devon, Avalo Pizarro, Vasco Shot and Sanjuan Wolf are Level 6 inmates until this fires — that is why they sit in Impel Down on Day 1 rather than on a deck. Firing this converts five prisoners into Titanic Captains in one stroke. Byrnndi World is a sixth Level 6 inmate released by this same breach (TV special 3D2Y) — he is `captured` until this fires and `available` after, which is the only thing standing between the World Pirates and a 500,000,000 captain.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 118,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "danger": {
+    "id": "worlds-return",
+    "scale": "sea",
+    "where": "new_world",
+    "days": 7,
+    "chance": 2,
+    "threat": "Developing",
+    "starts": "happened",
+    "meet": "Byrnndi World fires on ships that refuse to strike their colors",
+    "faction": "World Pirates"
+  },
+  "world_changes": [
+    {
+      "change": "leaves_faction",
+      "character": {
+        "slug": "shiryu",
+        "referenceId": "019f9f64-e39f-7609-b7ad-9adac8c49788",
+        "fileTypeSlug": "character"
+      },
+      "faction": {
+        "slug": "impel-down-jailers",
+        "referenceId": "59a38b35-a532-5973-8605-02291ab3c211",
+        "fileTypeSlug": "faction"
+      }
+    },
+    {
+      "change": "joins_faction",
+      "character": {
+        "slug": "shiryu",
+        "referenceId": "019f9f64-e39f-7609-b7ad-9adac8c49788",
+        "fileTypeSlug": "character"
+      },
+      "faction": {
+        "slug": "blackbeard-pirates",
+        "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+        "fileTypeSlug": "faction"
+      },
+      "primary": true
+    },
+    {
+      "change": "joins_faction",
+      "character": {
+        "slug": "devon",
+        "referenceId": "019f9f64-e39f-7609-b7ac-9cc1fcdf22ee",
+        "fileTypeSlug": "character"
+      },
+      "faction": {
+        "slug": "blackbeard-pirates",
+        "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+        "fileTypeSlug": "faction"
+      },
+      "primary": true
+    },
+    {
+      "change": "joins_faction",
+      "character": {
+        "slug": "pizarro",
+        "referenceId": "019f9f64-e39f-7609-b7ac-7549ec5bef9f",
+        "fileTypeSlug": "character"
+      },
+      "faction": {
+        "slug": "blackbeard-pirates",
+        "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+        "fileTypeSlug": "faction"
+      },
+      "primary": true
+    },
+    {
+      "change": "joins_faction",
+      "character": {
+        "slug": "vasco",
+        "referenceId": "019f9f64-e39f-7609-b7ad-b718a65fd43e",
+        "fileTypeSlug": "character"
+      },
+      "faction": {
+        "slug": "blackbeard-pirates",
+        "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+        "fileTypeSlug": "faction"
+      },
+      "primary": true
+    },
+    {
+      "change": "joins_faction",
+      "character": {
+        "slug": "wolf",
+        "referenceId": "019f9f64-e39f-7609-b7ad-82e242329075",
+        "fileTypeSlug": "character"
+      },
+      "faction": {
+        "slug": "blackbeard-pirates",
+        "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+        "fileTypeSlug": "faction"
+      },
+      "primary": true
+    },
+    {
+      "change": "joins_faction",
+      "character": {
+        "slug": "byrnndi-world",
+        "referenceId": "019fb933-db16-7359-a8fd-8c2b4c6360f8",
+        "fileTypeSlug": "character"
+      },
+      "faction": {
+        "slug": "world-pirates",
+        "referenceId": "019fb933-db16-7359-a8fd-bc1d91f5ec1b",
+        "fileTypeSlug": "faction"
+      },
+      "primary": true
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      },
+      "to": "Impel Down"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "byrnndi-world",
+        "referenceId": "019fb933-db16-7359-a8fd-8c2b4c6360f8",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: New World"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "shiryu",
+        "referenceId": "019f9f64-e39f-7609-b7ad-9adac8c49788",
+        "fileTypeSlug": "character"
+      },
+      "to": "Impel Down"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "devon",
+        "referenceId": "019f9f64-e39f-7609-b7ac-9cc1fcdf22ee",
+        "fileTypeSlug": "character"
+      },
+      "to": "Impel Down"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "pizarro",
+        "referenceId": "019f9f64-e39f-7609-b7ac-7549ec5bef9f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Impel Down"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "vasco",
+        "referenceId": "019f9f64-e39f-7609-b7ad-b718a65fd43e",
+        "fileTypeSlug": "character"
+      },
+      "to": "Impel Down"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "wolf",
+        "referenceId": "019f9f64-e39f-7609-b7ad-82e242329075",
+        "fileTypeSlug": "character"
+      },
+      "to": "Impel Down"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "teach",
+      "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "byrnndi-world",
+      "referenceId": "019fb933-db16-7359-a8fd-8c2b4c6360f8",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "devon",
+      "referenceId": "019f9f64-e39f-7609-b7ac-9cc1fcdf22ee",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "pizarro",
+      "referenceId": "019f9f64-e39f-7609-b7ac-7549ec5bef9f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "shiryu",
+      "referenceId": "019f9f64-e39f-7609-b7ad-9adac8c49788",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "vasco",
+      "referenceId": "019f9f64-e39f-7609-b7ad-b718a65fd43e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "wolf",
+      "referenceId": "019f9f64-e39f-7609-b7ad-82e242329075",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "impel-down-jailers",
+      "referenceId": "59a38b35-a532-5973-8605-02291ab3c211",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "blackbeard-pirates",
+      "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

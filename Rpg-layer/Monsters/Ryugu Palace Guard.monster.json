@@ -1,0 +1,95 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-9a46c216770b"
+  },
+  "name": "Ryugu Palace Guard",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c7f60508-a127-4358-b871-9e944e58212f"
+  },
+  "level": 10,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "piercing-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-de729e44d673",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Water Shot"
+    }
+  ],
+  "behavior": "Fights with Fish-Man Karate and uses the water as a weapon. Ten times stronger below the surface than above it.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "thrust",
+        "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A fish-man or merfolk soldier of the Neptune Army, ten thousand metres down, defending a kingdom on a political knife-edge.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "ryugu-palace",
+      "referenceId": "019f9f64-e39f-7609-b7ae-c83269f8cf17",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "fish-man-island",
+      "referenceId": "019ec255-6233-76bc-b4e3-05e22e63af45",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-f833-70d8-a859-5dbd24154d3c",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 1 - Monkey D. Luffy sets sail from Foosha Village",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5e44e6c7-426c-4f2d-8d4d-780111a4bd46"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve actual embarkation and route. Do not create a crew, bounty or meeting merely from departure."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "foosha-village",
+    "referenceId": "019ec2b2-bed6-7810-8ec2-b8ff1e9c99a0",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 1,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): A 17-year-old boy in a barrel. He aims for the Grand Line — and to become King of the Pirates.",
+  "description": "Monkey D. Luffy sets sail from Foosha Village to begin his journey to become King of the Pirates.",
+  "predecessor": null,
+  "source_notes": "Original story (canon, not this game): A 17-year-old boy in a barrel. He aims for the Grand Line — and to become King of the Pirates.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 1,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve actual embarkation and route. Do not create a crew, bounty or meeting merely from departure. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [],
+  "causes": [
+    {
+      "condition": "Luffy is at a reachable departure point with an actual vessel or other established means to travel.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 1 - Monkey D. Luffy sets sail from Foosha Village; re-read Monkey D. Luffy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Luffy actually chooses to leave and pursue his dream; if he is the PC, wait for the player’s action.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 1 - Monkey D. Luffy sets sail from Foosha Village; re-read Monkey D. Luffy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: East Blue"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "$craft": {
+    "referenceId": "019fb900-4958-722c-abfb-1faceeda4118"
+  },
+  "name": "SIQ Swarm",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/05e76b72-0cff-40fd-ba3c-a6688103491e"
+  },
+  "level": 9,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Comes from three directions at once. Breaks and re-forms rather than routing.",
+  "keywords": [],
+  "npc_type": "swarm",
+  "attributes": {
+    "guts": 5,
+    "mind": 5,
+    "spirit": 5,
+    "agility": 6,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "siq-swarm-enlarged-swarm-frenzy",
+        "referenceId": "01a1f047-6040-763c-9a17-27a9388aa000",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pack-flanking",
+        "referenceId": "019f34ed-9cea-73d0-b40f-9bdecd108a10",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 12,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A pack of smaller SIQ-dosed creatures — birds, lizards, insects — enlarged just enough to hunt people, and clever enough to do it together.",
+  "disposition": "hostile",
+  "default_count": 5,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "merveille",
+      "referenceId": "019f283f-8aa4-7544-aa2e-b0906e978dd2",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

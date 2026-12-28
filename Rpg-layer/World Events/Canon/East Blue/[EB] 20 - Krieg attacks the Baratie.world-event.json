@@ -1,0 +1,171 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-bb7d-74c0-8b38-3fe8f1e7f6a2",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 20 - Krieg attacks the Baratie",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d06eb36a-ce29-4d4e-b3ef-f62b13251682"
+  },
+  "causes": [
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 20 - Krieg attacks the Baratie; re-read Don Krieg, Gin, Pearl, Zeff, Vinsmoke Sanji, Monkey D. Luffy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "Krieg’s surviving forces actually reach the Baratie and choose to seize it, with means to attack."
+    },
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 20 - Krieg attacks the Baratie; re-read Don Krieg, Gin, Pearl, Zeff, Vinsmoke Sanji, Monkey D. Luffy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "Zeff, Sanji, the cooks and any visitors resist only from their actual presence and decisions; Gin’s gratitude requires an actual prior meal."
+    },
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 20 - Krieg attacks the Baratie; re-read Don Krieg, Gin, Pearl, Zeff, Vinsmoke Sanji, Monkey D. Luffy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "A victor, captured ship or casualty is established only by the resolved conflict; Luffy’s presence is neither necessary nor sufficient for Krieg’s defeat."
+    }
+  ],
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve attack, bargain or retreat using real actors. A won defense changes the Pressure; an attacker’s arrival never grants takeover or narrates Luffy’s victory."
+    }
+  ],
+  "subject": {
+    "slug": "krieg",
+    "referenceId": "019f1514-a70d-7f10-9eb5-1e60887fc43e",
+    "fileTypeSlug": "character"
+  },
+  "factions": [
+    {
+      "slug": "krieg-pirates",
+      "referenceId": "019f09fd-815d-7eb8-9393-b819b3702647",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "baratie-cooks",
+      "referenceId": "019fb48a-73f1-72dc-a7de-880cc9415d68",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "location": {
+    "slug": "baratie",
+    "referenceId": "01a19be5-a8e5-7304-9e76-0a6232babd61",
+    "fileTypeSlug": "ship"
+  },
+  "authority": "canon",
+  "start_day": 20,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The wounded Krieg tries to seize the restaurant as his new warship. Luffy defeats him. Gin, Krieg's loyal commander, shows his conflicted honor.",
+  "predecessor": {
+    "slug": "eb-20-mihawk-vs-zoro",
+    "referenceId": "019f8b77-bb77-75c0-a77f-40e4e827ff77",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The wounded Krieg tries to seize the restaurant as his new warship. Luffy defeats him. Gin, Krieg's loyal commander, shows his conflicted honor.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 20,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve attack, bargain or retreat using real actors. A won defense changes the Pressure; an attacker’s arrival never grants takeover or narrates Luffy’s victory. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [],
+  "description": "Canon: The wounded Krieg tries to seize the restaurant as his new warship.",
+  "headline": "Don Krieg tried to seize the floating restaurant Baratie",
+  "danger": {
+    "id": "krieg",
+    "scale": "island",
+    "where": "baratie",
+    "days": 2,
+    "chance": 0,
+    "threat": "Developing",
+    "starts": "due",
+    "meet": "Don Krieg's starving men storm the Baratie, Gin and Pearl at the front",
+    "faction": "Krieg Pirates"
+  },
+  "world_changes": [
+    {
+      "change": "defeated",
+      "character": {
+        "slug": "krieg",
+        "referenceId": "019f1514-a70d-7f10-9eb5-1e60887fc43e",
+        "fileTypeSlug": "character"
+      },
+      "whereabouts": "Beaten by Luffy at the Baratie and carried off by Gin."
+    },
+    {
+      "change": "faction_falls",
+      "faction": {
+        "slug": "krieg-pirates",
+        "referenceId": "019f09fd-815d-7eb8-9393-b819b3702647",
+        "fileTypeSlug": "faction"
+      },
+      "faction_status": "remnant"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "krieg",
+        "referenceId": "019f1514-a70d-7f10-9eb5-1e60887fc43e",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: East Blue"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "gin",
+        "referenceId": "019f1514-b6fd-76c8-a8ee-d1a23af6d8fa",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: East Blue"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "eb-18-krieg-armada-enters-the-grand-line",
+      "referenceId": "019f8b77-e781-7628-8cc5-2e494ab4fc1f",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "krieg",
+      "referenceId": "019f1514-a70d-7f10-9eb5-1e60887fc43e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "gin",
+      "referenceId": "019f1514-b6fd-76c8-a8ee-d1a23af6d8fa",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "pearl",
+      "referenceId": "019f1514-c397-7960-b1fe-4e93fb4ebcd6",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "zeff",
+      "referenceId": "019f1513-6415-7338-a301-d6ddc47020ac",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sanji",
+      "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

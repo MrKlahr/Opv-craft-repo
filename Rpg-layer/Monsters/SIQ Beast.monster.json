@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "019fb900-4958-722c-abfb-1b7c93b587be"
+  },
+  "name": "SIQ Beast",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d7e7559b-37dc-45d5-983a-f9692565000f"
+  },
+  "level": 10,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Charges the loudest thing in the clearing. Too big to flank and too stupid to be lured, but it will follow food.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 5,
+    "spirit": 5,
+    "agility": 6,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "pounce-attack",
+        "referenceId": "019f141f-fc6c-7774-ac83-ffe9712fd2c8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "An ordinary island animal grown to the size of a cart by Dr. Indigo’s SIQ serum — heavier, faster and considerably angrier than the thing it used to be.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "merveille",
+      "referenceId": "019f283f-8aa4-7544-aa2e-b0906e978dd2",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

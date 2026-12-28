@@ -1,0 +1,544 @@
+{
+  "$craft": {
+    "referenceId": "019fb841-1a19-7389-90b8-0cb995aa4d52"
+  },
+  "hp": 720,
+  "name": "Onigumo",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "violent",
+        "referenceId": "f7eb6c30-dfb4-54fb-9efd-bac7a37fdf2a",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid spider",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-spider-onigumo",
+        "referenceId": "01a1e485-a928-73ec-8bda-67941c584f5e",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/4e2297d3-870f-477b-a861-53b16ff61194",
+    "focalPoint": {
+      "x": 0.5052349951945478,
+      "y": 0.1587444511892849
+    },
+    "variations": [
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2d41675f-8d2e-4b9b-b469-100a84bd81ad"
+      },
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3a08bac3-8f45-490f-ba9a-34a16a3c12ef"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6a4ed4a2-9d86-4e4b-9fc5-1e2bf9d6df77"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/31a78b60-cdac-41f6-92fd-82ce2558bd46"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f093b25c-a1b2-4e06-aca5-102232af28f2"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d1a0deb5-8691-4b3a-bdef-767a6959b799"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/cf7632fa-c66e-4cfc-bb04-72e59a534401"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/dcdcee57-cbec-4391-b572-7e7d8af7c51b"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/75ef8c5a-881d-491c-8e2a-fa8bceb493ec"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/43dc7dcb-33c9-44ca-8e36-96b583d072d7"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e8f75a9c-61e4-43bd-9272-469c5169bdcb"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f1a8a97e-3387-4670-81e7-5ca6791bfc08"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/248a8f10-f0f6-4244-888e-5f6ff7b2e281"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e7c224b6-09f8-4f35-a896-ab18f6cc03a9"
+  },
+  "level": 22,
+  "notes": "",
+  "valor": 0,
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 8,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 8,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "dual-weapon-style",
+        "referenceId": "01a1ca71-5519-72c4-bb53-794a202fd768",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "expanded-reach",
+        "referenceId": "bc2a7d9b-a2e7-50c1-a288-bed8c5c55209",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 0,
+    "currency": "Beri"
+  },
+  "epithet": "The Eight-Armed",
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "swordsman",
+      "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 198,
+  "keywords": [
+    "marines",
+    "vice-admiral",
+    "zoan",
+    "swordsman"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "marine-standard-saber",
+        "referenceId": "019f2212-f2ce-7050-87a3-7aa25e9f47d7",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "marine-vice-admirals-coat",
+        "referenceId": "019fbec1-3b4b-7628-98a7-b21cc10d1d18",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Holds his Vice Admiral's seat at Marineford and drills the young officers who pass through Headquarters, eight sabres racked within reach.",
+  "appearance": "A hard-faced officer with a long dark ponytail. Under his Devil Fruit he grows six additional arms and wields eight sabres at once.",
+  "attributes": {
+    "guts": 17,
+    "mind": 12,
+    "spirit": 14,
+    "agility": 16,
+    "strength": 29
+  },
+  "background": "A Vice Admiral of Marine Headquarters.\n\nHis Devil Fruit is an unnamed Zoan that grows him six additional arms. He carries sabres where most Marine officers carry katana, and fights with all eight at once — a style with no defensive phase in it.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "flurry",
+        "referenceId": "019f9e10-2b02-7609-850f-c833f7493da1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "onigumo-eight-arm-blade-web",
+        "referenceId": "01a1ea4b-6d2b-75a4-833e-250a05260157",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "onigumo-spiders-thousand-cuts",
+        "referenceId": "01a1ea4b-6d2b-75a4-833e-28eb243be505",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "onigumo-spider-pin-charge",
+        "referenceId": "01a1f3de-9b85-7159-911d-c0d7a2303891",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "onigumo-eight-sabre-upswing",
+        "referenceId": "01a1f3de-9b85-7159-911d-bb68e022920c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 17,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "onigumo-sabre-lattice",
+        "referenceId": "01a1f3de-9b85-7159-911d-bf466e300513",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 17,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "A Vice Admiral of Marine Headquarters. His unnamed Zoan fruit grows him six extra arms; he favours sabres where most Marine officers carry katana, and fights with eight blades at once.",
+  "factionTies": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Aggressive, impatient, and entirely at ease with maximum force as a first option. Onigumo is one of the officers who does not experience an order to destroy something as a burden, and he does not perform reluctance he does not feel.\n\nEight arms and eight sabres is not a subtle instrument and he has never wanted a subtle one.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "legend",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "speech_manner": "Aggressive and impatient. Orders maximum force first, in a hard flat voice. Feels no reluctance and performs none.",
+  "primaryFaction": {
+    "slug": "marines",
+    "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+    "fileTypeSlug": "faction"
+  },
+  "equipment_effect": {
+    "source_key": "019fbec1-3b4b-7628-98a7-b21cc10d1d18",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "marine-vice-admirals-coat",
+      "referenceId": "019fbec1-3b4b-7628-98a7-b21cc10d1d18",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 2,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "intimidate",
+          "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "relationships": [
+    {
+      "bond": "Admiral and a Vice Admiral of his mind",
+      "fear": 1,
+      "trust": 4,
+      "person": {
+        "slug": "sakazuki",
+        "referenceId": "019f9f64-e39f-7609-b7ad-7ffa2121a26e",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Onigumo shares Sakazuki's absolute justice and admires his resolve.",
+      "history": [
+        "He serves at Marine Headquarters."
+      ],
+      "respect": 5,
+      "affection": 1,
+      "obligation": 3,
+      "name": "Sakazuki"
+    }
+  ],
+  "conversion_notes": "",
+  "condition_note": "Hale and impatient; a swordsman's callus on all eight hands.",
+  "profile": {
+    "origin": "Unrecorded",
+    "heightCm": 210,
+    "weightKg": 100,
+    "birth_year": 1472
+  },
+  "equipped": {
+    "weapon": {
+      "slug": "marine-standard-saber",
+      "referenceId": "019f2212-f2ce-7050-87a3-7aa25e9f47d7",
+      "fileTypeSlug": "equipment"
+    },
+    "worn": {
+      "slug": "marine-vice-admirals-coat",
+      "referenceId": "019fbec1-3b4b-7628-98a7-b21cc10d1d18",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "swordsman",
+        "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 22: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 22: tier 3)."
+    }
+  ],
+  "own_kit": [
+    {
+      "kind": "skill",
+      "key": "expanded-reach",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "intimidate",
+        "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1o8nbqy.30"
+  },
+  "rank_held": "Vice Admiral"
+}

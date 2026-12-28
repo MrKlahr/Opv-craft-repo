@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "019f33b3-797b-7850-af2e-463711879363"
+  },
+  "key": "colors-trap-green",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Colors Trap: Green",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/399a9fbf-0aea-48fa-8b5f-01812970a9ba"
+  },
+  "effect": "Support Action. Oppose d10 + Intuition against a legal defense; attacker wins ties. On success grant Impaired Accuracy rank 1, totaling 4 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 4. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "description": "Miss Goldenweek paints a green symbol. Anyone who sees it is compelled to retreat, seeking the nearest exit or cover. They won't attack while under the influence. The effect lasts until the paint is covered or the target leaves line of sight.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "impaired-accuracy",
+        "referenceId": "dca442fb-7eb8-5ad6-8627-da1c22640fbd",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** Miss Goldenweek paints a green symbol that makes enemies want to retreat — they stop attacking while under its influence.\n\n**How to use it:** Your Support action, costing 7 Stamina.\n\n**The details:**\n- Affects everyone in a small area (radius 1 square around the target point) — allies in it are affected too.\n- Roll d10 + Intuition [Mind] against their defense; you win ties.\n- On success the target gets Impaired Accuracy (rank 1) until the end of your second turn after this one.\n- Needs Core Power 4 (higher than the blue trap).\n\n**Good to know:** It's not a free one-touch defeat — any permanent retreat or capture needs the scene objective won or a willing/[incapacitated] target. New Weaken overlaps but doesn't stack.",
+  "source_page": 81,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 3,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. The battlefield build uses its stated Valor area. Island-scale reshaping is a separate established scene objective, never unlimited automatic combat damage.",
+  "minimum_core_power": 4
+}

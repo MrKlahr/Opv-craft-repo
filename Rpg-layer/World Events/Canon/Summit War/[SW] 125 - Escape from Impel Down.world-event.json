@@ -1,0 +1,89 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-d79c-7ac8-967b-d87d1233f9be",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 125 - Escape from Impel Down",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/546e5302-c2bf-45db-90c1-5acc79e99f1c"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Luffy and the escapees steal a Marine battleship and flee Impel Down amid a mass breakout."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": null,
+  "authority": "canon",
+  "start_day": 125,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Luffy, Jinbe, Crocodile, Buggy, and Mr. 3 steal a Marine battleship and flee Impel Down. The prison is in chaos — mass breakout underway. Luffy aims for Marineford. Forces: monkey-d-luffy, jinbe, crocodile, buggy, galdino.",
+  "predecessor": {
+    "slug": "sw-125-bon-clays-sacrifice",
+    "referenceId": "019f8b7c-d792-7df0-91e1-9e3ab68eabe1",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Luffy, Jinbe, Crocodile, Buggy, and Mr. 3 steal a Marine battleship and flee Impel Down. The prison is in chaos — mass breakout underway. Luffy aims for Marineford. Forces: monkey-d-luffy, jinbe, crocodile, buggy, galdino.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 125,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Luffy and the escapees steal a Marine battleship and flee Impel Down amid a mass breakout.",
+  "headline": "Escaping Impel Down prisoners made off with a Marine battleship",
+  "requires": [
+    {
+      "slug": "sw-124-infiltration-of-impel-down",
+      "referenceId": "019f8b7c-d388-7a9c-aeda-e54fb9161d5b",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "buggy",
+      "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "crocodile",
+      "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "jinbe",
+      "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-3",
+      "referenceId": "019f33b0-5143-7910-a49a-9b3bfd730873",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "impel-down-jailers",
+      "referenceId": "59a38b35-a532-5973-8605-02291ab3c211",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

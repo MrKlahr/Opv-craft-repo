@@ -1,0 +1,80 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-a381-7494-b27f-4a33efe4c935",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[TB] 91 - Absalom and the invisible assault",
+  "saga": "thriller-bark",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/59d46f03-db4d-44d6-b13b-814293affcd4"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Absalom uses invisibility to abduct Nami and attack the crew in Thriller Bark's fog."
+    }
+  ],
+  "subject": null,
+  "location": {
+    "slug": "thriller-bark",
+    "referenceId": "01a19d31-309a-7268-844b-7110d5495ccc",
+    "fileTypeSlug": "ship"
+  },
+  "authority": "canon",
+  "start_day": 91,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Absalom, Moria's officer with the Suke Suke no Mi, uses invisibility to abduct crew members in the fog. His obsession: make Nami his bride. The crew fights an enemy they cannot see. Forces: straw-hat-pirates, nami.",
+  "predecessor": {
+    "slug": "tb-91-peronas-hollow-garden",
+    "referenceId": "019f8b7c-a349-7e70-92eb-2209dc70199e",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Absalom, Moria's officer with the Suke Suke no Mi, uses invisibility to abduct crew members in the fog. His obsession: make Nami his bride. The crew fights an enemy they cannot see. Forces: straw-hat-pirates, nami.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 91,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Absalom uses invisibility to abduct Nami and attack the crew in Thriller Bark's fog.",
+  "requires": [
+    {
+      "slug": "tb-91-arrival-at-thriller-bark",
+      "referenceId": "019f8b7c-a369-74b4-b0ca-3ee34f0cdf8c",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "absalom",
+      "referenceId": "019f9f64-e39f-7609-b7ac-6b6a819104f6",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "nami",
+      "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "thriller-bark-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ae-19162d3399d6",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "absalom",
+      "referenceId": "019f9f64-e39f-7609-b7ac-6b6a819104f6",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

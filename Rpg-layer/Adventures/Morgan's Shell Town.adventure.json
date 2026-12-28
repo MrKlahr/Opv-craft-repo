@@ -1,0 +1,236 @@
+{
+  "$craft": {
+    "referenceId": "01a01412-ef3c-72f0-82a3-f17c0a702c73"
+  },
+  "name": "Morgan's Shell Town",
+  "hooks": [
+    {
+      "hook": "A man remains tied to a post in the Marine training ground, and townspeople have stopped walking that way.",
+      "source": "stage 1 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: A man remains tied to a post in the Marine training ground, and townspeople have stopped walking that way."
+    },
+    {
+      "hook": "Unpaid townspeople haul stone up to the base for Morgan's statue.",
+      "source": "stage 2 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Unpaid townspeople haul stone up to the base for Morgan's statue."
+    },
+    {
+      "hook": "Another family leaves on the morning boat without anyone at the dock asking why.",
+      "source": "stage 3 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Another family leaves on the morning boat without anyone at the dock asking why."
+    },
+    {
+      "hook": "A dispatch cutter leaves for Headquarters while Helmeppo is measured for a uniform.",
+      "source": "stage 4 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: A dispatch cutter leaves for Headquarters while Helmeppo is measured for a uniform."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/50e5489e-80dc-4fee-9136-afb514c74ecb"
+  },
+  "scale": "saga-pressure",
+  "truth": "GM-ONLY. This is one local enforcer acting inside a wider corruption of East Blue Marine authority. Morgan and Nezumi do NOT coordinate — they are independent corrupt officers ripping the same seam; do not invent a conspiracy between them.\n\n1. ORIGIN (three years before Day 1): Morgan was a chief petty officer who would have retired one. Jango hypnotised him into believing he had captured and executed 'Kuro of a Thousand Plans', convicting a lookalike who stood in for the corpse. The promotion was immediate — lieutenant commander on the spot — and everything since has been him climbing on a foundation that does not exist. He is now Captain of the 153rd Branch. His rank is the only proof he has that he is what he says he is, so rank is the only thing he defends.\n2. THE POSTING (three years to Day 1): The commission was never audited. Marine command above the branches administers the East Blue from distant Marineford through written reports and treats Shell Town as a quiet backwater that “files clean reports”. Morgan got command on the strength of the Kuro record and has held it by keeping returns favourable. Nothing about his rule is visible to command unless someone who left town writes to them.\n3. WHY HIS REPORT WILL BE ACCEPTED: his returns demonstrate revenue and discipline (both extracted by force), no rival speaks up (dissenters are removed, families leave on the morning boat), and the commanding desk prefers a quiet file to a costly investigation. No audit party has ever come.\n4. THE FIEF (running at Day 1): Morgan rules through fear, extracts an unpaid levy to raise his own statue, removes residents who remember authority before him, and keeps Zoro tied to the training-ground post on a 30-day sentence. He will send Headquarters a clean report and present Helmeppo for a commission so the fief continues by inheritance. Completed stage 1 never re-ties up a freed Zoro.\n5. THE CHAIN — PART OF ONE CHAIN with Arlong's Tribute On The Conomi Islands and The East Blue Ledger. Shared CAUSE: the East Blue's Marine command is administered from distant Marineford by written branch reports, and Headquarters rewards a clean file over honest enforcement — so a corrupt officer who files the right paper can do almost anything. Shared BACKER (offstage): the report-fed command above the branches — Marineford's East Blue desk and the senior officers there — who grant and confirm rank on written returns and never audit a quiet sea. MIDDLEMAN (shared): Nezumi, Officer 0090 at the 16th Branch, the East Blue's flagship corrupt branch officer; his forged reports and buying signature are the template this chain runs on (tied to Arlong's Tribute and the Ledger). ENFORCER (local, this file): Morgan himself with Helmeppo. Morgan's falsified returns are the flip of Nezumi's — where Nezumi sells Marine authority for money, Morgan spends it on a permanent fief.\n6. WHERE IT STANDS (Day 1): Morgan holds the base and the town whole; Zoro is under sentence; the levy and statue proceed; Helmeppo expects a commission; Headquarters has seen only the clean file. Koby is aboard Alvida's ship near Goat Island and is not yet a witness.\n7. WHAT EACH SIDE WANTS / IF NOBODY ACTS: Morgan wants written confirmation of his command and a commission for Helmeppo; if nobody acts he gets it, and Shell Town stays his property until force or testimony removes him. The town wants relief; Garp's patrols and Smoker are unaware of the shell. If the file is accepted, the lie becomes legal and permanent.\n8. POSSIBLE ENDINGS (never decided, never a promised win): Zoro is freed and Morgan is defeated and taken into custody (canon day 3 — Luffy frees Zoro and they bring Morgan down); a rival officer or an audited return uncovers the falsification; a defector writes to Headquarters; Morgan's own brutality turns his men into witnesses; Helmeppo is discredited and the inheritance fails. Only the actual removal of Morgan's authority resolves or transforms this pressure.",
+  "actors": [
+    {
+      "goal": "Make his abusive control of Shell Town legal and permanent under Marine colours and have Helmeppo inherit it.",
+      "actor": {
+        "slug": "morgan",
+        "referenceId": "019eeba8-329a-7b18-934d-6746b7c3a387",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Fear already holds the town and paperwork can turn the arrangement into an official posting; his rank rests on a staged Kuro execution he never suspects.",
+      "limit": "A failed report, a discredited son, or a force that breaks his hold could prevent confirmation.",
+      "assumes": "Headquarters will accept revenue and discipline as proof of exemplary command.",
+      "current_plan": "Rule through fear, extract the statue levy, erase opposing local memory, and dispatch favourable returns."
+    },
+    {
+      "goal": "Maintain the Marine base and its resources under Morgan's command.",
+      "actor": {
+        "slug": "153rd-marine-branch",
+        "referenceId": "019ef118-93ea-737c-ab13-92fe547beb5a",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "Morgan controls Shell Town and the branch's authority is being used to enforce his demands.",
+      "limit": "Its political standing depends on a favourable official record.",
+      "assumes": "The town's compliance is evidence of order.",
+      "current_plan": "Enforce Morgan's rule, collect the levy, and support the dispatch to Headquarters."
+    },
+    {
+      "goal": "Enjoy and inherit the authority attached to his father's command.",
+      "actor": {
+        "slug": "helmeppo",
+        "referenceId": "019f058d-16f0-7154-a117-c4b755882530",
+        "fileTypeSlug": "character"
+      },
+      "knows": "His father's power protects his conduct and his future depends on the report.",
+      "limit": "He is the least defensible part of the arrangement and can be discredited.",
+      "assumes": "The Marine posting will continue to shield him.",
+      "current_plan": "Abuse Morgan's authority publicly and present himself for a commission."
+    },
+    {
+      "goal": "Become a Marine while witnessing what Marine authority means.",
+      "actor": {
+        "slug": "koby",
+        "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+        "fileTypeSlug": "character"
+      },
+      "knows": "At Day 1 he is aboard Alvida's ship near Goat Island; he learns about Shell Town only after actual travel and observation or a credible report.",
+      "limit": "His presence and knowledge require a real travel/communication path.",
+      "assumes": "The conduct he witnesses may define what kind of Marine he becomes.",
+      "current_plan": "No local plan until he arrives; his wish to join the Marines does not teleport him into this situation."
+    },
+    {
+      "goal": "Grant and confirm branch rank on the strength of clean written returns without auditing a quiet sea.",
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "(Backer, offstage.) The East Blue desk at Marineford knows only what a branch files; it treats Shell Town as a quiet posting that files clean reports.",
+      "limit": "It never sends an audit party and has no verification mechanism for a backwater.",
+      "assumes": "A clean file with revenue and discipline is proof of competent command.",
+      "current_plan": "Accept Morgan's returns and, in due course, rubber-stamp his confirmation and Helmeppo's commission."
+    },
+    {
+      "goal": "Profit from Marine authority without being caught.",
+      "actor": {
+        "slug": "nezumi",
+        "referenceId": "019f09fc-06cc-7e60-a900-19c0b56b3d6a",
+        "fileTypeSlug": "character"
+      },
+      "knows": "(Middleman, shared chain.) He sells his signature and buries reports; he is the known template of this corruption and the thread that links the branches.",
+      "limit": "He is at the 16th Branch and has no hand in Morgan's reports; they are parallel, not coordinated.",
+      "assumes": "Independent corruption in the same seam will keep succeeding.",
+      "current_plan": "Continue his own graft (Arlong's Tribute, the Ledger); he neither helps nor harms Morgan."
+    },
+    {
+      "goal": "Survive the punishment and regain his swords and freedom.",
+      "actor": {
+        "slug": "zoro",
+        "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+        "fileTypeSlug": "character"
+      },
+      "knows": "(Victim, this file.) He was arrested for a crime that does not fit him and tied to the training-ground post to be starved for 30 days.",
+      "limit": "He is bound and has no food; scum can reach him only through an actual rescue or removal of Morgan's authority.",
+      "assumes": "Marine authority here is the injustice it appears to be.",
+      "current_plan": "Endure the sentence and act when a real opening comes."
+    }
+  ],
+  "places": [
+    {
+      "slug": "shell-town",
+      "referenceId": "019eb7e7-b61c-7e80-ad52-c98269499d10",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "developing",
+  "premise": "Hold Shell Town as personal property under Marine colours — the base, the tribute, the rank and a son installed to inherit it — until Headquarters confirms in writing what everyone on the island already obeys. Axe-Hand Morgan does not want to be feared. He wants it to be legal.",
+  "factions": [
+    {
+      "slug": "153rd-marine-branch",
+      "referenceId": "019ef118-93ea-737c-ab13-92fe547beb5a",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Morgan’s rule and Zoro’s imprisonment are existing starting facts. Completed stage 1 never ties up a freed Zoro again. His political goal depends on willing subordinates and Headquarters accepting the report; testimony, mutiny, a rival officer or the player can change it. Koby starts aboard Alvida and is not automatically a witness here. Day 3 offers a possible conflict; only actual removal of Morgan’s authority resolves/transforms this pressure.\n\nStages are conditional milestones: completed baseline rows are not reapplied. Check each pending row’s own causes even if an independent earlier branch was invalidated. `progress` counts completed rows; it is not permission to execute a consequence. Preserve actual owners, witnesses and one-time transfers. Source label preserves migration provenance only.\n\nAdventure actor rows are bounded starting models. Re-read current Character, Relationship and Fact Sheet for relevant knowledge; goals/assumptions do not reveal GM truth. The player controls any canon actor selected as PC.\n\nCHAIN: PART OF ONE CHAIN with Arlong's Tribute On The Conomi Islands and The East Blue Ledger — “Marine authority in the East Blue”. Backer = the report-fed Marine command above the branches (Marineford’s East Blue desk; offstage; acts by never auditing, never a named Admiral or Commissioner). Cause = a chain administered by written branch reports that rewards a clean file over honest enforcement. Middleman = Nezumi (Officer 0090, 16th Branch). Enforcer (this file) = Morgan, with Helmeppo; Morgan and Nezumi do not coordinate — keep them parallel, not allied. Keep the backer, cause and Nezumi-as-middleman identical in Arlong’s Tribute and the Ledger. Secret: Morgan’s Falsified Returns. No new Character, Location or Faction file is needed.",
+  "characters": [
+    {
+      "slug": "morgan",
+      "referenceId": "019eeba8-329a-7b18-934d-6746b7c3a387",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "helmeppo",
+      "referenceId": "019f058d-16f0-7154-a117-c4b755882530",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "koby",
+      "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "zoro",
+      "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "nezumi",
+      "referenceId": "019f09fc-06cc-7e60-a900-19c0b56b3d6a",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "description": "Hold Shell Town as personal property under Marine colours — the base, the tribute, the rank and a son installed to inherit it — until Headquarters confirms in writing what everyone on the island already obeys.",
+  "source_kind": "migrated-redthread",
+  "canon_events": [
+    {
+      "slug": "eb-1-shell-town-captain-morgans-rule",
+      "referenceId": "019f8b77-f851-759c-9ece-dbbcc84c6b13",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Persist actual funds, labor and civic damage. No arbitrary faction capacity gain or additional repeated tax.",
+    "Record each actual relocation, detention or intimidation. Living witnesses retain memories; leaving town may spread the evidence instead of erasing it.",
+    "Persist the approval and its real administrative effects. Rank does not grant new combat strength or make authority permanent; later exposure or removal remains possible."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "morgan",
+        "referenceId": "019eeba8-329a-7b18-934d-6746b7c3a387",
+        "fileTypeSlug": "character"
+      },
+      "action": "Rule Shell Town through fear while Zoro remains under sentence.",
+      "status": "occurred",
+      "condition": "Morgan controls the branch and Zoro’s existing sentence is established in the starting records.",
+      "consequence": "Already established before Day 1; acknowledgment only. Baseline rule and imprisonment; no repeated arrest or harm. Later rescue or transfer overrides the tableau."
+    },
+    {
+      "actor": {
+        "slug": "153rd-marine-branch",
+        "referenceId": "019ef118-93ea-737c-ab13-92fe547beb5a",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Enforce a levy and raise Morgan's statue with unpaid local labor.",
+      "status": "prepared",
+      "condition": "Available officers actually collect the levy and finish the statue despite opposition.",
+      "consequence": "Persist actual funds, labor and civic damage. No arbitrary faction capacity gain or additional repeated tax."
+    },
+    {
+      "actor": {
+        "slug": "morgan",
+        "referenceId": "019eeba8-329a-7b18-934d-6746b7c3a387",
+        "fileTypeSlug": "character"
+      },
+      "action": "Remove residents who remember Marine authority before his command.",
+      "status": "prepared",
+      "condition": "Morgan identifies specific credible dissenters and successfully removes their immediate ability to challenge his command.",
+      "consequence": "Record each actual relocation, detention or intimidation. Living witnesses retain memories; leaving town may spread the evidence instead of erasing it."
+    },
+    {
+      "actor": {
+        "slug": "morgan",
+        "referenceId": "019eeba8-329a-7b18-934d-6746b7c3a387",
+        "fileTypeSlug": "character"
+      },
+      "action": "Send favorable returns to Headquarters and seek confirmation of his command and Helmeppo's place in it.",
+      "status": "prepared",
+      "condition": "A report reaches a competent Marine authority, survives scrutiny and competing testimony, and receives actual approval.",
+      "consequence": "Persist the approval and its real administrative effects. Rank does not grant new combat strength or make authority permanent; later exposure or removal remains possible."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1
+}

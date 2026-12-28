@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "7493052a-767b-57a5-90e9-adf98fb3d440"
+  },
+  "key": "hidden-companion",
+  "name": "Hidden Companion",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/65d86b91-f8eb-40d8-8883-59e17e59a4b1"
+  },
+  "action": "",
+  "effect": "By expending 5 Stamina, one of your Companions (your choice upon selection of the Skill) can mask itself from your foe’s senses. You may turn invisibility on and off at will as a Free Action, paying all costs when activating the ability. When invisible, the Companion’s location is not known to the enemies. What is known is where they were last time they performed a Technique. Enemies can attack any space they suspect of having an invisible Companion in it – if the square is empty, nothing happens, and if it’s occupied, then the attack is resolved normally. While invisible, the Companion gets a +2 bonus to Defense rolls. Each turn spent invisible expends 5 Stamina for the Companion’s owner.",
+  "season": 1,
+  "special": "Enemies can attempt to follow an Invisible Companion’s movement. As a Support Action, anyone can make an opposed Intuition roll against you to ascertain your Companion’s location. You must have the Companion Skill to take this Skill.",
+  "category": "companion",
+  "level_up": "One more Companion (your choice upon level up of the Skill) can make itself invisible.",
+  "description": "Your Companion can hide itself from the sight of enemies.",
+  "plain_words": "**What it does:** One of your companions can turn invisible to enemies, hidden until it strikes.\n\n**How to use it:** Support action to turn invisible, paying 5 Stamina. Toggling invisibility on/off is a free action, and staying invisible costs 5 more Stamina per turn from you.\n\n**The details:**\n- While invisible, enemies don't know where the companion is.\n- They can attack squares they suspect; an empty square does nothing, an occupied square resolves the attack normally.\n- The invisible companion gets +2 to its Defense rolls.\n\n**Good to know:** Enemies can try to track it — anyone can spend a Support action to roll d10 + Intuition against you to find the companion's location. Requires the Companion skill. Upgradeable: each rank lets one more companion go invisible.",
+  "in_play": "GM's call: 5 Stamina turns a Companion invisible. One more Companion a rank.",
+  "progression": "Slow",
+  "source_page": 63,
+  "availability": "purchasable",
+  "initial_cost": 4,
+  "upgrade_cost": 2,
+  "prerequisites": "Enemies can attempt to follow an Invisible Companion’s movement. As a Support Action, anyone can make an opposed Intuition roll against you to ascertain your Companion’s location. You must have the Companion Skill to take this Skill.",
+  "requires": {
+    "skills": [
+      {
+        "slug": "companion",
+        "referenceId": "2d0488a7-3199-5838-ad69-c4b06cac0aca",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": []
+}

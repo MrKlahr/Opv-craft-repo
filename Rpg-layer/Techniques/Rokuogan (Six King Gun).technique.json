@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f3868-9146-7e54-b7bf-76d04f0f903e"
+  },
+  "key": "rokuogan-six-king-gun",
+  "core": "ultimate-damage",
+  "mode": "technique",
+  "name": "Rokuogan (Six King Gun)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/da5660f1-b987-4c00-a1a8-0ac9680fee41"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nBlast: radius 2 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nIgnore Defense and Resistance. The lower Special Attack damage formula already pays for this benefit.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "piercing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "crush",
+  "description": "The secret seventh technique of Rokushiki. The user places both fists against the target's body and releases a devastating shockwave that bypasses all external defenses — even Tekkai. The force radiates outward in a burst, damaging the primary target and all enemies within melee range. This technique cannot be defended against with Tekkai or similar body-hardening abilities.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The secret seventh Rokushiki technique. You press both fists against your target and release a shockwave that passes through all external defenses — armor, Tekkai, everything — and blasts everyone nearby.\n\n**How to use it:** Costs your Attack and Stamina. Ultimate: uses your one Ultimate slot per scene.\n\n**The details:**\n- Roll d10 + Muscle; each target rolls to defend.\n- Hits the target AND everyone in a radius-2 area around them. Friends in there are hit too.\n- Damage = 24 + 8 × Core Power (8) = 88 + your Strength attack score, and it ignores the target's Defense and Resistance completely.\n\n**Good to know:** Perfect against body-hardening enemies. Pay Stamina even on a miss.",
+  "source_page": 94,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,100 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-b3b2-77fc-bc03-a2def0edd9e7",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 124 - Departure for Impel Down",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/77ca70bf-721a-48ff-a875-54bbd5777d88"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "narrative_hook",
+      "text": "Hancock's ship carries Luffy, disguised as a letter, toward Impel Down under Warlord authority."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": null,
+  "authority": "canon",
+  "start_day": 124,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Hancock's ship carries Luffy, disguised as a letter, toward the underwater prison. The journey is short — Impel Down sits beneath Marineford on the Calm Belt. Forces: monkey-d-luffy, boa-hancock, marines.",
+  "predecessor": {
+    "slug": "sw-123-hancock-falls-for-luffy",
+    "referenceId": "019f8b7c-b3bd-7a3c-863c-ae320457f3e0",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Hancock's ship carries Luffy, disguised as a letter, toward the underwater prison. The journey is short — Impel Down sits beneath Marineford on the Calm Belt. Forces: monkey-d-luffy, boa-hancock, marines.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 124,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Hancock's ship carries Luffy, disguised as a letter, toward Impel Down under Warlord authority.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "hancock",
+        "referenceId": "019f387b-f7d4-7584-9cb2-02929192db9e",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "sw-123-hancock-falls-for-luffy",
+      "referenceId": "019f8b7c-b3bd-7a3c-863c-ae320457f3e0",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "hancock",
+      "referenceId": "019f387b-f7d4-7584-9cb2-02929192db9e",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "kuja-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ad-f7777459c579",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "hancock",
+      "referenceId": "019f387b-f7d4-7584-9cb2-02929192db9e",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

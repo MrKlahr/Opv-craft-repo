@@ -1,0 +1,78 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-d6a14140ab3a"
+  },
+  "haki": false,
+  "name": "Jungle Tiger",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/a46807bb-2354-41f3-b86a-423047556206",
+    "generation": {
+      "prompt": "A gigantic jungle tiger bursts from the foliage in a low, explosive pounce, its massive striped body stretched through the air toward the viewer, one huge forepaw reaching forward and claws fully extended. Its broad feline face snarls with bared fangs, bright predatory eyes fixed on its prey; thick orange fur, deep black stripes, and rugged cheek ruff rendered with tactile detail. Dense tropical leaves bend and tear around its powerful frame as dust, snapped vines, and glowing flecks scatter through the humid air. Frame the beast in a dramatic low-angle three-quarter view, its head and leading claws in sharp focus, muscular body trailing into shadow. Premium modern pirate-adventure anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, matte fur and foliage, coherent directional lighting with warm highlights against deep blue-green jungle shadows, subtle action streaks, dark moody edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 8,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Reef Sea King.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Ambushes the hindmost. Retreats to try again if the first pounce fails. Will not fight a fire or a larger beast.",
+  "keywords": [
+    "generic",
+    "tiger",
+    "big cat",
+    "jungle",
+    "beast",
+    "predator"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 12,
+    "mind": 3,
+    "spirit": 5,
+    "agility": 13,
+    "strength": 7
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "jungle-tiger-pounce",
+        "referenceId": "01a20ded-09e1-7302-932c-93d9e63a3902",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A great striped cat of the island jungles, bigger than any tiger of the calm seas. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "slash"
+}

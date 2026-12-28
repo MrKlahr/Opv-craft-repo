@@ -1,0 +1,95 @@
+{
+  "$craft": {
+    "referenceId": "01a1ab2d-e692-73e4-91a0-9db4ad0bfbad"
+  },
+  "name": "Beast Pirate Pleasure",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Defective SMILE fruit — cannot swim"
+    },
+    {
+      "flaw": {
+        "slug": "smile-laughter",
+        "referenceId": "01a23231-3c5b-75fe-a442-a0a57a4070dc",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6762c09e-e680-4df7-a2e0-326c2382e0c5",
+    "generation": {
+      "prompt": "A Beast Pirate Pleasure flunky charges straight toward the viewer, a battered Wano raider in a horned black helmet and ragged dark armor, swinging a brutal iron club with reckless force. His defective SMILE curse twists his face into a huge, permanent grin; tears and sweat streak his cheeks as he laughs uncontrollably, eyes wide with feral courage. One or two laughing Pleasures rush close behind through smoke and flying rubble, raising blades and clubs. Low-angle three-quarter action portrait, foreground fighter sharply focused, the weapon sweeping dramatically across the frame. Ruined Onigashima fortress at night, scattered embers and dust in the air. High-end dark anime illustration, bold black ink linework, expressive features, rich cel-shading, deep charcoal and muted violet shadows, warm ember highlights, dramatic directional lighting, subtle action streaks and impact sparks, moody dark edges.",
+      "status": "success",
+      "startedAt": "2026-11-05T10:09:03.607Z",
+      "finishedAt": "2026-11-05T10:09:28.291Z"
+    }
+  },
+  "level": 5,
+  "notes": "Reusable Valor encounter template for the Beast Pirates' Pleasures (the 90% of SMILE eaters whose fruit failed, leaving them unable to swim and cursed to laugh forever). Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Charges in laughing packs, swinging clubs and blades without regard for personal safety. Their permanent SMILE-induced grin makes them appear triumphant even when routed, ambushed, or dying.",
+  "keywords": [
+    "beast-pirates",
+    "pleasures",
+    "smile-user",
+    "wano",
+    "onigashima"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 3,
+    "spirit": 4,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "beast-pirate-pleasure-grinning-mob-rush",
+        "referenceId": "01a1f047-603f-77a8-a5cd-6669154a0e0b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Harmless",
+  "description": "Beast Pirates rank-and-file who ate a defective artificial SMILE fruit — the ninety percent who gained no animal power at all, lost the ability to swim forever, and were stripped of every negative outward expression so they can only laugh and smile no matter how much pain or grief they feel.",
+  "disposition": "hostile",
+  "default_count": 3,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "onigashima",
+      "referenceId": "019f9f33-74bd-72f8-a9e7-eea0dfaa79f1",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

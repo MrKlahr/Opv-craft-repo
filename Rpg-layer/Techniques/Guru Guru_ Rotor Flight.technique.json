@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fc-82a6d8f390db"
+  },
+  "key": "guru-guru-rotor-flight",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Guru Guru: Rotor Flight",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/eba4b0e3-8ab5-4ab2-8b7a-7097f2cc47b8"
+  },
+  "effect": "Support Action. Grant Fly rank 1 for three rounds including activation. The purchased grants cost 6 SP, so personal Core Power must be at least 3. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "guru-guru-no-mi-spin-spin-fruit",
+      "referenceId": "019fa4e3-a7a3-74b1-88fd-2efe224ea957",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 3,
+  "description": "The limbs blur, the ground drops away, and he narrates the entire ascent.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Your limbs blur, the ground drops away, and you take to the air — narrating your own ascent.\n\n**How to use it:** Spend your Support for the turn and 5 Stamina.\n\n**The details:**\n- Grants **Fly** rank 1 for 3 rounds, including the round you use it.\n- Self-only: this Boost can only target you.\n\n**Good to know:** Requires the Spin-Spin Fruit. New Boosts replace old ones rather than stacking.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Guru Guru no Mi (Spin-Spin Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 3
+}

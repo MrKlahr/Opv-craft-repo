@@ -1,0 +1,33 @@
+{
+  "$craft": {
+    "referenceId": "af24fd3b-935a-59a3-999e-f5adddc98a61"
+  },
+  "key": "desperation",
+  "name": "Desperation",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/55ea33bc-df49-436d-b79e-63c97e65bd67"
+  },
+  "action": "",
+  "effect": "Defense rolls are made at +1 when in Critical Health.",
+  "season": 1,
+  "special": "",
+  "category": "situational",
+  "level_up": "",
+  "description": "As you take damage, your desperation allows you to see your opponent’s movements more precisely, allowing you to move faster than normally possible.",
+  "plain_words": "**What it does:** When you're badly hurt, desperation sharpens your reading of your opponent's moves.\n\n**How to use it:** Always on — no action or Stamina. Costs 5 Skill Points, Fixed.\n\n**The details:**\n- While at Critical Health (last ~40%), your Defense rolls are made at +1.\n\n**Good to know:** A pure survivability boost for your toughest moments. Combine it with Daredevil or Crisis to turn a near-death corner into a hard-to-kill, hard-hitting comeback.",
+  "in_play": "By itself: +1 to Defense rolls while at Critical Health.",
+  "progression": "Fixed",
+  "source_page": 42,
+  "availability": "purchasable",
+  "initial_cost": 5,
+  "upgrade_cost": 0,
+  "prerequisites": "",
+  "stat_adjustments": [],
+  "triggers": [
+    {
+      "when": "critical",
+      "does": "defense_roll",
+      "amount": 1
+    }
+  ]
+}

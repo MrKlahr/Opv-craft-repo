@@ -1,0 +1,589 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ad-33702a41e462"
+  },
+  "hp": 410,
+  "name": "Orochi",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "Never be laughed at by Wano again. He does not have a plan beyond that.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "hubris",
+        "referenceId": "01a1a1b7-247e-72ec-8855-6313ac292487",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Paranoia — cannot act without guards between him and any threat"
+    },
+    {
+      "flaw": {
+        "slug": "weak-aura",
+        "referenceId": "312a20a5-e758-594e-994d-9bc924dca537",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "battle-damage",
+        "referenceId": "56fa05c6-430e-559f-ab54-2cfaa1e53ccf",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full eight-headed serpent",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-eight-headed-serpent-orochi",
+        "referenceId": "01a1e485-aa04-73f3-9c60-060ab4e87819",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/33adf364-2d0c-48ed-bda8-e1a9a78f6faf",
+    "focalPoint": {
+      "x": 0.48306267370231437,
+      "y": 0.1864598530545768
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5e145708-8fda-4798-be6a-605eb3a1866b"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/298c866c-945b-489f-8905-9a7734e28826"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/92d640c5-2cf5-4c37-b885-c3fb6bf572ba"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4ad553f6-6925-45a3-8db7-af483b7b313b"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4aca70c9-4ef1-40d6-8b22-9a03f95d5343"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ea844da9-c23a-41ef-8f53-1637aed7700f"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/747164cb-73a3-4c6a-8b03-810ff0432267"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/271d4b0b-6fc7-4c10-9f45-3e19430f0912"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/86dbd83f-7913-4540-ae3a-6ceb63b2956a"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d7aa8d99-fc5d-40ac-a592-1835e7701bf6"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b2c08094-f9c0-4507-9a32-765dec8d1f66"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/058f905d-3754-4803-9d7e-68da3e055f57"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/41a14146-8646-4e14-8096-53fb6a3842c5"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4a5f1b97-8cd1-4da2-b9be-6be17a378b03"
+  },
+  "level": 14,
+  "notes": "Possible outcome when this character is available and has the means to act. Resolve opposition and timing in play. World power, Oniwabanshu Sweep: The Shogun's spies sweep a Wano district for the crescent-moon tattoo: named characters there gain a hunted or captured condition, and the district turns colder.",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "shrug-off",
+        "referenceId": "77634baf-1588-52cf-8965-012538e0d34d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "surrogate-body",
+        "referenceId": "01a1a868-28e3-7ee8-860b-9318de4f144d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Eight-Headed Serpent (Hebi Hebi no Mi, Model: Yamata no Orochi — survives lethal slashing/decapitating blows up to seven times as one head is severed instead of taking fatal damage)"
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "constrict",
+        "referenceId": "01a1ca74-0058-7128-94f8-6ddd55be0c3a",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "regeneration",
+        "referenceId": "10d9d10c-0629-5972-909f-9bc4fe33f2b7",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Eight heads; cut one off and there are still seven",
+    "Terrified of everything, constantly, including his own guards",
+    "Sold Wano to Kaido for a chair"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 300000000,
+    "currency": "Beri"
+  },
+  "epithet": "Shogun of Wano",
+  "profile": {
+    "origin": "Wano Country — the Kurozumi clan",
+    "aliases": [
+      "Kurozumi Orochi"
+    ],
+    "heightCm": 179,
+    "weightKg": 70,
+    "birth_year": 1468
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "hebi-hebi-no-mi-model-yamata-no-orochi",
+      "referenceId": "019fa4e9-3b8a-70e7-9359-bb48ffc1e20d",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 170,
+  "equipped": {
+    "worn": {
+      "slug": "yakuza-family-kimono",
+      "referenceId": "019fb390-3eeb-77dc-a9b0-1293e72c5e6a",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "small-utility-knife",
+      "referenceId": "019f0850-6f80-7570-8b4f-e5dfe3ca20ce",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null
+  },
+  "keywords": [
+    "wano",
+    "kurozumi-clan",
+    "shogun",
+    "hebi-hebi-no-mi-yamata-no-orochi",
+    "mythical-zoan",
+    "kaido-puppet"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "smoke-bomb",
+        "referenceId": "019f1231-8f58-7c10-9da4-272faa3f6066",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "small-utility-knife",
+        "referenceId": "019f0850-6f80-7570-8b4f-e5dfe3ca20ce",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "yakuza-family-kimono",
+        "referenceId": "019fb390-3eeb-77dc-a9b0-1293e72c5e6a",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Ruling from the Flower Capital through fear and the Oniwabanshu, feeding Kaido's factories with Wano's poisoned land, and terrorized by shadows of his own invention.",
+  "appearance": "A large, stocky man with a big head, balding dark purple hair drawn into a long topknot and a thin upturned moustache, in a gold kimono, a flowered blue robe and a crown, with a nervous laugh and eyes that never settle. In Zoan form, an eight-headed serpent — each head an independent, cowardly, biting thing.",
+  "attributes": {
+    "guts": 9,
+    "mind": 21,
+    "spirit": 16,
+    "agility": 10,
+    "strength": 8
+  },
+  "background": "Born to the Kurozumi clan after it was destroyed for treason, raised on the story that Wano owed him a country. He made a deal with Kaido — the Shogunate in exchange for Wano as a factory floor — and delivered Oden's head as the down payment.\n\nHe has survived at least one assassination already; eight heads make beheading a matter of arithmetic. He keeps the Oniwabanshu ninja close and a list of every family suspected of Kouzuki loyalty closer, and he does not know that Kyoshiro is Denjiro.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "yamata-no-orochi-serpent-bite",
+        "referenceId": "019fa4e9-3b8a-70e7-9359-b0a9fe749e83",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "quick-stab",
+        "referenceId": "019f9e10-2b02-7609-850f-d94ace9f42c2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 16,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "orochi-eight-headed-bite",
+        "referenceId": "01a1ea50-2d2e-7490-8238-f3c349ce1766",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "orochi-eight-neck-snare",
+        "referenceId": "01a1f413-193c-775b-8f06-6e06bd0a516b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "orochi-back-turned-fang",
+        "referenceId": "01a1f413-193c-775b-8f06-6b5f293f651b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "orochi-eight-tail-thrash",
+        "referenceId": "01a1f413-193c-775b-8f06-71b037a1776d",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "Shogun of Wano, last of the disgraced Kurozumi clan, and Kaido's puppet in a hat. Orochi poisoned the previous Shogun, betrayed Oden to his death, and has spent twenty years turning a self-sufficient country into a poisoned industrial waste site that feeds one man's weapons factories. He is a coward, and he is not survivable.",
+  "factionTies": [
+    {
+      "slug": "kurozumi-family",
+      "referenceId": "019fb307-21a6-7dd4-9da1-23eaf6e9b566",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "beast-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Paranoid, petty and vindictive, with a grudge he inherited rather than earned. He is genuinely frightened all the time, and expresses it exclusively as cruelty toward people who cannot fight back.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "boss",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "An Emperor and the shogun he props up",
+      "fear": 5,
+      "trust": 1,
+      "person": {
+        "slug": "kaido",
+        "referenceId": "019f9f64-e39f-7609-b7ad-086fbdd2a36d",
+        "fileTypeSlug": "character"
+      },
+      "status": "strained",
+      "current": "Orochi is terrified of him and has built a country designed to make himself necessary.",
+      "history": [
+        "An alliance of convenience twenty years old — Orochi delivered the country and Kaido delivered the force, and neither has liked the other for a day of it."
+      ],
+      "respect": 2,
+      "affection": -2,
+      "obligation": 2,
+      "name": "Kaido"
+    },
+    {
+      "bond": "The daimyo and the retainer's grandson who took the country",
+      "fear": 3,
+      "trust": 0,
+      "person": {
+        "slug": "oden",
+        "referenceId": "01a236bf-f44a-715a-8ba4-d9be754e40d0",
+        "fileTypeSlug": "npc"
+      },
+      "status": "ended",
+      "current": "Orochi hated the family before he had a reason and has spent his rule proving himself right.",
+      "history": [
+        "Orochi manoeuvred into the shogunate and had Oden branded a traitor, then executed him with Kaido's help."
+      ],
+      "respect": 1,
+      "affection": -4,
+      "obligation": 0,
+      "name": "Oden"
+    }
+  ],
+  "speech_manner": "Shrill, petty and paranoid. Screeches orders, gloats over the helpless and flies into rages at any slight. Fear sits under every boast; he laughs loudest when someone else is suffering.",
+  "condition_note": "Sallow, sleepless, and armed against everything.",
+  "primaryFaction": {
+    "slug": "kurozumi-family",
+    "referenceId": "019fb307-21a6-7dd4-9da1-23eaf6e9b566",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eeb-77dc-a9b0-1293e72c5e6a",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "yakuza-family-kimono",
+      "referenceId": "019fb390-3eeb-77dc-a9b0-1293e72c5e6a",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "proficiency",
+          "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": "Negotiation"
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "hebi-hebi-no-mi-model-yamata-no-orochi",
+        "referenceId": "019fa4e9-3b8a-70e7-9359-bb48ffc1e20d",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 14: tier 2), 3 Dec 2026. Raised to 3: own form opens there."
+    }
+  ],
+  "own_kit": [
+    {
+      "kind": "skill",
+      "key": "regeneration",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "v7bq6d.33"
+  }
+}

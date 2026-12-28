@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019efb90-4d64-7308-b2c8-d2734e7da019"
+  },
+  "key": "beast-command",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Beast Command",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bd2c1c41-9b5e-4be9-abc0-522345d5ca00"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 2 spaces.\n\nOn a successful hit, target is Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "damage_type": "weapon",
+  "description": "Mohji commands Richie to charge a specific target. The lion lunges with full force, dealing heavy damage and potentially knocking the target prone. Requires Richie to be nearby and willing — which is not always guaranteed.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Mohji orders his partner Richie to charge a nearby target, landing a hard hit and likely knocking them flat.\n\n**How to use it:** Spend your Attack for the turn and 8 Stamina. The attack reaches up to 2 squares away.\n\n**The details:**\n- Roll d10 + Muscle; the target rolls to defend. Tie goes to you.\n- Damage: 25 + your Strength attack score, minus their Defense. Never below 0.\n- On a hit the target is knocked Prone (halved move, −1 to defend).\n\n**Good to know:** Stamina is paid even if it misses. Needs the beast to be nearby and willing — which, as Mohji can tell you, isn't always guaranteed. Requires a body/tool that makes the charge believable.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

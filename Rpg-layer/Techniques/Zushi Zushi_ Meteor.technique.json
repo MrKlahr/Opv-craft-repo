@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-663684a47e81"
+  },
+  "key": "zushi-zushi-meteor",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Zushi Zushi: Meteor",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e393da67-6aa6-4ac8-a35e-128540876c1a"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 2 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nRange: 4 spaces.\n\nObjects hit suffer 2 additional durability damage. Structures collapse only when their durability/supports actually fail.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "zushi-zushi-no-mi-press-press-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-9797571901d5",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "crush",
+  "description": "He reaches up. Something very far away notices, and starts coming down. It takes a moment, and the moment is the worst part.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Fujitora reaches up, and something very far away notices and starts coming down — a meteor slams into the target area and explodes across a wide zone.\n\n**How to use it:** Your Attack, costing 16 Stamina, reaching up to 4 squares away.\n\n**The details:**\n- Blast radius 2: hits everything in a 2-square radius around the target point. Friends are included.\n- Roll d10 + Aura [Spirit] against each target's defense roll.\n- Damage: 55 + your Spirit attack score, minus their Resistance [energy toughness].\n- Objects hit take 2 extra durability damage.\n\n**Good to know:** A huge, expensive area bomb — the moment before it lands is the worst part. Pay Stamina even on a miss. Structures only collapse when durability gives out.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Zushi Zushi no Mi (Press-Press Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 4,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

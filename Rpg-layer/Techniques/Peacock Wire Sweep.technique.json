@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f319e-3edf-75e4-9dac-c9e9d65102d2"
+  },
+  "key": "peacock-slashers",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Peacock Wire Sweep",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b01811ea-8f35-4104-8228-ecdf301aa680"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 2 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "slash",
+  "description": "Spins bladed wires through the air in a deadly fanning pattern. The wires whip outward in a wide arc, cutting through everything in their path. A controlled sweep that can catch multiple foes at once.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Miss Valentine spins bladed wires in a deadly fanning pattern, cutting through everything in a short lane and a ring around it.\n\n**How to use it:** Spend your Attack that turn and the Stamina cost.\n\n**The details:**\n- Hits everything in a line 2 squares long, plus 1 square around it. Friends there get hit too.\n- Roll d10 + Dexterity; each target rolls to defend. Match or beat them and they're hit.\n- Damage is 30 + your Agility attack score, minus their Defense.\n\n**Good to know:** You pay the Stamina even if you miss. Good for catching a few foes at once.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

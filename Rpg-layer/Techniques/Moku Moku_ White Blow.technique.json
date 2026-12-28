@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019fa4ed-346d-75fa-9527-e931b6276e8b"
+  },
+  "key": "moku-moku-white-blow",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Moku Moku: White Blow",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f2e0ecfe-e8f0-4aa2-b2d5-aa53aaf835b4"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nOn a hit, move the target up to 2 spaces. Collisions apply the printed Reposition Damage Increment rules; ordinary damage is not rolled again.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "moku-moku-no-mi-plume-plume-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-5fa06f970126",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "reposition",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "crush",
+  "description": "Compressed smoke driven forward hard enough to put a man through a wall.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You drive a rope of compressed smoke forward hard enough to blast everyone in a straight line, possibly through a wall.\n\n**How to use it:** Spend your Attack for the turn and 7 Stamina.\n\n**The details:**\n- A line 4 squares long starting from you; everyone in it is targeted (friends included), and even flying targets can be hit.\n- Roll d10 + Spirit; on a hit, damage is 30 + your Spirit attack score, minus each target's Resistance.\n- Each hit target is knocked back up to 2 squares; a bad collision can add extra hurt.\n\n**Good to know:** Pay the Stamina even on a miss. Beware hitting your own allies in the line. Needs the Plume-Plume Fruit; swimming weakness applies.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Moku Moku no Mi (Plume-Plume Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

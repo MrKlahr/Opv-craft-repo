@@ -1,0 +1,33 @@
+{
+  "$craft": {
+    "referenceId": "3746bd7e-7f27-5cbc-8a8b-4ef2dc50438f"
+  },
+  "key": "revenge",
+  "name": "Revenge",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c83f59ca-3e4c-440d-92b4-0dd87adafa67"
+  },
+  "action": "",
+  "effect": "Whenever one of your allies is reduced to 0 Health or less by an enemy, you gain 2 Valor.",
+  "season": 1,
+  "special": "You only gain Valor the first time an ally is reduced to 0 Health or less in a scene. You do not gain Valor if the ally was created by a Summoning Technique. You cannot have both Despair and Revenge. Any Soldier-class allies only increase Only gives Valor for PC, Elite, Swarm, or Master allies.",
+  "category": "situational",
+  "level_up": "",
+  "description": "When an ally falls, your desire for revenge pushes you forward.",
+  "plain_words": "**What it does:** When an ally falls in battle, your fury keeps you fighting — you gain Valor.\n\n**How to use it:** Automatic when the trigger happens.\n\n**The details:**\n- Gain 2 Valor when an allied soldier (a PC, Elite, Swarm, or Master ally) is reduced to 0 or less Health by an enemy.\n- You only gain this once, the first time it happens in a scene.\n\n**Good to know:** No Valor from summoned creatures. You can't have both Revenge and Despair. Costs 5 Skill Points, one rank.",
+  "in_play": "By itself: when an ally falls to a foe, gain 2 Valor, once a scene.",
+  "progression": "Fixed",
+  "source_page": 45,
+  "availability": "purchasable",
+  "initial_cost": 5,
+  "upgrade_cost": 0,
+  "prerequisites": "You only gain Valor the first time an ally is reduced to 0 Health or less in a scene. You do not gain Valor if the ally was created by a Summoning Technique. You cannot have both Despair and Revenge. Any Soldier-class allies only increase Only gives Valor for PC, Elite, Swarm, or Master allies.",
+  "stat_adjustments": [],
+  "triggers": [
+    {
+      "when": "ally_falls",
+      "does": "valor",
+      "amount": 2
+    }
+  ]
+}

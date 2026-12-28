@@ -1,0 +1,49 @@
+{
+  "$craft": {
+    "referenceId": "2d61b4ab-34f4-5aea-99a7-53b715d98e73"
+  },
+  "key": "nui-nui-stitch",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Nui Nui: Stitch",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/24ff21e6-4416-42fc-8364-ada0117ae49b"
+  },
+  "effect": "Weaken. Leo stitches the target to the ground, a wall or itself with needle and thread. Oppose d10 + Dexterity against the defender's matching Active Attribute; on a hit apply the Technique's Weaken (for example Immobilized) for its duration.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    }
+  ],
+  "core_power": 3,
+  "description": "With the Stitch-Stitch Fruit, Leo sews anything to anything — feet to the floor, mouths shut, or wounds closed.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    },
+    {
+      "flaw": {
+        "slug": "slow-to-act",
+        "referenceId": "1cb00256-12de-541b-9f0f-5010c75e9414",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** You stitch a foe to the floor or a wall so they can't move.\n\n**How to use it:** Spend your **Attack action** and its Stamina.\n\n**The details:**\n- Target one enemy within reach.\n- Roll d10 + Dexterity; the target rolls to defend. Beat them to stitch them.\n- They suffer the Technique's Weaken for its duration.\n\n**Good to know:** Outside a fight you can stitch wounds or objects shut.",
+  "requirements": "Requires actual access to Noro Noro no Mi (Slow-Slow Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "template",
+  "minimum_core_power": 1
+}

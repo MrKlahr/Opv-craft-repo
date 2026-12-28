@@ -1,0 +1,1754 @@
+{
+  "fileTypeId": "01a18c2a-cf65-7dbc-b5fd-ed74a9dec6fd",
+  "slug": "race",
+  "name": "Race",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "8c99a391-0573-b4ec-394f-9bf32ce05e91",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "_title": {
+        "type": "string",
+        "title": "Title (display)",
+        "expression": "$self.name ?? ''"
+      },
+      "powers": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Powers & Abilities",
+        "description": "The race's great powers — strength, endurance, senses, wills."
+      },
+      "status": {
+        "enum": [
+          "common",
+          "rare",
+          "ancient",
+          "near-extinct",
+          "extinct",
+          "mythical",
+          "unknown"
+        ],
+        "type": "string",
+        "title": "Status",
+        "default": "common",
+        "description": "How common or ancient the race is in this world."
+      },
+      "traits": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Distinctive Traits",
+        "description": "Physical and cultural markers that set the race apart."
+      },
+      "culture": {
+        "type": "string",
+        "title": "Culture & Customs",
+        "format": "textarea",
+        "description": "Way of life, values, rituals, and place in the world."
+      },
+      "history": {
+        "type": "string",
+        "title": "History & Origins",
+        "format": "textarea",
+        "description": "Where the race came from and what happened to it."
+      },
+      "_bonuses": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string"
+            },
+            "label": {
+              "type": "string"
+            },
+            "value": {
+              "type": "number"
+            },
+            "display": {
+              "type": "string"
+            }
+          }
+        },
+        "title": "Active bonuses",
+        "expression": "[{ key: 'health', label: 'Health', value: $self.healthBonus ?? 0 }, { key: 'stamina', label: 'Stamina', value: $self.staminaBonus ?? 0 }, { key: 'move', label: 'Move', value: $self.moveBonus ?? 0 }, { key: 'initiative', label: 'Initiative', value: $self.initiativeBonus ?? 0 }, { key: 'defense', label: 'Defense', value: $self.defenseBonus ?? 0 }, { key: 'resistance', label: 'Resistance', value: $self.resistanceBonus ?? 0 }, { key: 'damage', label: 'Damage Inc.', value: $self.damageBonus ?? 0 }, { key: 'str', label: 'Strength Atk', value: $self.strengthAttackBonus ?? 0 }, { key: 'agi', label: 'Agility Atk', value: $self.agilityAttackBonus ?? 0 }, { key: 'spi', label: 'Spirit Atk', value: $self.spiritAttackBonus ?? 0 }, { key: 'mind', label: 'Mind Atk', value: $self.mindAttackBonus ?? 0 }, { key: 'sp', label: 'Skill Points', value: $self.skillPointBonus ?? 0 }].filter(b => b.value !== 0).map(b => ({ key: b.key, label: b.label, value: b.value, display: (b.value > 0 ? '+' : '') + string(b.value) }))"
+      },
+      "_lineage": {
+        "type": "string",
+        "title": "Lineage (display)",
+        "expression": "$self.parentRace ? 'Subrace of ' + (load($self.parentRace)?.name ?? '') : ''"
+      },
+      "homeland": {
+        "type": "string",
+        "title": "Homeland",
+        "description": "Where the race lives or is most strongly tied — Wano's highlands, the ocean floor under Fish-Man Island, the moon."
+      },
+      "moveBonus": {
+        "type": "number",
+        "title": "Move Bonus",
+        "description": "Extra Move spaces added to characters of this race."
+      },
+      "_bonusLine": {
+        "type": "string",
+        "title": "Bonus summary",
+        "expression": "($self._bonuses ?? []).map(b => b.display + ' ' + b.label).join(' · ')"
+      },
+      "parentRace": {
+        "type": "string",
+        "title": "Parent Race",
+        "description": "The broader race this is a subrace of — e.g. Kuja Tribe → Human.",
+        "referencedFileTypeSlug": "race"
+      },
+      "_powerTiles": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "category": {
+              "type": "string"
+            }
+          }
+        },
+        "title": "Racial power tiles",
+        "expression": "($self.racialPowers ?? []).filter(p => p).map((p, i) => ({ key: 'rp-' + i, ref: [p], name: load(p)?.name ?? '', category: load(p)?.category ?? '' }))"
+      },
+      "damageBonus": {
+        "type": "number",
+        "title": "Damage Increment Bonus",
+        "description": "Extra Damage Increment for characters of this race."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "healthBonus": {
+        "type": "number",
+        "title": "Health Bonus",
+        "description": "Flat max Health added to characters of this race."
+      },
+      "racialFlaws": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "valor-flaw"
+        },
+        "title": "Racial Flaws",
+        "description": "The costs of this blood — the Valor flaws every member of the race carries. Separate from damage traits, which are damage types."
+      },
+      "racialForms": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string",
+              "title": "Key"
+            },
+            "kind": {
+              "enum": [
+                "power",
+                "beast",
+                "hybrid"
+              ],
+              "type": "string",
+              "title": "Kind"
+            },
+            "name": {
+              "type": "string",
+              "title": "Name"
+            },
+            "trigger": {
+              "type": "string",
+              "title": "Trigger"
+            },
+            "appearance": {
+              "type": "string",
+              "title": "Appearance"
+            },
+            "unlock_level": {
+              "type": "integer",
+              "title": "Unlock level",
+              "minimum": 1
+            }
+          }
+        },
+        "title": "Racial Forms",
+        "description": "Forms every member of this race can take (Sulong for Minks). Each appears on their sheet's forms without a row of its own."
+      },
+      "_damageChips": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string"
+            },
+            "color": {
+              "type": "string"
+            },
+            "label": {
+              "type": "string"
+            }
+          }
+        },
+        "title": "Damage trait chips",
+        "expression": "($self.damage_traits ?? []).map((d, i) => ({ key: 'dt-' + i, label: (d.level === 'immune' ? 'Immune' : d.level === 'strong' ? 'Resists' : d.level === 'weak' ? 'Weak to' : 'Still hit by') + ' ' + (d.type ?? 'other') + (d.note ? ' (' + d.note + ')' : '') + (d.level === 'immune' && d.haki_bypasses !== false ? ' · Haki pierces' : ''), color: d.level === 'immune' ? '#7fc4d8' : d.level === 'strong' ? '#8fbf63' : d.level === 'weak' ? '#f87171' : '#d5c58e' }))"
+      },
+      "_statusLabel": {
+        "type": "string",
+        "title": "Status (display)",
+        "expression": "$self.status ? ($self.status.slice(0, 1).toUpperCase() + $self.status.slice(1)).replace('-', ' ') : 'Unknown'"
+      },
+      "defenseBonus": {
+        "type": "number",
+        "title": "Defense Bonus",
+        "description": "Flat Defense added to characters of this race."
+      },
+      "racialPowers": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "valor-skill"
+        },
+        "title": "Racial Powers",
+        "description": "Signature Valor Skills (racial and subrace powers) every member of this race is born with. Pick the Valor Skill files, so their names and effects can be shown on character sheets."
+      },
+      "racialSkills": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Racial Skills",
+        "description": "Signature Valor Skills every member of this race is born with (Valor Skill file slugs)."
+      },
+      "relatedRaces": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "race"
+        },
+        "title": "Related Races",
+        "description": "Half-breeds, ancestors, or rivals — races this one connects to."
+      },
+      "staminaBonus": {
+        "type": "number",
+        "title": "Stamina Bonus",
+        "description": "Flat max Stamina added to characters of this race."
+      },
+      "damage_traits": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "type",
+            "level"
+          ],
+          "properties": {
+            "note": {
+              "type": "string",
+              "title": "Note",
+              "maxLength": 120,
+              "description": "A few words shown in brackets after the type, for example: also round bullets."
+            },
+            "type": {
+              "enum": [
+                "all",
+                "slash",
+                "crush",
+                "pierce",
+                "fire",
+                "water",
+                "wind",
+                "earth",
+                "lightning",
+                "ice",
+                "poison",
+                "other"
+              ],
+              "type": "string",
+              "title": "Damage type",
+              "description": "all = every attack. other = something that is not a damage type; write it in the note."
+            },
+            "level": {
+              "enum": [
+                "immune",
+                "strong",
+                "weak",
+                "normal"
+              ],
+              "type": "string",
+              "title": "Level",
+              "description": "immune = 0 damage · strong = bonus to Defense and Resistance against it · weak = penalty to Defense and Resistance against it · normal = this still hits normally, even through an immunity (a Logia's counter)."
+            },
+            "haki_bypasses": {
+              "type": "boolean",
+              "title": "Haki or Seastone gets through",
+              "default": true,
+              "description": "Only for immune rows. On = a Haki or Seastone hit deals damage anyway (Logia, Rubber). Off = immune even to Haki (Chop-Chop against cuts)."
+            }
+          }
+        },
+        "title": "Damage traits",
+        "description": "What a member of this race is immune to, strong against or weak against. One row per damage type. The sheet's damage_profile turns these rows into the lines the GM reads."
+      },
+      "notableMembers": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "reference": {
+            "targets": [
+              {
+                "fileTypeSlug": "character"
+              },
+              {
+                "fileTypeSlug": "npc"
+              }
+            ]
+          }
+        },
+        "title": "Notable Members",
+        "description": "Characters of this race."
+      },
+      "initiativeBonus": {
+        "type": "number",
+        "title": "Initiative Bonus",
+        "description": "Flat Initiative roll bonus for characters of this race."
+      },
+      "mindAttackBonus": {
+        "type": "number",
+        "title": "Mind Attack Bonus",
+        "description": "Flat Mind Attack added to characters of this race."
+      },
+      "resistanceBonus": {
+        "type": "number",
+        "title": "Resistance Bonus",
+        "description": "Flat Resistance added to characters of this race."
+      },
+      "skillPointBonus": {
+        "type": "number",
+        "title": "Skill Point Bonus",
+        "description": "Extra Skill Points granted at character creation to characters of this race."
+      },
+      "spiritAttackBonus": {
+        "type": "number",
+        "title": "Spirit Attack Bonus",
+        "description": "Flat Spirit Attack added to characters of this race."
+      },
+      "agilityAttackBonus": {
+        "type": "number",
+        "title": "Agility Attack Bonus",
+        "description": "Flat Agility Attack added to characters of this race."
+      },
+      "strengthAttackBonus": {
+        "type": "number",
+        "title": "Strength Attack Bonus",
+        "description": "Flat Strength Attack added to characters of this race."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/_title"
+          },
+          "subtitle": {
+            "$state": "/_lineage"
+          },
+          "className": "rounded-xl overflow-hidden pointer-events-none",
+          "aspectRatio": "video"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "w-full min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-frame",
+          "glance-card",
+          "tabs-card"
+        ]
+      },
+      "tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "⚔︎ Powers",
+              "value": "powers"
+            },
+            {
+              "label": "❖︎ Lore",
+              "value": "lore"
+            },
+            {
+              "label": "☘︎ Kin",
+              "value": "kin"
+            }
+          ],
+          "bgColor": "transparent",
+          "className": "w-full relative z-10 pt-7 pb-3 px-7",
+          "defaultValue": "powers"
+        },
+        "children": [
+          "tab-powers",
+          "tab-lore",
+          "tab-kin"
+        ]
+      },
+      "eb-sp": {
+        "type": "Stepper",
+        "props": {
+          "min": -10,
+          "size": "sm",
+          "label": "Skill Points",
+          "value": {
+            "$state": "/skillPointBonus"
+          }
+        },
+        "children": []
+      },
+      "dtable": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/damage_traits"
+          },
+          "label": null,
+          "columns": [
+            {
+              "field": "type",
+              "label": "Type"
+            },
+            {
+              "field": "level",
+              "label": "Level"
+            },
+            {
+              "type": "boolean",
+              "field": "haki_bypasses",
+              "label": "Haki gets through"
+            },
+            {
+              "field": "note",
+              "label": "Note"
+            }
+          ],
+          "emptyText": "No immunities or weaknesses. Add a row for each damage type this race treats differently."
+        },
+        "children": []
+      },
+      "eb-agi": {
+        "type": "Stepper",
+        "props": {
+          "min": -10,
+          "size": "sm",
+          "label": "Agility Attack",
+          "value": {
+            "$state": "/agilityAttackBonus"
+          }
+        },
+        "children": []
+      },
+      "eb-def": {
+        "type": "Stepper",
+        "props": {
+          "min": -10,
+          "size": "sm",
+          "label": "Defense",
+          "value": {
+            "$state": "/defenseBonus"
+          }
+        },
+        "children": []
+      },
+      "eb-dmg": {
+        "type": "Stepper",
+        "props": {
+          "min": -10,
+          "size": "sm",
+          "label": "Damage Increment",
+          "value": {
+            "$state": "/damageBonus"
+          }
+        },
+        "children": []
+      },
+      "eb-res": {
+        "type": "Stepper",
+        "props": {
+          "min": -10,
+          "size": "sm",
+          "label": "Resistance",
+          "value": {
+            "$state": "/resistanceBonus"
+          }
+        },
+        "children": []
+      },
+      "eb-spi": {
+        "type": "Stepper",
+        "props": {
+          "min": -10,
+          "size": "sm",
+          "label": "Spirit Attack",
+          "value": {
+            "$state": "/spiritAttackBonus"
+          }
+        },
+        "children": []
+      },
+      "eb-str": {
+        "type": "Stepper",
+        "props": {
+          "min": -10,
+          "size": "sm",
+          "label": "Strength Attack",
+          "value": {
+            "$state": "/strengthAttackBonus"
+          }
+        },
+        "children": []
+      },
+      "gf-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "glance-stack"
+        ]
+      },
+      "gf-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "gf-top-img",
+          "gf-plate"
+        ]
+      },
+      "hd-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "hero-wrap"
+        ]
+      },
+      "hd-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top-img",
+          "hd-plate"
+        ]
+      },
+      "eb-init": {
+        "type": "Stepper",
+        "props": {
+          "min": -10,
+          "size": "sm",
+          "label": "Initiative",
+          "value": {
+            "$state": "/initiativeBonus"
+          }
+        },
+        "children": []
+      },
+      "eb-mind": {
+        "type": "Stepper",
+        "props": {
+          "min": -10,
+          "size": "sm",
+          "label": "Mind Attack",
+          "value": {
+            "$state": "/mindAttackBonus"
+          }
+        },
+        "children": []
+      },
+      "eb-move": {
+        "type": "Stepper",
+        "props": {
+          "min": -10,
+          "size": "sm",
+          "label": "Move",
+          "value": {
+            "$state": "/moveBonus"
+          }
+        },
+        "children": []
+      },
+      "pk-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "relative",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "pk-tabbar",
+          "tabs"
+        ]
+      },
+      "tab-kin": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "pt-2",
+          "direction": "vertical"
+        },
+        "children": [
+          "parent-select",
+          "members-grid",
+          "related-grid"
+        ]
+      },
+      "gf-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "gf-title"
+        ]
+      },
+      "gf-title": {
+        "type": "Heading",
+        "props": {
+          "text": "At the table",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "hd-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top",
+          "hd-mid",
+          "hd-bottom"
+        ]
+      },
+      "hd-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-title"
+        ]
+      },
+      "hd-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Race",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "tab-lore": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "pt-2",
+          "direction": "vertical"
+        },
+        "children": [
+          "lore-quote",
+          "lore-facts",
+          "homeland-panel",
+          "history-panel",
+          "culture-panel"
+        ]
+      },
+      "eb-health": {
+        "type": "Stepper",
+        "props": {
+          "min": -20,
+          "size": "sm",
+          "label": "Health",
+          "value": {
+            "$state": "/healthBonus"
+          }
+        },
+        "children": []
+      },
+      "gf-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hd-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hero-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "hero-status-badge",
+          "hero-bonus-badge"
+        ]
+      },
+      "pk-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-tabbar": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e5dbb2f-f5f8-43e3-be4f-f0e00aa5ea48",
+          "className": "absolute inset-x-0 top-0 h-16 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "power-cat": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$item": "category"
+          },
+          "color": "#9aa0ad",
+          "level": "h4",
+          "className": "text-[11px] uppercase tracking-wider text-center leading-tight"
+        },
+        "children": []
+      },
+      "tabs-card": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "pk-wrap",
+          "pk-bottom"
+        ]
+      },
+      "bonus-grid": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "grid grid-cols-2 @md/entries:grid-cols-3 gap-2",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "key": "key",
+          "statePath": "/_bonuses"
+        },
+        "children": [
+          "bonus-tile"
+        ]
+      },
+      "bonus-tile": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(255,255,255,0.03)",
+          "className": "rounded-lg px-2 py-2 border border-white/10 min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "bonus-tile-value",
+          "bonus-tile-label"
+        ]
+      },
+      "eb-stamina": {
+        "type": "Stepper",
+        "props": {
+          "min": -20,
+          "size": "sm",
+          "label": "Stamina",
+          "value": {
+            "$state": "/staminaBonus"
+          }
+        },
+        "children": []
+      },
+      "gf-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hd-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "lore-facts": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "align": "center",
+          "bgColor": "rgba(14,16,20,0.85)",
+          "className": "rounded-xl px-3 py-2 border border-white/10 min-w-0",
+          "direction": "horizontal"
+        },
+        "children": [
+          "status-label",
+          "status-value"
+        ]
+      },
+      "lore-quote": {
+        "type": "Callout",
+        "props": {
+          "text": {
+            "$state": "/description"
+          },
+          "color": "#d5c58e",
+          "variant": "quote"
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      },
+      "power-card": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$item": "ref"
+          },
+          "columns": 1,
+          "className": "h-full w-full",
+          "showAddNew": false,
+          "fileTypeSlug": "valor-skill",
+          "titlePosition": "hidden",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "power-clip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "absolute inset-0 rounded-full overflow-hidden",
+          "direction": "vertical"
+        },
+        "children": [
+          "power-card"
+        ]
+      },
+      "power-disc": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full aspect-square drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)] transition-transform duration-200 hover:scale-105",
+          "direction": "vertical"
+        },
+        "children": [
+          "power-clip",
+          "power-ring"
+        ]
+      },
+      "power-name": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$item": "name"
+          },
+          "color": "#f1e6cf",
+          "level": "h4",
+          "className": "text-sm leading-tight text-center"
+        },
+        "children": []
+      },
+      "power-ring": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3ae2c0f3-e7f5-43c7-842e-c409151e6f16",
+          "size": "full",
+          "className": "absolute inset-0 pointer-events-none"
+        },
+        "children": []
+      },
+      "power-tile": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "stretch",
+          "className": "w-28 shrink-0 text-center",
+          "direction": "vertical"
+        },
+        "children": [
+          "power-disc",
+          "power-name",
+          "power-cat"
+        ]
+      },
+      "tab-powers": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "pt-2",
+          "direction": "vertical"
+        },
+        "children": [
+          "abilities-panel",
+          "traits-panel",
+          "dtable-panel",
+          "edit-powers",
+          "edit-bonuses"
+        ]
+      },
+      "bonus-empty": {
+        "type": "Text",
+        "props": {
+          "text": "No flat stat bonuses — this race plays on its powers.",
+          "variant": "muted",
+          "className": "text-sm italic"
+        },
+        "visible": {
+          "$and": [
+            {
+              "not": true,
+              "$state": "/_bonuses/0"
+            }
+          ]
+        },
+        "children": []
+      },
+      "bonus-label": {
+        "type": "Text",
+        "props": {
+          "text": "Racial Bonuses",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px]"
+        },
+        "children": []
+      },
+      "bonus-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(14,16,20,0.85)",
+          "className": "rounded-xl p-3 border border-white/10 border-l-2 border-l-amber-500/50 min-w-0 @container/entries",
+          "direction": "vertical"
+        },
+        "children": [
+          "bonus-label",
+          "bonus-grid",
+          "bonus-empty"
+        ]
+      },
+      "damage-chip": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$item": "label"
+          },
+          "color": {
+            "$item": "color"
+          },
+          "variant": "outline",
+          "className": "capitalize"
+        },
+        "children": []
+      },
+      "edit-powers": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Edit racial powers",
+          "defaultOpen": false
+        },
+        "children": [
+          "edit-powers-grid",
+          "racial-skills-label",
+          "racial-skills-list",
+          "edit-flaws-label",
+          "edit-flaws-grid"
+        ]
+      },
+      "flaws-label": {
+        "type": "Text",
+        "props": {
+          "text": "Racial Flaws",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px]"
+        },
+        "children": []
+      },
+      "flaws-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(14,16,20,0.85)",
+          "className": "rounded-xl p-3 border border-white/10 border-l-2 border-l-rose-500/50 min-w-0",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/racialFlaws/0"
+            }
+          ]
+        },
+        "children": [
+          "flaws-label",
+          "flaws-badges"
+        ]
+      },
+      "glance-card": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "gf-top",
+          "gf-mid",
+          "gf-bottom"
+        ]
+      },
+      "power-tiles": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "justify": "start",
+          "className": "flex-wrap",
+          "direction": "horizontal"
+        },
+        "repeat": {
+          "key": "key",
+          "statePath": "/_powerTiles"
+        },
+        "children": [
+          "power-tile"
+        ]
+      },
+      "traits-list": {
+        "type": "List",
+        "props": {
+          "items": {
+            "$state": "/traits"
+          },
+          "variant": "bullet",
+          "emptyText": "No traits listed yet."
+        },
+        "children": []
+      },
+      "culture-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/culture"
+          },
+          "variant": "body"
+        },
+        "children": []
+      },
+      "damage-chips": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": true,
+          "direction": "horizontal"
+        },
+        "repeat": {
+          "key": "key",
+          "statePath": "/_damageChips"
+        },
+        "children": [
+          "damage-chip"
+        ]
+      },
+      "damage-label": {
+        "type": "Text",
+        "props": {
+          "text": "Immunities & Weaknesses",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px]"
+        },
+        "children": []
+      },
+      "damage-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(14,16,20,0.85)",
+          "className": "rounded-xl p-3 border border-white/10 border-l-2 border-l-red-500/50 min-w-0",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/_damageChips/0"
+            }
+          ]
+        },
+        "children": [
+          "damage-label",
+          "damage-chips"
+        ]
+      },
+      "dtable-label": {
+        "type": "Text",
+        "props": {
+          "text": "Damage Traits (rules)",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px]"
+        },
+        "children": []
+      },
+      "dtable-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(14,16,20,0.85)",
+          "className": "rounded-xl p-3 border border-white/10 border-l-2 border-l-red-500/50 min-w-0 overflow-x-auto",
+          "direction": "vertical"
+        },
+        "children": [
+          "dtable-label",
+          "dtable"
+        ]
+      },
+      "edit-bonuses": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Edit racial bonuses",
+          "defaultOpen": false
+        },
+        "children": [
+          "edit-bonus-grid"
+        ]
+      },
+      "flaws-badges": {
+        "type": "BadgeList",
+        "props": {
+          "color": null,
+          "items": {
+            "$state": "/racialFlaws"
+          },
+          "variant": "outline",
+          "showAddNew": false,
+          "fileTypeSlug": "valor-flaw"
+        },
+        "children": []
+      },
+      "glance-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "bonus-panel",
+          "damage-panel",
+          "powers-panel",
+          "flaws-panel"
+        ]
+      },
+      "history-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/history"
+          },
+          "variant": "body"
+        },
+        "children": []
+      },
+      "members-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/notableMembers"
+          },
+          "label": "Notable Members",
+          "columns": 3,
+          "emptyState": "No notable members linked.",
+          "addNewVariant": "aside",
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ],
+          "referenceField": null,
+          "imageAspectRatio": "portrait"
+        },
+        "children": []
+      },
+      "powers-empty": {
+        "type": "Text",
+        "props": {
+          "text": "No racial Valor Skills linked yet — add them under Powers ▸ Edit racial powers.",
+          "variant": "muted",
+          "className": "text-sm italic"
+        },
+        "visible": {
+          "$and": [
+            {
+              "not": true,
+              "$state": "/_powerTiles/0"
+            }
+          ]
+        },
+        "children": []
+      },
+      "powers-label": {
+        "type": "Text",
+        "props": {
+          "text": "Racial Powers · born with",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px]"
+        },
+        "children": []
+      },
+      "powers-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(14,16,20,0.85)",
+          "className": "rounded-xl p-3 border border-white/10 border-l-2 border-l-emerald-500/50 min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "powers-label",
+          "power-tiles",
+          "powers-empty"
+        ]
+      },
+      "related-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/relatedRaces"
+          },
+          "label": "Related Races",
+          "columns": 3,
+          "emptyState": "No related races linked.",
+          "fileTypeSlug": "race",
+          "addNewVariant": "aside",
+          "referenceField": null
+        },
+        "children": []
+      },
+      "status-label": {
+        "type": "Text",
+        "props": {
+          "text": "Status",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "status-value": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/status"
+          },
+          "variant": "body",
+          "className": "capitalize"
+        },
+        "children": []
+      },
+      "traits-label": {
+        "type": "Text",
+        "props": {
+          "text": "Distinctive Traits",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px]"
+        },
+        "children": []
+      },
+      "traits-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(14,16,20,0.85)",
+          "className": "rounded-xl p-3 border border-white/10 border-l-2 border-l-zinc-400/50 min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "traits-label",
+          "traits-list"
+        ]
+      },
+      "culture-label": {
+        "type": "Text",
+        "props": {
+          "text": "Culture & Customs",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px]"
+        },
+        "children": []
+      },
+      "culture-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(14,16,20,0.85)",
+          "className": "rounded-xl p-3 border border-white/10 border-l-2 border-l-zinc-400/50 min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "culture-label",
+          "culture-text"
+        ]
+      },
+      "history-label": {
+        "type": "Text",
+        "props": {
+          "text": "History & Origins",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px]"
+        },
+        "children": []
+      },
+      "history-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(14,16,20,0.85)",
+          "className": "rounded-xl p-3 border border-white/10 border-l-2 border-l-amber-500/50 min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "history-label",
+          "history-text"
+        ]
+      },
+      "homeland-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/homeland"
+          },
+          "variant": "body"
+        },
+        "children": []
+      },
+      "parent-select": {
+        "type": "Select",
+        "props": {
+          "label": "Parent Race (subrace of)",
+          "value": {
+            "$state": "/parentRace"
+          },
+          "placeholder": "None — a race of its own",
+          "fileTypeSlug": "race"
+        },
+        "children": []
+      },
+      "abilities-list": {
+        "type": "List",
+        "props": {
+          "items": {
+            "$state": "/powers"
+          },
+          "variant": "bullet",
+          "emptyText": "No powers described yet."
+        },
+        "children": []
+      },
+      "homeland-label": {
+        "type": "Text",
+        "props": {
+          "text": "Homeland",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px]"
+        },
+        "children": []
+      },
+      "homeland-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(14,16,20,0.85)",
+          "className": "rounded-xl p-3 border border-white/10 border-l-2 border-l-emerald-500/50 min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "homeland-label",
+          "homeland-text"
+        ]
+      },
+      "abilities-label": {
+        "type": "Text",
+        "props": {
+          "text": "Powers & Abilities",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px]"
+        },
+        "children": []
+      },
+      "abilities-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(14,16,20,0.85)",
+          "className": "rounded-xl p-3 border border-white/10 border-l-2 border-l-amber-500/50 min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "abilities-label",
+          "abilities-list"
+        ]
+      },
+      "edit-bonus-grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 2
+        },
+        "children": [
+          "eb-health",
+          "eb-stamina",
+          "eb-move",
+          "eb-init",
+          "eb-def",
+          "eb-res",
+          "eb-dmg",
+          "eb-str",
+          "eb-agi",
+          "eb-spi",
+          "eb-mind",
+          "eb-sp"
+        ]
+      },
+      "edit-flaws-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/racialFlaws"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "No racial flaws linked.",
+          "fileTypeSlug": "valor-flaw",
+          "addNewVariant": "aside",
+          "referenceField": null,
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "bonus-tile-label": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$item": "label"
+          },
+          "color": "#9aa0ad",
+          "level": "h4",
+          "className": "text-[11px] uppercase tracking-wider text-center truncate"
+        },
+        "children": []
+      },
+      "bonus-tile-value": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$item": "display"
+          },
+          "color": "#fcd34d",
+          "level": "h3",
+          "className": "text-2xl leading-none tabular-nums"
+        },
+        "children": []
+      },
+      "edit-flaws-label": {
+        "type": "Text",
+        "props": {
+          "text": "Racial flaws · the cost of this blood",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px]"
+        },
+        "children": []
+      },
+      "edit-powers-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/racialPowers"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "No racial powers linked.",
+          "fileTypeSlug": "valor-skill",
+          "addNewVariant": "aside",
+          "referenceField": null,
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "hero-bonus-badge": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "bgColor": "rgba(10,12,16,0.85)",
+          "rounded": "full",
+          "className": "absolute top-3 right-3 px-3 py-1 pointer-events-none max-w-[70%]",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/_bonuses/0"
+            }
+          ]
+        },
+        "children": [
+          "hero-bonus-value"
+        ]
+      },
+      "hero-bonus-value": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/_bonusLine"
+          },
+          "color": "#fcd34d",
+          "variant": "body",
+          "className": "font-semibold text-sm truncate"
+        },
+        "children": []
+      },
+      "hero-status-badge": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "bgColor": "rgba(10,12,16,0.85)",
+          "rounded": "full",
+          "className": "absolute top-3 left-3 px-3 py-1 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "children": [
+          "hero-status-label",
+          "hero-status-value"
+        ]
+      },
+      "hero-status-label": {
+        "type": "Text",
+        "props": {
+          "text": "◆︎",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "hero-status-value": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/_statusLabel"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "font-semibold text-sm shrink-0 uppercase tracking-wider"
+        },
+        "children": []
+      },
+      "racial-skills-list": {
+        "type": "List",
+        "props": {
+          "color": "#9aa0ad",
+          "items": {
+            "$state": "/racialSkills"
+          },
+          "variant": "inline",
+          "className": "text-xs",
+          "emptyText": "No racial skill slugs.",
+          "showAddNew": true
+        },
+        "children": []
+      },
+      "racial-skills-label": {
+        "type": "Text",
+        "props": {
+          "text": "Racial skill slugs",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px]"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Premium modern One Piece pirate-adventure anime illustration with controlled bold black ink, rich cel-shading, restrained painted transitions, tactile matte materials and coherent directional lighting. Use a strong central silhouette, clear focal hierarchy and cinematic depth, readable in a square profile crop. Create a proud, expressive portrait of a representative member of the race described by the entry. Use frontal or gentle three-quarter framing, normally head to upper thighs, extending the composition when needed to show identifying anatomy. Make the face, eyes and defining species traits clearly readable, with natural hands, coherent proportions and clothing suited to the culture. Light the face clearly with a strong but flattering key light and reflected environmental color. Use a softly simplified habitat or cultural setting for context. Follow the actual race's skin, anatomy, horns, wings, fins or other traits; avoid an aggressive attack pose or a fixed famous character unless specifically supplied. Preserve the actual designs, colors and details described by the entry. No title, captions, UI frame, watermark, external branding or flat parchment-map background. Canonical in-world insignia may appear when relevant.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

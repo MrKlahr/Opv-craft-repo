@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2b-75a4-833c-cf502fa934de"
+  },
+  "key": "hamburg-groggy-pipe-swing",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Hamburg: Groggy Pipe Swing",
+  "owner": {
+    "slug": "hamburg",
+    "referenceId": "019f708e-2bd8-7e94-b47a-8a916bec9332",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nMultiple Targets: up to 2 different targets; never the same target twice.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "hamburg-groggy-brawling",
+      "referenceId": "019fbf28-3f2b-7353-9b44-872212862f8d",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 10,
+  "damage_type": "crush",
+  "description": "Hamburg swings anything he can lift like a club.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A wide swing that hits up to two foes and knocks them down.\n\n**How to use it:** Spend your Attack for the turn and 20 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 104 + your Strength attack score, minus each target's Defense.\n- Multiple Targets: up to 2 different targets; never the same target twice.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 10.",
+  "source_page": 94,
+  "requirements": "Hamburg must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Core Power +3 keeps the same Technique level.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1c3ff2b6-56f6-4671-961e-913bd0b7914a"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "$craft": {
+    "referenceId": "019f34ee-5e26-7abc-9469-1aa9a64888a8"
+  },
+  "name": "Tyrannosaurus Rex",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c38acb2e-0b84-4889-af27-54347ab390cb"
+  },
+  "level": 10,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Ambush predator. Stalks prey from jungle cover, then charges with Crushing Bite. Uses Tail Sweep when surrounded. Targets the biggest threat first — it's too simple to be tactical, too deadly to need to be. If it takes significant damage, it rages harder instead of fleeing.",
+  "keywords": [],
+  "npc_type": "master",
+  "attributes": {
+    "guts": 10,
+    "mind": 1,
+    "spirit": 7,
+    "agility": 3,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "tyrannosaurus-rex-jungle-shaking-tail-sweep",
+        "referenceId": "01a1f047-6040-763c-9a17-7d43ecb3da88",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "crushing-bite",
+        "referenceId": "019f34ed-893d-7ba4-9931-44489f00a3c5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "The undisputed apex predator of Little Garden's prehistoric jungle. A massive tyrannosaur, fifteen meters from snout to tail, with teeth the size of short swords and a roar that shakes leaves from trees half a mile away. It hunts by ambush — the jungle falls silent just before it strikes. Its bite can crush a ship's hull, and its temper is as primitive as the island itself. It fears nothing because nothing on Little Garden is bigger than it is. Except the giants.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce",
+  "threatRank": "Major",
+  "home": [
+    {
+      "slug": "little-garden",
+      "referenceId": "019ec254-be21-714c-a072-dbcdc514469c",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

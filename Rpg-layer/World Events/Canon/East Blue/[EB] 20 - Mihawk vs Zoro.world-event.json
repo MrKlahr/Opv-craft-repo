@@ -1,0 +1,106 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-bb77-75c0-a77f-40e4e827ff77",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 20 - Mihawk vs Zoro",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6b2041af-0586-4b33-85c3-acc256f33186"
+  },
+  "causes": [
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 20 - Mihawk vs Zoro; re-read Dracule Mihawk, Roronoa Zoro and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "Mihawk and Zoro actually converge and Zoro chooses to challenge him; a PC’s challenge cannot be presumed."
+    },
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 20 - Mihawk vs Zoro; re-read Dracule Mihawk, Roronoa Zoro and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "Mihawk chooses to engage, has his actual equipment and faces Zoro’s current competence/resources."
+    },
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 20 - Mihawk vs Zoro; re-read Dracule Mihawk, Roronoa Zoro and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "The duel’s outcome, injury, survival and any vow follow resolution and chosen statements, not historical fame."
+    }
+  ],
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve the actual duel or refusal. Do not force a wound, spare/kill by script, or write a PC’s vow."
+    }
+  ],
+  "subject": {
+    "slug": "zoro",
+    "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "baratie",
+    "referenceId": "01a19be5-a8e5-7304-9e76-0a6232babd61",
+    "fileTypeSlug": "ship"
+  },
+  "authority": "canon",
+  "start_day": 20,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Zoro challenges Dracule Mihawk aboard the Baratie. Mihawk defeats him with a pocket knife, then honors his spirit with a slash across the chest from the Black Sword Yoru. Zoro swears he will never lose again.",
+  "predecessor": {
+    "slug": "eb-18-krieg-armada-enters-the-grand-line",
+    "referenceId": "019f8b77-e781-7628-8cc5-2e494ab4fc1f",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Zoro challenges Dracule Mihawk aboard the Baratie. Mihawk defeats him with a pocket knife, then honors his spirit with a slash across the chest from the Black Sword Yoru. Zoro swears he will never lose again.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 20,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve the actual duel or refusal. Do not force a wound, spare/kill by script, or write a PC’s vow. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [],
+  "description": "Canon: Zoro challenges Dracule Mihawk aboard the Baratie.",
+  "headline": "Pirate Hunter Zoro challenged Hawk-Eyes Mihawk at the Baratie",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "mihawk",
+        "referenceId": "019f09ff-2192-7344-8aad-53a219154092",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "eb-3-morgan-arc-luffy-and-zoro-vs-morgan",
+      "referenceId": "019f8b77-f872-7110-96b2-20af7b528745",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "eb-18-baratie-the-floating-restaurant",
+      "referenceId": "019f8b77-e78d-79d8-86f8-ddad71385544",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "zoro",
+      "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mihawk",
+      "referenceId": "019f09ff-2192-7344-8aad-53a219154092",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "mihawk",
+      "referenceId": "019f09ff-2192-7344-8aad-53a219154092",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

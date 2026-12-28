@@ -1,0 +1,249 @@
+{
+  "$craft": {
+    "referenceId": "e79bec51-b09c-5cc6-a414-8e218e4bee46"
+  },
+  "boss": {
+    "slug": "vegapunk",
+    "referenceId": "019f9f64-e39f-7609-b7ad-bbe58a27c2e0",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Research and build the technology and weapons the World Government asks for, and give the Government a military power it owns outright.",
+  "name": "Special Science Group",
+  "seat": {
+    "slug": "egghead",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-dabfd023deec",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Research and build advanced technology and weaponry for the World Government.",
+      "status": "active",
+      "priority": "primary"
+    },
+    {
+      "goal": "Bring the Pacifista into service, using Kuma as the model.",
+      "status": "active",
+      "priority": "high"
+    },
+    {
+      "goal": "Develop a successor force to the Seven Warlords (the Seraphim programme; first units are built in 1524).",
+      "status": "active",
+      "priority": "normal"
+    }
+  ],
+  "notes": "DAY 1 (1522): active. The Pacifista are in late testing and are first seen in public at Sabaody. Kuma is a serving Warlord whose conversion happens in stages.\nSERAPHIM: not yet built (birth year 1524 on their files). Add S-Hawk, S-Bear, S-Snake and S-Shark to the roster when each is constructed, not before.\nGM TRUTH: Vegapunk privately studies the Void Century, which is a capital crime. Nobody in the Group is meant to know.\nPART OF: the Marines on paper; the Five Elders are the real paymaster.",
+  "ships": [],
+  "region": [
+    "New World",
+    "Global"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "vegapunk",
+        "referenceId": "019f9f64-e39f-7609-b7ad-bbe58a27c2e0",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Chief Scientist"
+    },
+    {
+      "member": {
+        "slug": "sentomaru",
+        "referenceId": "4cd8be9a-be5e-5a0b-930c-91220081114f",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Captain of the Science Unit"
+    },
+    {
+      "member": {
+        "slug": "shaka",
+        "referenceId": "ed3e4d74-5681-54b1-a3f0-1bef10cfa3ec",
+        "fileTypeSlug": "character"
+      },
+      "codename": "PUNK-01 Good"
+    },
+    {
+      "member": {
+        "slug": "lilith",
+        "referenceId": "57a9ce02-7bbd-5dc3-88c6-65178b189d4c",
+        "fileTypeSlug": "character"
+      },
+      "codename": "PUNK-02 Evil"
+    },
+    {
+      "member": {
+        "slug": "edison",
+        "referenceId": "01a280e7-2c2f-748e-87a7-5fb85926b473",
+        "fileTypeSlug": "npc"
+      },
+      "codename": "PUNK-03 Thinking"
+    },
+    {
+      "member": {
+        "slug": "pythagoras",
+        "referenceId": "01a280e7-2c2f-748e-87a7-7d4ff7bc47b5",
+        "fileTypeSlug": "npc"
+      },
+      "codename": "PUNK-04 Wisdom"
+    },
+    {
+      "member": {
+        "slug": "atlas",
+        "referenceId": "e6318ec5-2895-5a61-a95f-cb21368e3a74",
+        "fileTypeSlug": "character"
+      },
+      "codename": "PUNK-05 Violence"
+    },
+    {
+      "member": {
+        "slug": "york",
+        "referenceId": "28c1be21-b5f1-548d-9753-6a497f86c35a",
+        "fileTypeSlug": "character"
+      },
+      "codename": "PUNK-06 Desire"
+    },
+    {
+      "member": {
+        "slug": "kuma",
+        "referenceId": "019f387d-6d8c-775c-a2a8-f8288cc9978f",
+        "fileTypeSlug": "character"
+      },
+      "status": "seconded",
+      "codename": "PX-0"
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "part_of": {
+    "slug": "marines",
+    "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+    "fileTypeSlug": "faction"
+  },
+  "purpose": "Research and build the technology and weapons the World Government asks for, and give the Government a military power it owns outright.",
+  "flagship": null,
+  "monsters": [
+    {
+      "slug": "pacifista",
+      "referenceId": "4fe9fa70-8491-5598-9aca-c34f88ea49f9",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "Lineage factor, Devil Fruit transfer and artificial Devil Fruits, cyborg conversion, laser weaponry modelled on Borsalino's power. It holds Kuma's conversion schedule. It does not know what Vegapunk studies in private.",
+  "relations": [
+    {
+      "note": "A Marine division on paper. The fleet guards Egghead and gets its weapons from it.",
+      "stance": "vassal",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The real paymaster. The Five Elders choose the projects and expect results.",
+      "stance": "vassal",
+      "faction": {
+        "slug": "world-government",
+        "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Watches Egghead on the Elders' behalf, and the scientists know it.",
+      "stance": "wary",
+      "faction": {
+        "slug": "cipher-pol",
+        "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Kuma is converted here, and the Group's long task is to make the Warlords unnecessary.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "seven-warlords-of-the-sea",
+        "referenceId": "019f3877-9116-7768-9d26-4e3c2c5cb694",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "An enemy on paper. Vegapunk knew Dragon before either had a title and says nothing about it.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "revolutionary-army",
+        "referenceId": "019f9f64-e39f-7609-b7ae-019f10b397cd",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Judge worked beside Vegapunk at MADS and still chases the same science.",
+      "stance": "rival",
+      "faction": {
+        "slug": "germa-kingdom",
+        "referenceId": "019f9f64-e39f-7609-b7ae-1eea47b9359c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Dr Vegapunk leads and decides what is researched. His six satellites (Shaka, Lilith, Edison, Pythagoras, Atlas, York) each carry part of his mind and run their own laboratories. Sentomaru is his bodyguard and commands the Pacifista in the field. Orders and money come from the Five Elders through the Marines.",
+  "reputation": "To the public, the genius laboratory behind every Government marvel. To pirates, a name they hear the first time a Pacifista walks out of the smoke. Almost nobody outside the Government has seen Egghead.",
+  "description": "The Marine science division known as the SSG, led by Dr Vegapunk from the island of Egghead, where its members live. It builds advanced weapons and technology for the World Government, including the Pacifista, cyborgs made in Bartholomew Kuma's image. Its long task is a force that can replace the Seven Warlords. Sentomaru is Vegapunk's bodyguard and commands the Pacifista in the field.",
+  "threatLevel": "Dormant",
+  "threat_level": "Dormant",
+  "whatTheyKnow": "Lineage factor, Devil Fruit transfer and artificial Devil Fruits, cyborg conversion, laser weaponry modelled on Borsalino's power. It holds Kuma's conversion schedule. It does not know what Vegapunk studies in private.",
+  "outsider_posture": "Closed. Egghead is a secured Government island; uninvited ships are turned away or sunk by its defences, and visitors are observed from arrival to departure.",
+  "publicReputation": "To the public, the genius laboratory behind every Government marvel. To pirates, a name they hear the first time a Pacifista walks out of the smoke. Almost nobody outside the Government has seen Egghead.",
+  "posture_to_player": "No interest in a small crew. That changes if they damage a Pacifista, carry something Vegapunk wants to study, or reach Egghead.",
+  "formation_condition": "",
+  "leadershipStructure": "Dr Vegapunk leads and decides what is researched. His six satellites (Shaka, Lilith, Edison, Pythagoras, Atlas, York) each carry part of his mind and run their own laboratories. Sentomaru is his bodyguard and commands the Pacifista in the field. Orders and money come from the Five Elders through the Marines.",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d6a2dd09-aff2-4fe0-b8f7-48bfd6c907b2"
+  },
+  "resource_beri": 40000000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "01a19e29-7f72-7830-919c-ce138f131558",
+        "fileTypeSlug": "equipment",
+        "slug": "visual-den-den-mushi"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "referenceId": "01a19e28-b2f8-74c0-8430-f34beb5f4b2e",
+        "fileTypeSlug": "equipment",
+        "slug": "white-den-den-mushi"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "referenceId": "01a1a1bd-d83c-7ec4-a9e8-274e3e5f8724",
+        "fileTypeSlug": "equipment",
+        "slug": "surgical-instrument-set"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "referenceId": "01a19e29-7fbf-7148-9efc-0678ab8a235c",
+        "fileTypeSlug": "equipment",
+        "slug": "seastone-handcuffs"
+      },
+      "quantity": 4
+    }
+  ]
+}

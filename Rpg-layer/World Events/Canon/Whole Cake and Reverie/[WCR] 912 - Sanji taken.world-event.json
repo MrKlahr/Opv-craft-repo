@@ -1,0 +1,92 @@
+{
+  "$craft": {
+    "referenceId": "019f8b80-66cd-73ec-8bbc-9f4cdc447530",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[WCR] 912 - Sanji taken",
+  "saga": "whole-cake-and-reverie",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1ca6d332-f5d0-401a-ac9f-e4b93b6ec47c"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": {
+    "slug": "sanji",
+    "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+    "fileTypeSlug": "character"
+  },
+  "authority": "canon",
+  "start_day": 912,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Vinsmoke Sanji (vinsmoke-sanji) is abducted by Big Mom's agents. A political marriage to Charlotte Pudding is arranged. Germa 66 — Sanji's estranged family — demands he comply. Forces: vinsmoke-sanji, four-emperors.",
+  "predecessor": {
+    "slug": "wcr-912-the-road-poneglyph",
+    "referenceId": "019f8b80-66a1-7d68-b6b5-f9d2dff525fb",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Vinsmoke Sanji (vinsmoke-sanji) is abducted by Big Mom's agents. A political marriage to Charlotte Pudding is arranged. Germa 66 — Sanji's estranged family — demands he comply. Forces: vinsmoke-sanji, four-emperors.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 912,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Vinsmoke Sanji is abducted by Big Mom's agents.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "sanji",
+        "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+        "fileTypeSlug": "character"
+      },
+      "to": "Totto Land"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "pekoms",
+        "referenceId": "019fae94-624e-70ef-89e7-fd0b09afa6c1",
+        "fileTypeSlug": "character"
+      },
+      "to": "Totto Land"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "sanji",
+      "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "charlotte-pudding",
+      "referenceId": "019f9f64-e39f-7609-b7ac-b2a041b96d08",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "four-emperors",
+      "referenceId": "019f3878-ff08-71c8-8e99-bc3bac11fd5d",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "big-mom-pirates",
+      "referenceId": "019f86b0-1f4a-7190-aa81-d46f37c72215",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "germa-kingdom",
+      "referenceId": "019f9f64-e39f-7609-b7ae-1eea47b9359c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

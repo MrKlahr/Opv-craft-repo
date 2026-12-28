@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "01a1f047-6040-763c-9a15-bc9174d79748"
+  },
+  "key": "koby-eyes-shut-shot",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Koby: Eyes-Shut Shot",
+  "owner": {
+    "slug": "koby",
+    "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nHits up to 2 targets.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "damage_type": "pierce",
+  "description": "Koby squeezes his eyes shut and pulls the flintlock's trigger, and the ball ricochets somewhere useful.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Koby squeezes his eyes shut and pulls the flintlock's trigger, and the ball ricochets somewhere useful.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Hits up to 2 enemies within 4 spaces.\n- Range: 4 spaces.\n- Hits up to 2 targets.\n",
+  "source_page": 80,
+  "requirements": "Koby's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Personal Technique replacing Valor Ranged Shot (18 Nov 2026). Same Technique level (4); Core Power paid for the effects.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8716a592-c5fd-4ced-846c-b0610de6a0e9"
+  }
+}

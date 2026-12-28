@@ -1,0 +1,177 @@
+{
+  "$craft": {
+    "referenceId": "01a1b667-87f6-7370-a77c-c215c24fc077"
+  },
+  "name": "Brawler",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7bc546a1-af9f-4e8f-9418-e42a0f4b8814"
+  },
+  "notes": "Brawlers are by nature everywhere and nowhere — the ship's cook, a deckhand, a crook who settles things with his hands. Pace milestones through fights no one expected them to walk away from, and keep the floor 'just scrappy with your fists' until the tale earns more. This kit covers grapples, strikes, and close control; nothing about it reaches past arm's length without an improvised weapon in the hand.",
+  "access": "trained",
+  "traits": [],
+  "keywords": [
+    "brawler"
+  ],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "bash",
+      "referenceId": "019f9e10-2b02-7609-850f-b568201f8ea2",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "grapple",
+      "referenceId": "019f9e10-2b02-7609-850f-d3750697b44b",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "power-slam",
+      "referenceId": "019efb90-d912-7c34-997a-fd75c4eac426",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "shove",
+      "referenceId": "019f9e10-2b02-7609-850f-e289cde6066a",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "crushing-grip",
+      "referenceId": "019f33b3-846b-7114-b577-9c5e8cdc6711",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Trained in unarmed and improvised close combat: fists, knees, holds, and whatever comes to hand when the space closes. It supports Brawling checks, grapples, strikes, and close-control techniques, and it grows through body-driven combat and hard-won lessons in the pocket. There is no code and no school — only the discipline of not being put down.",
+  "source_type": "fighting-style",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style. Everything in this Source lives at arm's length and depends on the body first; it grants no weapon and conjures no distance.",
+  "weakness_text": "Committed to the pocket: Brawling closes distance and stays there trading blows, at the range where evasion is a luxury and getting out is harder than getting in. Where a more mobile fighter slips away, the Brawler stands and trades, and the Impaired Evasion from the granted Flaw captures how consistently they are in the way. Armed or ranged opposition and fights carried entirely through weapons are genuine problems.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Close a reach advantage on an armed or taller opponent and take the exchange.",
+      "unlocks": "Skill Charging Strikes (Rush In); Proficiency (Athletic) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Walk away from a brawl you had no business surviving.",
+      "unlocks": "Skill Powerful Blow; Proficiency (Athletic) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Land the decisive hit inside a scramble where lesser fighters were bleeding out.",
+      "unlocks": "Skill Deeper Power (Heavy Hands); Proficiency (Athletic) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Be known by name before you throw the first punch.",
+      "unlocks": "Skill Style Mastery (Brawler)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Bare Knuckles"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Rush In",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "powerful-blow",
+        "referenceId": "9b3047ef-34be-5dbe-893c-f73f2b32f450",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Heavy Hands",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Brawler",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "impaired-evasion",
+        "referenceId": "562456e0-4aa0-554d-82b0-7338f6fbf290",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Stands and trades by design; close-quarters exchanges leave little room to slip incoming blows"
+    }
+  ],
+  "unlocks_limits": [
+    "sequence-limit"
+  ],
+  "unlocks_modifiers": [
+    "launching-attack"
+  ]
+}

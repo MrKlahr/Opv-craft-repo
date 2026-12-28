@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fc-646191ca023a"
+  },
+  "key": "doku-doku-hydra",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Doku Doku: Hydra",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/33cd9aeb-5888-49e1-a9ac-54f53def6904"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 12 + 4 × personal Core Power + ceil(Attack / 2); Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 2 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nRange: 4 spaces.\n\nAfter the first hit, deal ceil(initial damage after mitigation / 3) again at the start of each of the target’s next three turns, ignoring mitigation for those ticks.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "doku-doku-no-mi-venom-venom-fruit",
+      "referenceId": "019fa4e3-a7a3-74b1-88fd-2447d0c2e078",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "sapping-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "poison",
+  "description": "Three venomous heads rise out of him at once and come down from three directions.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Three venomous serpent heads rise out of you and strike down from different directions, drenching a whole area in poison that keeps hurting for turns.\n\n**How to use it:** Spend your **Attack action** and 13 Stamina.\n\n**The details:**\n- Range: 4 squares, hitting a **blast radius of 2 squares** around the target point. Friends in the area get hit too.\n- Roll d10 + Spirit; targets roll to defend. Beat them to hit.\n- Damage: **12 + 4 × your Core Power + half your Spirit attack score**, minus Resistance.\n- After the first hit, **re-deal about a third of the initial damage** at the start of each of their next **three turns**, ignoring their defense for those ticks.\n\n**Good to know:** The poison ticks even if you miss on later turns. Pay Stamina even if the first hit misses. Needs the Doku Doku no Mi (Venom-Venom Fruit).",
+  "source_page": 80,
+  "requirements": "Requires actual access to Doku Doku no Mi (Venom-Venom Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 3,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

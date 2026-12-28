@@ -1,0 +1,131 @@
+{
+  "$craft": {
+    "referenceId": "01a23691-993d-7538-bc2a-16fe44291207"
+  },
+  "haki": false,
+  "home": [
+    {
+      "slug": "totto-land",
+      "referenceId": "019f86ad-f8cf-7e4c-a706-db7e06666ba9",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "name": "Organ Dealing Assassin",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c37cb818-8c85-4895-9ee6-5a0a3f45130c",
+    "generation": {
+      "prompt": "An assassin in a purple suit and red afro, white mask covering his face, mid-lunge with a drawn sword deflecting a burst of bullets, a night dock behind him.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.796Z",
+      "finishedAt": "2026-12-11T10:42:05.322Z"
+    }
+  },
+  "level": 10,
+  "notes": "One grunt of the Organ Dealing Assassination Group (about 100). Members lists the four leaders. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Create separate participant state per individual; never write encounter damage into this definition.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "members": [
+    {
+      "npc": {
+        "slug": "wolf-the-assassin",
+        "referenceId": "01a2367e-7502-70e8-919f-771494a8e12b",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Wolf the Assassin",
+      "note": "Grey wolf mink, long claws, open blue vest. Leads the assassins; flees stronger foes."
+    },
+    {
+      "npc": {
+        "slug": "150",
+        "referenceId": "01a2367e-74f9-76ea-9b02-34a2536aebe4",
+        "fileTypeSlug": "npc"
+      },
+      "name": "150",
+      "note": "Huge shirtless brute, black cap, yellow sash. Bullets bounce off him. Leads the assassins.",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/dc5f1f75-667b-4a12-a170-1b5e7ecedffe"
+      }
+    },
+    {
+      "npc": {
+        "slug": "gum",
+        "referenceId": "01a2367e-74fd-713d-9984-da5ee49d9f46",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Gum",
+      "note": "Muscular, tiny pompadour, bowed goatee, blue sunglasses. Knife fighter. Leads the assassins."
+    },
+    {
+      "npc": {
+        "slug": "opera",
+        "referenceId": "01a2367e-7500-71a8-9cf5-c2fce293857f",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Opera",
+      "note": "Tanned, bowl cut, half white mask, green cloak. Chain sickle. Leads the assassins; flees stronger foes."
+    },
+    {
+      "npc": {
+        "slug": "jigra",
+        "referenceId": "01a2367e-74fd-713d-9985-f5d8b699595b",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Jigra",
+      "note": "Underworld organ dealer with a breadstick mustache and goggles; slices with surgical blades."
+    }
+  ],
+  "behavior": "Attacks in a masked crowd and cuts down guards to reach the target. Deflects gunfire with their swords. Scatters when a far stronger fighter steps in.",
+  "keywords": [
+    "organ-dealing-assassination-group",
+    "assassin",
+    "swordsman",
+    "underworld",
+    "new-world",
+    "totto-land",
+    "anime-only",
+    "filler",
+    "organ-dealing-assassin"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 8,
+    "strength": 4
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A grunt of the Organ Dealing Assassination Group: purple suit, red afro, white mask and a sword. A skilled swordsman who can deflect a volley of bullets. Anime only.",
+  "disposition": "hostile",
+  "default_count": 3,
+  "conversion_notes": "Added 2 Dec 2026 (anime only). Level 10: they easily beat most of Bege's men (Fire Tank Soldier, level 8) but were no match for Oven or Daifuku. Build copied from Western Family Soldier (level 10 flunky); Technique raised with opv-tests/build-up.js.",
+  "weapon_damage_type": "slash"
+}

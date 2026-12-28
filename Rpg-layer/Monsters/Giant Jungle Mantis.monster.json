@@ -1,0 +1,73 @@
+{
+  "$craft": {
+    "referenceId": "019f34ee-85d3-7630-ae05-00c65de31804"
+  },
+  "name": "Giant Jungle Mantis",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5e51963a-5ba9-488b-81ce-dfcc1bab41b5"
+  },
+  "level": 8,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Ambush from above. Hides in the canopy with natural camouflage, then drops onto prey. Uses Scythe Slash for heavy damage. If outnumbered, it retreats into the trees and stalks again. Prefers isolated targets. Its carapace deflects blades easily — blunt force works better.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 9,
+    "mind": 1,
+    "spirit": 2,
+    "agility": 9,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "giant-jungle-mantis-ambush-scythe-pin",
+        "referenceId": "01a1f047-603f-77a8-a5ce-a123c889e69f",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "scythe-slash",
+        "referenceId": "019f34ed-a9aa-77e8-b853-30373affa1d0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "A nightmare of chitin and blades — a praying mantis grown to the size of a carriage. Its body is armored in a mottled green-brown carapace that blends perfectly with the jungle canopy. Its forelimbs strike faster than a swordsman's draw, each one a natural scythe with serrated edges. It moves with an unsettling, twitching stillness — perfectly motionless one moment, a blur of death the next. Its compound eyes miss nothing.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "threatRank": "Moderate"
+}

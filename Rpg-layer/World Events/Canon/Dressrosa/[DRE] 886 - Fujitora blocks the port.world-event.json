@@ -1,0 +1,108 @@
+{
+  "$craft": {
+    "referenceId": "01a1fdf6-fb46-74ac-815f-75ec8995fc14"
+  },
+  "name": "[DRE] 886 - Fujitora blocks the port",
+  "saga": "dressrosa",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d3e95819-e5f9-4957-aef4-7d91963b79b6",
+    "generation": {
+      "prompt": "An admiral in a Marine coat standing on a shattered street with his sword drawn, a vast mass of lifted rubble and broken masonry hanging in the air above the harbour beyond, ships gathered at the port and townspeople walking small and unaware beneath it.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:47:25.356Z",
+      "finishedAt": "2026-12-11T10:47:51.663Z"
+    }
+  },
+  "causes": [
+    {
+      "status": "intact",
+      "evidence": "Check the outcome of [DRE] 885 - King Kong Gun and the state of the port.",
+      "condition": "Doflamingo has lost control of Dressrosa and the Birdcage is down."
+    },
+    {
+      "status": "intact",
+      "evidence": "Check Issho's live posting and Marine orders.",
+      "condition": "Issho commands Marines on Dressrosa and has orders to take Luffy and Law."
+    },
+    {
+      "status": "intact",
+      "evidence": "Check Luffy's and Law's whereabouts and any departure already played.",
+      "condition": "At least one of the wanted captains still needs passage off Dressrosa."
+    }
+  ],
+  "danger": {
+    "id": "fujitora-port",
+    "days": 1,
+    "meet": "Fujitora holds rubble over ships offering Luffy or Law passage",
+    "scale": "island",
+    "where": "dress-rosa",
+    "chance": 0,
+    "starts": "due",
+    "threat": "Developing",
+    "faction": "Marines"
+  },
+  "status": "scheduled",
+  "subject": {
+    "slug": "issho",
+    "referenceId": "019f9f64-e39f-7609-b7ac-f4394a47efc6",
+    "fileTypeSlug": "character"
+  },
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "headline": "Admiral Fujitora moved to arrest the pirates at Dressrosa's eastern port",
+  "location": {
+    "slug": "dress-rosa",
+    "referenceId": "019f811a-e155-785c-bd27-0847858ecaf8",
+    "fileTypeSlug": "location"
+  },
+  "requires": [
+    {
+      "slug": "dre-885-king-kong-gun",
+      "referenceId": "019f8b7c-79c7-73dc-ba5d-9f1f8eac5620",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "authority": "canon",
+  "start_day": 886,
+  "event_role": "canon-timeline",
+  "canon_notes": "Issho serves as Admiral Fujitora after the World Military Draft. With Doflamingo beaten, Sakazuki demands that he take Luffy and Law. When the citizens crowd the port to see their rescuers off, Issho lets the ships go.",
+  "description": "Ships are gathering at Dressrosa's eastern port to take the pirates away. Admiral Fujitora lifts the rubble from the ruined streets. He can drop it across their escape route, but the townspeople are walking straight under it.",
+  "predecessor": {
+    "slug": "dre-885-king-kong-gun",
+    "referenceId": "019f8b7c-79c7-73dc-ba5d-9f1f8eac5620",
+    "fileTypeSlug": "world-event"
+  },
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 886,
+  "requires_people": [
+    {
+      "slug": "issho",
+      "referenceId": "019f9f64-e39f-7609-b7ac-f4394a47efc6",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "resolution_notes": "Play the attempt to close the port. Issho gives civilians a safe way through. Whether a captain escapes or is taken depends on who reaches the ships.",
+  "cast": [
+    {
+      "slug": "doflamingo",
+      "referenceId": "019f387b-111f-7c10-ac6a-1e1e45b66882",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "law",
+      "referenceId": "019f9f64-e39f-7609-b7ad-aa29c00c09b0",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

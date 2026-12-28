@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "019fbdd3-f600-7136-8081-d830d71d0d42"
+  },
+  "key": "jara-jara-bind-and-change",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Jara Jara: Bind And Change",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2ebb1bd3-550f-4e4b-a4e4-d5640fc464bf"
+  },
+  "effect": "Support Action. Oppose d10 + Aura against a legal defense; attacker wins ties. On success grant Slow rank 1, totaling 2 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 2. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nRange: 4 spaces.\n\nOn a successful hit, Immobilize the target; use Valor’s normal status-removal actions.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "jara-jara-no-mi-chain-chain-fruit",
+      "referenceId": "019fbdd3-f600-7136-8082-071c6d2e22c7",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "description": "The chain wraps, then decides what it is made of.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** A chain whips out from you and wraps a target, slowing them and pinning them in place — the chain even decides what it's made of as it tightens.\n\n**How to use it:** Spend a Support action and 7 Stamina. It reaches up to 4 squares.\n\n**The details:**\n- Roll d10 + Spirit against the target's defense; ties go to you.\n- On a hit the target is **Immobilized** (can't move or be moved until they spend a Move action), and slowed — they'll act at a crawl.\n- A new bind overlaps the old one rather than stacking.\n\n**Good to know:** This only applies the listed slow and immobilize — it doesn't turn someone into a puppet or captive in one touch. Needs the Chain-Chain Fruit. You pay the Stamina even if you miss.",
+  "source_page": 81,
+  "requirements": "Requires actual access to Jara Jara no Mi (Chain-Chain Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 3,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

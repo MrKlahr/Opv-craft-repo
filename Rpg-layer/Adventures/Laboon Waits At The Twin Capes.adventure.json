@@ -1,0 +1,327 @@
+{
+  "$craft": {
+    "referenceId": "01a22cf2-85ca-7310-ad79-a17f80df08fc"
+  },
+  "name": "Laboon Waits At The Twin Capes",
+  "hooks": [
+    {
+      "hook": "A long low howl comes over the sea from the far side of Reverse Mountain, loud enough to rattle the sails.",
+      "source": "Laboon",
+      "available": false,
+      "availability_condition": "The ship is in the waters below Reverse Mountain or on the climb."
+    },
+    {
+      "hook": "At the foot of the mountain, the sea in front of the ship stands up: it is a whale's head, scarred white across the brow.",
+      "source": "Development 1",
+      "available": false,
+      "availability_condition": "The ship comes down Reverse Mountain into the Twin Capes."
+    },
+    {
+      "hook": "Inside the whale's stomach there is a blue sky painted on the walls, a small island and an old man in a deckchair reading the paper.",
+      "source": "Crocus",
+      "available": false,
+      "availability_condition": "Someone has been swallowed or goes inside Laboon."
+    },
+    {
+      "hook": "A harpoon cannon fires from a small boat at the whale's flank; a man in a crown and a blue-haired woman are shouting about meat.",
+      "source": "Development 2",
+      "available": false,
+      "availability_condition": "Mr. 9 and Miss Wednesday are at the capes and Laboon is in reach."
+    },
+    {
+      "hook": "The old keeper says a compass is useless from here on and asks if the crew has a Log Pose.",
+      "source": "Crocus",
+      "available": false,
+      "availability_condition": "The crew talks with Crocus and he judges them worth the warning."
+    },
+    {
+      "hook": "In the Florian Triangle a skeleton asks whether anyone has seen a whale called Laboon at the Twin Capes.",
+      "source": "Brook",
+      "available": false,
+      "availability_condition": "The crew meets Brook in the fog after this place."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4a78affb-4287-4284-8832-171dba9a0512"
+  },
+  "scale": "adventure",
+  "truth": "GM-ONLY.\n\n1. ORIGIN (fifty years before Day 1): the Rumbar Pirates, a crew of musicians from the West Blue under Captain Yorki, came over Reverse Mountain. A whale calf, Laboon, had followed them all the way. Crocus, then the lighthouse keeper at the Twin Capes, put them up while their ship was repaired. The Grand Line was no place for a calf, so they left Laboon with Crocus and swore to circle the world and come back for him.\n2. WHAT HAPPENED TO THEM (Laboon does not know): Yorki fell ill and left the crew with the other sick men; he was lost at sea. The rest died in the Florian Triangle from poisoned weapons. As they died they recorded their last song, Bink's Sake, on a Tone Dial meant for Laboon. Their musician Brook ate the Revive-Revive Fruit and came back as a skeleton. He has drifted in the fog for decades, and Moria has taken his shadow. On Day 1 he is alive in the Florian Triangle and still means to keep the promise.\n3. CROCUS: after the Rumbar Pirates left, Crocus sailed three years as ship's doctor of the Roger Pirates and came back to the capes. He knows what waits at the end of the Grand Line and will not tell it. He believes the Rumbar Pirates are dead or gone and has told Laboon so. Laboon would not hear it. Crocus keeps the lighthouse on the cape and has a second house inside the whale: the stomach holds a painted sky and an islet, and he treats the wounds from inside every day.\n4. THE WOUNDS: Laboon rams the Red Line to break through to his crew on the other side. His forehead is one great scar. If he keeps on, he will die of it. Crocus can slow it, not stop it. What could stop it is a reason to stay whole.\n5. THE HUNTERS: Mr. 9 and Miss Wednesday of Baroque Works have come from Whisky Peak in a boat with a harpoon cannon. They want the whale for meat to feed their town for years and for credit with the company. Crocus has driven them off before; they keep coming back. Miss Wednesday is Princess Vivi of Alabasta under cover (secret Miss Wednesday Is Princess Vivi). Neither of them can name Mr. 0.\n6. THE GATE: the currents of the four Blues meet at Reverse Mountain and climb its canal to the summit, then fall to the capes. A ship that misses the canal mouth breaks on the Red Line. A ship that comes down fast can sail straight into Laboon's mouth. At the capes the crew learns the Grand Line's rule: an ordinary compass spins here, and only a Log Pose finds the next island. From here the Log Pose sets for one of seven islands; Whisky Peak is one.\n7. WHAT A CREW CAN CHANGE: canon (day 42) is a fight with Laboon and a promise. Luffy breaks his mast on Laboon's head, calls the fight a draw, promises a rematch after he circles the Grand Line, and paints the Straw Hat Jolly Roger on the scar. Laboon stops ramming so he will not spoil the mark. Any crew may find its own version: a vow, a song, a fight. A trick or a lie that Laboon later finds out does not stop the ramming.\n8. NEVER DECIDED: whether Laboon lives to see Brook; whether the Tone Dial ever reaches him; whether the hunters get their meat; whether Crocus tells what he knows of Roger's voyage.",
+  "actors": [
+    {
+      "goal": "Break through the Red Line to reach his crew.",
+      "actor": {
+        "slug": "laboon",
+        "referenceId": "01a1ad97-df22-7760-ba4f-bb5a585f4a55",
+        "fileTypeSlug": "character"
+      },
+      "knows": "That his crew sailed into the Grand Line and promised to return.",
+      "limit": "He cannot leave the capes and will not accept that they are gone.",
+      "assumes": "The wall is all that stands between him and them.",
+      "current_plan": "Howl and ram the Red Line every day."
+    },
+    {
+      "goal": "Keep Laboon alive and at peace at the gate.",
+      "actor": {
+        "slug": "crocus",
+        "referenceId": "019f285c-8dea-7620-ae93-378ae6fb253c",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Laboon's whole story, the Rumbar Pirates' promise, and what lies at the end of the Grand Line.",
+      "limit": "He is old, alone, and cannot stop a whale by force.",
+      "assumes": "The promise is fifty years broken and only time can ease it.",
+      "current_plan": "Treat Laboon from inside, chase off hunters, and judge every crew that comes down the mountain."
+    },
+    {
+      "goal": "Bring home whale meat and a promotion.",
+      "actor": {
+        "slug": "mr-9",
+        "referenceId": "019f3169-24f6-7d78-95a6-f0dca3fb315a",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Whisky Peak's orders and the routine of the station.",
+      "limit": "He is weak alone and gives up fast against real strength.",
+      "assumes": "An old man and a wounded whale are easy work.",
+      "current_plan": "Harpoon Laboon from the boat, and climb inside if the whale swallows them."
+    },
+    {
+      "goal": "Keep her cover and get back to Whisky Peak.",
+      "actor": {
+        "slug": "miss-wednesday",
+        "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+        "fileTypeSlug": "character"
+      },
+      "knows": "That she is Princess Vivi under Baroque Works orders; not yet the boss's face.",
+      "limit": "She will not let her partner be killed in front of her.",
+      "assumes": "Strangers at the capes are pirates who will not care who she is.",
+      "current_plan": "Follow Mr. 9's hunt; if it fails, beg a ride to Whisky Peak."
+    },
+    {
+      "goal": "Feed and fund its frontier station at Whisky Peak.",
+      "actor": {
+        "slug": "baroque-works",
+        "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "That crews off Reverse Mountain come to Whisky Peak tired and unready.",
+      "limit": "The company never acts openly at the capes.",
+      "assumes": "The whale is a free larder.",
+      "current_plan": "Let its Whisky Peak agents hunt; welcome whoever reaches the station."
+    },
+    {
+      "goal": "Keep the Rumbar Pirates' promise to Laboon.",
+      "actor": {
+        "slug": "brook",
+        "referenceId": "019f9f64-e39f-7609-b7ac-8919cccc24e0",
+        "fileTypeSlug": "character"
+      },
+      "knows": "(Offstage, Florian Triangle.) That Laboon was left at the capes fifty years ago; not whether he lives.",
+      "limit": "He is lost in the fog and has no shadow; he cannot walk in sunlight.",
+      "assumes": "Laboon may have forgotten them.",
+      "current_plan": "Drift and play, and ask any stranger about a whale."
+    },
+    {
+      "goal": "Catch the pirates bound for the Grand Line.",
+      "actor": {
+        "slug": "smoker",
+        "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+        "fileTypeSlug": "character"
+      },
+      "knows": "(Later.) Which crews left Loguetown for Reverse Mountain.",
+      "limit": "He crests the mountain only after the crews he chases.",
+      "assumes": "The capes are just a waypoint.",
+      "current_plan": "Follow through Reverse Mountain and ask the lighthouse keeper what passed."
+    }
+  ],
+  "places": [
+    {
+      "slug": "reverse-mountain",
+      "referenceId": "019eb5af-2dfd-72b0-8707-d758be9148f8",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "twin-capes",
+      "referenceId": "019f22c7-b3de-7b18-bb23-9c6615345a8b",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "developing",
+  "premise": "At the Twin Capes, where Reverse Mountain pours the four Blues into the Grand Line, a whale the size of an island rams his scarred head against the Red Line and howls for a crew that promised to come back fifty years ago. An old lighthouse keeper lives in his stomach to stitch the wounds, and two hunters from Whisky Peak want him for meat.",
+  "purpose": "bond",
+  "factions": [
+    {
+      "slug": "rumbar-pirates",
+      "referenceId": "1f247c26-c03f-5b43-abe1-2d45d5d9afa1",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "roger-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ae-06ed127abf12",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "baroque-works",
+      "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Canon place in the story: [PAR] 42 (crossing Reverse Mountain, Laboon, Mr. 9 and Miss Wednesday, the Log Pose, departure for Whisky Peak). Canon is a clock, not a script: every step needs its own cause.\n\nPURPOSE: wonder and a vow. This is the first sight of the Grand Line. Play the climb, the whale, the painted sky in the stomach, and Crocus's dry humour. A fight with Laboon is a test of spirit, not a kill: Laboon is level 9 and cannot be beaten by damage alone; he stops when he is given a reason.\n\nSTATS: Laboon, Crocus, Mr. 9 and Miss Wednesday have Character files. Crocus is strong for this sea (level 14); he does not fight the crew unless they hurt Laboon.\n\nHIDDEN TRUTHS: Miss Wednesday Is Princess Vivi stays secret here. Crocus does not tell what is at the end of the Grand Line, nor that he sailed with Roger, unless asked straight and given a reason.\n\nLOG POSE: a crew without a Log Pose gets one from Crocus or from the hunters. It sets for Whisky Peak (A Hundred Bounty Hunters At Whisky Peak) when the agents ask for a ride; otherwise for one of the seven islands.\n\nLINKS: Brook's side of the promise plays out on Thriller Bark (Moria's Shadow Harvest On Thriller Bark). Yorki is dead; name him only in the story.",
+  "characters": [
+    {
+      "slug": "laboon",
+      "referenceId": "01a1ad97-df22-7760-ba4f-bb5a585f4a55",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "crocus",
+      "referenceId": "019f285c-8dea-7620-ae93-378ae6fb253c",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-9",
+      "referenceId": "019f3169-24f6-7d78-95a6-f0dca3fb315a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-wednesday",
+      "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "brook",
+      "referenceId": "019f9f64-e39f-7609-b7ac-8919cccc24e0",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "smoker",
+      "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "description": "The gate of the Grand Line: Laboon's fifty-year wait, Crocus's vigil, and what a passing crew can promise a whale.",
+  "source_kind": "authored",
+  "canon_events": [
+    {
+      "slug": "par-42-straw-hats-cross-reverse-mountain",
+      "referenceId": "019f8b7c-579d-7ea0-8970-733549a4450b",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-42-laboon-breaches-at-twin-capes",
+      "referenceId": "019f8b7c-57a0-703c-8728-de219b63a059",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-42-mr-9-miss-wednesday-attack-laboon",
+      "referenceId": "019f8b7c-57b4-7068-99d6-7c2acf5ee749",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-42-crocus-tells-laboons-story",
+      "referenceId": "019f8b7c-5814-717c-8979-8e1cc659589d",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-42-log-pose-sets-for-whisky-peak",
+      "referenceId": "019f8b7c-57cd-7be4-a5dd-83457c637a80",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-42-straw-hats-depart-twin-capes-for-whisky-peak",
+      "referenceId": "019f8b7c-57dd-70a8-b309-b64c267a10ae",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-42-smoker-and-buggy-crest-reverse-mountain",
+      "referenceId": "019f8b7c-57f5-7f08-8b78-3c94d0b9dcea",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "tb-91-brooks-story-the-rumbar-pirates-and-laboon",
+      "referenceId": "019f8b7c-a352-7534-a58e-8ec2ccdf6160",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "tb-93-brook-joins-the-crew",
+      "referenceId": "019f8b7c-caf0-7330-98a5-3d95f260b578",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Laboon's wounds count: if he keeps ramming for months nobody helps, he can die of them. Crocus records each new scar.",
+    "A vow made to Laboon is remembered by the whale and by Crocus. A crew that breaks it is not welcome at the capes again.",
+    "Mr. 9 and Miss Wednesday carry any story they saw to Whisky Peak. A crew they owe a ride arrives there as guests.",
+    "Brook hears of Laboon only through a real witness; the news does not travel by itself."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "laboon",
+        "referenceId": "01a1ad97-df22-7760-ba4f-bb5a585f4a55",
+        "fileTypeSlug": "character"
+      },
+      "action": "Laboon howls and rams the Red Line; a ship coming down the canal fast sails into his mouth.",
+      "status": "prepared",
+      "condition": "A ship comes down Reverse Mountain while Laboon is awake at the capes.",
+      "consequence": "The ship is swallowed whole and the crew meets Crocus inside, or the ship dodges and meets the whale outside."
+    },
+    {
+      "actor": {
+        "slug": "mr-9",
+        "referenceId": "019f3169-24f6-7d78-95a6-f0dca3fb315a",
+        "fileTypeSlug": "character"
+      },
+      "action": "Mr. 9 and Miss Wednesday harpoon Laboon from their boat, and climb into his stomach to cut meat.",
+      "status": "prepared",
+      "condition": "The two agents are at the capes and nobody has driven them off today.",
+      "consequence": "Crocus fights them; strangers can join, stop or ignore it. Laboon thrashes and the stomach floods. Caught agents beg a ride to Whisky Peak."
+    },
+    {
+      "actor": {
+        "slug": "crocus",
+        "referenceId": "019f285c-8dea-7620-ae93-378ae6fb253c",
+        "fileTypeSlug": "character"
+      },
+      "action": "Crocus tells Laboon's story and the promise, and warns the crew about the Log Pose.",
+      "status": "prepared",
+      "condition": "The crew has helped Laboon or Crocus, or Crocus has watched them long enough to judge them.",
+      "consequence": "The crew knows the promise. If they have no Log Pose, Crocus gives them one."
+    },
+    {
+      "actor": {
+        "slug": "laboon",
+        "referenceId": "01a1ad97-df22-7760-ba4f-bb5a585f4a55",
+        "fileTypeSlug": "character"
+      },
+      "action": "Laboon stops ramming the Red Line because a crew has given him a promise he believes.",
+      "status": "prepared",
+      "condition": "A crew fights or plays with Laboon and makes him a vow to come back, and leaves a sign he will not want to spoil.",
+      "consequence": "Laboon heals slowly and waits in peace. Breaking the vow later is a heavy thing in his eyes."
+    },
+    {
+      "actor": {
+        "slug": "smoker",
+        "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+        "fileTypeSlug": "character"
+      },
+      "action": "Smoker's ship crests Reverse Mountain and comes down to the capes after the crews he chases.",
+      "status": "prepared",
+      "condition": "Smoker pursues a crew that left Loguetown for the Grand Line.",
+      "consequence": "Smoker asks Crocus what passed; Crocus tells him nothing useful. He follows the crews on into the Grand Line."
+    },
+    {
+      "actor": {
+        "slug": "brook",
+        "referenceId": "019f9f64-e39f-7609-b7ac-8919cccc24e0",
+        "fileTypeSlug": "character"
+      },
+      "action": "Brook learns Laboon is alive and still waiting.",
+      "status": "prepared",
+      "condition": "Someone who has been to the capes tells Brook in the Florian Triangle.",
+      "consequence": "Brook's will to live is renewed. If he gets his shadow back he sets out for the capes."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1
+}

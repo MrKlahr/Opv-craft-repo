@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-1bce77735ad7"
+  },
+  "key": "shibo-shibo-wring",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Shibo Shibo: Wring",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e8f072c1-9d56-46db-af66-215111794b69"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 12 + 4 × personal Core Power + ceil(Attack / 2); Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRestore Health equal to the largest damage dealt to a single target, capped at maximum. This does not restore Stamina.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "shibo-shibo-no-mi-wring-wring-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-6dde2da15928",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "drain",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "crush",
+  "description": "She takes hold and twists, and what runs out is what was keeping you upright.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The Shibo Shibo user grabs hold and wrings the target like a towel, squeezing damage out of them — and siphons that vitality back to heal themself.\n\n**How to use it:** Spend your Attack action and 8 Stamina.\n\n**The details:**\n- Target one creature you can reach.\n- Roll d10 + Spirit; the target defends. Ties go to you.\n- Damage: 36 + half your Spirit attack score (round up), minus their Resistance.\n- You heal for the largest amount of damage you dealt to a single target (up to your max Health).\n\n**Good to know:** The drain heals your Health, not your Stamina. This is a single-target attack with built-in lifesteal — great for staying upright while beating someone down. Requires the Shibo Shibo no Mi.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Shibo Shibo no Mi (Wring-Wring Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,125 @@
+{
+  "$craft": {
+    "referenceId": "019fa86c-a787-7824-b374-9fafff989bca",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Aro Aro no Mi (Arrow-Arrow Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3e89b160-b957-4116-b58c-960679028ec5"
+  },
+  "notes": "The Aro Aro no Mi produces arrow-shaped constructs of concentrated kinetic force from any part of the user's body. These are not physical arrows — they are shaped energy that acts like projectiles. At base level, the user fires piercing bolts. With mastery, they can produce homing arrows, binding arrows that pin targets, barrage attacks, and arrows that deliver secondary payloads (poison, explosives, Seastone — if the user prepares them).\n\nWeakness: each arrow costs a small amount of stamina to produce. Barrage attacks are expensive. The arrows travel in straight lines unless guided, and powerful wind or wide-area defenses can deflect them. Seastone payloads are risky — the user must handle the Seastone to load it, which temporarily weakens them. Standard Devil Fruit weaknesses apply (seawater, Seastone, Haki).\n\nAwakening potential: environmental arrow generation — the user can turn parts of the battlefield into 'arrow traps' that fire when triggered, or create arrow-shaped constructs from nearby objects.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "aro-aro-arrow-conversion",
+      "referenceId": "019fae3b-0473-7729-8fa4-09100226e2fe",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "aro-aro-pinning-shot",
+      "referenceId": "019fae3b-0473-7729-8fa4-0c6289499fb4",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "aro-aro-volley",
+      "referenceId": "019fae3b-0473-7729-8fa4-11e0dfcc8368",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Aro Aro no Mi (Arrow-Arrow Fruit) — Paramecia-type. Grants the user the ability to generate and manipulate arrow-shaped kinetic projectiles from any part of their body. These arrows can pierce, bind, home in on targets, or be fired in barrages. The fruit turns the user into a living artillery platform whose precision is limited only by their own perception and stamina. Favored by the God's Knight Gunko, who uses it as her primary combat tool alongside Armament and Observation Haki.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. Conjuring arrows drains stamina, and a volley that misses leaves the user winded and exposed.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Win a fight at range where a single wasted arrow could have cost the whole battle.",
+      "unlocks": "Skill Practiced Flow (Arrow Storm)"
+    },
+    {
+      "tier": 3,
+      "earns": "Make an arrow find a target that should never have been hit — around walls, across decks, through a crowd.",
+      "unlocks": "Skill Curving Strikes (Homing Volley)"
+    },
+    {
+      "tier": 4,
+      "earns": "Turn the ground itself into a weapon — a fight won by placement, not power.",
+      "unlocks": "Skill Deeper Power (Piercing Payloads)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Aro Aro)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Kinetic Arrow"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Arrow Storm",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "curving-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-cd594503ac02",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Homing Volley",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Piercing Payloads",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Aro Aro",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

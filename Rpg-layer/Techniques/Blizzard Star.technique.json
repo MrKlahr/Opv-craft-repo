@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f3eb6-ca6c-72cc-b0bc-84b09c773034"
+  },
+  "key": "blizzard-star",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Blizzard Star",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/60da3385-e3bc-47cd-9844-09e2888e1db8"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nRange: 4 spaces.\n\nOn a successful hit, target is Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "usopp-trick-shots",
+      "referenceId": "019fbf28-3f2b-7353-9b44-a0a808425212",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "ice",
+  "description": "Usopp loads a special pellet packed with compressed Drum Island snow and flash-freezing agents. The ground remains slick for 1 round. Memory: Usopp's slingshot saved the crew at Bighorn; the frozen air of Drum Island inspired this new ammunition.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Usopp fires a pellet of frozen Drum Island snow and flash-freeze agents that bursts and knocks everyone nearby flat.\n\n**How to use it:** Spend your Attack for the turn and 12 Stamina. It bursts in a radius 1 square around a point up to 4 squares away.\n\n**The details:**\n- Roll d10 + Dexterity vs each target's defense. Damage: 35 + your Agility attack score, minus Defense. Min 0.\n- Allies in the blast are hit too.\n- On a hit, targets are knocked Prone (halved move, −1 to defend).\n\n**Good to know:** Stamina is spent even if it misses. The ground stays slick for 1 round. Requires access to Usopp's Trick Shots toolkit.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Usopp — Trick Shots. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 4,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

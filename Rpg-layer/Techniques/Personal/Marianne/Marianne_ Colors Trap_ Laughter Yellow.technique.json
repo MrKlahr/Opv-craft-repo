@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1f3bc-b8a1-709a-9409-f4b028c8d63a"
+  },
+  "key": "marianne-colors-trap-laughter-yellow",
+  "core": "weaken",
+  "haki": false,
+  "mode": "technique",
+  "name": "Marianne: Colors Trap: Laughter Yellow",
+  "owner": {
+    "slug": "miss-goldenweek",
+    "referenceId": "019f33b1-a119-7c84-ab8f-948fa21efa84",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Support Action. Oppose d10 + Intuition against a legal defense; attacker wins ties. On success grant Impaired Accuracy rank 1, Compulsion rank 1 (laughter), totaling 8 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 8. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "none",
+  "description": "Marianne paints a bright yellow swirl and affected targets shake with laughter and struggle to aim.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "impaired-accuracy",
+        "referenceId": "dca442fb-7eb8-5ad6-8627-da1c22640fbd",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    },
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** Marianne paints a bright yellow swirl and affected targets shake with laughter and struggle to aim.\n\n**How to use it:** Your Support action and Stamina.\n\n**The details:**\n- Weaken: Affected targets take -1 to attack rolls. At the start of each even-numbered combat round while affected, each chooses to laugh and lose that round’s Support action or resist and lose 1 Valor.\n- Affects everyone within 1 space of a point beside her; allies in the area are affected too.\n- Lasts until the end of her turn two turns after she uses it.\n",
+  "source_page": 81,
+  "requirements": "Marianne's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "New personal Weaken (19 Nov 2026 review): spends Marianne's unspent Technique Points, level 10.",
+  "minimum_core_power": 8
+}

@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-26d6ba668798"
+  },
+  "key": "franky-radical-beam",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Franky: Radical Beam",
+  "owner": {
+    "slug": "franky",
+    "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Intuition against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Mind + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 9 spaces.\n\nLine: 6 spaces in a straight line from Franky; allies in the line are hit too.\n\nDestruction: objects lose 2 extra durability.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "cyborg-body",
+      "referenceId": "01a1b667-e60f-7438-a24d-90f956f76cc2",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 3
+    },
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 16,
+  "damage_type": "weapon",
+  "damage_type_2": "none",
+  "description": "Franky's new body after the timeskip fires a beam from its chest. First fired on Fish-Man Island.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A long beam from Franky's chest that hits everyone on a line.\n\n**How to use it:** Spend your Attack for the turn and 24 Stamina.\n\n**The details:**\n- Roll d10 + Intuition (Mind); each target rolls to defend. Match or beat them to hit.\n- Damage: 95 + your Mind attack score, minus each target's Resistance.\n- Range: 9 spaces.\n- Line: 6 spaces in a straight line from Franky; allies in the line are hit too.\n- Destruction: objects lose 2 extra durability.\n\n**Good to know:** Allies in the line are hit too. You pay the Stamina even on a miss.",
+  "requirements": "Franky's Cyborg Body after the timeskip; the learned row supplies personal Core Power.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Fish-Man Island), added 3 Dec 2026. Mind (science) against Resistance; damage type weapon (crush): Cyborg Body unlocks no element. Technique Level 22 (Core Power 16, Modifier levels 6), built for Franky at level 22 ([DRE] 887 - Departure from Dressrosa).",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,33 @@
+{
+  "$craft": {
+    "referenceId": "01a1ca74-0041-77f8-8458-78400f358324"
+  },
+  "key": "wallsmasher",
+  "name": "Wallsmasher",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c5cff859-2573-4f7f-a333-bb13a06a58b3"
+  },
+  "action": "",
+  "effect": "When using Wallcrasher, spend an extra 1 Stamina (if paying Stamina) or 5 Health (if paying Health) to treat the barrier as normal ground for movement and destroy it completely, leaving no Rough Terrain.",
+  "season": 3,
+  "special": "You must have the Wallcrasher skill to take this skill. From the Valor Variant Rules V0.2, in use in every game.",
+  "category": "situational",
+  "level_up": "",
+  "description": "Moving through walls allows you to obliterate them entirely.",
+  "plain_words": "**What it does:** Instead of leaving rubble behind, you can demolish a barrier so completely that nothing slows you down.\n\n**How to use it:** While using Wallcrasher, pay the extra cost to flatten the barrier into passable ground.\n\n**The details:**\n- Extra cost: 1 Stamina (when paying Stamina) or 5 Health (when paying Health) on top of Wallcrasher's cost.\n- The barrier counts as normal ground for movement.\n- The barrier is destroyed completely and leaves no Rough Terrain.\n\n**Good to know:** Fixed, 6 SP, from Season 3. You need Wallcrasher first. Best when you want a clean path for the whole crew, not just yourself.",
+  "progression": "Fixed",
+  "availability": "purchasable",
+  "initial_cost": 6,
+  "upgrade_cost": 0,
+  "prerequisites": "Wallcrasher",
+  "requires": {
+    "skills": [
+      {
+        "slug": "wallcrasher",
+        "referenceId": "01a1ca74-0042-73bc-830e-3da26e4d54e4",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": []
+}

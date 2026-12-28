@@ -1,0 +1,140 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-f872-7110-96b2-20af7b528745",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 3 - Morgan Arc — Luffy and Zoro vs Morgan",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b49e126a-cfb3-490d-8cfb-c2574e4ff250"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Record the actual conflict and change of command. A different rescuer, negotiated release, mutiny or defeat of the challengers produces divergence; no automatic recruitment or victory."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "shell-town",
+    "referenceId": "019eb7e7-b61c-7e80-ad52-c98269499d10",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 3,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Luffy frees Zoro, recovers his three swords. Together they defeat Captain Morgan. Koby stands up to Morgan, then enlists in the Marines.",
+  "description": "Luffy frees Zoro and together they defeat Captain Morgan.",
+  "predecessor": {
+    "slug": "eb-3-luffy-and-koby-arrive-at-shell-town",
+    "referenceId": "019f8b77-f85e-7cbc-ba9f-bedca8927f3e",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Luffy frees Zoro, recovers his three swords. Together they defeat Captain Morgan. Koby stands up to Morgan, then enlists in the Marines.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 3,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Record the actual conflict and change of command. A different rescuer, negotiated release, mutiny or defeat of the challengers produces divergence; no automatic recruitment or victory. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [],
+  "causes": [
+    {
+      "condition": "Luffy and Zoro actually gain the means and choose to oppose Morgan in Shell Town; recovering swords requires access to their actual location.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 3 - Morgan Arc — Luffy and Zoro vs Morgan; re-read Monkey D. Luffy, Roronoa Zoro, Captain Morgan, Koby, Helmeppo and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Morgan remains capable of resisting and the branch’s response is resolved from its actual loyalty and orders.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 3 - Morgan Arc — Luffy and Zoro vs Morgan; re-read Monkey D. Luffy, Roronoa Zoro, Captain Morgan, Koby, Helmeppo and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "The conflict is resolved and Morgan actually loses command.",
+      "status": "intact",
+      "evidence": "Check the branch and its officers after the conflict."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "153rd-marine-branch",
+      "referenceId": "019ef118-93ea-737c-ab13-92fe547beb5a",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "headline": "Axe-Hand Morgan lost command of Shell Town",
+  "ends_danger": [
+    "morgans-watch"
+  ],
+  "world_changes": [
+    {
+      "change": "captured",
+      "character": {
+        "slug": "morgan",
+        "referenceId": "019eeba8-329a-7b18-934d-6746b7c3a387",
+        "fileTypeSlug": "character"
+      },
+      "whereabouts": "Arrested by his own Marines in Shell Town and held for transport to Marine HQ."
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "morgan",
+        "referenceId": "019eeba8-329a-7b18-934d-6746b7c3a387",
+        "fileTypeSlug": "character"
+      },
+      "to": "gone"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "eb-3-luffy-and-koby-arrive-at-shell-town",
+      "referenceId": "019f8b77-f85e-7cbc-ba9f-bedca8927f3e",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "eb-3-zoros-30-day-sentence",
+      "referenceId": "019f8b77-f868-70e8-b2da-741a0e326cad",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "zoro",
+      "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "morgan",
+      "referenceId": "019eeba8-329a-7b18-934d-6746b7c3a387",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "zoro",
+      "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "morgan",
+      "referenceId": "019eeba8-329a-7b18-934d-6746b7c3a387",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "koby",
+      "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "helmeppo",
+      "referenceId": "019f058d-16f0-7154-a117-c4b755882530",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

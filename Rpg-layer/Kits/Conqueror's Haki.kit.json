@@ -1,0 +1,139 @@
+{
+  "$craft": {
+    "referenceId": "019f9f17-07af-757b-9436-6ba6e28eb35b",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Conqueror's Haki",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6a624396-9c74-4b73-a19c-875b128ad268"
+  },
+  "notes": "NEVER granted by training or growth — only by authorship. If a character gains this in play it should be a revelation about who they always were, not a purchase.",
+  "access": "awakened",
+  "traits": [],
+  "keywords": [
+    "haki",
+    "conquerors-haki"
+  ],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "conquerors-glare",
+      "referenceId": "019f9f17-07af-757b-9436-5ae97130552c",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "conquerors-haki-burst",
+      "referenceId": "019f09f4-f904-7870-be58-48c229ce1da2",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Haoshoku — the will of a king. It cannot be trained into someone: roughly one in a million is born able to impose their will on others by presence alone, and the weak-willed simply fall down. Those who carry it are the ones the world eventually has to reckon with.",
+  "source_type": "haki-source",
+  "requirements": "Only present if the character's story reveals they were born with it — never granted by training, growth, or purchase. Its awakening is a revelation about who they always were.",
+  "weakness_text": "Cannot be trained, bought, or granted — only revealed. If a character carries it, play must uncover who they always were.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Choose who falls — master the eruption instead of suffering it.",
+      "unlocks": "Skill Flunky Domination; Proficiency (Negotiation) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "A clash that splits the sky — meet another conqueror's will evenly.",
+      "unlocks": "Skill Deeper Power (Conqueror's Coating); Proficiency (Negotiation) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Speak and be obeyed: still a whole battlefield with your will alone.",
+      "unlocks": "Proficiency (Negotiation) +5"
+    }
+  ],
+  "unlocks_limits": [
+    "valor-consumption-limit"
+  ],
+  "unlocks_modifiers": [
+    "intimidating-transformation"
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "intimidate",
+        "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "flunky-domination",
+        "referenceId": "b89cf7e6-3581-59c6-bf15-2ca0eb736030",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Conqueror's Coating",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "conquerors-pressure",
+        "referenceId": "01a2323e-aa89-71e8-8e76-1aef13d0fe6b",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    }
+  ]
+}

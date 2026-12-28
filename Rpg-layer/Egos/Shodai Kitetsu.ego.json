@@ -1,0 +1,192 @@
+{
+  "$craft": {
+    "referenceId": "2a63333b-f5cd-5abe-bfbb-4ef4f1344959",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Shodai Kitetsu",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Long katana",
+      "image": {
+        "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/823fc97f-ad8a-4965-8230-a4632cfd7094"
+      },
+      "awakened": true,
+      "appearance": "A long, lightly curved blade with a flame-shaped temper line beneath a pale-gold four-lobed guard.",
+      "communicates": "feelings",
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "image": {
+        "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f4e70b86-5889-4a4d-8e7b-ec39920ad990"
+      },
+      "notes": "When its bearer takes responsibility for the cost of a dangerous choice, the matron asks whose name belongs on the debt. Around Sandai, both guards can ring once as an optional story cue. The matron, the exchange with Sandai and the awakening are Valor interpretations. The campaign assigns this blade to Nusjuro, whose character sheet describes the identification as implied.",
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-shodai-kitetsu",
+        "referenceId": "b2eba97a-c832-54ff-898e-f23c03764c31",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "An austere silver-haired woman wears an ink-dark kimono with vermilion lining. A gold four-lobed clasp gathers the sash. She holds a closed fan low at her side.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/823fc97f-ad8a-4965-8230-a4632cfd7094"
+  },
+  "notes": "The matron, the exchange with Sandai and the awakening are Valor interpretations. The campaign assigns this blade to Nusjuro, whose character sheet describes the identification as implied.",
+  "value": 0,
+  "origin": "",
+  "rarity": "legendary",
+  "weight": 5,
+  "category": "weapon",
+  "ego_goal": "Find a bearer willing to carry the consequences of a wager in their own name.",
+  "keywords": [
+    "named-blade",
+    "supreme-grade",
+    "ego",
+    "living-item",
+    "long-katana"
+  ],
+  "seastone": false,
+  "valor_use": "At synchronization 0–2 use the Minor package. At 3–5 the Major package replaces it. First Echo opens at synchronization 5.",
+  "appearance": "A long, lightly curved blade with a flame-shaped temper line beneath a pale-gold four-lobed guard.",
+  "armor_form": "none",
+  "armor_type": "none",
+  "base_level": 12,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 12,
+  "techniques": [],
+  "two_handed": true,
+  "active_form": "item",
+  "damage_type": "slash",
+  "description": "A wavering line runs through the steel like banked flame. Its bearer occasionally hears an answering note from a younger blade of the same school.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 117,
+  "weapon_form": "long-arm",
+  "communicates": "feelings",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "long-reach",
+        "referenceId": "41dc8cac-7b10-5b1e-82e2-ec9d874324d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "The guard chills when the price of a choice is being passed to someone else. In human form she asks for a name and can wait a very long time for it.",
+  "ego_techniques": [
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "synchronization": 1
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "quick-stab",
+        "referenceId": "019f9e10-2b02-7609-850f-d94ace9f42c2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "synchronization": 2
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "thrust",
+        "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "synchronization": 4
+    },
+    {
+      "ultimate": true,
+      "technique": {
+        "slug": "shodai-kitetsu-first-echo",
+        "referenceId": "a1a3ca0b-2055-5ccf-af69-3eb999a1595a",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "weapon",
+  "ego_flaw_grants": [],
+  "ego_personality": "A severe matron who likes wagers and insists on knowing who will pay if they go wrong. A bearer who names the price honestly can earn her regard.",
+  "ego_major_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "long-reach",
+        "referenceId": "41dc8cac-7b10-5b1e-82e2-ec9d874324d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "supreme-grade",
+    "cursed",
+    "long-blade",
+    "two-handed"
+  ],
+  "mechanical_notes": "Level 12 Ego. Its intrinsic techniques use the bearer’s actions and Stamina. Ice and Bakotsu powers belong to Nusjuro.",
+  "blade_grade": "supreme",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

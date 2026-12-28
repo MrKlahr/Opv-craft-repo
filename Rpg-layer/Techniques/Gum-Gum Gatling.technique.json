@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f14c9-be16-7c84-bf90-7f3f1f4ab353"
+  },
+  "key": "gum-gum-gatling",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Gum-Gum Gatling",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7a657a23-dcb8-4d8d-b4f9-7ea7c1b66a2a"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 2 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "gomu-gomu-no-mi-rubber-rubber-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-24331c9722d4",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "crush",
+  "description": "Luffy unleashes a relentless storm of rubber punches — fists snapping forward faster than the eye can follow, hammering everything in a wide cone with dozens of blows in the space of one breath. Armor shatters. Walls crack. Wills break. The cumulative impact is devastating — each punch carries the full elastic force of his rubber body amplified to its limit.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Luffy fires a storm of punches that hits everyone in a short strip in front of him, plus a little splash around it.\n\n**How to use it:** Spend your Attack for the turn and 9 Stamina.\n\n**Who it hits:** Everything in a line 2 squares long starting from you, plus 1 square on every side of that line. Careful — friends standing in there get hit too. It can reach flying enemies.\n\n**Did it hit?** Roll a d10 and add your Muscle (your Strength-based roll). Each target rolls to defend. If you match or beat their roll, they're hit.\n\n**How much it hurts:** 35 + your Strength attack score, minus the target's Defense (their armour/toughness). A big hit on a crowd.\n\n**Good to know:** You pay the Stamina even if you miss. Requires the Gum-Gum Fruit — and like all Devil Fruit users, Luffy still can't swim.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Gomu Gomu no Mi (Rubber-Rubber Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

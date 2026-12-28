@@ -1,0 +1,141 @@
+{
+  "$craft": {
+    "referenceId": "019fa38e-eb8d-761f-959d-77311c416ac9",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 74 - Banaro Island - Ace finds Blackbeard",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/05029bc8-4ac8-4951-8b72-e8127ca80890"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve the pursuit’s actual outcome. No automatic Ace capture, town destruction, Government bargain or omniscient Whitebeard response. Mark a meeting elsewhere or a changed outcome as divergence without discarding the established betrayal."
+    }
+  ],
+  "subject": {
+    "slug": "teach",
+    "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "banaro-island",
+    "referenceId": "019f281e-b0f5-7f00-9a6e-6b9979160290",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 74,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): CORRECTION: this file previously fired the murder of Thatch and the founding of the Blackbeard Pirates on day 44. That is wrong. Teach killed Thatch and deserted in 1521, the year BEFORE the voyage begins — which is why Ace's whereabouts on Day 1 already reads 'hunting Marshall D. Teach', why Teach's faction ties are already blackbeard-pirates, and why the Fourth Division has no commander. The Blackbeard Pirates are active from Day 1. What happens here is the end of that pursuit: Ace catches him, and losing this fight is what puts Ace on the scaffold and starts the war at Marineford. Canon places Banaro immediately after Enies Lobby, hence day 74.",
+  "description": "Ace finally corners Marshall D. Teach on Banaro Island. Teach offers him a place; Ace refuses, and the two of them take the town apart. Ace loses, and Teach carries him to the Government as the price of a Warlord seat.",
+  "source_notes": "Original story (canon, not this game): CORRECTION: this file previously fired the murder of Thatch and the founding of the Blackbeard Pirates on day 44. That is wrong. Teach killed Thatch and deserted in 1521, the year BEFORE the voyage begins — which is why Ace's whereabouts on Day 1 already reads 'hunting Marshall D. Teach', why Teach's faction ties are already blackbeard-pirates, and why the Fourth Division has no commander. The Blackbeard Pirates are active from Day 1. What happens here is the end of that pursuit: Ace catches him, and losing this fight is what puts Ace on the scaffold and starts the war at Marineford. Canon places Banaro immediately after Enies Lobby, hence day 74.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 74,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve the pursuit’s actual outcome. No automatic Ace capture, town destruction, Government bargain or omniscient Whitebeard response. Mark a meeting elsewhere or a changed outcome as divergence without discarding the established betrayal. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "teach-waits-for-the-fruit",
+      "referenceId": "01a01412-fd21-7108-9828-7c74a5b122b4",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "causes": [
+    {
+      "condition": "Thatch’s 1521 murder and Teach’s fruit/desertion are historical; Thatch remains dead and Teach is not returned to Whitebeard.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 74 - Banaro Island - Ace finds Blackbeard; re-read Portgas D. Ace, Marshall D. Teach, Thatch and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Ace follows an actual intelligence/travel path that converges with Teach at Banaro or another real location; neither actor is already unavailable or differently committed.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 74 - Banaro Island - Ace finds Blackbeard; re-read Portgas D. Ace, Marshall D. Teach, Thatch and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "The confrontation’s decisions and winner are resolved; capture requires actual defeat/surrender and secured custody.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 74 - Banaro Island - Ace finds Blackbeard; re-read Portgas D. Ace, Marshall D. Teach, Thatch and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Government handover, Warlord appointment, news reaching Whitebeard and any execution order are separate subsequent acts.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 74 - Banaro Island - Ace finds Blackbeard; re-read Portgas D. Ace, Marshall D. Teach, Thatch and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "blackbeard-pirates",
+      "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "whitebeard-pirates",
+      "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "headline": "A pirate duel tore apart a town on Banaro Island",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "ace",
+        "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+        "fileTypeSlug": "character"
+      },
+      "to": "Impel Down"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "ace",
+      "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "teach",
+      "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "ace",
+      "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "burgess",
+      "referenceId": "019f9f64-e39f-7609-b7ad-01deeebed8bf",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "augur",
+      "referenceId": "019f4fcf-a9f0-77a8-bf6d-effd858309d4",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "laffitte",
+      "referenceId": "019f9f64-e39f-7609-b7ad-3be574e7dc2d",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "doc-q",
+      "referenceId": "019f4fcf-aa03-7194-a99a-d9f228a0a266",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

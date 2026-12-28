@@ -1,0 +1,277 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-bbab-73a0-9228-435f0aa47062",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 30 - Arlong Park falls",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/30b90553-f42b-4945-b39f-d7fed970f345"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve actual liberation or defeat. Nami’s savings are seized only through the separate search branch; being near payment never locates them. No guaranteed Luffy victory or permanent loss of money."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "arlong-park",
+    "referenceId": "019ef5e4-36b6-76dc-ba8e-30cb6a047bf5",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 30,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Luffy destroys Arlong Park. The fish-man's tyranny over Cocoyasi Village ends. Nami is free. She joins the Straw Hats fully — as their navigator.",
+  "predecessor": {
+    "slug": "eb-28-arlong-park-the-fish-man-stronghold",
+    "referenceId": "019f8b77-bbb7-7ad4-bb3d-fb903447e84a",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Luffy destroys Arlong Park. The fish-man's tyranny over Cocoyasi Village ends. Nami is free. She joins the Straw Hats fully — as their navigator.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 30,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve actual liberation or defeat. Nami’s savings are seized only through the separate search branch; being near payment never locates them. No guaranteed Luffy victory or permanent loss of money. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [],
+  "causes": [
+    {
+      "condition": "Arlong retains an occupation that available opponents actually challenge by force, exposure, negotiation or another feasible route.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 30 - Arlong Park falls; re-read Arlong, Nami, Nezumi, Nojiko, Genzo, Monkey D. Luffy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Those opponents reach the actual stronghold or other means of control and resolve its defenders, bribed protection and retaliation.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 30 - Arlong Park falls; re-read Arlong, Nami, Nezumi, Nojiko, Genzo, Monkey D. Luffy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Arlong’s control and collection cease in practice; Nami’s later affiliation is a separate chosen decision.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 30 - Arlong Park falls; re-read Arlong, Nami, Nezumi, Nojiko, Genzo, Monkey D. Luffy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "arlong-pirates",
+      "referenceId": "019f09fd-4003-7514-8fbb-ca75ffd34b16",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Arlong Park falls and Cocoyasi Village is free of Arlong's rule.",
+  "headline": "Arlong Park fell, and Cocoyasi Village shook off Arlong's rule",
+  "ends_danger": [
+    "arlong"
+  ],
+  "world_changes": [
+    {
+      "change": "captured",
+      "character": {
+        "slug": "arlong",
+        "referenceId": "019f09fb-6154-7918-8653-986fd28273a5",
+        "fileTypeSlug": "character"
+      },
+      "whereabouts": "Beaten by Luffy, arrested by the Marines and sent to Impel Down."
+    },
+    {
+      "change": "faction_falls",
+      "faction": {
+        "slug": "arlong-pirates",
+        "referenceId": "019f09fd-4003-7514-8fbb-ca75ffd34b16",
+        "fileTypeSlug": "faction"
+      },
+      "faction_status": "disbanded"
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "level": 8,
+      "why": "Canon crew growth (Arlong Park falls).",
+      "moves": [
+        {
+          "technique": {
+            "slug": "gum-gum-gatling",
+            "referenceId": "019f14c9-be16-7c84-bf90-7f3f1f4ab353",
+            "fileTypeSlug": "technique"
+          }
+        }
+      ]
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "zoro",
+        "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+        "fileTypeSlug": "character"
+      },
+      "level": 9,
+      "why": "Canon crew growth (Arlong Park falls).",
+      "moves": [
+        {
+          "technique": {
+            "slug": "santoryu-tora-gari",
+            "referenceId": "01a23950-246b-774b-a1a6-7608dfcf3cc3",
+            "fileTypeSlug": "technique"
+          },
+          "replaces": {
+            "slug": "nitoryu-taki-nashi",
+            "referenceId": "019f0018-9f2a-72c0-89b1-c8f1ff193c22",
+            "fileTypeSlug": "technique"
+          }
+        }
+      ]
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "nami",
+        "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+        "fileTypeSlug": "character"
+      },
+      "level": 5,
+      "why": "Canon crew growth (Arlong Park falls)."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "usopp",
+        "referenceId": "019f139f-b33f-7bfc-aa8b-684d47d1f581",
+        "fileTypeSlug": "character"
+      },
+      "level": 5,
+      "why": "Canon crew growth (Arlong Park falls).",
+      "moves": [
+        {
+          "technique": {
+            "slug": "smoke-star",
+            "referenceId": "019f1365-0f95-76e4-b45b-8c429c21eddf",
+            "fileTypeSlug": "technique"
+          }
+        },
+        {
+          "technique": {
+            "slug": "usopp-hammer",
+            "referenceId": "01a23950-246b-774b-a1a6-7c30c9d315db",
+            "fileTypeSlug": "technique"
+          }
+        },
+        {
+          "technique": {
+            "slug": "exploding-star",
+            "referenceId": "01a23950-246b-774b-a1a6-086162ec586a",
+            "fileTypeSlug": "technique"
+          }
+        }
+      ]
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "sanji",
+        "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+        "fileTypeSlug": "character"
+      },
+      "level": 8,
+      "why": "Canon crew growth (Arlong Park falls)."
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "arlong",
+        "referenceId": "019f09fb-6154-7918-8653-986fd28273a5",
+        "fileTypeSlug": "character"
+      },
+      "to": "gone"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "kuroobi",
+        "referenceId": "019f09fb-89f9-70b4-99bc-dd0a1da40f2f",
+        "fileTypeSlug": "character"
+      },
+      "to": "gone"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "chew",
+        "referenceId": "019f09fb-abef-70d0-8c1d-405601d7b002",
+        "fileTypeSlug": "character"
+      },
+      "to": "gone"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "hatchan",
+        "referenceId": "019f09fb-dcb6-7830-be95-968bcfae76c2",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: East Blue"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "eb-28-arlong-park-the-fish-man-stronghold",
+      "referenceId": "019f8b77-bbb7-7ad4-bb3d-fb903447e84a",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "eb-24-namis-betrayal",
+      "referenceId": "019f8b77-bb8e-7460-8809-50bfb4b10b1d",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "arlong",
+      "referenceId": "019f09fb-6154-7918-8653-986fd28273a5",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "arlong",
+      "referenceId": "019f09fb-6154-7918-8653-986fd28273a5",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "nami",
+      "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "nezumi",
+      "referenceId": "019f09fc-06cc-7e60-a900-19c0b56b3d6a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "nojiko",
+      "referenceId": "019f1367-7e8d-7af8-9b42-a04139ba3d0d",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "genzo",
+      "referenceId": "019f1367-92bf-7b7c-937d-cb3a774c09f2",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

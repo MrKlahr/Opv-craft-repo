@@ -1,0 +1,115 @@
+{
+  "$craft": {
+    "referenceId": "019fbf28-3f2b-7353-9b44-7ed59d974b41",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Dorry — Giant Warrior",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d2d3d973-001d-4540-a186-711023479818"
+  },
+  "notes": "",
+  "access": "heritage",
+  "traits": [],
+  "keywords": [],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "giant-sword-slash",
+      "referenceId": "019f34ed-65f2-7b3c-800f-8801f81e4c01",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "An Elbaf warrior's swordwork at giant scale, where reach and mass do most of the work and a hundred years of practice does the rest.",
+  "source_type": "fighting-style",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style.",
+  "weakness_text": "Stamina-hungry at scale: a hundred years of swordwork isn't the cost — the load is. Every giant swing commits the whole body, and a swing that misses is a moment of total exposure. Sustained duels drain hard, and the −8 maximum Stamina from the granted Flaw reflects it.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Lay low an opponent by reach and mass alone — the giant's way, no finesse needed.",
+      "unlocks": "Skill Bursting Strikes (Giant's Sweep)"
+    },
+    {
+      "tier": 3,
+      "earns": "Fight as Elbaf was meant to — before an honoured audience, one exchange deciding it.",
+      "unlocks": "Skill Duel"
+    },
+    {
+      "tier": 4,
+      "earns": "Land a blow that would fell a warship — Elbaf strength made undeniable.",
+      "unlocks": "Skill Deeper Power (Giant Muscle)"
+    },
+    {
+      "tier": 5,
+      "earns": "Be honoured by a hundred years of Elbaf — a warrior other warriors toast.",
+      "unlocks": "Skill Style Mastery (Dorry — Giant Warrior)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Elbaf Tempo"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bursting-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-bc810d59e072",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Giant's Sweep",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "duel",
+        "referenceId": "0a1e9e68-117a-5039-ab15-15b2bc225c7e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Giant Muscle",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Dorry — Giant Warrior",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "lack-of-control",
+        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "launching-attack"
+  ]
+}

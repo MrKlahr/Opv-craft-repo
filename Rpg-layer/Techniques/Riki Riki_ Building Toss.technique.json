@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "01a28602-01e8-7584-a77f-6b7c027bc341"
+  },
+  "key": "riki-riki-building-toss",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Riki Riki: Building Toss",
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "riki-riki-no-mi-power-power-fruit",
+      "referenceId": "01a2330e-1a94-7189-bf7f-18e06b88fb0d",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "crush",
+  "description": "The user tears up whatever is biggest and closest (a house, a mast, a moored boat) and throws it into the enemy's ranks.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You rip up something huge, a building, a mast or a boat, and hurl it at the enemy. Everyone where it lands is hit.\n\n**How to use it:** Spend your Attack action. Costs Stamina (paid even on a miss).\n\n**The details:**\n- Target a point up to 4 squares away; everyone within 1 square of it is a target, allies too.\n- Roll d10 + Muscle vs. each target; damage 30 + your Strength attack score, minus their Defense.\n\n**Good to know:** Requires the Power-Power Fruit. Keep your friends out of the landing zone.",
+  "requirements": "Requires actual access to Riki Riki no Mi (Power-Power Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 4,
+  "catalogue_role": "template",
+  "adaptation_notes": "Catalogue design for the Power-Power Fruit. Valor's Strength Attack covers large thrown weapons, so the throw stays a Strength move: Ranged Technique 2 (4 spaces for a Strength move) and Blast Radius 1. No canon move name is known; the name says what it does.",
+  "minimum_core_power": 1
+}

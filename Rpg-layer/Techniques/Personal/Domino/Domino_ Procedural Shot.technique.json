@@ -1,0 +1,49 @@
+{
+  "$craft": {
+    "referenceId": "01a1f047-603f-77a8-a5ce-30967d4fb9d0"
+  },
+  "key": "domino-procedural-shot",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Domino: Procedural Shot",
+  "owner": {
+    "slug": "domino",
+    "referenceId": "25e1a83e-b4a9-53c1-bfd4-96b2e79729e9",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nHits up to 3 targets.\n\n+2 to the attack roll.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 15,
+  "damage_type": "pierce",
+  "description": "Domino fires her rifle in cool, measured shots, one per intruder, exactly as procedure demands.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Domino fires her rifle in cool, measured shots, one per intruder, exactly as procedure demands.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Hits up to 3 enemies within 4 spaces, +2 to hit.\n- Range: 4 spaces.\n- Hits up to 3 targets.\n- +2 to the attack roll.\n",
+  "source_page": 80,
+  "requirements": "Domino's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Personal Technique replacing Valor Ranged Shot (18 Nov 2026). Same Technique level (21); Core Power paid for the effects.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8a1d13da-398d-4878-a937-4742d2a55b90"
+  }
+}

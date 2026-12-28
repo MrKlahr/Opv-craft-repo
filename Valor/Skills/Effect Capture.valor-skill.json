@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "ef2de6a2-f4d3-56f1-aed7-5a776617bfdb"
+  },
+  "key": "effect-capture",
+  "name": "Effect Capture",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/458b50dd-83e8-4efa-b483-dbc00714322d"
+  },
+  "action": "Support",
+  "effect": "Expend 5 Stamina and make an opposed Intuition or Aura roll against any target within 5 spaces of your location. If you succeed, you gain control of one Attack Node, Portal, Refraction Point, Boost, Weaken, or Persistent Effect that they created.",
+  "season": 2,
+  "special": "In the case of a Boost effect, you transfer the effect from the target to yourself. In the case of a Weaken effect, you transfer the effect from the original target to the enemy who created it. If targeting an Ultimate ability, the owner of the Ultimate Technique gains +5 to their roll",
+  "category": "active",
+  "level_up": "",
+  "description": "You can wrest control of an effect on the field from its creator.",
+  "plain_words": "**What it does:** You seize control of something an enemy set down on the field and make it work for you instead of them.\n\n**How to use it:** Support action. Costs 5 Stamina. Pick a target effect within 5 spaces.\n\n**The details:**\n- Roll d10 + Intuition or Aura; whoever created the effect rolls to defend.\n- On success, you take control of one Attack Node, Portal, Refraction Point, Boost, Weaken, or persistent effect they made.\n- A Boost shifts off its owner onto you; a Weaken shifts off its target onto the enemy who created it.\n\n**Good to know:** If the effect is someone else's Ultimate technique, its owner gets +5 on their roll against you. Ask the GM how it works in your case.",
+  "in_play": "GM's call: 5 Stamina and an opposed roll take over a foe's Boost, Weaken or Node.",
+  "progression": "Fixed",
+  "source_page": 50,
+  "availability": "purchasable",
+  "initial_cost": 4,
+  "upgrade_cost": 0,
+  "prerequisites": "",
+  "stat_adjustments": [],
+  "requires": {
+    "kits": [
+      {
+        "slug": "dial-user",
+        "referenceId": "01a1b667-68f9-7548-9c82-5cbc576a6e47",
+        "fileTypeSlug": "kit"
+      }
+    ]
+  }
+}

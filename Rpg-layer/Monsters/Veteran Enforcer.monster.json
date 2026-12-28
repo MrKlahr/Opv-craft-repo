@@ -1,0 +1,69 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd39-1b886934ff7a"
+  },
+  "haki": false,
+  "name": "Veteran Enforcer",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/de801ab1-a70d-4362-8c46-a777df83d40a",
+    "generation": {
+      "prompt": "A pair of veteran enforcers charge through smoke and rubble, the broad-shouldered leader dominating the foreground as he swings a heavy iron cudgel toward the viewer. His weather-beaten face is calm and cruel, jaw set beneath a scarred brow; battered leather coat, dented shoulder guards, wrapped fists, and mismatched pieces of practical armor suggest years of hard fighting. A second hardened bruiser follows close behind, raising a club through drifting dust. Their gear is generic and faction-free, worn rather than ornate. Frame the leader in a dynamic low-angle three-quarter action pose, cudgel foreshortened toward camera, with the companion visible behind him. Dark ruined dockside at night, scattered embers and debris, strong warm light catching their faces and weapon edges against cool blue-black shadows. Premium pirate-adventure anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte materials, crisp silhouettes, subtle impact sparks, cinematic directional lighting, moody dark edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 13,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Caribou Pirate.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Calm, cruel and patient. Picks the weakest target to make an example of. Does not run from a fair fight, and reports back when it turns.",
+  "keywords": [
+    "generic",
+    "enforcer",
+    "collector",
+    "underworld",
+    "veteran"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "veteran-enforcer-enforcers-lesson",
+        "referenceId": "01a20de4-9979-77fd-8511-4222b5c77113",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 12,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Nameless hardened muscle found in any sea, Grand Line and New World included: a warlord's low enforcers, an underworld broker's collectors, veteran deserters. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 2,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "crush"
+}

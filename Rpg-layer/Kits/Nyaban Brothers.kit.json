@@ -1,0 +1,124 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec7-927a-74fc-937b-40f34efefdd4",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Nyaban Brothers",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/0219e5dc-e639-4211-bad4-a34c16488f76"
+  },
+  "notes": "The crossfire requires both brothers conscious and in the fight. Drop one and the other loses half his threat.",
+  "access": "trained",
+  "traits": [],
+  "keywords": [
+    "nyaban"
+  ],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "nyaban-brothers-crossfire",
+      "referenceId": "019f1420-13c4-7bec-a5d6-3ce886418b3f",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "The paired cat-fighting of Sham and Buchi — one lean and quick, one huge and heavy, both wearing steel claws. Apart they are nuisances. Together they cross their attacks so an opponent who evades the fast one steps into the fat one, and neither has ever learned to fight alone.",
+  "source_type": "fighting-style",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style.",
+  "weakness_text": "The pair thrive only as a pair: the whole art is the crossed attack, and a Nyaban alone has never learned how to fight. Overcommitting to the crossfire leaves both bodies lunging after the same target, and the bouts drain hard — the −8 maximum Stamina from the granted Flaw reflects it.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Make the crossfire so tight an evade of the fast brother lands in the fat one.",
+      "unlocks": "Skill Spreading Strikes (Crossed Claws)"
+    },
+    {
+      "tier": 3,
+      "earns": "Commit both bodies as one and leave an enemy no way to escape either.",
+      "unlocks": "Skill Team Tactics"
+    },
+    {
+      "tier": 4,
+      "earns": "Drop an opponent who outmatched either brother — the pair beating a better fighter.",
+      "unlocks": "Skill Deeper Power (Deep Claws)"
+    },
+    {
+      "tier": 5,
+      "earns": "Fight so in step the pair moves as a single cat — and win.",
+      "unlocks": "Skill Style Mastery (Nyaban Brothers)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Paired Rhythm"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Crossed Claws",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "team-tactics",
+        "referenceId": "49d2ecf2-f485-51ec-a777-dae97d62c5f7",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Deep Claws",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Nyaban Brothers",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "lack-of-control",
+        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_limits": [
+    "team-limit"
+  ],
+  "unlocks_modifiers": [
+    "launching-attack",
+    "quick-summon"
+  ],
+  "unlocks_cores": [
+    "summoning"
+  ]
+}

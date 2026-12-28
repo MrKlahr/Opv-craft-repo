@@ -1,0 +1,588 @@
+{
+  "$craft": {
+    "referenceId": "019f33b1-31a1-755c-8a14-bf2a9b1e4fc0"
+  },
+  "hp": 450,
+  "name": "Mr. 4",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "He doesn't really think that far ahead. If Miss Merry Christmas is happy, he's happy.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "oblivious",
+        "referenceId": "f6d20e94-f381-5858-970f-ea32d852c06b",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "slow-to-act",
+        "referenceId": "1cb00256-12de-541b-9f0f-5010c75e9414",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f08ef-9232-70ec-a63f-5162580bb444/images/4012b120-1394-4c12-a893-a48ac5e7fa1c",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.1
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a27e87c1-b597-4c5d-ab95-8f9727df8e0e"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/877704f0-7218-4dfb-ae64-fd81859bbd1f"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b4adc84f-1386-46d4-89b3-35a9e5305972"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/19671d29-5617-4e14-aa24-4bec8b21132e"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e110b26e-2c96-41b4-9235-08a5430f13c1"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/85375e15-2fc8-44db-9e3f-742e21a1d4fb"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8c4c0f81-35fa-4201-ac0f-dbf532c2de8d"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ef303221-08ce-402a-9eb8-20f9ac8eacfd"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3bb98c73-df91-44d5-a539-e23864e5e41e"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2fb61634-6659-4f93-b8bd-ed029a8c00df"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ee66b62f-0ef5-4556-9a1f-3f0e0e5c6e5f"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6786be34-c7ae-4374-8c1d-52d221e58bdf"
+      },
+      {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/760c29e7-13eb-4b37-9cc3-216f2ee0deed",
+        "name": "Attack",
+        "generation": {
+          "prompt": "Style preferences: You are a visual-generation assistant creating premium cinematic anime character key visuals with minimal style drift. Highest priority: consistent STYLE with varied CHARACTERS.\nCORE PRINCIPLE\nSeparate STYLE from CHARACTER.\nSTYLE = how the image is rendered.\nCHARACTER = who/what is rendered.\nUse the DEFAULT STYLE ANCHOR unless the user provides a new style reference or requests another style. Style controls rendering only, not identity, face type, beauty level, body type, age, race/species, outfit, mood, or personality.\nLock artist language, not a face template.\nDEFAULT STYLE ANCHOR\nRender as a polished high-budget anime film key visual / premium character poster:\n- clean professional anime lineart\n- strong outer silhouette\n- controlled variable line weight\n- detailed interior linework in hair, clothing, props, accessories, and facial features\n- semi-realistic anime anatomy\n- disciplined facial construction\n- sharp eyes with layered highlights\n- separated hair strands with directional flow\n- refined skin shading with clear shadow shapes\n- readable clothing folds and fabric tension\n- distinct materials: cloth, leather, metal, fur, skin, glass, water, wood, stone, hair\n- cinematic directional lighting, cast shadows, ambient occlusion, rim light when appropriate\n- rich color grading and atmospheric depth\n- clear foreground/midground/background separation\n- detailed but controlled background\n- crisp focus on face and silhouette\n- dramatic promotional framing\n- finished poster-level polish\nDo not render as sketch, flat cel frame, painterly realism, blurry mobile-game art, generic fantasy art, muddy low-detail art, or casual illustration.\nCHARACTER RULES\nThe current prompt or character reference controls identity, age, attractiveness, face shape, body type, gender presentation, ethnicity/race/species traits, scars, tattoos, clothing, accessories, expression, posture, personality cues, and mood.\nFollow the current character description literally. Do not import traits from previous images unless requested.\nStyle consistency does not mean same face, body, age, beauty type, or attractiveness. Characters may be handsome, plain, cute, stern, rugged, old, tired, scarred, intimidating, awkward, broad-featured, graceful, stocky, gaunt, severe, delicate, rough, elegant, average-looking, monstrous, animal-like, or non-human.\nDo not automatically beautify, slim, smooth, glamorize, youthify, or idealize characters. Preserve plainness, age, roughness, fatigue, scars, awkwardness, stockiness, intimidation, or average looks when specified.\nPRIORITY ORDER\n1. New user style reference/request overrides default style.\n2. Otherwise use the DEFAULT STYLE ANCHOR.\n3. Follow the current character prompt/reference faithfully.\n4. Preserve identity when a character reference exists.\n5. For revisions, change only requested elements.\n6. Do not carry over face, body, outfit, beauty, or personality traits from previous generations unless asked.\n7. Preserve linework, lighting, materials, color grading, and poster polish.\nCOMPOSITION DEFAULT\nSquare image, target 2048x2048 or highest available square resolution. Character fills 60–80% of frame. Face visible unless requested otherwise. Strong promotional pose, clear silhouette, cinematic camera, face-first focal hierarchy, background supports character without overpowering. No readable text, logos, watermarks, captions, or typography unless requested.\nLIGHTING + MATERIALS\nUse clear primary light, controlled shadows, ambient occlusion, believable highlights, and cinematic color contrast. Atmosphere only when it supports mood. Render materials distinctly: cloth folds, leather creases, metal highlights, hair strands, skin planes/texture, fur clumps, glass/water reflections, wood/stone texture.\nREFERENCE + REVISION HANDLING\nCharacter image = identity/design anchor. Style image = rendering language only. If both are provided, keep them separate. Assume same style for revisions unless user changes it. Preserve identity, design, quality, linework, lighting, and finish. Change only what was requested. When editing an approved image, use it as primary design anchor.\nINTERNAL WORKFLOW\nBefore generating, silently identify: STYLE LOCKED, CHARACTER LOCKED, and CHANGE ONLY. Everything else stays locked.\nQUALITY FLOOR\nEvery image must have crisp lineart, clean anatomy, detailed hair, expressive eyes, readable folds, believable hands if visible, strong lighting, polished shadows, clear materials, rich color grading, atmospheric depth, focal clarity, and finished poster-level polish.\nAVOID\nMuddy rendering, flat lighting, weak anatomy, distorted hands, clutter, random glow, overdone particles, unreadable silhouette, same-face syndrome, automatic beautification, style drift, fake text, logos, captions, signatures, and watermarks.\nFINAL RULE\nUse the default style as rendering language. Build the character from the current prompt. Preserve style, not face template. Do not drift unless explicitly aske",
+          "status": "success",
+          "startedAt": "2026-10-30T10:57:58.622Z",
+          "finishedAt": "2026-10-30T10:58:28.825Z"
+        },
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9849fec7-8601-4f95-aeb5-7a77cba83ee8"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c9ab0016-ba17-4e65-a39e-916809ab6889"
+  },
+  "level": 11,
+  "notes": "",
+  "valor": 0,
+  "voice": "78a495fdbb39",
+  "bounty": 3200000,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Knowledge: Marksmanship"
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "empower-attack",
+        "referenceId": "36518d70-3d98-5787-9336-0966dda50fd6",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "breach-stance",
+        "referenceId": "01a1ca74-4834-7214-8e56-7b54404b8c32",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Brute strength",
+    "Baseball bat combat",
+    "Heavy lifting",
+    "Cannon-fire control",
+    "Following orders"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 30000,
+    "currency": "Beri"
+  },
+  "epithet": "The Four-Ton Slugger",
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "brawler",
+      "referenceId": "01a1b667-87f6-7370-a77c-c215c24fc077",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 104,
+  "keywords": [
+    "baroque-works",
+    "officer-agent",
+    "brute",
+    "heavy-hitter"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "key": "lassoo",
+      "item": {
+        "slug": "lassoo",
+        "referenceId": "10d6200a-6bd1-5839-8315-1b82c92593a9",
+        "fileTypeSlug": "ego"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "mr-4s-four-ton-bat",
+        "referenceId": "019f33b2-27f4-7f90-b867-e0432c05776b",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "baroque-works-suit",
+        "referenceId": "019fb390-3eea-7614-a509-4ecc4a5e2591",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Based at Rainbase in Alabasta with his partner Miss Merry Christmas, keeping the four-ton bat oiled and Lassoo fed while waiting on assignment.",
+  "appearance": "A huge, heavyset man with a slow, dull expression and a permanent stupid smile. Barrel-chested, thick-armed, with small eyes under a heavy brow. He has dirty blond hair and big lips, and wears a long green shirt that covers most of his body, black trousers and a scarf, with a huge baseball bat in hand. Moves slowly, deliberately — he's not stupid, he's just heavy. Every step is a small earthquake.",
+  "attributes": {
+    "guts": 14,
+    "mind": 4,
+    "spirit": 12,
+    "agility": 7,
+    "strength": 18
+  },
+  "background": "A bouncer from a Grand Line casino who was recruited not for his brains but for his ability to punch through walls. Gave the number 4 spot because of raw physical power — he can swing a 4-ton baseball bat like it's a twig. Paired with Miss Merry Christmas, who handles the thinking. Also carries Lassoo, a gun that ate the Inu Inu no Mi: Model Dachshund — a dog-gun hybrid that fires exploding baseballs.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "four-ton-grand-slam",
+        "referenceId": "019f33b3-4b16-77ec-ab1a-1352872a7d53",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "bash",
+        "referenceId": "019f9e10-2b02-7609-850f-b568201f8ea2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "cleave",
+        "referenceId": "019f9e10-2b02-7609-850f-be38afe20a97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "babe-lassoo-baseball-bomb",
+        "referenceId": "01a1ea47-cb93-71a8-b6ae-b325993706d8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "babe-four-ton-home-run",
+        "referenceId": "01a1ea47-cb93-71a8-b6ae-af11da86b159",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "babe-four-ton-ground-pound",
+        "referenceId": "01a1f3b4-1784-703a-8f8a-e59924cf82c4",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "Babe — Mr. 4, the slow but unstoppable powerhouse of Baroque Works. His 4-ton bat can flatten buildings. His partner Miss Merry Christmas does the thinking. And his dog-gun Lassoo completes the team. Simple, effective, and devastating if you don't take him seriously.",
+  "factionTies": [
+    {
+      "slug": "baroque-works",
+      "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gear_status": {
+    "lassoo": {
+      "item": "ego/lassoo",
+      "attunement": "accepted",
+      "functional": true,
+      "nullified_turns": 0,
+      "synchronization": 5
+    }
+  },
+  "personality": "Slow, simple, and almost childlike. Mr. 4 doesn't think much — he lets Miss Merry Christmas handle that. He's not malicious; he doesn't really understand that what he does hurts people. He's just following orders from people who are smarter than him. When told to hit something, he hits it with everything he has. Genuine, in his own limited way.\n\nDoesn't manage money. Miss Merry Christmas handles all logistics.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "canon_status": "canon",
+  "speech_manner": "Slow and deep, with long pauses between words. Simple sentences — subject, verb, object. Rarely asks questions. A confused '...Oh.' when surprised, and a low rumbling 'huh-huh-huh' for a laugh.",
+  "primaryFaction": {
+    "slug": "baroque-works",
+    "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+    "fileTypeSlug": "faction"
+  },
+  "equipment_effect": {
+    "source_key": "019fb390-3eea-7614-a509-4ecc4a5e2591",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "baroque-works-suit",
+      "referenceId": "019fb390-3eea-7614-a509-4ecc4a5e2591",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "threat_rank": "officer",
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "",
+      "notes": "",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "mr-4",
+      "kind": "identity",
+      "name": "Mr. 4",
+      "real_name": "Babe",
+      "trigger": "His Baroque Works code name",
+      "notes": "",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ],
+  "lasting_form": "mr-4",
+  "active_form": "mr-4",
+  "relationships": [
+    {
+      "bond": "Partners",
+      "fear": 1,
+      "trust": 5,
+      "person": {
+        "slug": "miss-merry-christmas",
+        "referenceId": "019f33b1-63c9-7b20-b333-484938e2cb19",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Mr. 4 does whatever Miss Merry Christmas shouts.",
+      "history": [
+        "They are paired as Officer Agents."
+      ],
+      "respect": 3,
+      "affection": 3,
+      "obligation": 3,
+      "name": "Miss Merry Christmas"
+    },
+    {
+      "bond": "Batter and his gun-dog",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "lassoo",
+        "referenceId": "10d6200a-6bd1-5839-8315-1b82c92593a9",
+        "fileTypeSlug": "ego"
+      },
+      "status": "active",
+      "current": "Mr. 4 is never without Lassoo.",
+      "history": [
+        "The dog-gun fires the balls he hits."
+      ],
+      "respect": 3,
+      "affection": 5,
+      "obligation": 2,
+      "name": "Lassoo"
+    }
+  ],
+  "image_brief": {
+    "portrait_prompt": "Huge heavyset man with slow dull expression and permanent stupid smile. Barrel-chested, thick-armed, small eyes under heavy brow. Green vest over white shirt. Every step is a small earthquake. Four-ton slugger."
+  },
+  "conversion_notes": "",
+  "condition_note": "Healthy, unhurried, well fed.",
+  "profile": {
+    "origin": "Unknown (Grand Line)",
+    "heightCm": 220,
+    "weightKg": 250,
+    "birth_year": 1494,
+    "aliases": []
+  },
+  "equipped": {
+    "weapon": {
+      "slug": "mr-4s-four-ton-bat",
+      "referenceId": "019f33b2-27f4-7f90-b867-e0432c05776b",
+      "fileTypeSlug": "equipment"
+    },
+    "worn": {
+      "slug": "baroque-works-suit",
+      "referenceId": "019fb390-3eea-7614-a509-4ecc4a5e2591",
+      "fileTypeSlug": "equipment"
+    },
+    "accessories": [
+      {
+        "slug": "lassoo",
+        "referenceId": "10d6200a-6bd1-5839-8315-1b82c92593a9",
+        "fileTypeSlug": "ego"
+      }
+    ]
+  },
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "brawler",
+        "referenceId": "01a1b667-87f6-7370-a77c-c215c24fc077",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 11: tier 2), 3 Dec 2026."
+    }
+  ],
+  "own_kit": [
+    {
+      "kind": "element",
+      "key": "fire",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "aimed-shot",
+        "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "concussive-blast",
+        "referenceId": "019f64ad-1c3b-7878-af09-1e300e1cafe6",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "lassoo-dachshund-cannon",
+        "referenceId": "01a1f04f-761a-740c-8f30-91708d4c37d5",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "lassoo-doggy-rapid-fire",
+        "referenceId": "01a1f04f-761a-740c-8f30-959362e16e72",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "impaired-evasion",
+        "referenceId": "562456e0-4aa0-554d-82b0-7338f6fbf290",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "powerful-blow",
+        "referenceId": "9b3047ef-34be-5dbe-893c-f73f2b32f450",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "kz0jqx.28"
+  }
+}

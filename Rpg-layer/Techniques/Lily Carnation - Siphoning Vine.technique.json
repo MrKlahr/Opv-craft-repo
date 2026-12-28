@@ -1,0 +1,49 @@
+{
+  "$craft": {
+    "referenceId": "f9365a49-2507-5645-8c17-94b5e1eefa87"
+  },
+  "key": "lily-carnation-siphoning-vine",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Lily Carnation - Siphoning Vine",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a414e8d5-e65c-47c2-bb01-e5a635ca9822"
+  },
+  "effect": "Attack Action. Damage Core Power 8 + Ranged Technique 2 (+2) + Reposition 1 (+1) + Drain (+0) gives Technique level 11. Base cost is 13 Stamina; Pull Limit reduces it by 1, for 12 Stamina. Target one visible enemy within 4 spaces of any square occupied by the acting Lily; Strength Ranged Technique supplies 2 spaces per rank. Roll d10 + Muscle, including the Master +1, Increased Size and other applicable roll adjustments, against the target's permitted matching or substituted Active Attribute. Drain replaces normal Damage Core damage with 12 + 4 x personal Core Power + ceil(Strength Attack / 2). Strength Attack is 3 x (Strength + Level), plus purchased Attack adjustments under the campaign Master ruling. Subtract the target's Defense from normal physical damage, to a minimum of zero. After resolving damage, restore Lily's Health by the actual largest damage inflicted on a single target, capped at its current maximum Health. Reposition 1 can move a hit target up to 3 spaces, but every space must bring it closer to Lily. Apply the printed collision rules. This does not resurrect anyone, steal a player's identity or bypass the opposed hit.\n\nUse the acting participant's learned Core Power and current purchased effects. Spend the activation cost once, including a miss; keep all ongoing effects and expenditures on that participant, not the shared definition. Ordinary opposed ties favor the aggressor.",
+  "limits": [
+    {
+      "key": "pull-limit",
+      "rank": 1,
+      "condition": "Every space of Reposition movement must bring the target closer to Lily Carnation.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "reposition",
+      "rank": 1
+    },
+    {
+      "key": "drain",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "earth",
+  "description": "A root slips through the broken ground and hooks into a living silhouette. The huge plant drinks from the wound, drawing its captive toward the rest of its mass.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A root hooks into a living enemy, drinks from the wound, and drags them closer to the plant.\n\n**How to use it:** Spend your Attack action and 12 Stamina.\n\n**The details:**\n- Target one visible enemy within 4 squares; roll d10 + Muscle vs. their defense.\n- Damage: 44 + half your Strength attack score, minus their Defense (uses the Drain formula, lower than normal).\n- After damage, you heal the actual amount dealt to one target, capped at your max Health.\n- Then nudge the hit target up to 3 spaces — every space must bring them closer to you.\n\n**Good to know:** This trade-off trades raw damage for life steal plus repositioning, and dragged targets can trigger collision rules. Pay Stamina even on a miss. Boss move, named body required.",
+  "source_page": 80,
+  "requirements": "Requires the specific named boss body and this personally learned Technique. A Source, narrative description or visible appendage does not grant an extra activation.",
+  "skill_grants": [],
+  "minimum_level": 13,
+  "adaptation_notes": "Authored One Piece boss adaptation using printed Valor V4.2 Cores, Modifiers and Limits, not an official named-monster statistic. Apply the complete Master NPC package and the project's declared interpretation of Master Attack.",
+  "minimum_core_power": 8
+}

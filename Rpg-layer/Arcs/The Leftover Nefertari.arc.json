@@ -1,0 +1,95 @@
+{
+  "$craft": {
+    "referenceId": "019fb54b-ee0e-77b9-875b-08304afaa274",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "The Leftover Nefertari",
+  "notes": "OPENING ARC for the Nefertari campaign.\n\nTHE FACTIONS ARE THE ENGINE. Baroque Works is hostile to the crown and patron of the rebels; the crown is wary of both; the Rebel Army does not yet know it was built. That triangle drives the arc without further authoring.\n\nBEATS ARE REACHABLE FROM DAY 1. The opening is inside Alubarna Palace, where Naja already is. Nothing requires her to leave the walls before the story gives her a reason.\n\nWHAT THIS ARC MUST NOT DO: name Crocodile as Mr. 0, or reveal that Vivi is Miss Wednesday at Whisky Peak. Naja knows neither. Crocodile is on `characters` because he is the arc's subject, not because he should appear early. He is the answer at the end of the fourth beat, and he first arrives as \"the man who owns Rain Dinners\" long before he arrives as a Warlord.\n\nGROWTH: `growth_awarded_turn` stays null until the arc resolves.\n\nTHROUGH-LINE: The crown is not the enemy of Alabasta — Baroque Works is, and its head (Crocodile) is offstage. Beginning: Alubarna Palace, Day 1, drought year three, with the palace insulated from its own country's collapse. Middle: Naja pulls the one thread nobody will discuss — where Vivi actually went — and follows it out of the palace walls and toward Baroque Works' cells. Turn: the truth becomes provable (a name, a dispatch, a witness), and the question changes from \"what is happening\" to \"what do we do with what we know.\"\n\nUNRESOLVED OPEN QUESTIONS, kept deliberately open: who Mr. 0 is (unsettled until proof is found and believed); whether the crown can act before Alubarna falls; whether Vivi comes home; whether the rebellion is broken or turned. The Arc does not answer these — it hands them, still open, to the players' choices.\n\nThis is prepared campaign material, not the active Arc of every new Game.",
+  "scale": "major",
+  "status": "prepared",
+  "weight": "major",
+  "premise": "Alabasta, year 1522: the third year without rain. The southern towns are walking north, confidence in King Cobra is collapsing, Vivi has been absent from court for two years, and small inconsistencies in palace records point toward a hidden hand the crown cannot yet identify.",
+  "summary": "Day 1. The southern towns are walking north. King Cobra rules a country roughly two weeks from deciding he is its enemy, and cannot prove otherwise. Baroque Works is manufacturing the rebellion from behind a casino in Rainbase; the crown knows a hidden hand exists but not whose. Vivi has been gone two years on what the court calls a diplomatic posting.",
+  "factions": [
+    {
+      "slug": "baroque-works",
+      "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "alabasta-royal-family",
+      "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "rebel-army",
+      "referenceId": "019f4744-83d8-70d4-8d42-05136316009c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "location": {
+    "slug": "alubarna-palace",
+    "referenceId": "019f4bd0-ec97-7a90-807d-111bc0803bf6",
+    "fileTypeSlug": "location"
+  },
+  "question": "What is actually happening to Alabasta, who is doing it, and what changes when the truth becomes provable?",
+  "template": true,
+  "locations": [
+    {
+      "slug": "alubarna-palace",
+      "referenceId": "019f4bd0-ec97-7a90-807d-111bc0803bf6",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "adventures": [
+    {
+      "slug": "the-leftover-nefertari-palace-anomalies",
+      "referenceId": "a948a799-0f77-5fb0-82bf-f1331c8937e2",
+      "fileTypeSlug": "adventure"
+    },
+    {
+      "slug": "the-drought-crocodile-sells",
+      "referenceId": "01a01413-2919-74a0-bb50-48696523ec3b",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "characters": [
+    {
+      "slug": "naja",
+      "referenceId": "019fb310-ead7-72eb-849a-ad7fce0dc926",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "cobra",
+      "referenceId": "019f4742-fa6e-7724-b4c5-6ca5d4257c7f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "pell",
+      "referenceId": "019f4749-cebc-7c10-8b7e-1c42c37b61cd",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "chaka",
+      "referenceId": "019f474a-1592-70b8-8a9a-a3fec547549e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-8",
+      "referenceId": "019f331b-50a5-7858-9ca2-4f4e439fd915",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "crocodile",
+      "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "description": "Alabasta, year 1522, the third year without rain. A fourteen-year-old second child who was given to the Royal Guard because the throne already had an heir starts pulling on the one thread nobody in the palace will discuss: where her sister went, and why the rain stopped everywhere but Nanohana in the same year.\n\nThe question this chapter asks: WHAT IS ACTUALLY HAPPENING TO ALABASTA, AND WHO IS DOING IT? Naja is the only person in the palace both curious enough to ask and unimportant enough that nobody thinks to stop her.",
+  "currentSituation": "Campaign template only. Instantiate or select an Arc for the chosen Game at startup.",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/669772bf-8f0e-41f3-b016-54f8e6131405"
+  }
+}

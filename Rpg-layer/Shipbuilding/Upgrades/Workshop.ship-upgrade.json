@@ -1,0 +1,77 @@
+{
+  "$craft": {
+    "referenceId": "01a1a1bf-1cab-7c60-948d-57c1413ca1f1"
+  },
+  "key": "workshop",
+  "name": "Workshop",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c3724f43-5bc4-46e1-a10a-6feeaf3b15e6"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "effects": [],
+      "cost_beri": 50000,
+      "work_days": 1,
+      "cost_materials": 2,
+      "component_quantity": 0,
+      "specialist_requirement": "A competent carpenter or shipwright."
+    },
+    {
+      "tier": 2,
+      "effects": [
+        {
+          "kind": "damage_control_bonus",
+          "amount": 1,
+          "material_cost": 0,
+          "uses_per_scene": 0,
+          "extra_ammo_cost": 0
+        }
+      ],
+      "cost_beri": 200000,
+      "work_days": 3,
+      "cost_materials": 6,
+      "component_quantity": 0,
+      "specialist_requirement": "A competent shipwright."
+    },
+    {
+      "tier": 3,
+      "effects": [
+        {
+          "kind": "damage_control_bonus",
+          "amount": 1,
+          "material_cost": 0,
+          "uses_per_scene": 0,
+          "extra_ammo_cost": 0
+        },
+        {
+          "kind": "emergency_repair",
+          "amount": 1,
+          "material_cost": 1,
+          "uses_per_scene": 1,
+          "extra_ammo_cost": 0
+        }
+      ],
+      "cost_beri": 800000,
+      "work_days": 7,
+      "cost_materials": 12,
+      "component_quantity": 1,
+      "required_component": {
+        "slug": "masterwork-shipwright-toolset",
+        "referenceId": "01a1a1bd-d7fa-7550-bc2a-2fe5efa41442",
+        "fileTypeSlug": "equipment"
+      },
+      "specialist_requirement": "A shipwright able to install and use a professional shipboard workshop."
+    }
+  ],
+  "description": "An enclosed shipboard carpentry and metalwork shop for maintenance and battle repairs. Tier I provides an enclosed workshop space; Tier II grants +1 to ship Damage Control checks using the workshop; Tier III adds once-per-battle Emergency Repair (+1 additional Hull point restored on a successful Damage Control check for 1 Ship Material).",
+  "suggested_roles": [
+    "Shipwright"
+  ],
+  "requires_dockyard": false,
+  "suggested_deck_type": "Workshop",
+  "requires_enclosed_room": true,
+  "allowed_specializations": [
+    "none"
+  ]
+}

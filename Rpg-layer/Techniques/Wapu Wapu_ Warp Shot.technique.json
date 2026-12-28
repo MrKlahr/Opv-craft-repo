@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "01a28639-5edc-7075-9c8a-d41ac37b3a4e"
+  },
+  "key": "wapu-wapu-warp-shot",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Wapu Wapu: Warp Shot",
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 8 spaces.\n\nGain +2 to this attack roll; this bonus was paid for in modifier levels.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "wapu-wapu-no-mi-warp-warp-fruit",
+      "referenceId": "01a2330e-1a94-7189-bf7f-2d7290b43cf0",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "pierce",
+  "description": "The user warps a bullet or a thrown blade mid-flight so it arrives beside the target from an angle nobody watched.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Your shot or thrown blade warps mid-flight and arrives right beside the target.\n\n**How to use it:** Spend your Attack action. Costs Stamina (paid even on a miss).\n\n**The details:**\n- Target one foe up to 8 squares away; roll d10 + Dexterity +2 vs. their defense.\n- Damage 30 + your Agility attack score, minus their Defense.\n\n**Good to know:** Requires the Warp-Warp Fruit.",
+  "requirements": "Requires actual access to Wapu Wapu no Mi (Warp-Warp Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 5,
+  "catalogue_role": "template",
+  "adaptation_notes": "Catalogue design for the Warp-Warp Fruit: Ranged Technique 2 (8 spaces for an Agility move) and Accurate Strike (+3 levels for Agility damage). No canon move name is known; the name says what it does.",
+  "minimum_core_power": 1
+}

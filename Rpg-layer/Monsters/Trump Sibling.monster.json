@@ -1,0 +1,104 @@
+{
+  "$craft": {
+    "referenceId": "019fbdae-8527-73f8-8467-758d743034e0"
+  },
+  "name": "Trump Sibling",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/98d1c3e2-6d0e-40fd-9ec5-df47358c0198"
+  },
+  "level": 6,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "THIS FILE EXISTS TO MAKE THE MOOKS WORK. The `Trump Pirate` stat line holds formation, focuses one target and does not rout WHILE A SIBLING IS ON THE FIELD; with none present they are ordinary mooks. So a Sibling is a force multiplier before they are a fighter, and the encounter is really about reaching them.\n\nUSE THE NAME. Honey Queen, Pin Joker, Boo Jack, Skunk One — four names, one stat line, and the difference is fiction rather than numbers. That is deliberate: the film gives them a theme each and almost nothing else, and four character sheets of invented personality would be four files pretending to know more than the source does.\n\nWHEN THEY STOP: they withdraw. They are lieutenants with something to lose, not fanatics, and a Sibling who leaves the field takes the mooks' discipline with them.",
+  "keywords": [],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 8,
+    "mind": 6,
+    "spirit": 6,
+    "agility": 7,
+    "strength": 13
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Major",
+  "description": "One of Bear King's four lieutenants — Honey Queen, Pin Joker, Boo Jack or Skunk One. Each commands a piece of the crew and each is themed to an animal and a card. Use this stat line for any of them and say which one it is, because the men behind them behave differently depending on the answer.",
+  "disposition": "Confident in the way of someone with authority and somebody above them. They do not fight to the death for Bear King — they fight until it stops being a good idea, and they are better judges of that than their crew is.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "clockwork-island",
+      "referenceId": "019fb909-2d6e-71dd-aa3b-002090ec06bc",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

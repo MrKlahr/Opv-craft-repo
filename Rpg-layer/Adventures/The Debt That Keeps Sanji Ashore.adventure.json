@@ -1,0 +1,206 @@
+{
+  "$craft": {
+    "referenceId": "01a01413-290e-7758-85fd-ef3d86ccef9a"
+  },
+  "name": "The Debt That Keeps Sanji Ashore",
+  "hooks": [
+    {
+      "hook": "A customer with a chart or story about the Grand Line keeps the Baratie's sous-chef talking long after the plates are cleared.",
+      "source": "Pressure stage 1 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: A customer with a chart or story about the Grand Line keeps the Baratie's sous-chef talking long after the plates are cleared."
+    },
+    {
+      "hook": "Sanji is teaching Patty and Carne instead of taking the line, and the other cooks resent the change.",
+      "source": "Pressure stage 2 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Sanji is teaching Patty and Carne instead of taking the line, and the other cooks resent the change."
+    },
+    {
+      "hook": "Shouting from the Baratie galley is not about food.",
+      "source": "Pressure stage 3 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Shouting from the Baratie galley is not about food."
+    },
+    {
+      "hook": "The Baratie is a cook short and Zeff has not replaced Sanji.",
+      "source": "Pressure stage 4 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: The Baratie is a cook short and Zeff has not replaced Sanji."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5b45c04b-cfe5-468f-8b7f-7cddf2c02653"
+  },
+  "scale": "major-adventure",
+  "truth": "GM-ONLY. This is a bond story, not a conspiracy: the \"debt\" is not money and has no creditor. Do not invent one.\n\n1. ORIGIN (about 10 years before Day 1): Zeff, then a pirate captain who had been to the Grand Line, is wrecked on a barren rock with a boy of about eight. Zeff gave Sanji all the food and ate his own leg to survive. They were rescued. It cost Zeff the All Blue as well, in that same week. Zeff never explained it. Sanji learned the full cost later (Sanji's relationships row for Zeff: found out years afterwards) and has treated it as owed ever since.\n2. THE KITCHEN (years before Day 1): Zeff builds the Baratie with a rule about food he has never broken. He raises Sanji as a cook, shouting and calling him \"eggplant\", and says nothing about the leg. Silence and shouting become how they talk.\n3. GERMA (background, offstage): Sanji fled the Vinsmoke house as a boy. Vinsmoke Judge and Germa have not stopped counting him (Baratie faction notes). Zeff knows there is a family behind Sanji's silence and has never asked. This gives Sanji a second reason to feel the Baratie is the only safe place he has, and so a second reason not to leave. Judge acts only through Germa; he is not on screen in East Blue at Day 1.\n4. WHERE IT STANDS (Day 1, Sanji is 19 and sous-chef): Sanji wants the All Blue. He is quietly asking customers about the Grand Line (Pressure stage 1). He believes he must be released by Zeff. Zeff believes no permission is owed and assumes Sanji knows it. Neither has said it. Patty and Carne do not know why Sanji is training them. Cook resentment builds from stage 2.\n5. ESCALATION (GM may trigger, no fixed days): stage 2, Sanji trains Patty and Carne and they resent it. Stage 3, a kitchen argument that is not about food. Stage 4, the Baratie is a cook short and Zeff has not replaced him. Each stage fires only when its sign actually occurs. Krieg's Second Armada (sister Adventure) and any Straw Hat arrival can force the question early.\n6. WHAT EACH SIDE WANTS: Sanji wants to leave without abandoning Zeff. Zeff wants Sanji to go and cannot say it. If nobody acts, they keep shouting, Patty and Carne grow, and Sanji stays another season.\n7. POSSIBLE ENDINGS (never decided): an honest talk and a blessing; a fight and a delayed farewell; another berth or crew; Sanji stays by choice; Germa forces the issue. Canon recruitment into the Straw Hats needs real invitation and consent ([EB] 22 - Sanji joins the crew). The player controls Sanji or Zeff if either is the PC.",
+  "actors": [
+    {
+      "goal": "Make himself unnecessary at the Baratie, then leave for the Grand Line and the All Blue without treating his departure as abandonment.",
+      "actor": {
+        "slug": "sanji",
+        "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+        "fileTypeSlug": "character"
+      },
+      "knows": "He wants the same sea he dreamed of as a boy and believes Zeff's sacrifice stands between him and leaving.",
+      "limit": "His sense of obligation influences his choices but is not a mechanical ban on leaving; the player determines it if he is the PC.",
+      "assumes": "Zeff must release him from a debt that Zeff never actually asked him to repay.",
+      "current_plan": "Train Patty and Carne, replace himself piece by piece, and eventually say aloud that he means to go."
+    },
+    {
+      "goal": "Keep the Baratie running and see Sanji pursue the sea he gave up.",
+      "actor": {
+        "slug": "zeff",
+        "referenceId": "019f1513-6415-7338-a301-d6ddc47020ac",
+        "fileTypeSlug": "character"
+      },
+      "knows": "He gave up the All Blue and his leg in the same week; he does not believe Sanji owes him permission.",
+      "limit": "He has never said plainly what Sanji is free to do.",
+      "assumes": "Sanji understands that no permission is owed.",
+      "current_plan": "Run the Baratie while Sanji works under him, without recognizing that silence has become an obstacle."
+    },
+    {
+      "goal": "Become capable of sustaining the Baratie's kitchen.",
+      "actor": {
+        "slug": "patty",
+        "referenceId": "019f1513-6ecc-7aac-80a8-2b42a3548ba0",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Sanji is training him as a replacement, though he does not know why Sanji is trying to leave.",
+      "limit": "He resents being trained by someone younger.",
+      "assumes": "The change in kitchen responsibilities is an insult or challenge.",
+      "current_plan": "Improve while resisting Sanji's authority."
+    },
+    {
+      "goal": "Become capable of sustaining the Baratie's kitchen.",
+      "actor": {
+        "slug": "carne",
+        "referenceId": "019f1513-73d6-7eb4-a67a-a17504ee17c6",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Sanji is training him as a replacement, though he does not know why Sanji is trying to leave.",
+      "limit": "He resents being trained by someone younger.",
+      "assumes": "The change in kitchen responsibilities is an insult or challenge.",
+      "current_plan": "Improve while resisting Sanji's authority."
+    },
+    {
+      "goal": "Keep the Baratie operating and protect the cooks who depend on it.",
+      "actor": {
+        "slug": "baratie-cooks",
+        "referenceId": "019fb48a-73f1-72dc-a7de-880cc9415d68",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "Its kitchen and resources are steady while Sanji remains.",
+      "limit": "A full service may still depend on Sanji.",
+      "assumes": "The current arrangement can continue.",
+      "current_plan": "Operate the restaurant while Sanji gradually trains replacements."
+    }
+  ],
+  "places": [
+    {
+      "slug": "baratie",
+      "referenceId": "01a19be5-a8e5-7304-9e76-0a6232babd61",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "status": "developing",
+  "premise": "Sanji dreams of the All Blue while remaining at the Baratie out of an unspoken debt to Zeff. The question can change through a conversation, a new opportunity or a choice to leave; no checklist owns that choice.",
+  "factions": [
+    {
+      "slug": "baratie-cooks",
+      "referenceId": "019fb48a-73f1-72dc-a7de-880cc9415d68",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "germa-kingdom",
+      "referenceId": "019f9f64-e39f-7609-b7ae-1eea47b9359c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "CHAIN: none. This is a personal-bond Adventure with no backer, middleman or enforcer. The one outside pressure is Germa (Vinsmoke Judge), kept offstage and only as a background pressure. Sister Adventure: Krieg's Second Armada (Baratie, Zeff, Sanji). No new Character, Location or Faction file is needed. Secret: Zeff Never Asked For The Debt.\n\nSanji’s service at the Baratie and debt to Zeff already exist. The remaining stages are possible avenues, not permissions he must earn before leaving. Training, a conversation, another berth or a changed household can each alter the situation. If Sanji or Zeff is the PC, their declarations, feelings and answers are the player’s. A takeover can transform the obligations, not automatically erase the relationship. Canon recruitment requires actual invitation and consent.\n\nStages are conditional milestones: completed baseline rows are not reapplied. Check each pending row’s own causes even if an independent earlier branch was invalidated. `progress` counts completed rows; it is not permission to execute a consequence. Preserve actual owners, witnesses and one-time transfers.\n\nAdventure actor rows are bounded starting models. Re-read current Character, Relationship and Fact Sheet for relevant knowledge; goals/assumptions do not reveal GM truth. The player controls any canon actor selected as PC.",
+  "characters": [
+    {
+      "slug": "sanji",
+      "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "zeff",
+      "referenceId": "019f1513-6415-7338-a301-d6ddc47020ac",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "patty",
+      "referenceId": "019f1513-6ecc-7aac-80a8-2b42a3548ba0",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "carne",
+      "referenceId": "019f1513-73d6-7eb4-a67a-a17504ee17c6",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "judge",
+      "referenceId": "019f9f64-e39f-7609-b7ad-c6c4b48cd78e",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "source_kind": "migrated-redthread",
+  "canon_events": [
+    {
+      "slug": "eb-18-baratie-the-floating-restaurant",
+      "referenceId": "019f8b77-e78d-79d8-86f8-ddad71385544",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "eb-22-sanji-joins-the-crew",
+      "referenceId": "019f8b77-bb9a-73e8-b161-f0add0115acb",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Record demonstrated kitchen capacity and any actual change in responsibilities; do not invent resentment or delay his departure.",
+    "Persist what was actually said and agreed. Approval, conflict, delay or farewell depends on that exchange; do not replace an encouraging answer with another year of silence.",
+    "Record the chosen destination, affiliation and real relationship consequences. Zeff’s blessing is possible, not compulsory; do not assign a PC’s feelings or force Straw Hat membership."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "baratie-cooks",
+        "referenceId": "019fb48a-73f1-72dc-a7de-880cc9415d68",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Patty and Carne continue learning the kitchen's responsibilities while Sanji gives up parts of the line.",
+      "status": "prepared",
+      "condition": "Sanji keeps training them and the Baratie remains operational.",
+      "consequence": "The restaurant may become capable of a full service without Sanji."
+    },
+    {
+      "actor": {
+        "slug": "zeff",
+        "referenceId": "019f1513-6415-7338-a301-d6ddc47020ac",
+        "fileTypeSlug": "character"
+      },
+      "action": "Zeff answers Sanji's declaration according to what he actually believes about the debt and permission.",
+      "status": "prepared",
+      "condition": "Sanji tells Zeff he means to leave.",
+      "consequence": "Persist what was actually said and agreed. Approval, conflict, delay or farewell depends on that exchange; do not replace an encouraging answer with another year of silence."
+    },
+    {
+      "actor": {
+        "slug": "sanji",
+        "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+        "fileTypeSlug": "character"
+      },
+      "action": "Sanji continues working the line and asking about routes without stating that he wants to leave.",
+      "status": "prepared",
+      "condition": "Sanji does not ask Zeff again.",
+      "consequence": "His dream and situation remain unchanged; he stays at the Baratie."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1,
+  "description": "Sanji dreams of the All Blue while remaining at the Baratie out of an unspoken debt to Zeff."
+}

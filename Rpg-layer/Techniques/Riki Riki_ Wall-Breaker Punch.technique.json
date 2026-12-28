@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "01a28602-01e9-70c6-9cdd-8a663b98e6e7"
+  },
+  "key": "riki-riki-wall-breaker-punch",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Riki Riki: Wall-Breaker Punch",
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nOn a hit, move the target up to 3 spaces. Collisions apply the printed Reposition Damage Increment rules; ordinary damage is not rolled again.\n\nObjects hit suffer 2 additional durability damage. Structures collapse only when their durability/supports actually fail.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "riki-riki-no-mi-power-power-fruit",
+      "referenceId": "01a2330e-1a94-7189-bf7f-18e06b88fb0d",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "reposition",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "damage_type": "crush",
+  "description": "One plain punch with the fruit's whole strength behind it. The target goes through the wall behind them, and the wall goes with them.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A straight punch with monstrous strength behind it: the target is sent flying and walls crack where they land.\n\n**How to use it:** Spend your Attack action. Costs Stamina (paid even on a miss).\n\n**The details:**\n- Roll d10 + Muscle vs. their defense; damage 25 + your Strength attack score, minus their Defense.\n- On a hit the target is shoved up to 3 squares; slamming them into something adds collision damage.\n- Objects hit take 2 extra durability damage.\n\n**Good to know:** Requires the Power-Power Fruit. The cheapest Riki Riki design: learnable from level 1.",
+  "requirements": "Requires actual access to Riki Riki no Mi (Power-Power Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "template",
+  "adaptation_notes": "Catalogue design for the Power-Power Fruit, built from Valor's printed Modifiers: Reposition (the Strength benefit makes it 3 spaces) and Destruction. No canon move name is known; the name says what it does.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "54fd9ad7-2455-5097-87ef-d2114ddd449c"
+  },
+  "key": "protect-ally",
+  "name": "Protect Ally",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1e936ecc-5fb6-48bc-b802-3d87e1eb4008"
+  },
+  "action": "",
+  "effect": "Once per round, if one of your Companions is adjacent to an ally, it may take damage in their place. Protect Ally is used after dice have been rolled and the attack is determined to have hit. The Companion is automatically hit by the Technique (and immediately disabled).",
+  "season": 2,
+  "special": "You must have the Companion Skill and the Protect Master Skill to take this Skill. Even if you have more than one Companion, only one Companion may take a hit in such a fashion this turn. If Protect Master was used this turn, this Skill cannot be used.",
+  "category": "companion",
+  "level_up": "",
+  "description": "Your companion will take hits intended for its master’s friends.",
+  "plain_words": "**What it does:** Your Companion throws itself in the way of a blow meant for one of your friends.\n\n**How to use it:** A reaction triggered once per round when an attack is confirmed to hit an ally adjacent to your Companion.\n\n**The details:**\n- The Companion takes the damage in the ally's place, is automatically hit, and is immediately disabled (knocked out of the fight).\n\n**Good to know:** Requires both the Companion and Protect Master skills. Only one Companion can take a hit this way per turn, and it can't be used the same turn Protect Master was. A sacrifice play to save a key ally. Costs 2 Skill Points, one rank.",
+  "in_play": "GM's call: once a round, your Companion takes a hit meant for an ally beside it.",
+  "progression": "Fixed",
+  "source_page": 63,
+  "availability": "purchasable",
+  "initial_cost": 2,
+  "upgrade_cost": 0,
+  "prerequisites": "You must have the Companion Skill and the Protect Master Skill to take this Skill. Even if you have more than one Companion, only one Companion may take a hit in such a fashion this turn. If Protect Master was used this turn, this Skill cannot be used.",
+  "requires": {
+    "skills": [
+      {
+        "slug": "companion",
+        "referenceId": "2d0488a7-3199-5838-ad69-c4b06cac0aca",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "protect-master",
+        "referenceId": "9fed236e-3048-5fe0-99c0-56d47d13c467",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": []
+}

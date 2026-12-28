@@ -1,0 +1,132 @@
+{
+  "$craft": {
+    "referenceId": "019fb329-66bf-7159-8539-742efeb05f4b",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Kibi Kibi no Mi (Dango-Dango Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f9ec7f0-6c08-4c9c-b66d-f3ac7c197296"
+  },
+  "notes": "This is a support fruit with no attack in it at all, held by a child. It converts enemies into permanent allies without violence, which makes its holder enormously valuable to every faction in Wano and completely unable to defend herself from any of them. That imbalance is the point — do not give it a damage ability later.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "kibi-kibi-tame-the-beast",
+      "referenceId": "019fb329-66bf-7159-8539-6c6ef6d73265",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "kibi-kibi-call-the-pack",
+      "referenceId": "019fb329-66bf-7159-8539-672d439bf39a",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "kibi-kibi-cheek-and-consequence",
+      "referenceId": "019fb329-66bf-7159-8539-6ad58fd43c0a",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Kibi Kibi no Mi (Dango-Dango Fruit) — Paramecia-type. The user can pinch dango from their own cheek; any beast that eats one becomes permanently, genuinely loyal to them. The loyalty is not mind control and cannot be broken, dispelled or waited out. It works on animals and on anyone whose body has been made part-animal. It does not work on humans, and each dango costs the user a piece of their own face.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. Each dango costs a piece of the user's own cheek, and it wins beasts, never a full human — those are beyond the fruit.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Win a beast over without a blow — earn honest loyalty in open daylight.",
+      "unlocks": "Skill Spreading Strikes (The Pack Comes)"
+    },
+    {
+      "tier": 3,
+      "earns": "Be offered the loyalty of something that outmatched you.",
+      "unlocks": "Skill Companion"
+    },
+    {
+      "tier": 4,
+      "earns": "Send your beasts through a fight you could not win alone and bring them all home.",
+      "unlocks": "Skill Chaining Strikes (The Pack Fights In Sequence)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Kibi Kibi)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Dango Reach"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "The Pack Comes",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "companion",
+        "referenceId": "2d0488a7-3199-5838-ad69-c4b06cac0aca",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "chaining-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c45032c7e5a1",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "The Pack Fights In Sequence",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Kibi Kibi",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "quick-summon",
+    "transform-ally"
+  ],
+  "unlocks_cores": [
+    "summoning"
+  ]
+}

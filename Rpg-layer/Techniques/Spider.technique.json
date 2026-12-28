@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f33b2-d0e2-7100-b373-352c5e3eb8b5"
+  },
+  "key": "spider",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Spider",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3a81e0c0-6443-42e9-a003-d1df3afebfc7"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "supa-supa-no-mi-dice-dice-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-77a4186031b4",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "slash",
+  "description": "Mr. 1 sprouts blades from his fingers, spinning them like a fan. The result is a whirlwind of cutting edges sweeping everything in front of him. Multiple targets, multiple cuts, one motion.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Mr. 1 (Daz Bonez) grows blades from his fingers and spins them like a fan, whipping a whirlwind of cutting edges across everything in front of him — multiple cuts in one motion.\n\n**How to use it:** Spend your Attack for the turn (plus Stamina, paid even on a miss).\n\n**The details:**\n- Roll d10 + [Spirit]; each target defends. Match or beat them and they're hit.\n- Damage: 35 + your Spirit attack score, minus their Resistance.\n- Hits a line 4 squares long from you, plus a 1-square blast radius around it. Allies in that area get caught too; can reach flying targets.\n\n**Good to know:** Requires the Dice-Dice Fruit. Mind your allies — the whirlwind hits everyone in its path.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Supa Supa no Mi (Dice-Dice Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

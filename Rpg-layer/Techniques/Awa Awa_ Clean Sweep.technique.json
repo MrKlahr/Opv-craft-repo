@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "019f3869-134c-76d0-a6ee-3c302ac04335"
+  },
+  "key": "awa-awa-clean-sweep",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Awa Awa: Clean Sweep",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/697cdcf3-339a-47eb-a14b-9605b4b2e891"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nOn a successful hit, target is Prone.\n\nAll targeted ground becomes Rough Terrain for the rest of the battle. This is a paid Season 2 modifier.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "awa-awa-no-mi-bubble-bubble-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-093f0fb867d6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "terrain-disruption",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "water",
+  "description": "Kalifa releases a sweeping blast of cleansing soap bubbles that washes over an area. Allies in the cone have one negative condition (poisoned, blinded by debris, etc.) removed. Enemies coated in the bubbles are knocked prone as the slippery foam destroys their footing.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A sweeping blast of cleansing soap washes over a line in front of Kalifa. It damages enemies, knocks them to the ground, and leaves the whole area as slippery, rough terrain for the rest of the fight.\n\n**How to use it:** Spend your Attack and 12 Stamina.\n\n**The details:**\n- Hits everything in a straight line 4 squares long from you, plus a 1-square splash around that line. Friends in the way get hit too.\n- Roll a d10 and add your Aura. Each target rolls to defend; match or beat them and they're hit.\n- Damage: 30 + your Spirit attack score, minus each target's Resistance.\n- On a hit a target is knocked Prone (downed). The affected ground becomes Rough Terrain for the rest of the battle.\n\n**Good to know:** Expensive, and it reshapes the battlefield — use it to hinder where enemies need to move. Requires the Bubble-Bubble Fruit.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Awa Awa no Mi (Bubble-Bubble Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

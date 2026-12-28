@@ -1,0 +1,77 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-9e7d-7564-ba1b-1bca5db58ff7",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 122 - Sentomaru and the Pacifistas",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8786a256-415c-4961-a55e-7cb74d871ba1"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Sentomaru deploys Pacifista units on Sabaody; the Straw Hats cannot damage the Kuma-model cyborgs and are outmatched."
+    }
+  ],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 122,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Sentomaru leads the Pacifista units — Kuma-model cyborg weapons created by Dr. Vegapunk. The Straw Hats cannot damage them. The crew is outmatched. Forces: marines, bartholomew-kuma, world-government.",
+  "predecessor": {
+    "slug": "sw-122-admiral-kizaru-deployed",
+    "referenceId": "019f8b7c-9e96-760c-8cb3-5c640bb4e0b6",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Sentomaru leads the Pacifista units — Kuma-model cyborg weapons created by Dr. Vegapunk. The Straw Hats cannot damage them. The crew is outmatched. Forces: marines, bartholomew-kuma, world-government.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 122,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Sentomaru deploys Pacifista units on Sabaody; the Straw Hats cannot damage the Kuma-model cyborgs and are outmatched.",
+  "headline": "Pacifistas took the field against the Straw Hats on Sabaody",
+  "requires": [
+    {
+      "slug": "sw-122-admiral-kizaru-deployed",
+      "referenceId": "019f8b7c-9e96-760c-8cb3-5c640bb4e0b6",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "sentomaru",
+      "referenceId": "4cd8be9a-be5e-5a0b-930c-91220081114f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "sentomaru",
+      "referenceId": "4cd8be9a-be5e-5a0b-930c-91220081114f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

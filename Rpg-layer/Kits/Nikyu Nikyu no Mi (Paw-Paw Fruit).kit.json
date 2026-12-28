@@ -1,0 +1,137 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec3-2370-75c8-a4c4-6b0360c83601",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Nikyu Nikyu no Mi (Paw-Paw Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6f1cbf6a-ba04-4f3c-8327-78da256aafaa"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "nikyu-nikyu-repel",
+      "referenceId": "019fa4ed-346d-75fa-9527-f906d88f095e",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "nikyu-nikyu-banish",
+      "referenceId": "019fa4ed-346d-75fa-9527-f20b7e78f56d",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "nikyu-nikyu-pain-extraction",
+      "referenceId": "019fa4ed-346d-75fa-9527-f5fab872d950",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Nikyu Nikyu no Mi (Paw-Paw Fruit) — Paramecia-type. Paw pads on the palms can 'repel' anything: air (creating devastating pressure blasts), objects, people (teleporting them across the world), and even abstract concepts like physical pain. Repelled targets travel at such speed they appear to vanish. Air blasts are shaped like actual paw prints. The ultimate utility fruit — equal parts offense, defense, and transportation.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The paw needs the palm to touch the thing it repels — a target that keeps out of reach, or anything Seastone-laced that breaks the touch, sends the push back at the user with nothing to launch.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "End a fight without landing a single blow — the push alone did the work.",
+      "unlocks": "Skill Practiced Flow (A Paw That Pushes)"
+    },
+    {
+      "tier": 3,
+      "earns": "Repel the intangible — push out pain, fatigue, or a whole battlefield's distance.",
+      "unlocks": "Skill Powerful Blow"
+    },
+    {
+      "tier": 4,
+      "earns": "Drive a target further than it ever meant to fly — put an enemy somewhere he cannot return from.",
+      "unlocks": "Skill Deeper Power (Harder Push)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — let the field around you learn to be thrown.",
+      "unlocks": "Skill Awakening (Nikyu Nikyu)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "line-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d8ace3075496",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Repel the Line"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Repel the Line"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "A Paw That Pushes",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "powerful-blow",
+        "referenceId": "9b3047ef-34be-5dbe-893c-f73f2b32f450",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Harder Push",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Nikyu Nikyu",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_cores": [
+    "healing"
+  ]
+}

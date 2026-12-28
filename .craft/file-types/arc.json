@@ -1,0 +1,1983 @@
+{
+  "fileTypeId": "01a18653-7463-79b8-9a9c-0a4da6d01935",
+  "slug": "arc",
+  "name": "Arc",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "34a2d7b9-6ce6-23ed-ada5-d5047047da06",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "notes": {
+        "type": "string",
+        "title": "Notes",
+        "format": "textarea"
+      },
+      "scale": {
+        "enum": [
+          "minor",
+          "major"
+        ],
+        "type": "string",
+        "title": "Scale",
+        "default": "minor"
+      },
+      "status": {
+        "enum": [
+          "active",
+          "resolving",
+          "resolved",
+          "abandoned",
+          "prepared"
+        ],
+        "type": "string",
+        "title": "Status",
+        "default": "active",
+        "description": "active → the chapter is being played · resolving → its story question is being wrapped up · resolved → the premise got an answer and growth was awarded · abandoned → the premise became unreachable before it could be answered, so no milestone is owed."
+      },
+      "weight": {
+        "enum": [
+          "minor",
+          "major"
+        ],
+        "type": "string",
+        "title": "Weight",
+        "default": "minor",
+        "description": "Set at creation: minor (skirmish, side chapter) or major (named villain fell, region changed)."
+      },
+      "premise": {
+        "type": "string",
+        "title": "Chapter premise",
+        "format": "textarea"
+      },
+      "summary": {
+        "type": "string",
+        "title": "Chapter summary",
+        "format": "textarea",
+        "description": "High-level durable chapter state, not the current scene transcript."
+      },
+      "campaign": {
+        "type": "string",
+        "title": "Campaign",
+        "referencedFileTypeSlug": "campaign"
+      },
+      "episodes": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "cast": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "title": "On stage"
+            },
+            "place": {
+              "type": "string",
+              "title": "Place"
+            },
+            "title": {
+              "type": "string",
+              "title": "Title"
+            },
+            "choice": {
+              "type": "string",
+              "title": "The choice",
+              "format": "textarea"
+            },
+            "number": {
+              "type": "integer",
+              "title": "Episode"
+            },
+            "status": {
+              "enum": [
+                "planned",
+                "playing",
+                "played"
+              ],
+              "type": "string",
+              "title": "Status",
+              "default": "planned"
+            },
+            "written": {
+              "type": "boolean",
+              "title": "Written out",
+              "default": false
+            },
+            "opponents": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "title": "Opponents"
+            },
+            "if_ignored": {
+              "type": "string",
+              "title": "If the player does nothing",
+              "format": "textarea"
+            },
+            "cliffhanger": {
+              "type": "string",
+              "title": "It ends on",
+              "format": "textarea"
+            },
+            "what_happens": {
+              "type": "string",
+              "title": "What happens",
+              "format": "textarea"
+            }
+          }
+        },
+        "title": "Episodes",
+        "description": "The season, episode by episode. Written by Plan Season; it marks each one played."
+      },
+      "factions": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "faction"
+        },
+        "title": "Factions",
+        "description": "Who drives or opposes this arc."
+      },
+      "location": {
+        "type": "string",
+        "title": "Location",
+        "referencedFileTypeSlug": "location"
+      },
+      "question": {
+        "type": "string",
+        "title": "Central question",
+        "format": "textarea",
+        "description": "What this chapter is exploring. Not a required answer or player objective."
+      },
+      "template": {
+        "type": "boolean",
+        "title": "Template",
+        "default": false,
+        "description": "Mark true on shipped starting-point arcs. Template arcs are visible as authoring examples and deliberate options, but the opening-arc search never auto-adopts one."
+      },
+      "locations": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "location"
+        },
+        "title": "Places"
+      },
+      "adventures": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "adventure"
+        },
+        "title": "Adventures"
+      },
+      "characters": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "reference": {
+            "targets": [
+              {
+                "fileTypeSlug": "character"
+              },
+              {
+                "fileTypeSlug": "npc"
+              }
+            ]
+          }
+        },
+        "title": "Characters",
+        "description": "Who this arc centers on."
+      },
+      "opened_day": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "title": "Opened day",
+        "minimum": 1
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "resolved_day": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "title": "Resolved day",
+        "minimum": 1
+      },
+      "season_power": {
+        "type": "string",
+        "title": "The power behind the season",
+        "description": "The person or faction behind the trouble, by exact name. Written by Plan Season."
+      },
+      "season_twist": {
+        "type": "string",
+        "title": "The twist",
+        "format": "textarea",
+        "description": "The season's twist, with the names it is about. GM only."
+      },
+      "season_finale": {
+        "type": "string",
+        "title": "The finale",
+        "format": "textarea",
+        "description": "How it comes to a head and the ways it can end. GM only."
+      },
+      "season_scheme": {
+        "type": "string",
+        "title": "Its scheme",
+        "format": "textarea",
+        "description": "What that power does, step by step, if nobody stops it. GM only."
+      },
+      "currentSituation": {
+        "type": "string",
+        "title": "Current Situation",
+        "format": "textarea"
+      },
+      "campaign_connection": {
+        "type": "string",
+        "title": "Connection to the campaign",
+        "format": "textarea",
+        "description": "How this Arc develops the campaign question, an accepted player anchor or a recurring conflict."
+      },
+      "growth_awarded_turn": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "title": "Growth Awarded At",
+        "default": null,
+        "description": "When a resolved arc's milestone growth was awarded. Null on a resolved arc means the check never completed."
+      },
+      "resolution_conditions": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "title": "Resolution condition"
+        },
+        "title": "Conditions that would answer this Arc's question"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "aspectRatio": "video"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "w-full min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-frame",
+          "pk-frame",
+          "state",
+          "dateline"
+        ]
+      },
+      "tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "Story",
+              "value": "story"
+            },
+            {
+              "label": "Episodes",
+              "value": "episodes"
+            },
+            {
+              "label": "Connections",
+              "value": "connections"
+            },
+            {
+              "label": "Details",
+              "value": "author"
+            }
+          ],
+          "bgColor": "transparent",
+          "className": "w-full relative z-10 pt-7 pb-3 px-7",
+          "defaultValue": "story"
+        },
+        "children": [
+          "story-panel",
+          "episodes-panel",
+          "connections-panel",
+          "author-panel"
+        ]
+      },
+      "notes": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "notes-gl",
+          "notes-text"
+        ]
+      },
+      "scale": {
+        "type": "Select",
+        "props": {
+          "label": "Scale",
+          "value": {
+            "$state": "/scale"
+          },
+          "options": [
+            {
+              "label": "Minor",
+              "value": "minor"
+            },
+            {
+              "label": "Major",
+              "value": "major"
+            }
+          ]
+        },
+        "children": []
+      },
+      "state": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "stf-top",
+          "stf-mid",
+          "stf-bottom"
+        ]
+      },
+      "ep-opp": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1 w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "ep-opp-cap",
+          "ep-opp-val"
+        ]
+      },
+      "ep-row": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "ep-head",
+          "ep-body"
+        ]
+      },
+      "hd-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "hero"
+        ]
+      },
+      "hd-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top-img",
+          "hd-plate"
+        ]
+      },
+      "status": {
+        "type": "Select",
+        "props": {
+          "label": "Status",
+          "value": {
+            "$state": "/status"
+          },
+          "options": [
+            {
+              "label": "Active",
+              "value": "active"
+            },
+            {
+              "label": "Resolving",
+              "value": "resolving"
+            },
+            {
+              "label": "Resolved",
+              "value": "resolved"
+            },
+            {
+              "label": "Abandoned",
+              "value": "abandoned"
+            },
+            {
+              "label": "Prepared",
+              "value": "prepared"
+            }
+          ]
+        },
+        "children": []
+      },
+      "weight": {
+        "type": "Select",
+        "props": {
+          "label": "Weight",
+          "value": {
+            "$state": "/weight"
+          },
+          "options": [
+            {
+              "label": "Minor",
+              "value": "minor"
+            },
+            {
+              "label": "Major",
+              "value": "major"
+            }
+          ]
+        },
+        "children": []
+      },
+      "ep-body": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-3",
+          "direction": "vertical"
+        },
+        "children": [
+          "ep-place",
+          "ep-people",
+          "ep-what",
+          "ep-ignored",
+          "ep-choice",
+          "ep-cliff"
+        ]
+      },
+      "ep-cast": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1 w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "ep-cast-cap",
+          "ep-cast-val"
+        ]
+      },
+      "ep-head": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-3 items-baseline w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "horizontal"
+        },
+        "children": [
+          "ep-head-left",
+          "ep-status"
+        ]
+      },
+      "ep-rows": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "key": "number",
+          "statePath": "/episodes"
+        },
+        "children": [
+          "ep-row"
+        ]
+      },
+      "ep-what": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "ep-what-cap",
+          "ep-what-val"
+        ]
+      },
+      "pk-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "relative",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "pk-tabbar",
+          "tabs"
+        ]
+      },
+      "premise": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$state": "/premise"
+        },
+        "children": [
+          "premise-gl",
+          "premise-text"
+        ]
+      },
+      "stf-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "state-selects"
+        ]
+      },
+      "stf-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "stf-top-img",
+          "stf-plate"
+        ]
+      },
+      "summary": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$state": "/summary"
+        },
+        "children": [
+          "summary-gl",
+          "summary-text"
+        ]
+      },
+      "dateline": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$or": [
+            {
+              "$state": "/opened_day"
+            },
+            {
+              "$state": "/resolved_day"
+            },
+            {
+              "$state": "/growth_awarded_turn"
+            }
+          ]
+        },
+        "children": [
+          "dateline-gl",
+          "dateline-opened",
+          "dateline-resolved",
+          "dateline-growth"
+        ]
+      },
+      "ep-cliff": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "ep-cliff-cap",
+          "ep-cliff-val"
+        ]
+      },
+      "ep-empty": {
+        "type": "Text",
+        "props": {
+          "text": "No season is planned for this Arc. Plan Season writes its episodes here.",
+          "className": "text-foreground/60"
+        },
+        "visible": {
+          "not": true,
+          "$state": "/season_scheme"
+        },
+        "children": []
+      },
+      "ep-place": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "ep-place-cap",
+          "ep-place-val"
+        ]
+      },
+      "ep-title": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "title"
+          },
+          "className": "font-semibold text-base"
+        },
+        "children": []
+      },
+      "factions": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/factions"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "None",
+          "fileTypeSlug": "faction",
+          "titlePosition": "bottom",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "hd-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top",
+          "hd-mid",
+          "hd-bottom"
+        ]
+      },
+      "hd-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-title"
+        ]
+      },
+      "hd-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Arc",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "location": {
+        "type": "Select",
+        "props": {
+          "label": "Location",
+          "value": {
+            "$state": "/location"
+          },
+          "placeholder": "Choose location",
+          "fileTypeSlug": "location"
+        },
+        "children": []
+      },
+      "notes-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "notes-gl-text"
+        ]
+      },
+      "pk-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "pk-wrap",
+          "pk-bottom"
+        ]
+      },
+      "question": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-4 border-sky-400/30"
+        },
+        "visible": {
+          "$state": "/question"
+        },
+        "children": [
+          "question-gl",
+          "question-text"
+        ]
+      },
+      "template": {
+        "type": "Toggle",
+        "props": {
+          "label": "Template",
+          "value": {
+            "$state": "/template"
+          },
+          "variant": "switch"
+        },
+        "children": []
+      },
+      "ep-choice": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "ep-choice-cap",
+          "ep-choice-val"
+        ]
+      },
+      "ep-number": {
+        "type": "FormattedNumber",
+        "props": {
+          "value": {
+            "$item": "number"
+          }
+        },
+        "children": []
+      },
+      "ep-people": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-3",
+          "direction": "horizontal"
+        },
+        "children": [
+          "ep-cast",
+          "ep-opp"
+        ]
+      },
+      "ep-status": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "status"
+          },
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "hd-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "locations": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/locations"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "None",
+          "fileTypeSlug": "location",
+          "titlePosition": "bottom",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "pk-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-tabbar": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e5dbb2f-f5f8-43e3-be4f-f0e00aa5ea48",
+          "className": "absolute inset-x-0 top-0 h-16 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "stf-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "stf-title"
+        ]
+      },
+      "stf-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Settings",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "adventures": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/adventures"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "None",
+          "fileTypeSlug": "adventure",
+          "titlePosition": "bottom",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "characters": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/characters"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "None",
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ],
+          "titlePosition": "bottom",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "ep-ignored": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "ep-ignored-cap",
+          "ep-ignored-val"
+        ]
+      },
+      "ep-opp-cap": {
+        "type": "Text",
+        "props": {
+          "text": "Opponents",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "ep-opp-val": {
+        "type": "List",
+        "props": {
+          "items": {
+            "$item": "opponents"
+          },
+          "variant": "bullet"
+        },
+        "children": []
+      },
+      "hd-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "notes-fold": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Notes",
+          "defaultOpen": false
+        },
+        "children": [
+          "notes"
+        ]
+      },
+      "notes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/notes"
+          }
+        },
+        "children": []
+      },
+      "opened_day": {
+        "type": "FormattedNumber",
+        "props": {
+          "value": {
+            "$state": "/opened_day"
+          },
+          "className": "shrink-0 tabular-nums"
+        },
+        "children": []
+      },
+      "premise-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "premise-gl-text"
+        ]
+      },
+      "stf-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "summary-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "summary-gl-text"
+        ]
+      },
+      "dateline-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "dateline-gl-text"
+        ]
+      },
+      "description": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-gl",
+          "description-text"
+        ]
+      },
+      "ep-cast-cap": {
+        "type": "Text",
+        "props": {
+          "text": "On stage",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "ep-cast-val": {
+        "type": "List",
+        "props": {
+          "items": {
+            "$item": "cast"
+          },
+          "variant": "bullet"
+        },
+        "children": []
+      },
+      "ep-what-cap": {
+        "type": "Text",
+        "props": {
+          "text": "What happens",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "ep-what-val": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "what_happens"
+          }
+        },
+        "children": []
+      },
+      "places-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "places-card-gl",
+          "locations"
+        ]
+      },
+      "question-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "question-gl-text"
+        ]
+      },
+      "season-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-4 border-sky-400/30"
+        },
+        "visible": {
+          "$state": "/season_scheme"
+        },
+        "children": [
+          "season-card-gl",
+          "season-power",
+          "season-scheme",
+          "season-twist",
+          "season-finale"
+        ]
+      },
+      "stf-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "story-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "question",
+          "currentSituation",
+          "premise",
+          "description",
+          "summary",
+          "campaign-connection",
+          "campaign-resolution"
+        ]
+      },
+      "author-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "notes-fold"
+        ]
+      },
+      "ep-cliff-cap": {
+        "type": "Text",
+        "props": {
+          "text": "It ends on",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "ep-cliff-val": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "cliffhanger"
+          }
+        },
+        "children": []
+      },
+      "ep-head-left": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-2 items-baseline grow min-w-0",
+          "direction": "horizontal"
+        },
+        "children": [
+          "ep-number-cap",
+          "ep-number",
+          "ep-title"
+        ]
+      },
+      "ep-place-cap": {
+        "type": "Text",
+        "props": {
+          "text": "Place",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "ep-place-val": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "place"
+          }
+        },
+        "children": []
+      },
+      "premise-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/premise"
+          }
+        },
+        "children": []
+      },
+      "resolved_day": {
+        "type": "FormattedNumber",
+        "props": {
+          "value": {
+            "$state": "/resolved_day"
+          },
+          "className": "shrink-0 tabular-nums"
+        },
+        "children": []
+      },
+      "season-power": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "season-power-cap",
+          "season-power-val"
+        ]
+      },
+      "season-twist": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "season-twist-cap",
+          "season-twist-val"
+        ]
+      },
+      "summary-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/summary"
+          }
+        },
+        "children": []
+      },
+      "campaign-link": {
+        "type": "Select",
+        "props": {
+          "label": "Campaign",
+          "value": {
+            "$state": "/campaign"
+          },
+          "fileTypeSlug": "campaign"
+        },
+        "children": []
+      },
+      "ep-choice-cap": {
+        "type": "Text",
+        "props": {
+          "text": "The choice",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "ep-choice-val": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "choice"
+          }
+        },
+        "children": []
+      },
+      "ep-number-cap": {
+        "type": "Text",
+        "props": {
+          "text": "Episode",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "factions-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "factions-card-gl",
+          "factions"
+        ]
+      },
+      "notes-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Notes",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "question-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/question"
+          }
+        },
+        "children": []
+      },
+      "season-finale": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "season-finale-cap",
+          "season-finale-val"
+        ]
+      },
+      "season-scheme": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "season-scheme-cap",
+          "season-scheme-val"
+        ]
+      },
+      "state-selects": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-3",
+          "direction": "horizontal"
+        },
+        "children": [
+          "state-cell-status",
+          "state-cell-scale",
+          "state-cell-weight",
+          "state-cell-template"
+        ]
+      },
+      "description-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-gl-text"
+        ]
+      },
+      "ep-ignored-cap": {
+        "type": "Text",
+        "props": {
+          "text": "If the player does nothing",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "ep-ignored-val": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "if_ignored"
+          }
+        },
+        "children": []
+      },
+      "episodes-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "season-card",
+          "ep-rows",
+          "ep-empty"
+        ]
+      },
+      "places-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "places-card-gl-text"
+        ]
+      },
+      "season-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "season-card-gl-text"
+        ]
+      },
+      "adventures-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "adventures-card-gl",
+          "adventures"
+        ]
+      },
+      "characters-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "characters-card-gl",
+          "characters"
+        ]
+      },
+      "dateline-growth": {
+        "type": "Stack",
+        "props": {
+          "align": "end",
+          "justify": "between",
+          "className": "w-full items-baseline border-b border-white/[0.06] pb-1",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/growth_awarded_turn"
+            }
+          ]
+        },
+        "children": [
+          "dateline-growth-label",
+          "growth_awarded_turn"
+        ]
+      },
+      "dateline-opened": {
+        "type": "Stack",
+        "props": {
+          "align": "end",
+          "justify": "between",
+          "className": "w-full items-baseline border-b border-white/[0.06] pb-1",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/opened_day"
+            }
+          ]
+        },
+        "children": [
+          "dateline-opened-label",
+          "opened_day"
+        ]
+      },
+      "premise-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Chapter premise",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "summary-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Chapter summary",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "currentSituation": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$state": "/currentSituation"
+        },
+        "children": [
+          "currentSituation-gl",
+          "currentSituation-text"
+        ]
+      },
+      "dateline-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Dateline",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "factions-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "factions-card-gl-text"
+        ]
+      },
+      "question-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Central question",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "season-power-cap": {
+        "type": "Text",
+        "props": {
+          "text": "The power behind it",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "season-power-val": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/season_power"
+          }
+        },
+        "children": []
+      },
+      "season-twist-cap": {
+        "type": "Text",
+        "props": {
+          "text": "The twist",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "season-twist-val": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/season_twist"
+          }
+        },
+        "children": []
+      },
+      "state-cell-scale": {
+        "type": "Stack",
+        "props": {
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "scale"
+        ]
+      },
+      "connections-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "campaign-link",
+          "location",
+          "adventures-card",
+          "characters-card",
+          "factions-card",
+          "places-card"
+        ]
+      },
+      "dateline-resolved": {
+        "type": "Stack",
+        "props": {
+          "align": "end",
+          "justify": "between",
+          "className": "w-full items-baseline border-b border-white/[0.06] pb-1",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/resolved_day"
+            }
+          ]
+        },
+        "children": [
+          "dateline-resolved-label",
+          "resolved_day"
+        ]
+      },
+      "season-finale-cap": {
+        "type": "Text",
+        "props": {
+          "text": "The finale",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "season-finale-val": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/season_finale"
+          }
+        },
+        "children": []
+      },
+      "season-scheme-cap": {
+        "type": "Text",
+        "props": {
+          "text": "Its scheme",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "season-scheme-val": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/season_scheme"
+          }
+        },
+        "children": []
+      },
+      "state-cell-status": {
+        "type": "Stack",
+        "props": {
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "status"
+        ]
+      },
+      "state-cell-weight": {
+        "type": "Stack",
+        "props": {
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "weight"
+        ]
+      },
+      "adventures-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "adventures-card-gl-text"
+        ]
+      },
+      "characters-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "characters-card-gl-text"
+        ]
+      },
+      "campaign-connection": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$state": "/campaign_connection"
+        },
+        "children": [
+          "campaign-connection-gl",
+          "campaign-connection-text"
+        ]
+      },
+      "campaign-resolution": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "campaign-resolution-gl",
+          "campaign-resolution-values"
+        ]
+      },
+      "currentSituation-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "currentSituation-gl-text"
+        ]
+      },
+      "description-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Description",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "growth_awarded_turn": {
+        "type": "FormattedNumber",
+        "props": {
+          "value": {
+            "$state": "/growth_awarded_turn"
+          },
+          "className": "shrink-0 tabular-nums"
+        },
+        "children": []
+      },
+      "places-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Places",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "season-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "The season",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "state-cell-template": {
+        "type": "Stack",
+        "props": {
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "template"
+        ]
+      },
+      "currentSituation-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/currentSituation"
+          }
+        },
+        "children": []
+      },
+      "dateline-growth-label": {
+        "type": "Text",
+        "props": {
+          "text": "Growth awarded at",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "dateline-opened-label": {
+        "type": "Text",
+        "props": {
+          "text": "Opened day",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "factions-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Factions",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "campaign-connection-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "campaign-connection-gl-text"
+        ]
+      },
+      "campaign-resolution-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "campaign-resolution-gl-text"
+        ]
+      },
+      "adventures-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Adventures",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "characters-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Characters",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "dateline-resolved-label": {
+        "type": "Text",
+        "props": {
+          "text": "Resolved day",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "campaign-connection-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/campaign_connection"
+          }
+        },
+        "children": []
+      },
+      "currentSituation-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Current situation",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "campaign-resolution-values": {
+        "type": "List",
+        "props": {
+          "items": {
+            "$state": "/resolution_conditions"
+          },
+          "variant": "bullet"
+        },
+        "children": []
+      },
+      "campaign-connection-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Connection to the campaign",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "campaign-resolution-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Conditions that would answer the Arc's question",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Premium modern One Piece pirate-adventure anime illustration with controlled bold black ink, rich cel-shading, restrained painted transitions, tactile matte materials and coherent directional lighting. Use a strong central silhouette, clear focal hierarchy and cinematic depth, readable in a square profile crop. Create a dramatic saga-cover composition around the arc's central question, conflict and principal setting. Build one coherent scene with a strong foreground motif, a clear middle-distance focus and a background that conveys the broader stakes. Use expressive scale, controlled symbolic details, rich atmospheric depth and a palette grounded in the actual region and emotional tone. Named participants may appear when the premise makes their involvement visible; otherwise use anonymous figures or environmental storytelling. Preserve unresolved questions and avoid revealing hidden antagonists, future outcomes or a fixed player character. Do not default every arc to a palace, a collage of faces, a journal or a map. Preserve the actual designs, colors and details described by the entry. No title, captions, UI frame, watermark, external branding or flat parchment-map background. Canonical in-world insignia may appear when relevant.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

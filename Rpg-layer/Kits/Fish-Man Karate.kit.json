@@ -1,0 +1,161 @@
+{
+  "$craft": {
+    "referenceId": "01a1b668-6bf4-7338-a9a7-ede544fd3ded"
+  },
+  "name": "Fish-Man Karate",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bfa17d9b-329d-487b-8c41-395748634a2d"
+  },
+  "notes": "Held by fish-men who inherit it and by a rare handful of land-dwellers lucky enough to find a teacher — Koala is a canon example. Trainers are scarce; a human without a real master has no path in. Pace unlocks through water-set duels and genuine teaching, not routine sparring, and away from the sea play the water-fueled weakness hard.",
+  "access": "trained",
+  "traits": [],
+  "keywords": [
+    "fish-man-karate"
+  ],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "fish-man-karate-sea-strike",
+      "referenceId": "019f09fb-0c87-76e4-af1f-5db13ed1fde1",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "The martial art the sea-folk carry, taught to a handful of land-dwellers only through real apprenticeship. It begins where ordinary fists end: water and impact become a single instrument, able to strike force through a body without breaking the skin, throw energy across a wave, or deny a swimmer the sea itself. A gifted practitioner works the water in and around an opponent like a second, wetter pair of hands.",
+  "source_type": "fighting-style",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style.",
+  "weakness_text": "Water-fueled: the art shapes water, so it needs water to work — in the air, the deck, the bodies it strikes. On a drought-struck shore, a sun-bleached scupper, or against a target that carries none, the strikes still land, but the driving inner-impact that makes the style feared drains away and output half-collapses until the practitioner draws on water again.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Command water where an ordinary fighter commands air — deny a swimmer, shape a wave, strike where the fight is fought in the wet.",
+      "unlocks": "Skill Inner Force (Water From Within); Proficiency (Athletic) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Refine the art through hard teaching — a master's duel or a true apprenticeship — and come away with something deeper than quicksparring.",
+      "unlocks": "Skill Reaching Strikes (Advanced Currents); Proficiency (Athletic) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Drive a blow through a target's body and leave the wound on the inside.",
+      "unlocks": "Skill Deeper Power (Inner Impact); Proficiency (Athletic) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Be recognized as a master of the art — feared by the sea-folk and answered only poorly by anyone on land.",
+      "unlocks": "Skill Style Mastery"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "piercing-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-de729e44d673",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Water Shot"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Water From Within",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Advanced Currents",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Inner Impact",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Fish-Man Karate",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "fuel-dependency",
+        "referenceId": "01a1a1b7-246e-777c-8d8f-02fe1338bc0f",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Fuel is water: go three rounds of combat (or a scene of effort) without drawing on water and Stamina Increment halves and the practitioner takes disfavor on Attack rolls until they replenish it"
+    }
+  ],
+  "unlocks_damage_types": [
+    "water"
+  ],
+  "unlocks_limits": [
+    "sequence-limit"
+  ],
+  "unlocks_modifiers": [
+    "launching-attack",
+    "damage-shift"
+  ]
+}

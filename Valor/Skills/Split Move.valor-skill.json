@@ -1,0 +1,32 @@
+{
+  "$craft": {
+    "referenceId": "2f1c294e-42fb-587c-ae1f-08913c03248d"
+  },
+  "key": "split-move",
+  "name": "Split Move",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/37f16987-3682-483d-88ad-062ffcd8b94d"
+  },
+  "action": "",
+  "effect": "In the place of a Move Action, you may take two Move Actions, at different points during your turn. However, the total distance moved between the two actions cannot exceed your Move.",
+  "season": 2,
+  "special": "This can be used with Swift Step, in this case it cannot exceed the total distance of your maximum Swift Step. Stamina is expended as normal. Split Move cannot be used on a Move Action taken to remove a status effect such as Immobilized.",
+  "category": "situational",
+  "level_up": "",
+  "description": "You are adept at moving and attacking tactically.",
+  "plain_words": "**What it does:** You can split your movement into two parts on the same turn.\n\n**How to use it:** Instead of taking one Move action, you take two Move actions at different moments of your turn.\n\n**The details:**\n- The two moves together can't exceed your normal Move distance. So if your Move is 5 squares, you could go 2 squares, act, then go 3 more.\n- Can combine with Swift Step, as long as the total matches your max Swift Step distance — Stamina is paid as normal.\n- Doesn't work on a Move action you're spending to shake off a status like Immobilized.\n\n**Good to know:** Great for hit-and-run tactics — dart in, fight, dart out. Costs 6 SP, one rank, no upgrades.",
+  "in_play": "On your Move card: a shorter move keeps the rest of your Move for after your attack.",
+  "progression": "Fixed",
+  "source_page": 46,
+  "availability": "purchasable",
+  "initial_cost": 6,
+  "upgrade_cost": 0,
+  "prerequisites": "",
+  "stat_adjustments": [],
+  "triggers": [
+    {
+      "when": "move",
+      "does": "split"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "01a21815-bdce-735c-9197-1d19f8223215"
+  },
+  "key": "macro-gulper-maw",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Macro: Gulper Maw",
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nHits up to 3 different targets.\n\nA hit leaves the target Immobilized unless it is immune to the hit.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    }
+  ],
+  "core_power": 11,
+  "damage_type": "pierce",
+  "description": "Macro unhinges his enormous jaw and clamps it shut on whoever is nearest.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Macro unhinges his enormous jaw and clamps it shut on whoever is nearest.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- A bite that holds on.\n- Hits up to 3 different targets.\n- A hit leaves the target Immobilized unless it is immune to the hit.\n",
+  "source_page": 80,
+  "requirements": "Macro's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "owner": {
+    "slug": "macro",
+    "referenceId": "01a217e9-a5cb-7333-b2cd-2dc42e3c6440",
+    "fileTypeSlug": "character"
+  },
+  "adaptation_notes": "New personal Technique (19 Nov 2026 review): spends Macro's unspent Technique Points, level 16.",
+  "minimum_core_power": 1
+}

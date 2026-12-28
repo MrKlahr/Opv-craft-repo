@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f70bb-cf00-7214-857b-aaa0c37f502a"
+  },
+  "key": "gahahaha",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Gahahaha!",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7f796954-0dca-4f09-906d-93787e4845e0"
+  },
+  "effect": "Support Action. Grant Physical Attacker rank 1 for three rounds including activation. The purchased grants cost 6 SP, so personal Core Power must be at least 3. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "hamburg-groggy-brawling",
+      "referenceId": "019fbf28-3f2b-7353-9b44-872212862f8d",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "description": "Hamburg throws his head back and roars with laughter — a deep, rumbling, infectious 'Gahahaha!' that fires up every Foxy Pirate within earshot. Hamburg always laughs loudest right before the Groggy Ring starts.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Hamburg throws his head back and lets out his huge \"Gahahaha!\" laugh, firing up every Foxy Pirate nearby so they hit harder for a short while.\n\n**How to use it:** Spend your Support for the turn and 10 Stamina.\n\n**The details:**\n- Affects all allies in a circle 1 square wide around the point you pick.\n- Grants Physical Attacker rank 1 for 3 rounds, including the round you activate it — they get better at landing physical hits.\n- Using a new Boost replaces the previous one; Boosts don't stack on top of each other.\n\n**Good to know:** Requires Hamburg's Groggy Brawling training. This Boost can include you if you're in the area too.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Hamburg — Groggy Brawling. Source ownership alone does not purchase this entry.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. The battlefield build uses its stated Valor area. Island-scale reshaping is a separate established scene objective, never unlimited automatic combat damage.",
+  "minimum_core_power": 3
+}

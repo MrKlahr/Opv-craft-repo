@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "01a28602-01e9-70c6-9cdd-8d8a7015181b"
+  },
+  "key": "riki-riki-strength",
+  "name": "Riki Riki Strength",
+  "action": "Passive",
+  "effect": "Passive: your Strength Attack increases by 6. At rank 2 your Muscle also increases by 1, past the limit your Strength and level allow.",
+  "season": 1,
+  "special": "Rank 2 comes from the Power-Power Fruit's mastery tier 3, not from Skill Points.",
+  "category": "Devil Fruit (Paramecia)",
+  "level_up": "Rank 2: Muscle increases by 1. Strength Attack stays +6.",
+  "description": "The Power-Power Fruit fills the body with monstrous strength: buildings lift, ships fly, walls give way.",
+  "plain_words": "**What it does:** The fruit makes you monstrously strong. Every Strength attack hits harder, your Basic Strike and every Strength Technique included.\n\n**How to use it:** Always on. The sheet adds it for you.\n\n**The details:**\n- Strength Attack +6.\n- From the fruit's mastery tier 3 (rank 2): Muscle +1 as well, even above the limit your Strength and level give.\n\n**Good to know:** It does nothing for speed or defence.",
+  "in_play": "Strength Attack +6. Rank 2 (mastery tier 3): Muscle +1, past the usual cap.",
+  "progression": "Fixed",
+  "availability": "gm-approval",
+  "initial_cost": 0,
+  "upgrade_cost": 0,
+  "prerequisites": "Riki Riki no Mi (Power-Power Fruit)",
+  "stat_adjustments": [
+    {
+      "stat": "strength_attack",
+      "initial": 6,
+      "per_rank": 0
+    },
+    {
+      "stat": "muscle",
+      "initial": 0,
+      "per_rank": 1
+    }
+  ],
+  "dual_damage_types": false
+}

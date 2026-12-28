@@ -1,0 +1,116 @@
+{
+  "$craft": {
+    "referenceId": "019fbf28-3f2b-7353-9b44-826be9a7caa0",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Garp — The Fist",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f623576f-612e-413e-961e-645b072e71c4"
+  },
+  "notes": "",
+  "access": "trained",
+  "traits": [],
+  "keywords": [],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "fist-of-love",
+      "referenceId": "019f09f4-f27b-7f20-bb62-07fcf3628f9d",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Sixty years of Marine service and no Devil Fruit. What Garp has instead is a punch, and the Haki to make it land on anything.",
+  "source_type": "fighting-style",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style.",
+  "weakness_text": "Stamina-hungry: Garp's way has no cleverness to fall back on — just a fist thrown sixty years straight. Every punch loads the whole body, and over a long fight there is only the one engine, worn hard. The −8 maximum Stamina from the granted Flaw reflects it.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Make the punch land where the opponent thought it couldn't — against a Legend, a fruit, a foe who should be untouchable.",
+      "unlocks": "Skill Sure Strikes (The Fist Lands)"
+    },
+    {
+      "tier": 3,
+      "earns": "End a fight with a single decisive blow — the way the Hero of the Marines was taught to.",
+      "unlocks": "Skill Empower Attack"
+    },
+    {
+      "tier": 4,
+      "earns": "Sink a ship or shatter a wall with one knuckle in plain view.",
+      "unlocks": "Skill Deeper Power (Hero's Fist)"
+    },
+    {
+      "tier": 5,
+      "earns": "Be called a legend in your own right — the fist that needs no fruit.",
+      "unlocks": "Skill Style Mastery (Garp — The Fist)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Marine Conditioning"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sure-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e876efffe5a5",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "The Fist Lands",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "empower-attack",
+        "referenceId": "36518d70-3d98-5787-9336-0966dda50fd6",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Hero's Fist",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Garp — The Fist",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "lack-of-control",
+        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "launching-attack",
+    "damage-shift"
+  ]
+}

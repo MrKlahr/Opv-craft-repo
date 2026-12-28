@@ -1,0 +1,78 @@
+{
+  "$craft": {
+    "referenceId": "019f6235-0210-7eac-a824-8dbb11ba3cac"
+  },
+  "name": "Surprise Ball",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/bf4b5e30-3417-4465-a25f-d49aab559d55"
+  },
+  "level": 5,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "",
+  "keywords": [
+    "skypiea",
+    "ordeal-of-balls",
+    "satori",
+    "construct",
+    "hazard"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 10,
+    "mind": 3,
+    "spirit": 2,
+    "agility": 10,
+    "strength": 6
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "surprise-ball-surprise-burst",
+        "referenceId": "01a1f047-6040-763c-9a17-55a8e07601a2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Harmless",
+  "description": "A floating white orb the size of a melon — one of Priest Satori's Surprise Balls from the Ordeal of Balls. These orbs drift erratically through Satori's domain, impossible to predict without Mantra. Each contains a hidden payload: some explode in a burst of concussive force, others release venomous cloud snakes, and some are harmless duds.",
+  "disposition": "neutral",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "gods-shrine",
+      "referenceId": "019f4e08-499e-7ec4-96ff-2cc50ad715cd",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

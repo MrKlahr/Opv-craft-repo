@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "01a236bf-f44b-7084-a878-f02a2b034a08"
+  },
+  "key": "wano-sumo-wrestlers-sumo-stance",
+  "core": "boost",
+  "haki": false,
+  "mode": "technique",
+  "name": "Wano Sumo Wrestlers: Sumo Stance",
+  "effect": "Use one Support action. \n\nSkills worth up to 2 × Core Power in Skill Points.\n\nLends for 3 rounds: Iron Defense 3.\n\nSelf Only (Limit): Works on you alone.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Works on you alone.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 4,
+  "damage_type": "none",
+  "description": "He plants his feet: his Defense rises for 3 rounds.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** He plants his feet: his Defense rises for 3 rounds.\n\n**How to use it:** Spend your Support action and pay Stamina.\n\n**The details:**\n- Skills worth up to 2 × Core Power in Skill Points\n- Iron Defense 3 for 3 rounds\n- Limit, Self Only: Works on you alone.\n",
+  "requirements": "Wano Sumo Wrestlers' personal Technique.",
+  "skill_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "variant_limits": [],
+  "adaptation_notes": "Fighting-NPC block Technique (2 Dec 2026, briefs/fighting-npcs-plan.md), built with Build Technique's rules.",
+  "variant_modifiers": [],
+  "minimum_core_power": 1
+}

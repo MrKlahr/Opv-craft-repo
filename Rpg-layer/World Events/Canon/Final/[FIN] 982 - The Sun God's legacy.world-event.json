@@ -1,0 +1,67 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7e-823e-7030-9a95-e9656c18f3b3",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[FIN] 982 - The Sun God's legacy",
+  "saga": "final",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/11ed31fd-64c4-4afa-b2f3-75a6e76004df"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Elbaf's giants recognize Luffy as the Sun God Nika through ancient texts, cementing his destiny as the world's liberator."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "elbaf",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-de55c1b7baf4",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 982,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Nika, Joy Boy, the Drums of Liberation. Elbaf's ancient texts speak of what Luffy has become. The giants kneel. The warrior god prophesied for 800 years stands before them. Forces: monkey-d-luffy.",
+  "predecessor": {
+    "slug": "fin-980-arrival-at-elbaf",
+    "referenceId": "019f8b7e-8234-7f28-a0b1-e62ce648eb18",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Nika, Joy Boy, the Drums of Liberation. Elbaf's ancient texts speak of what Luffy has become. The giants kneel. The warrior god prophesied for 800 years stands before them. Forces: monkey-d-luffy.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 982,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Elbaf's giants recognize Luffy as the Sun God Nika through ancient texts, cementing his destiny as the world's liberator.",
+  "requires": [
+    {
+      "slug": "fin-980-arrival-at-elbaf",
+      "referenceId": "019f8b7e-8234-7f28-a0b1-e62ce648eb18",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

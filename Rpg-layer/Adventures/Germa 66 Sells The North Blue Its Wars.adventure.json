@@ -1,0 +1,410 @@
+{
+  "$craft": {
+    "referenceId": "01a22cf2-85ca-7310-ad79-954bee8be546"
+  },
+  "name": "Germa 66 Sells The North Blue Its Wars",
+  "hooks": [
+    {
+      "hook": "Giant sea snails carrying armoured castles lie on the horizon, and the harbour master has stopped all fishing.",
+      "source": "Development 1",
+      "available": false,
+      "availability_condition": "Germa's fleet is within sight of the party's island."
+    },
+    {
+      "hook": "Wagons of families with frost on their blankets come down the coast road, all from the same direction.",
+      "source": "Development 2",
+      "available": false,
+      "availability_condition": "Development 2 has occurred within a day's travel."
+    },
+    {
+      "hook": "Crows sit in a straight line on a barn roof and do not fly when people come near; one carries a rolled paper on its leg.",
+      "source": "Development 3",
+      "available": false,
+      "availability_condition": "Karasu's network is in the region."
+    },
+    {
+      "hook": "Children in a port act out 'Sora, Warrior of the Sea', and the one playing Germa has to wear a pot on his head.",
+      "source": "Truth 4",
+      "available": false,
+      "availability_condition": "In any North Blue town with a newspaper stand."
+    },
+    {
+      "hook": "An old dock worker swears the white stone of Flevance was sold for a century while the people who mined it died.",
+      "source": "Truth 5",
+      "available": false,
+      "availability_condition": "Talking with older people anywhere near the old borders of Flevance."
+    },
+    {
+      "hook": "A silent marksman cleans a long rifle on the dock every morning and asks every captain where the ship is going.",
+      "source": "Development 6",
+      "available": false,
+      "availability_condition": "In a North Blue port before Development 6 occurs."
+    },
+    {
+      "hook": "A Germa clone soldier lies wounded in a ditch, waiting for orders that do not come, with no face behind his visor.",
+      "source": "Development 2",
+      "available": false,
+      "availability_condition": "After a Germa battle, on the edge of the field."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1e9ca5aa-ae6a-4fe6-b13e-f6f7fdb91515",
+    "focalPoint": {
+      "x": 0.2962791240076273,
+      "y": 0.0472027972027972
+    }
+  },
+  "scale": "saga-pressure",
+  "truth": "GM-ONLY.\n\n1 GERMA. Three hundred years ago the Germa Kingdom ruled the North Blue by force. It lost its land but kept its seat in the World Government. Judge, once a scientist of MADS with Vegapunk and Queen, used the lineage factor to make his children into weapons: Ichiji, Niji and Yonji feel no compassion and fear nothing. Reiju, the eldest, was altered too but kept her feelings and hides them. The fourth son, Sanji, came out kind, was beaten and locked away, and ran at eight with Reiju's help. He is now a cook at the Baratie. The Secret 'Sanji Is a Vinsmoke' holds this. His mother Sora took a drug to save her children's hearts; it saved only Sanji's, and she died.\n\n2 THE BUSINESS. Germa 66 sells war. Its clone soldiers are bred, not born, and follow any order. The four princes each lead an army in Raid Suits. Germa fights for whoever pays, holds no land, and leaves. Judge's real goal is to rebuild the conquest of the North Blue, and he needs a great backer for it.\n\n3 THE CURRENT CONTRACT (Day 1). Germa is fighting a war in the North Blue for pay. Canon never names Germa's client. The client is the GM's free choice. Default: the Deul Kingdom (a canon North Blue kingdom; its king Chap, no file, attends the Reverie and wants military power). The Deul contract itself is invented for this world; pick another kingdom if the story needs one.\n\n4 SORA, WARRIOR OF THE SEA. The World Economic News prints a comic in which a hero named Sora fights the evil Germa 66. Every child in the North Blue knows it. Germa hates it. Sanji loved it as a boy.\n\n5 OLD WOUNDS UNDER THE SNOW. Flevance, the White City, was rich on amber lead, a poison the Government knew about and hid; when the sickness came, its neighbours were told it was a plague and the city was wiped out. Trafalgar Law is its only survivor. On Minion Island, Doflamingo killed his brother Corazon and the pirate Diez Barrels; Law and the boy who became X Drake both escaped that day. Lvneel is the homeland of Mont Blanc Noland, whose 'liar' picture book every North Blue child is read. These are history: the Secrets 'Law Carries a Hidden Name and a Dead Man's Will' and 'X Drake Is a Marine, and So Is SWORD' hold them.\n\n6 IF NOBODY ACTS. Germa wins its war and moves on to the next. Augur leaves to join Teach. Judge waits for a backer; when Sanji's face appears on a poster, Big Mom offers a marriage (canon Day 912) that is really a trap to kill the Vinsmokes at the wedding (Day 916 to 917).\n\n7 POSSIBLE ENDINGS (none decided): a town is saved before Germa lands; refugees reach safety with Karasu's help; Reiju's mercy is exposed; Germa's client is shamed or ruined and the contract breaks. A young crew cannot beat Germa 66; it can run, hide people and outwit soldiers.",
+  "actors": [
+    {
+      "goal": "Conquer the North Blue again and rule it as Germa once did.",
+      "actor": {
+        "slug": "judge",
+        "referenceId": "019f9f64-e39f-7609-b7ad-c6c4b48cd78e",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Every client's weakness; the lineage factor; that Sanji is alive somewhere in the East Blue but not where.",
+      "limit": "Germa has no land and no great ally. It needs a backer to grow.",
+      "assumes": "Feelings are a defect. Anyone can be bought or bred.",
+      "current_plan": "Sell the current war to its client and collect the pay."
+    },
+    {
+      "goal": "Survive her family and protect the little she still cares about.",
+      "actor": {
+        "slug": "reiju",
+        "referenceId": "019f9f64-e39f-7609-b7ad-c9680545932c",
+        "fileTypeSlug": "character"
+      },
+      "knows": "That Sanji lives; what her father does to the weak.",
+      "limit": "She cannot disobey Judge openly; she was built to obey.",
+      "assumes": "Nobody can be saved from Germa, but one person at a time can slip out.",
+      "current_plan": "Lead in the field as ordered and look away when it matters."
+    },
+    {
+      "goal": "Win every war he is sent to.",
+      "actor": {
+        "slug": "ichiji",
+        "referenceId": "019f9f64-e39f-7609-b7ad-c1b361c5985d",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Germa's battle plans; the enemy's numbers.",
+      "limit": "He is level 21 and follows his father's orders.",
+      "assumes": "Weak people exist to be stepped on.",
+      "current_plan": "Lead the First Army ashore when ordered."
+    },
+    {
+      "goal": "Enjoy himself while winning.",
+      "actor": {
+        "slug": "niji",
+        "referenceId": "019fae57-64a1-7af0-9d7b-3ea1d7e7b4d9",
+        "fileTypeSlug": "character"
+      },
+      "knows": "How fast he is; which soldiers to punish.",
+      "limit": "He is level 19 and cruel for fun.",
+      "assumes": "Nobody laughs at Germa and lives easily.",
+      "current_plan": "Ride with the fleet and look for something to break."
+    },
+    {
+      "goal": "Hit the problem until it stops.",
+      "actor": {
+        "slug": "yonji",
+        "referenceId": "019fae57-990e-76ac-a672-44515d9fd815",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Only the order in front of him.",
+      "limit": "He is level 17 and simple.",
+      "assumes": "His brothers are always right.",
+      "current_plan": "Roll with the Fourth Army."
+    },
+    {
+      "goal": "Feed the castle and keep her head down.",
+      "actor": {
+        "slug": "cosette",
+        "referenceId": "01a217e9-a5ca-709a-8c15-0ad546183ba0",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The castle kitchens; that a small prince once told her her food was delicious and was beaten for it.",
+      "limit": "She is a civilian servant who cannot leave the fleet.",
+      "assumes": "Kindness is punished on the Saint Germain.",
+      "current_plan": "Cook, and hide small mercies from the princes."
+    },
+    {
+      "goal": "Spread the revolution through the North Blue and keep the Army's messages safe.",
+      "actor": {
+        "slug": "karasu",
+        "referenceId": "019fb40b-6e0c-776e-a99b-00ae0d216f29",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The crow routes; which kingdoms are close to breaking; Germa's movements.",
+      "limit": "He works in secret and will not fight Germa head on.",
+      "assumes": "Every war Germa sells makes recruits for Dragon.",
+      "current_plan": "Watch the war from the sky and move refugees out of its way."
+    },
+    {
+      "goal": "Find a contract long enough to matter.",
+      "actor": {
+        "slug": "augur",
+        "referenceId": "019f4fcf-a9f0-77a8-bf6d-effd858309d4",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The docks of his port; every ship that comes in.",
+      "limit": "He works alone and answers only to fate.",
+      "assumes": "Everything that happens was always going to.",
+      "current_plan": "Wait for the right ship, then join Teach."
+    },
+    {
+      "goal": "Become a good Marine.",
+      "actor": {
+        "slug": "hibari",
+        "referenceId": "f0186951-3d99-5486-bcd2-1f255c20710a",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Rifle drill; her training post's orders.",
+      "limit": "She is a level 3 trainee.",
+      "assumes": "The Marines protect people from wars like this.",
+      "current_plan": "Finish training and carry equipment for the next patrol."
+    }
+  ],
+  "places": [
+    {
+      "slug": "north-blue",
+      "referenceId": "019eac7d-a5a1-7c20-aeb2-3d1e33b3b26a",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "saint-germain",
+      "referenceId": "019f86bc-65ff-75dc-a750-cbe9356fca0c",
+      "fileTypeSlug": "ship"
+    },
+    {
+      "slug": "deul-kingdom",
+      "referenceId": "019f86e5-6d49-7eb4-ba01-28edb1a7dd6f",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "flevance",
+      "referenceId": "019f86e6-ce1c-7f0c-9a07-deeebc01e09b",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "minion-island",
+      "referenceId": "019f86fa-7bd1-70ec-9afd-d05bc4bb5fa3",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "swallow-island",
+      "referenceId": "019f86f3-36cb-7354-b475-f6c3675cd3ab",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "lvneel-kingdom",
+      "referenceId": "019f86e9-38bd-7b0c-9c00-9c941069ddcd",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "developing",
+  "premise": "Germa 66 is a kingdom without land: castle-ships riding on giant sea snails, an army of clone soldiers and four engineered royal children. King Vinsmoke Judge sells this army to whichever North Blue ruler pays, and dreams of the day Germa conquers the North Blue again. Where the Saint Germain anchors, a war ends in a morning, and the people who lived there take to the roads.",
+  "purpose": "conflict",
+  "factions": [
+    {
+      "slug": "germa-kingdom",
+      "referenceId": "019f9f64-e39f-7609-b7ae-1eea47b9359c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "revolutionary-army",
+      "referenceId": "019f9f64-e39f-7609-b7ae-019f10b397cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Canon place in the story: none of the canon chapters happen in the North Blue; its people meet the Straw Hats elsewhere (Sanji at the Baratie, Law at Sabaody, Germa at Whole Cake Island). Canon is a clock, not a script: every step below needs its own cause.\n\nSTATS: Germa's troops are Germa 66 Clone Soldier (Monster, level 10): too strong for a new crew, so a young party hides, runs or sneaks. A client kingdom's soldiers are Castle Guard; deserters and looters are Hired Thug and Hired Blade. The princes and Judge are level 17 to 21: never a fight here.\n\nHIDDEN TRUTHS: the Secret files Sanji Is a Vinsmoke, Law Carries a Hidden Name and a Dead Man's Will, and X Drake Is a Marine, and So Is SWORD hold who knows what. Sora, Corazon and Diez Barrels are dead: their files are history. Record every disclosure there.\n\nCHAIN: backer the paying client (the GM's choice; Deul by default, an invented contract); seller Judge; enforcers the four princes and the clone army; victims the towns in the way; rescuers Karasu's crows and, secretly, Reiju. Sister Adventure: Big Mom's Soul Tax On Whole Cake Island (where Germa's story ends in canon).",
+  "characters": [
+    {
+      "slug": "judge",
+      "referenceId": "019f9f64-e39f-7609-b7ad-c6c4b48cd78e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "reiju",
+      "referenceId": "019f9f64-e39f-7609-b7ad-c9680545932c",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "ichiji",
+      "referenceId": "019f9f64-e39f-7609-b7ad-c1b361c5985d",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "niji",
+      "referenceId": "019fae57-64a1-7af0-9d7b-3ea1d7e7b4d9",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "yonji",
+      "referenceId": "019fae57-990e-76ac-a672-44515d9fd815",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "cosette",
+      "referenceId": "01a217e9-a5ca-709a-8c15-0ad546183ba0",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "karasu",
+      "referenceId": "019fb40b-6e0c-776e-a99b-00ae0d216f29",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "augur",
+      "referenceId": "019f4fcf-a9f0-77a8-bf6d-effd858309d4",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "hibari",
+      "referenceId": "f0186951-3d99-5486-bcd2-1f255c20710a",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "description": "The North Blue at Day 1: Germa 66 at war for pay, refugees on the roads, Revolutionary crows overhead, and the old wounds of Flevance and Minion Island under the snow.",
+  "source_kind": "authored",
+  "canon_events": [
+    {
+      "slug": "eb-22-sanji-joins-the-crew",
+      "referenceId": "019f8b77-bb9a-73e8-b161-f0add0115acb",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-74-banaro-island-ace-finds-blackbeard",
+      "referenceId": "019fa38e-eb8d-761f-959d-77311c416ac9",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "dre-881-trafalgar-laws-alliance",
+      "referenceId": "019f8b7c-4204-7b08-9893-33e0693f6cf3",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "wcr-912-sanji-taken",
+      "referenceId": "019f8b80-66cd-73ec-8bbc-9f4cdc447530",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "wcr-916-the-wedding-plot",
+      "referenceId": "019f8b80-8f3c-7f38-bb42-c47f88dd8553",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "wcr-916-sanji-vs-luffy",
+      "referenceId": "019f8b80-8f38-7f88-b9b9-ad8ffd093111",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "wcr-917-the-assassination-attempt",
+      "referenceId": "019f8b80-8f5d-7604-b589-ff9d59c4741d",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Record which towns are taken or burned. Refugees take to the roads and the sea. Germa takes its pay and leaves; it holds no land.",
+    "Record who is evacuated and who joins the Army. Germa now has a reason to treat refugees as rebels.",
+    "Record who escaped. If Judge or her brothers learn of it, she is punished and watched; she never admits why she did it.",
+    "Record the damage and who was hurt. The story spreads, and the comic gets more readers.",
+    "Record the ship. Augur leaves the North Blue for good; he does not take side jobs on the way.",
+    "Record the alliance. In canon Big Mom means to kill the Vinsmokes at the wedding (Day 916); the family survives only because Sanji comes back for them."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "germa-kingdom",
+        "referenceId": "019f9f64-e39f-7609-b7ae-1eea47b9359c",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Hold a mercenary contract in a North Blue war, with the castle-ships of the Saint Germain anchored offshore.",
+      "status": "occurred",
+      "condition": "Starting fact: Germa is always on a contract.",
+      "consequence": "Already established before Day 1; acknowledgment only. No new battle is created by this row."
+    },
+    {
+      "actor": {
+        "slug": "ichiji",
+        "referenceId": "019f9f64-e39f-7609-b7ad-c1b361c5985d",
+        "fileTypeSlug": "character"
+      },
+      "action": "Land the First Army and break the enemy's lines in one morning: clone soldiers in front, the princes' suits flashing overhead.",
+      "status": "prepared",
+      "condition": "Germa's client still pays and the enemy still holds the field when the fleet arrives.",
+      "consequence": "Record which towns are taken or burned. Refugees take to the roads and the sea. Germa takes its pay and leaves; it holds no land."
+    },
+    {
+      "actor": {
+        "slug": "karasu",
+        "referenceId": "019fb40b-6e0c-776e-a99b-00ae0d216f29",
+        "fileTypeSlug": "character"
+      },
+      "action": "Send crows to the refugees' roads and help the losing side's people get out, recruiting the angriest of them for the Revolutionary Army.",
+      "status": "prepared",
+      "condition": "Germa's war makes refugees and Karasu's cell is in the region.",
+      "consequence": "Record who is evacuated and who joins the Army. Germa now has a reason to treat refugees as rebels."
+    },
+    {
+      "actor": {
+        "slug": "reiju",
+        "referenceId": "019f9f64-e39f-7609-b7ad-c9680545932c",
+        "fileTypeSlug": "character"
+      },
+      "action": "Look away at the right moment so that a prisoner, a child or a whole wagon of civilians gets out of Germa's lines.",
+      "status": "prepared",
+      "condition": "Reiju is on the field, a civilian life is at stake, and nobody from her family is watching.",
+      "consequence": "Record who escaped. If Judge or her brothers learn of it, she is punished and watched; she never admits why she did it."
+    },
+    {
+      "actor": {
+        "slug": "niji",
+        "referenceId": "019fae57-64a1-7af0-9d7b-3ea1d7e7b4d9",
+        "fileTypeSlug": "character"
+      },
+      "action": "Burn a news stand and a crate of World Economic News comics after a port's children laugh at Germa as the villains of 'Sora, Warrior of the Sea'.",
+      "status": "prepared",
+      "condition": "Germa soldiers or a prince are ashore in a port when the comic is delivered and someone laughs.",
+      "consequence": "Record the damage and who was hurt. The story spreads, and the comic gets more readers."
+    },
+    {
+      "actor": {
+        "slug": "augur",
+        "referenceId": "019f4fcf-a9f0-77a8-bf6d-effd858309d4",
+        "fileTypeSlug": "character"
+      },
+      "action": "Take passage on a strange ship bound for the Grand Line and join Marshall D. Teach's small crew.",
+      "status": "prepared",
+      "condition": "A ship leaves for the Grand Line before canon Day 56; Teach is with Augur at Jaya and at Banaro (canon Day 74).",
+      "consequence": "Record the ship. Augur leaves the North Blue for good; he does not take side jobs on the way."
+    },
+    {
+      "actor": {
+        "slug": "judge",
+        "referenceId": "019f9f64-e39f-7609-b7ad-c6c4b48cd78e",
+        "fileTypeSlug": "character"
+      },
+      "action": "Accept Big Mom's offer to marry his runaway son Sanji to her daughter in exchange for the backing Germa needs to reconquer the North Blue.",
+      "status": "prepared",
+      "condition": "Sanji has a bounty poster and a known face, and Big Mom's offer arrives (canon Day 912).",
+      "consequence": "Record the alliance. In canon Big Mom means to kill the Vinsmokes at the wedding (Day 916); the family survives only because Sanji comes back for them."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1,
+  "campaign_connection": "The North Blue is off the Straw Hats' route (pace 24 for an arriving crew). It is a starting place for any character born there: a refugee of Germa's war, a child who grew up on the Sora comics, a survivor's family from Flevance, a Marine trainee beside Hibari. It touches Sanji's past, Law's past and Drake's past."
+}

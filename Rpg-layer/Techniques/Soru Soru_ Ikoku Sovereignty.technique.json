@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-29022f66e41c"
+  },
+  "key": "soru-soru-ikoku-sovereignty",
+  "core": "ultimate-damage",
+  "mode": "technique",
+  "name": "Soru Soru: Ikoku Sovereignty",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c7aea14c-7331-4a04-bb80-66785282a6b4"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nLine: 7 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nOn a successful hit, target is Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "soru-soru-no-mi-soul-soul-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-75e68027171f",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "slash",
+  "description": "Zeus brings the storm, Prometheus brings the heat, and Napoleon is the blade. All three at once, and the sky over Totto Land answers to a sword.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Big Mom's ultimate move — Zeus the storm-cloud, Prometheus the flame, and Napoleon the sword all strike at once, and the whole sky over the empire answers to a blade. A dramatic, near-unmatched blast.\n\n**How to use it:** Spend your Attack for the turn. This is an Ultimate, so you can only use it once per scene and it costs an earned Ultimate slot. Costs Stamina too (paid even on a miss).\n\n**The details:**\n- Roll d10 + [Spirit]; the target defends. Hits for 88 + your Spirit attack score, minus their Resistance.\n- Line 7 squares long from you, plus a 1-square blast radius around it. Allies in the way get caught too; can reach flying targets.\n- Anyone you hit is knocked Prone.\n\n**Good to know:** Requires the Soul-Soul Fruit. It hits friends in the line/area too, so position carefully.",
+  "source_page": 94,
+  "requirements": "Requires actual access to Soru Soru no Mi (Soul-Soul Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

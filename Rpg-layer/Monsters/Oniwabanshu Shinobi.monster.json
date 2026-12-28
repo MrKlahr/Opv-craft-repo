@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019fb325-fd40-75c8-b1b8-2d1bfd322bbc"
+  },
+  "name": "Oniwabanshu Shinobi",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/925a1ff4-d5a6-4569-bfb2-980760c2cd69"
+  },
+  "level": 9,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Opens from concealment, strikes once, and leaves. Will not hold ground and will not be drawn into a straight fight. Retreats to report rather than to survive — the report is the mission.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 4,
+    "mind": 5,
+    "spirit": 4,
+    "agility": 8,
+    "strength": 4
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "oniwabanshu-shinobi-silent-audit-strike",
+        "referenceId": "01a1f047-6040-763c-9a16-84bb0e68e9bc",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "One of the Shogun’s ninja. The Oniwabanshu do not police Wano; they audit it. They arrive after a rumour, ask nothing, and the household is quiet afterward.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "orochi-castle",
+      "referenceId": "01a189e8-823a-7e70-b4f3-5d6b86c3e67a",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

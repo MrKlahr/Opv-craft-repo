@@ -1,0 +1,63 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-4ac4247d48d3"
+  },
+  "key": "gum-gum-king-cobra",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Gum-Gum King Cobra",
+  "owner": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRange: 6 spaces.\n\nAccurate: +2 to attack rolls.\n\nKnock Down: each target hit becomes Prone.\n\nDestruction: objects lose 6 extra durability.\n\nTransformed Only: usable only in the form gear-fourth-snakeman.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "form-limit",
+      "rank": 1,
+      "target": "gear-fourth-snakeman",
+      "stamina_reduction": 2
+    }
+  ],
+  "sources": [
+    {
+      "slug": "gomu-gomu-no-mi-rubber-rubber-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-24331c9722d4",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 3
+    }
+  ],
+  "core_power": 23,
+  "damage_type": "crush",
+  "damage_type_2": "none",
+  "description": "Gear Fourth: Gomu Gomu no King Cobra. In Snakeman, Luffy pulls his whole arm inside itself and fires it; the fist bends around every dodge and keeps chasing until it lands. The blow that beat Katakuri on Whole Cake Island.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Luffy's Snakeman finisher: a giant fist that bends after its target and almost never misses.\n\n**How to use it:** Spend your Attack for the turn and 58 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 208 + your Strength attack score, minus each target's Defense.\n- Range: 6 spaces.\n- Accurate: +2 to attack rolls.\n- Knock Down: each target hit becomes Prone.\n- Destruction: objects lose 6 extra durability.\n- Transformed Only: usable only in the form gear-fourth-snakeman.\n\n**Good to know:** Only while Luffy is in Gear Fourth: Snakeman (run Transform first). You pay the Stamina even on a miss.",
+  "requirements": "Requires actual access to Gomu Gomu no Mi (Rubber-Rubber Fruit), the form Gear Fourth: Snakeman and an earned Ultimate slot. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Whole Cake Island, the final blow on Katakuri), added 3 Dec 2026. Accurate stands for the punch that chases. Transformed Only (gear-fourth-snakeman). Technique Level 28 (Core Power 23, Modifier levels 12), built for Luffy at level 28 ([WCR] 918 - Jinbe stays behind).",
+  "minimum_core_power": 1
+}

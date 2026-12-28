@@ -1,0 +1,75 @@
+{
+  "$craft": {
+    "referenceId": "01a243c5-7e26-7459-a4c8-db171c82a7ac"
+  },
+  "haki": false,
+  "home": [],
+  "name": "Servant",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/31fa4db5-7ef8-4ad8-b804-d1498990faa3",
+    "generation": {
+      "prompt": "A maid mid-swing with a heavy serving tray, a butler behind her with a raised candlestick, a marble hallway of a rich house.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.818Z",
+      "finishedAt": "2026-12-11T10:42:05.524Z"
+    }
+  },
+  "level": 2,
+  "notes": "Generic, faction-free civilian template: rename and dress it for the scene. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Hired Thug, budgets spent for level 2.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Polite and watchful; serves the house first. Raises the alarm rather than fight. Knows every door and every secret of the household.",
+  "keywords": [
+    "generic",
+    "maid",
+    "butler",
+    "valet",
+    "footman",
+    "attendant",
+    "housekeeper",
+    "steward",
+    "page"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 5,
+    "spirit": 5,
+    "agility": 8,
+    "strength": 5
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "servant-serving-tray",
+        "referenceId": "01a243b6-6b5a-736f-8da0-5e04ccc4b88a",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Harmless",
+  "description": "Household staff of a noble, a palace or a rich house in any sea: a maid, a butler, a footman, a cook's helper. Generic: tied to no faction.",
+  "disposition": "neutral",
+  "default_count": 1,
+  "conversion_notes": "Generic civilian added 5 Dec 2026 (level 2: untrained, like a Wano farmer); level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "crush"
+}

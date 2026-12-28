@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019f4e0c-4b66-79fc-8eb9-880d04db9b60"
+  },
+  "name": "Sky Shark",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9efc7c69-ba5a-4794-a43b-eb8b84cb282b"
+  },
+  "level": 7,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Ambush predator: circles below the cloud surface, then strikes upward with surprise. Hunts in small packs of 2-4. Focuses on isolated targets. Will retreat if heavily damaged — but may return with more sharks. Attack pattern: surge from below, bite, dive back into cloud. Repeat.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 7,
+    "mind": 1,
+    "spirit": 1,
+    "agility": 8,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "sky-shark-cloud-current-rending-bite",
+        "referenceId": "01a1f047-6040-763c-9a17-3078314be19b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Aggressive predators native to the White Sea that hunt in the cloud currents around Skypiea. Sky Sharks are muscular, streamlined creatures with grey-white skin, black eyes, and rows of razor-sharp teeth. They swim through sea clouds like normal sharks swim through water — silent, fast, and deadly. They're drawn to movement and blood and will attack boats, swimmers, and anything that enters the cloud sea. Skypieans know to avoid certain currents; outsiders don't.",
+  "disposition": "Aggressive predator. Attacks anything that moves in the sea cloud. Will pursue wounded prey relentlessly.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce",
+  "home": [
+    {
+      "slug": "skypiea",
+      "referenceId": "01a1f470-139e-727f-9bb8-b95a9027bd0b",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

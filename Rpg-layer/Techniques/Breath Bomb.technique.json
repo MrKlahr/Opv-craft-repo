@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f33b3-38fe-72ac-8bfc-e43c8b9fc251"
+  },
+  "key": "breath-bomb",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Breath Bomb",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f199bed7-f650-4c4b-875c-865264f32882"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nRange: 4 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "bomu-bomu-no-mi-bomb-bomb-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-1b68aeada1ae",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "fire",
+  "description": "Mr. 5 exhales onto his palm, creating an explosive residue, then flicks it at the target. The residue detonates on impact. A small motion with a big result — his most efficient attack.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Mr. 5 breathes out explosive residue, flicks it at a distant target, and it detonates on impact — a small motion with a big, bangy result.\n\n**How to use it:** Spend your Attack for the turn and 8 Stamina. It bursts in a radius 1 square around a point up to 4 squares away.\n\n**The details:**\n- Roll d10 + Aura (Spirit) vs each target's defense. Damage: 30 + your Spirit attack score, minus Resistance. Min 0.\n- Allies in the blast are caught too.\n\n**Good to know:** Stamina is paid even if it misses. Requires the Bomu Bomu no Mi (Bomb-Bomb Fruit).",
+  "source_page": 80,
+  "requirements": "Requires actual access to Bomu Bomu no Mi (Bomb-Bomb Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

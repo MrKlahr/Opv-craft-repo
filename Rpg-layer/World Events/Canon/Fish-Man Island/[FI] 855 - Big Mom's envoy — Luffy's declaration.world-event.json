@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-631a-7f58-a0bd-a5c30a34bc10",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[FI] 855 - Big Mom's envoy — Luffy's declaration",
+  "saga": "fish-man-island",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d634454d-bdb4-4eba-910f-ee538788bfb0"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": null,
+  "authority": "canon",
+  "start_day": 855,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Charlotte Linlin, Big Mom, claims Fish-Man Island under her protection. Luffy declares war on the Four Emperors (four-emperors) and claims the island as his territory. His first declaration to a Yonko. Forces: monkey-d-luffy, four-emperors.",
+  "predecessor": {
+    "slug": "fi-854-hody-defeated",
+    "referenceId": "019f8b7c-62f8-7d34-97f5-587bbd078e92",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Charlotte Linlin, Big Mom, claims Fish-Man Island under her protection. Luffy declares war on the Four Emperors (four-emperors) and claims the island as his territory. His first declaration to a Yonko. Forces: monkey-d-luffy, four-emperors.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 855,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Charlotte Linlin, Big Mom, claims Fish-Man Island under her protection.",
+  "danger": {
+    "id": "candy-tribute",
+    "scale": "route",
+    "where": "fish-man-island+whole-cake-island",
+    "days": 12,
+    "chance": 3,
+    "threat": "Critical",
+    "starts": "happened",
+    "meet": "Big Mom's collectors seize cargo to cover the missing candy tribute",
+    "faction": "Big Mom Pirates"
+  },
+  "requires": [
+    {
+      "slug": "fi-852-arrival-at-fish-man-island",
+      "referenceId": "019f8b7c-2d1e-77b8-9e19-daeb40f2ecf7",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "four-emperors",
+      "referenceId": "019f3878-ff08-71c8-8e99-bc3bac11fd5d",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "big-mom-pirates",
+      "referenceId": "019f86b0-1f4a-7190-aa81-d46f37c72215",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

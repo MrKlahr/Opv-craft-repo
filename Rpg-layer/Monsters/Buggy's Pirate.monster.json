@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "019efb7e-f773-7194-b84f-88dd23730c72"
+  },
+  "name": "Buggy's Pirate",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8494a737-2b44-46b0-9eb6-c855edad8636"
+  },
+  "level": 2,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Groups of 2-3 patrol together, calling for backup loudly when engaged. They favor surrounding opponents and attacking from multiple angles — more circus choreography than real swordplay. When outmatched, they flee toward the Drinker Pub to alert stronger crew members.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 5,
+    "spirit": 5,
+    "agility": 6,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "buggys-pirate-showboat-cutlass-spin",
+        "referenceId": "01a1f047-603f-77a8-a5cd-b61202bcc004",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "A low-ranking foot soldier of the Buggy Pirates — part circus performer, part pirate thug. Dressed in mismatched carnival colors with Buggy's jolly roger painted or pinned somewhere on their outfit. They're more enthusiastic than skilled, wielding cutlasses and improvised weapons with more showmanship than technique. Loud, boastful, and quick to gang up but crumble when isolated.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "threatRank": "Minor",
+  "home": [
+    {
+      "slug": "orange-town",
+      "referenceId": "019ec250-2b79-7cdc-adc9-8c9867247eac",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

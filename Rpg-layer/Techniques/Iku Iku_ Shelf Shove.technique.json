@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "01a28639-5edc-7075-9c8a-bc9a3d6b7137"
+  },
+  "key": "iku-iku-shelf-shove",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Iku Iku: Shelf Shove",
+  "effect": "Attack Action. Oppose d10 + Intuition against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Mind + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nOn a hit, move the target up to 2 spaces. Collisions apply the printed Reposition Damage Increment rules; ordinary damage is not rolled again.\n\nMultiple Targets: attack up to 2 different targets, a separate opposed roll for each; no target is hit twice.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "iku-iku-no-mi-grow-grow-fruit",
+      "referenceId": "c6804e02-ad91-53b8-b2cd-5eca5f929c93",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "reposition",
+      "rank": 1
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "damage_type": "crush",
+  "description": "A shelf, a door or a stack of crates beside the enemy swells in an instant and shoves them aside.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Furniture or cargo next to your foes suddenly grows and shoves them away.\n\n**How to use it:** Spend your Attack action. Costs Stamina (paid even on a miss).\n\n**The details:**\n- Pick up to 2 foes within reach; roll d10 + Intuition vs. each one's defense.\n- Damage 25 + your Mind attack score, minus their Resistance; each one hit is shoved up to 2 squares, and slamming into something adds collision damage.\n\n**Good to know:** Requires the Grow-Grow Fruit. The cheapest Iku Iku design: learnable from level 1.",
+  "requirements": "Requires actual access to Iku Iku no Mi (Grow-Grow Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "template",
+  "adaptation_notes": "Catalogue design for the Grow-Grow Fruit, built from Valor's printed Modifiers: Reposition 1 (2 spaces for a move that is not Strength) and Multiple Targets 1 (2 targets). No canon move name is known; the name says what it does.",
+  "minimum_core_power": 1
+}

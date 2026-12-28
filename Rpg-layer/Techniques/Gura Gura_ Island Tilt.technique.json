@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ab-6d441ddb1f37"
+  },
+  "key": "gura-gura-island-tilt",
+  "core": "ultimate-damage",
+  "mode": "technique",
+  "name": "Gura Gura: Island Tilt",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/281a48fc-ec13-4a4e-ac83-7768a3b60c53"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nBlast: radius 3 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nOn a successful hit, target is Prone.\n\nObjects hit suffer 2 additional durability damage. Structures collapse only when their durability/supports actually fail.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "gura-gura-no-mi-tremor-tremor-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-2a5054d5fe96",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 3
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "crush",
+  "description": "He grips the air over an island and turns his wrist. The island turns with it, and everything standing on the island stops standing.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You grip the air over a whole island and turn your wrist — the island turns with you, and everything standing on it stops standing.\n\n**How to use it:** Spend your Attack for the turn and 28 Stamina. It's an Ultimate — once per scene, using an earned Ultimate slot.\n\n**The details:**\n- Huge blast: radius 3 squares around your target. Allies in the area get hit too.\n- Roll d10 + Aura; each target defends, you win ties.\n- Damage: 88 + your Spirit attack score, minus their Resistance — enormous.\n- Everyone hit is knocked **Prone**, and objects take 2 extra durability damage.\n\n**Good to know:** Stamina is paid even on a miss. Requires the Tremor-Tremor Fruit.",
+  "source_page": 94,
+  "requirements": "Requires actual access to Gura Gura no Mi (Tremor-Tremor Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. The battlefield build uses its stated Valor area. Island-scale reshaping is a separate established scene objective, never unlimited automatic combat damage.",
+  "minimum_core_power": 1
+}

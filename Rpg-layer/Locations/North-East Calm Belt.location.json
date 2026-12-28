@@ -1,0 +1,111 @@
+{
+  "$craft": {
+    "referenceId": "019eb399-cc97-769c-9159-595f04afac2d",
+    "metadata": {
+      "map": {
+        "grid": null,
+        "areas": [],
+        "scale": null,
+        "walls": [],
+        "points": [
+          {
+            "id": "d42f65a2-b571-50fb-ab95-57fd954a7929",
+            "kind": "pin",
+            "label": "Drifting Hulk",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.85,
+              "y": 0.38
+            },
+            "fileReferenceId": null
+          }
+        ],
+        "terrain": [
+          {
+            "id": "ba609486-bc8f-5265-950c-6c4f0a769b31",
+            "note": "No wind or steady current drives a sailing ship here. Use a craft capable of the Calm Belt crossing. Wrecks and Sea Kings can move.",
+            "type": "custom",
+            "color": "#477e91",
+            "label": "Becalmed water",
+            "shape": [
+              [
+                [
+                  {
+                    "x": 0,
+                    "y": 1
+                  },
+                  {
+                    "x": 1,
+                    "y": 1
+                  },
+                  {
+                    "x": 1,
+                    "y": 0
+                  },
+                  {
+                    "x": 0,
+                    "y": 0
+                  }
+                ]
+              ]
+            ],
+            "locked": true,
+            "movement": "normal"
+          }
+        ],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/74eca3b6-539e-49c4-bcb3-89457fcfefdf",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "relations": [
+        {
+          "id": "5df71458-8f2d-4773-8cc3-4abdaae19de2",
+          "to": "019eac7a-bff8-7cd4-b3e9-6101fe00b35e",
+          "type": "inside"
+        },
+        {
+          "id": "3387da00-9949-42a7-bef5-57b2da6d3f6c",
+          "to": "019eac98-a7c6-7c54-b2b0-548b8024c119",
+          "kind": "other",
+          "type": "connects",
+          "direction": "north"
+        }
+      ],
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "name": "North-East Calm Belt",
+  "type": "Sea",
+  "hooks": [
+    "Becalmed on the northeast flank — no wind means oars, a Sea King tow, or nothing",
+    "Anything loud enough to be heard through a hull attracts something larger than the hull",
+    "The Marines cross the northern belts at will, and everyone knows how, and nobody else has the plating"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/960b3ab7-546e-43ca-8feb-d05d6318e604"
+  },
+  "notes": "The North Calm Belt is a vast, eerie expanse of water characterized by its complete lack of wind and currents, creating a deceptive tranquility. This region serves as a natural barrier to the Grand Line, isolating it from the Four Blues and housing massive Sea Kings that pose a significant threat to any vessel that dares to traverse its still waters.",
+  "atmosphere": "A vast, glassy surface reflecting the sky, with occasional ripples hinting at the lurking dangers beneath.",
+  "description": "The North-East Calm Belt is a vast, eerie expanse of water characterized by its complete lack of wind and currents, creating a deceptive tranquility. This region serves as a natural barrier separating the Grand Line Paradise from the East Blue, housing massive Sea Kings that pose a significant threat to any vessel that dares to traverse its still waters.",
+  "currentState": "Day 1. Dead flat. No wind, no current, no waves — and the water underneath is not empty.",
+  "placeMemoryState": "",
+  "pointsOfInterest": [
+    "The flat water — no wave has broken here in living memory",
+    "The shapes underneath — visible from the rail on a clear day, and enormous",
+    "Wrecks that never sank, still floating, still crewed by nobody"
+  ]
+}

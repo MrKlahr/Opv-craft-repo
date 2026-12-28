@@ -1,0 +1,62 @@
+{
+  "$craft": {
+    "referenceId": "e0580f56-0002-55fc-a535-fcddface6f1a"
+  },
+  "key": "turtle-beast-form",
+  "core": "transformation",
+  "haki": false,
+  "mode": "technique",
+  "name": "Turtle: Beast Form",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4118339c-d20f-4185-9ef9-fa35d76cabaa"
+  },
+  "effect": "Ultimate Transformation, Support Action, once per scene using an earned Ultimate slot. Restore 10 × character Level Health up to maximum; while transformed gain +1 to every Active Attribute and Physical Attacker rank 1, Tough rank 1, Iron Defense rank 1. Grants cost 16 SP; personal Core Power must be at least 8. Duration is the scene unless ended early. It cannot be Nullified. Other Transformations do not stack Active Attribute or Skill bonuses without Consecutive Transformation.\n\nThis is the full beast form, the whole animal. Shifting into the same shape without this Technique changes only the look: these combat benefits require the paid Ultimate. It never copies an ally’s whole sheet or grants every Source catalogue Technique.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "kame-kame-no-mi-turtle-turtle-fruit",
+      "referenceId": "019fae94-624e-70ef-89e8-16ff68cf4ddf",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 8,
+  "damage_type": "none",
+  "description": "A great turtle pulls in behind a shell that has stopped cannonballs.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** An Ultimate move. The user takes the full beast form, the whole animal, and is healed as they change.\n\n**How to use it:** Spend your Support action and its Stamina (3 × your Core Power for this Technique). Once per scene, using an earned Ultimate slot.\n\n**The details:**\n- Restore 10 × your level in Health (up to your maximum).\n- While transformed you get +1 to every Active Attribute, plus Physical Attacker rank 1 (stronger physical attacks), Tough rank 1 (tougher against damage), Iron Defense rank 1 (harder to hurt when you brace).\n- Lasts for the whole scene unless you end it early.\n\n**Good to know:** This can't be Nullified, and Transformations don't stack. Requires the Kame Kame no Mi (Turtle-Turtle Fruit). It is the fruit's first Transformation; the Hybrid Form is stronger and comes at mastery Tier 3.",
+  "source_page": 94,
+  "requirements": "Requires actual access to Kame Kame no Mi (Turtle-Turtle Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 5,
+  "catalogue_role": "template",
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 8
+}

@@ -1,0 +1,185 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ae-0f97fd33e4cf"
+  },
+  "boss": {
+    "slug": "cricket",
+    "referenceId": "019f4fce-6b5e-7650-870e-3935facbdcb2",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Raise enough of the sunken city from the Jaya seabed to prove Mont Blanc Noland was not a liar — and clear a name that has been a punchline for four hundred years.",
+  "name": "Saruyama Alliance",
+  "seat": {
+    "slug": "jaya",
+    "referenceId": "019ec254-ef6f-7d70-b11c-96ff91cd499d",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Raise enough of the sunken city from the Jaya seabed to prove Mont Blanc Noland was not a liar — and clear a name that has been a punchline for four hundred years.",
+      "status": "active",
+      "priority": "primary"
+    },
+    {
+      "goal": "Salvage the next section of the Jaya shelf before the Bellamy Pirates loot the haul",
+      "status": "active",
+      "priority": "normal"
+    },
+    {
+      "goal": "Repair the ape-brothers' salvage rig, which is one storm from the bottom",
+      "status": "active",
+      "priority": "normal"
+    },
+    {
+      "goal": "Chart a Knock-Up Stream launch window for anyone mad enough to want one",
+      "status": "active",
+      "priority": "normal"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/91825275-10ee-4e41-8275-19b64401b691"
+  },
+  "notes": "AUDIT 2026-07-30.\n\nMASIRA IS `intel` HERE, overriding the `muscle` on his file. Intelligence income was ZERO while Knock Up Window — the card that catches the one-in-a-month column of water that throws a ship into the sky — costs 10 intelligence. Timing that window is the single most technical thing this alliance does, and nobody on the roster was paying for it.\n\nMasira is the right man rather than the convenient one: he runs the salvage fleet and a troop of monkeys that spot from the water and the rigging, and knowing what is under and above the surface before anyone else IS his job. Cricket stays `logistics` — he funds the operation and dives it — and Shoujou keeps the military column alone, which covers Salvage Run at 5.",
+  "ships": [
+    {
+      "slug": "utan-sonar",
+      "referenceId": "01a19d31-356a-7ab0-87d7-0a15458c8d98",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "Paradise"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "cricket",
+        "referenceId": "019f4fce-6b5e-7650-870e-3935facbdcb2",
+        "fileTypeSlug": "character"
+      },
+      "codename": "The Diver"
+    },
+    {
+      "member": {
+        "slug": "masira",
+        "referenceId": "019f4fce-6b81-7af8-af57-9641959eb8cc",
+        "fileTypeSlug": "character"
+      },
+      "codename": "The Salvage King"
+    },
+    {
+      "member": {
+        "slug": "shoujou",
+        "referenceId": "019f4fce-6b89-7f6c-b615-94066190ca02",
+        "fileTypeSlug": "character"
+      },
+      "codename": "The Salvage King"
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "part_of": null,
+  "purpose": "Raise enough of the sunken city from the Jaya seabed to prove Mont Blanc Noland was not a liar — and clear a name that has been a punchline for four hundred years.",
+  "flagship": {
+    "slug": "utan-sonar",
+    "referenceId": "01a19d31-356a-7ab0-87d7-0a15458c8d98",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "saruyama-salvager",
+      "referenceId": "019fae9e-2dc2-7676-be7e-9dc0b43f7dd9",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "The Knock-Up Stream schedule and how to survive a launch — genuinely unique knowledge in Jaya. The full text of Noland's log. Where the South Bird nests are. That Bellamy has been robbing salvagers and that nobody in Mock Town will do anything about it.",
+  "locations": [
+    {
+      "slug": "mont-blanc-crickets-house",
+      "referenceId": "019f4fd0-50ef-7b80-b530-405c2447dfe0",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "jaya",
+      "referenceId": "019ec254-ef6f-7d70-b11c-96ff91cd499d",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "shandora",
+      "referenceId": "019f4e08-24fa-7dfc-9a04-e3940ef7021f",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "prisoners": [],
+  "relations": [
+    {
+      "note": "Bellamy has robbed the salvage crews and beaten the ape-brothers for sport; Cricket keeps to the seabed because Mock Town's shore belongs to the Hyena.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "bellamy-pirates",
+        "referenceId": "019f9f64-e39f-7609-b7ad-e5c5f97f83f8",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The Marines have never bothered to open a file on three men and two ships; Cricket intends to keep it that way.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "No one at the salvage camp has heard of the straw-hat rookie; they have spent forty years listening for a different name — Mont Blanc Noland's.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "No hierarchy worth the name. Cricket dives and decides; Masira and Shoujou each captain a salvage crew and defer to him out of affection rather than rank. Every one of them would take a beating for the other two and has.",
+  "reputation": "A joke. Mock Town calls Cricket the Liar's grandson and Masira and Shoujou a pair of performing monkeys, and laughs at the salvage bells when they ring across the bay. The mockery is the whole reason the Alliance keeps working at night.",
+  "description": "Three men and two salvage ships, working the seabed off Jaya for a city that most of the world agrees never existed. Mont Blanc Cricket dives; the ape-brothers Masira and Shoujou haul. They are not pirates in any sense that matters — nobody in Jaya fears them, and the Marines have never bothered to open a file. What they are is the only people alive who have spent forty years assembling proof that Noland the Liar was telling the truth.",
+  "threatLevel": "Dormant",
+  "currentGoals": [
+    "Salvage the next section of the Jaya shelf before the Bellamy Pirates loot the haul",
+    "Repair the ape-brothers' salvage rig, which is one storm from the bottom",
+    "Chart a Knock-Up Stream launch window for anyone mad enough to want one"
+  ],
+  "threat_level": "Dormant",
+  "whatTheyKnow": "The Knock-Up Stream schedule and how to survive a launch — genuinely unique knowledge in Jaya. The full text of Noland's log. Where the South Bird nests are. That Bellamy has been robbing salvagers and that nobody in Mock Town will do anything about it.",
+  "authoring_notes": "",
+  "outsider_posture": "Suspicious for about four minutes and then wholly, dangerously generous. Cricket has no defences against anyone who takes the dream seriously, which is exactly how he keeps getting robbed.",
+  "publicReputation": "A joke. Mock Town calls Cricket the Liar's grandson and Masira and Shoujou a pair of performing monkeys, and laughs at the salvage bells when they ring across the bay. The mockery is the whole reason the Alliance keeps working at night.",
+  "posture_to_player": "Suspicious for about four minutes and then wholly, dangerously generous. Cricket has no defences against anyone who takes the dream seriously, which is exactly how he keeps getting robbed.",
+  "formation_condition": "",
+  "leadershipStructure": "No hierarchy worth the name. Cricket dives and decides; Masira and Shoujou each captain a salvage crew and defer to him out of affection rather than rank. Every one of them would take a beating for the other two and has.",
+  "resource_beri": 40000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "019fb3a7-d575-77a2-a0f8-defddbce7c16",
+        "fileTypeSlug": "equipment",
+        "slug": "boarding-axe"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "referenceId": "956ec84c-df75-5e32-9eb8-4e53cc727b2d",
+        "fileTypeSlug": "equipment",
+        "slug": "starter-provisions"
+      },
+      "quantity": 4
+    }
+  ]
+}

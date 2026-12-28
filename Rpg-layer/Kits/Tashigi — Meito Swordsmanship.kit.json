@@ -1,0 +1,102 @@
+{
+  "$craft": {
+    "referenceId": "019fbf28-3f2b-7353-9b44-9dbfa4560714",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Tashigi — Meito Swordsmanship",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ea9b7daa-042b-4516-99b1-6d8e2d32c9bc"
+  },
+  "notes": "Personal signature Source, standing on top of the generic floor kit. A holder of this kit also holds the generic Swordsman kit (swordsman) — the named school supplies the Meito specialization, the generic kit supplies blade competence and its tiered Traits (agreed 2026: 'both, cross-linked'). Read both Kits' Traits only through the one-Source-per-Technique rule: a Technique names a single source.",
+  "access": "trained",
+  "traits": [],
+  "keywords": [],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "kiri-shigure",
+      "referenceId": "019f09f5-212c-7cc8-aff5-b25b03ac97d5",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Formal Marine swordsmanship carried by someone who loves the blades more than the rank, practised with Shigure.",
+  "source_type": "fighting-style",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style.",
+  "weakness_text": "Stamina-hungry: formal bladework draws hard — every Meito cut is a full-extension stroke loaded with the whole body, and the discipline demands more of the breath than the muscle. Prolonged swordplay drains hard, and the −8 maximum Stamina from the granted Flaw reflects it.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Place a cut precisely where it is meant to land — a blade set, not swung.",
+      "unlocks": "Skill Great Accuracy (The Razor Edge)"
+    },
+    {
+      "tier": 3,
+      "earns": "Make a named blade do what its grade entries promise — a cut deeper than the steel should reach.",
+      "unlocks": "A Meito's Cut: design one named-blade cut in Build Technique (no new Skill)"
+    },
+    {
+      "tier": 4,
+      "earns": "Stand before a sword you could not match and cut it down regardless.",
+      "unlocks": "Skill Deeper Power (Deep Blue Steel)"
+    },
+    {
+      "tier": 5,
+      "earns": "Be recognized as a swordsman the blade chose — formal discipline become a personal art.",
+      "unlocks": "Skill Style Mastery (Meito Swordsmanship)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Honest Stance"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Deep Blue Steel",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Meito Swordsmanship",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "lack-of-control",
+        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

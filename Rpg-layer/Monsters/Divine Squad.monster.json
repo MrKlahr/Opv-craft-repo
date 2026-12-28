@@ -1,0 +1,94 @@
+{
+  "$craft": {
+    "referenceId": "01a1a899-d53e-74dc-b5cb-bd5cb295cb79"
+  },
+  "name": "Divine Squad",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/df2c0a27-a811-4c04-b1ed-74f824fe0416",
+    "generation": {
+      "prompt": "A disciplined squad of Skypiean conscript guards surges into combat, led by a muscular forefront fighter lunging low with a long polearm leveled toward the viewer. His weathered armor and layered dark uniform are accented by cloud-white ruffles, practical straps, and small shell-like Dial devices; a pair of compact wings peeks from his back. Two fellow guards charge close behind through smoke and shattered stone, their polearms forming a coordinated formation. Their faces show grim resolve edged with doubt, not fanatical zeal. Dynamic low-angle three-quarter action composition, the lead soldier in sharp focus, weapon thrusting dramatically across the foreground. Dark anime illustration with bold black ink lineart, rich cel-shading, expressive anatomy, rough textured surfaces, and deep moody edges. Stormy night tones of charcoal, indigo, and muted violet contrast with warm amber sparks and sharp highlights on metal. Dramatic directional lighting, drifting dust, impact sparks, subtle action streaks, high-energy encounter art.",
+      "status": "success",
+      "startedAt": "2026-11-04T22:09:43.198Z",
+      "finishedAt": "2026-11-04T22:10:08.344Z"
+    }
+  },
+  "level": 8,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights with disciplined polearm and Dial formations when forced into combat by God's Army overseers, but lacks true loyalty to Enel. If separated from Birkan commanders or convinced that Gan Fall has returned to fight for Skypiea, squad members will hesitate, yield, or defect.",
+  "keywords": [
+    "skypiea",
+    "gods-army",
+    "divine-squad",
+    "conscripts",
+    "upper-yard"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 5,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 6,
+    "strength": 9
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "spear-rush",
+        "referenceId": "019f6628-2675-71b0-89bd-815df5bbee2e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Originally the 650-strong guardian force of Skypiea under Gan Fall, the Divine Squad (God's Guards) were defeated and taken captive when Enel and his followers seized Upper Yard six years ago. Held as hostages and forced laborers in the secret construction of the Ark Maxim, squad detachments are also pressed into service as auxiliary guards and work-gang enforcers under the watchful eyes of Enel's priests and Divine Soldiers.",
+  "disposition": "Reluctant conscripts — obedient out of fear of Enel's lightning and concern for their fellow captives.",
+  "default_count": 4,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce",
+  "home": [
+    {
+      "slug": "upper-yard",
+      "referenceId": "019f4e07-f9e0-7224-bb4a-5719ba66dc60",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "skypiea",
+      "referenceId": "01a1f470-139e-727f-9bb8-b95a9027bd0b",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "maxim",
+      "referenceId": "01a19d31-36ab-7898-bc79-b2d6d01c1a45",
+      "fileTypeSlug": "ship"
+    }
+  ]
+}

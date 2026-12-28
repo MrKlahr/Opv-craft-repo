@@ -1,0 +1,191 @@
+{
+  "$craft": {
+    "referenceId": "01a21298-0454-75fa-ad7f-3b7e4490c379"
+  },
+  "name": "Ame no Habakiri",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Katana",
+      "awakened": true,
+      "appearance": "A long Great Grade katana with a white hilt and a pale, cloud-patterned temper line.",
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-ame-no-habakiri",
+        "referenceId": "01a21298-8ec2-710d-a7c9-a53831fe7bba",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A tall, composed woman in a white kimono patterned with pale-blue clouds and a silver obi, with long black hair tied high and calm grey eyes. She carries her own sheathed sword with its white hilt upright in both hands, and looks at the sky more often than at people.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d9e9f342-55bb-48b1-99ba-b57f1a274bbf"
+  },
+  "notes": "The serene character, the human form and the synchronization test are Valor interpretations. Canon gives the name, the Great Grade, the saying that it can cut heaven, Oden as wielder and Momonosuke as heir.",
+  "value": 0,
+  "origin": "",
+  "rarity": "epic",
+  "weight": 4,
+  "category": "weapon",
+  "ego_goal": "Be carried by someone who will open what is closed: a border, a sky, a fate. It waits for the heir it was kept for and measures everyone else against that wait.",
+  "keywords": [
+    "great-grade",
+    "wano",
+    "named-blade",
+    "power-weapon",
+    "ego",
+    "living-item"
+  ],
+  "seastone": false,
+  "valor_use": "An Ego blade. At synchronization 0-2 it grants its Minor profile (Physical Attacker 3, Quick to Act). At 3-5 the complete Major profile replaces it (Physical Attacker 3, Great Accuracy, Long Reach, Iron Defense). Its own Techniques unlock at synchronization 1, 2 and 4, and its Ultimate at 5.",
+  "appearance": "A long Great Grade katana with a white hilt and a pale, cloud-patterned temper line. In a steady hand the edge is so quiet it seems to leave the air uncut behind it.",
+  "armor_form": "none",
+  "armor_type": "none",
+  "base_level": 15,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 15,
+  "techniques": [],
+  "two_handed": false,
+  "active_form": "item",
+  "blade_grade": "great",
+  "damage_type": "slash",
+  "description": "A Great Grade blade of Wano, said to be able to cut heaven itself. Kozuki Oden carried it beside Enma, and it was kept for his heir after him. Where Enma takes, this blade waits: it answers a wielder who is calm, and gives nothing to one who is not.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 117,
+  "weapon_form": "rending-strike",
+  "communicates": "feelings",
+  "skill_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "quick-to-act",
+        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "Never speaks. The wielder feels it as stillness: the noise of a fight drops away, the blade grows light, and one line in front of them looks already cut. When they act in anger, it goes heavy and dull.",
+  "ego_techniques": [
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "synchronization": 1
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "synchronization": 2
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "giant-sword-slash",
+        "referenceId": "019f34ed-65f2-7b3c-800f-8801f81e4c01",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "synchronization": 4
+    },
+    {
+      "ultimate": true,
+      "technique": {
+        "slug": "ame-no-habakiri-heaven-cleaving-cut",
+        "referenceId": "01a21295-38e0-70d9-85a5-a9d787b2d61c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "weapon",
+  "ego_flaw_grants": [],
+  "ego_personality": "Serene, patient and exacting. It does not test by force as Enma does; it simply does nothing for a wielder whose mind is loud. To a calm hand it is generous and far-reaching.",
+  "ego_major_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "long-reach",
+        "referenceId": "41dc8cac-7b10-5b1e-82e2-ec9d874324d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "great-grade",
+    "heaven-cutting-fiction",
+    "haki-dependent-fiction",
+    "heavy-cutting"
+  ],
+  "mechanical_notes": "Campaign Valor Ego adaptation, not official statistics. Ego level 15: Minor 15/15 SP, Major 30/30 SP.\n\nIts will is a FEELING, never words: stillness for a calm wielder, dead weight for an angry one. Synchronization rises only through on-screen calm under pressure and deeds that open what was closed, never through a roll or payment alone. The feeling is described; it does not override a player's choice. Only one Skill package is active at a time (this item or a Boost); its intrinsic Techniques stay usable while it is equipped, functional, unsuppressed and synchronized.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

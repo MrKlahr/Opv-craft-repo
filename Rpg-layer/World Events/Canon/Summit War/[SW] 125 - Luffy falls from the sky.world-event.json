@@ -1,0 +1,161 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-fcae-71b4-b7a6-36882a182796",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 125 - Luffy falls from the sky",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b4cee983-ba0f-42df-8b98-948f718cd184"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "narrative_hook",
+      "text": "Luffy and the Impel Down escapees arrive at Marineford, making the prisoner a worldwide-broadcast player in the war."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": null,
+  "authority": "canon",
+  "start_day": 125,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Luffy drops into Marineford from the stolen Marine battleship alongside the Impel Down escapees. The world's Den Den Mushi cameras catch him. The prisoner is now a player. Forces: monkey-d-luffy, buggy, jinbe, crocodile, bon-clay.",
+  "predecessor": {
+    "slug": "sw-125-whitebeard-enters-the-war",
+    "referenceId": "019f8b7c-fcc8-7f80-99bb-fdcd0d34f8f4",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Luffy drops into Marineford from the stolen Marine battleship alongside the Impel Down escapees. The world's Den Den Mushi cameras catch him. The prisoner is now a player. Forces: monkey-d-luffy, buggy, jinbe, crocodile, bon-clay.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 125,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Luffy and the Impel Down escapees arrive at Marineford, making the prisoner a worldwide-broadcast player in the war.",
+  "headline": "Straw Hat Luffy fell from the sky in front of Marineford's cameras",
+  "world_changes": [
+    {
+      "change": "grows",
+      "character": {
+        "slug": "buggy",
+        "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+        "fileTypeSlug": "character"
+      },
+      "level": 6,
+      "why": "Canon growth (Luffy falls from the sky)."
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "jinbe",
+        "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "crocodile",
+        "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "buggy",
+        "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "mr-3",
+        "referenceId": "019f33b0-5143-7910-a49a-9b3bfd730873",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "ivankov",
+        "referenceId": "019f9f64-e39f-7609-b7ac-ca4d96bb10d9",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "inazuma",
+        "referenceId": "bbd23200-1734-5c90-a6c6-11d2b2bd2a9a",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "sw-125-escape-from-impel-down",
+      "referenceId": "019f8b7c-d79c-7ac8-967b-d87d1233f9be",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "buggy",
+      "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "crocodile",
+      "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "jinbe",
+      "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

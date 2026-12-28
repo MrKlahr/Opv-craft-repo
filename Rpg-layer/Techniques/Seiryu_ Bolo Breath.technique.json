@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-0be73b622e18"
+  },
+  "key": "seiryu-bolo-breath",
+  "core": "ultimate-damage",
+  "mode": "technique",
+  "name": "Seiryu: Bolo Breath",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/76c11a26-9dce-48dd-a605-dd367b0a0a5d"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nLine: 7 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nObjects hit suffer 2 additional durability damage. Structures collapse only when their durability/supports actually fail.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "uo-uo-no-mi-model-seiryu",
+      "referenceId": "019f9f64-e39f-7609-b7ae-87aa1deabf36",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "fire",
+  "description": "He inhales, and the heat gathers as a visible sphere between the horns. What leaves carves a trench through whatever the horizon was.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The dragon Seiryu hurls a sphere of gathered heat that carves a trench down a long line ahead of him, destroying structures in the path.\n\n**How to use it:** Spend your Attack action and 18 Stamina. This is an Ultimate — you can use it only once per scene, and it eats one of your earned Ultimate slots.\n\n**The details:**\n- Hits a line 7 squares long from you (friends in the way get caught too).\n- Roll d10 + Spirit; each target defends. Ties go to you.\n- Damage: 72 + your Spirit attack score, minus each target's Resistance.\n- Objects in the line take 2 extra durability damage, and buildings can collapse if their supports actually fail.\n\n**Good to know:** Devastating but a one-shot per scene. You need the Uo Uo no Mi, Model: Seiryu, and the sea still drains you.",
+  "source_page": 94,
+  "requirements": "Requires actual access to Uo Uo no Mi, Model: Seiryu. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

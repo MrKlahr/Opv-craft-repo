@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019fb329-66be-72a1-b361-b9bc2e176582"
+  },
+  "key": "fude-fude-brushfire",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Fude Fude: Brushfire",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/952a1530-ca91-44ad-83cf-a7afb72791d7"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "fude-fude-no-mi-brush-brush-fruit",
+      "referenceId": "019fb329-66bf-7159-8539-73541e333f81",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "fire",
+  "description": "He paints flame across a surface and the flame comes off the surface. Rooftops, paper walls, a bridge — Wano is built almost entirely out of things that burn, and he knows it.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You paint flame onto a surface and the flame comes right off it — fire in a short line that splashes around it, ideal in a land made almost entirely of things that burn.\n\n**How to use it:** Spend your **Attack action** and 9 Stamina.\n\n**The details:**\n- Hits a **line 4 squares** long from you, **plus a 1-square blast** around it. Friends in the area get hit too.\n- Roll d10 + Spirit; each target rolls to defend.\n- Damage: **35 + your Spirit attack score** (Core Power 4), minus their Resistance.\n\n**Good to know:** Area-wide, so position carefully. You pay Stamina even on a miss. Needs the Fude Fude no Mi (Brush-Brush Fruit); its swimming weakness applies.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Fude Fude no Mi (Brush-Brush Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

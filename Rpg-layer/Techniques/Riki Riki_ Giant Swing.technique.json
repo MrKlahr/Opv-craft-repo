@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "01a28602-01e9-70c6-9cdd-86925a035232"
+  },
+  "key": "riki-riki-giant-swing",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Riki Riki: Giant Swing",
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nWhirlwind: attack everyone within the user's Zone of Control, allies too, with a separate opposed roll for each.\n\nOn a successful hit, target is Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "riki-riki-no-mi-power-power-fruit",
+      "referenceId": "01a2330e-1a94-7189-bf7f-18e06b88fb0d",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "whirlwind-attack",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "crush",
+  "description": "The user grabs a pillar, an anchor or a foe by the ankle and swings it round in a full circle, flattening everyone close by.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You swing something enormous, a pillar, an anchor or an enemy, in a full circle and flatten everyone around you.\n\n**How to use it:** Spend your Attack action. Costs Stamina (paid even on a miss).\n\n**The details:**\n- Hits everyone in your reach (the squares next to you), allies too, each with its own roll: d10 + Muscle vs. their defense.\n- Damage 35 + your Strength attack score, minus their Defense.\n- Everyone hit is knocked Prone.\n\n**Good to know:** Requires the Power-Power Fruit. Best when you are surrounded.",
+  "requirements": "Requires actual access to Riki Riki no Mi (Power-Power Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 5,
+  "catalogue_role": "template",
+  "adaptation_notes": "Catalogue design for the Power-Power Fruit: Whirlwind Attack (1 level for a Strength move) and Knock Down. No canon move name is known; the name says what it does.",
+  "minimum_core_power": 1
+}

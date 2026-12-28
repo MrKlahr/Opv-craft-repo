@@ -1,0 +1,162 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7d-007b-7e48-a645-259335e967e7",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 125 - The execution platform",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/953c321a-6446-4b52-8653-a86889106fcd"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Ace is chained at Marineford and Whitebeard's fleet rises, beginning the Paramount War."
+    }
+  ],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 125,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Portgas D. Ace, son of Gol D. Roger, is chained to the execution scaffold at Marineford. The execution is broadcast worldwide. Whitebeard's fleet rises from the sea — the war begins. Forces: marines, world-government, four-emperors, sengoku, monkey-d-garp.",
+  "predecessor": {
+    "slug": "sw-125-escape-from-impel-down",
+    "referenceId": "019f8b7c-d79c-7ac8-967b-d87d1233f9be",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Portgas D. Ace, son of Gol D. Roger, is chained to the execution scaffold at Marineford. The execution is broadcast worldwide. Whitebeard's fleet rises from the sea — the war begins. Forces: marines, world-government, four-emperors, sengoku, monkey-d-garp.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 125,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Ace is chained at Marineford and Whitebeard's fleet rises, beginning the Paramount War.",
+  "headline": "Whitebeard's fleet surfaced at Marineford as Ace stood on the scaffold",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "ace",
+        "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "hancock",
+        "referenceId": "019f387b-f7d4-7584-9cb2-02929192db9e",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "kuzan",
+        "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "borsalino",
+        "referenceId": "019f9f64-e39f-7609-b7ac-8730e633a762",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "mihawk",
+        "referenceId": "019f09ff-2192-7344-8aad-53a219154092",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "moria",
+        "referenceId": "019f387c-e651-78a8-b611-54bc9be2495e",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "kuma",
+        "referenceId": "019f387d-6d8c-775c-a2a8-f8288cc9978f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "par-74-banaro-island-ace-finds-blackbeard",
+      "referenceId": "019fa38e-eb8d-761f-959d-77311c416ac9",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "ace",
+      "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "ace",
+      "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "garp",
+      "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "newgate",
+      "referenceId": "019f9f64-e39f-7609-b7ac-c68530f4c089",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sengoku",
+      "referenceId": "019f3871-778b-7798-b2da-21034486a422",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "four-emperors",
+      "referenceId": "019f3878-ff08-71c8-8e99-bc3bac11fd5d",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "whitebeard-pirates",
+      "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

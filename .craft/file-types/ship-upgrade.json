@@ -1,0 +1,788 @@
+{
+  "fileTypeId": "01a1a1bd-d26d-791c-98fe-e4ac442c6f36",
+  "slug": "ship-upgrade",
+  "name": "Ship Upgrade",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "1145fcda-1b5a-8067-6d34-cb12cf259c57",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name",
+      "key",
+      "requires_dockyard",
+      "requires_enclosed_room",
+      "tiers"
+    ],
+    "properties": {
+      "key": {
+        "enum": [
+          "gun-deck",
+          "hull-reinforcement",
+          "rigging-and-helm",
+          "workshop",
+          "lookout-station",
+          "infirmary"
+        ],
+        "type": "string",
+        "title": "Facility Key",
+        "description": "Stable facility identity; one entry per key per ship."
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "tiers": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "tier",
+            "cost_beri",
+            "cost_materials",
+            "work_days",
+            "component_quantity",
+            "effects"
+          ],
+          "properties": {
+            "tier": {
+              "type": "integer",
+              "title": "Target Tier",
+              "maximum": 3,
+              "minimum": 1
+            },
+            "effects": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "amount",
+                  "uses_per_scene",
+                  "extra_ammo_cost",
+                  "material_cost"
+                ],
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "broadside_bonus",
+                      "hull_max_bonus",
+                      "speed_bonus",
+                      "damage_control_bonus",
+                      "observation_bonus",
+                      "healing_bonus",
+                      "heavy_volley",
+                      "disabling_volley",
+                      "emergency_repair"
+                    ],
+                    "type": "string",
+                    "title": "Effect Kind"
+                  },
+                  "amount": {
+                    "type": "number",
+                    "title": "Amount",
+                    "minimum": 0
+                  },
+                  "material_cost": {
+                    "type": "integer",
+                    "title": "Material Cost",
+                    "minimum": 0
+                  },
+                  "uses_per_scene": {
+                    "type": "integer",
+                    "title": "Uses Per Scene",
+                    "minimum": 0
+                  },
+                  "extra_ammo_cost": {
+                    "type": "integer",
+                    "title": "Extra Ammo Cost",
+                    "minimum": 0
+                  }
+                }
+              },
+              "title": "Tier Effects"
+            },
+            "cost_beri": {
+              "type": "integer",
+              "title": "Cost (Beri)",
+              "minimum": 0
+            },
+            "work_days": {
+              "type": "number",
+              "title": "Work Days",
+              "minimum": 0.01
+            },
+            "cost_materials": {
+              "type": "integer",
+              "title": "Cost (Ship Materials)",
+              "minimum": 0
+            },
+            "component_quantity": {
+              "type": "integer",
+              "title": "Component Quantity",
+              "minimum": 0
+            },
+            "required_component": {
+              "type": "string",
+              "title": "Required Component",
+              "referencedFileTypeSlug": "equipment"
+            },
+            "specialist_requirement": {
+              "type": "string",
+              "title": "Specialist Requirement",
+              "maxLength": 240
+            }
+          }
+        },
+        "title": "Upgrade Tiers",
+        "keyField": false,
+        "maxItems": 3,
+        "minItems": 3,
+        "description": "Prices, requirements and complete effects for Tiers I, II and III."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "suggested_roles": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "Captain",
+            "First Mate",
+            "Navigator",
+            "Cook",
+            "Sniper / Gunner",
+            "Doctor",
+            "Shipwright",
+            "Helmsman",
+            "Musician",
+            "Lookout",
+            "Deckhand",
+            "Officer",
+            "Passenger",
+            "Prisoner"
+          ],
+          "type": "string"
+        },
+        "title": "Suggested Crew Roles",
+        "description": "Station guidance for crew roles operating this facility."
+      },
+      "requires_dockyard": {
+        "type": "boolean",
+        "title": "Requires Dockyard",
+        "description": "True for structural refits that require a suitable dockyard worksite."
+      },
+      "suggested_deck_type": {
+        "enum": [
+          "Main Deck",
+          "Quarterdeck & Helm",
+          "Forecastle & Prow",
+          "Gun Deck",
+          "Crew Quarters",
+          "Captain's Cabin",
+          "Galley & Mess",
+          "Cargo Hold & Bilge",
+          "Brig & Armory",
+          "Infirmary & Workshop",
+          "Crow's Nest & Rigging",
+          "Docking Bay & Launch",
+          "Other",
+          "Workshop",
+          "Infirmary"
+        ],
+        "type": "string",
+        "title": "Suggested Deck Type",
+        "description": "Default physical Ship Compartment type for this facility."
+      },
+      "requires_enclosed_room": {
+        "type": "boolean",
+        "title": "Requires Enclosed Room",
+        "description": "True when the facility requires a dedicated enclosed compartment."
+      },
+      "allowed_specializations": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "none",
+            "heavy",
+            "disabling"
+          ],
+          "type": "string"
+        },
+        "title": "Allowed Specializations",
+        "description": "Specializations selectable for this facility (heavy or disabling for Tier III Gun Deck; none otherwise)."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "sheet-frame"
+        ]
+      },
+      "sh-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "header-card",
+          "description-card",
+          "compat-card",
+          "tiers-section"
+        ]
+      },
+      "sh-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "sh-top-img",
+          "sh-plate"
+        ]
+      },
+      "sh-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "sh-title"
+        ]
+      },
+      "sh-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Ship Upgrade",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "sh-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "tier-card": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/20"
+        },
+        "children": [
+          "tier-stats",
+          "tier-specialist",
+          "tier-component",
+          "tier-effects"
+        ]
+      },
+      "header-key": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/suggested_deck_type"
+          },
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "sh-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "tier-stats": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 5,
+          "items": [
+            [
+              "Target Tier",
+              {
+                "$item": "tier"
+              }
+            ],
+            [
+              "Cost (Beri)",
+              {
+                "$item": "cost_beri"
+              }
+            ],
+            [
+              "Ship Materials",
+              {
+                "$item": "cost_materials"
+              }
+            ],
+            [
+              "Work Days",
+              {
+                "$item": "work_days"
+              }
+            ],
+            [
+              "Component Qty",
+              {
+                "$item": "component_quantity"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "tiers-list": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "key": "tier",
+          "statePath": "/tiers"
+        },
+        "children": [
+          "tier-card"
+        ]
+      },
+      "compat-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "compat-card-gl",
+          "compat-fields",
+          "compat-toggles",
+          "roles-section",
+          "specs-section"
+        ]
+      },
+      "header-card": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(14,16,20,0.88)",
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "header-image",
+          "header-stack"
+        ]
+      },
+      "roles-label": {
+        "type": "Text",
+        "props": {
+          "text": "Suggested Crew Roles",
+          "color": "#9aa0ad",
+          "variant": "caption"
+        },
+        "children": []
+      },
+      "sheet-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "sh-top",
+          "sh-mid",
+          "sh-bottom"
+        ]
+      },
+      "specs-label": {
+        "type": "Text",
+        "props": {
+          "text": "Allowed Specializations",
+          "color": "#9aa0ad",
+          "variant": "caption"
+        },
+        "children": []
+      },
+      "header-image": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": {
+            "$state": "/image"
+          },
+          "size": "full",
+          "className": "rounded-lg overflow-hidden",
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "header-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "header-title",
+          "header-key"
+        ]
+      },
+      "header-title": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#f1e6cf",
+          "level": "h2"
+        },
+        "children": []
+      },
+      "req-dockyard": {
+        "type": "Toggle",
+        "props": {
+          "label": "Requires Dockyard",
+          "value": {
+            "$state": "/requires_dockyard"
+          },
+          "variant": "chip"
+        },
+        "children": []
+      },
+      "req-enclosed": {
+        "type": "Toggle",
+        "props": {
+          "label": "Requires Enclosed Room",
+          "value": {
+            "$state": "/requires_enclosed_room"
+          },
+          "variant": "chip"
+        },
+        "children": []
+      },
+      "roles-badges": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/suggested_roles"
+          },
+          "variant": "secondary",
+          "showAddNew": false
+        },
+        "children": []
+      },
+      "specs-badges": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/allowed_specializations"
+          },
+          "variant": "outline",
+          "showAddNew": false
+        },
+        "children": []
+      },
+      "tier-effects": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$item": "effects"
+          },
+          "label": "Tier Effects",
+          "columns": [
+            {
+              "field": "kind",
+              "label": "Effect Kind"
+            },
+            {
+              "field": "amount",
+              "label": "Amount"
+            },
+            {
+              "field": "uses_per_scene",
+              "label": "Uses / Scene"
+            },
+            {
+              "field": "extra_ammo_cost",
+              "label": "Extra Ammo"
+            },
+            {
+              "field": "material_cost",
+              "label": "Material Cost"
+            }
+          ],
+          "emptyText": "Basic operational facility (no numerical bonus)."
+        },
+        "children": []
+      },
+      "compat-fields": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Facility Key",
+              {
+                "$state": "/key"
+              }
+            ],
+            [
+              "Compatible Deck Type",
+              {
+                "$state": "/suggested_deck_type"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "roles-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "roles-label",
+          "roles-badges"
+        ]
+      },
+      "specs-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "specs-label",
+          "specs-badges"
+        ]
+      },
+      "tiers-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Upgrade Tiers, Prices & Effects",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "tiers-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "tiers-heading",
+          "tiers-list"
+        ]
+      },
+      "compat-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "compat-card-gl-text"
+        ]
+      },
+      "compat-toggles": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 2
+        },
+        "children": [
+          "req-dockyard",
+          "req-enclosed"
+        ]
+      },
+      "tier-component": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$item": "required_component"
+            }
+          ],
+          "label": "Required Component",
+          "columns": 1,
+          "showAddNew": false,
+          "fileTypeSlug": "equipment",
+          "referenceField": null,
+          "showAddNewOnHover": false
+        },
+        "visible": {
+          "$item": "required_component"
+        },
+        "children": []
+      },
+      "tier-specialist": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Specialist Requirement",
+              {
+                "$item": "specialist_requirement"
+              }
+            ]
+          ]
+        },
+        "visible": {
+          "$item": "specialist_requirement"
+        },
+        "children": []
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "description-card-gl",
+          "description-text"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "compat-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Compatibility & Worksite Requirements",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "description-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-card-gl-text"
+        ]
+      },
+      "description-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Facility Overview",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Premium modern One Piece pirate-adventure anime illustration with controlled bold black ink, rich cel-shading, restrained painted transitions, tactile matte materials and coherent directional lighting. Use a strong central silhouette, clear focal hierarchy and cinematic depth, readable in a square profile crop. Create a close or medium cinematic showcase of the specific upgrade installed at its real scale on a ship. Frame the functional improvement as the subject, with enough surrounding deck, hull or interior to show how it belongs to the vessel. Use intact, mechanically coherent fittings, clean object geometry, tactile materials and directional work light contrasted with ambient sea or interior color. Match the actual upgrade's role, technology and stage of improvement. Keep ordinary engineering functional and grounded. Avoid an unrelated whole-ship portrait, a loose item on a captain's table, numerical tier labels, blueprint overlays or an unexplained supernatural aura. Preserve the actual designs, colors and details described by the entry. No title, captions, UI frame, watermark, external branding or flat parchment-map background. Canonical in-world insignia may appear when relevant.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

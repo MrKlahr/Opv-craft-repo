@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2b-75a4-833e-08c3979e21ff"
+  },
+  "key": "nyon-elders-cane-rap",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Nyon: Elder's Cane Rap",
+  "owner": {
+    "slug": "nyon",
+    "referenceId": "019fb446-bf6f-73f8-a4c7-37311693460d",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Intellect against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Mind + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nAccurate: +2 to attack rolls.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "crush",
+  "description": "Her walking stick finds the one spot that drops a grown pirate flat.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) An accurate cane blow that knocks the target down.\n\n**How to use it:** Spend your Attack for the turn and 20 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Intellect (Mind); each target rolls to defend. Match or beat them to hit.\n- Damage: 88 + your Mind attack score, minus each target's Resistance.\n- Accurate: +2 to attack rolls.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 8.",
+  "source_page": 94,
+  "requirements": "Nyon must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Core Power +3 keeps the same Technique level.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/acfff0e9-f884-4fa0-bcf1-4d8d6648ce18"
+  }
+}

@@ -1,0 +1,737 @@
+{
+  "$craft": {
+    "referenceId": "019f9f79-a73b-73b7-a43b-07e488c86471",
+    "metadata": {
+      "map": {
+        "grid": {
+          "mode": "square",
+          "color": "#83725e",
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "opacity": 0.14,
+          "cellSize": {
+            "unit": "m",
+            "value": 1.5
+          },
+          "snapTokens": true
+        },
+        "areas": [
+          {
+            "id": "2ffe5b2e-5ac7-5790-8a80-688616261ff2",
+            "label": "Plaza Floor",
+            "style": {
+              "fillColor": "#3f6d69",
+              "fillOpacity": 0.06,
+              "strokeColor": "#385e5c",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.38,
+                "y": 0.4
+              },
+              {
+                "x": 0.44,
+                "y": 0.34
+              },
+              {
+                "x": 0.56,
+                "y": 0.34
+              },
+              {
+                "x": 0.64,
+                "y": 0.42
+              },
+              {
+                "x": 0.63,
+                "y": 0.54
+              },
+              {
+                "x": 0.57,
+                "y": 0.61
+              },
+              {
+                "x": 0.42,
+                "y": 0.61
+              },
+              {
+                "x": 0.35,
+                "y": 0.53
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "4aa975c1-c031-56df-8fe6-8241ca1f3a56",
+            "label": "Western Shell Tiers",
+            "style": {
+              "fillColor": "#3f6d69",
+              "fillOpacity": 0.06,
+              "strokeColor": "#385e5c",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.122222,
+                "y": 0.321168
+              },
+              {
+                "x": 0.151111,
+                "y": 0.255474
+              },
+              {
+                "x": 0.195556,
+                "y": 0.20438
+              },
+              {
+                "x": 0.273333,
+                "y": 0.175182
+              },
+              {
+                "x": 0.34,
+                "y": 0.211679
+              },
+              {
+                "x": 0.38,
+                "y": 0.262774
+              },
+              {
+                "x": 0.328889,
+                "y": 0.364964
+              },
+              {
+                "x": 0.326667,
+                "y": 0.49635
+              },
+              {
+                "x": 0.244444,
+                "y": 0.583942
+              },
+              {
+                "x": 0.182222,
+                "y": 0.569343
+              },
+              {
+                "x": 0.128889,
+                "y": 0.489051
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "04c2b8d4-e891-546a-96a7-d7b2e12b8f1b",
+            "exit": {
+              "to": "019ec255-6233-76bc-b4e3-05e22e63af45",
+              "kind": "gate",
+              "arriveAt": "02ece374-cecf-5319-86ba-3a73a6a6bbd2",
+              "direction": "out"
+            },
+            "label": "South shell entrance",
+            "style": {
+              "fillColor": "#897658",
+              "fillOpacity": 0,
+              "strokeColor": "#897658",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.461,
+                "y": 0.743
+              },
+              {
+                "x": 0.537,
+                "y": 0.743
+              },
+              {
+                "x": 0.537,
+                "y": 0.87
+              },
+              {
+                "x": 0.461,
+                "y": 0.87
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 240
+        },
+        "walls": [],
+        "points": [
+          {
+            "id": "cb1397fe-ffcd-5dc2-b8cc-d0aa655aa01a",
+            "kind": "pin",
+            "label": "Royal Dais",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.5,
+              "y": 0.43
+            },
+            "fileReferenceId": null
+          }
+        ],
+        "terrain": [
+          {
+            "id": "6be4a8bf-dee4-5722-b1ef-d2cde5d93975",
+            "note": "Raised tiers take longer to cross than the open arena floor. Use an aisle for an even approach.",
+            "type": "custom",
+            "color": "#867660",
+            "label": "Uneven shell seating",
+            "shape": [
+              [
+                [
+                  {
+                    "x": 0.19375,
+                    "y": 0.2625
+                  },
+                  {
+                    "x": 0.18125,
+                    "y": 0.2625
+                  },
+                  {
+                    "x": 0.18125,
+                    "y": 0.328125
+                  },
+                  {
+                    "x": 0.175,
+                    "y": 0.328125
+                  },
+                  {
+                    "x": 0.175,
+                    "y": 0.375
+                  },
+                  {
+                    "x": 0.1875,
+                    "y": 0.375
+                  },
+                  {
+                    "x": 0.1875,
+                    "y": 0.384375
+                  },
+                  {
+                    "x": 0.2125,
+                    "y": 0.384375
+                  },
+                  {
+                    "x": 0.2125,
+                    "y": 0.39375
+                  },
+                  {
+                    "x": 0.24375,
+                    "y": 0.39375
+                  },
+                  {
+                    "x": 0.24375,
+                    "y": 0.403125
+                  },
+                  {
+                    "x": 0.26875,
+                    "y": 0.403125
+                  },
+                  {
+                    "x": 0.26875,
+                    "y": 0.4125
+                  },
+                  {
+                    "x": 0.2875,
+                    "y": 0.4125
+                  },
+                  {
+                    "x": 0.2875,
+                    "y": 0.403125
+                  },
+                  {
+                    "x": 0.29375,
+                    "y": 0.403125
+                  },
+                  {
+                    "x": 0.29375,
+                    "y": 0.384375
+                  },
+                  {
+                    "x": 0.3,
+                    "y": 0.384375
+                  },
+                  {
+                    "x": 0.3,
+                    "y": 0.375
+                  },
+                  {
+                    "x": 0.30625,
+                    "y": 0.375
+                  },
+                  {
+                    "x": 0.30625,
+                    "y": 0.35625
+                  },
+                  {
+                    "x": 0.3125,
+                    "y": 0.35625
+                  },
+                  {
+                    "x": 0.3125,
+                    "y": 0.3375
+                  },
+                  {
+                    "x": 0.30625,
+                    "y": 0.3375
+                  },
+                  {
+                    "x": 0.30625,
+                    "y": 0.328125
+                  },
+                  {
+                    "x": 0.3,
+                    "y": 0.328125
+                  },
+                  {
+                    "x": 0.3,
+                    "y": 0.31875
+                  },
+                  {
+                    "x": 0.29375,
+                    "y": 0.31875
+                  },
+                  {
+                    "x": 0.29375,
+                    "y": 0.309375
+                  },
+                  {
+                    "x": 0.2875,
+                    "y": 0.309375
+                  },
+                  {
+                    "x": 0.2875,
+                    "y": 0.3
+                  },
+                  {
+                    "x": 0.28125,
+                    "y": 0.3
+                  },
+                  {
+                    "x": 0.28125,
+                    "y": 0.290625
+                  },
+                  {
+                    "x": 0.275,
+                    "y": 0.290625
+                  },
+                  {
+                    "x": 0.275,
+                    "y": 0.28125
+                  },
+                  {
+                    "x": 0.26875,
+                    "y": 0.28125
+                  },
+                  {
+                    "x": 0.26875,
+                    "y": 0.271875
+                  },
+                  {
+                    "x": 0.2625,
+                    "y": 0.271875
+                  },
+                  {
+                    "x": 0.2625,
+                    "y": 0.2625
+                  },
+                  {
+                    "x": 0.25625,
+                    "y": 0.2625
+                  },
+                  {
+                    "x": 0.25625,
+                    "y": 0.253125
+                  },
+                  {
+                    "x": 0.25,
+                    "y": 0.253125
+                  },
+                  {
+                    "x": 0.25,
+                    "y": 0.24375
+                  },
+                  {
+                    "x": 0.2375,
+                    "y": 0.24375
+                  },
+                  {
+                    "x": 0.2375,
+                    "y": 0.234375
+                  },
+                  {
+                    "x": 0.23125,
+                    "y": 0.234375
+                  },
+                  {
+                    "x": 0.23125,
+                    "y": 0.24375
+                  },
+                  {
+                    "x": 0.2125,
+                    "y": 0.24375
+                  },
+                  {
+                    "x": 0.2125,
+                    "y": 0.253125
+                  },
+                  {
+                    "x": 0.19375,
+                    "y": 0.253125
+                  }
+                ]
+              ],
+              [
+                [
+                  {
+                    "x": 0.71875,
+                    "y": 0.609375
+                  },
+                  {
+                    "x": 0.7125,
+                    "y": 0.609375
+                  },
+                  {
+                    "x": 0.7125,
+                    "y": 0.61875
+                  },
+                  {
+                    "x": 0.70625,
+                    "y": 0.61875
+                  },
+                  {
+                    "x": 0.70625,
+                    "y": 0.628125
+                  },
+                  {
+                    "x": 0.7,
+                    "y": 0.628125
+                  },
+                  {
+                    "x": 0.7,
+                    "y": 0.6375
+                  },
+                  {
+                    "x": 0.69375,
+                    "y": 0.6375
+                  },
+                  {
+                    "x": 0.69375,
+                    "y": 0.646875
+                  },
+                  {
+                    "x": 0.6875,
+                    "y": 0.646875
+                  },
+                  {
+                    "x": 0.6875,
+                    "y": 0.65625
+                  },
+                  {
+                    "x": 0.68125,
+                    "y": 0.65625
+                  },
+                  {
+                    "x": 0.68125,
+                    "y": 0.665625
+                  },
+                  {
+                    "x": 0.675,
+                    "y": 0.665625
+                  },
+                  {
+                    "x": 0.675,
+                    "y": 0.675
+                  },
+                  {
+                    "x": 0.66875,
+                    "y": 0.675
+                  },
+                  {
+                    "x": 0.66875,
+                    "y": 0.684375
+                  },
+                  {
+                    "x": 0.675,
+                    "y": 0.684375
+                  },
+                  {
+                    "x": 0.675,
+                    "y": 0.69375
+                  },
+                  {
+                    "x": 0.68125,
+                    "y": 0.69375
+                  },
+                  {
+                    "x": 0.68125,
+                    "y": 0.703125
+                  },
+                  {
+                    "x": 0.69375,
+                    "y": 0.703125
+                  },
+                  {
+                    "x": 0.69375,
+                    "y": 0.7125
+                  },
+                  {
+                    "x": 0.7,
+                    "y": 0.7125
+                  },
+                  {
+                    "x": 0.7,
+                    "y": 0.721875
+                  },
+                  {
+                    "x": 0.70625,
+                    "y": 0.721875
+                  },
+                  {
+                    "x": 0.70625,
+                    "y": 0.73125
+                  },
+                  {
+                    "x": 0.71875,
+                    "y": 0.73125
+                  },
+                  {
+                    "x": 0.71875,
+                    "y": 0.740625
+                  },
+                  {
+                    "x": 0.725,
+                    "y": 0.740625
+                  },
+                  {
+                    "x": 0.725,
+                    "y": 0.75
+                  },
+                  {
+                    "x": 0.73125,
+                    "y": 0.75
+                  },
+                  {
+                    "x": 0.73125,
+                    "y": 0.759375
+                  },
+                  {
+                    "x": 0.7625,
+                    "y": 0.759375
+                  },
+                  {
+                    "x": 0.7625,
+                    "y": 0.75
+                  },
+                  {
+                    "x": 0.7875,
+                    "y": 0.75
+                  },
+                  {
+                    "x": 0.7875,
+                    "y": 0.740625
+                  },
+                  {
+                    "x": 0.8125,
+                    "y": 0.740625
+                  },
+                  {
+                    "x": 0.8125,
+                    "y": 0.73125
+                  },
+                  {
+                    "x": 0.81875,
+                    "y": 0.73125
+                  },
+                  {
+                    "x": 0.81875,
+                    "y": 0.721875
+                  },
+                  {
+                    "x": 0.825,
+                    "y": 0.721875
+                  },
+                  {
+                    "x": 0.825,
+                    "y": 0.7125
+                  },
+                  {
+                    "x": 0.83125,
+                    "y": 0.7125
+                  },
+                  {
+                    "x": 0.83125,
+                    "y": 0.69375
+                  },
+                  {
+                    "x": 0.8375,
+                    "y": 0.69375
+                  },
+                  {
+                    "x": 0.8375,
+                    "y": 0.675
+                  },
+                  {
+                    "x": 0.84375,
+                    "y": 0.675
+                  },
+                  {
+                    "x": 0.84375,
+                    "y": 0.665625
+                  },
+                  {
+                    "x": 0.85,
+                    "y": 0.665625
+                  },
+                  {
+                    "x": 0.85,
+                    "y": 0.646875
+                  },
+                  {
+                    "x": 0.85625,
+                    "y": 0.646875
+                  },
+                  {
+                    "x": 0.85625,
+                    "y": 0.6375
+                  },
+                  {
+                    "x": 0.8625,
+                    "y": 0.6375
+                  },
+                  {
+                    "x": 0.8625,
+                    "y": 0.61875
+                  },
+                  {
+                    "x": 0.8375,
+                    "y": 0.61875
+                  },
+                  {
+                    "x": 0.8375,
+                    "y": 0.609375
+                  },
+                  {
+                    "x": 0.8125,
+                    "y": 0.609375
+                  },
+                  {
+                    "x": 0.8125,
+                    "y": 0.6
+                  },
+                  {
+                    "x": 0.7875,
+                    "y": 0.6
+                  },
+                  {
+                    "x": 0.7875,
+                    "y": 0.590625
+                  },
+                  {
+                    "x": 0.76875,
+                    "y": 0.590625
+                  },
+                  {
+                    "x": 0.76875,
+                    "y": 0.58125
+                  },
+                  {
+                    "x": 0.7375,
+                    "y": 0.58125
+                  },
+                  {
+                    "x": 0.7375,
+                    "y": 0.590625
+                  },
+                  {
+                    "x": 0.725,
+                    "y": 0.590625
+                  },
+                  {
+                    "x": 0.725,
+                    "y": 0.6
+                  },
+                  {
+                    "x": 0.71875,
+                    "y": 0.6
+                  }
+                ]
+              ]
+            ],
+            "locked": true,
+            "movement": "normal"
+          }
+        ],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/dbe7fb9d-1f00-4274-979c-a2afe96b0522",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "relations": [
+        {
+          "id": "1b063a2e-ae84-495e-a90a-2b97bd70e583",
+          "to": "019ec255-6233-76bc-b4e3-05e22e63af45",
+          "type": "inside"
+        }
+      ],
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "name": "Gyoncorde Plaza",
+  "tags": [
+    "fish-man-island",
+    "plaza",
+    "ryugu-kingdom",
+    "public",
+    "arena"
+  ],
+  "type": "Landmark",
+  "hooks": [
+    "A public execution or coronation is scheduled and everyone will be present",
+    "What did the witnesses to the petition fire record after the shooting? The vault may hold their accounts.",
+    "Whoever holds this plaza holds the kingdom's attention for as long as they can keep it"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/29f39d5f-9930-4f10-bb2e-929a4cfc0d0c"
+  },
+  "notes": "GM TRUTH: this is where Queen Otohime was assassinated in front of the entire kingdom, and where her petition was being signed at the time. It is the natural stage for Hody Jones's coup, because a coup here is witnessed by everyone simultaneously — which is the point of doing it here.",
+  "aliases": [
+    "The Great Plaza"
+  ],
+  "atmosphere": "Enormous, open and echoing, with tiered seating in mother-of-pearl and a raised royal dais at one end. Empty it feels like a held breath; full it is deafening.",
+  "description": "The great public square of Fish-Man Island, a shell-shaped amphitheatre large enough to hold the kingdom's entire population. Gyoncorde Plaza is where royal proclamations are made, where festivals are held, and where — because it is the only place everyone can be at once — anyone planning to seize the country has to end up.",
+  "image_brief": "Hand-drawn top-down fantasy map on aged parchment, inked linework, muted watercolour wash, no text labels, no people. A vast shell-shaped amphitheatre under the sea, large enough to hold a kingdom. Layout: a spiral of curved shell seating tiers filling the entire composition and stepping down toward the middle; a raised royal dais at the CENTRE, small against the scale of everything around it; a vaulted petition chamber sunk directly beneath the dais at the LOWER CENTRE, sealed, with one stair down; four broad entrance mouths breaking the tiers at the UPPER LEFT, UPPER RIGHT, LOWER LEFT and LOWER RIGHT; festival rigging strung across the upper tiers; pearl white, coral pink, and deep-water blue.",
+  "currentState": "Day 1. Quiet between festivals. No royal address is planned.",
+  "frequentNPCs": [],
+  "combat_scale_m": 160,
+  "placeMemoryState": "",
+  "pointsOfInterest": [
+    "The Royal Dais — where proclamations are made and where the queen was shot",
+    "The Shell Tiers — seating for the whole population",
+    "The Petition Vault — records of the campaign carried on after the original signatures burned"
+  ]
+}

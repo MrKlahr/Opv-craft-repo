@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "01a1f3f1-f03a-7339-a329-d0c4d47507ff"
+  },
+  "key": "haruta-hopscotch-cuts",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Haruta: Hopscotch Cuts",
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nHits up to 4 different targets.\n\nA hit knocks the target Prone unless it is Flying or immune to the hit.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 13,
+  "damage_type": "slash",
+  "description": "Haruta hops from foe to foe like a child at play, one light cut each, and each one falls over.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Haruta hops from foe to foe like a child at play, one light cut each, and each one falls over.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Darting sword cuts hit up to 4 different targets up to 4 spaces away and knock each one hit Prone.\n- Range: 4 spaces.\n- Hits up to 4 different targets.\n- A hit knocks the target Prone unless it is Flying or immune to the hit.\n",
+  "source_page": 80,
+  "requirements": "Haruta's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "owner": {
+    "slug": "haruta",
+    "referenceId": "019fada6-7bc5-72a0-a3d9-5f29fb0fd741",
+    "fileTypeSlug": "character"
+  },
+  "adaptation_notes": "New personal Technique (19 Nov 2026 review): spends Haruta's unspent Technique Points, level 19.",
+  "minimum_core_power": 1
+}

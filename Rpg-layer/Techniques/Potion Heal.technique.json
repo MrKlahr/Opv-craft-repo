@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019f1ce1-31bb-7c08-8c62-3745234c3ebc"
+  },
+  "key": "potion-heal",
+  "core": "healing",
+  "mode": "technique",
+  "name": "Potion Heal",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/284f4271-eaf6-4769-8bca-e60b74ecad18"
+  },
+  "effect": "Support Action. A willing target restores 9 + 3 × personal Core Power + ceil(Guts / 2) Health, capped at maximum. An unwilling target can resist as a Weaken. Limits cannot lower Stamina cost below 2. This uses the printed Value formula, as documented in the edition rulings.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "guts",
+  "equipment": [
+    {
+      "slug": "healing-potion",
+      "referenceId": "019f1ce1-366e-7af8-a263-818916891f9f",
+      "fileTypeSlug": "equipment"
+    }
+  ],
+  "modifiers": [],
+  "core_power": 2,
+  "description": "Potion Heal expresses the user's established training, body, equipment or Devil Fruit through a distinctive One Piece action.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You use a potion (or your established gear/training/fruit as a healing action) to patch someone up.\n\n**How to use it:** Spend your Support action and the Stamina cost. It works on a willing target.\n\n**The details:**\n- Restores 15 + your Guts attack score worth of Health (Health = 9 + 3×your Core Power + half your Guts). Can't go over max.\n- An unwilling target can resist like a debuff, but normally you're healing a friend.\n\n**Good to know:** Stamina cost can't drop below 2. Requires the equipment to actually be owned and usable — a potion you don't have won't heal.",
+  "source_page": 80,
+  "requirements": "Requires the stated equipment to be positively owned, accessible and usable.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. This build restores Health only. It does not also clear conditions, restore Stamina, increase damage or grant free regeneration. Those require separate paid Skills/Techniques.",
+  "minimum_core_power": 1
+}

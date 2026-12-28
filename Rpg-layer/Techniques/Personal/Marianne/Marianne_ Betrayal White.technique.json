@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea47-cb94-7535-9556-d4b570ae9329"
+  },
+  "key": "marianne-betrayal-white",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Marianne: Betrayal White",
+  "owner": {
+    "slug": "miss-goldenweek",
+    "referenceId": "019f33b1-a119-7c84-ab8f-948fa21efa84",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 4 spaces away; can reach Flying targets.\n\nMultiple Targets: up to 3 different targets; never the same target twice.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "none",
+  "description": "Marianne splashes a white sigil that turns the targets' own hands against them.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Hits two foes at range as they strike themselves.\n\n**How to use it:** Spend your Attack for the turn and 20 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 88 + your Agility attack score, minus each target's Defense.\n- Ranged: targets up to 4 spaces away; can reach Flying targets.\n- Multiple Targets: up to 3 different targets; never the same target twice.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 8.",
+  "source_page": 94,
+  "requirements": "Marianne must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a7101bd9-fcad-43b5-8271-5cdb5e4d960f"
+  }
+}

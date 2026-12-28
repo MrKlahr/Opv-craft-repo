@@ -1,0 +1,127 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-b061b1db9f2c"
+  },
+  "haki": false,
+  "name": "Bounty Hunter",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/0117ec0b-0f65-4dda-a28a-bc82ad26edab",
+    "generation": {
+      "prompt": "A grizzled, faction-free bounty hunter lunges from swirling harbor smoke, a tough, broad-shouldered tracker in a weathered dark coat, layered leather armor, and a travel-worn scarf, with a coil of capture rope and folded wanted posters tucked at his belt. His narrowed eyes lock on his marked quarry; one gloved hand drives a heavy cutlass forward in a sudden slash while the other braces a battered buckler. A second figure is not needed—make him a solitary, patient predator, caught at the instant his ambush becomes an attack. Behind him, a rain-dark dockside alley recedes into shadow, with torn posters on brick walls, scattered debris, and distant harbor lanterns blurred by mist. Dynamic low-angle three-quarter view, strong foreground weapon perspective, expressive anime anatomy and determined expression. Premium modern pirate-adventure anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte fabrics and worn metal, dramatic directional lantern light, deep moody shadows, subtle sparks and dust.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 5,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Marine Sergeant.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Stalks first and strikes when the target is alone or tired. Withdraws to try again rather than die for a bounty.",
+  "keywords": [
+    "generic",
+    "bounty hunter",
+    "hunter",
+    "tracker",
+    "mercenary"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 6,
+    "mind": 5,
+    "spirit": 10,
+    "agility": 5,
+    "strength": 5
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "bounty-hunter-marked-target",
+        "referenceId": "01a20ded-09e1-7302-932c-77816416332d",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A lone hunter who lives off wanted posters in any sea: patient, well informed and paid only on delivery. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "members": [
+    {
+      "npc": {
+        "slug": "scorpion",
+        "referenceId": "01a2367e-7501-7123-a220-75525bc995ba",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Scorpion",
+      "note": "Retired Badlands bounty hunter with a scorpion helmet; fires the Scorpion Bazooka, rides his ostrich Popo."
+    },
+    {
+      "npc": {
+        "slug": "koiwa",
+        "referenceId": "01a2367e-74fd-713d-9986-a48a8566c7ba",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Koiwa",
+      "note": "Masked Wano bounty hunter with shurikens; hunts the white boar for a reward."
+    },
+    {
+      "npc": {
+        "slug": "oiwa",
+        "referenceId": "01a2367e-7500-71a8-9cf5-aa51b48bd551",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Oiwa",
+      "note": "Plump Wano bounty hunter with a topknot; hunts the white boar and hits like a club."
+    },
+    {
+      "npc": {
+        "slug": "nakaiwa",
+        "referenceId": "01a2367e-7500-71a8-9cf5-5ac9f486662b",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Nakaiwa",
+      "note": "Long-headed Wano bounty hunter in a woven hat; nets and traps for the white boar."
+    }
+  ],
+  "home": [
+    {
+      "slug": "wano-country",
+      "referenceId": "019ec255-c367-7920-92eb-0a74958bed64",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "alabasta",
+      "referenceId": "019f2315-9c8f-7f84-aedd-21a60fb34520",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

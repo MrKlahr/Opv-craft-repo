@@ -1,0 +1,130 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ae-6dde2da15928",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Shibo Shibo no Mi (Wring-Wring Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/40e15f80-961c-42d3-bad0-ffdd55ff993d"
+  },
+  "notes": "Wringing a person is lethal within a round or two. The counter is preventing contact.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "shibo-shibo-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "shibo-shibo-wring",
+      "referenceId": "019f9f64-e39f-7609-b7ac-1bce77735ad7",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "shibo-shibo-juice-blade",
+      "referenceId": "019f9f64-e39f-7609-b7ac-144f223ba4d1",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Shibo Shibo no Mi — the user wrings liquid out of anything as though it were a wet cloth: a fruit, a landscape, a ship, or a living person. Smoothie drinks what she extracts and grows accordingly.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The wring needs touch — the whole counter is keeping distance and never letting her get a grip.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Wring the fight out of an opponent early — before they can spend a round of their strength.",
+      "unlocks": "Skill Practiced Flow (Towel Turn)"
+    },
+    {
+      "tier": 3,
+      "earns": "Drain a landscape or a ship dry, the way drinking demands.",
+      "unlocks": "Skill Piercing Strikes (Dehydration)"
+    },
+    {
+      "tier": 4,
+      "earns": "Win against a fighter who had you beaten on every other front, by taking away the one thing they ran on.",
+      "unlocks": "Skill Deeper Power (Squeezed Dry)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Shibo Shibo)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sapping-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e454b68e6b6f",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Soaked and Wrung"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Soaked and Wrung"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Towel Turn",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "piercing-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-de729e44d673",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Dehydration",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Squeezed Dry",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Shibo Shibo",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "019f33b2-0b7c-7cc8-96c4-7ae4b1996da9",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Crocodile's Golden Hook",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9307e1d8-e580-4b76-8a79-21b4edb8a91f"
+  },
+  "notes": "",
+  "value": 5000,
+  "origin": "",
+  "rarity": "common",
+  "weight": 3,
+  "category": "weapon",
+  "keywords": [
+    "finesse-weapon"
+  ],
+  "valor_use": "The fitted, selected hook grants Physical Attacker 1 and Dirty Trick. Its metal edge supports the user's learned strikes. Dirty Trick can make one target in Zone of Control Surprised until that target's next turn begins, for the printed 2 Valor cost.",
+  "item_level": 6,
+  "techniques": [
+    {
+      "slug": "slash",
+      "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "damage_type": "pierce",
+  "description": "A massive golden hook replacing Crocodile's left hand. More than a prosthetic — the hook is solid gold, razor-sharp, and coated with a fast-acting sedative venom. A scratch can deliver that venom when an actual attack connects. Used as much for intimidation as combat.",
+  "image_brief": {
+    "portrait_prompt": "A massive golden pirate hook, razor-sharp and gleaming. Solid gold, ornate but functional. Coated with sedative venom."
+  },
+  "is_template": false,
+  "power_class": "major",
+  "source_page": 117,
+  "weapon_form": "wounding-weapon",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "dirty-trick",
+        "referenceId": "861cb30b-54bf-5712-aef1-1068942bb70e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "prosthetic-hook",
+    "venom-carrier",
+    "concealed-threat"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Major level 6: Physical Attacker 1 [6 SP], Dirty Trick 1 [5 SP]; 11/12 SP used.\n\nThe heavy cutting prosthesis and concealed poison threat justify a force-and-deception profile, not automatic scratch incapacitation.\n\nA poison-coated scratch is not automatic incapacitation. Actual venom supply, delivery and the approved poison Technique/effect determine its consequences. Dirty Trick is its own costed effect, not free poison damage. The hook supplies no Suna Suna no Mi, dehydration power or automatic defeat of a Logia. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules.",
+  "unlocks_damage_types": [
+    "poison"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "$craft": {
+    "referenceId": "019fb900-4958-722c-abfb-2a0b422768e0",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[MOV] Z resigns — the Neo Marines form",
+  "saga": "movies",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9e2c9500-b37c-492d-a628-2ab153f3891d"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "The Neo Marines faction becomes active and is placed on the board for world-turn resolution."
+    },
+    {
+      "kind": "narrative_hook",
+      "text": "Instructor Z resigns his commission, takes officers with him, and begins building a force to end piracy by ending the sea it lives in."
+    }
+  ],
+  "subject": {
+    "slug": "zephyr",
+    "referenceId": "019fb900-4958-722c-abfb-0715efdd093e",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "marineford",
+    "referenceId": "019ec255-d054-71c8-a3e3-c6f1f23c6a07",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 300,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): FILM MATERIAL. Placed on a far day deliberately — the exact date is invented, the EVENT is not. Move it to where your campaign wants it; what matters is that a formation event exists at all, so the faction has a way to become real other than a GM deciding it has.",
+  "description": "A pirate is seated as a Warlord of the Sea. Instructor Z resigns rather than salute it, and takes his students with him.",
+  "predecessor": null,
+  "source_notes": "Original story (canon, not this game): FILM MATERIAL. Placed on a far day deliberately — the exact date is invented, the EVENT is not. Move it to where your campaign wants it; what matters is that a formation event exists at all, so the faction has a way to become real other than a GM deciding it has.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 300,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "headline": "Instructor Z resigned from the Marines and took his students with him",
+  "danger": {
+    "id": "neo-marines",
+    "scale": "sea",
+    "where": "new_world",
+    "days": 0,
+    "chance": 1,
+    "threat": "Emerging",
+    "starts": "happened",
+    "meet": "a Neo Marine warship hunting pirates, Z's officers armed with Dyna Stones",
+    "faction": "Neo Marines"
+  },
+  "cast": [
+    {
+      "slug": "ain",
+      "referenceId": "019fb900-4956-77fd-8eb2-17eacccbd864",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "binz",
+      "referenceId": "019fb900-4957-76c0-be0d-4d95ee812c50",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "neo-marines",
+      "referenceId": "019fb900-4958-722c-abfb-12889b73e1b8",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

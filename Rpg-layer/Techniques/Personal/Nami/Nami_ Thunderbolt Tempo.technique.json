@@ -1,0 +1,61 @@
+{
+  "$craft": {
+    "referenceId": "01a20af3-f795-74ad-93d9-45a4eee9c8a2"
+  },
+  "key": "nami-thunderbolt-tempo",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Nami: Thunderbolt Tempo",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/8de27b57-012d-4691-8b8c-4772939fa28a",
+    "generation": {
+      "prompt": "Dynamic anime technique illustration of Nami unleashing Thunderbolt Tempo: she twists the three-section Clima-Tact in a sharp, graceful spin, its polished segments catching the light as cool blue and warm orange bubbles spiral upward and gather into a compact charcoal thundercloud. In the foreground, she flicks a glowing thunder ball into the cloud; a brilliant jagged bolt crashes straight down toward a distant target, branching in electric cyan and white with golden sparks. Frame the action with explosive sumi-e ink splashes, sweeping kinetic arcs, and torn-edged shockwaves against a pitch-black and charcoal void. Tight, dramatic composition emphasizing the staff, cloud, and descending lightning; Nami’s focused expression and wind-swept hair visible behind the action. Premium modern pirate-adventure anime aesthetic, controlled bold black ink, rich cel-shading, restrained painted transitions, tactile matte materials, high-contrast chiaroscuro, crisp directional lighting, vivid lightning against deep obsidian shadows. no text, no labels, no watermarks",
+      "status": "success",
+      "finishedAt": "2026-11-24T22:08:38.041Z"
+    }
+  },
+  "owner": {
+    "slug": "nami",
+    "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Use one Attack Action. Oppose d10 + Intuition with the defender's matching Active Attribute or a legal defensive substitution. On a hit deal 15 + 5*Core Power + Mind Attack as lightning damage, reduced by Resistance. A ranged attack.\n\nThe Core Power comes from the Clima-Tact. Pay the Stamina once per use, including misses.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1
+    }
+  ],
+  "source": {
+    "slug": "nami-clima-tact",
+    "referenceId": "019fbf28-3f2b-7353-9b44-8ed77f189a70",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "nami-clima-tact",
+      "referenceId": "019fbf28-3f2b-7353-9b44-8ed77f189a70",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "lightning",
+  "description": "Nami spins the Clima-Tact's three sections, sends cool and heat bubbles up into a small black cloud, then flicks a thunder ball into it. The cloud answers with a bolt that drops straight on her target.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Nami builds a small thundercloud with the Clima-Tact and drops a lightning bolt on a foe.\n\n**How to use it:** Spend your Attack action and pay Stamina. It reaches foes at range.\n\n**The details:**\n- Lightning damage, reduced by Resistance.\n- Only while she wields the Clima-Tact.\n",
+  "requirements": "Only while Nami wields the Clima-Tact: the staff gives her this Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon Clima-Tact Tempo (24 Nov 2026). Granted by the Clima-Tact item through wielder_techniques: never on Nami's own techniques list, no Technique Points.",
+  "minimum_core_power": 1
+}

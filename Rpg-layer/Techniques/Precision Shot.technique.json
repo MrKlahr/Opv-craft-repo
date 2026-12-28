@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f38fa-7373-7ed4-a839-5ff7934ce165"
+  },
+  "key": "precision-shot",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Precision Shot",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a46ace9d-7cf1-4993-bd11-c9090ac568a3"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nGain +2 to this attack roll; this bonus was paid for in modifier levels.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "damage_type": "pierce",
+  "description": "Chess draws his longbow with mechanical precision, exhales, and releases. The arrow flies true, aimed at gaps in armor, exposed joints, and vital points. Chess's voice is calm as the arrow leaves the string: 'Predictable. Your stance is off, your guard is sloppy, and in approximately one second... you'll be on the ground.'",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Chess draws his bow with mechanical calm and places an arrow at a gap in armor or a joint — an accurate, hard-to-avoid shot.\n\n**How to use it:** Spend your Attack that turn and the Stamina cost.\n\n**The details:**\n- Reach out up to 4 squares.\n- Roll d10 + Dexterity against their defense, and add +2 to your roll (built-in accuracy bonus). Match or beat to hit.\n- Damage is 25 + your Agility attack score, minus their Defense.\n\n**Good to know:** You pay the Stamina even on a miss, but the accuracy bonus makes that rare.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

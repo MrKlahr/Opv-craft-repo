@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "019f1365-0f95-76e4-b45b-8c429c21eddf"
+  },
+  "key": "smoke-star",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Smoke Star",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/43395f10-de05-447a-bf38-fb6e6efa21ae"
+  },
+  "effect": "Support Action. Oppose d10 + Intuition against a legal defense; attacker wins ties. On success grant Impaired Accuracy rank 1, totaling 4 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 4. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nThe affected spaces become dark terrain for the battle; use normal visibility penalties, not disadvantage.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "darkness-zone",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "description": "Usopp fires a special pellet that bursts into a thick cloud of smoke on impact, creating a screen of concealment. Allies inside or behind the smoke become hidden from enemy sight, ideal for escapes, repositioning, or covering a retreat.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "impaired-accuracy",
+        "referenceId": "dca442fb-7eb8-5ad6-8627-da1c22640fbd",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** Usopp fires a special pellet that bursts into thick smoke on impact, screening an area in darkness and keeping enemies inside from aiming properly.\n\n**How to use it:** Spend your Support action and 9 Stamina.\n\n**The details:**\n- The cloud covers radius 1 around the target point (allies inside are affected too).\n- Roll d10 + Mind, opposed by the target's defense. On success they get Impaired Accuracy rank 1 — worse aim.\n- Lasts until the end of your turn two turns from now.\n- The clouded squares become dark terrain for the battle, using normal visibility penalties.\n\n**Good to know:** A classic trick for escapes, repositioning, or covering a retreat — a weaponized smoke screen. Only the listed Impaired Accuracy applies to live enemies, no free captures. You pay the Stamina even on a miss.",
+  "source_page": 81,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 4
+}

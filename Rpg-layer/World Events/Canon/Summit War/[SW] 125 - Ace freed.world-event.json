@@ -1,0 +1,86 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-fcd5-785c-8686-db24b8c3b186",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 125 - Ace freed",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4f7dc3d6-18b8-45f8-bebd-81bb0de826e5"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Mr. 3's wax key frees Ace from the execution platform and the war enters its second phase."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": null,
+  "authority": "canon",
+  "start_day": 125,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Luffy reaches the execution platform with help from Whitebeard's commanders and Mr. 3's wax key. Ace's handcuffs fall away. Fire Fist burns again. Forces: monkey-d-luffy, galdino.",
+  "predecessor": {
+    "slug": "sw-125-the-admirals-take-the-field",
+    "referenceId": "019f8b7c-fcbe-7e64-98c6-45c7399df7a7",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Luffy reaches the execution platform with help from Whitebeard's commanders and Mr. 3's wax key. Ace's handcuffs fall away. Fire Fist burns again. Forces: monkey-d-luffy, galdino.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 125,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Mr. 3's wax key frees Ace from the execution platform and the war enters its second phase.",
+  "headline": "Fire Fist Ace was freed on Marineford's execution scaffold",
+  "requires": [
+    {
+      "slug": "sw-125-luffy-falls-from-the-sky",
+      "referenceId": "019f8b7c-fcae-71b4-b7a6-36882a182796",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "ace",
+      "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "ace",
+      "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-3",
+      "referenceId": "019f33b0-5143-7910-a49a-9b3bfd730873",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "newgate",
+      "referenceId": "019f9f64-e39f-7609-b7ac-c68530f4c089",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "whitebeard-pirates",
+      "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ae-811014a86718",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Toshi Toshi no Mi (Age-Age Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4c072fb4-cde9-4e20-9d9d-d8e55413b538"
+  },
+  "notes": "It does not add or remove lifespan — only the body's current age. Reversion is at the user's discretion or when they lose consciousness.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "toshi-toshi-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "toshi-toshi-age-shift",
+      "referenceId": "019f9f64-e39f-7609-b7ac-3f11aa807fd6",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "toshi-toshi-regression",
+      "referenceId": "019f9f64-e39f-7609-b7ac-4197df38bfeb",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Toshi Toshi no Mi — the user sets a person's age to any value, themselves included. A squad of Marines becomes a nursery; an old woman becomes a girl; the user walks past a checkpoint as somebody eighty years old. Physical capability changes with the age.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. It changes a body's age, not its lifespan, and reversion is at the user's discretion or when she falls — an aging that lasts only as long as she stands.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Age an enemy squad into a nursery and walk past them without drawing steel.",
+      "unlocks": "Skill Practiced Flow (Calm Handling)"
+    },
+    {
+      "tier": 3,
+      "earns": "Change your own age to slip through a checkpoint or a role nobody would believe of your true years.",
+      "unlocks": "Skill Change Attributes"
+    },
+    {
+      "tier": 4,
+      "earns": "Win a fight by making the opponent too young or too old to be the fighter they were.",
+      "unlocks": "Skill Spreading Strikes (A Lifetime Short)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Toshi Toshi)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hindering-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d50ebe3d3369",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Set the Years"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Set the Years"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Calm Handling",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "change-attributes",
+        "referenceId": "282e110a-d708-50d0-8705-f48bbe5dbd1f",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "A Lifetime Short",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Toshi Toshi",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "transform-ally"
+  ]
+}

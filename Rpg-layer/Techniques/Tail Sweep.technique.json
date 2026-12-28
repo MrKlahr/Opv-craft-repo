@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f34ed-97d3-7c84-9135-cb17f3a671c1"
+  },
+  "key": "tail-sweep",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Tail Sweep",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b21e2e2e-fc3c-4ba9-bdb7-0bebb61c660d"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 2 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "crush",
+  "description": "The beast pivots and swings its massive tail in a wide, crushing arc. Anything behind it gets flattened. The tail is pure muscle and bone — a living battering ram that clears the jungle floor in one sweep.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A big tail lashes out in front of you, smashing everything in a short line and a little area around it.\n\n**How to use it:** Spend your Attack action and Stamina (paid even on a miss).\n\n**The details:**\n- It hits the 2-square line in front of you plus a 1-square radius around it, so it can catch several enemies at once.\n- Roll d10 + Muscle; every target rolls to defend. You win ties, and beating them by 10+ is a Critical (extra hurt / they get Shaken).\n- Damage: 30 + your Strength attack score, minus each target's Defense (physical toughness), never below 0.\n- Friends and flying enemies inside the area get hit too.\n\n**Good to know:** You're excluded from your own blast, but allies in the area are not. Damage is physical, so tough-armored enemies shrug more of it off.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

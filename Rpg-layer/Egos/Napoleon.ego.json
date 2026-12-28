@@ -1,0 +1,290 @@
+{
+  "$craft": {
+    "referenceId": "f84340d6-27de-51a1-8eeb-1f02b50d0c63",
+    "metadata": {
+      "playable": true,
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "name": "Napoleon",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Bicorne",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/38052bcf-b46c-48f2-8f2a-37d4faeca8ba"
+      },
+      "awakened": true,
+      "appearance": "A tall black bicorne with a cheerful, mustachioed face, worn on the wielder's head.",
+      "unlock_level": 1
+    },
+    {
+      "key": "sword",
+      "kind": "hybrid",
+      "name": "Sword",
+      "awakened": true,
+      "unlock_level": 1,
+      "appearance": "Napoleon stretches into a broad cutlass in the wielder's hand. His grinning, mustachioed face sits on the guard and he cheers every cut.",
+      "notes": "Canon: Napoleon becomes Big Mom's sword in battle. Uses the item picture until a sword picture is made.",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/38052bcf-b46c-48f2-8f2a-37d4faeca8ba"
+      }
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-napoleon",
+        "referenceId": "01a1e485-c3e5-7168-8876-4de26ddcc53c",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A tall, proud man with a slender, fine-featured face, long silver-lilac hair, gold eyes and a white half-mask painted on his face. He wears a crimson pirate hat with a skull emblem and a white cloud plume that is part of his head, a crimson captain's coat with gold trim and epaulettes, and a white ruffled cravat. He carries an oversized sabre on his shoulder and announces every move he makes.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/38052bcf-b46c-48f2-8f2a-37d4faeca8ba",
+    "focalPoint": {
+      "x": 0.4400826639647858,
+      "y": 0.02001611392067679
+    },
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/95968c43-f57c-4e5f-89db-4b5b15bc543f"
+  },
+  "notes": "WHAT THE SOURCE ESTABLISHES: Napoleon the Bicorne is a homie in the form of a hat worn by Big Mom, and he can become a sword she uses in combat. He is one of three homies she made from her OWN soul, which makes all three far stronger than ordinary homies.\n\nHE IS A CHARACTER WEARING THE SHAPE OF A WEAPON. Give him lines. A sword that comments on the fight is a different encounter from a sword, and the moment a party realises the hat is listening is worth more than the damage die.",
+  "value": 0,
+  "origin": "",
+  "rarity": "legendary",
+  "weight": 0,
+  "category": "weapon",
+  "ego_goal": "Fight at Mama's side as her finest blade, and prove that no sword in the sea cuts like Napoleon.",
+  "keywords": [
+    "homie",
+    "totto-land",
+    "soru-soru-no-mi",
+    "power-weapon",
+    "ego",
+    "living-item"
+  ],
+  "valor_use": "With Napoleon’s actual cooperation and usable sword form, synchronization 0-2 supplies Physical Attacker 2 (9 of 12 SP). At 3-5 replace it with the full 24-SP profile: Physical Attacker 3, Iron Defense 2 and Long Reach 1. His hat form can listen and speak but is not a ready giant sword.",
+  "appearance": "A large black pirate bicorne with a gold-trimmed brim, a white plume, a pair of eyes and a wide mouth. In battle he becomes a giant sword, and his face stays on it.",
+  "base_level": 12,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 12,
+  "techniques": [
+    {
+      "slug": "napoleon-bicorne-cleaver",
+      "referenceId": "01a1f04f-761b-735e-849b-2cf61a7e57a1",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "napoleon-plume-riposte",
+      "referenceId": "01a1f04f-761b-735e-849b-36a8b4d3c62b",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "giant-sword-slash",
+      "referenceId": "019f34ed-65f2-7b3c-800f-8801f81e4c01",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "napoleon-emperors-charge",
+      "referenceId": "01a1f04f-761b-735e-849b-31e0e9511ab1",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "active_form": "item",
+  "damage_type": "slash",
+  "description": "The bicorne hat Big Mom wears, which becomes the sword Big Mom fights with. He announces himself while doing it. Napoleon is a homie made from her own soul rather than a stranger's, which is why he is loyal in a way the rest of Totto Land only performs.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 119,
+  "weapon_form": "rending-strike",
+  "communicates": "speaks",
+  "skill_grants": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "Haughty, loud and theatrical. He announces every attack before he swings (\"Napoleon, at your command, Mama!\") and comments on the fight like a proud knight. Calls Big Mom \"Mama\" and everyone else beneath notice.",
+  "ego_techniques": [
+    {
+      "key": "napoleon-bicorne-cleaver",
+      "core": "damage",
+      "name": "Napoleon: Bicorne Cleaver",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "strength",
+      "modifiers": [
+        {
+          "key": "knock-down",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "napoleon-bicorne-cleaver",
+        "referenceId": "01a1f04f-761b-735e-849b-2cf61a7e57a1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "description": "Napoleon becomes a giant sword and comes down like a guillotine, slamming the target to the ground.",
+      "level_offset": 3,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 1
+    },
+    {
+      "key": "napoleon-plume-riposte",
+      "core": "damage",
+      "name": "Napoleon: Plume Riposte",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "agility",
+      "modifiers": [
+        {
+          "key": "accurate-strike",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "napoleon-plume-riposte",
+        "referenceId": "01a1f04f-761b-735e-849b-36a8b4d3c62b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "description": "Napoleon flicks his white plume, sees the gap and slips the blade through it.",
+      "level_offset": 3,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 2
+    },
+    {
+      "key": "giant-sword-slash",
+      "core": "damage",
+      "name": "Giant Sword Slash",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "strength",
+      "modifiers": [
+        {
+          "key": "destruction",
+          "rank": 1
+        },
+        {
+          "key": "ranged-technique",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "giant-sword-slash",
+        "referenceId": "019f34ed-65f2-7b3c-800f-8801f81e4c01",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "description": "Dorry brings his colossal longsword down in a devastating vertical slash. The blade is the size of a ship's mast, and when it falls, the earth splits. A single clean cut — no wasted movement, no flourish. A century of dueling compressed into one perfect strike. 'Eat this, Brogy! Ge-ge-ge-ge!'",
+      "level_offset": 2,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 4
+    },
+    {
+      "key": "napoleon-emperors-charge",
+      "core": "ultimate-damage",
+      "name": "Napoleon: Emperor's Charge",
+      "limits": [],
+      "ultimate": true,
+      "attribute": "strength",
+      "modifiers": [
+        {
+          "key": "line-attack",
+          "rank": 2
+        },
+        {
+          "key": "knock-down",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "napoleon-emperors-charge",
+        "referenceId": "01a1f04f-761b-735e-849b-31e0e9511ab1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "description": "Napoleon roars like an emperor at war and the giant blade sweeps through a whole line of soldiers.",
+      "level_offset": 2,
+      "stamina_base": 4,
+      "stamina_rate": 2,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "weapon",
+  "ego_flaw_grants": [],
+  "ego_personality": "Pompous, theatrical and fiercely devoted to Big Mom. A swaggering bicorne who lives for battle, boasts that no blade in the sea cuts like his, and bristles at anyone who slights Mama.",
+  "ego_major_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "long-reach",
+        "referenceId": "41dc8cac-7b10-5b1e-82e2-ec9d874324d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "homie",
+    "animate",
+    "transforms",
+    "sentient"
+  ],
+  "mechanical_notes": "The existing item explicitly identifies a speaking, loyal homie who changes from a bicorne into a sword; an Ego model fits an already authored personality without inventing sentience.\n\nCampaign Valor equipment adaptation. Ego level 12; 9/12 SP in the standard package. Only the actual compatible wielder can use the sword form. Preserve his established loyalty; acquiring the hat neither wins his cooperation nor grants the Soul-Soul Fruit. The four intrinsic physical designs unlock at 1/2/4/5; each requires its actual method, action and Stamina, with the item Ultimate once per scene and no personal Ultimate slot. They have no Synchronization Limit, so no invented Stamina discount applies. He gains no autonomous extra turn. Three Minor SP are deliberately unspent. The selected item Skill package shares the enhancement source with a Boost; it is not added to every other worn item. Granted ranks merge with existing ranks and end when the item is unavailable or its special profile is suppressed. Sync 4 uses Giant Sword Slash’s existing generic physical cutting-arc design with Napoleon’s actual sword, not another character’s powers. The unlock levels are 12, 13, 15 and 15; without discounts their Stamina costs are 14, 15, 17 and 34 respectively. At synchronization 4, present Giant Sword Slash as Napoleon’s giant sword arc: one Attack Action, 17 Stamina and a range of two spaces. Its Ranged Technique targeting is not extended by Long Reach. The synchronization-5 item Ultimate uses one Attack Action and 34 Stamina, once per scene.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

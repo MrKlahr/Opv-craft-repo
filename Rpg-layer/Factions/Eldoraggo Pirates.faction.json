@@ -1,0 +1,141 @@
+{
+  "$craft": {
+    "referenceId": "019fb909-2d6d-7308-b89c-8219249e645d"
+  },
+  "log": [],
+  "boss": {
+    "slug": "eldoraggo",
+    "referenceId": "019fb909-2d6d-7308-b89c-6d699e8972d6",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Find Woonan's gold, and be the crew that found it.",
+  "name": "Eldoraggo Pirates",
+  "seat": {
+    "slug": "woonans-island",
+    "referenceId": "019fb909-2d6e-71dd-aa3b-166c143e7c22",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Find Woonan's gold, and be the crew that found it.",
+      "status": "active",
+      "priority": "primary"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8089b9ec-76d3-4a6f-a39a-e0d486b86ccc"
+  },
+  "notes": "`status: active`, NOT `not_formed` — and that is the difference between these films and the modern ones. Film Z, Gold, Stampede and Red are post-timeskip and wait on a formation event; movies 1 through 7 sit in the same era the campaign is playing, so this crew is on the board now and may be resolved during play.\n\nCANON IS THIN. These films are lightly documented and only what the source actually establishes is written here. Crew names, numbers and history are deliberately left blank rather than invented — fill them from play.",
+  "ships": [
+    {
+      "slug": "golden-salamander",
+      "referenceId": "01a19d31-71b6-7658-b9fc-6efeccc98cd3",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "East Blue"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "eldoraggo",
+        "referenceId": "019fb909-2d6d-7308-b89c-6d699e8972d6",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Captain"
+    },
+    {
+      "member": {
+        "slug": "golass",
+        "referenceId": "01a22d18-5a63-777a-aa5a-97d44805c0dc",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Hired swordsman"
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "purpose": "Find Woonan's gold, and be the crew that found it.",
+  "flagship": {
+    "slug": "golden-salamander",
+    "referenceId": "01a19d31-71b6-7658-b9fc-6efeccc98cd3",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "eldoraggo-crewman",
+      "referenceId": "019fbd8f-ec40-77c2-86e0-4e75456f102d",
+      "fileTypeSlug": "monster"
+    },
+    {
+      "slug": "hyena-three",
+      "referenceId": "01a22d18-5a64-765a-afde-702b9a44dcec",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "",
+  "locations": [
+    {
+      "slug": "woonans-island",
+      "referenceId": "019fb909-2d6e-71dd-aa3b-166c143e7c22",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "relations": [
+    {
+      "note": "His cage-ship nets crews across the East Blue to squeeze out Woonan's gold, but no straw-hat has been hauled aboard yet.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Ten million Beri on his head and a wanted poster in every East Blue port — he answers the Navy with contempt and a faster ship.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Eldoraggo commands directly. There is no structure under him that the source records.",
+  "reputation": "A name known locally and nowhere else.",
+  "description": "An East Blue crew hunting the treasure of the pirate Woonan, led by Gourmet Eldoraggo, bounty 10,000,000 Beri. His Devil Fruit turns his voice into a weapon that can level a street. They appear in the anime.",
+  "threatLevel": "Developing",
+  "currentGoals": [],
+  "threat_level": "Developing",
+  "whatTheyKnow": "",
+  "authoring_notes": "",
+  "outsider_posture": "Unaware. An outside crew has not crossed them.",
+  "publicReputation": "A name known locally and nowhere else.",
+  "posture_to_player": "Unaware. The party has not crossed them.",
+  "formation_condition": "",
+  "leadershipStructure": "Eldoraggo commands directly. There is no structure under him that the source records.",
+  "resource_beri": 40000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "019fb3a7-d575-77a2-a0f8-e4d51272824c",
+        "fileTypeSlug": "equipment",
+        "slug": "cutlass"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "referenceId": "956ec84c-df75-5e32-9eb8-4e53cc727b2d",
+        "fileTypeSlug": "equipment",
+        "slug": "starter-provisions"
+      },
+      "quantity": 3
+    }
+  ]
+}

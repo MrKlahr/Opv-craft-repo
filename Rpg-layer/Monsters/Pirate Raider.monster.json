@@ -1,0 +1,122 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-f076c248c629"
+  },
+  "haki": false,
+  "name": "Pirate Raider",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/b921d706-1efc-47e6-9768-68824a53b231",
+    "generation": {
+      "prompt": "A rugged pirate raider crewman lunges aboard through smoke and sea spray, slashing with a battered cutlass as his coat whips behind him. Broad-shouldered and battle-worn, he wears practical mismatched leathers, a weathered sash, and a plain tricorn—no faction insignia—his scarred face set in a fierce, confident grimace. One or two fellow boarders charge close behind with blades raised, softened by dust and motion. Frame the lead fighter in a dynamic low-angle three-quarter view, blade cutting toward the viewer; imply a ship’s rail and rigging in the dark, storm-tossed background. Premium modern pirate-adventure anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte fabrics and worn metal, coherent directional firelight against cool midnight shadows, scattered impact sparks, subtle action streaks, moody dark edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 5,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Arlong Pirate.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Boards fast and goes for whoever guards the cargo. Fights on while the ship holds, then cuts the lines and runs.",
+  "keywords": [
+    "generic",
+    "pirate",
+    "raider",
+    "boarder",
+    "crewman"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 8,
+    "mind": 3,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "pirate-raider-boarding-rush",
+        "referenceId": "01a20ded-09e1-7302-932c-afc4c0b1fd33",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Experienced crew of an ordinary pirate ship anywhere on the seas: boarders who have taken prizes and mean to take more. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 3,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "members": [
+    {
+      "npc": {
+        "slug": "wellington",
+        "referenceId": "01a2367e-7502-70e8-919f-66814dcb2b9d",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Wellington",
+      "note": "Brutal North Blue pirate captain with a diagonal scar; kills without mercy."
+    },
+    {
+      "npc": {
+        "slug": "desan-and-croquis",
+        "referenceId": "01a2367e-74fd-713d-9983-c1ea204cd062",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Desan and Croquis",
+      "note": "Swordsman duo of the Pirates Festival, one lean and blond, one big and scarred; strike as a pair."
+    },
+    {
+      "npc": {
+        "slug": "rasa",
+        "referenceId": "01a2367e-7500-71a8-9cf6-5e75d4333a01",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Rasa",
+      "note": "Barbar Pirates navigator with an umbrella on her head; slings and blades from range."
+    },
+    {
+      "npc": {
+        "slug": "zaba",
+        "referenceId": "01a2367e-7502-70e8-919f-b21244bda9bf",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Zaba",
+      "note": "Barbar Pirates crewman with a yellow head umbrella; calm, logical fighter."
+    }
+  ],
+  "home": [
+    {
+      "slug": "alabasta",
+      "referenceId": "019f2315-9c8f-7f84-aedd-21a60fb34520",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

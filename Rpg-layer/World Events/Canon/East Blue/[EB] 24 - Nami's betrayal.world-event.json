@@ -1,0 +1,118 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-bb8e-7460-8809-50bfb4b10b1d",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 24 - Nami's betrayal",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c14842ac-5403-4b40-8128-0b0f79a75168"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve her actual choice and travel. Do not steal the Going Merry on her behalf, reveal her secret globally, duplicate the money or make a PC betray companions."
+    }
+  ],
+  "subject": {
+    "slug": "nami",
+    "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "conomi-archipelago",
+    "referenceId": "019ef5dd-92bf-7bf0-8df3-f1a807017cc2",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 24,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Nami steals the Going Merry and sails for the Conomi Islands. Her true allegiance is revealed: she serves the Arlong Pirates, the fish-men who rule her home village of Cocoyasi. She has been buying the village's freedom — 100 million Beri, saved over eight years.",
+  "predecessor": {
+    "slug": "eb-22-sanji-joins-the-crew",
+    "referenceId": "019f8b77-bb9a-73e8-b161-f0add0115acb",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Nami steals the Going Merry and sails for the Conomi Islands. Her true allegiance is revealed: she serves the Arlong Pirates, the fish-men who rule her home village of Cocoyasi. She has been buying the village's freedom — 100 million Beri, saved over eight years.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 24,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve her actual choice and travel. Do not steal the Going Merry on her behalf, reveal her secret globally, duplicate the money or make a PC betray companions. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. Read the Secret “Cocoyasi Knows Why Nami Joined Arlong” for her bargain and who knows it. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "namis-hundred-million",
+      "referenceId": "01a01412-fd29-7590-810a-8841dd03df2c",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "causes": [
+    {
+      "condition": "Nami is actually traveling with the relevant crew and has access to its real ship/cargo.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 24 - Nami's betrayal; re-read Nami and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Her present goal, knowledge and circumstances motivate a chosen return; no date imposes betrayal, theft or solitude.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 24 - Nami's betrayal; re-read Nami and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Any property taking and departure succeeds against actual access controls, witnesses and opposition.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 24 - Nami's betrayal; re-read Nami and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "arlong-pirates",
+      "referenceId": "019f09fd-4003-7514-8fbb-ca75ffd34b16",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Canon: Nami steals the Going Merry and sails for the Conomi Islands.",
+  "danger": {
+    "id": "arlong",
+    "scale": "island",
+    "where": "conomi-archipelago+cocoyasi-village+gosa-town+arlong-park",
+    "days": 0,
+    "chance": 0,
+    "threat": "Developing",
+    "starts": "due",
+    "meet": "Arlong's fish-men collect tribute in every Conomi village",
+    "faction": "Arlong Pirates",
+    "ended_by": "[EB] 30 - Arlong Park falls"
+  },
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "nami",
+        "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+        "fileTypeSlug": "character"
+      },
+      "to": "Conomi Islands"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "eb-7-nami-appears",
+      "referenceId": "019f8b77-e742-7f30-bc98-d18315a83f6a",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "nami",
+      "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

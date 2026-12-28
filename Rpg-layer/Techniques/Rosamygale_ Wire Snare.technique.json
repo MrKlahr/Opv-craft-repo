@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019fae87-6d3e-72af-a456-9e8f0a11fa85"
+  },
+  "key": "rosamygale-wire-snare",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Rosamygale: Wire Snare",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e0760ed9-e9bd-4728-b94c-3c00091917ac"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 8 spaces.\n\nOn a successful hit, Immobilize the target; use Valor’s normal status-removal actions.\n\nOn a hit, move the target up to 2 spaces. Collisions apply the printed Reposition Damage Increment rules; ordinary damage is not rolled again.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "kumo-kumo-no-mi-model-rosamygale-grauvogeli",
+      "referenceId": "019fae87-6d3e-72af-a456-c68770415ba0",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    },
+    {
+      "key": "reposition",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "pierce",
+  "description": "A line comes out of the dark, takes hold, and pulls.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A thread of web snaps out of the dark from up to 8 squares away, grabs hold, yanks the target off their feet in your direction — and pins them.\n\n**How to use it:** Costs your Attack for the turn and Stamina.\n\n**The details:**\n- Roll d10 + Aura; the target rolls to defend.\n- Damage = 35 + your Spirit attack score, minus the target's Resistance.\n- On a hit the target is Immobilized and pulled up to 2 squares toward you.\n\n**Good to know:** Pulling someone into a wall or friend may deal extra collision damage (the Reposition Damage Increment rules). Pay Stamina even on a miss.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Kumo Kumo no Mi, Model: Rosamygale Grauvogeli. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 4,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

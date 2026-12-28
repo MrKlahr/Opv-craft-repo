@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-2d2e-7490-8239-64c30305aba2"
+  },
+  "key": "s-hawk-spiral-blade-cut",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "S-Hawk: Spiral Blade Cut",
+  "owner": {
+    "slug": "s-hawk",
+    "referenceId": "1d153a2f-6130-5a19-a49f-116f8229c974",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nAccurate: +2 to attack rolls.\n\nRush: combine with the Move Action; move through enemies, ignore their Zones of Control, then target every space moved through.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "supa-supa-no-mi-dice-dice-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-77a4186031b4",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    },
+    {
+      "key": "rush-attack",
+      "rank": 1
+    }
+  ],
+  "core_power": 11,
+  "damage_type": "slash",
+  "description": "S-Hawk's arm becomes a spinning blade that drills through the guard.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A charging sure blade cut on one foe.\n\n**How to use it:** Spend your Attack for the turn and 30 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 112 + your Strength attack score, minus each target's Defense.\n- Accurate: +2 to attack rolls.\n- Rush: combine with the Move Action; move through enemies, ignore their Zones of Control, then target every space moved through.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 11.",
+  "source_page": 94,
+  "requirements": "S-Hawk must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 10,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/eb73ab9f-2f52-4668-a9e3-2abb4148471e"
+  }
+}

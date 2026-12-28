@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019fbdd3-f5ff-72aa-8022-82d43f4e8e74"
+  },
+  "key": "fuwa-fuwa-lift-the-ground",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Fuwa Fuwa: Lift The Ground",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d7cf9fe4-3f89-4867-8125-6ade389dd718"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 2 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nRange: 4 spaces.\n\nAll targeted ground becomes Rough Terrain for the rest of the battle. This is a paid Season 2 modifier.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "fuwa-fuwa-no-mi-float-float-fruit",
+      "referenceId": "019fbdd3-f600-7136-8081-fc89cee59053",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "terrain-disruption",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "earth",
+  "description": "The rock, the deck, the wall behind them — up, and then down somewhere else.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You make the ground, a rock, a deck or a wall float — and then it comes down somewhere else, smashing everything around the impact point.\n\n**How to use it:** Spend your **Attack action** and 14 Stamina.\n\n**The details:**\n- Range: 4 squares, hitting a **blast radius of 2 squares** around the target point. Friends in the area get hit too.\n- Roll d10 + Spirit; each target rolls to defend.\n- Damage: **45 + your Spirit attack score** (Core Power 6), minus their Resistance.\n- Ground in the area becomes **rough terrain** for the rest of the fight.\n\n**Good to know:** Big bomb, big cost — pay Stamina even on a miss. Needs the Fuwa Fuwa no Mi (Float-Float Fruit).",
+  "source_page": 80,
+  "requirements": "Requires actual access to Fuwa Fuwa no Mi (Float-Float Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "019f141d-308b-7288-bd6c-590be00a170a"
+  },
+  "key": "self-hypnosis-berserk",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Self-Hypnosis: Berserk",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5eaeca29-0aec-416e-96b4-1ababe9a3da1"
+  },
+  "effect": "Support Action. Grant Physical Attacker rank 1, Tough rank 1 for three rounds including activation. The purchased grants cost 12 SP, so personal Core Power must be at least 6. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "hypnotism",
+      "referenceId": "019fbf28-3f2b-7353-9b44-88538ac0502d",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 6,
+  "description": "When the situation turns against him, Jango turns the pendulum on himself. Whispering a counter-suggestion, he drops into a trance state where pain is forgotten and physical limits fall away. When the trance ends, he gains one level of exhaustion. A desperate gambit — but Jango didn't become first mate by staying comfortable.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Jango hypnotizes himself into a berserk trance, becoming a stronger and tougher fighter for a few rounds.\n\n**How to use it:** Spend your Support action and 11 Stamina. It can only affect Jango himself.\n\n**The details:**\n- For 3 rounds (the activation round counts) you gain Physical Attacker rank 1 and Tough rank 1 — you hit harder and shrug off more.\n- A new Boost replaces an old one; they don't stack on top of each other.\n\n**Good to know:** When the trance ends the flavor describes Jango gaining a level of exhaustion — check whether that has mechanical teeth in your game. Requires access to Hypnotism. You pay the Stamina even if nothing is around to fight.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Hypnotism. Source ownership alone does not purchase this entry.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 3,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 6
+}

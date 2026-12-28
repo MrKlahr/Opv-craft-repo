@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4f-408f-778e-a488-e4f808c5fc41"
+  },
+  "key": "killingham-gods-knight-rush",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Killingham: God's Knight Rush",
+  "owner": {
+    "slug": "killingham",
+    "referenceId": "019fa872-3a0f-7e24-9022-0d34c8eda350",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nMultiple Targets: up to 3 different targets; never the same target twice.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 19,
+  "damage_type": "crush",
+  "description": "He charges through the line with Haki-black fists.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A Haki rush that hits up to 3 foes and knocks them down.\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 176 + your Strength attack score, minus each target's Defense.\n- Multiple Targets: up to 3 different targets; never the same target twice.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 19.",
+  "source_page": 94,
+  "requirements": "Killingham must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Rush Attack removed (not allowed with Line, Multiple Targets or Ranged); Core Power +4 keeps the same Technique level.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/613b01d2-2d7c-4f89-95c3-a1ed8c5a5937"
+  }
+}

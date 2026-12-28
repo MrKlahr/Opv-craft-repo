@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f33b3-017b-7a4c-9e20-a2155d839f0c"
+  },
+  "key": "candle-lock",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Candle Lock",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bc0bc08b-99b4-4116-a207-6d8b7c4bbb45"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nOn a successful hit, Immobilize the target; use Valor’s normal status-removal actions.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "doru-doru-no-mi-wax-wax-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-2256ad540f91",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "crush",
+  "description": "Mr. 3 fires a spray of liquid wax that hardens on contact, encasing the target in a steel-hard wax shell. Immobilized until freed. The wax constricts tighter if the target struggles.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Mr. 3 sprays liquid wax that hardens into a steel-hard shell around the target, locking them in place while damaging them.\n\n**How to use it:** Your Attack action for the turn, costing 9 Stamina.\n\n**The details:**\n- Hits one target up to 4 squares away.\n- Roll d10 + Aura [Spirit]; the target rolls to defend. Match or beat them and it hits.\n- Damage: 30 + your Spirit attack score, minus their Resistance [energy toughness].\n- On a hit the target is Immobilized [can't be moved until it spends a Move action].\n\n**Good to know:** You pay the Stamina even if you miss. The wax melts under extreme heat, and this needs the Doru Doru (Wax-Wax) Fruit. Ask the GM how fire and heat affect the wax in your case.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Doru Doru no Mi (Wax-Wax Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

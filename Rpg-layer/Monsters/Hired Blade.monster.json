@@ -1,0 +1,69 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-cd294112511f"
+  },
+  "haki": false,
+  "name": "Hired Blade",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/9d87d45f-9a01-4788-b7e1-434d3d880cfd",
+    "generation": {
+      "prompt": "A pair of nameless hired blades charge through a smoke-choked street, disciplined mercenaries moving in close formation and covering one another. Foreground fighter dominates in a dynamic low-angle three-quarter view, lunging with a broad, nicked cutlass raised to slash; sturdy build, weathered face, practical mismatched armor, dark coat, leather straps, and a plain scarf—no faction insignia. A second sellsword presses just behind, blade ready, both grim and focused rather than theatrical. Scattered sparks and grit kick up around their boots as they advance through a battered harbor district at night. Premium modern pirate-adventure anime illustration, controlled bold black ink linework, expressive faces, rich cel-shading, restrained painted transitions, tactile matte cloth, worn leather and scratched steel. Directional firelight catches the blades and armor against deep blue-black shadows; moody dark edges, subtle action streaks, cinematic depth, polished encounter-art finish.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 6,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Whisky Peak Agent.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights in a line and covers each other. Presses a wounded target. Withdraws in order when the pay is not worth it.",
+  "keywords": [
+    "generic",
+    "mercenary",
+    "sellsword",
+    "enforcer",
+    "hired blade"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 4,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "hired-blade-paid-for-cut",
+        "referenceId": "01a20de4-9979-77fd-8511-3b8c1c1492c4",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Nameless paid fighters found in any sea: mercenaries, a gang's enforcers, a merchant's guards. Better armed and steadier than a thug. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 2,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "slash"
+}

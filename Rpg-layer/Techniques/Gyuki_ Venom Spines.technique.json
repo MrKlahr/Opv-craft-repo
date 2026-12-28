@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019fa4ed-346c-743c-981c-21c59bac9afa"
+  },
+  "key": "gyuki-venom-spines",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Gyuki: Venom Spines",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f6f2cb86-053f-4eb7-abde-c982af5d3e5b"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 12 + 4 × personal Core Power + ceil(Attack / 2); Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 7 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nAfter the first hit, deal ceil(initial damage after mitigation / 3) again at the start of each of the target’s next three turns, ignoring mitigation for those ticks.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "ushi-ushi-no-mi-model-gyuki",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-96850b26461d",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "sapping-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "poison",
+  "description": "The legs fire, and what they leave in the wound keeps working.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The legs fire a long line of venomous spines, and what they leave in the wound keeps working after the strike.\n\n**How to use it:** Spend your Attack for the turn and 12 Stamina.\n\n**The details:**\n- Line 7 squares long from you, plus a circle 1 square around that line. Allies in the area get hit too.\n- Roll d10 + Aura; each target defends, you win ties.\n- Damage: 36 + half your Spirit attack score, minus their Resistance.\n- After the first hit, the target takes one-third of that damage again at the start of each of their next three turns — and those ticks ignore their resistance.\n\n**Good to know:** Stamina is paid even on a miss. Requires the Gyuki Fruit.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Ushi Ushi no Mi, Model: Gyuki. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

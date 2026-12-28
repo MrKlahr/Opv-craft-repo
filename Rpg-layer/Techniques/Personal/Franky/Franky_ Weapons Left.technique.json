@@ -1,0 +1,54 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-2a4a595d9c47"
+  },
+  "key": "franky-weapons-left",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Franky: Weapons Left",
+  "owner": {
+    "slug": "franky",
+    "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nChoose a target point within the range shown on the combat card.\n\nBlast: radius 1 space around the target point; allies in the area are affected.\n\nAmmunition: 3 uses a scene.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "ammunition-limit",
+      "rank": 1,
+      "stamina_reduction": 3
+    }
+  ],
+  "sources": [
+    {
+      "slug": "cyborg-body",
+      "referenceId": "01a1b667-e60f-7438-a24d-90f956f76cc2",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 13,
+  "damage_type": "crush",
+  "description": "Franky opens his left forearm and fires the cannonball built into it. Shown in Water 7.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Franky fires a cannonball from his left arm that bursts on the target and the space around it.\n\n**How to use it:** Spend your Attack for the turn and the Stamina shown on the sheet.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 80 + your Agility attack score, minus each target's Defense.\n- Choose a target point within the range shown on the combat card.\n- Blast: radius 1 space around the target point; allies in the area are affected.\n- Ammunition: 3 uses a scene.\n\n**Good to know:** 3 shots a scene. Allies in the blast are hit too. You pay the Stamina even on a miss.",
+  "requirements": "Franky's Cyborg Body; the learned row supplies personal Core Power.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 16,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Water 7), added 3 Dec 2026. Ammunition from the Cyborg Body Kit. Technique Level 17 (Core Power 13, Modifier levels 4), built for Franky at level 17 ([TB] 93 - Departure from Thriller Bark).",
+  "minimum_core_power": 1
+}

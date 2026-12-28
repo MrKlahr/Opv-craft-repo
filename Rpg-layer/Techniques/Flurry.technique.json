@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019f9e10-2b02-7609-850f-c833f7493da1"
+  },
+  "key": "flurry",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Flurry",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d7b17d5e-ee84-4156-ac36-5d9a51b296d7"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [
+    {
+      "slug": "brawlers-gloves",
+      "referenceId": "019f38fa-c30e-755c-b168-29fd7f908c46",
+      "fileTypeSlug": "equipment"
+    }
+  ],
+  "modifiers": [],
+  "core_power": 3,
+  "damage_type": "weapon",
+  "description": "You simply hit twice before they answer once. Damage comes from your fists or gauntlets.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You lash out with quick fists or gauntlets and hit twice before they answer once — fast, simple, relentless.\n\n**How to use it:** Spend your **Attack action** and 5 Stamina.\n\n**The details:**\n- Hits one enemy next to you.\n- Roll d10 + Agility; the target rolls to defend. Beat them to connect.\n- Damage: **30 + your Agility attack score** (Core Power 3), minus their Defense.\n\n**Good to know:** You pay Stamina even on a miss. Requires the equipment (fists or gauntlets) to actually be owned and usable.",
+  "source_page": 80,
+  "requirements": "Requires the stated equipment to be positively owned, accessible and usable.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. The flurry is one opposed Damage Technique per target, not an extra Attack Action or multiple full damage applications.",
+  "minimum_core_power": 1
+}

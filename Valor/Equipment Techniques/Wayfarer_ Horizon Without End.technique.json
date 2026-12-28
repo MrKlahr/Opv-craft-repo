@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "bc6be1be-00bb-5d3f-a939-f075ae82077d"
+  },
+  "key": "wayfarer-horizon-without-end",
+  "core": "ultimate-damage",
+  "mode": "technique",
+  "name": "Wayfarer: Horizon Without End",
+  "image": {
+    "generation": {
+      "prompt": "High-contrast stylized manga finisher illustration of the Wayfarer Horizon Without End technique in One Piece. A synced blade wielder releases a finishing cut whose emerald energy stretches forever past the horizon, the cleaved line receding into infinite distance, a full-swing finale. Against a pitch-black and charcoal void with explosive sumi-e black brush-ink splatter and jagged kinetic shockwave arcs, a single colossal burst of emerald wind arcs expands outward from the final slash. Ultra-bold black ink linework, dramatic chiaroscuro lighting, dark obsidian edges designed for an ability icon and widescreen banner.",
+      "status": "generating"
+    }
+  },
+  "effect": "Use one Attack Action for a single decisive physical cut against an adjacent target in the ordinary legal melee range. Oppose d10 + Dexterity with the legal defense. On a hit deal 80 + Agility Attack before Defense. Pay 8 Stamina after Synchronization Limit. This item Ultimate is normally usable once per scene and consumes its own item use, not a character Ultimate slot. Its name gives neither unlimited range nor an automatic result.",
+  "limits": [
+    {
+      "key": "synchronization-limit",
+      "rank": 5,
+      "condition": "Requires the functional Wayfarer instance with synchronization at least 5.",
+      "stamina_reduction": 10
+    }
+  ],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [
+    {
+      "slug": "wayfarer-ego-weapon-template",
+      "referenceId": "efae595b-f904-5c82-8c00-191fcaa1cf00",
+      "fileTypeSlug": "equipment"
+    }
+  ],
+  "modifiers": [],
+  "core_power": 7,
+  "damage_type": "weapon",
+  "description": "A Technique intrinsic to the noncanon Wayfarer Ego Weapon template. It becomes usable only through the actual wielded item and its synchronization.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A single devastating melee cut from the Wayfarer — the weapon's big finishing move.\n\n**How to use it:** Spend your Attack for the turn and 8 Stamina. It requires Synchronization 5 and is usable once per scene (it uses the item's own use, not your character's Ultimate slot).\n\n**The details:**\n- Hits one adjacent target (normal melee range).\n- Roll d10 + Dexterity; the target rolls to defend.\n- Damage: 80 + your [Agility] attack score, minus the target's Defense.\n\n**Good to know:** Its name does not give it unlimited range or a guaranteed hit. This is a big once-per-scene payoff, so save it for the right moment.",
+  "source_page": 119,
+  "requirements": "Intrinsic item access only. Wield the actual functional Wayfarer instance and meet synchronization 5. Item-granted access does not spend permanent PC TP or a personal Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Noncanon static Ego Weapon level-4 example. Authored Technique Level 7; Synchronization Limit rank 5 reduces Stamina by 10. Its item Core Power is the authored value, not a free player purchase. No additional Weapon Requirement discount is applied.",
+  "minimum_core_power": 7
+}

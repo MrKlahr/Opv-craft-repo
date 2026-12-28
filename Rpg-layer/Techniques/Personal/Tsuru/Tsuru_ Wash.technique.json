@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2c-708f-8dd7-48152ca0e056"
+  },
+  "key": "tsuru-wash",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Tsuru: Wash",
+  "owner": {
+    "slug": "tsuru",
+    "referenceId": "019fae64-58f5-7079-8f89-708006993162",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Intellect against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Mind + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 3 spaces away; can reach Flying targets.\n\nMultiple Targets: up to 3 different targets; never the same target twice.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    }
+  ],
+  "core_power": 12,
+  "damage_type": "water",
+  "description": "She takes the pirates by the arm and wrings them out like laundry.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A short-reach washing grab that hits two targets.\n\n**How to use it:** Spend your Attack for the turn and 30 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Intellect (Mind); each target rolls to defend. Match or beat them to hit.\n- Damage: 120 + your Mind attack score, minus each target's Resistance.\n- Ranged: targets up to 3 spaces away; can reach Flying targets.\n- Multiple Targets: up to 3 different targets; never the same target twice.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 12.",
+  "source_page": 94,
+  "requirements": "Tsuru must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 10,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,128 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-e78d-79d8-86f8-ddad71385544",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 18 - Baratie — the floating restaurant",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e015dd4b-f5c5-4f6c-b06c-11ec188097ab"
+  },
+  "causes": [
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 18 - Baratie — the floating restaurant; re-read Zeff, Vinsmoke Sanji, Patty, Carne and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "The Baratie remains operational or its actual changed condition is acknowledged."
+    },
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 18 - Baratie — the floating restaurant; re-read Zeff, Vinsmoke Sanji, Patty, Carne and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "Zeff, Sanji and the cooks are present only where their live records and real travel place them."
+    },
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 18 - Baratie — the floating restaurant; re-read Zeff, Vinsmoke Sanji, Patty, Carne and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "Any visiting crew reaches the restaurant through actual travel; the day does not bring the Straw Hats."
+    }
+  ],
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Acknowledge the existing restaurant and service. Resolve a visit only if it happens; do not rebuild a captured ship or send a departed Sanji back to work."
+    }
+  ],
+  "subject": {
+    "slug": "sanji",
+    "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+    "fileTypeSlug": "character"
+  },
+  "factions": [
+    {
+      "slug": "baratie-cooks",
+      "referenceId": "019fb48a-73f1-72dc-a7de-880cc9415d68",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "location": {
+    "slug": "baratie",
+    "referenceId": "01a19be5-a8e5-7304-9e76-0a6232babd61",
+    "fileTypeSlug": "ship"
+  },
+  "authority": "canon",
+  "start_day": 18,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The Straw Hats arrive at the sea restaurant Baratie, run by the legendary Chef Zeff. Sanji, the sous-chef with a fierce kick and fiercer principles, works here.",
+  "predecessor": {
+    "slug": "eb-14-the-going-merry",
+    "referenceId": "019f8b77-e777-7a40-b496-e3e6bf100840",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The Straw Hats arrive at the sea restaurant Baratie, run by the legendary Chef Zeff. Sanji, the sous-chef with a fierce kick and fiercer principles, works here.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 18,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Acknowledge the existing restaurant and service. Resolve a visit only if it happens; do not rebuild a captured ship or send a departed Sanji back to work. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "the-debt-that-keeps-sanji-ashore",
+      "referenceId": "01a01413-290e-7758-85fd-ef3d86ccef9a",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "description": "Canon: The Straw Hats arrive at the sea restaurant Baratie, run by the legendary Chef Zeff.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Baratie"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "eb-1-monkey-d-luffy-sets-sail-from-foosha-village",
+      "referenceId": "019f8b77-f833-70d8-a859-5dbd24154d3c",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sanji",
+      "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "zeff",
+      "referenceId": "019f1513-6415-7338-a301-d6ddc47020ac",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "patty",
+      "referenceId": "019f1513-6ecc-7aac-80a8-2b42a3548ba0",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "carne",
+      "referenceId": "019f1513-73d6-7eb4-a67a-a17504ee17c6",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

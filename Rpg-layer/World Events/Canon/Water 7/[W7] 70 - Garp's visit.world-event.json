@@ -1,0 +1,125 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7d-0073-7a00-b35e-69abbb52afa2",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[W7] 70 - Garp's visit",
+  "saga": "water-7",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/fa36be36-a89e-4686-912a-0c9a185acde0"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": {
+    "slug": "garp",
+    "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "water-7",
+    "referenceId": "019ec250-5c8d-7e90-a921-e89e32bef5d1",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 70,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Vice Admiral Monkey D. Garp (monkey-d-garp) visits Water 7. He reveals Luffy's father is Monkey D. Dragon, leader of the Revolutionary Army. Garp tests the crew with cannonballs but ultimately lets them sail. Forces: monkey-d-garp, monkey-d-luffy, marines.",
+  "predecessor": {
+    "slug": "w7-70-new-bounties-issued",
+    "referenceId": "019f8b7d-005f-7b14-88e0-bc43f679a40f",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Vice Admiral Monkey D. Garp (monkey-d-garp) visits Water 7. He reveals Luffy's father is Monkey D. Dragon, leader of the Revolutionary Army. Garp tests the crew with cannonballs but ultimately lets them sail. Forces: monkey-d-garp, monkey-d-luffy, marines.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 70,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Vice Admiral Monkey D. Garp visits Water 7.",
+  "world_changes": [
+    {
+      "change": "grows",
+      "character": {
+        "slug": "koby",
+        "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+        "fileTypeSlug": "character"
+      },
+      "level": 6,
+      "why": "Canon growth (Garp's visit).",
+      "moves": [
+        {
+          "technique": {
+            "slug": "soru-shave",
+            "referenceId": "019f3868-358f-7df4-add6-fee6d5a0b0e2",
+            "fileTypeSlug": "technique"
+          }
+        }
+      ]
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "helmeppo",
+        "referenceId": "019f058d-16f0-7154-a117-c4b755882530",
+        "fileTypeSlug": "character"
+      },
+      "level": 5,
+      "why": "Canon growth (Garp's visit)."
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "garp",
+        "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+        "fileTypeSlug": "character"
+      },
+      "to": "Water 7"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "koby",
+        "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+        "fileTypeSlug": "character"
+      },
+      "to": "Water 7"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "helmeppo",
+        "referenceId": "019f058d-16f0-7154-a117-c4b755882530",
+        "fileTypeSlug": "character"
+      },
+      "to": "Water 7"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "garp",
+      "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

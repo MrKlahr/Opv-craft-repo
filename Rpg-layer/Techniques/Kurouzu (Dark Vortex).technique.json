@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f501d-1b13-7b1c-9dad-d4f1992fddea"
+  },
+  "key": "kurouzu-dark-vortex",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Kurouzu (Dark Vortex)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3becbcfa-10aa-4578-b691-2e13dd772094"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nThe affected spaces become dark terrain for the battle; use normal visibility penalties, not disadvantage.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "yami-yami-no-mi-dark-dark-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-9960cfc2dd58",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "darkness-zone",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "crush",
+  "description": "Blackbeard extends his hand and a swirling vortex of darkness erupts from his palm, dragging the target toward him. On contact, the darkness nullifies Devil Fruit powers — Logias become tangible, Paramecias lose their abilities. On a hit, the pull drags the target into contact; a missed attack does not establish contact or suppress its Devil Fruit.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Blackbeard extends his hand and a swirling vortex of darkness bursts from his palm, dragging a target toward him — and if it touches, it can reach out to nullify their Devil Fruit power.\n\n**How to use it:** Spend your Attack action and 9 Stamina.\n\n**The details:**\n- Reach a target 4 squares away (ranged).\n- Roll d10 + Aura (Spirit); the target defends. You win ties.\n- On a hit, deal 35 + your Spirit attack score damage, minus their Resistance, and drag them into contact with you.\n- The dark spaces become dark terrain for the battle (normal visibility penalties, nothing harsher).\n\n**Good to know:** Only a hit establishes contact and lets you touch/threaten their power — a miss does neither. Pay the Stamina even on a miss. The darkness zone partly relies on the campaign to define how power-nullifying plays out.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Yami Yami no Mi (Dark-Dark Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

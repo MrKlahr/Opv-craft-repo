@@ -1,0 +1,142 @@
+{
+  "$craft": {
+    "referenceId": "019fa38e-eb8d-761f-959d-7d0763e5cc5a",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[WAN] 940 - The Nine Red Scabbards arrive",
+  "saga": "wano",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4a07970d-f514-4b66-a77c-1953fc7024d5"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "The Nine Red Scabbards arrive in Wano twenty years after being sent through time, activating their faction and availability."
+    }
+  ],
+  "subject": {
+    "slug": "kinemon",
+    "referenceId": "019f9f64-e39f-7609-b7ad-1b33c64de238",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "kuri",
+    "referenceId": "019f9f64-e39f-7609-b7ae-b8c5b5044822",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 940,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): On Day 1 these people are IN TRANSIT through time — not dead, not present, and not able to act. The faction must stay inactive until this fires. Kin'emon, Raizo, Kikunojo, Kawamatsu, Ashura Doji and Momonosuke all appear at this moment; Denjiro and Hiyori never left, and were already in Wano the whole time.",
+  "description": "Kouzuki Toki's fruit lands the Scabbards twenty years downstream of the execution they were thrown clear of. They arrive in a country that has spent two decades rotting.",
+  "source_notes": "Original story (canon, not this game): On Day 1 these people are IN TRANSIT through time — not dead, not present, and not able to act. The faction must stay inactive until this fires. Kin'emon, Raizo, Kikunojo, Kawamatsu, Ashura Doji and Momonosuke all appear at this moment; Denjiro and Hiyori never left, and were already in Wano the whole time.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 940,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "kinemon",
+        "referenceId": "019f9f64-e39f-7609-b7ad-1b33c64de238",
+        "fileTypeSlug": "character"
+      },
+      "to": "Wano Country"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "momonosuke",
+        "referenceId": "019f9f64-e39f-7609-b7ad-2a1526ab6d6f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Wano Country"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "zoro",
+        "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+        "fileTypeSlug": "character"
+      },
+      "to": "Wano Country"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "robin",
+        "referenceId": "019f33af-f53e-7868-bf13-a54cdf54d0b5",
+        "fileTypeSlug": "character"
+      },
+      "to": "Wano Country"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "usopp",
+        "referenceId": "019f139f-b33f-7bfc-aa8b-684d47d1f581",
+        "fileTypeSlug": "character"
+      },
+      "to": "Wano Country"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "franky",
+        "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+        "fileTypeSlug": "character"
+      },
+      "to": "Wano Country"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "law",
+        "referenceId": "019f9f64-e39f-7609-b7ad-aa29c00c09b0",
+        "fileTypeSlug": "character"
+      },
+      "to": "Wano Country"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "kinemon",
+      "referenceId": "019f9f64-e39f-7609-b7ad-1b33c64de238",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "kawamatsu",
+      "referenceId": "019f9f64-e39f-7609-b7ad-0ccae953711e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kikunojo",
+      "referenceId": "019f9f64-e39f-7609-b7ad-11c5146e17bc",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "momonosuke",
+      "referenceId": "019f9f64-e39f-7609-b7ad-2a1526ab6d6f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "raizo",
+      "referenceId": "019f9f64-e39f-7609-b7ad-6d1a91185962",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "nine-red-scabbards",
+      "referenceId": "019f9f64-e39f-7609-b7ad-fd9a35947086",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-7580-7704-a3b9-402cbc09efa8",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[DRE] 883 - Arrival at Dressrosa",
+  "saga": "dressrosa",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a46ce6f8-6072-46ed-9464-d24f2c6f6299"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 883,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): A kingdom of flowers, passion, dancing, and living toys. The dark secret: the toys were once people, erased from memory by Sugar's Hobi Hobi no Mi. The crew splits into factions to infiltrate. Forces: straw-hat-pirates, donquixote-doflamingo, seven-warlords-of-the-sea.",
+  "predecessor": {
+    "slug": "dre-882-departure-for-dressrosa",
+    "referenceId": "019f8b7c-421d-75bc-a7e8-06e6bad6b502",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): A kingdom of flowers, passion, dancing, and living toys. The dark secret: the toys were once people, erased from memory by Sugar's Hobi Hobi no Mi. The crew splits into factions to infiltrate. Forces: straw-hat-pirates, donquixote-doflamingo, seven-warlords-of-the-sea.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 883,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: A kingdom of flowers, passion, dancing, and living toys.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Dressrosa"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "dre-882-departure-for-dressrosa",
+      "referenceId": "019f8b7c-421d-75bc-a7e8-06e6bad6b502",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "sugar",
+      "referenceId": "019f9f64-e39f-7609-b7ad-a5193eb731d9",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "donquixote-family",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e9d76183339c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "seven-warlords-of-the-sea",
+      "referenceId": "019f3877-9116-7768-9d26-4e3c2c5cb694",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

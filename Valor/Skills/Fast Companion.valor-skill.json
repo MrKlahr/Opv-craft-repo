@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "a28c396f-70b8-5945-ad34-e2ac5993ab82"
+  },
+  "key": "fast-companion",
+  "name": "Fast Companion",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/49916c61-3ae4-45e2-b9bf-1500728104a1"
+  },
+  "action": "",
+  "effect": "Your Companion’s Move increases by 1. If you have multiple Companions, this applies to all of them.",
+  "season": 1,
+  "special": "You must have the Companion Skill to take this Skill.",
+  "category": "companion",
+  "level_up": "Your Companion’s Move increases by a further 1.",
+  "description": "Your Companion moves with great speed to assist you in battle.",
+  "plain_words": "**What it does:** Your companion(s) move faster across the battlefield.\n\n**How to use it:** Always on. No action or cost. Requires the Companion skill.\n\n**The details:**\n- Each of your companions' Move increases by 1. If you have several companions, it applies to all of them.\n\n**Good to know:** Upgradeable (quickly): each rank adds 1 more Move to your companions.",
+  "in_play": "Opens the Quick Summon Extra. GM's call: your Companions move 1 space more a rank.",
+  "progression": "Fast",
+  "source_page": 62,
+  "availability": "purchasable",
+  "initial_cost": 2,
+  "upgrade_cost": 1,
+  "prerequisites": "You must have the Companion Skill to take this Skill.",
+  "requires": {
+    "skills": [
+      {
+        "slug": "companion",
+        "referenceId": "2d0488a7-3199-5838-ad69-c4b06cac0aca",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": [],
+  "unlocks_modifiers": [
+    "quick-summon"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "019fbdd3-f600-7136-8081-d58bcc7b64b9"
+  },
+  "key": "goru-goru-gilded-guard",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Goru Goru: Gilded Guard",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/0307eaba-69fc-4051-b2d5-f0fc7670bff2"
+  },
+  "effect": "Support Action. Grant Iron Defense rank 1 for three rounds including activation. The purchased grants cost 4 SP, so personal Core Power must be at least 2. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "goru-goru-no-mi-gold-gold-fruit",
+      "referenceId": "019fbdd3-f600-7136-8082-026acf633f62",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 2,
+  "description": "Gold he has touched runs up over him as plate. It is not subtle and it is not meant to be.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Gold you've touched runs up over your body as plate — not subtle, and not meant to be — turning your skin into a tough golden shell.\n\n**How to use it:** Spend your Support for the turn and 3 Stamina.\n\n**The details:**\n- Grants **Iron Defense** rank 1 for 3 rounds, including the round you use it — you shrug off more physical punishment.\n- This Boost is self-only: it can only target you.\n\n**Good to know:** Requires the Gold-Gold Fruit. New Boosts replace old ones rather than stacking.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Goru Goru no Mi (Gold-Gold Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4f-408f-778e-a488-cf54167cfbe9"
+  },
+  "key": "kawamatsu-great-kappa-wave-cleave",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Kawamatsu: Great Kappa Wave Cleave",
+  "owner": {
+    "slug": "kawamatsu",
+    "referenceId": "019f9f64-e39f-7609-b7ad-0ccae953711e",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nLine: 12 spaces in a straight line; allies in the line are hit too.\n\nMultiple Targets: up to 3 different targets; never the same target twice.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "swordsman",
+      "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 4
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 22,
+  "damage_type": "water",
+  "description": "A sword stroke drags a wall of water across the battlefield.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A water slash that hits everything in a long line and knocks foes down.\n\n**How to use it:** Spend your Attack for the turn and 50 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Aura (Spirit); each target rolls to defend. Match or beat them to hit.\n- Damage: 200 + your Spirit attack score, minus each target's Resistance.\n- Line: 12 spaces in a straight line; allies in the line are hit too.\n- Multiple Targets: up to 3 different targets; never the same target twice.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 22.",
+  "source_page": 94,
+  "requirements": "Kawamatsu must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Core Power +3 keeps the same Technique level.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e3666e6f-d203-4474-9610-1950cef9e4ec"
+  }
+}

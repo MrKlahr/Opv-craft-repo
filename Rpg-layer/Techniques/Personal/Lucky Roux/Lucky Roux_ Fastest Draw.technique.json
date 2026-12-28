@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-f641-7599-a699-438b750db173"
+  },
+  "key": "lucky-roux-fastest-draw",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Lucky Roux: Fastest Draw",
+  "owner": {
+    "slug": "lucky-roux",
+    "referenceId": "019fae52-02c1-739a-a3cb-9949131d3731",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 8 spaces away; can reach Flying targets.\n\nAccurate: +2 to attack rolls.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 11,
+  "damage_type": "pierce",
+  "description": "Before anyone sees him move, Lucky Roux's pistol is smoking and a man is down.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A fast, accurate shot at range.\n\n**How to use it:** Spend your Attack for the turn and 30 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 112 + your Agility attack score, minus each target's Defense.\n- Ranged: targets up to 8 spaces away; can reach Flying targets.\n- Accurate: +2 to attack rolls.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 11.",
+  "source_page": 94,
+  "requirements": "Lucky Roux must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 10,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8300b6a1-157b-4893-941a-927003bb3e5e"
+  }
+}

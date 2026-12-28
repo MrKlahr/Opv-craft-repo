@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "019f0e41-ee04-7780-9281-d4d7cc922c68",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Flintlock Pistol (Second)",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/851e78ad-ef75-4df8-8722-293907ce908c"
+  },
+  "notes": "",
+  "value": 4500,
+  "origin": "",
+  "rarity": "common",
+  "weight": 3,
+  "category": "weapon",
+  "keywords": [
+    "finesse-weapon",
+    "firearm",
+    "gun",
+    "pistol",
+    "ranged"
+  ],
+  "valor_use": "This is the second real pistol from the same chest. Keep its load separate from its partner, ready it in an available hand, and use a learned shot with the stated complete ammunition. A spare loaded pistol can matter when the first is empty or unavailable.",
+  "item_level": 1,
+  "techniques": [
+    {
+      "slug": "aimed-shot",
+      "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "damage_type": "pierce",
+  "description": "The matching partner to the other flintlock. Blued steel barrel, dark hardwood grip — identical in every way. Found together in the boathouse sea chest. Well-maintained.",
+  "is_template": false,
+  "power_class": "ordinary",
+  "source_page": 117,
+  "skill_grants": [],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "flintlock",
+    "matched-partner",
+    "one-handed",
+    "sea-chest-provenance"
+  ],
+  "mechanical_notes": "Reviewed as ordinary equipment: no Skill package or SP budget. The stored level 1 is a schema placeholder, not a mechanical item level.\n\nThe matching partner has the same mundane performance as the first pistol; the pair should not manufacture two different power tiers.\n\nOwning both pistols grants no dual-wield action or cumulative attack bonus. Drawing, loading and firing use the actual combat/Technique rules. The linked Aimed Shot is still a purchased personal move rather than a free ability attached to this second copy.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "reload-limit"
+  ]
+}

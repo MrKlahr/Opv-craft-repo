@@ -1,0 +1,357 @@
+{
+  "$craft": {
+    "referenceId": "01a2286b-e7b7-763d-85f7-9315585a754a"
+  },
+  "name": "Magellan Seals Impel Down",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/43a6b8cc-21b2-4cd0-8976-e6faab535e76",
+    "generation": {
+      "status": "success",
+      "startedAt": "2026-11-29T17:56:56.585Z",
+      "finishedAt": "2026-11-29T17:57:04.638Z",
+      "prompt": "Impel Down, the Great Prison in the Calm Belt: a massive stone fortress rising from the sea with a giant gate, guarded by Sea Kings. Inside, a vertical cutaway of levels: crimson thorn forest, wild beast floor, boiling blood pool, freezing hell. Jailers in uniform, poison fumes, and a huge silhouetted warden with demon horns at the centre of the prison."
+    }
+  },
+  "hooks": [
+    {
+      "hook": "A prison convoy crosses the Tarai Current, and its guards say Level 6 lost another prisoner to the Head Jailer's sword.",
+      "source": "Stage 1 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: A prison convoy crosses the Tarai Current, and its guards say Level 6 lost another prisoner to the Head Jailer's sword."
+    },
+    {
+      "hook": "Magellan relieves his own Head Jailer and locks him in the deepest cell.",
+      "source": "Stage 2 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Magellan relieves his own Head Jailer and locks him in the deepest cell."
+    },
+    {
+      "hook": "Rumour on the Marine ships: a famous pirate captain has been taken to Impel Down to await execution.",
+      "source": "Stage 3 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Rumour on the Marine ships: a famous pirate captain has been taken to Impel Down to await execution."
+    },
+    {
+      "hook": "Alarms ring on every level at once: an intruder is inside the Great Prison.",
+      "source": "Stage 4 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Alarms ring on every level at once: an intruder is inside the Great Prison."
+    }
+  ],
+  "scale": "major-adventure",
+  "purpose": "conflict",
+  "truth": "GM-ONLY, START TO FINISH. The campaign starts at Day 1 in the East Blue. Canon brings Luffy into Impel Down on Day 124, and Teach into Level 6 on Day 118 of this world's calendar. Nobody has ever escaped.\n\n1 ORIGIN. Impel Down is the World Government's great prison, sunk in the Calm Belt and linked to Enies Lobby and Marineford by the Tarai Current. Its six levels are Crimson Hell, Wild Beast Hell, Starvation Hell, Blazing Hell, Freezing Hell and Eternal Hell, the last a level whose prisoners the world was told were executed. Chief Warden Magellan holds the unbroken record as a matter of personal honour; his Doku Doku no Mi poison has no cure inside the prison.\n\n2 THE ROT AT THE TOP (running at Day 1). Head Jailer Shiryu of the Rain kills prisoners for pleasure and has kept it deniable. Magellan is fair by his own lights and stops those who torture for fun. Deputy Warden Hannyabal wants Magellan's chair. Sadi commands the Jailer Beasts; Domino guards the entrance; Saldeath runs the Blue Gorillas.\n\n3 THE HIDDEN KINGDOM (standing at Day 1). Emporio Ivankov of the Revolutionary Army and Inazuma rule Newkama Land on Level 5.5, a hidden level dug between Freezing Hell and Eternal Hell. The wardens do not know it exists. Escapees who \"died\" in the freezing level live there.\n\n4 THE ETERNAL HELL (standing at Day 1). Level 6 holds Catarina Devon, Avalo Pizarro, Vasco Shot, Sanjuan Wolf and Byrnndi World, among others: old-era monsters the public believes dead. Teach plans to free them: he needs a Warlord seat to enter the prison as a guest (see Teach Waits For The Fruit). The Warlord seat is bought with a captive; the canon captive is Portgas D. Ace.\n\n5 WHERE IT STANDS NOW (Day 1). Shiryu is still Head Jailer. Crocodile, Jinbe, Ace, Buggy, Mr. 3 and Mr. 1 are free; none is a prisoner yet. The prison is full, quiet and sealed. Every future inmate arrives only by a real arrest.\n\n6 WHAT EACH SIDE WANTS AND IF NOBODY ACTS. Magellan wants no escape and no scandal. Shiryu wants to kill freely. Hannyabal wants the Warden's chair. Ivankov wants to wait out the Government and help those who earn it. Teach wants Level 6's prisoners for his crew. If nobody acts, Magellan finds Shiryu out and jails him in Level 6; Teach delivers Ace, gets his seat, and breaks into Level 6, leaving with Shiryu and four of the worst prisoners alive.\n\n7 POSSIBLE ENDINGS (listed, not decided): — an outside break-in reaches Level 6 and a mass breakout follows (canon Day 124–125: Luffy's raid, Ivankov's army, Bon Clay's sacrifice at the Gates of Justice); — Teach's break-in recruits the Level 6 prisoners (canon Day 118 here); — a break-in fails and the intruder becomes a prisoner; — Magellan's record holds and Hannyabal takes his chair after a scandal.",
+  "actors": [
+    {
+      "goal": "Keep the unbroken record: no escape, ever.",
+      "actor": {
+        "slug": "magellan",
+        "referenceId": "019f9f64-e39f-7609-b7ad-3fc734f80fb4",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Every level and its staff, but not Newkama Land.",
+      "limit": "His poison weakens him with stomach pain and he cannot leave his post for long; he is fair and stops torture.",
+      "assumes": "Any intruder can be cornered and poisoned.",
+      "current_plan": "Inspect the levels, flood the worst corridors with venom, and answer every alarm in person."
+    },
+    {
+      "goal": "Kill prisoners as he pleases and keep his post.",
+      "actor": {
+        "slug": "shiryu",
+        "referenceId": "019f9f64-e39f-7609-b7ad-9adac8c49788",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The lower levels and which prisoners are worth killing.",
+      "limit": "Magellan will jail him if his killings become proven.",
+      "assumes": "His massacres stay deniable.",
+      "current_plan": "Patrol the lower levels and kill where nobody sees."
+    },
+    {
+      "goal": "Take Magellan's chair.",
+      "actor": {
+        "slug": "hannyabal",
+        "referenceId": "019f9f64-e39f-7609-b7ac-e2683ce8a477",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The routines of Level 4 and the Warden's habits.",
+      "limit": "He is level 17 and loyal in a crisis.",
+      "assumes": "A scandal will make him Warden.",
+      "current_plan": "Oversee the furnace cells and wait for Magellan to fail."
+    },
+    {
+      "goal": "Keep Newkama Land hidden and free, and help those who earn it.",
+      "actor": {
+        "slug": "ivankov",
+        "referenceId": "019f9f64-e39f-7609-b7ac-ca4d96bb10d9",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Every secret passage of Level 5.5 and the prison's routines.",
+      "limit": "They are a prisoner; open revolt would bring Magellan down on Newkama Land.",
+      "assumes": "The Revolution will open the prison one day.",
+      "current_plan": "Rule Newkama Land and save prisoners who reach it."
+    },
+    {
+      "goal": "Free the worst prisoners of Level 6 to fill his crew.",
+      "actor": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      },
+      "knows": "That Level 6 holds old-era monsters and that a Warlord may enter as a guest.",
+      "limit": "He cannot enter before he holds a Warlord seat.",
+      "assumes": "Magellan cannot stop a man with two fruits.",
+      "current_plan": "Buy a seat with a captive, then walk into the prison while the Government looks elsewhere."
+    },
+    {
+      "goal": "Get out and take a kingdom of his own.",
+      "actor": {
+        "slug": "pizarro",
+        "referenceId": "019f9f64-e39f-7609-b7ac-7549ec5bef9f",
+        "fileTypeSlug": "character"
+      },
+      "knows": "His cell and what he can see of the guards.",
+      "limit": "He is chained in Level 6 in sea-stone.",
+      "assumes": "Someone will open the cells one day.",
+      "current_plan": "Wait in Level 6 for a jailer to make a mistake."
+    },
+    {
+      "goal": "Hold every prisoner until death or transfer.",
+      "actor": {
+        "slug": "impel-down-jailers",
+        "referenceId": "59a38b35-a532-5973-8605-02291ab3c211",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "The six levels, the Jailer Beasts and the alarm system.",
+      "limit": "They do not know Level 5.5 exists.",
+      "assumes": "Nobody gets out alive.",
+      "current_plan": "Run the levels and answer any alarm with beasts and Magellan."
+    }
+  ],
+  "places": [
+    {
+      "slug": "impel-down",
+      "referenceId": "019f2835-4bb3-75ac-a78e-4a78e44e1080",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "impel-down-entrance-and-administration",
+      "referenceId": "01a186a5-aa96-7e5c-81a1-7e6909dc9fcf",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "impel-down-level-4-blazing-hell",
+      "referenceId": "01a18695-59ff-742c-bb01-244e4fb83d43",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "impel-down-level-5-5-newkama-land",
+      "referenceId": "01a18695-5ab9-7b10-9663-4a340440a5a2",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "impel-down-level-6-eternal-hell",
+      "referenceId": "01a18695-5a20-76b8-a9d6-1ec8e1a05b2f",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "tarai-current",
+      "referenceId": "019f2834-2f9d-7138-b960-3f96f5e16ef4",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "premise": "Impel Down, the Great Prison under the Calm Belt, has never lost a prisoner while Chief Warden Magellan holds it. Its Head Jailer murders inmates, a revolutionary kingdom hides on Level 5.5, and Level 6 holds monsters Teach means to recruit once a Warlord seat lets him in.",
+  "factions": [
+    {
+      "slug": "impel-down-jailers",
+      "referenceId": "59a38b35-a532-5973-8605-02291ab3c211",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "revolutionary-army",
+      "referenceId": "019f9f64-e39f-7609-b7ae-019f10b397cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "blackbeard-pirates",
+      "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "The prison, Shiryu's office, Newkama Land and the Level 6 prisoners are standing facts at Day 1. Magellan is level 24 and Shiryu level 26; a crew on Impel Down pace (19) does not fight them head-on. Magellan's poison is a reason to flee or to find an antidote, not a fight to win. Level 5.5 is found only by being led there or by real search. Jinbe, Crocodile, Ace, Buggy, Mr. 3 and Mr. 1 become prisoners only after their own arrests in other Adventures; until then, do not place them here. Teach's break-in needs his Warlord seat first.\n\nStages are conditional milestones: completed baseline rows are not reapplied. Check each pending row’s own causes even if an independent earlier branch was invalidated. `progress` counts completed rows; it is not permission to execute a consequence. Preserve actual owners, witnesses and one-time transfers.\n\nAdventure actor rows are bounded starting models. Re-read current Character, Relationship and Fact Sheet for relevant knowledge; goals/assumptions do not reveal GM truth. The player controls any canon actor selected as PC.\n\nCHAIN: Part of one chain with Teach Waits For The Fruit and The Scaffold At Marineford — \"Ace's capture and the war\". Backer = the World Government's Warlord vacancy, which Teach buys with a captive (offstage). Middleman = Teach's seat, which lets him walk into the prison. Enforcers here = Magellan and the Impel Down Jailers. Victims = the inmates, Ace above all once he arrives. Keeper = Ivankov in Newkama Land. Keep the backer and the captive identical in all three. Monsters to use: Jailer Beast. No new Character, Location or Faction file is needed.",
+  "characters": [
+    {
+      "slug": "magellan",
+      "referenceId": "019f9f64-e39f-7609-b7ad-3fc734f80fb4",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "shiryu",
+      "referenceId": "019f9f64-e39f-7609-b7ad-9adac8c49788",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "hannyabal",
+      "referenceId": "019f9f64-e39f-7609-b7ac-e2683ce8a477",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sadi",
+      "referenceId": "cb35e6f7-988e-50db-969e-a1b0b1d5818d",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "domino",
+      "referenceId": "25e1a83e-b4a9-53c1-bfd4-96b2e79729e9",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "saldeath",
+      "referenceId": "569d9eb6-5417-59ed-a212-03f44d543db0",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "ivankov",
+      "referenceId": "019f9f64-e39f-7609-b7ac-ca4d96bb10d9",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "inazuma",
+      "referenceId": "bbd23200-1734-5c90-a6c6-11d2b2bd2a9a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "devon",
+      "referenceId": "019f9f64-e39f-7609-b7ac-9cc1fcdf22ee",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "pizarro",
+      "referenceId": "019f9f64-e39f-7609-b7ac-7549ec5bef9f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "vasco",
+      "referenceId": "019f9f64-e39f-7609-b7ad-b718a65fd43e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "wolf",
+      "referenceId": "019f9f64-e39f-7609-b7ad-82e242329075",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "byrnndi-world",
+      "referenceId": "019fb933-db16-7359-a8fd-8c2b4c6360f8",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "magellan",
+        "referenceId": "019f9f64-e39f-7609-b7ad-3fc734f80fb4",
+        "fileTypeSlug": "character"
+      },
+      "action": "Relieve Shiryu and imprison him in Level 6.",
+      "status": "prepared",
+      "condition": "Shiryu's killings are actually proven to Magellan by a witness, a record or a body he cannot excuse.",
+      "consequence": "Record Shiryu as a Level 6 prisoner. Hannyabal does not get a new post from this."
+    },
+    {
+      "actor": {
+        "slug": "impel-down-jailers",
+        "referenceId": "59a38b35-a532-5973-8605-02291ab3c211",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Receive a high-value prisoner for public execution.",
+      "status": "prepared",
+      "condition": "A real captive is actually delivered to the Government, such as Ace after Banaro.",
+      "consequence": "Record the prisoner and his level. The transfer to Marineford follows the execution order."
+    },
+    {
+      "actor": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      },
+      "action": "Enter as a Warlord, break into Level 6 and recruit its prisoners.",
+      "status": "prepared",
+      "condition": "Teach actually holds a Warlord seat and reaches the prison while the guard is drawn off.",
+      "consequence": "Record who leaves with him. In canon, Shiryu, Devon, Pizarro, Vasco and Wolf join him and Byrnndi World goes free."
+    },
+    {
+      "actor": {
+        "slug": "magellan",
+        "referenceId": "019f9f64-e39f-7609-b7ad-3fc734f80fb4",
+        "fileTypeSlug": "character"
+      },
+      "action": "Hunt and poison any intruder on any level.",
+      "status": "prepared",
+      "condition": "An intruder is actually detected inside the prison.",
+      "consequence": "Record who is poisoned and who escapes. Only Ivankov's hormones save a man from Magellan's poison."
+    },
+    {
+      "actor": {
+        "slug": "ivankov",
+        "referenceId": "019f9f64-e39f-7609-b7ac-ca4d96bb10d9",
+        "fileTypeSlug": "character"
+      },
+      "action": "Lead the Newkama prisoners in a breakout to the Gates of Justice.",
+      "status": "prepared",
+      "condition": "Someone Ivankov trusts actually reaches Level 5.5 and a breakout has a chance.",
+      "consequence": "Record who escapes and who is left behind. The gates open only if someone controls them from inside."
+    }
+  ],
+  "canon_events": [
+    {
+      "slug": "sw-118-impel-down-level-6-breaks-open",
+      "referenceId": "019fa38e-eb8d-761f-959d-78d522277328",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-124-infiltration-of-impel-down",
+      "referenceId": "019f8b7c-d388-7a9c-aeda-e54fb9161d5b",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-124-level-by-level-allies-from-the-past",
+      "referenceId": "019f8b7c-d390-7578-9c08-161a5f260ee3",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-124-level-6-ace-is-gone-jinbe-and-crocodile",
+      "referenceId": "019f8b7c-d787-7060-bff1-3022a0d51338",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-bon-clays-sacrifice",
+      "referenceId": "019f8b7c-d792-7df0-91e1-9e3ab68eabe1",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-escape-from-impel-down",
+      "referenceId": "019f8b7c-d79c-7ac8-967b-d87d1233f9be",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "description": "Magellan holds Impel Down's record while a killer jailer, a hidden kingdom and Teach's plan for Level 6 threaten it.",
+  "campaign_connection": "Impel Down is where the Government sends anyone it truly wants gone. A crew enters it to save a captive, as a captive itself, or never.",
+  "status": "developing",
+  "canon_relation": "canon",
+  "visibility": "open",
+  "opened_day": 1,
+  "last_changed_day": 1,
+  "source_kind": "authored",
+  "consequences": [
+    "Record Shiryu as a Level 6 prisoner. Hannyabal does not get a new post from this.",
+    "Record the prisoner and his level. The transfer to Marineford follows the execution order.",
+    "Record who leaves with him. In canon, Shiryu, Devon, Pizarro, Vasco and Wolf join him and Byrnndi World goes free.",
+    "Record who is poisoned and who escapes. Only Ivankov's hormones save a man from Magellan's poison.",
+    "Record who escapes and who is left behind. The gates open only if someone controls them from inside."
+  ]
+}

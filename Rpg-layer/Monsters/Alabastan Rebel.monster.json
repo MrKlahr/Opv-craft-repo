@@ -1,0 +1,89 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-224f138fe37e"
+  },
+  "name": "Alabastan Rebel",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/dd93efdb-7e5b-4dec-891a-6cdf053601ce"
+  },
+  "level": 3,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights with conviction and no training. Will not attack civilians and is horrified when it happens anyway.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "alabastan-rebel-rifle-butt-rush",
+        "referenceId": "01a1f047-603f-77a8-a5cd-19d7b910188e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A farmer, trader or well-digger from a town that has had no rain in three years, carrying a rifle he was given for free by someone he never met.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce",
+  "members": [
+    {
+      "npc": {
+        "slug": "okame",
+        "referenceId": "01a2367e-7500-71a8-9cf5-af9b1cd922a2",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Okame",
+      "note": "Skinny Sand-Sand Clan rebel with a large sword on her back; quiet and brave."
+    },
+    {
+      "npc": {
+        "slug": "natto",
+        "referenceId": "01a2367e-7500-71a8-9cf5-72ce3f299f4a",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Natto",
+      "note": "Sand-Sand Clan rebel in sunglasses; stubborn, risks his life for Koza's cause."
+    }
+  ],
+  "home": [
+    {
+      "slug": "alabasta",
+      "referenceId": "019f2315-9c8f-7f84-aedd-21a60fb34520",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "yuba",
+      "referenceId": "019f2318-d497-71dc-bf1a-296e2c3c5871",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

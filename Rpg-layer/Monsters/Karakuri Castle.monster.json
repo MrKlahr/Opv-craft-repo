@@ -1,0 +1,187 @@
+{
+  "$craft": {
+    "referenceId": "019fbda8-9c38-77ab-bfec-e32a9910e3f1"
+  },
+  "name": "Karakuri Castle",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1905442f-abf3-4794-af65-3f107c53fe4a"
+  },
+  "level": 12,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "interrupt-attack",
+        "referenceId": "93dc2a3c-f521-5404-9979-322a708fa0f1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "darksight",
+        "referenceId": "c094d7e7-2309-50e5-931c-7e0a80c8eea1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "expanded-reach",
+        "referenceId": "bc2a7d9b-a2e7-50c1-a288-bed8c5c55209",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "A mechanical fortress operated by Ratchet, represented by one Master participant. Establish its Increased Size 4 footprint on the board: center plus four rings, with printed restrictions on fitting and squeezing. It gains +4 to attack rolls, -4 to Defense rolls and +8 to its critical-hit margin from Size. Expanded Reach extends Zone of Control one further space beyond its occupied footprint. Apply the separate Master +1 attack-roll bonus, two Attack Actions and +2 round-end Valor. Unmovable 4 reduces forced movement by 8. Use the calculated Move, Health, Defense and Resistance, not the retired finesse/wits/will scale or a legacy 300-HP total.\n\nBattlement Volley pressures a visible area at range; Battering Fist spends both an Attack and the available Move Action to drive enemies aside. Groundbreaking Stomp makes actual Rough Terrain and damages objects under Destruction. Emergency Bulkhead is a paid breakable Barrier, not a sealed invulnerability phase. A Counterattack must first consume an Attack Action to prepare a particular Damage Technique; Interrupt Attack 4 can expend that preparation against movement through its Zone of Control. No turret has its own unpurchased turn.\n\nThe operator is an alternative encounter objective. Establish Ratchet's real position, viable entrances, cover and route to the controls. Reaching, removing, persuading or disabling the operator needs the appropriate actual actions, rolls and prerequisites. Success can stop the machine before its Health is exhausted. Electrical or mechanism-targeting methods can exploit the fiction, lower energy absorption, exposed machinery and declared Challenge objectives, but no undeclared elemental multiplier or blanket immunity to blades and bullets applies. At 0 Health the castle is Incapacitated normally; it does not continue acting because the operator is still seated. Breaking its machinery, surrender or evacuation can also resolve the fight.",
+  "keywords": [],
+  "npc_type": "master",
+  "attributes": {
+    "guts": 27,
+    "mind": 9,
+    "spirit": 9,
+    "agility": 10,
+    "strength": 27
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "karakuri-castle-battering-fist",
+        "referenceId": "35b4c913-d43d-531e-bb93-e4d65d3e7199",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "karakuri-castle-battlement-volley",
+        "referenceId": "fd3d9a93-043d-58b9-882e-8f9a47fc2d67",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "karakuri-castle-groundbreaking-stomp",
+        "referenceId": "3cbc8da3-cad2-5640-9b3e-f5c36f7abeb2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "karakuri-castle-emergency-bulkhead",
+        "referenceId": "3ecfb064-1b45-5210-ad0d-66663ac71e45",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Legendary",
+  "description": "Dr. Ratchet's mechanical castle, which is a machine before it is a building. Its purpose is not defence. Ratchet uses it to seize control of the island's giant turtle, and through the turtle, much more than the island.",
+  "disposition": "It has none. It is a machine with a man inside it, and everything it wants is Ratchet's. Fighting it is not a negotiation and there is nobody in it to reason with except the operator — who can be reasoned with, badly, and is the only thing here that can be.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking. Boss build completed with individually purchased size, tactics and signature Techniques. Full NPC package and actual scenario objectives replace retired numerical behavior notes. Unspent SP/TP remain available; the encounter is not automatically escalated to spend them.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "mecha-island",
+      "referenceId": "01a19d31-71f1-75ec-9807-b7924348f7da",
+      "fileTypeSlug": "ship"
+    }
+  ]
+}

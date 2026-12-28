@@ -1,0 +1,272 @@
+{
+  "fileTypeId": "01a24202-ab7d-7454-9291-45f0991786b3",
+  "slug": "script-memory",
+  "name": "Script Memory",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "a72d7616-b433-e5a3-67d6-daa6041a4b7c",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "jobs": {
+        "type": "object",
+        "title": "Jobs",
+        "description": "Scripts' unfinished batches, one value per script, kept between run_again steps. Written and read by scripts only."
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "fight": {
+        "type": "object",
+        "title": "Fight",
+        "description": "Reserved for the fight scripts' receipts and cache (refactor step 4). Written and read by scripts only."
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "marks": {
+        "type": "object",
+        "title": "Marks",
+        "description": "Scripts' own marks (Dossier given, Landfall due, Sheets due, Episode watch, World offer). Written and read by scripts only."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "body": {
+        "type": "Card",
+        "props": {
+          "centered": false,
+          "maxWidth": "full"
+        },
+        "children": [
+          "body-stack"
+        ]
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "subtitle": {
+            "$state": "/description"
+          },
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "body"
+        ]
+      },
+      "body-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-text",
+          "marks-section",
+          "jobs-section",
+          "fight-section"
+        ]
+      },
+      "jobs-stats": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 2,
+          "color": null,
+          "items": {
+            "$state": "/_jobsEntries"
+          },
+          "bgColor": null
+        },
+        "children": []
+      },
+      "fight-stats": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 2,
+          "color": null,
+          "items": {
+            "$state": "/_fightEntries"
+          },
+          "bgColor": null
+        },
+        "children": []
+      },
+      "marks-stats": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 2,
+          "color": null,
+          "items": {
+            "$state": "/_marksEntries"
+          },
+          "bgColor": null
+        },
+        "children": []
+      },
+      "jobs-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Jobs",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "jobs-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/jobs"
+        },
+        "children": [
+          "jobs-heading",
+          "jobs-stats"
+        ]
+      },
+      "fight-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Fight",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "fight-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/fight"
+        },
+        "children": [
+          "fight-heading",
+          "fight-stats"
+        ]
+      },
+      "marks-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Marks",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "marks-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/marks"
+        },
+        "children": [
+          "marks-heading",
+          "marks-stats"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": null,
+  "showCoverImage": false,
+  "creationFlow": null
+}

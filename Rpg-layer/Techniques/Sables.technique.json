@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f33b2-ad74-7738-af2a-640983bdace2"
+  },
+  "key": "sables",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Sables",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/df037709-1dd1-4a38-a823-5c3b2c1cd48b"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nRange: 4 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "suna-suna-no-mi-sand-sand-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-70e4534a902e",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "earth",
+  "description": "Crocodile summons a raging sandstorm that tears through a wide area. The sand is dense enough to strip paint from walls and flesh from bone. Targets caught in the storm take damage and are blinded until they escape or the storm passes.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You whip up a roaring sandstorm from up to 4 squares away that strips and tears everything in a wide area — Crocodile's classic.\n\n**How to use it:** Costs your Attack for the turn and Stamina.\n\n**The details:**\n- Roll d10 + Aura; each target rolls to defend.\n- Hits a 1-square blast radius around the point — everyone there, including any friends.\n- Damage = 35 + your Spirit attack score, minus each target's Resistance.\n\n**Good to know:** The fluff describes targets blinded until they escape; if that matters in your game, ask the GM how it's handled on the map. Requires the Suna Suna no Mi. Pay Stamina even on a miss.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Suna Suna no Mi (Sand-Sand Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

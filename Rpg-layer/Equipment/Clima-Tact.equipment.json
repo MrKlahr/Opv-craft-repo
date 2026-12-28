@@ -1,0 +1,77 @@
+{
+  "$craft": {
+    "referenceId": "01a20af3-f795-74ad-93d9-3981c744b14e"
+  },
+  "name": "Clima-Tact",
+  "slot": "weapon",
+  "notes": "Usopp builds it for Nami on the voyage to Alabasta. The canon clock gives it to her, equipped, when [PAR] 50 - The battle for Alubarna happens. Until then she has no weather Techniques. If the story hands it over earlier or later, add it to her inventory and set it as her equipped weapon.",
+  "value": 0,
+  "origin": "Built by Usopp for Nami, from her own request for a weapon she could fight with.",
+  "rarity": "rare",
+  "weight": 1.5,
+  "category": "weapon",
+  "keywords": [
+    "staff",
+    "weather",
+    "nami",
+    "usopp",
+    "unique"
+  ],
+  "seastone": false,
+  "valor_use": "Three blue rods that join into a staff. Each end breathes a different bubble: Heat Ball, Cool Ball, Thunder Ball. Combined, they make small weather on demand. While Nami wields it, its Tempo Techniques are on her sheet.",
+  "armor_form": "none",
+  "armor_type": "none",
+  "item_level": 1,
+  "techniques": [],
+  "two_handed": true,
+  "damage_type": "crush",
+  "description": "A three-section blue staff, light enough to twirl. One rod breathes warm air, one cold, one a crackling ball of charge. Usopp built it as a party trick with a few real functions hidden inside, and Nami found the weather in it within one fight.",
+  "is_template": false,
+  "power_class": "ordinary",
+  "weapon_form": "none",
+  "skill_grants": [],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "staff",
+    "weather-tool",
+    "three-section"
+  ],
+  "mechanical_notes": "Canon item (24 Nov 2026). Ordinary power class: no Skill package. Its power is the Tempo Techniques in wielder_techniques, which reach the wielder's sheet only while it is equipped and working. Later versions (Perfect Clima-Tact, Sorcery Clima-Tact) are separate items with stronger entries.",
+  "current_form_kind": "item",
+  "wielder_techniques": [
+    {
+      "technique": {
+        "slug": "nami-thunderbolt-tempo",
+        "referenceId": "01a20af3-f795-74ad-93d9-45a4eee9c8a2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4
+    },
+    {
+      "technique": {
+        "slug": "nami-cyclone-tempo",
+        "referenceId": "01a20af3-f795-74ad-93d9-3d8a09685d4f",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4
+    },
+    {
+      "ultimate": true,
+      "technique": {
+        "slug": "nami-thunder-lance-tempo",
+        "referenceId": "01a20af3-f795-74ad-93d9-42af7c7947a9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5
+    }
+  ],
+  "unlocks_damage_types": [
+    "lightning",
+    "wind",
+    "water"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6ff6f018-cab7-46e8-b343-57982af9e801"
+  }
+}

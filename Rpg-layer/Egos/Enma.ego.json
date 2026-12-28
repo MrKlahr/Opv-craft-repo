@@ -1,0 +1,192 @@
+{
+  "$craft": {
+    "referenceId": "a42f7822-dd8e-5829-bbab-c605a59e150b"
+  },
+  "name": "Enma",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Katana",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ac772d4a-03a3-453b-b228-85cb0f8a7736"
+      },
+      "awakened": true,
+      "appearance": "A long Great Grade katana in plain dark fittings.",
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-enma",
+        "referenceId": "01a1e485-be68-76c8-8d09-2c6ab52e1bf5",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A tall woman in a lilac kimono embroidered with wisteria and a gold obi, with long teal-green hair pinned with gold flowers, sharp blue eyes and a faint, testing smile. She holds her own sheathed sword with its purple hilt. A faint dark aura rolls off her like heat; she speaks little, judges much and smiles only at someone strong enough to master her.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ac772d4a-03a3-453b-b228-85cb0f8a7736",
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a8888109-4c9b-445e-8f02-ae5a4058f851"
+  },
+  "notes": "",
+  "value": 0,
+  "origin": "",
+  "rarity": "epic",
+  "weight": 4,
+  "category": "weapon",
+  "ego_goal": "Measure whoever holds it: drink their Haki until they control it, and serve fully only a wielder strong enough to make it stop.",
+  "keywords": [
+    "great-grade",
+    "wano",
+    "named-blade",
+    "power-weapon",
+    "ego",
+    "living-item"
+  ],
+  "valor_use": "An Ego blade. At synchronization 0-2 it grants its Minor profile (Physical Attacker 3, Danger Sense). At 3-5 the complete Major profile replaces it (Physical Attacker 3, Great Accuracy, Powerful Blow, Resistant). Its own Techniques unlock at synchronization 1, 2 and 4, and its Ultimate at 5.",
+  "appearance": "A long Great Grade katana in plain dark fittings. When Haki runs through it the blade seems to breathe, and a dark flame-like sheen rolls along the edge.",
+  "base_level": 15,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 15,
+  "techniques": [],
+  "two_handed": false,
+  "active_form": "item",
+  "damage_type": "slash",
+  "description": "A Great Grade blade that takes more Haki than its wielder means to give — it draws until there is nothing left, and stops only when told. It is the sword that put a scar into Kaido, and the only one that ever has. Wano keeps it because nobody in Wano is willing to be the one who lost it.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 117,
+  "weapon_form": "rending-strike",
+  "communicates": "feelings",
+  "skill_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "Never speaks. The wielder feels it as a hungry current pulling Haki out through the arm, a weight that grows when they resist, and a sudden quiet obedience once they master it. A blade that has decided it likes you.",
+  "ego_techniques": [
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "synchronization": 1
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "synchronization": 2
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "synchronization": 4
+    },
+    {
+      "ultimate": true,
+      "technique": {
+        "slug": "enma-devouring-flame-cut",
+        "referenceId": "01a1f04f-761a-740c-8f30-8248993a9578",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "weapon",
+  "ego_flaw_grants": [],
+  "ego_personality": "Proud, demanding and testing. Enma takes as much as its wielder lets it, and it respects only someone strong enough to make it stop. Once mastered, it is fiercely loyal.",
+  "ego_major_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "powerful-blow",
+        "referenceId": "9b3047ef-34be-5dbe-893c-f73f2b32f450",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "great-grade",
+    "demanding-blade",
+    "haki-dependent-fiction",
+    "heavy-cutting"
+  ],
+  "mechanical_notes": "Campaign Valor Ego adaptation, not official statistics. Ego level 15: Minor 15/15 SP, Major 30/30 SP.\n\nEnma's will is a FEELING, never words: it drains Haki on its own and stops only when its wielder makes it. That is what synchronization measures here. Synchronization rises only through on-screen mastery of that pull (Zoro learning to stop it), never through a roll or payment alone. The drain is felt and described; it does not silently spend the wielder's Stamina or override a player's choice. Only one Skill package is active at a time (this item or a Boost); its intrinsic Techniques stay usable while it is equipped, functional, unsuppressed and synchronized.",
+  "blade_grade": "great",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

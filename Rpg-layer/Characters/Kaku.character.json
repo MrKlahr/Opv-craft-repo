@@ -1,0 +1,643 @@
+{
+  "$craft": {
+    "referenceId": "019f386a-2fbd-78dc-88f3-aad1a7b45e21"
+  },
+  "hp": 510,
+  "name": "Kaku",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To master every fighting style he encounters. Kaku is a collector of techniques — he studies opponents like a swordsman studies blades, always adding to his repertoire.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Faultless courtesy to targets — apologizes for the inconvenience before attacking, giving away the initiative"
+    },
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid Giraffe form",
+      "awakened": false,
+      "form_file": {
+        "slug": "hybrid-giraffe-form-kaku",
+        "referenceId": "01a1e485-a07f-71b3-8030-a835de51fdac",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full giraffe",
+      "awakened": false,
+      "form_file": {
+        "slug": "full-giraffe-kaku",
+        "referenceId": "01a1e485-a0ab-7105-8287-b371f52833e2",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/2a35ec85-7336-498f-b221-49721711b889",
+    "focalPoint": {
+      "x": 0.5080065353810771,
+      "y": 0.003538200743650379
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/85392b64-a1d8-4ab9-86f5-0acb5e1e1356"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5a37cc93-6ca1-403f-8f87-b2bc24bc05e5"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/30925641-dd63-420f-bce6-6ba5e3f16cd5"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6e479af4-97ba-4f61-a10b-431dae8a0365"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a7e01b97-4027-45b7-83c0-332f7470a492"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/aea2f656-1700-4780-9451-a62962f0da7d"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/247db529-78b9-46b3-bd95-87136b5c05d6"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/26905d61-bce2-4e90-aef6-7576e06eddf8"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/fe9167ca-ddf0-4868-9c1f-bd28ef1c27fa"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/71ad1fd0-de47-4078-9947-b01ffc731ca7"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6bd078f3-8329-4917-b336-ecaca1fbe83d"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6eb6fac1-0ea4-43c6-90d7-00bee1615925"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/267b54cb-d4f9-41df-b7cb-6d9f03259294"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/649fc0ed-e731-4e41-964b-0c3201e65ec1"
+  },
+  "level": 17,
+  "notes": "",
+  "valor": 0,
+  "voice": "78a495fdbb39",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Stealth"
+    }
+  ],
+  "traits": [
+    "Rokushiki — all six techniques",
+    "Yontoryu (Four-Sword Style) — dual swords plus both legs as blades",
+    "Tekkai: Mushikaku — mobile Iron Body",
+    "Shipwright skills — five years at Galley-La Dock One",
+    "Rapid technique analysis — can identify and counter fighting styles mid-combat"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 300000,
+    "currency": "Beri"
+  },
+  "epithet": "Mountain Wind",
+  "profile": {
+    "origin": "Unknown (recruited into Cipher Pol as a child)",
+    "heightCm": 193,
+    "weightKg": 78,
+    "birth_year": 1497
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "rokushiki",
+      "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "swordsman",
+      "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 154,
+  "equipped": {
+    "worn": {
+      "slug": "cipher-pol-black-suit",
+      "referenceId": "019fb390-3eea-7614-a509-5b8463337bad",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "katana",
+      "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "keywords": [
+    "cp9",
+    "cipher-pol",
+    "world-government",
+    "rokushiki",
+    "zoan",
+    "giraffe",
+    "swordsman",
+    "galley-la"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "katana",
+        "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "cipher-pol-black-suit",
+        "referenceId": "019fb390-3eea-7614-a509-5b8463337bad",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Five years into an undercover posting as a Galley-La foreman at Dock One, doing the shipwright's job well and waiting on the orders that will end the assignment.",
+  "appearance": "A tall, lanky man with a long, square nose. At Dock One he wears the Galley-La work uniform. He moves lightly and jokes about his nose when a crewmate brings it up.",
+  "attributes": {
+    "guts": 12,
+    "mind": 13,
+    "spirit": 11,
+    "agility": 24,
+    "strength": 13
+  },
+  "background": "Cipher Pol recruited Kaku for his swordsmanship. He has spent five years undercover at Dock One as a Galley-La shipwright. He takes pride in the work and has earned the other foremen's trust. When CP9 gives the order, he will put the mission first.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "rankyaku-amane-dachi-rainy-day-slash",
+        "referenceId": "019f3868-b10b-7d40-8cfc-546352bdf29f",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 19,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "shigan-finger-pistol",
+        "referenceId": "019f3868-42fc-7dc8-9d6b-1e7ee0fe556b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "soru-shave",
+        "referenceId": "019f3868-358f-7df4-add6-fee6d5a0b0e2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "rankyaku-tempest-kick",
+        "referenceId": "019f3868-5489-7db8-ba95-82f64f361f28",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 19,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "kami-e-paper-art",
+        "referenceId": "019f3868-5f90-7994-ac22-27d2c11145d1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "tekkai-iron-body",
+        "referenceId": "019f3868-6dd8-7460-b14b-ae324df5885e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 16,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "kaku-kirin-hoko",
+        "referenceId": "01a1ea4b-6d2b-75a4-833d-37ba9e4cd385",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 3
+    }
+  ],
+  "active_form": "base",
+  "description": "An undercover CP9 agent and one of Galley-La's foremen at Dock One. Kaku can judge a ship's condition from the way its timbers sit, and uses the same eye to read an opponent's stance. He fights with two swords and uses Rankyaku to strike with both legs.",
+  "factionTies": [
+    {
+      "slug": "galley-la-company",
+      "referenceId": "019f75da-ac2d-7990-a9e1-4bb92b81f86b",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "The most approachable of the CP9 agents. Kaku is quick to smile, quicker to crack a joke about his own nose, and genuinely enjoys the craft of shipbuilding. This is not a mask — Kaku is naturally warm and curious. But it coexists with a cold professionalism that allows him to switch from friendly colleague to executioner in a heartbeat. He will apologize to a target for the inconvenience before snapping their neck.\n\nKaku has lived modestly on a shipwright's salary for five years and found it perfectly adequate. Wealth holds no appeal — only skill.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "boss",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "Fellow agent and leader of the mission",
+      "fear": 2,
+      "name": "Lucci",
+      "trust": 4,
+      "person": {
+        "slug": "lucci",
+        "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Kaku follows Lucci's lead and knows what he is.",
+      "history": [
+        "They have worked the Galley-La docks together for five years."
+      ],
+      "respect": 5,
+      "affection": 2,
+      "obligation": 3
+    },
+    {
+      "bond": "The foreman who thinks him a friend",
+      "fear": 0,
+      "name": "Paulie",
+      "trust": 1,
+      "person": {
+        "slug": "paulie",
+        "referenceId": "019f75de-a520-7204-8b49-09fd3cb6e30f",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Kaku has come to like Paulie and will not let that stop him.",
+      "history": [
+        "They have worked side by side at Dock One for five years."
+      ],
+      "respect": 3,
+      "affection": 3,
+      "obligation": 1
+    },
+    {
+      "bond": "Target he works beside",
+      "fear": 0,
+      "name": "Iceburg",
+      "trust": 0,
+      "person": {
+        "slug": "iceburg",
+        "referenceId": "019f75dd-c54d-707c-bf51-9ce9d28f885a",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Kaku respects Iceburg and reports on him anyway.",
+      "history": [
+        "He joined Galley-La to find the Pluton blueprints."
+      ],
+      "respect": 4,
+      "affection": 2,
+      "obligation": 1
+    }
+  ],
+  "speech_manner": "Warm and conversational, with a ready laugh — he talks like a coworker catching up over lunch, relaxed and disarming. When the mission goes active the warmth doesn't vanish; it simply becomes irrelevant, and he can deliver a death sentence in the same tone he'd use to discuss weather.",
+  "condition_note": "Fit, cheerful, and lethally unbothered.",
+  "primaryFaction": {
+    "slug": "cipher-pol",
+    "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
+    "fileTypeSlug": "faction"
+  },
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "rokushiki",
+        "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+        "fileTypeSlug": "kit"
+      },
+      "unlocked_day": "1",
+      "milestone_note": "Day 1: full Six Powers user, Geppou included; no Rokuogan in canon."
+    },
+    {
+      "tier": 2,
+      "source": {
+        "slug": "swordsman",
+        "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 17: tier 2), 3 Dec 2026."
+    }
+  ],
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eea-7614-a509-5b8463337bad",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "cipher-pol-black-suit",
+      "referenceId": "019fb390-3eea-7614-a509-5b8463337bad",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "proficiency",
+          "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": "Stealth"
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "links": {
+    "files": [
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "lack-of-control",
+        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "swift-step",
+        "referenceId": "6318c2b0-addb-5612-a2bc-9c5bf37b14d4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1akcjk5.32"
+  },
+  "rank_held": "CP9 Agent"
+}

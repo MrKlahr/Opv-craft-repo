@@ -1,0 +1,95 @@
+{
+  "$craft": {
+    "referenceId": "01a217e9-a5cb-7333-b2cd-acb2f54d08ad"
+  },
+  "haki": false,
+  "home": [
+    {
+      "slug": "drum-island",
+      "referenceId": "019ec250-45d7-7700-916c-1bdc8233d55c",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "name": "Lapahn",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/04eebbfc-e393-429d-8f41-30c82094e824",
+    "generation": {
+      "prompt": "A bear-sized white carnivorous rabbit mid-leap, claws bared and fangs showing, two more sprinting behind it across Drum Island's snowfield as a wall of snow breaks loose.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.784Z",
+      "finishedAt": "2026-12-11T10:42:09.552Z"
+    }
+  },
+  "level": 6,
+  "notes": "Canon beast added 26 Nov 2026. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Snow Ape Troop.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "They hunt in a pack and jump from above. They stamp the slope to start an avalanche when prey is below them. They remember a kindness: one whose cub was saved will turn its pack aside.",
+  "keywords": [
+    "paradise",
+    "drum-island",
+    "beast",
+    "rabbit",
+    "winter-island",
+    "lapahn"
+  ],
+  "npc_type": "swarm",
+  "attributes": {
+    "guts": 9,
+    "mind": 5,
+    "spirit": 4,
+    "agility": 9,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "savage-maul",
+        "referenceId": "019efb90-611d-73d4-8e9a-0245ea3b5413",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pounce-attack",
+        "referenceId": "019f141f-fc6c-7774-ac83-ffe9712fd2c8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "The giant carnivorous rabbits of Drum Island's snowfields: white, bear-sized and fast across deep snow. A pack can stamp an avalanche loose on purpose.",
+  "disposition": "neutral",
+  "default_count": 3,
+  "conversion_notes": "Level by the pace table (island pace and rank), not an official One Piece ranking.",
+  "weapon_damage_type": "crush"
+}

@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-2d2e-7490-823a-7751a356591a"
+  },
+  "key": "yamato-thunder-bagua",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Yamato: Thunder Bagua",
+  "owner": {
+    "slug": "yamato",
+    "referenceId": "019f9f64-e39f-7609-b7ad-d8df26c6f2a1",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRush: combine with the Move Action; move through enemies, ignore their Zones of Control, then target every space moved through.\n\nBlast: radius 3 around the target point; allies in the area are hit too, the user is not.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "conquerors-haki",
+      "referenceId": "019f9f17-07af-757b-9436-6ba6e28eb35b",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "rush-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 3
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 16,
+  "damage_type": "lightning",
+  "description": "A haki-wrapped club swing that lands like a thunderclap.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Rushing lightning blow over an area that knocks foes down.\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Aura (Spirit); each target rolls to defend. Match or beat them to hit.\n- Damage: 152 + your Spirit attack score, minus each target's Resistance.\n- Rush: combine with the Move Action; move through enemies, ignore their Zones of Control, then target every space moved through.\n- Blast: radius 3 around the target point; allies in the area are hit too, the user is not.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 16.",
+  "source_page": 94,
+  "requirements": "Yamato must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Core Power +3 keeps the same Technique level.",
+  "minimum_core_power": 1
+}

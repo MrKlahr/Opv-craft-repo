@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019fae3b-0473-7729-8fa4-11e0dfcc8368"
+  },
+  "key": "aro-aro-volley",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Aro Aro: Volley",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/35e8ecb6-aa8e-47f9-bb87-7017a82ba693"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 7 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "aro-aro-no-mi-arrow-arrow-fruit",
+      "referenceId": "019fa86c-a787-7824-b374-9fafff989bca",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "pierce",
+  "description": "The whole street comes apart into shafts at once and arrives in the same second.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A whole street comes apart into shafts of arrow at once and every single one arrives in the same second — a devastating line attack.\n\n**How to use it:** Spend your Attack and 12 Stamina.\n\n**The details:**\n- Hits everything in a straight line 7 squares long from you, plus a 1-square splash around that line. Enemies AND friends in the way get hit, and it can reach flying targets.\n- Roll a d10 and add your Aura. Each target rolls to defend; match or beat them and they're hit.\n- Damage: 45 + your Spirit attack score, minus each target's Resistance.\n\n**Good to know:** Expensive and fires through allies, so pick your position carefully. Requires the Arrow-Arrow Fruit.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Aro Aro no Mi (Arrow-Arrow Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

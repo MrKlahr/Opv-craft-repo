@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2b-75a4-833e-678ee9837b01"
+  },
+  "key": "rakuyo-spiked-flail-storm",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Rakuyo: Spiked Flail Storm",
+  "owner": {
+    "slug": "rakuyo",
+    "referenceId": "019fad86-08a8-76fc-b094-d316cbdf5ddc",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nWhirlwind: attacks every enemy in the user's Zone of Control.\n\nMultiple Targets: up to 3 different targets; never the same target twice.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "whirlwind-attack",
+      "rank": 1
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    }
+  ],
+  "core_power": 12,
+  "damage_type": "crush",
+  "description": "His chained flails whirl around him in a black, spiked blur.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A spinning flail attack that hits everyone around him.\n\n**How to use it:** Spend your Attack for the turn and 30 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 120 + your Strength attack score, minus each target's Defense.\n- Whirlwind: attacks every enemy in the user's Zone of Control.\n- Multiple Targets: up to 3 different targets; never the same target twice.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 12.",
+  "source_page": 94,
+  "requirements": "Rakuyo must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 10,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/fb189378-15ce-4b76-94ec-f26c4034324a"
+  }
+}

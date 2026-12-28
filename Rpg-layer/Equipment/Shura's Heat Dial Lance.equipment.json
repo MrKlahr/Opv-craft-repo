@@ -1,0 +1,80 @@
+{
+  "$craft": {
+    "referenceId": "019f6628-2cea-717c-95f4-143ba32d90b3",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Shura's Heat Dial Lance",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bcc0d737-9e0d-4439-a45a-886a883ec184"
+  },
+  "notes": "",
+  "value": 25000,
+  "origin": "",
+  "rarity": "uncommon",
+  "weight": 5,
+  "category": "weapon",
+  "keywords": [
+    "lance",
+    "skypiea",
+    "heat-dial",
+    "fire"
+  ],
+  "valor_use": "Select the 11-SP package: Polearm Wielder 1 and Physical Attacker 1. Eligible melee reach extends to spaces adjacent to Zone of Control, and physical Attack gains +6 from no prior rank. A learned Heat Dial Thrust uses the functioning, charged thermal point as its method.",
+  "item_level": 6,
+  "techniques": [
+    {
+      "slug": "thrust",
+      "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "heat-dial-thrust",
+      "referenceId": "019f6628-2e85-7c08-a747-26cdc69309d1",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "damage_type": "pierce",
+  "description": "A long cavalry lance with a Heat Dial embedded in the tip. The Dial stores thermal energy and vents it on contact, superheating the point to searing temperatures. Shura wields this from Fuza's back, diving from the sky and striking with the combined momentum of a giant bird's speed and the Heat Dial's thermal blast. The shaft is wrapped in heat-resistant cloud fiber.",
+  "is_template": false,
+  "power_class": "major",
+  "source_page": 117,
+  "weapon_form": "wounding-weapon",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "polearm-wielder",
+        "referenceId": "df35ca3a-de7b-5ef2-8b83-c94b22679d16",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "lance",
+    "finesse-weapon",
+    "heat-dial"
+  ],
+  "mechanical_notes": "The cavalry-length haft and thermal tip support extended eligible melee contact and a more forceful point, with the actual hot thrust still represented by a learned Technique.\n\nCampaign Valor equipment adaptation. Major level 6; 11/12 SP in the standard package. One of 12 SP remains unused. The Heat Dial does not add a second damage die, automatic burns or armor penetration. Heat Dial Thrust already has its own Ranged Technique, so Polearm Wielder does not extend that move. The lance does not supply Fuza, flight or a free aerial charge. The selected item Skill package shares the enhancement source with a Boost; it is not added to every other worn item. Granted ranks merge with existing ranks and end when the item is unavailable or its special profile is suppressed.",
+  "unlocks_damage_types": [
+    "fire"
+  ],
+  "unlocks_limits": [
+    "ammunition-limit"
+  ]
+}

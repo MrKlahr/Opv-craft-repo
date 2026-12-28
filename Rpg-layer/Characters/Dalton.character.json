@@ -1,0 +1,514 @@
+{
+  "$craft": {
+    "referenceId": "019f38f8-20c3-7690-8882-085efd210a66"
+  },
+  "hp": 390,
+  "name": "Dalton",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "despair",
+        "referenceId": "ccab68af-7441-5661-8633-7610bfed55d0",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "reckless-protector",
+        "referenceId": "01a1a1b7-2466-7520-826d-2e4ff185d486",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Shielding his people — the citizens of Drum Island"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid Bison form",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-bison-form-dalton",
+        "referenceId": "01a1e485-988e-757e-abb7-eef7263d4ea1",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full bison",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-bison-dalton",
+        "referenceId": "01a1e485-98d9-73ef-a455-6ee750ae00ff",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f08ef-9232-70ec-a63f-5162580bb444/images/220d24ee-89df-4b6e-aa20-f9f0a4254bec",
+    "focalPoint": {
+      "x": 0.49411764705882355,
+      "y": 0.15294117647058825
+    },
+    "variations": [
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/81414444-f2fd-4b12-b9ad-794b89e6b2b9"
+      },
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f97f6d15-a38a-4b2e-b2b1-78aa5d4689ed"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c9f60c29-f915-4bfc-85c7-d0a0b3e0ab53"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f4d1804c-a6a6-4b0e-b904-3cc330f33374"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1d4ec94e-bb62-42a2-a603-04bd8a169ae0"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0cc574dd-85a7-43e3-ae33-85ba3f794ca6"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/edc83916-f427-461e-b517-f342227f23f9"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/39f52795-7015-4e91-9c50-9e877974de7f"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/19a26b40-51ff-4975-8aa7-8603b883cbf5"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5fb5d6b8-def5-46db-a632-b068ad69c2d9"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e8575d0d-4eaa-45ef-a145-49d58c9be1a4"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9158bcf6-4530-441f-a115-a43944f306e1"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/798d3bad-5fae-465d-8af0-b42da5c40a13"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/05dfb23a-be60-4efa-b0dd-de5a3fb86107"
+  },
+  "level": 10,
+  "notes": "",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "cover",
+        "referenceId": "3a2f1f38-d321-5c90-8946-66326e16af7a",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Leadership"
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "passive-healing",
+        "referenceId": "335899e2-72d7-5621-b957-7c94135cc9c5",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "unshakeable",
+        "referenceId": "4f3440c4-a581-575e-a1a1-8a0e0e7fb364",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "protector",
+        "referenceId": "5b9a103a-3960-5ab5-b6b9-d75c6ff5257d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "shield-of-friendship",
+        "referenceId": "01a1ca74-006c-7f8c-8d81-9e471e7a3740",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Bison Zoan transformation",
+    "Leadership",
+    "Swordsmanship",
+    "Survival in winter conditions"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 30000,
+    "currency": "Beri"
+  },
+  "profile": {
+    "origin": "Drum Island",
+    "heightCm": 185,
+    "weightKg": 88,
+    "birth_year": 1489
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "ushi-ushi-no-mi-model-bison",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8d0f7f7a5ccd",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 88,
+  "equipped": {
+    "worn": {
+      "slug": "daltons-fur-coat",
+      "referenceId": "019f38fa-f75e-76b0-974d-012cdc17dfe3",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "daltons-saber",
+      "referenceId": "019f38fa-fefb-7620-88ef-abd8bbb81e4b",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "keywords": [
+    "guard-captain",
+    "village-leader",
+    "zoan",
+    "drum-island"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "daltons-saber",
+        "referenceId": "019f38fa-fefb-7620-88ef-abd8bbb81e4b",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "daltons-fur-coat",
+        "referenceId": "019f38fa-f75e-76b0-974d-012cdc17dfe3",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Drum Island — the Grand Line. Drilling the village militia at dawn, mediating between the drift villages, and keeping watch on the winter passes for the day Wapol's ships come back.",
+  "appearance": "An imposing, tall man with slicked black hair and a goatee. He wears a long green tunic lined with white fur, armour plates on his arms and long boots, sometimes a fur-lined green hat with ear flaps, and carries an extra-large spade on his back. In hybrid form, he becomes a towering bison-man — shaggy brown fur, massive horns, and enough strength to stop a charging rhino.",
+  "attributes": {
+    "guts": 8,
+    "mind": 10,
+    "spirit": 10,
+    "agility": 7,
+    "strength": 17
+  },
+  "background": "Dalton served as captain of the Drum Kingdom's royal guard under Wapol's father — and then under Wapol. He watched helplessly as the young king destroyed the nation's medical system and terrorized the people. When the Blackbeard Pirates attacked, Dalton tried to rally a defense, but Wapol fled before the fight even started. Dalton stayed behind and has been rebuilding ever since, leading the village militia and trying to create a Drum Island worth living in.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "bison-charge",
+        "referenceId": "019f38fa-dc53-7d8c-8896-4a6fd563de53",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "bison-slam",
+        "referenceId": "019f38fa-e98f-7aa0-b72d-167937e75495",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "dalton-bison-horn-gore",
+        "referenceId": "01a1ea47-cb94-7535-9556-9e452f5cbd37",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "dalton-spade-blade-cleave",
+        "referenceId": "01a1ea47-cb94-7535-9556-a022869a8e79",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 12,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "dalton-bison-horn-toss",
+        "referenceId": "01a1f3b4-1784-703a-8f8b-10f5c892ff8e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "The former captain of Drum Island's royal guard. When Wapol fled, Dalton stayed. He now leads the village militia and serves as the de facto protector of the island's people. He's a quiet, honorable man who carries the guilt of having served a tyrant for years — and he's determined to make up for it. His Zoan Devil Fruit lets him transform into a bison, making him a formidable frontline fighter.",
+  "factionTies": [],
+  "image_brief": {
+    "portrait_prompt": "Dalton from One Piece: tall broad-shouldered man with short brown hair and a thick beard. Kind but tired eyes. Heavy fur coat over simple village clothes. Honorable demeanor. Anime style."
+  },
+  "personality": "Quiet, honorable, and deeply principled. Dalton speaks slowly and chooses his words carefully. He carries tremendous guilt for having served Wapol and failed to protect his people during the Blackbeard attack. He's determined to rebuild the kingdom as something better — not a monarchy, but a community. He's slow to trust outsiders but fiercely protective once trust is earned.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "officer",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "The guard captain who looked the other way",
+      "fear": 0,
+      "trust": 2,
+      "person": {
+        "slug": "hiluluk",
+        "referenceId": "01a236bf-f44a-715a-8ba4-c2c315ccffd8",
+        "fileTypeSlug": "npc"
+      },
+      "status": "ended",
+      "current": "Dalton thought he was a fraud and thought the country needed him.",
+      "history": [
+        "Dalton knew exactly what the quack was doing on the mountain and never once brought him in."
+      ],
+      "respect": 3,
+      "affection": 2,
+      "obligation": 2,
+      "name": "Hiluluk"
+    },
+    {
+      "bond": "A king and the captain of the guard who stopped obeying",
+      "fear": 1,
+      "trust": -3,
+      "person": {
+        "slug": "wapol",
+        "referenceId": "019f38f7-e820-7400-b2a6-222cb878d5aa",
+        "fileTypeSlug": "character"
+      },
+      "status": "hostile",
+      "current": "Dalton stayed inside the machine as long as he could stand it and is nearly out of stand.",
+      "history": [
+        "Dalton served as the head of Wapol's guard while the king taxed the country to ruin and outlawed every doctor but his own twenty."
+      ],
+      "respect": -4,
+      "affection": -4,
+      "obligation": 2,
+      "name": "Wapol"
+    }
+  ],
+  "speech_manner": "Deep, slow, and deliberate; he weighs every word before it leaves him. Says the hard part plainly: \"I served that king for years. I know what he's capable of. If Wapol returns, I won't run again — these people deserve better.\"",
+  "condition_note": "Worn but steady; the winters take more out of him every year.",
+  "conversion_notes": "",
+  "temporary_effects": [],
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "ushi-ushi-no-mi-model-bison",
+        "referenceId": "019f9ec3-2370-75c8-a4c4-8d0f7f7a5ccd",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 10: tier 2), 3 Dec 2026. Raised to 3: own form opens there."
+    }
+  ],
+  "own_kit": [
+    {
+      "kind": "skill",
+      "key": "passive-healing",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1jakar1.29"
+  }
+}

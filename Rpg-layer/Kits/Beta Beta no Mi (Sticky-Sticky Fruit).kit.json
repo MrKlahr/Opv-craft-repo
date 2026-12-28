@@ -1,0 +1,134 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fd-1d0036d518da",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Beta Beta no Mi (Sticky-Sticky Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/eca81f70-3aa4-4709-aa55-7ad636e983d0"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "beta-beta-sticky-blast",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-53cfd7662ea3",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "beta-beta-mucus-prison",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-4f1ea45e4763",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "beta-beta-sticky-body",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-552bc38167bd",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Beta Beta no Mi (Sticky-Sticky Fruit) — Paramecia-type. The user produces and becomes an endless volume of adhesive mucus. It smothers, restrains and absorbs impact, and the user can turn their own body to slime to shrug off a blow that should have landed.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. A slime body absorbs force well but can be dispersed by heavy water and fierce wind, and sticking everything to everything is as much a hazard to allies as to the enemy.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Catch a rush of attackers in adhesive and hold them past the fight's end.",
+      "unlocks": "Skill Practiced Flow (Endless Mucus)"
+    },
+    {
+      "tier": 3,
+      "earns": "Turn to slime at the moment a killing blow lands and simply not be there.",
+      "unlocks": "Skill Surrogate Body (Mucus Prison)"
+    },
+    {
+      "tier": 4,
+      "earns": "Smother a fighter of real strength into helpless, glued stillness.",
+      "unlocks": "Skill Deeper Power (Heavy Blast)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Beta Beta)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hindering-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d50ebe3d3369",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Sticky Trap"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Sticky Trap"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Endless Mucus",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "surrogate-body",
+        "referenceId": "01a1a868-28e3-7ee8-860b-9318de4f144d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Mucus Prison",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Heavy Blast",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Beta Beta",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

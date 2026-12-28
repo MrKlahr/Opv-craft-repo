@@ -1,0 +1,160 @@
+{
+  "$craft": {
+    "referenceId": "01a1ab31-62d8-761c-8836-9638c8959779"
+  },
+  "name": "Hihimaru",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "violent",
+        "referenceId": "f7eb6c30-dfb4-54fb-9efd-bac7a37fdf2a",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Feral primate aggression in combat"
+    },
+    {
+      "flaw": {
+        "slug": "oblivious",
+        "referenceId": "f6d20e94-f381-5858-970f-ea32d852c06b",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Simple animal instincts"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d7c75f29-17ab-494a-974a-06697ba7a7ad",
+    "generation": {
+      "prompt": "A hulking war-baboon Hihimaru barrels toward the viewer, roaring with bared fangs as he whips an oversized katana through a brutal, wide cleaving arc. Muscular, thick-limbed primate build, shaggy dark fur, vivid red face, fierce amber eyes, and a battered Beast Pirates sash; the huge blade looks awkwardly oversized in his powerful hands. Low-angle three-quarter action view, Hihimaru dominant in sharp focus, with dust and ember sparks bursting around his feet. A ruined Kuri stronghold and shadowed Wano countryside loom behind him beneath a storm-dark sky. High-end dark anime illustration, bold expressive black ink linework, rich cel-shading, tactile fur and weathered steel, dramatic warm blade-edge highlights against deep indigo shadows, subtle action streaks, moody vignetted edges. No text or watermark.",
+      "status": "success",
+      "startedAt": "2026-11-05T10:12:00.353Z",
+      "finishedAt": "2026-11-05T10:12:25.442Z"
+    }
+  },
+  "level": 14,
+  "notes": "Beast Pirates war-baboon of Kuri. Keep individual encounter state separate from this reusable monster definition.\n\nNamed single: Hihimaru has a row in Members and an NPC file.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Roars and charges the largest target in sight, swinging his oversized katana in wide cleaving arcs. If fed one of Kurozumi Tama's kibi dango, he switches sides immediately and defends her with his life.",
+  "keywords": [
+    "beast-pirates",
+    "baboon",
+    "kuri",
+    "wano"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 8,
+    "mind": 3,
+    "spirit": 5,
+    "agility": 8,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "hihimaru-mandrill-daikatana",
+        "referenceId": "01a1f047-603f-77a8-a5cf-0d8072aa4b23",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "power-slam",
+        "referenceId": "019efb90-d912-7c34-997a-fd75c4eac426",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 17,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A colossal, white-furred Wano mandrill baboon with a samurai topknot who wields a giant katana for the Beast Pirates in Kuri until tamed by Tama.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Valor V4.2 monster encounter template paired with Hihimaru's character sheet.",
+  "weapon_damage_type": "crush",
+  "members": [
+    {
+      "npc": {
+        "slug": "hihimaru",
+        "referenceId": "01a23723-0e78-73f4-9b22-8205c9296588",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Hihimaru",
+      "note": "Huge white baboon, the 'raging baboon of the mountain' of Kuri; a Beasts Pirates guard beast, eager to fight.",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d7c75f29-17ab-494a-974a-06697ba7a7ad"
+      }
+    }
+  ],
+  "home": [
+    {
+      "slug": "onigashima",
+      "referenceId": "019f9f33-74bd-72f8-a9e7-eea0dfaa79f1",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    ],
+    "key": "z3jytc.10"
+  }
+}

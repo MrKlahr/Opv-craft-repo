@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-2d2e-7490-8239-53528ac369a5"
+  },
+  "key": "s-bear-pad-ho",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "S-Bear: Pad Ho",
+  "owner": {
+    "slug": "s-bear",
+    "referenceId": "04ee9c90-95db-50a2-9a97-6e4f2bcc4a50",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 4 spaces away; can reach Flying targets.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "nikyu-nikyu-no-mi-paw-paw-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-6b0360c83601",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 14,
+  "damage_type": "crush",
+  "description": "A paw-shaped wave of air flies from S-Bear's palm.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A ranged air shock that knocks one foe down.\n\n**How to use it:** Spend your Attack for the turn and 30 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 136 + your Strength attack score, minus each target's Defense.\n- Ranged: targets up to 4 spaces away; can reach Flying targets.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 14.",
+  "source_page": 94,
+  "requirements": "S-Bear must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 10,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Core Power +3 keeps the same Technique level.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4165332e-c042-4101-88a6-23afee1cfbda"
+  }
+}

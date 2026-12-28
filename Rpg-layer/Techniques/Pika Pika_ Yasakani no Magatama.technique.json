@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ab-fc1b27800db2"
+  },
+  "key": "pika-pika-yasakani-no-magatama",
+  "core": "ultimate-damage",
+  "mode": "technique",
+  "name": "Pika Pika: Yasakani no Magatama",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1e4da2b5-1eab-4062-bc7b-4f658e651f14"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nLine: 7 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nIgnore cover and pass through barriers without damaging the bypassed barrier; vision penalties still apply.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "pika-pika-no-mi-glint-glint-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-5f813b59ffe6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "phasing-attack",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "fire",
+  "description": "He flicks his hand as though shaking off water, and a thousand light-beads go out at once. There is no gap between them to move through.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Borsalino flicks his hand and a thousand light-beads fire as one, flooding a lane and its sides with unmissable light.\n\n**How to use it:** Spend your Attack and one earned Ultimate slot (once per scene). Ordinary technique points can't substitute for the Ultimate award.\n\n**The details:**\n- Hits everything in a line 7 squares long, plus 1 square around it. Friends there get hit too.\n- Roll d10 + Aura; each target rolls to defend. Match or beat them and they're hit.\n- Damage is 72 + your Spirit attack score, minus their Resistance.\n- It ignores cover and passes through barriers without breaking them.\n\n**Good to know:** Your giant finisher — costs Stamina even on a miss. Requires the Pika Pika no Mi.",
+  "source_page": 94,
+  "requirements": "Requires actual access to Pika Pika no Mi (Glint-Glint Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

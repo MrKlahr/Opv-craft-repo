@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "35b4c913-d43d-531e-bb93-e4d65d3e7199"
+  },
+  "key": "karakuri-castle-battering-fist",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Karakuri Castle - Battering Fist",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a4a04c0c-1d85-4af7-a716-1ff32eb07c3d"
+  },
+  "effect": "Attack and Move Actions together. Damage Core Power 9 + Strength Ramming Attack (+1) + Destruction 1 (+1) gives Technique level 11 and a cost of 13 Stamina, with no Limits. The Move Action must still be available. Move up to the actual Move allowance, ignoring Zones of Control during this movement. On attempting to enter an enemy's space, make the permitted opposed attack; a miss ends the movement. Roll d10 + Muscle, including the Master +1, Increased Size and other applicable roll adjustments, against the target's permitted matching or substituted Active Attribute. A hit deals 15 + 5 x personal Core Power + Strength Attack physical damage and allows the printed Ramming movement to push that enemy ahead, ending adjacent to the castle. Strength Attack is 3 x (Strength + Level), plus purchased Attack adjustments under the campaign Master ruling. Subtract the target's Defense from normal physical damage, to a minimum of zero. Apply Ramming collision rules and Destruction's extra 2 durability damage where applicable. This move cannot be combined with Swift Step or any Ramming-incompatible target Modifier; its printed combined action cost is not reduced by the Master's second Attack Action.\n\nUse the acting participant's learned Core Power and current purchased effects. Spend the activation cost once, including a miss; keep all ongoing effects and expenditures on that participant, not the shared definition. Ordinary opposed ties favor the aggressor.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ramming-attack",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 9,
+  "damage_type": "crush",
+  "description": "A tower-sized fist drops behind the nearest opponent, then the whole fortress follows it. Ratchet works a lever and the masonry advances with a grinding certainty.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The whole fortress lurks after the enemy like a tower-sized fist — Ratchet pulls a lever and the masonry rumbles forward to smash whoever's in the way.\n\n**How to use it:** Spend your Attack and Move actions together (you must still have your Move available) and 13 Stamina.\n\n**The details:**\n- Move up to your full movement, ignoring Zones of Control as you go.\n- When you try to enter an enemy's square, roll d10 + Muscle (Strength) against their defense. If you hit, deal 60 + your Strength attack score physical damage, minus their Defense.\n- On a hit you push that enemy ahead of you, ending up next to them.\n- Uses ramming collision and extra durability damage to objects.\n\n**Good to know:** If your attack misses, your movement ends early. Can't combine with Swift Step or ramming-incompatible tricks. Pay the Stamina once even on a miss.",
+  "source_page": 80,
+  "requirements": "Requires the specific named boss body and this personally learned Technique. A Source, narrative description or visible appendage does not grant an extra activation.",
+  "skill_grants": [],
+  "minimum_level": 12,
+  "adaptation_notes": "Authored One Piece boss adaptation using printed Valor V4.2 Cores, Modifiers and Limits, not an official named-monster statistic. Apply the complete Master NPC package and the project's declared interpretation of Master Attack.",
+  "minimum_core_power": 9
+}

@@ -1,0 +1,92 @@
+---
+name: Index - East Blue - World
+$craft:
+  referenceId: 01a23718-165c-7330-aa00-4cf4b5ad6674
+  settings:
+    contextVisibility: searchable
+---
+
+Packs (Monsters), threads and storylines (Adventures) of East Blue. Built by opv-tests/build-index.py; do not edit by hand.
+Each line: kind | Name [file] | places | tags | hook | weight.
+
+- pack | Giant Sea Bird [giant-sea-bird] |  | normal troops bird giant-bird sea-bird flying-beast | A sea bird with a wingspan wider than a ship's beam, common over open water and island cl… | 4
+- pack | Jungle Tiger [jungle-tiger] |  | normal troops tiger big-cat jungle beast predator | A great striped cat of the island jungles, bigger than any tiger of the calm seas. | 4
+- pack | Seamars [seamars] |  | normal moon space-pirates pirate captain | The captain of the Space Pirates on the Moon, a fox-like space creature with an electric… | 4
+- pack | Wild Bear [wild-bear] |  | normal troops bear beast wild-animal forest | A big forest or mountain bear, of the kind every island with woods seems to have. | 4
+- pack | Alvida Pirate [alvida-pirate] |  | flunky | A nameless thug in Alvida's crew — lazy, cowardly, and only dangerous in numbers. | 2
+- pack | Caribou Pirate [caribou-pirate] |  | flunky | A crewman of the Caribou Pirates, who has learned from his captain that surrendering cost… | 2
+- pack | Dockside Brute [dockside-brute] |  | soldier troops brute dock-worker strongman bruiser muscle | A huge dock labourer turned muscle for hire in any port: the man a crew, a gang or a harb… | 2
+- pack | Fallen Monk [fallen-monk] |  | flunky | A crewman of the Fallen Monk Pirates in a torn habit — sky-born, a long way down from hom… | 2
+- pack | Fire Tank Soldier [fire-tank-soldier] |  | flunky | A soldier of the Fire Tank Pirates in a pressed suit, carrying a tommy gun and treating t… | 2
+- pack | Germ Pirates [germ-pirates] |  | soldier germ-pirates pirate germ | Sukare Tainen's Germ Pirates, who spread the Kiss-Kiss Germ from pistols and fists. | 2
+- pack | Giant Jungle Mantis [giant-jungle-mantis] |  | soldier | A nightmare of chitin and blades — a praying mantis grown to the size of a carriage. | 2
+- pack | Guard Captain [guard-captain] |  | soldier troops guard-captain captain watch-officer guard officer | The officer of a town watch, a fort's gate or a rich house's guard in any sea: older, bet… | 2
+- pack | Gunslinger [gunslinger] |  | soldier troops gunslinger gunman pistol duellist shooter | A lone pistol fighter of any sea: a duellist for hire, a crew's sharpshooter, a deserter… | 2
+- pack | Hawkins Pirate [hawkins-pirate] |  | flunky | A crewman of the Hawkins Pirates, who has stopped questioning why the captain deals cards… | 2
+- pack | Hired Blade [hired-blade] |  | flunky troops mercenary sellsword enforcer hired-blade | Nameless paid fighters found in any sea: mercenaries, a gang's enforcers, a merchant's gu… | 2
+- pack | Martial Artist [martial-artist] |  | soldier troops martial-artist fighter dojo disciple karate | A trained fighter of some island's school: a travelling disciple, a dojo's champion, a ch… | 2
+- pack | Merchant [merchant] |  | flunky troops shopkeeper shop trader vendor peddler broker | Traders of any port or market: a shopkeeper behind a counter, a stallholder, a peddler, a… | 2
+- pack | Ninja [ninja] |  | soldier troops ninja shinobi spy infiltrator | A shinobi for hire, of no named clan: black wraps, smoke bombs, and a contract he will no… | 2
+- pack | Pirate Deckhand [pirate-deckhand] |  | flunky troops pirate crewman deckhand rookie-pirate | Rank-and-file of any small pirate crew that flies no famous flag: rope-burned hands, a cu… | 2
+- pack | Pirate Gunner [pirate-gunner] |  | flunky troops pirate gunner marksman musketeer | The sharpshooters and gun crew of any pirate ship: powder-stained, half deaf and proud of… | 2
+- pack | Privateer Crewman [privateer-crewman] |  | flunky privateer sailor human crew | An armed sailor off a letter-of-marque ship, equipped with a cutlass and boat-hook, shape… | 2
+- pack | Raptor Pack [raptor-pack] |  | swarm | A pack of sleek, intelligent predators that hunt in coordinated groups. | 2
+- pack | Servant [servant] |  | flunky troops maid butler valet footman attendant housekeeper | Household staff of a noble, a palace or a rich house in any sea: a maid, a butler, a foot… | 2
+- pack | Shark Pack [shark-pack] |  | swarm troops shark sharks sea-beast pack | Ordinary sharks drawn to blood or a sinking ship, in any sea. | 2
+- pack | Slave Catcher [slave-catcher] |  | flunky troops slaver slave-catcher kidnapper auction | Hunters who take people for the auction houses and for anyone who buys. | 2
+- pack | Street Brawler [street-brawler] |  | soldier troops brawler pit-fighter boxer strongman | A local hard case with fists like mallets: a pit fighter, a dock champion, the strongest… | 2
+- pack | Town Guard [town-guard] |  | flunky troops guard watchman militia town-watch | The watch of an ordinary town or port in any sea: locals with a spear, a whistle and a fa… | 2
+- pack | Townsfolk [townsfolk] |  | flunky troops villager docker dock fisherman bartender farmer | Ordinary people of any town, village or port: dockers, fishermen, farmers, bartenders, po… | 2
+- pack | Treasure Pirate Hunter [treasure-pirate-hunter] |  | swarm | Hired salvage muscle out of Mad Treasure’s several dozen. | 2
+- pack | Wolf Pack [wolf-pack] |  | swarm troops wolf wolves pack dogs beast | A pack of wild wolves or feral dogs, found in the forests and wastes of almost any island. | 2
+- storyline | Krieg's Second Armada [kriegs-second-armada] | baratie | developing canon-adjacent krieg-pirates baratie-cooks | Don Krieg is rebuilding fifty ships and five thousand men from the wreck of his first arm… | 8
+- storyline | The Debt That Keeps Sanji Ashore [the-debt-that-keeps-sanji-ashore] | baratie | developing canon baratie-cooks germa-kingdom | Sanji dreams of the All Blue while remaining at the Baratie out of an unspoken debt to Ze… | 8
+- pack | Baratie Cook [baratie-cook] | baratie | flunky | A cook of the Baratie, in apron and whites, holding a cleaver the way somebody holds a cl… | 2
+- pack | Marine Sergeant [marine-sergeant] | baratie;conomi-archipelago;16th-branch | soldier | A seasoned Marine non-commissioned officer with a few tours under his belt. | 2
+- storyline | Bear King Holds The Key Of Clockwork Island [bear-king-holds-the-key-of-clockwork-island] | clockwork-island;rare-animal-island;mirrorball-island | developing conflict canon trump-pirates | Film material (Clockwork Island Adventure): five themed siblings, a hostage island of gea… | 8
+- pack | Trump Sibling [trump-sibling] | clockwork-island | normal | One of Bear King's four lieutenants — Honey Queen, Pin Joker, Boo Jack or Skunk One. | 4
+- pack | Trump Pirate [trump-pirate] | clockwork-island | flunky | Rank-and-file of an East Blue crew organised under the Trump Siblings — themed lieutenant… | 2
+- storyline | Arlong's Tribute On The Conomi Islands [arlongs-tribute-on-the-conomi-islands] | conomi-archipelago;arlong-park;cocoyasi-village;16th-branch | developing canon-adjacent arlong-pirates marines | Arlong is turning fish-man rule over the Conomi Islands into a permanent, self-funding co… | 8
+- storyline | Nami's Hundred Million [namis-hundred-million] | conomi-archipelago;cocoyasi-village;organ-archipelago;orange-town;arlong-park;16th-branch | dormant canon-adjacent arlong-pirates marines | Nami is stealing one hundred million Beri from pirates, burying it in Nojiko's orange gro… | 8
+- pack | Arlong Pirates Crewmen [arlong-pirates-crewmen] | conomi-archipelago;arlong-park | normal fish-man pirate arlong-pirates-crewmen | Fish-man crewmen of the Arlong Pirates who rule the Conomi Islands from Arlong Park. | 4
+- pack | Momoo [momoo] | conomi-archipelago;gosa-town;arlong-park | normal sea-beast arlong-pirates fish-man aquatic bovine | Arlong's sea beast — a massive cow-faced aquatic creature whose bulk can turn a house int… | 4
+- pack | Arlong Pirate [arlong-pirate] | conomi-archipelago;arlong-park | flunky | A fish-man crew member of the Arlong Pirates — stronger than any human sailor by virtue o… | 2
+- pack | Krieg Pirate [krieg-pirate] | dreadnought-sabre | flunky | A battle-hardened pirate of the Krieg Armada. | 2
+- pack | Cliff Crab [cliff-crab] | east-blue | normal beast animal crab uncharted-isles | A rock-grey crab as big as a rowing boat that lives in the sea-stacks of the East Blue, w… | 4
+- pack | Pinky [pinky] | east-blue;organ-archipelago;orange-town | normal beast bird big-savage monstrous-bird | Pinky, the Monstrous Bird: a giant pink bird with a downward-curved beige beak and dark b… | 4
+- pack | Yurikah [yurikah] | east-blue | normal pirate pirate-captain tulip-pirates cover-story fullbody jango | Yurikah, captain of the Tulip Pirates. | 4
+- pack | Heppoko, Peppoko and Poppoko [heppoko-peppoko-and-poppoko] | east-blue;goat-island | flunky alvida-pirates pirate triplets heppoko peppoko poppoko | Heppoko, Peppoko and Poppoko, triplet brothers in Alvida's crew. | 2
+- pack | Wild Boar Herd [wild-boar-herd] | east-blue | swarm beast animal boar uncharted-isles | A herd of bristle-backed island boars, each the size of a pony, with tusks that can open… | 2
+- storyline | Kuro's Retirement [kuros-retirement] | gecko-archipelago;syrup-village;hidden-black-cat-pirate-base | dormant canon black-cat-pirates marines 153rd-marine-branch straw-hat-pirates | Inherit Kaya's fortune through a will she signed herself, over a death nobody investigate… | 8
+- pack | Black Cat Operative — Cargo Bruiser [black-cat-operative-cargo-bruiser] | gecko-archipelago;syrup-village | flunky | The muscle of Kuro's mansion operation — shaved head, scarred knuckles, iron pipe. | 2
+- pack | Black Cat Operative — Crescent Glasses [black-cat-operative-crescent-glasses] | gecko-archipelago;syrup-village | flunky | A mid-level agent of Kuro's network — portly, precise, and armed with a silver-chain pend… | 2
+- pack | Black Cat Scout [black-cat-scout] | gecko-archipelago;syrup-village | flunky | Kuro's eyes in the trees — quick, quiet archers who signal in bird-calls, fire from cover… | 2
+- storyline | High Town Wants The Gray Terminal Gone [high-town-wants-the-gray-terminal-gone] | goa-kingdom;foosha-village;goat-island | developing mixed canon dadan-family world-nobles marines revolutionary-army | Dawn Island at Day 1: Luffy has just sailed; the Gray Terminal fears a second fire; Sterr… | 8
+- pack | Lord of the Coast [lord-of-the-coast] | goa-kingdom;foosha-village | normal sea-monster sea-beast unique | The great eel-like sea beast that rules the waters off Foosha Village. | 4
+- pack | Straw Hat Ally [straw-hat-ally] | goa-kingdom;foosha-village | flunky | Not crew — a villager, shipwright, bounty hunter or soldier who has decided this crew is… | 2
+- storyline | Alvida's Reputation [alvidas-reputation] | goat-island | dormant canon-adjacent alvida-pirates | Alvida already rules her ship through fear. | 8
+- thread | Zenny's Goats [zennys-goats] | goat-island | filler goat-island debt paradise dormant bond canon-adjacent zenny-pirates | An old money-lender lives alone with his goats on an uncharted island. | 7
+- thread | Woonan's Gold [woonans-gold] | golden-salamander;woonans-island | movie movie-1 gold-island treasure east-blue dormant discovery canon-adjacent | The legend of the Great Gold Pirate's hoard on Gold Island. | 7
+- pack | Long Long Pirates [long-long-pirates] | gran-tesoro | soldier long-long-pirates pirate film | Captain Long Long's crew of greedy giants and long-armed oddities, each with a weapon lon… | 2
+- pack | Muscle Turtle [muscle-turtle] | gran-tesoro | flunky film-gold beast muscle-turtle | The absurdly muscular, sunglasses-wearing turtles that power everything on Gran Tesoro —… | 2
+- pack | Bonney Pirate [bonney-pirate] | jewelry-margherita | flunky | A crewman of the Bonney Pirates — young, fast, and noticeably well fed. | 2
+- pack | Karakuri Soldier [karakuri-soldier] | mecha-island | flunky | Clockwork infantry built by Dr. Ratchet, who rules Mecha Island and believes his intellig… | 2
+- storyline | Buggy's Claim On Orange Town [buggys-claim-on-orange-town] | organ-archipelago;orange-town | developing canon-adjacent buggy-pirates | The Buggy Pirates occupy Orange Town and are stripping it of everything worth carrying: t… | 8
+- pack | Buggy's Cannon [buggys-cannon] | organ-archipelago;orange-town | normal | A specially made pirate cannon from Buggy's personal arsenal — decorated in garish circus… | 4
+- pack | Superhuman Domingos [superhuman-domingos] | organ-archipelago;orange-town | normal | A troupe of massive strongmen from the Buggy Pirates. | 4
+- pack | Acrobatic Fuwas [acrobatic-fuwas] | organ-archipelago;orange-town | swarm | A troupe of nimble acrobats from the Buggy Pirates. | 2
+- pack | Buggy's Pirate [buggys-pirate] | organ-archipelago;orange-town | flunky | A low-ranking foot soldier of the Buggy Pirates — part circus performer, part pirate thug. | 2
+- pack | Tightrope Walking Funan Bros [tightrope-walking-funan-bros] | organ-archipelago;orange-town | swarm | A duo of coordinated circus tightrope walkers from the Buggy Pirates. | 2
+- pack | Heart Pirate Crewman [heart-pirate-crewman] | polar-tang | flunky | Crew of the submarine Polar Tang, in the boiler suits Trafalgar Law insists on, most of t… | 2
+- storyline | The Gate At Loguetown [the-gate-at-loguetown] | pole-star-archipelago;loguetown | developing canon-adjacent marines | Smoker is trying to make Loguetown an unbroken Marine gate to the Grand Line, keeping eve… | 8
+- pack | Billy the Orca Killer [billy-the-orca-killer] | pole-star-archipelago;loguetown | normal pirate pirate-captain yes-pirates novel yamaoroshi | Billy the Orca Killer, captain of the Yes Pirates, with a bounty of 3,000,000 Beri. | 4
+- pack | Ipponume [ipponume] | pole-star-archipelago;loguetown | normal arms-shop | Ipponmatsu's wife and the other half of the arms shop in Loguetown. | 4
+- storyline | Morgan's Shell Town [morgans-shell-town] | shell-town | developing canon 153rd-marine-branch marines | Hold Shell Town as personal property under Marine colours — the base, the tribute, the ra… | 8
+- pack | Shell Town Marine [shell-town-marine] | shell-town;marine-153rd-branch-interior;marineford | flunky | A garrison Marine of the corrupt 153rd Branch — underfed, badly paid, and far more afraid… | 2
+- storyline | Kuina's Promise At Shimotsuki Village [kuinas-promise-at-shimotsuki-village] | shimotsuki-village;shimotsuki-dojo | developing bond canon marines | Shimotsuki Village at Day 1: Koushirou's dojo without an heir, Kuina's grave and promise… | 8
+- thread | The Bridge of Tequila Wolf [the-bridge-of-tequila-wolf] | tequila-wolf | canon tequila-wolf slave-labour east-blue dormant conflict world-government | A bridge built for seven hundred years by slaves of the Government. | 7
+- pack | Revolutionary Cadre [revolutionary-cadre] | tequila-wolf;gran-tesoro;baltigo | soldier | An operative of Dragon's army, working under a false name in a country that does not know… | 2
+- pack | Kid Pirate Crewman [kid-pirate-crewman] | victoria-punk | flunky | Crew of Eustass Kid — brutal, loud, and drawn from the kind of ports where reputation is… | 2
+- storyline | Nelson Hunts The Last Dragon Of Warship Island [nelson-hunts-the-last-dragon-of-warship-island] | warship-island | developing bond canon marines | Anime filler: Apis, the dying dragon Ryuji, and a Marine fleet that wants his bones. | 8
+- pack | Eldoraggo Crewman [eldoraggo-crewman] | woonans-island | flunky | Crew of the pirate who eats sound. | 2
+- pack | Hyena Three [hyena-three] | woonans-island | flunky eldoraggo-pirates hyena-three pirate film movie-1 danny denny | The Hyena Three: Danny, Denny and Donny, three cocky underlings of Eldoraggo who help him… | 2

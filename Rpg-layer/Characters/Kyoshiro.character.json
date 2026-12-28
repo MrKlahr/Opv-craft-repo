@@ -1,0 +1,599 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-bb640fce5abd"
+  },
+  "hp": 615,
+  "name": "Kyoshiro",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "Be able to put the mask down before it stops being a mask.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Must maintain the Kyoshiro cover — can never reveal his true allegiance, even to save an ally"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "notes": "",
+      "trigger": "",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "kyoshiro",
+      "kind": "identity",
+      "name": "Kyoshiro",
+      "notes": "",
+      "trigger": "The yakuza boss of the Flower Capital, hiding Oden's retainer",
+      "awakened": true,
+      "real_name": "Denjiro",
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "denjiro",
+      "kind": "era",
+      "name": "Denjiro",
+      "awakened": false,
+      "form_file": {
+        "slug": "denjiro-kyoshiro",
+        "fileTypeSlug": "form",
+        "referenceId": "01a25afd-8340-7064-8eab-b1aae54da592"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/d2c2e384-8883-4322-a3a5-bf47f7751d9f",
+    "focalPoint": {
+      "x": 0.4969203746349603,
+      "y": 0.1864598530545768
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cd14c85b-20b9-416d-bc41-ac1af8e052d1"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/dc56a987-d365-4c4e-8dd2-8685d14e459d"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/367974b2-1c04-438a-9b3b-bbf332a9cff9"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3a767864-fa94-4a92-94ca-8f85e4dbbd9d"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0915cbfe-2a95-4399-ab22-bbcedb68347c"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d809760c-f05e-43b2-8039-400cf6edf45a"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7812625f-1732-4840-8bfc-2e40590a7c30"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/68893b3c-11b6-428d-9331-7d8163b2e324"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a7922dbb-7276-4cf4-a5c9-12881b2861a6"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/34d648d1-06ff-4f9a-ae7f-657e95bfe3ea"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/415eb4c2-4166-444a-badf-f333b89a7d0e"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ab074b76-289b-4239-bf8d-9a0f65654d43"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e1111797-3a38-4983-926f-4ac48d1443e0"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f8b5d8df-6ac2-48ed-b1d7-332f14805428"
+  },
+  "level": 23,
+  "notes": "",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 8,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 8,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "prepared",
+        "referenceId": "a7981930-aa93-5c09-bd0a-c791898172c4",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "discreet-aura",
+        "referenceId": "f524ee73-64f2-5736-83a2-c1193951756e",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Has been undercover as the enemy for twenty years",
+    "Built a criminal empire purely as cover",
+    "Nobody in the rebellion knows he is on their side"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 8000000,
+    "currency": "Beri"
+  },
+  "epithet": "Kyoshiro the Boss",
+  "profile": {
+    "origin": "Wano Country — the Flower Capital",
+    "aliases": [],
+    "heightCm": 214,
+    "weightKg": 105,
+    "birth_year": 1475
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "swordsman",
+      "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 216,
+  "equipped": {
+    "worn": {
+      "slug": "lacquered-samurai-armour",
+      "referenceId": "019fb390-3eeb-77dc-a9af-df44f79bb628",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "katana",
+      "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null
+  },
+  "keywords": [
+    "wano",
+    "nine-red-scabbards",
+    "samurai",
+    "undercover",
+    "yakuza",
+    "kouzuki-retainer"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "katana",
+        "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "lacquered-samurai-armour",
+        "referenceId": "019fb390-3eeb-77dc-a9af-df44f79bb628",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Running the Kyoshiro Family's ledgers and collections in the Flower Capital, standing escort at the Shogun's shoulder, and guarding Hiyori's hiding place from everyone — including his own men.",
+  "appearance": "As Kyoshiro: a very tall, muscular man with narrow slanted eyes, large sideburns and pale hair piled into a huge pompadour, in a dark blue kimono patterned with circles and targets. As himself: the same face with the pompadour let down into a long ponytail, a face so changed by twenty years of hatred that nobody who knew the young Denjiro recognises it.",
+  "attributes": {
+    "guts": 12,
+    "mind": 15,
+    "spirit": 18,
+    "agility": 30,
+    "strength": 16
+  },
+  "background": "When Lady Toki vanished twenty years ago and Oden's other retainers disappeared with her, Denjiro stayed behind. He made the decision the others were never asked to make: become the enemy, get close to Orochi, and wait. He built the Kyoshiro Family out of the Shogun's own favor and hunted Oden's sympathizers in public to keep his place, all while raising and shielding Hiyori in secret the entire time.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "denjiro-kyoshiros-hidden-draw",
+        "referenceId": "01a1ea50-2d2e-7490-8237-ffaedd727b86",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "denjiro-peony-scatter",
+        "referenceId": "01a1ea50-2d2e-7490-8238-01c0e0e2a34a",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "denjiro-twenty-years-vengeance",
+        "referenceId": "01a1ea50-2d2e-7490-8238-051ffa03d173",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 21,
+      "ultimate_slot": 4
+    },
+    {
+      "technique": {
+        "slug": "denjiro-debt-collectors-circle",
+        "referenceId": "01a1f413-193c-775b-8f05-d24839027944",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "denjiro-half-asleep-draw",
+        "referenceId": "01a1f413-193c-775b-8f05-d7137c2de5c7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "kyoshiro",
+  "description": "Kyoshiro, the yakuza boss of the Flower Capital — the smiling moneylender whose Family collects Orochi's debts and guards the Shogun's coin. He is secretly one of Oden's retainers, face changed and loyalty buried, and nobody on either side knows which man he really is.",
+  "factionTies": [
+    {
+      "slug": "kyoshiro-family",
+      "referenceId": "019fb30f-d591-7460-821b-d8311db1ebfb",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Utterly controlled. He has played a role for twenty years without a visible slip, through moments that cost him people he loved. What is left underneath is a man waiting for the day the mask can come off — and no longer certain it would come off cleanly.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "officer",
+  "canon_status": "canon",
+  "lasting_form": "kyoshiro",
+  "relationships": [
+    {
+      "bond": "Two Scabbards separated by twenty years",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "kinemon",
+        "referenceId": "019f9f64-e39f-7609-b7ad-1b33c64de238",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Denjiro knows exactly where and when he will arrive, and has arranged his whole life around it.",
+      "history": [
+        "Retainers together under Oden; one went forward through time and one stayed to rot in place, and neither knows for certain the other is alive."
+      ],
+      "respect": 4,
+      "affection": 4,
+      "obligation": 5,
+      "name": "Kin'emon"
+    },
+    {
+      "bond": "A lord and the retainer who stayed behind in disguise",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "oden",
+        "referenceId": "01a236bf-f44a-715a-8ba4-d9be754e40d0",
+        "fileTypeSlug": "npc"
+      },
+      "status": "ended",
+      "current": "Denjiro has spent twenty years being someone else in the enemy's house, and has told nobody.",
+      "history": [
+        "One of the Nine Red Scabbards; where the others went forward, Denjiro remained in Wano and buried himself inside Orochi's own court to wait."
+      ],
+      "respect": 5,
+      "affection": 5,
+      "obligation": 5,
+      "name": "Oden"
+    }
+  ],
+  "speech_manner": "As Kyoshiro: loud, jovial yakuza swagger and easy laughter. As himself: quiet, formal and perfectly controlled, with an old retainer's courtesy. The switch between the two is instant and complete. He calls his ward “Komurasaki” in public and “Lady Hiyori” when they are alone.",
+  "condition_note": "Composed to the point of unreadable; twenty years of smiling have left lines around his eyes.",
+  "primaryFaction": {
+    "slug": "kyoshiro-family",
+    "referenceId": "019fb30f-d591-7460-821b-d8311db1ebfb",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eeb-77dc-a9af-df44f79bb628",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "lacquered-samurai-armour",
+      "referenceId": "019fb390-3eeb-77dc-a9af-df44f79bb628",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 2,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "secondaryFaction": {
+    "slug": "nine-red-scabbards",
+    "referenceId": "019f9f64-e39f-7609-b7ad-fd9a35947086",
+    "fileTypeSlug": "faction"
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 23: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "swordsman",
+        "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 23: tier 3), 3 Dec 2026."
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "lh49rx.33"
+  }
+}

@@ -1,0 +1,467 @@
+{
+  "$craft": {
+    "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd"
+  },
+  "boss": {
+    "slug": "imu",
+    "referenceId": "019f385e-5733-7f58-9971-2f4758fcdb07",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Preserve the world order established at the end of the Void Century. Maintain the carefully balanced Three Great Powers. Protect the Celestial Dragons and the secret of the Empty Throne. When necessary, erase islands, bloodlines, and centuries of history to ensure the truth never surfaces.",
+  "name": "World Government",
+  "seat": {
+    "slug": "mary-geoise",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-eb409e62b24c",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Preserve the world order established at the end of the Void Century. Maintain the carefully balanced Three Great Powers. Protect the Celestial Dragons and the secret of the Empty Throne. When necessary, erase islands, bloodlines, and centuries of history to ensure the truth never surfaces.",
+      "status": "active",
+      "priority": "primary"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/20f77ff4-a8ba-4386-be92-b59427b32ea3"
+  },
+  "notes": "ROSTER TRIMMED 2026-07-30: Sengoku and Kuzan were rostered here AND on the Marines, so both paid their level into two factions — except the Marines already declare `part_of: world-government`, so the Government structurally contains them once already. Rostering individual Marines here counted them twice inside one hierarchy.\n\nWHAT BELONGS ON THIS ROSTER: people who serve the Government ITSELF rather than one of its arms — Kong at the top of it, Imu above that, Vegapunk on contract, and Magellan and Hannyabal because Impel Down is a Government facility rather than a Marine one. Everyone else reaches the Government through their own faction’s part_of. Previous roster: kong, sengoku, kuzan, magellan, hannyabal, vegapunk, nerona-imu.\n\nROLE OVERRIDES 2026-07-30: the roster earned 38 military and ZERO political, while four of the five cards this faction holds are political acts — Celestial Edict 20, Five Elders Mandate 25, Buster Call 15, Impel Down Transfer 15. The World Government does not fight; it ORDERS, and the fighting is done by the Marines, who are a separate faction inside it. Imu and Kong are  here — sovereign authority and the Commander-in-Chief’s office are political instruments. Magellan and Hannyabal stay muscle because Impel Down is the one place the Government does its own violence.\n\nRELATIONS SEEDED 2026-07-30. Every row here is traceable to something already written in this project — this faction’s own goal, description, posture or notes — rather than invented for the occasion. Rows are DIRECTIONAL: this is how this faction sees the other one, and the other file may say something completely different on purpose. These can shift during play, so treat the seed as a starting position rather than a fixed map.\n\nFIVE ELDERS MERGED IN 2026-07-31. They were a separate faction with the SAME boss (nerona-imu), the same region, the same tempo 30 and the same Critical threat — one institution entered twice, each copy consuming a rotation slot that only one should fill. The Gorosei are now this faction’s roster and their three cards are in this hand.\n\nSENGOKU AND KUZAN REMOVED. They are Marines, and they were rostered here as well, so `roster_strength` counted their levels toward BOTH factions’ income. THE MARINES REMAIN A SEPARATE FACTION ON PURPOSE: the Marines can BE somewhere — tempo 10, ships, bases, people who walk into scenes — and the World Government cannot. Keeping them apart is what allows this faction to order something the Marines are slow or unwilling to carry out, which is the most useful friction the setting has.",
+  "ships": [
+    {
+      "slug": "world-government-judicial-ship",
+      "referenceId": "01a19d31-5b5c-7834-80c7-3299dbb684cb",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "Global"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "kong",
+        "referenceId": "019f3871-b968-71f8-81d0-33b9998f482e",
+        "fileTypeSlug": "character"
+      }
+    },
+    {
+      "member": {
+        "slug": "magellan",
+        "referenceId": "019f9f64-e39f-7609-b7ad-3fc734f80fb4",
+        "fileTypeSlug": "character"
+      }
+    },
+    {
+      "member": {
+        "slug": "hannyabal",
+        "referenceId": "019f9f64-e39f-7609-b7ac-e2683ce8a477",
+        "fileTypeSlug": "character"
+      }
+    },
+    {
+      "member": {
+        "slug": "vegapunk",
+        "referenceId": "019f9f64-e39f-7609-b7ad-bbe58a27c2e0",
+        "fileTypeSlug": "character"
+      }
+    },
+    {
+      "member": {
+        "slug": "imu",
+        "referenceId": "019f385e-5733-7f58-9971-2f4758fcdb07",
+        "fileTypeSlug": "character"
+      }
+    },
+    {
+      "member": {
+        "slug": "saturn",
+        "referenceId": "019f3864-3682-7548-afb9-ee48c9203579",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Elder — Warrior God of Science and Defence"
+    },
+    {
+      "member": {
+        "slug": "nusjuro",
+        "referenceId": "019f3864-b2da-7e9c-9f54-039070f9b0ee",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Elder — Warrior God of Finance"
+    },
+    {
+      "member": {
+        "slug": "mars",
+        "referenceId": "019f3864-f293-7f60-957d-de8d6957b9c9",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Elder — Warrior God of Environment"
+    },
+    {
+      "member": {
+        "slug": "ju-peter",
+        "referenceId": "019f3865-2c91-7224-b4b9-8e03fb367a46",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Elder — Warrior God of Agriculture"
+    },
+    {
+      "member": {
+        "slug": "warcury",
+        "referenceId": "019f3864-7a14-7a00-9fde-5aec6b837c39",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Elder — Warrior God of Justice"
+    },
+    {
+      "member": {
+        "slug": "saldeath",
+        "referenceId": "569d9eb6-5417-59ed-a212-03f44d543db0",
+        "fileTypeSlug": "character"
+      }
+    },
+    {
+      "member": {
+        "slug": "corgi",
+        "referenceId": "01a22d42-e479-7508-b943-6a47974842f2",
+        "fileTypeSlug": "character"
+      }
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "part_of": null,
+  "purpose": "Preserve the world order established at the end of the Void Century. Maintain the carefully balanced Three Great Powers. Protect the Celestial Dragons and the secret of the Empty Throne. When necessary, erase islands, bloodlines, and centuries of history to ensure the truth never surfaces.",
+  "flagship": {
+    "slug": "world-government-judicial-ship",
+    "referenceId": "01a19d31-5b5c-7834-80c7-3299dbb684cb",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "government-enforcement-officer",
+      "referenceId": "019fae9e-2dc2-7676-be7e-6082c605f76e",
+      "fileTypeSlug": "monster"
+    },
+    {
+      "slug": "cipher-pol-field-agent",
+      "referenceId": "019fae9e-2dc2-7676-be7e-3b8954e0674a",
+      "fileTypeSlug": "monster"
+    },
+    {
+      "slug": "holy-land-guard",
+      "referenceId": "019fae9e-2dc2-7676-be7e-6e684b87d1bb",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "",
+  "locations": [
+    {
+      "slug": "mary-geoise",
+      "referenceId": "019f9f33-74bd-72f8-a9e7-eb409e62b24c",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "the-red-line",
+      "referenceId": "019eac8a-9daf-7db0-bf52-c909a43e9ed5",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "red-port-east",
+      "referenceId": "019eb6e9-ff05-7644-9ebe-92373024fc1a",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "red-port-west",
+      "referenceId": "019eb6eb-2fdc-705c-b9c1-46358a11b01c",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "enies-lobby",
+      "referenceId": "019ec255-2865-7720-bda4-e1a6938959e7",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "impel-down",
+      "referenceId": "019f2835-4bb3-75ac-a78e-4a78e44e1080",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "impel-down-entrance-and-administration",
+      "referenceId": "01a186a5-aa96-7e5c-81a1-7e6909dc9fcf",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "impel-down-interior",
+      "referenceId": "01a18695-59bb-73b0-8d63-f82caa448c68",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "impel-down-level-1-crimson-hell",
+      "referenceId": "01a18695-59bc-7c60-81d4-2e18c59cab7b",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "impel-down-level-2-wild-beast-hell",
+      "referenceId": "01a18695-59f3-78dc-bc83-e017b7133459",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "impel-down-level-3-starvation-hell",
+      "referenceId": "01a18695-59e1-7db4-96f9-f10c5e8203c4",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "impel-down-level-4-blazing-hell",
+      "referenceId": "01a18695-59ff-742c-bb01-244e4fb83d43",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "impel-down-level-5-freezing-hell",
+      "referenceId": "01a18695-5a17-7e4c-8384-42258b58638f",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "impel-down-level-6-eternal-hell",
+      "referenceId": "01a18695-5a20-76b8-a9d6-1ec8e1a05b2f",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "marineford",
+      "referenceId": "019ec255-d054-71c8-a3e3-c6f1f23c6a07",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "new-marineford",
+      "referenceId": "019f812b-a6c9-7a58-83de-d1162364ef61",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "cipher-pol-intelligence-bureau",
+      "referenceId": "019f22d0-9463-725c-a905-6bc3851f96b1",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "egghead",
+      "referenceId": "019f9f33-74bd-72f8-a9e7-dabfd023deec",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "punk-records",
+      "referenceId": "019f86c3-72de-7b9c-b13d-9fd4666bad8a",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "punk-records-grounds",
+      "referenceId": "01a18c5c-cd0a-79a4-92b2-265f1cabc7c5",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "punk-hazard",
+      "referenceId": "019ec255-74ee-7d3c-be54-69f83c41df55",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "tequila-wolf",
+      "referenceId": "019ef5d8-3d3d-7e44-9465-0139d699f1c0",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "sabaody-archipelago",
+      "referenceId": "019ec255-4d55-7c50-9363-0ca522550dd4",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "relations": [
+    {
+      "note": "The military arm that carries out the law Mary Geoise writes. Kong commands it, Marineford mans it, and its loyalty is the state's first line of defence.",
+      "stance": "patron",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The protected class the entire edifice exists to serve. An insult to a Celestial Dragon legally summons an Admiral, and the state will bury any crime to keep them untouched.",
+      "stance": "patron",
+      "faction": {
+        "slug": "world-nobles",
+        "referenceId": "019f386e-212d-75cc-aabf-9e2a0e4f9860",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Garling's order is the ultimate sanction — the sword that falls when even the Admirals hesitate, sworn to the Dragons above every convention.",
+      "stance": "patron",
+      "faction": {
+        "slug": "knights-of-god",
+        "referenceId": "019f3862-b5ee-7194-b54c-f27bea740466",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The clandestine arm answers to the Five Elders alone — the intelligence no court may see and the work no Marine could be ordered to do.",
+      "stance": "patron",
+      "faction": {
+        "slug": "cipher-pol",
+        "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "State-licensed privateers with frozen bounties, held as the counterweight to the Emperors. The Government knows the bargain is fragile but needs the balance.",
+      "stance": "patron",
+      "faction": {
+        "slug": "seven-warlords-of-the-sea",
+        "referenceId": "019f3877-9116-7768-9d26-4e3c2c5cb694",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The one threat the Government treats as existential rather than criminal.",
+      "stance": "at_war",
+      "faction": {
+        "slug": "revolutionary-army",
+        "referenceId": "019f9f64-e39f-7609-b7ae-019f10b397cd",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The name appears in no Government file — only 'Sir Crocodile', loyal Warlord and hero of Alabasta, and the syndicate hidden behind his smile.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "baroque-works",
+        "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "No unit of that name appears on any roll in Mary Geoise — and if the Marines keep such a list, the Government is the last to know.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "sword",
+        "referenceId": "019f9f64-e39f-7609-b7ae-16518ace207f",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The Strongest Man in the World anchors the Three Great Powers; the balance was built around him, and an open war with Newgate would be the crisis of the age.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "whitebeard-pirates",
+        "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Kaido's crew is the greatest concentration of military strength in the New World; his ambition to drown the world in war keeps Imu's court watching Wano.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "beast-pirates",
+        "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The Red-Haired Emperor asks for nothing and needs no fleet. The Government cannot read Shanks, and what it cannot read it watches closely.",
+      "stance": "wary",
+      "faction": {
+        "slug": "red-hair-pirates",
+        "referenceId": "019f86d1-b335-7014-ba2b-3ab1b284723f",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The Nefertari are among the twenty founding bloodlines and Mary Geoise counts Alabasta a loyal member — though King Cobra's quiet questions about the Void Century have begun to be noted.",
+      "stance": "friendly",
+      "faction": {
+        "slug": "alabasta-royal-family",
+        "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A boy in a straw hat in an East Blue village — no bounty, no file, and no reason yet for the world's government to know the name.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Publicly, the World Government is a council of 50 kings — the Reverie — who meet every four years. In practice, true authority flows upward:\n\n• The Marines and Cipher Pol answer to the Fleet Admiral (Sengoku) and Commander-in-Chief (Kong)\n• Kong — the former Fleet Admiral — oversees ALL World Government military forces from Mary Geoise, answering to the Five Elders\n• The Five Elders answer only to Imu, the secret sovereign on the Empty Throne\n• The Celestial Dragons occupy a parallel hierarchy of absolute privilege, answerable to no one except the Elders and Imu, protected by the Knights of God",
+  "reputation": "To the common citizen, the World Government is simply the way things are — taxes, laws, Marine patrols, the nightly propaganda broadcast. It's too big to question. Among pirates and revolutionaries, it is the ultimate enemy: a corrupt, ancient machine that crushes freedom and hoards power for the Celestial Dragons.",
+  "description": "The global ruling body that has governed the world for over 800 years, since the end of the Void Century. It is an alliance of over 170 member nations, but true power rests with the Celestial Dragons — the descendants of the original 20 kings who founded it — and, above them, the Five Elders.\n\nBelow the political layer, the World Government commands the Marines, Cipher Pol, and the Warlord system. Its true face is hidden from the public: the Empty Throne in Pangaea Castle is said to belong to no one, but in the deepest chamber beneath it sits Imu — the immortal sovereign who has ruled in secret for eight centuries.",
+  "threatLevel": "Critical",
+  "currentGoals": [],
+  "threat_level": "Critical",
+  "whatTheyKnow": "",
+  "authoring_notes": "",
+  "outsider_posture": "Unknown rookie crews and ordinary civilians are usually beneath systemic attention. Interest escalates rapidly around protected-state crimes, sensitive intelligence, attacks on Celestial Dragons, major Government defeats, forbidden knowledge, or threats to regime stability.",
+  "publicReputation": "To the common citizen, the World Government is simply the way things are — taxes, laws, Marine patrols, the nightly propaganda broadcast. It's too big to question. Among pirates and revolutionaries, it is the ultimate enemy: a corrupt, ancient machine that crushes freedom and hoards power for the Celestial Dragons.",
+  "posture_to_player": "The World Government is not yet aware of the Straw Hats as a systemic threat — they are one rookie crew among hundreds. But the Oni bloodline case through CP5, the recovery of a CP logbook, and any incident involving a Celestial Dragon could escalate attention rapidly. At higher threat levels, the Five Elders and Imu take personal notice.",
+  "formation_condition": "",
+  "leadershipStructure": "Publicly, the World Government is a council of 50 kings — the Reverie — who meet every four years. In practice, true authority flows upward:\n\n• The Marines and Cipher Pol answer to the Fleet Admiral (Sengoku) and Commander-in-Chief (Kong)\n• Kong — the former Fleet Admiral — oversees ALL World Government military forces from Mary Geoise, answering to the Five Elders\n• The Five Elders answer only to Imu, the secret sovereign on the Empty Throne\n• The Celestial Dragons occupy a parallel hierarchy of absolute privilege, answerable to no one except the Elders and Imu, protected by the Knights of God",
+  "resource_beri": 4000000000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "019fb390-3eea-7614-a509-5b8463337bad",
+        "fileTypeSlug": "equipment",
+        "slug": "cipher-pol-black-suit"
+      },
+      "quantity": 6
+    },
+    {
+      "item": {
+        "referenceId": "01a19e29-7fbf-7148-9efc-0678ab8a235c",
+        "fileTypeSlug": "equipment",
+        "slug": "seastone-handcuffs"
+      },
+      "quantity": 10
+    },
+    {
+      "item": {
+        "referenceId": "01a19e28-b2f8-74c0-8430-f34beb5f4b2e",
+        "fileTypeSlug": "equipment",
+        "slug": "white-den-den-mushi"
+      },
+      "quantity": 4
+    },
+    {
+      "item": {
+        "referenceId": "019fb390-3eea-7614-a509-56ef319102e3",
+        "fileTypeSlug": "equipment",
+        "slug": "celestial-finery"
+      },
+      "quantity": 2
+    }
+  ],
+  "treasury_closed": true
+}

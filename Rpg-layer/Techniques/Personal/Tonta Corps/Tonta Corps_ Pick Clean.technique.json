@@ -1,0 +1,47 @@
+{
+  "$craft": {
+    "referenceId": "01a236bf-f44b-7084-a878-e00bcd140932"
+  },
+  "key": "tonta-corps-pick-clean",
+  "core": "weaken",
+  "haki": false,
+  "mode": "technique",
+  "name": "Tonta Corps: Pick Clean",
+  "effect": "Use one Support action. Oppose d10 + dexterity with the defender's matching Active Attribute or a legal defensive substitution. \n\nFlaws worth up to Core Power in Skill Points.\n\nOn a hit, for 3 rounds: Weak Physical Attacker 2, Impaired Evasion 1.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 9,
+  "damage_type": "none",
+  "description": "In a flash they steal a weapon or clothes: for 3 rounds the target hits softer and dodges worse.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "weak-physical-attacker",
+        "referenceId": "e385be28-d449-552c-aa4e-0c291201f5cf",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 2
+    },
+    {
+      "flaw": {
+        "slug": "impaired-evasion",
+        "referenceId": "562456e0-4aa0-554d-82b0-7338f6fbf290",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** In a flash they steal a weapon or clothes: for 3 rounds the target hits softer and dodges worse.\n\n**How to use it:** Spend your Support action and pay Stamina.\n\n**The details:**\n- Flaws worth up to Core Power in Skill Points\n- Weak Physical Attacker 2, Impaired Evasion 1 for 3 rounds\n",
+  "requirements": "Tonta Corps' personal Technique.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "variant_limits": [],
+  "adaptation_notes": "Fighting-NPC block Technique (2 Dec 2026, briefs/fighting-npcs-plan.md), built with Build Technique's rules.",
+  "variant_modifiers": [],
+  "minimum_core_power": 1
+}

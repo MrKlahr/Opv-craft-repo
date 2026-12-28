@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fc-53cfd7662ea3"
+  },
+  "key": "beta-beta-sticky-blast",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Beta Beta: Sticky Blast",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d88827cd-11fb-4bea-860f-468e95d89d57"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nAll targeted ground becomes Rough Terrain for the rest of the battle. This is a paid Season 2 modifier.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "beta-beta-no-mi-sticky-sticky-fruit",
+      "referenceId": "019fa4e3-a7a3-74b1-88fd-1d0036d518da",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "terrain-disruption",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "crush",
+  "description": "A jet of mucus fired down a corridor, heavy enough to break ribs and thick enough to leave the survivor stuck to the wall.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You fire a heavy jet of sticky mucus down a corridor, hurting everyone in the line and leaving the ground gluey.\n\n**How to use it:** Spend your Attack for the turn and 8 Stamina. It travels in a straight line 4 squares from you.\n\n**The details:**\n- Anything in the 4-square line is a target — including allies standing there, but reachable even if flying.\n- Roll d10 + Aura (Spirit) vs each target's defense. Damage: 35 + your Spirit attack score, minus their Resistance. Min 0.\n- Every square you blast becomes Rough Terrain (slows movement) for the rest of the fight.\n\n**Good to know:** Stamina is paid even if everyone dodges. The sticky terrain is a mess for you and your allies too. Requires the Beta Beta no Mi (Sticky-Sticky Fruit).",
+  "source_page": 80,
+  "requirements": "Requires actual access to Beta Beta no Mi (Sticky-Sticky Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

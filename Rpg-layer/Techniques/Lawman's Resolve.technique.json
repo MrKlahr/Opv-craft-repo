@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f1367-9b3a-7020-aae1-2b7c3c8de8c6"
+  },
+  "key": "lawman-s-resolve",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Lawman's Resolve",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/cea7adc9-3d91-4941-b236-885d82a087e1"
+  },
+  "effect": "Support Action. Grant Iron Defense rank 1 for three rounds including activation. The purchased grants cost 4 SP, so personal Core Power must be at least 2. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 2,
+  "description": "Genzo plants his feet and sets his jaw, rallying those around him with sheer stubborn authority. A protective stance that radiates defiance — the look of a man who has nothing left to lose and a village to protect. He is not a fighter, but he will not be moved.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A stubborn defensive stance that solidifies you and rallies anyone watching. Grants you the Iron Defense skill at rank 1, making you noticeably tougher against incoming harm.\n\n**How to use it:** Spend a Support action and 3 Stamina.\n\n**The details:**\n- Only affects you (self-limit), not anyone else.\n- Lasts 3 rounds, counting the round you activate it.\n- A new Boost replaces the old one — you can't have two Boosts stacked at once.\n\n**Good to know:** This is for a character who refuses to be moved, like Genzo holding the village's line. Rides on top of whatever Iron Defense ranks you already own.",
+  "source_page": 79,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

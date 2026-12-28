@@ -1,0 +1,271 @@
+{
+  "$craft": {
+    "referenceId": "01a19c70-12c2-7920-9f78-a96f0fe28b0b",
+    "metadata": {
+      "map": {
+        "grid": {
+          "mode": "square",
+          "color": "#d1d5db",
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "opacity": 0.3,
+          "cellSize": {
+            "unit": "m",
+            "value": 2
+          },
+          "snapTokens": true
+        },
+        "areas": [
+          {
+            "id": "9245c5a0-1113-5edd-a768-6208757d769e",
+            "label": "Fountain Plaza",
+            "style": {
+              "fillColor": "#d4a84d",
+              "fillOpacity": 0.05,
+              "strokeColor": "#d4a84d",
+              "strokeWidth": 1.5
+            },
+            "locked": false,
+            "vertices": [
+              {
+                "x": 0.19923277769300804,
+                "y": 0.5053150452909037
+              },
+              {
+                "x": 0.21230388909339254,
+                "y": 0.5015513834824954
+              },
+              {
+                "x": 0.239270526972579,
+                "y": 0.5068448735310637
+              },
+              {
+                "x": 0.27237754603156916,
+                "y": 0.5323340959098959
+              },
+              {
+                "x": 0.26646116822725874,
+                "y": 0.57652982824016
+              },
+              {
+                "x": 0.23903471671860752,
+                "y": 0.5975760725954348
+              },
+              {
+                "x": 0.20884570019123733,
+                "y": 0.6017146745024284
+              },
+              {
+                "x": 0.1896717399969643,
+                "y": 0.5732472242595873
+              },
+              {
+                "x": 0.18661823046746923,
+                "y": 0.5423368174268948
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "69642e16-3d81-570e-a62f-2c144ca36aca",
+            "label": "Casino promenade",
+            "style": {
+              "fillColor": "#d4a84d",
+              "fillOpacity": 0.05,
+              "strokeColor": "#d4a84d",
+              "strokeWidth": 1.5
+            },
+            "locked": false,
+            "vertices": [
+              {
+                "x": 0.46100140555006036,
+                "y": 0.4999007214075102
+              },
+              {
+                "x": 0.73512763565921,
+                "y": 0.33590112849018816
+              },
+              {
+                "x": 0.7724921935288053,
+                "y": 0.3684965965037875
+              },
+              {
+                "x": 0.4781798739059676,
+                "y": 0.5218549944608253
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "393b6537-8298-534d-bf25-85d9b0541c8c",
+            "exit": {
+              "to": "01a1f470-13a5-72f9-b171-662d6dbeca9c",
+              "kind": "door",
+              "arriveAt": "e5db9e12-41e2-58a4-ae3c-d54c8398772f",
+              "direction": "in"
+            },
+            "label": "Backstage curtain",
+            "style": {
+              "fillColor": "#ba945e",
+              "fillOpacity": 0,
+              "strokeColor": "#ba945e",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.366,
+                "y": 0.435
+              },
+              {
+                "x": 0.375,
+                "y": 0.433
+              },
+              {
+                "x": 0.384,
+                "y": 0.441
+              },
+              {
+                "x": 0.388,
+                "y": 0.465
+              },
+              {
+                "x": 0.376,
+                "y": 0.462
+              },
+              {
+                "x": 0.369,
+                "y": 0.451
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 500
+        },
+        "walls": [],
+        "points": [],
+        "terrain": [],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f6831f15-7941-4350-bb2b-6a6b6478a9be",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "transport": {
+        "kind": "ship",
+        "speed": {
+          "unit": "km/h",
+          "value": 4
+        },
+        "travels": "water",
+        "capacity": 100000
+      },
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hull": 100,
+  "name": "Gran Tesoro",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/49cc35b9-b863-4bde-9104-9b1135949433"
+  },
+  "notes": "FILM MATERIAL — One Piece Film: Gold. Linked to the Gran Tesoro location (`gran-tesoro`), the Gran Tesoro faction, and the scheduled world event `[MOV] Gran Tesoro opens` (Day 320).\n\nAHEAD OF THE CAMPAIGN AT DAY 1: Like its Location and Faction records, this vessel is not yet built on Day 1. When `[MOV] Gran Tesoro opens` resolves, update `currentState` and `current_location` to place it in the New World with Gild Tesoro, Baccarat, Tanaka, Dice, and Carina aboard.",
+  "captain": {
+    "slug": "tesoro",
+    "referenceId": "019fb900-4957-76c0-be0d-64bf578d4a94",
+    "fileTypeSlug": "character"
+  },
+  "faction": {
+    "slug": "gran-tesoro-government",
+    "referenceId": "019fb900-4958-722c-abfb-0f360c88ef13",
+    "fileTypeSlug": "faction"
+  },
+  "heading": "",
+  "capacity": 100000,
+  "supplies": {
+    "ammo": 100,
+    "food": 365,
+    "water": 365
+  },
+  "condition": "Excellent",
+  "ship_type": "Man O' War",
+  "base_speed": 4,
+  "description": "A ten-kilometer-long entertainment ship and independent state ruled by \"Gold Emperor\" Gild Tesoro. Built atop a colossal golden vessel propelled by two giant sea turtles, Gran Tesoro is the largest entertainment city in the world — a gleaming metropolis of casinos, hotels, racecourses, and vaults where twenty percent of the world's Beri circulates and every inch of gold answers to Tesoro's Goru Goru no Mi.",
+  "destination": "",
+  "currentState": "Day 1. NOT YET BUILT. Gild Tesoro is alive in this era, but the golden entertainment ship-city that carries his name has not yet been commissioned or recognized by the World Government. It enters the board when [MOV] Gran Tesoro opens fires.",
+  "hull_profile": {
+    "slug": "large-hull",
+    "referenceId": "01a1a1bf-1bdb-7cb0-8b5d-c4ad9ed63470",
+    "fileTypeSlug": "ship-hull-profile"
+  },
+  "ship_locations": [
+    {
+      "slug": "gran-tesoro-casino-grand-floor",
+      "referenceId": "019fb905-2213-745e-849d-cba9636d1713",
+      "fileTypeSlug": "ship-compartment"
+    },
+    {
+      "slug": "gran-tesoro-guest-marina",
+      "referenceId": "01a1f43c-87bb-714b-97a3-14fd7f44ec26",
+      "fileTypeSlug": "ship-compartment"
+    },
+    {
+      "slug": "gran-tesoro-ferris-wheel-gardens",
+      "referenceId": "01a1f43c-87bb-714b-97a3-0c5976124879",
+      "fileTypeSlug": "ship-compartment"
+    },
+    {
+      "slug": "gran-tesoro-open-air-theatre",
+      "referenceId": "01a1f43c-87bb-714b-97a3-1b1dc71650ef",
+      "fileTypeSlug": "ship-compartment"
+    },
+    {
+      "slug": "gran-tesoro-glass-arcade",
+      "referenceId": "01a1f43c-87bb-714b-97a3-1096161e1127",
+      "fileTypeSlug": "ship-compartment"
+    },
+    {
+      "slug": "gran-tesoro-cargo-quay",
+      "referenceId": "01a1f43c-87ba-767b-bb14-c24d4a728d4b",
+      "fileTypeSlug": "ship-compartment"
+    },
+    {
+      "slug": "gild-tesoros-private-office",
+      "referenceId": "01a1f470-13a5-72f9-b171-68641f5966e8",
+      "fileTypeSlug": "ship-compartment"
+    },
+    {
+      "slug": "carinas-dressing-room",
+      "referenceId": "01a1f470-13a5-72f9-b171-662d6dbeca9c",
+      "fileTypeSlug": "ship-compartment"
+    },
+    {
+      "slug": "gran-tesoro-high-roller-salon",
+      "referenceId": "01a1f470-13a5-72f9-b171-71337904e252",
+      "fileTypeSlug": "ship-compartment"
+    },
+    {
+      "slug": "gran-tesoro-casino-security-room",
+      "referenceId": "01a1f470-13a5-72f9-b171-6f6f0fd0f927",
+      "fileTypeSlug": "ship-compartment"
+    }
+  ],
+  "ship_materials": 0,
+  "current_location": "Not yet commissioned at Day 1 — later sails the New World as an independent floating state"
+}

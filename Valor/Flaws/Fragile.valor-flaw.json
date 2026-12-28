@@ -1,0 +1,32 @@
+{
+  "$craft": {
+    "referenceId": "1ecb6def-3f71-5849-9ffd-5665501d6b07"
+  },
+  "key": "fragile",
+  "name": "Fragile",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c9f1aefa-0b09-4d20-974d-6226579dafff"
+  },
+  "action": "",
+  "effect": "Maximum Health is reduced by 30.",
+  "season": 1,
+  "special": "If this is applied to a target via a Weaken Core, it does not reduce their current Health unless their current Health is above what their new maximum Health would be. If Fragile causes Health to be lost in this manner, it is regained when the Weaken expires.",
+  "category": "flaw",
+  "level_up": "Health is reduced by a further 15.",
+  "description": "You have difficulty rolling with punches and staying on your feet.",
+  "plain_words": "**What it means:** You're easier to break than most — your maximum Health is cut.\n\n**When it kicks in:** Always — it's a flat stat penalty.\n\n**The downside:** Your max Health drops by **30**. Each rank you buy (this upgrades fast) drops it by another **15**, so a second rank means 45 less Health.\n\n**Why take it:** Gives you 3 Skill Points up front (and cheap ranks after). It's a real risk in any fight — 30 Health is a significant chunk — so it suits evasive characters who avoid getting hit rather than tanking damage. Not a good pick if you plan to be your party's front-line damage sponge.",
+  "in_play": "Max Health -30, -15 more a rank.",
+  "progression": "Fast",
+  "source_page": 36,
+  "availability": "purchasable",
+  "initial_cost": 3,
+  "upgrade_cost": 2,
+  "prerequisites": "",
+  "stat_adjustments": [
+    {
+      "stat": "max_health",
+      "initial": -30,
+      "per_rank": -15
+    }
+  ]
+}

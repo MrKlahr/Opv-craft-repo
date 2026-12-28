@@ -1,0 +1,60 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-16399fecf66f"
+  },
+  "key": "green-star-rafflesia",
+  "core": "weaken",
+  "haki": false,
+  "mode": "technique",
+  "name": "Green Star: Rafflesia",
+  "effect": "Support Action. Oppose d10 + Intuition against a legal defense; attacker wins ties. On success grant Impaired Accuracy rank 1, Weak Physical Attacker rank 2, totaling 9 Flaw SP, until the end of the user's turn two turns after activation. A new Weaken overlaps the existing Weaken rather than stacking.\n\nRange: 6 spaces.\n\nBlast: radius 2 spaces around the target point; allies in the area are affected.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "usopp-trick-shots",
+      "referenceId": "019fbf28-3f2b-7353-9b44-a0a808425212",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 2
+    }
+  ],
+  "core_power": 14,
+  "damage_type": "none",
+  "description": "Hissatsu: Midori Boshi: Rafflesia. A Pop Green that blooms into a giant rafflesia and fills the air with a stench nobody can fight through. Used in Dressrosa.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "impaired-accuracy",
+        "referenceId": "dca442fb-7eb8-5ad6-8627-da1c22640fbd",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    },
+    {
+      "flaw": {
+        "slug": "weak-physical-attacker",
+        "referenceId": "e385be28-d449-552c-aa4e-0c291201f5cf",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 2
+    }
+  ],
+  "plain_words": "**What it does:** A giant stinking flower: foes in the area gag, aim badly and hit softly.\n\n**How to use it:** Spend your Support action and 21 Stamina.\n\n**The details:**\n- Roll d10 + Intuition, opposed by each target's defense. On success they get Impaired Accuracy rank 1, Weak Physical Attacker rank 2 for 3 rounds.\n- Range: 6 spaces.\n- Blast: radius 2 spaces around the target point; allies in the area are affected.\n\n**Good to know:** Allies in the area are affected too. You pay the Stamina even on a miss.",
+  "requirements": "Requires Kabuto (or a slingshot) and Pop Green seeds.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 20,
+  "catalogue_role": "template",
+  "adaptation_notes": "Canon move (Dressrosa), added 3 Dec 2026. Weaken Core. Technique Level 20 (Core Power 14, Modifier levels 6), built for Usopp at level 20 ([DRE] 887 - Departure from Dressrosa).",
+  "minimum_core_power": 1
+}

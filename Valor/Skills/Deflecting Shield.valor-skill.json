@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "a4c4a552-ad45-5244-af7f-2035c1e6a719"
+  },
+  "key": "deflecting-shield",
+  "name": "Deflecting Shield",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a606dad1-4d70-4120-bd90-b3e6140bab87"
+  },
+  "action": "",
+  "effect": "When using the Area Shield Skill against a Technique with the Line Attack Modifier, if you successfully defend for yourself or an ally, you may deflect the Technique as per Line Deflect.",
+  "season": 3,
+  "special": "You must have the Area Shield and Line Deflect Skills to take this Skill. You may not deflect the same line more than once, but you can divert it from targeting other allies being targeted by the Technique in this fashion.",
+  "category": "reaction",
+  "level_up": "",
+  "description": "While shielding your allies you can use the shield to deflect line attacks back at your foes.",
+  "plain_words": "**What it does:** Your shield can bounce line attacks away instead of just blocking them.\n\n**How to use it:** Triggered when you use the Area Shield Skill against a Technique with Line Attack, and you successfully defend for yourself or an ally. Costs 4 Skill Points, Fixed.\n\n**The details:**\n- Instead of taking the hit, you deflect the Technique exactly like the Line Deflect Skill.\n- You can't deflect the same line twice, but you can divert it away from other allies it would hit.\n\n**Good to know:** Requires both Area Shield AND Line Deflect Skills (fixed prerequisites). A defense into redirection play — turn the enemy's beam attack back where it hurts them.",
+  "in_play": "GM's call: a Line you block for yourself or an ally can be bent away.",
+  "progression": "Fixed",
+  "source_page": 57,
+  "availability": "purchasable",
+  "initial_cost": 4,
+  "upgrade_cost": 0,
+  "prerequisites": "You must have the Area Shield and Line Deflect Skills to take this Skill. You may not deflect the same line more than once, but you can divert it from targeting other allies being targeted by the Technique in this fashion.",
+  "requires": {
+    "skills": [
+      {
+        "slug": "area-shield",
+        "referenceId": "f5e17a64-c76a-5983-a4a6-c98c7144bbc4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "line-deflect",
+        "referenceId": "81f7350a-c017-5893-afed-a07b51c19de9",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": []
+}

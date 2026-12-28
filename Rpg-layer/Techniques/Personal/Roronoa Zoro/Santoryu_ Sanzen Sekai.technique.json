@@ -1,0 +1,53 @@
+{
+  "$craft": {
+    "referenceId": "01a1f025-9d3a-7498-9ccd-8748f73fd5c9"
+  },
+  "key": "santoryu-sanzen-sekai",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Santoryu: Sanzen Sekai",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c97724c4-4929-442a-97b0-845ef0663294",
+    "generation": {
+      "prompt": "A fierce three-sword swordsman in a dark green sash and open white shirt launches through a line of shadowy enemies, body low and twisting as he charges straight ahead. One katana clenched in each hand, the third held in his mouth, all three blades spinning into a vast circular slash that sweeps across the frame; enemies caught in its path recoil as silhouettes, struck by the rushing cut. Compose the swordsman left of center, blades and jagged slash arcs driving toward the right, with strong foreshortening and a clear sense of relentless forward momentum. Pitch-black and charcoal void, explosive sumi-e ink splashes, sharp white shockwave strokes, and crimson-and-gold impact sparks tracing the blade path. Premium modern pirate-adventure anime illustration, bold controlled black ink, dramatic cel-shading, restrained painted transitions, tactile matte fabric and steel, coherent directional light, fierce chiaroscuro, high contrast, no text, no labels, no watermarks.",
+      "status": "success",
+      "startedAt": "2026-11-18T19:33:21.026Z",
+      "finishedAt": "2026-11-18T19:33:29.679Z"
+    }
+  },
+  "owner": {
+    "slug": "zoro",
+    "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRush: combined with the Move Action. Zoro moves through enemies, ignoring their Zones of Control, and the cut targets every space he moves through.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1,
+      "condition": "three swords equipped"
+    }
+  ],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "rush-attack",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "slash",
+  "description": "Zoro plants his three swords and charges straight through the enemy line, blades turning as he goes — Three-Sword Style: Three Thousand Worlds. Everything in the path of the rush is cut before it can react, and the swordsman ends the pass already turning back around.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Zoro's finisher — he charges through his enemies with all three swords turning, cutting everything he passes.\n\n**How to use it:** Spend your Attack for the turn AND your Move, plus 20 Stamina. As an Ultimate it works once per scene, and it needs the Ultimate slot earned at level 5.\n\n**The details:**\n- A rush: he moves through enemies (they can't stop him with Zones of Control) and every space he moves through is cut.\n- Roll d10 + Muscle once against each target he passes through; ties go to you.\n- Damage = 72 + your [Strength] attack score, minus each target's Defense.\n\n**Good to know:** You pay the Stamina even if you miss. Requires all three swords equipped.",
+  "source_page": 94,
+  "requirements": "Requires actual access to Santoryu (Three-Sword Style) and an earned Ultimate slot. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, taken as one rank of Rush Attack (reduced to +2 for a Strength Technique). Ultimate Techniques may be used once per scene.",
+  "minimum_core_power": 1
+}

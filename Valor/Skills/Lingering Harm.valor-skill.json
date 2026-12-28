@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59"
+  },
+  "key": "lingering-harm",
+  "name": "Lingering Harm",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9059d4de-e0c5-4617-ab72-5327aba6dd2e",
+    "generation": {
+      "prompt": "A pirate fighter's fist pulling back as fire and poison cling to what it struck and keep burning.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.959Z",
+      "finishedAt": "2026-12-11T10:42:05.764Z"
+    }
+  },
+  "action": "Passive",
+  "effect": "Passive: each of your Damage and Ultimate Damage Techniques gains one free rank of Persistent Effect (no Technique Level, no Technique Points).",
+  "season": 1,
+  "special": "",
+  "category": "Source (Kit)",
+  "description": "A power whose harm stays after the blow.",
+  "plain_words": "**What it does:** What you hit keeps hurting: fire keeps burning, poison keeps working.\n\n**How to use it:** Always on. The sheet adds Persistent Effect to every attacking Technique.",
+  "progression": "Fixed",
+  "availability": "gm-approval",
+  "initial_cost": 0,
+  "upgrade_cost": 0,
+  "prerequisites": "Granted by a Source Kit",
+  "stat_adjustments": [],
+  "dual_damage_types": false,
+  "technique_bonuses": [
+    {
+      "applies_to": "damage",
+      "free_modifier": "persistent-effect"
+    }
+  ]
+}

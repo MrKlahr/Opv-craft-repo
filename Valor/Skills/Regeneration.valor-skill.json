@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "10d9d10c-0629-5972-909f-9bc4fe33f2b7"
+  },
+  "key": "regeneration",
+  "name": "Regeneration",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/030f8c76-dd18-4fb9-a08a-62dc17d600bc"
+  },
+  "action": "",
+  "effect": "Health recovers by 10 at the end of every combat round.",
+  "season": 4,
+  "special": "",
+  "category": "permanent",
+  "level_up": "Health recovery per round increases by 10.",
+  "description": "Your wounds knit and heal rapidly on their own.",
+  "plain_words": "**What it does:** Your wounds knit and heal on their own — you recover Health every round of combat, no action needed.\n\n**How to use it:** Automatic; it's always on.\n\n**The details:**\n- Recover 10 Health at the end of every combat round.\n- Each upgrade adds 10 more Health per round.\n\n**Good to know:** Costs 6 Skill Points first, 4 per upgrade. A steady trickle that adds up over a long fight.",
+  "in_play": "By itself: heal 10 Health at the start of your turn from round 2, +10 more a rank.",
+  "progression": "Slow",
+  "source_page": 40,
+  "availability": "purchasable",
+  "initial_cost": 6,
+  "upgrade_cost": 4,
+  "prerequisites": "",
+  "stat_adjustments": [],
+  "requires": {
+    "kits": [
+      {
+        "slug": "lunarian-body",
+        "referenceId": "01a1b667-e610-7348-9859-bb4b7bbf3a76",
+        "fileTypeSlug": "kit"
+      }
+    ]
+  },
+  "triggers": [
+    {
+      "when": "round",
+      "does": "health",
+      "amount": 10,
+      "per_rank": 10
+    }
+  ]
+}

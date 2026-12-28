@@ -1,0 +1,275 @@
+{
+  "$craft": {
+    "referenceId": "01a22cf2-85c9-778a-9bd8-7569ba32c369"
+  },
+  "name": "Bear King Holds The Key Of Clockwork Island",
+  "hooks": [
+    {
+      "hook": "The crew wakes on the beach to find the ship gone from its anchorage, with small footprints leading to the water.",
+      "source": "Development 1",
+      "available": false,
+      "availability_condition": "The crew leaves its ship at anchor unguarded near Clockwork Island's waters."
+    },
+    {
+      "hook": "At Port Dance on Mirrorball Island, men in card-suit coats are tearing down every new wanted poster with a woman's face.",
+      "source": "Bear King's brides",
+      "available": false,
+      "availability_condition": "The crew is at Mirrorball Island while the Trump Pirates are buying posters."
+    },
+    {
+      "hook": "On the horizon an island ticks: towers turn, bridges swing and a great key rises out of its centre.",
+      "source": "The island",
+      "available": false,
+      "availability_condition": "The ship comes within sight of Clockwork Island."
+    },
+    {
+      "hook": "A scientist's hands shake as he bolts a barrel the size of a house; armed men with card-suit badges watch him.",
+      "source": "King Cannon",
+      "available": false,
+      "availability_condition": "The crew gets into the workshops or speaks to the island's people."
+    },
+    {
+      "hook": "A swordsman with a kiwi on his costume demands to know if the crew's swordsman remembers him.",
+      "source": "Pin Joker",
+      "available": false,
+      "availability_condition": "The crew includes a swordsman and meets the Trump Pirates."
+    },
+    {
+      "hook": "On Rare Animal Island a man in a treasure chest shouts at the crew to leave his island.",
+      "source": "Gaimon",
+      "available": false,
+      "availability_condition": "The crew lands on Rare Animal Island."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2fa62ead-ed37-4bcc-81f1-bed7b8842b0c",
+    "focalPoint": {
+      "x": 0.634355378626559,
+      "y": 0.033216783216783216
+    }
+  },
+  "scale": "adventure",
+  "truth": "GM-ONLY. Film material: soft canon. Drop any part a manga fact contradicts.\n\n1. THE KEY: Clockwork Island is built of gears, towers, turning bridges and moving floors, all wound around a single mechanical key at its heart. Seven years ago Bear King and his siblings took the island, and the first thing he seized was the key. If it is broken, the island comes apart. He has never had to do it; the threat has always been enough.\n2. THE TRUMP SIBLINGS: Bear King (captain, Kachi Kachi no Mi: hardens to stone and heats his fists, bounty 11,600,000, level 9), Honey Queen (Toro Toro no Mi: turns to liquid, fights with bombs, sells out her family the moment it loses), Pin Joker (the swordsman; poison feathers; furious at anyone who does not remember him), Boo Jack (spiked armour, rolls as a spiked ball, quiz-show host who answers his own question with \"Bear King!\"), Skunk One (jet pack of paralysing Devil Gas, ends his sentences with \"gas\"). Each commands a piece of the crew. Their men are Trump Pirates with a suit and a number.\n3. THE KING CANNON: the island's scientists are building it under the threat of the key. It is not finished. Two who protested were shot. When it is finished, Bear King means to sail out, rule the East Blue and call himself Pirate King.\n4. THE BRIDE: in the film Bear King sees Nami and decides she will be his bride. This world widens it (not film canon): he falls for women he sees, in person or on wanted posters, demands marriage, and does not hear \"no\". His men collect posters at every port they touch.\n5. THE THIEVES: two young thieves, Borodo and Akisu, steal ships along this coast and have their own score with the Trumps. In the film they steal the Going Merry at anchor while the crew is ashore, and the trail leads to Clockwork Island. They have no files: name them only in the story.\n6. THE CASTLE: the Trumps' fortress at the island's top rearranges itself as the gears turn. The siblings fight on ground that moves, and use it. The fight with Bear King in the film ends at the top of the clock tower.\n7. THE NEIGHBOURS: Rare Animal Island is a short sail away: Gaimon guards five treasure chests there among the strange animals and drives off everyone who lands. Mirrorball Island is a fashion port (Port Dance, Doskoi Panda) where wanted posters go up on every wall. These are stops on the way, with their own stories; the Trumps do not rule them.\n8. NEVER DECIDED: whether the key breaks; whether the island survives the fight; whether Borodo and Akisu get their revenge; whether the cannon is ever fired.",
+  "actors": [
+    {
+      "goal": "Finish the King Cannon, take the East Blue, and be watched becoming Pirate King.",
+      "actor": {
+        "slug": "bear-king",
+        "referenceId": "019fb909-2d6d-7308-b89c-60f4b777c596",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The key, the cannon's progress, and every face on the wanted posters his men bring.",
+      "limit": "Without the key his hold on the island is only five siblings and their men.",
+      "assumes": "Any woman he chooses will marry him, and any island will obey the threat.",
+      "current_plan": "Stand over the scientists, keep the key on him, and send for the next bride."
+    },
+    {
+      "goal": "Be somewhere comfortable when it goes wrong.",
+      "actor": {
+        "slug": "honey-queen",
+        "referenceId": "019fd406-631d-701e-814c-dc12160989cb",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Where the bombs are stored and how fast the crew is losing.",
+      "limit": "She leaves the moment the family stops winning.",
+      "assumes": "Her brother's luck will last until it does not.",
+      "current_plan": "Command from behind others and keep her own way out."
+    },
+    {
+      "goal": "Be recognised by someone who met him years ago.",
+      "actor": {
+        "slug": "pin-joker",
+        "referenceId": "019fd406-631d-701e-814c-e08bc188e556",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Dueling and poison, and every face he thinks should remember him.",
+      "limit": "He drops the duel the moment it goes badly.",
+      "assumes": "Anyone who forgot him owes him a fight.",
+      "current_plan": "Drill the swordsmen and wait for an old opponent."
+    },
+    {
+      "goal": "Hear somebody else answer 'Bear King' to his question.",
+      "actor": {
+        "slug": "boo-jack",
+        "referenceId": "019fd406-631b-7603-a0f8-361336b25aff",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The fortress's moving floors and where to ambush.",
+      "limit": "He is slow out of his ball and overconfident in water.",
+      "assumes": "Everyone below him deserves spikes.",
+      "current_plan": "Guard the approaches and roll over intruders."
+    },
+    {
+      "goal": "Fly higher and see his brother rule the East Blue, gas.",
+      "actor": {
+        "slug": "skunk-one",
+        "referenceId": "019fd406-631d-701e-814c-e75a16acd616",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The island from the air and every boat approaching it.",
+      "limit": "If the jet pack is damaged he panics.",
+      "assumes": "Nobody who cannot fly is a threat.",
+      "current_plan": "Patrol the skies and gas anyone who climbs."
+    },
+    {
+      "goal": "Hold Clockwork Island and its customs house until the cannon is done.",
+      "actor": {
+        "slug": "trump-pirates",
+        "referenceId": "019fb909-2d6e-71dd-aa3a-f9e7802586de",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "Every ship that passes and every captive's family.",
+      "limit": "Their hold rests on the key and on Bear King.",
+      "assumes": "The town will never risk the key.",
+      "current_plan": "Tax passing ships, guard the scientists, carry posters home."
+    },
+    {
+      "goal": "Guard the treasure chests on Rare Animal Island.",
+      "actor": {
+        "slug": "gaimon",
+        "referenceId": "01a217d8-4646-70ce-a737-2d686ee1a1ef",
+        "fileTypeSlug": "character"
+      },
+      "knows": "(Neighbour, Rare Animal Island.) The island's animals and its visitors.",
+      "limit": "He is stuck in a chest and cannot climb the rock.",
+      "assumes": "Every visitor is a thief.",
+      "current_plan": "Chase off whoever lands."
+    }
+  ],
+  "places": [
+    {
+      "slug": "clockwork-island",
+      "referenceId": "019fb909-2d6e-71dd-aa3b-002090ec06bc",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "rare-animal-island",
+      "referenceId": "019ef60d-c00a-7474-b19a-e1374a22fb30",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "mirrorball-island",
+      "referenceId": "019ef615-d462-748c-844b-3e75829dfca2",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "developing",
+  "premise": "Clockwork Island is a town of gears and towers wound around one great mechanical key, and Bear King of the Trump Pirates holds that key. Break it and the island comes apart. For seven years he has ruled by saying so, while the island's scientists build him a King Cannon to take the East Blue. Now he has seen a pretty face on a wanted poster and wants a bride.",
+  "purpose": "conflict",
+  "factions": [
+    {
+      "slug": "trump-pirates",
+      "referenceId": "019fb909-2d6e-71dd-aa3a-f9e7802586de",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Canon place in the story: film material (Clockwork Island Adventure). It fits after Syrup Village (the crew has a ship worth stealing, [EB] 14) and before the Baratie. Soft canon: drop any part a manga fact contradicts. No calendar event fires for it.\n\nPURPOSE: a gag-filled siege on moving ground. Each sibling is a set piece with a running gag. Play the ticking island, the moving fortress, and the threat of the key.\n\nSTATS: all five siblings have Character files (Honey Queen 4, Skunk One 7, Boo Jack 7, Pin Joker 8, Bear King 9). Bear King is a boss for a crew of about level 4 or 5; the siblings fight first. Trump Pirate (Monster) is the rank and file, fought as flunkies. Use Trump Sibling (Monster) only for an unnamed lieutenant.\n\nTHE THIEVES: Borodo and Akisu have no files. Use them as story people; they are not built as fighters.\n\nNEIGHBOURS: Rare Animal Island (Gaimon) and Mirrorball Island are short sails away and stand on their own. Do not make the Trumps rule them.",
+  "characters": [
+    {
+      "slug": "bear-king",
+      "referenceId": "019fb909-2d6d-7308-b89c-60f4b777c596",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "honey-queen",
+      "referenceId": "019fd406-631d-701e-814c-dc12160989cb",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "pin-joker",
+      "referenceId": "019fd406-631d-701e-814c-e08bc188e556",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "boo-jack",
+      "referenceId": "019fd406-631b-7603-a0f8-361336b25aff",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "skunk-one",
+      "referenceId": "019fd406-631d-701e-814c-e75a16acd616",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "gaimon",
+      "referenceId": "01a217d8-4646-70ce-a737-2d686ee1a1ef",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "description": "Film material (Clockwork Island Adventure): five themed siblings, a hostage island of gears, a stolen ship and a wedding nobody agreed to.",
+  "source_kind": "authored",
+  "canon_events": [
+    {
+      "slug": "eb-14-the-going-merry",
+      "referenceId": "019f8b77-e777-7a40-b496-e3e6bf100840",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "The key's state is a fact: if it is broken, the island is in ruins until rebuilt.",
+    "Captives and ships seized by the customs house stay seized until freed.",
+    "The siblings' bounties are real: a crew that takes Bear King in may claim 11,600,000 from the Marines.",
+    "Bear King remembers any bride who escaped and sends for her again."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "trump-pirates",
+        "referenceId": "019fb909-2d6e-71dd-aa3a-f9e7802586de",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The thieves Borodo and Akisu (not Trump men) steal a ship at anchor; the Trump Pirates take it from them and the trail leads to Clockwork Island.",
+      "status": "prepared",
+      "condition": "A crew leaves its ship lightly guarded in these waters.",
+      "consequence": "The crew has to follow on foot, by borrowed boat or by asking around. Anyone left aboard arrives at Clockwork as a captive."
+    },
+    {
+      "actor": {
+        "slug": "bear-king",
+        "referenceId": "019fb909-2d6d-7308-b89c-60f4b777c596",
+        "fileTypeSlug": "character"
+      },
+      "action": "Bear King takes a woman with a bounty and announces their wedding.",
+      "status": "prepared",
+      "condition": "A woman Bear King has seen, in person or on a wanted poster, comes within the Trumps' reach.",
+      "consequence": "A wedding is set in the fortress with the whole crew on guard. Refusing does not stop him. A rescue means getting past the siblings."
+    },
+    {
+      "actor": {
+        "slug": "trump-pirates",
+        "referenceId": "019fb909-2d6e-71dd-aa3a-f9e7802586de",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The customs house seizes a passing ship that will not pay.",
+      "status": "prepared",
+      "condition": "A ship sails into Clockwork Island's waters without paying.",
+      "consequence": "Goods and crew are held in the fortress. Freeing them is a fight against Trump Pirates."
+    },
+    {
+      "actor": {
+        "slug": "bear-king",
+        "referenceId": "019fb909-2d6d-7308-b89c-60f4b777c596",
+        "fileTypeSlug": "character"
+      },
+      "action": "Bear King threatens to break the key and drop the island if he is beaten.",
+      "status": "prepared",
+      "condition": "Bear King is losing a fight in the fortress, or intruders reach the key.",
+      "consequence": "The island starts to come apart around the fight. The crew must save the town, take the key, or end the fight first."
+    },
+    {
+      "actor": {
+        "slug": "bear-king",
+        "referenceId": "019fb909-2d6d-7308-b89c-60f4b777c596",
+        "fileTypeSlug": "character"
+      },
+      "action": "The King Cannon is finished and the Trump Pirates sail to rule the East Blue.",
+      "status": "prepared",
+      "condition": "Nobody has stopped Bear King and the scientists have finished the cannon.",
+      "consequence": "A fleet with a giant cannon threatens the East Blue's towns; Marines are slow to answer."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1
+}

@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "01a232d6-217e-76b7-9b5d-c45032c7e5a1"
+  },
+  "key": "chaining-strikes",
+  "name": "Chaining Strikes",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/25ff82b6-9635-4ce7-9633-967671d8223d",
+    "generation": {
+      "prompt": "A pirate fighter's knuckles cracking with leaping arcs of energy that jump on from one unseen target to the next.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.886Z",
+      "finishedAt": "2026-12-11T10:42:06.456Z"
+    }
+  },
+  "action": "Passive",
+  "effect": "Passive: each of your Damage and Ultimate Damage Techniques gains one free rank of Chain Attack (no Technique Level, no Technique Points).",
+  "season": 1,
+  "special": "",
+  "category": "Source (Kit)",
+  "description": "A power that leaps from one target to the next.",
+  "plain_words": "**What it does:** Your hit jumps on: lightning arcs, a pack that fights in sequence, a song that runs on.\n\n**How to use it:** Always on. The sheet adds the Chain rank to every attacking Technique; buy no Chain rank for it.",
+  "progression": "Fixed",
+  "availability": "gm-approval",
+  "initial_cost": 0,
+  "upgrade_cost": 0,
+  "prerequisites": "Granted by a Source Kit",
+  "stat_adjustments": [],
+  "dual_damage_types": false,
+  "technique_bonuses": [
+    {
+      "applies_to": "damage",
+      "free_modifier": "chain-attack"
+    }
+  ]
+}

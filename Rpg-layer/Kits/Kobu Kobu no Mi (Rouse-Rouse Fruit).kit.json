@@ -1,0 +1,128 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fd-4037622cba6f",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Kobu Kobu no Mi (Rouse-Rouse Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/326227f6-e87d-4fcd-83b3-6398e1a495d2"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "kobu-kobu-rallying-cry",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-c2a84986ef59",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "kobu-kobu-liberation-flag",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-bd83b5288294",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "kobu-kobu-conscript-the-willing",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-ba906824cdb1",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Kobu Kobu no Mi (Rouse-Rouse Fruit) — Paramecia-type. The user rouses the latent courage and strength of anyone willing to hear them, turning frightened civilians into a fighting force. It works on will, not muscle, and it does not work on the unwilling.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The fruit works on will, not muscle — it does not rouse the unwilling, so a listener who holds no courage, or who has decided not to be moved, is simply impossible to drive.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Lift a group past its own fear and win a fight it could not have waged alone.",
+      "unlocks": "Skill Practiced Flow (Courage Multiplies)"
+    },
+    {
+      "tier": 3,
+      "earns": "Turn frightened civilians into a fighting force with one voice.",
+      "unlocks": "Skill Inspire"
+    },
+    {
+      "tier": 4,
+      "earns": "Rally a crowd across noise and distance — be heard where a shout should die.",
+      "unlocks": "Skill Extended Range"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — let your will reach into the world and refuse to surrender.",
+      "unlocks": "Skill Awakening (Kobu Kobu)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Rallying Cry"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Courage Multiplies",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "extended-range",
+        "referenceId": "6e1d7da3-4258-5bf4-aed9-5c19ad02f361",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Kobu Kobu",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "transform-ally"
+  ]
+}

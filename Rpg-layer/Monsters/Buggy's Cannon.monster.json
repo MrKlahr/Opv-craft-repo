@@ -1,0 +1,95 @@
+{
+  "$craft": {
+    "referenceId": "019f0f95-6a22-7ecc-ba76-4487a2c30f15"
+  },
+  "name": "Buggy's Cannon",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cc54ef34-6418-483e-a0f7-4eee14fe1564"
+  },
+  "level": 3,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "The cannon doesn't move on its own — it's fired by Buggy or triggered manually. Once loaded and lit, it fires at the end of the round unless someone puts out the fuse (DC 14 Wits check) or destroys the cannon first. The explosion hits everyone within a 15-foot radius at the target location. Buggy aims it at crowds, buildings, or anyone who's embarrassed him.",
+  "keywords": [],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 5,
+    "mind": 5,
+    "spirit": 5,
+    "agility": 6,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "buggys-cannon-point-blank-shrapnel-blast",
+        "referenceId": "01a1f047-603f-77a8-a5cd-b0a2481bc310",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "A specially made pirate cannon from Buggy's personal arsenal — decorated in garish circus colors with crude clown face motifs etched into the iron barrel. Mounted on a sturdy wooden carriage with iron wheels, it can be wheeled into position and fired with devastating effect. Packed with high-grade gunpowder and shrapnel, it detonates on impact with tremendous force. Buggy keeps it loaded in a small concealed compartment and uses it as his signature finishing move. Once lit, the fuse burns for only seconds — there's no stopping it.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce",
+  "threatRank": "Moderate",
+  "home": [
+    {
+      "slug": "orange-town",
+      "referenceId": "019ec250-2b79-7cdc-adc9-8c9867247eac",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-d787-7060-bff1-3022a0d51338",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 124 - Level 6 — Ace is gone. Jinbe and Crocodile",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f79b2d7c-8f56-424c-a8c9-2f0359103ce3"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Luffy finds Ace already taken to Marineford and frees Jinbe and Crocodile from Level 6."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": null,
+  "authority": "canon",
+  "start_day": 124,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Ace has already been taken to Marineford. Luffy finds Jinbe (jinbe) imprisoned for refusing to fight Whitebeard. Crocodile (crocodile) is offered freedom. Magellan the Warden blocks the escape — Doku Doku no Mi, poison that kills with a touch. Forces: monkey-d-luffy, jinbe, crocodile, marines.",
+  "predecessor": {
+    "slug": "sw-124-level-by-level-allies-from-the-past",
+    "referenceId": "019f8b7c-d390-7578-9c08-161a5f260ee3",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Ace has already been taken to Marineford. Luffy finds Jinbe (jinbe) imprisoned for refusing to fight Whitebeard. Crocodile (crocodile) is offered freedom. Magellan the Warden blocks the escape — Doku Doku no Mi, poison that kills with a touch. Forces: monkey-d-luffy, jinbe, crocodile, marines.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 124,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Luffy finds Ace already taken to Marineford and frees Jinbe and Crocodile from Level 6.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "jinbe",
+        "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+        "fileTypeSlug": "character"
+      },
+      "to": "Impel Down"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "sw-124-level-by-level-allies-from-the-past",
+      "referenceId": "019f8b7c-d390-7578-9c08-161a5f260ee3",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "crocodile",
+      "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "jinbe",
+      "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "magellan",
+      "referenceId": "019f9f64-e39f-7609-b7ad-3fc734f80fb4",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "whitebeard-pirates",
+      "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "impel-down-jailers",
+      "referenceId": "59a38b35-a532-5973-8605-02291ab3c211",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

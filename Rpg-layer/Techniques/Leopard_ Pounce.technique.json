@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019fa4ed-346d-75fa-9527-c7481e9706c5"
+  },
+  "key": "leopard-pounce",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Leopard: Pounce",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2f2ab09e-9c7a-4eae-9c7a-47d146c4b6b9"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nOn a successful hit, target is Prone.\n\nMove 1 extra spaces before or after the attack; this does not ignore Zones of Control.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "neko-neko-no-mi-model-leopard",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-652317cbf66e",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "dash",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "slash",
+  "description": "He crosses the distance in one movement and is already on top of them.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A lightning-fast leap that covers distance and knocks the target flat before you're even on top of them.\n\n**How to use it:** Spend your Attack action and 12 Stamina.\n\n**The details:**\n- You may move 1 extra square before or after (this doesn't ignore enemy Zones of Control).\n- Range: 4 squares.\n- Roll d10 + Muscle vs. the target's defense; win or tie to hit.\n- Damage: 35 + your Strength attack score, minus their Defense.\n- On a hit, the target is knocked Prone (half move, −1 to defend).\n\n**Good to know:** Pouncing right into an enemy's nearby squares still costs the extra movement. You pay Stamina even on a miss. Requires the Leopard Fruit.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Neko Neko no Mi, Model: Leopard. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 4,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

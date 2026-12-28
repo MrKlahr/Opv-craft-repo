@@ -1,0 +1,67 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7d-1400-7ee0-83b6-e480ed76180c",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[WAN] 955 - Gear Fifth",
+  "saga": "wano",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c69a352a-97cf-411b-b2ee-9d7efe798ca8"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Luffy awakens Gear Fifth and the Hito Hito no Mi, Model: Nika, terrifying the World Government."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "onigashima",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-eea0dfaa79f1",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 955,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Luffy awakens. The Hito Hito no Mi, Model: Nika. The Drums of Liberation beat across Onigashima. Joy Boy returns — white hair, laughing. \"This is my peak.\" Forces: monkey-d-luffy.",
+  "predecessor": {
+    "slug": "wan-955-luffy-falls",
+    "referenceId": "019f8b7d-13f6-7d0c-86d7-1d9383b0a6ac",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Luffy awakens. The Hito Hito no Mi, Model: Nika. The Drums of Liberation beat across Onigashima. Joy Boy returns — white hair, laughing. \"This is my peak.\" Forces: monkey-d-luffy.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 955,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Luffy awakens Gear Fifth and the Hito Hito no Mi, Model: Nika, terrifying the World Government.",
+  "requires": [
+    {
+      "slug": "wan-955-luffy-falls",
+      "referenceId": "019f8b7d-13f6-7d0c-86d7-1d9383b0a6ac",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "$craft": {
+    "referenceId": "019fb3ad-ad24-76e1-9713-7f46e2c2111c",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Jack's Shotels",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/fb2faf5a-fa2b-4dfe-8e0a-d0d7ca7c0d6c"
+  },
+  "notes": "",
+  "value": 0,
+  "origin": "",
+  "rarity": "epic",
+  "weight": 9,
+  "category": "weapon",
+  "keywords": [
+    "beast-pirates",
+    "paired",
+    "named-weapon",
+    "power-weapon"
+  ],
+  "valor_use": "Select the shotels for Feint and Great Accuracy. Attack rolls gain +1. Feint spends a Support Action and uses its Dexterity/Intuition opposed roll to add a Damage Increment to the next attack on that target this turn if successful.",
+  "item_level": 9,
+  "techniques": [],
+  "two_handed": false,
+  "damage_type": "slash",
+  "description": "Two hooked shotels, curved so far that a shield is no use against them — the blade simply arrives from the wrong side. Their owner razed a country for five days over a single unanswered question, and the weapons suit him: they are built to get around whatever is in the way rather than through it.",
+  "is_template": false,
+  "power_class": "major",
+  "source_page": 117,
+  "weapon_form": "armor-piercing",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "feint",
+        "referenceId": "ba02a179-3d55-5b7c-8584-f4eedb893bae",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "paired-shotels",
+    "deep-curves",
+    "feinting-edge"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Major level 9: Feint 1 [6 SP], Great Accuracy 1 [8 SP]; 14/18 SP used.\n\nThe deeply curved pair rewards finding an angle around a guard; it should not simply delete every shield's mechanics.\n\nA failed next attack spends the Feint without bonus damage. Curving around a shield is the method, not automatic defense denial or Piercing Strike. Both swords are one package; Jack's mammoth body, endurance, cruelty and extra actions are not granted with them. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules."
+}

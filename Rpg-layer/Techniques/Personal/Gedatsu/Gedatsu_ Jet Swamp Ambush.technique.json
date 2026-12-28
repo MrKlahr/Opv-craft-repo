@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2b-75a4-833c-b11729d76408"
+  },
+  "key": "gedatsu-jet-swamp-ambush",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Gedatsu: Jet Swamp Ambush",
+  "owner": {
+    "slug": "gedatsu",
+    "referenceId": "019f4e0b-a4c0-7730-94d8-e1553e016172",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nMultiple Targets: up to 3 different targets; never the same target twice.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 14,
+  "damage_type": "crush",
+  "description": "He sinks into the swamp cloud and explodes out of it under the enemy's feet.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) Rises out of the swamp to hit several foes and knock them down.\n\n**How to use it:** Spend your Attack for the turn and 30 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 136 + your Strength attack score, minus each target's Defense.\n- Multiple Targets: up to 3 different targets; never the same target twice.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 14.",
+  "source_page": 94,
+  "requirements": "Gedatsu must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 10,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Rush Attack removed (not allowed with Line, Multiple Targets or Ranged); Core Power +4 keeps the same Technique level.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2855465a-e570-42f8-bb95-f57f6ad95feb"
+  }
+}

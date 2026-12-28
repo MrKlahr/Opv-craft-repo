@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "01a21815-bdce-735c-9197-7ccb7f5135d1"
+  },
+  "key": "t-bone-ship-cutter",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "T-Bone: Ship Cutter",
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, in an earned Ultimate slot.\n\nHits everyone in a line of 6 spaces, starting up to 4 spaces away; allies in the line are hit too.\n\nChoose up to 3 6-space lines. Each creature in any of them can be hit once.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 3
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    }
+  ],
+  "core_power": 15,
+  "damage_type": "slash",
+  "description": "T-Bone cuts once, and a hull parts in straight lines and right angles.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** T-Bone cuts once, and a hull parts in straight lines and right angles.\n\n**How to use it:** Spend your Attack action and pay Stamina. It is an Ultimate: once per scene.\n\n**The details:**\n- The cut that earned his name.\n- Hits everyone in a line of 6 spaces, starting up to 4 spaces away; allies in the line are hit too.\n- Choose up to 3 6-space lines. Each creature in any of them can be hit once.\n",
+  "source_page": 94,
+  "requirements": "T-Bone's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "owner": {
+    "slug": "t-bone",
+    "referenceId": "01a217e9-a5cb-7333-b2cd-7df9a0f5ed8c",
+    "fileTypeSlug": "character"
+  },
+  "adaptation_notes": "New personal Technique (19 Nov 2026 review): spends T-Bone's unspent Ultimate slot 3, level 18.",
+  "minimum_core_power": 1
+}

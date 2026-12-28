@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "fd3d9a93-043d-58b9-882e-8f9a47fc2d67"
+  },
+  "key": "karakuri-castle-battlement-volley",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Karakuri Castle - Battlement Volley",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/63c4b7e1-abce-44fa-a71d-6ff3f9b73104"
+  },
+  "effect": "Attack Action. Damage Core Power 8 + Ranged Technique 2 (+2) + Blast Radius 1 (+2) gives Technique level 12 and a cost of 14 Stamina, with no Limits. Place a radius-1-space blast with its center within 8 spaces of any occupied castle square; Agility Ranged Technique supplies 4 spaces per rank. Target each character in that area once, allies included but excluding the user; Flying targets are eligible. Roll d10 + Dexterity, including the Master +1, Increased Size and other applicable adjustments, against each target's permitted matching or substituted Active Attribute. Each hit deals 15 + 5 x personal Core Power + Agility Attack physical damage. Agility Attack is 3 x (Agility + Level), plus purchased Attack adjustments under the campaign Master ruling. Subtract Defense, minimum zero. This is one Technique activation, not an independent turn for every turret.\n\nUse the acting participant's learned Core Power and current purchased effects. Spend the activation cost once, including a miss; keep all ongoing effects and expenditures on that participant, not the shared definition. Ordinary opposed ties favor the aggressor.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "pierce",
+  "description": "Gun ports open between the iron crenellations. A spread of shot tears through a chosen patch of ground, announcing exactly where Ratchet wants nobody standing.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Gun ports open along the castle's walls and a spread of shot tears through a chosen patch of ground — Ratchet announcing exactly where he wants nobody standing.\n\n**How to use it:** Spend your Attack action and 14 Stamina.\n\n**The details:**\n- Pick a point within 8 squares of any castle square and blast a 1-square-radius area around it.\n- Everyone in that area (allies included, but not you) gets attacked once. Flying targets can be hit.\n- Roll d10 + Dexterity (Agility) against each target; you win ties.\n- Each hit deals 55 + your Agility attack score physical damage, minus their Defense.\n\n**Good to know:** Your own allies inside the area get clipped too, so aim carefully. It counts as one Technique activation (one Stamina cost), not one per turret. Pay it even if everyone dodges.",
+  "source_page": 80,
+  "requirements": "Requires the specific named boss body and this personally learned Technique. A Source, narrative description or visible appendage does not grant an extra activation.",
+  "skill_grants": [],
+  "minimum_level": 12,
+  "adaptation_notes": "Authored One Piece boss adaptation using printed Valor V4.2 Cores, Modifiers and Limits, not an official named-monster statistic. Apply the complete Master NPC package and the project's declared interpretation of Master Attack.",
+  "minimum_core_power": 8
+}

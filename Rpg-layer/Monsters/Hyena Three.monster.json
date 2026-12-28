@@ -1,0 +1,110 @@
+{
+  "$craft": {
+    "referenceId": "01a22d18-5a64-765a-afde-702b9a44dcec"
+  },
+  "haki": false,
+  "name": "Hyena Three",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a86799cf-706c-4957-bbf7-c4b7ad9693fa",
+    "generation": {
+      "prompt": "The Hyena Three, three scruffy pirate brothers standing together as a trio, from the three reference faces: grinning, lanky, hyena-like lackeys in pirate clothes, full figures, plain background.",
+      "status": "success",
+      "startedAt": "2026-11-30T16:13:27.659Z",
+      "finishedAt": "2026-11-30T16:13:42.631Z"
+    }
+  },
+  "level": 2,
+  "notes": "Danny, Denny and Donny of the Eldoraggo Pirates, one group of three. Each falls on a successful hit.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "members": [
+    {
+      "npc": {
+        "slug": "danny",
+        "referenceId": "01a2328f-422a-75a8-85ed-18824447849d",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Danny",
+      "note": "Purple top ponytail, big nose, sunglasses on his head, striped yellow shirt and blue vest. Cocky Eldoraggo underling who hunts Woonan's gold."
+    },
+    {
+      "npc": {
+        "slug": "denny",
+        "referenceId": "01a2328f-422a-75a8-85ed-1d63172b942c",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Denny",
+      "note": "Fuzzy black disco hair, goatee, square face, pink disco clothes with white trim. Cocky Eldoraggo underling; runs once the boss falls."
+    },
+    {
+      "npc": {
+        "slug": "donny",
+        "referenceId": "01a2328f-422a-75a8-85ed-23ace4d5dac6",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Donny",
+      "note": "Short parted pink hair, casino dealer's suit with bow tie and open black jacket. Eldoraggo underling; later serves the Trump Pirates."
+    }
+  ],
+  "behavior": "They fight as a trio and only while Eldoraggo stands. When he falls or a foe beats one of them, the rest run.",
+  "keywords": [
+    "east-blue",
+    "eldoraggo-pirates",
+    "hyena-three",
+    "pirate",
+    "film",
+    "movie-1",
+    "danny",
+    "denny",
+    "donny"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 3,
+    "spirit": 4,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "bash",
+        "referenceId": "019f9e10-2b02-7609-850f-b568201f8ea2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "The Hyena Three: Danny, Denny and Donny, three cocky underlings of Eldoraggo who help him hunt Woonan's gold. Danny has purple hair in a short top ponytail, a big nose, round sunglasses on his head, a striped yellow shirt, a blue vest and blue polka-dot shorts. Denny has fuzzy black disco hair, a goatee, a square face and pink disco clothes with white trim. Donny has short parted pink hair and a casino dealer's suit with a bow tie under an open black jacket.",
+  "disposition": "hostile",
+  "default_count": 3,
+  "conversion_notes": "Missing canon group added 30 Nov 2026 (One Piece Fandom wiki: Hyena Three, Eldoraggo Pirates). Built like the low-level flunkies (Pirate Deckhand, Hired Thug); canon gives them no named move, so they use Bash.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "woonans-island",
+      "referenceId": "019fb909-2d6e-71dd-aa3b-166c143e7c22",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

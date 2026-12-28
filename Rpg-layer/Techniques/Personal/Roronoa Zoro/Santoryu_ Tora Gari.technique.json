@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-7608dfcf3cc3"
+  },
+  "key": "santoryu-tora-gari",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Santoryu: Tora Gari",
+  "owner": {
+    "slug": "zoro",
+    "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nKnock Down: each target hit becomes Prone.\n\nNeeds a Weapon: three swords equipped.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1,
+      "condition": "three swords equipped",
+      "stamina_reduction": 3
+    }
+  ],
+  "sources": [
+    {
+      "slug": "santoryu-three-sword-style",
+      "referenceId": "019fbf28-3f2b-7353-9b44-9b5d9056a90b",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "slash",
+  "damage_type_2": "none",
+  "description": "Three-Sword Style: Tiger Hunt. Zoro crosses all three blades over his shoulders and brings them down together in one crushing diagonal cut. First used on Arlong Park.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A heavy downward cut with all three swords that knocks the target to the ground.\n\n**How to use it:** Spend your Attack for the turn and 8 Stamina.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 45 + your Strength attack score, minus each target's Defense.\n- Knock Down: each target hit becomes Prone.\n- Needs a Weapon: three swords equipped.\n\n**Good to know:** Needs all three swords. You pay the Stamina even on a miss.",
+  "requirements": "Requires actual access to Santoryu (Three-Sword Style) and three swords. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 9,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Arlong Park), added 3 Dec 2026. Technique Level 9 (Core Power 6, Modifier levels 3), built for Zoro at level 9 ([EB] 30 - Arlong Park falls).",
+  "minimum_core_power": 1
+}

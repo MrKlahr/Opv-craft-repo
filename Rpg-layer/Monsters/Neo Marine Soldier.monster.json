@@ -1,0 +1,93 @@
+{
+  "$craft": {
+    "referenceId": "8f93594a-6b99-577a-9f47-ae1f9b8c650e"
+  },
+  "haki": false,
+  "name": "Neo Marine Soldier",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/9d8cc8df-8b9e-4b82-b8ca-cf1fe5dce8b9",
+    "generation": {
+      "prompt": "A disciplined Neo Marine soldier lunges into the foreground, a hard-eyed former Marine in a dark, battle-worn uniform, the familiar gull insignia slashed through on his chest. He braces a heavy rifle and bayonet in a precise, practiced attack, jaw set with grim conviction; one hand signals as two fellow soldiers advance tightly behind him, covering each other through drifting smoke and rubble. Frame the lead fighter three-quarter and low-angle, imposing but human, with sturdy build, scuffed boots, brass details, and a severe silhouette. The ruined harbor battlefield glows with scattered embers beneath a storm-dark sky. Premium modern pirate-adventure anime illustration: controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte fabric and metal, crisp directional firelight against cool blue-black shadows, subtle action streaks and sparks, moody dark edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 11,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide. Troops of the Neo Marines, which do not exist until Zephyr leaves the service.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights like the Marine he was: in formation, by signal, covering the man beside him. Targets pirates first and ignores civilians. Holds a position until ordered off it, and will die to buy Zephyr's officers time. Does not take prisoners among pirates and does not negotiate with them.",
+  "keywords": [
+    "neo-marines",
+    "ex-marine",
+    "soldier",
+    "film-z"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 5,
+    "spirit": 6,
+    "agility": 6,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "neo-marine-soldier-gull-crossed-out",
+        "referenceId": "01a1f047-6040-763c-9a16-47dbd87a7592",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "neo-marine-soldier-instructors-volley",
+        "referenceId": "01a1f047-6040-763c-9a16-491776995786",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A former Marine who resigned to follow his old instructor, in a dark uniform with the Marine gull crossed out. Drilled, disciplined and convinced that every pirate alive is a debt the world has not collected.",
+  "disposition": "Hostile to pirates on sight. Correct and distant with civilians and serving Marines.",
+  "default_count": 4,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce"
+}

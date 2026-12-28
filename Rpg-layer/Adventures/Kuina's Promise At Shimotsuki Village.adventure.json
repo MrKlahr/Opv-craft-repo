@@ -1,0 +1,303 @@
+{
+  "$craft": {
+    "referenceId": "01a22cee-15a6-74b0-bd9a-d4656b05032b"
+  },
+  "name": "Kuina's Promise At Shimotsuki Village",
+  "hooks": [
+    {
+      "hook": "A grave on the hill above the dojo has fresh flowers and a wooden practice sword laid across it.",
+      "source": "Truth 2",
+      "available": false,
+      "availability_condition": "On the hill path above the dojo, by day."
+    },
+    {
+      "hook": "A practice post behind the dojo is scarred by deep cuts at a child's height, three at a time.",
+      "source": "Truth 2",
+      "available": false,
+      "availability_condition": "In the dojo yard, looking at the old practice posts."
+    },
+    {
+      "hook": "Old villagers bow in a way no other East Blue village uses and keep festival masks from a land none of them will name.",
+      "source": "Truth 1",
+      "available": false,
+      "availability_condition": "Several days in the village, or attending a village festival."
+    },
+    {
+      "hook": "A masterless swordsman stands at the dojo gate shouting for 'the school that made the Pirate Hunter' to fight him for its signboard.",
+      "source": "Development 2",
+      "available": false,
+      "availability_condition": "Development 2 is under way and the party is at the dojo."
+    },
+    {
+      "hook": "Two mothers lead their sons out of the dojo gate with their practice swords under their arms, not looking back.",
+      "source": "Development 3",
+      "available": false,
+      "availability_condition": "Development 3 has occurred."
+    },
+    {
+      "hook": "Two bounty hunters in sunglasses are weeping loudly in the village tavern about a swordsman who was cut in half and lived.",
+      "source": "Development 4",
+      "available": false,
+      "availability_condition": "Development 4 is under way and the party is in the village."
+    },
+    {
+      "hook": "A Marine letter with a sword-registry stamp lies unopened on Koushirou's desk.",
+      "source": "Development 5",
+      "available": false,
+      "availability_condition": "Development 5 has occurred and the party is inside the dojo."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/705e20cf-8686-4b47-9dd4-a02941d0ff8f"
+  },
+  "scale": "incident",
+  "truth": "GM-ONLY.\n\n1 ORIGIN. The village was founded about fifty-five years ago by people who left the closed country of Wano illegally, led by the swordsmith Shimotsuki Kozaburo. He forged Wado Ichimonji, which Zoro carries, and Enma, which Kouzuki Oden carried. His son Koushirou runs the dojo (the Shimotsuki Dojo; the village calls it Isshin Dojo). Zoro himself has Shimotsuki blood through his grandmother. The Secret 'Shimotsuki Blood in the East Blue' holds this; nobody in the village speaks of Wano.\n\n2 KUINA AND THE PROMISE. Kuina, Koushirou's daughter, beat Zoro two thousand and one times. After the last match she cried that a girl could never be the world's greatest swordsman. Zoro made her promise that one of them would be, and they shook on it. The next day she fell down the stairs at home and died. Zoro asked for her sword. Koushirou gave him Wado Ichimonji and Zoro swore to make his name reach heaven, so Kuina could hear it.\n\n3 THE DOJO NOW (Day 1). Koushirou teaches beginners their feet and grip. He teaches that a true swordsman can cut steel and can also choose not to cut. He has no heir. His senior pupils are good but ordinary. Kuina's grave lies on the hill above the dojo.\n\n4 THE PRESSURE. Zoro's fame as the Pirate Hunter travels the East Blue faster than the truth. Masterless swordsmen come to 'break' the dojo: by old custom a challenger who beats the school takes its signboard. Koushirou will not fight for pride, so the pupils feel shamed and want to fight. Then the news changes: Zoro joins a pirate (Day 3), loses to Mihawk and swears never to lose again (Day 20), meets a Marine with Kuina's face at Loguetown (Day 35), and gets a bounty that grows (Day 70). Each piece of news reaches the village late and changes how it sees its dojo.\n\n5 IF NOBODY ACTS. The dojo loses pupils to shame, then gains them to pride. Koushirou keeps teaching and keeps his peace. Later Zoro cuts Ryuma's zombie for Shusui (Day 91) and scars Kaido with Enma (Day 952), and the village never learns what Wano knows about its blood.\n\n6 POSSIBLE ENDINGS (none decided): a pupil or a newcomer earns Koushirou's trust as the dojo's heir; the signboard is lost to a challenger and won back; a player character makes their own promise at Kuina's grave. This is a bond story: its stakes are pride, grief and a promise.",
+  "actors": [
+    {
+      "goal": "Teach the sword honestly and keep the dojo alive without an heir.",
+      "actor": {
+        "slug": "shimotsuki-koushirou",
+        "referenceId": "34366d71-f02c-578f-afcb-2e4905292bde",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Kuina's death, Zoro's vow, the origin of Wado Ichimonji and of his own family.",
+      "limit": "He fights only to protect a life. He will not draw for pride or a signboard.",
+      "assumes": "A sword is a responsibility before it is a weapon.",
+      "current_plan": "Teach the morning practice, turn challengers away politely, and visit Kuina's grave."
+    },
+    {
+      "goal": "Become the world's greatest swordsman so that his name reaches Kuina in heaven.",
+      "actor": {
+        "slug": "zoro",
+        "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+        "fileTypeSlug": "character"
+      },
+      "knows": "His promise; Kuina's sword; nothing of the village's troubles.",
+      "limit": "He is tied to a post in Shell Town at Day 1 and will not come home until he has kept his promise.",
+      "assumes": "His teacher would not want him back before then.",
+      "current_plan": "Survive the sentence (canon Day 3), then sail with Luffy."
+    },
+    {
+      "goal": "Make money hunting bounties and stay near 'big bro Zoro' when he can.",
+      "actor": {
+        "slug": "johnny",
+        "referenceId": "019fae64-58f5-7079-8f89-5a547f8b64ba",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Every small wanted face in the East Blue; Zoro's story as Zoro tells it, which is not much.",
+      "limit": "He is a level 3 bounty hunter who runs from strong foes.",
+      "assumes": "Zoro is the greatest swordsman alive except one.",
+      "current_plan": "Hunt bounties around the East Blue with Yosaku."
+    },
+    {
+      "goal": "Hunt bounties with Johnny and survive them.",
+      "actor": {
+        "slug": "yosaku",
+        "referenceId": "019fae64-58f5-7079-8f89-7bb86ebdcc6a",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The East Blue's bounty circuit; which islands pay.",
+      "limit": "He is a level 4 bounty hunter.",
+      "assumes": "Any fight Zoro picks is already won.",
+      "current_plan": "Follow Johnny and the wanted posters."
+    },
+    {
+      "goal": "Take every named sword back from pirates and criminals.",
+      "actor": {
+        "slug": "tashigi",
+        "referenceId": "019f09f7-31e3-755c-88fb-30c942d05d1a",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Her registry of named swords. She has never seen Wado Ichimonji until Loguetown.",
+      "limit": "She is a level 7 Marine under Smoker at Loguetown.",
+      "assumes": "A named sword in a pirate's hand was stolen.",
+      "current_plan": "Patrol Loguetown and check weapon shops' ledgers against the registry."
+    },
+    {
+      "goal": "Find a blade worth crossing a sea for.",
+      "actor": {
+        "slug": "mihawk",
+        "referenceId": "019f09ff-2192-7344-8aad-53a219154092",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Nothing about Shimotsuki Village; he will meet Zoro at the Baratie (canon Day 20).",
+      "limit": "He is level 29 and never comes to the village.",
+      "assumes": "Most swordsmen are not worth killing.",
+      "current_plan": "Drift on his coffin boat toward the East Blue."
+    }
+  ],
+  "places": [
+    {
+      "slug": "shimotsuki-village",
+      "referenceId": "019eb7e7-4485-7d40-9757-38b18e91fcf1",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "shimotsuki-dojo",
+      "referenceId": "01a2000b-cb57-77eb-8ae4-7c1edc248698",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "developing",
+  "premise": "Shimotsuki Village is a quiet East Blue village of swordsmen. Its dojo has no heir: the master's daughter Kuina died years ago, and the stubborn boy who swore to become the world's greatest swordsman for both of them has gone to sea. Now the East Blue calls that boy the Pirate Hunter, and strangers with swords come to test the school that made him.",
+  "purpose": "bond",
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Canon place in the story: none of the canon chapters happen here; this is Zoro's past and the news of his voyage arriving late. Canon is a clock, not a script: every step below needs its own cause.\n\nSTATS: challengers are Wandering Swordsman (Monster, level 6), fought one at a time; bounty hunters who come asking about Zoro are Bounty Hunter (Monster). Dojo pupils have no files: spar with them as a scene, not a fight. Koushirou is level 14: he is a teacher, not a foe.\n\nHIDDEN TRUTH: the Secret file Shimotsuki Blood in the East Blue holds the village's Wano origin and Zoro's blood. Kuina and Kozaburo are dead: their files are history. Record every disclosure there.\n\nHOW TO PLAY IT: this is a bond story. Its best scenes are a match lost two thousand times, a promise at a grave, a wooden sword against a real one, and news of a friend read aloud. A character trained here can be Koushirou's pupil and Zoro's or Kuina's old rival.",
+  "characters": [
+    {
+      "slug": "shimotsuki-koushirou",
+      "referenceId": "34366d71-f02c-578f-afcb-2e4905292bde",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "zoro",
+      "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "johnny",
+      "referenceId": "019fae64-58f5-7079-8f89-5a547f8b64ba",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "yosaku",
+      "referenceId": "019fae64-58f5-7079-8f89-7bb86ebdcc6a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "tashigi",
+      "referenceId": "019f09f7-31e3-755c-88fb-30c942d05d1a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mihawk",
+      "referenceId": "019f09ff-2192-7344-8aad-53a219154092",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "description": "Shimotsuki Village at Day 1: Koushirou's dojo without an heir, Kuina's grave and promise, dojo-breakers drawn by Zoro's name, and the news of Zoro that will reach the village one story at a time.",
+  "source_kind": "authored",
+  "canon_events": [
+    {
+      "slug": "eb-3-zoros-30-day-sentence",
+      "referenceId": "019f8b77-f868-70e8-b2da-741a0e326cad",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "eb-3-morgan-arc-luffy-and-zoro-vs-morgan",
+      "referenceId": "019f8b77-f872-7110-96b2-20af7b528745",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "eb-20-mihawk-vs-zoro",
+      "referenceId": "019f8b77-bb77-75c0-a77f-40e4e827ff77",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "eb-35-loguetown-the-town-of-the-beginning-and-the-end",
+      "referenceId": "019f8b77-bbc5-7528-92c4-fc90f39acc48",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-70-new-bounties-issued",
+      "referenceId": "019f8b7d-005f-7b14-88e0-bc43f679a40f",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "tb-91-ryuma-the-samurai-zombie-with-brooks-shadow",
+      "referenceId": "019f8b7c-a391-79b8-82dc-7a10a1b1a7a6",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "wan-952-zoro-cuts-kaido",
+      "referenceId": "019f8b7d-13e9-7914-8d55-b881a429365d",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Record who fought, who won and where the signboard is. A dojo that loses its sign loses pupils. Koushirou does not chase it; whoever brings it back earns his trust.",
+    "Record the reaction. Two families take their children out of the dojo. Koushirou says only that Zoro keeps his promises.",
+    "Record what they say. The pupils hear that their old senior was cut from shoulder to hip and lived. Koushirou goes to Kuina's grave that night.",
+    "Record the answer Koushirou gives. If he answers, the Marines learn the sword was a gift, freely given. If Tashigi comes in person, the village sees Kuina's face on a stranger.",
+    "Record the reaction. The village stops being ashamed and starts being proud. More dojo-breakers come, and more children ask to enrol."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "zoro",
+        "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+        "fileTypeSlug": "character"
+      },
+      "action": "Sit tied to a post in Shell Town's training yard under Helmeppo's thirty-day sentence.",
+      "status": "occurred",
+      "condition": "Starting fact (canon Day 1 to 3). The village does not know.",
+      "consequence": "Already established before Day 1; acknowledgment only. Nobody in Shimotsuki hears of it until a traveller or a paper brings the news."
+    },
+    {
+      "actor": {
+        "slug": "shimotsuki-koushirou",
+        "referenceId": "34366d71-f02c-578f-afcb-2e4905292bde",
+        "fileTypeSlug": "character"
+      },
+      "action": "Turn away a masterless swordsman who comes to 'break' the dojo that made the Pirate Hunter and take its signboard.",
+      "status": "prepared",
+      "condition": "A challenger actually arrives at the dojo gate. Koushirou fights only if a life is in danger; otherwise he sends his senior pupils or refuses.",
+      "consequence": "Record who fought, who won and where the signboard is. A dojo that loses its sign loses pupils. Koushirou does not chase it; whoever brings it back earns his trust."
+    },
+    {
+      "actor": {
+        "slug": "zoro",
+        "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+        "fileTypeSlug": "character"
+      },
+      "action": "News reaches the village that Roronoa Zoro, the Pirate Hunter, has joined a pirate captain in a straw hat.",
+      "status": "prepared",
+      "condition": "The Morgan fight has happened (canon Day 3) and a traveller, a bounty hunter or a newspaper has carried the story here.",
+      "consequence": "Record the reaction. Two families take their children out of the dojo. Koushirou says only that Zoro keeps his promises."
+    },
+    {
+      "actor": {
+        "slug": "johnny",
+        "referenceId": "019fae64-58f5-7079-8f89-5a547f8b64ba",
+        "fileTypeSlug": "character"
+      },
+      "action": "Johnny and Yosaku stop in the village and tell the dojo, with tears and big gestures, how Zoro lost to Hawk-Eye Mihawk and swore never to lose again.",
+      "status": "prepared",
+      "condition": "The duel at the Baratie has happened (canon Day 20) and the two bounty hunters have parted from Zoro (in canon, after Arlong Park falls, Day 30) and are actually sailing near Shimotsuki.",
+      "consequence": "Record what they say. The pupils hear that their old senior was cut from shoulder to hip and lived. Koushirou goes to Kuina's grave that night."
+    },
+    {
+      "actor": {
+        "slug": "tashigi",
+        "referenceId": "019f09f7-31e3-755c-88fb-30c942d05d1a",
+        "fileTypeSlug": "character"
+      },
+      "action": "Send a Marine letter to the dojo asking how a named sword, Wado Ichimonji, came to be carried by a pirate.",
+      "status": "prepared",
+      "condition": "Tashigi has seen Wado at Loguetown (canon Day 35) and traced its maker to Shimotsuki Village through her registry.",
+      "consequence": "Record the answer Koushirou gives. If he answers, the Marines learn the sword was a gift, freely given. If Tashigi comes in person, the village sees Kuina's face on a stranger."
+    },
+    {
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Zoro's bounty posters reach the village: first 60,000,000 Berries after Alabasta, then 120,000,000 Berries after Enies Lobby.",
+      "status": "prepared",
+      "condition": "New bounties are issued (canon Day 70) and the posters have had time to reach the East Blue.",
+      "consequence": "Record the reaction. The village stops being ashamed and starts being proud. More dojo-breakers come, and more children ask to enrol."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1,
+  "campaign_connection": "Shimotsuki Village is a starting place in the East Blue (pace 1). It touches any swordsman, anyone trained at the dojo, anyone who knew Kuina or Zoro as children, and any crew looking for a teacher. Zoro's road (Shell Town, the Baratie, Loguetown) runs close by, and the news of it keeps coming back here."
+}

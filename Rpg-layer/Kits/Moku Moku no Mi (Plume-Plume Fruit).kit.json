@@ -1,0 +1,207 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec3-2370-75c8-a4c4-5fa06f970126",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Moku Moku no Mi (Plume-Plume Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b375146d-8c6b-4d67-8537-9b53d25ec612"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "logia"
+  ],
+  "fruit_type": "Logia",
+  "techniques": [
+    {
+      "slug": "moku-moku-smoke-body",
+      "referenceId": "019fa4ed-346d-75fa-9527-e70d3c7d07a7",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "moku-moku-white-snake",
+      "referenceId": "019fa4ed-346d-75fa-9527-edc4d3ca3862",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "moku-moku-white-blow",
+      "referenceId": "019fa4ed-346d-75fa-9527-e931b6276e8b",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "white-snake",
+      "referenceId": "019f09f5-135e-7754-8256-11571674b058",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "white-out",
+      "referenceId": "019f09f5-0e4c-7e88-96b1-433b78cdf531",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Moku Moku no Mi (Plume-Plume Fruit) — a Logia-type Devil Fruit that allows Smoker to create, control, and transform into smoke at will. In smoke form, conventional attacks pass through him harmlessly. He can fly, engulf enemies, and launch smoke-based projectiles. The only thing that can touch him in smoke form is Haki or Seastone. He wields a Seastone-tipped jutte to neutralize other Devil Fruit users.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "damage_traits": [
+    {
+      "type": "all",
+      "level": "immune",
+      "haki_bypasses": true
+    },
+    {
+      "note": "sweeps the smoke together",
+      "type": "wind",
+      "level": "normal"
+    },
+    {
+      "note": "sweeps the smoke together",
+      "type": "wind",
+      "level": "weak"
+    }
+  ],
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers and the Logia intangibility while contact lasts. Wind sweeps the smoke together: a wind strike gets through the Plume-Plume intangibility and leaves the body solid. Armament Haki and Seastone always strike the Logia body directly.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Obscure a battlefield until nobody can move or strike in your cloud but you.",
+      "unlocks": "Skill Lingering Harm (Smokescreen); Proficiency (Observation) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Leave the ground — take a fight into the air on your own smoke.",
+      "unlocks": "Skill Fly; Proficiency (Observation) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Win a fight where the enemy could not breathe clear — smoke as a verdict, not a screen.",
+      "unlocks": "Skill Deeper Power (Suffocating Press); Proficiency (Observation) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Moku Moku)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "logia-body",
+        "referenceId": "01a1a868-2871-7734-a7ee-901f15abfb51",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "smoke"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Smoke Reach"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Smokescreen",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Suffocating Press",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Moku Moku",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "phasing-attack",
+    "darkness-zone"
+  ],
+  "unlocks_cores": [
+    "weather"
+  ]
+}

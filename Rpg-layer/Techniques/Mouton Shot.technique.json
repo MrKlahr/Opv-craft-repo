@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-19ef4ae3a711"
+  },
+  "key": "mouton-shot",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Mouton Shot",
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nKnock Down: each target hit becomes Prone.\n\nLaunch: a hit throws the target into the air; the next hit on them is stronger.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "black-leg-style",
+      "referenceId": "019fbf28-3f2b-7353-9b44-765a7ccb4665",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "launching-attack",
+      "rank": 1
+    }
+  ],
+  "core_power": 7,
+  "damage_type": "crush",
+  "description": "Mouton Shot (Mutton Shot). Sanji drops into a handstand and drives both feet into the enemy's body like a battering ram. The kick that beat Mr. 2 Bon Clay in Alabasta.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A two-footed handstand kick that throws the target into the air and down.\n\n**How to use it:** Spend your Attack for the turn and 15 Stamina.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 50 + your Agility attack score, minus each target's Defense.\n- Knock Down: each target hit becomes Prone.\n- Launch: a hit throws the target into the air; the next hit on them is stronger.\n\n**Good to know:** You pay the Stamina even on a miss.",
+  "requirements": "Requires actual access to Black Leg Style. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 13,
+  "catalogue_role": "template",
+  "adaptation_notes": "Canon move (Alabasta, against Mr. 2), added 3 Dec 2026. Launch from the Black Leg Style Kit. Technique Level 13 (Core Power 7, Modifier levels 6), built for Sanji at level 13 ([PAR] 50 - Luffy defeats Crocodile).",
+  "minimum_core_power": 1
+}

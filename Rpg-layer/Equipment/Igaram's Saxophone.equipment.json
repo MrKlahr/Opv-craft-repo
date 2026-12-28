@@ -1,0 +1,69 @@
+{
+  "$craft": {
+    "referenceId": "019fb436-7fbf-7285-9698-80f51732b838",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Igaram's Saxophone",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/265421c9-e2bd-4b3e-bcce-661b989ae22f"
+  },
+  "notes": "",
+  "value": 22000,
+  "origin": "",
+  "rarity": "rare",
+  "weight": 5,
+  "category": "weapon",
+  "keywords": [
+    "baroque-works",
+    "alabasta",
+    "concealed",
+    "firearm",
+    "signature",
+    "finesse-weapon"
+  ],
+  "valor_use": "The selected saxophone grants Ranged Weapon Wielder 1 and Proficiency: Legerdemain. Already-ranged learned shots gain 2 spaces and Legerdemain rolls gain +2; the instrument can be played normally or used as its concealed firing platform.",
+  "item_level": 6,
+  "techniques": [],
+  "two_handed": true,
+  "damage_type": "pierce",
+  "description": "A working saxophone with a bank of barrels hidden inside the bell, fired by the keys. It plays — properly, and he is not bad — which is the entire point: a man carrying a gun into a welcome party gets stopped at the door, and a man carrying an instrument gets asked for a tune. Whisky Peak has heard him play a great many nights and has never once seen him reload.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "weapon_form": "ranged-weapon",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Legerdemain"
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "concealed-firearm",
+    "working-instrument",
+    "multi-barrel-housing"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Minor level 6: Ranged Weapon Wielder 1 [4 SP], Proficiency 1 (Legerdemain) [2 SP]; 6/6 SP used.\n\nThe functioning instrument conceals a real battery of barrels; range and concealed-handling support that unusual engineering without free musical training.\n\nEach barrel still needs actual ammunition and the declared Technique's action. The keys do not provide a free volley or remove loading. Getting into a party with an instrument remains a plausible plan subject to the people at the door, not automatic access or Igaram's musical skill. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "reload-limit"
+  ]
+}

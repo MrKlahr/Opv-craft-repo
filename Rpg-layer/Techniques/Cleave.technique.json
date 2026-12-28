@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "019f9e10-2b02-7609-850f-be38afe20a97"
+  },
+  "key": "cleave",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Cleave",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/407fbf79-9fe5-43f0-b264-9a200bab45bf"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 12 + 4 × personal Core Power + ceil(Attack / 2); Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nIgnore Defense and Resistance. The lower Special Attack damage formula already pays for this benefit.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [
+    {
+      "slug": "chefs-cleaver",
+      "referenceId": "019f1774-7d00-76c4-b679-15741fb59ccc",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "axe-dial",
+      "referenceId": "019f6628-2d0a-7730-90d2-0a8178026bbc",
+      "fileTypeSlug": "equipment"
+    }
+  ],
+  "modifiers": [
+    {
+      "key": "piercing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "slash",
+  "description": "An overhead fall of the whole weight of the weapon. Plate, hide, and cloud-alloy all split the same way. Damage comes from the weapon.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A heavy overhead swing that splits plate, hide, and armor — it ignores toughness entirely.\n\n**How to use it:** Your Attack action, costing 5 Stamina.\n\n**The details:**\n- Roll d10 + Dexterity [Agility]; the target defends. Match or beat them and it hits.\n- Damage: 24 + half your Agility attack score.\n- Ignores the target's Defense and Resistance [physical and energy toughness] completely.\n\n**Good to know:** A bit lower base damage because it punches straight through armor — great against high-toughness enemies. You pay the Stamina even on a miss.",
+  "source_page": 80,
+  "requirements": "Requires the stated equipment to be positively owned, accessible and usable.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

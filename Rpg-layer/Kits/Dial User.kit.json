@@ -1,0 +1,133 @@
+{
+  "$craft": {
+    "referenceId": "01a1b667-68f9-7548-9c82-5cbc576a6e47"
+  },
+  "name": "Dial User",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7e49ce0c-fddf-4a89-9838-92d0a93a2d50"
+  },
+  "notes": "A skilled operator, not a piece of gear: this kit belongs to someone who actually understands Skypiean Dials. It is trained — it lands when the story makes a genuine dial-operator (Skypiean or a convert who learned the craft) part of the party, and it cannot be claimed by merely carrying a shell. Advanced dial combinations and engineered pieces are personal builds and stay on the individual, never here — pace the engineering tier as the character's craft genuinely grows.",
+  "access": "trained",
+  "traits": [],
+  "keywords": [
+    "dials"
+  ],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "impact",
+      "referenceId": "019f4e0c-cf6f-7490-86f0-a9132e1a6179",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "reject-dial",
+      "referenceId": "019f4e0c-dbd3-7d28-82dc-b1cf3beca355",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "jet-dial-shot",
+      "referenceId": "019f7065-bccf-75c0-94f8-46cf3a356c12",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "heat-dial-thrust",
+      "referenceId": "019f6628-2e85-7c08-a747-26cdc69309d1",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "dial-engineers-craft",
+      "referenceId": "019f6628-26b6-7448-8cb6-beed5819c831",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "dial-volley",
+      "referenceId": "019f6628-26ac-7528-b11a-bb41b4f4006f",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Understands and deliberately operates the Skypiean Dials — the shells of the White Sea that store impact, force, fire, light and axle-energy, Impact and Reject and Jet and Flame and Axe dials among them. This is One Piece technology, learned and engineered, never a modern equivalent. A dial-user reads a shell like a swordsman reads a blade, and a master turns compressed storehouses of force into weapons on demand.",
+  "source_type": "equipment-style",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style.",
+  "weakness_text": "Every technique runs on stored energy locked in a shell, and a dial emptied is a dial that must be recharged, replaced or re-found. A dial-user without charged, working dials is reduced to empty hands, and the fuel-dependency granted Flaw reflects it.",
+  "unlocks_limits": [
+    "ammunition-limit"
+  ],
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "unlocks_modifiers": [
+    "indirect-attack"
+  ],
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Work a dial combination no single shell could manage on its own.",
+      "unlocks": "Skill Effect Capture"
+    },
+    {
+      "tier": 3,
+      "earns": "Take apart and re-engineer a dial, or piece together a new one, under real pressure.",
+      "unlocks": "Skill Inner Force (Dial Engineering)"
+    },
+    {
+      "tier": 4,
+      "earns": "Wield dials through a long fight without ever running dry.",
+      "unlocks": "Skill Practiced Flow (Economy of Charge)"
+    },
+    {
+      "tier": 5,
+      "earns": "Be recognized as a master dial-user, worth your weight in shells.",
+      "unlocks": "Skill Style Mastery (Dial User)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "effect-capture",
+        "referenceId": "ef2de6a2-f4d3-56f1-aed7-5a776617bfdb",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Dial Engineering",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Economy of Charge",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Dial User",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "fuel-dependency",
+        "referenceId": "01a1a1b7-246e-777c-8d8f-02fe1338bc0f",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

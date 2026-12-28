@@ -1,0 +1,118 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd39-22d8d6331e30"
+  },
+  "haki": false,
+  "name": "Wandering Swordsman",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/f0600e9c-926a-44ad-aa09-86e477017bec",
+    "generation": {
+      "prompt": "A lone wandering swordsman lunges into a decisive travelling cut, caught in a low-angle three-quarter view as his blade sweeps toward the viewer. A powerful, road-worn duellist with a lean, hardened build; travel-stained kimono, battered haori, wrapped forearms, and a weathered scabbard at his hip—unmarked by any faction. His fierce, disciplined gaze meets his unseen challenger, posture openly inviting a one-on-one duel. Wind snaps his ragged cloak and kicks dust and fallen leaves around his boots as the polished katana flashes through the gloom. A lonely coastal road and ruined waystation fade into a storm-dark background, suggesting a wanderer who belongs to no place. Premium modern pirate-adventure anime illustration, controlled bold black ink lineart, expressive features, rich cel-shading, restrained painted transitions, tactile matte cloth and weathered steel. Dramatic directional light catches the blade and his face; deep moody shadows, subtle action streaks and a few bright impact sparks.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 6,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Marine Pursuit Trooper.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Challenges openly and fights one on one. Honours a yield. Leaves if insulted with numbers.",
+  "keywords": [
+    "generic",
+    "swordsman",
+    "duellist",
+    "wanderer",
+    "sword"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "wandering-swordsman-travelling-cut",
+        "referenceId": "01a20ded-09e1-7302-932c-dbd42548af59",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A masterless sword on the road in any sea: a duellist seeking a name, a deserter, a dojo's wayward pupil. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "members": [
+    {
+      "npc": {
+        "slug": "sandayu",
+        "referenceId": "01a2367e-7500-71a8-9cf6-d08fb7c53fdb",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Sandayu",
+      "note": "Komurasaki's bodyguard in the Flower Capital; quick, vigilant swordsman."
+    },
+    {
+      "npc": {
+        "slug": "giro-chintaro",
+        "referenceId": "01a2367e-74fd-713d-9984-b84dca7f3c06",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Giro Chintaro",
+      "note": "Flower Capital beheader for seppuku; a single clean, honour-bound sword stroke."
+    },
+    {
+      "npc": {
+        "slug": "lacos",
+        "referenceId": "01a2367e-74fd-713d-9986-df96e2ace2b2",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Lacos",
+      "note": "Leader of Asuka Island's village warriors; bitter toward pirates, guards Maya and the villagers."
+    }
+  ],
+  "home": [
+    {
+      "slug": "flower-capital",
+      "referenceId": "019f9f64-e39f-7609-b7ae-b275142fb2ad",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "asuka-island",
+      "referenceId": "019fb909-2d6e-71dd-aa3a-fd9d9371421d",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

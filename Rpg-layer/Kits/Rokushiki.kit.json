@@ -1,0 +1,153 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Rokushiki",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b0a8fbe2-b1a9-4f8f-8e12-8e7d65cb3aff"
+  },
+  "notes": "Every full practitioner has all six. Advanced forms — Rokuogan, Life Return, the Rankyaku and Tekkai variants — are personal masteries and stay on the individual, never here. Nero carries the rokushiki tag but not this kit: his training was never completed, and that gap is a canon fact worth keeping.",
+  "access": "trained",
+  "traits": [],
+  "keywords": [
+    "rokushiki"
+  ],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "shigan-finger-pistol",
+      "referenceId": "019f3868-42fc-7dc8-9d6b-1e7ee0fe556b",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "soru-shave",
+      "referenceId": "019f3868-358f-7df4-add6-fee6d5a0b0e2",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "geppou-moon-walk",
+      "referenceId": "019f3868-4da1-7f18-a3ff-b559df0d1a53",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "rankyaku-tempest-kick",
+      "referenceId": "019f3868-5489-7db8-ba95-82f64f361f28",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "kami-e-paper-art",
+      "referenceId": "019f3868-5f90-7994-ac22-27d2c11145d1",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "tekkai-iron-body",
+      "referenceId": "019f3868-6dd8-7460-b14b-ae324df5885e",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "tekkai-mushikaku-insect-shell-iron-body",
+      "referenceId": "019f3868-c059-7570-9f4c-8dfcab4caab3",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "The Six Powers — the World Government's assassination art, taught only inside Cipher Pol. Six disciplines built on a body trained past what a body should survive: a finger driven through flesh like a bullet, ten kicks in the space of one step, a slicing wind thrown from the leg, paper-lightness that lets a blow pass through, and iron rigidity that turns skin into armour. A master is said to be worth a hundred ordinary marines.",
+  "source_type": "fighting-style",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style.",
+  "weakness_text": "Stamina-hungry: the six powers are fueled by a body trained past what a body should survive. Sustained use drains hard — long fights and repeated techniques cost the practitioner dearly, and the −8 maximum Stamina from the granted Flaw reflects it.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Move in a way the ground can't account for — fight mid-air or cross an impossible gap.",
+      "unlocks": "Skill Fly"
+    },
+    {
+      "tier": 3,
+      "earns": "Survive a true practitioner of the art who outclasses you.",
+      "unlocks": "Skill Inner Force (Rokuogan)"
+    },
+    {
+      "tier": 4,
+      "earns": "Weave all six powers into one continuous fight without a wasted breath.",
+      "unlocks": "Skill Practiced Flow (Six-Power Flow)"
+    },
+    {
+      "tier": 5,
+      "earns": "Be recognized as a master worth a hundred ordinary marines.",
+      "unlocks": "Skill Style Mastery"
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "lack-of-control",
+        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Six Powers"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Rokuogan",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Six-Power Flow",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Rokushiki",
+      "tier": 5
+    }
+  ],
+  "unlocks_limits": [
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit"
+  ],
+  "unlocks_modifiers": [
+    "launching-attack",
+    "damage-shift"
+  ]
+}

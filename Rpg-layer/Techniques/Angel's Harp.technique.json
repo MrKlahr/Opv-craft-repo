@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019f6628-2695-71a0-b8bf-efe9ada6512b"
+  },
+  "key": "angel-s-harp",
+  "core": "healing",
+  "mode": "technique",
+  "name": "Angel's Harp",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bc495499-d0a7-40d7-8041-3f8b8e781e5e"
+  },
+  "effect": "Support Action. A willing target restores 9 + 3 × personal Core Power + ceil(Spirit / 2) Health, capped at maximum. An unwilling target can resist as a Weaken. Limits cannot lower Stamina cost below 2. This uses the printed Value formula, as documented in the edition rulings.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nLimit: The user cannot be a target of this Healing Technique.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "ally-limit",
+      "rank": 1,
+      "condition": "The user cannot be a target of this Healing Technique.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "description": "Conis plays a gentle melody on her harp — a Skypiean lullaby passed down through generations. The music carries across the battlefield, soothing pain and steadying nerves. Conis isn't a fighter — but music has its own power in Skypiea, and her songs have carried people through darker times than this.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Conis plays a gentle Skypiean lullaby on her harp that crosses the battlefield, soothes pain and patches up your allies' wounds.\n\n**How to use it:** Spend your Support action and 4 Stamina.\n\n**The details:**\n- Picks a target point or alley; it heals in a radius of 1 square around that point.\n- A willing target just gets healed; an unwilling one can resist.\n- Healing: restores 15 + half your Spirit (rounded up) Health, up to their maximum. Example: Spirit 8 → restores 15 + 4 = 19 Health.\n\n**Good to know:** You cannot heal yourself with this. Healing that goes above someone's maximum is wasted, so don't overheal. You pay the Stamina even if it fizzles.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. This build restores Health only. It does not also clear conditions, restore Stamina, increase damage or grant free regeneration. Those require separate paid Skills/Techniques.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,66 @@
+{
+  "$craft": {
+    "referenceId": "cb9ea4b4-d3e8-5921-bd96-dc648eb3c025"
+  },
+  "key": "vito-measured-trigger",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Vito: Measured Trigger",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/eff3fa4c-9a9c-429a-983c-cb1e4e340d1b"
+  },
+  "owner": {
+    "slug": "vito",
+    "referenceId": "16b27500-225c-570c-b838-130774ca7cff",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nGain +2 to this attack roll; this bonus was paid for in modifier levels.\n\nLimit: Cannot move before using this Technique during the turn; incompatible with Slow, Rush or Ramming.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.\n\nExpend 1 physical ammunition unit when this attack is attempted, including a miss. Without that supply this Technique cannot be used.",
+  "limits": [
+    {
+      "key": "immobile-limit",
+      "rank": 1,
+      "condition": "Cannot move before using this Technique during the turn; incompatible with Slow, Rush or Ramming.",
+      "stamina_reduction": 3
+    }
+  ],
+  "source": {
+    "slug": "universal-kit",
+    "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "based_on": {
+    "slug": "aimed-shot",
+    "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+    "fileTypeSlug": "technique"
+  },
+  "attribute": "agility",
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 1,
+  "damage_type": "pierce",
+  "description": "He goes still, tongue tucked away for once, and gives the pistol all of his attention before pulling the trigger.",
+  "flaw_grants": [],
+  "plain_words": "He goes still, tongue tucked away for once, and gives the pistol all of his attention before pulling the trigger. Use the printed action, opposed roll and cost; pay Stamina even if the attempt misses.",
+  "source_page": 80,
+  "requirements": "Vito must have the stated training, tools and access; the learned row supplies personal Core Power. Requires 1 accessible ammunition unit.",
+  "skill_grants": [],
+  "minimum_level": 2,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction.",
+  "minimum_core_power": 1
+}

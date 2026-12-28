@@ -1,0 +1,183 @@
+---
+name: Index - Paradise - World
+$craft:
+  referenceId: 01a23718-165c-7330-aa00-5cad287513a0
+  settings:
+    contextVisibility: searchable
+---
+
+Packs (Monsters), threads and storylines (Adventures) of Paradise. Built by opv-tests/build-index.py; do not edit by hand.
+Each line: kind | Name [file] | places | tags | hook | weight.
+
+- pack | A A A [a-a-a] |  | normal pirate pirate-captain dead-end-race film movie-4 | A A A, a reckless pirate captain with a bounty of 2,200,000 Beri. | 4
+- pack | Giant Gorilla [giant-gorilla] |  | normal troops gorilla ape jungle beast kong | A towering ape of the deep island jungles, strong enough to throw boulders and clever eno… | 4
+- pack | Giant Scorpion [giant-scorpion] |  | normal troops scorpion desert giant-insect beast poison | A scorpion the size of a cart, found in deserts and dry ruins. | 4
+- pack | Haritsu Kendiyo [haritsu-kendiyo] |  | normal pirate captain | A pirate captain strong enough to reach the New World, and too weak of heart to stay ther… | 4
+- pack | Kinderella [kinderella] |  | normal miss-universe wapols-future-wife | A famous beauty and reigning Miss Universe, later the wife of Wapol and queen of his Blac… | 4
+- pack | Lacuba [lacuba] |  | normal pirate captain tactician | A pirate captain famed as a devious tactician, with a bounty of 17,000,000 Beri. | 4
+- pack | Reef Sea King [reef-sea-king] |  | normal sea-king sea-beast beast uncharted-isles | A young Sea King, long as a sloop, that has made a ring of wrecks its hunting ground. | 4
+- pack | Stronger [stronger] |  | normal blackbeard-pirates beast horse mount doc-q big-friendly | Stronger, Doc Q's horse: a pale blue horse with very long legs and a white mane over its… | 4
+- pack | Temple Serpent [temple-serpent] |  | normal beast serpent ruins uncharted-isles | A great jungle serpent, scaled in moss green and old gold, that coils through the ruined… | 4
+- pack | Willy [willy] |  | normal fish-man orca pirate pirate-captain arlong-rival dead-end-race film | Willy, an orca fish-man who captains a crew of fish-men, with a bounty of 20,000,000 Beri. | 4
+- pack | Young Sea King [young-sea-king] |  | normal troops sea-king sea-monster sea-beast serpent | A juvenile Sea King that has strayed out of the Calm Belt: small for its kind, and still… | 4
+- pack | Assassin [assassin] |  | soldier troops assassin killer hitman cutthroat | A professional killer for hire in any port: forgettable face, borrowed name, clean knife. | 2
+- pack | Elite Ninja [elite-ninja] |  | soldier troops ninja shinobi elite assassin spy | A veteran shinobi who has served and outlived several masters, selling ninjutsu no school… | 2
+- pack | Emperor’s Standard Crewman [emperors-standard-crewman] |  | soldier | Rank-and-file of an Emperor's fleet — not an officer, not named, and stronger than most c… | 2
+- pack | Fish-Man Brawler [fish-man-brawler] |  | soldier troops fish-man fishman brawler karate | A fish-man making a living among humans far from any crew: a dock worker, a bodyguard, a… | 2
+- pack | Germa 66 Clone Soldier [germa-66-clone-soldier] |  | swarm | A soldier of Germa 66 — cloned, armoured, faceless, and produced in numbers. | 2
+- pack | Mercenary Sniper [mercenary-sniper] |  | soldier troops sniper marksman assassin rifleman | A hired rifle with no flag, found wherever someone important needs to stop breathing. | 2
+- pack | Neo Marine Soldier [neo-marine-soldier] |  | soldier neo-marines ex-marine film-z | A former Marine who resigned to follow his old instructor, in a dark uniform with the Mar… | 2
+- pack | New World Pirate [new-world-pirate] |  | flunky troops pirate new-world-pirate crewman veteran | Rank-and-file of the many nameless crews that scrape a living in the New World under no E… | 2
+- pack | Pirate Officer [pirate-officer] |  | soldier troops pirate officer first-mate boatswain pirate-officer | A first mate, boatswain or head fighter of an ordinary pirate crew under no famous flag… | 2
+- pack | Royal Knight [royal-knight] |  | soldier troops knight royal-guard kingdom elite | The sworn elite of some kingdom's army on any island: armoured, honour-bound and well tra… | 2
+- pack | Snow Ape Troop [snow-ape-troop] |  | swarm beast animal ape winter-island uncharted-isles | A troop of white-furred apes from a Grand Line winter island, tall as men and far stronge… | 2
+- pack | Veteran Bounty Hunter [veteran-bounty-hunter] |  | soldier troops bounty-hunter veteran tracker grand-line | A Grand Line hunter with famous posters to his name and no crew to share them with. | 2
+- pack | Veteran Enforcer [veteran-enforcer] |  | flunky troops enforcer collector underworld veteran | Nameless hardened muscle found in any sea, Grand Line and New World included: a warlord's… | 2
+- pack | World Pirate Crewman [world-pirate-crewman] |  | soldier | Thirty years at sea with the same crew and no captain at the end of it. | 2
+- storyline | The Drought Crocodile Sells [the-drought-crocodile-sells] | alabasta;rainbase;nanohana;yuba;alubarna | developing canon baroque-works alabasta-royal-family rebel-army seven-warlords-of-the-sea | A genuine drought and a growing civil war are being arranged so that Crocodile can appear… | 8
+- storyline | The Leftover Nefertari — Palace Anomalies [the-leftover-nefertari-palace-anomalies] | alabasta;alubarna-palace | engaged canon-adjacent baroque-works alabasta-royal-family rebel-army seven-warlords-of-the-sea | Alabasta’s drought, Vivi’s unexplained absence and inconsistencies inside the palace reco… | 8
+- pack | Banana Gator [banana-gator] | alabasta;rain-dinners | normal beast crocodile banana-gator | A crocodile the size of a house with a banana-shaped growth on its head, fierce enough to… | 4
+- pack | Banchi [banchi] | alabasta | normal baroque-works beast turtle mount miss-all-sunday | Banchi, Baroque Works' giant all-terrain turtle: a dark brown shell, a grey-green belly… | 4
+- pack | Barbarossa [barbarossa] | alabasta | normal desert pirate pirate-captain barbar-pirates sand-ship anime-only filler | Barbarossa, captain of the Barbar Pirates, who sail a ship across the Alabasta desert san… | 4
+- pack | Unluckies [unluckies] | alabasta | normal animal-agent vulture baroque-works messenger unluckies otter | Mr. 13 and Miss Friday, the Baroque Works otter and vulture who carry orders and punish a… | 4
+- pack | Alabastan Rebel [alabastan-rebel] | alabasta;yuba | flunky | A farmer, trader or well-digger from a town that has had no rain in three years, carrying… | 2
+- pack | Bandit [bandit] | alabasta | flunky troops bandit robber highwayman mountain-bandit | Mountain and roadside bandits of any island: ragged, hungry and armed with whatever they… | 2
+- pack | Baroque Works Agent [baroque-works-agent] | alabasta | flunky baroque-works | Black-suited Baroque Works frontier agents. | 2
+- pack | Baroque Works Billions Officers [baroque-works-billions-officers] | alabasta | soldier baroque-works billions | Billions agents of the secret crime syndicate Baroque Works, officers known only by coden… | 2
+- pack | Baroque Works Billions Squad [baroque-works-billions-squad] | alabasta | flunky | Half a dozen agents in heavy coats — no insignia, no flags. | 2
+- pack | Baroque Works Frontier Agents [baroque-works-frontier-agents] | alabasta | soldier baroque-works frontier-agent | Frontier Agents of Baroque Works: codenamed pairs who command the Millions on the Grand L… | 2
+- pack | Kung-Fu Dugong [kung-fu-dugong] | alabasta | swarm sandora-river beast dugong martial-artist | Small, tough dugongs of Alabasta's coast and the Sandora River that practise martial arts… | 2
+- pack | Pirate Raider [pirate-raider] | alabasta | flunky troops pirate raider boarder crewman | Experienced crew of an ordinary pirate ship anywhere on the seas: boarders who have taken… | 2
+- pack | Royal Guard of Alubarna [royal-guard-of-alubarna] | alabasta;alubarna | soldier | A soldier of the Alabastan Royal Guard, sworn to the Nefertari line and increasingly unsu… | 2
+- pack | Smuggler [smuggler] | alabasta | flunky troops smuggler contraband black-market runner | Crew of a smuggling run in any port: quiet, quick with a pistol, and very keen not to be… | 2
+- storyline | Amazon Lily's Hidden Brand [amazon-lilys-hidden-brand] | amazon-lily;the-arena;rusukaina;kuja-pirate-ship | developing mixed canon kuja-pirates marines seven-warlords-of-the-sea world-nobles | Hancock holds a Warlord seat to shield Amazon Lily and hide the slave brand on her back. | 8
+- pack | Bacura [bacura] | amazon-lily | normal kuja-pirates beast panther executioner unique | A huge black panther, more than five times the size of a normal one, owned by the Kuja Pi… | 4
+- pack | Kuja Patrol [kuja-patrol] | amazon-lily | normal kuja-pirates haki kuja-patrol | Kuja warriors of Amazon Lily who patrol the island's coast and jungle as a squad, bows in… | 4
+- pack | Salome [salome] | amazon-lily | normal | Boa Hancock’s enormous pet snake, ridden as often as walked beside, wearing a skull mask… | 4
+- pack | Kuja Warrior [kuja-warrior] | amazon-lily | soldier | A warrior of Amazon Lily, trained from childhood in Haki-infused archery, on an island no… | 2
+- thread | The Cursed Sword of Asuka [the-cursed-sword-of-asuka] | asuka-island | movie movie-5 asuka-island swordsman paradise dormant conflict canon-adjacent | A Marine instructor on Asuka Island falls under the spell of a cursed blade. | 7
+- pack | Saga Soldier [saga-soldier] | asuka-island | flunky | The men who serve Saga on Asuka Island, including the henchmen who separate Zoro from his… | 2
+- pack | Saga's Swordsmen [sagas-swordsmen] | asuka-island;asuka-dojo;marineford | soldier marines swordsman filler | Marine swordsmen of Saga's dojo on Asuka Island: armoured blades and a club-wielding brut… | 2
+- pack | Revolutionary Deputy Commanders [revolutionary-deputy-commanders] | baltigo | soldier revolutionary-army deputy-commander | Deputy commanders of the Revolutionary Army's four armies (East, West, South, North), sec… | 2
+- storyline | Teach Waits For The Fruit [teach-waits-for-the-fruit] | banaro-island | developing canon-adjacent blackbeard-pirates whitebeard-pirates | Thatch was murdered in 1521 and Teach has deserted Whitebeard with the Yami Yami no Mi. | 8
+- thread | The Greenstone Jungle of Boin [the-greenstone-jungle-of-boin] | boin-archipelago | canon boin-archipelago jungle plants paradise dormant discovery | Flower-shaped islands of carnivorous plants and a stubborn forest scholar. | 7
+- storyline | A Hundred Bounty Hunters At Whisky Peak [a-hundred-bounty-hunters-at-whisky-peak] | cactus-island;whisky-peak;whisky-peak-banquet-hall;whisky-peak-cactus-garden | dormant mixed canon baroque-works alabasta-royal-family | A frontier town that feasts every pirate crew that lands, and what its hundred smiling ho… | 8
+- pack | Sniping Pair [sniping-pair] | cactus-island;whisky-peak;alabasta | normal sniper baroque-works frontier-agent sniping-pair | Mr. 7 and Miss Father's Day, Baroque Works Frontier Agents who work as a sniping pair. | 4
+- pack | Whisky Peak Agent [whisky-peak-agent] | cactus-island;whisky-peak;alabasta | flunky | A Baroque Works bounty hunter disguised as a friendly townsperson. | 2
+- pack | Whisky Peak Millions [whisky-peak-millions] | cactus-island;whisky-peak;alabasta | flunky bounty-hunter millions baroque-works whisky-peak-millions | Baroque Works Millions agents posing as the townsfolk of Whisky Peak. | 2
+- thread | The Crowned Treasure Horns [the-crowned-treasure-horns] | crown-island | movie movie-3 crown-island animals paradise dormant conflict canon-adjacent | A hunter wants the horns of the animal king on Crown Island. | 7
+- pack | Battler's Henchmen [battlers-henchmen] | crown-island | soldier count-battlers-expedition film | Count Battler's boastful generals: a scarred old kicker and a vain matador with a whip-sw… | 2
+- pack | Crown Island Beast [crown-island-beast] | crown-island | swarm | Crown Island’s horned fauna, moving to a violin. | 2
+- storyline | Wapol Comes Back For Drum [wapol-comes-back-for-drum] | drum-island;dr-kurehas-castle | developing canon-adjacent wapols-regime | After fleeing the Blackbeard attack, Wapol is at sea and wants Drum’s throne and medical… | 8
+- pack | Robson [robson] | drum-island | normal wapols-regime beast white-walkie mount wapol | Robson, Wapol's White Walkie: a large hippo-like beast with long white fur and long, exte… | 4
+- pack | Lapahn [lapahn] | drum-island | swarm beast rabbit winter-island lapahn | The giant carnivorous rabbits of Drum Island's snowfields: white, bear-sized and fast acr… | 2
+- pack | Wapol's Crewman [wapols-crewman] | drum-island | flunky | The common sailors and enforcers who crew Wapol's warship. | 2
+- pack | Wapol’s Soldier [wapols-soldier] | drum-island | flunky | A soldier of the deposed king of Drum, in an oversized uniform, following a man nobody ob… | 2
+- storyline | Spandam's Prize At Enies Lobby [spandams-prize-at-enies-lobby] | enies-lobby;the-courthouse;puffing-tom;judicial-escort-warship;impel-down | developing conflict canon cipher-pol world-government marines giant-warrior-pirates | The judicial island where the sun never sets, where nobody is ever found innocent, and wh… | 8
+- pack | Jabari [jabari] | enies-lobby | normal cipher-pol cp6 world-government disguise | A CP6 agent and a specialist in impersonation, capable of walking into an organisation we… | 4
+- pack | Cipher Pol Field Agent [cipher-pol-field-agent] | enies-lobby | soldier | A trained government agent in ordinary clothes, drilled in Rokushiki since childhood, who… | 2
+- pack | Cipher Pol Informant [cipher-pol-informant] | enies-lobby | flunky | Not an agent — a shopkeeper, harbourmaster or clerk on a small retainer, who writes down… | 2
+- thread | The Florian Triangle Fog [the-florian-triangle-fog] | florian-triangle;thriller-bark | phenomenon fog lost-ships ghost-ship paradise dormant discovery canon | A sea of endless fog between Water 7 and Sabaody where ships vanish. | 7
+- pack | Goo [goo] | florian-triangle | normal pirate captain | A pirate captain sailing the Grand Line. | 4
+- storyline | Jonathan's Game At Navarone [jonathans-game-at-navarone] | g-8-branch | developing conflict canon marines | Anime filler: a crew trapped inside an impregnable Marine base, disguises in the kitchen… | 8
+- thread | The Debt Slaves of Gran Tesoro [the-debt-slaves-of-gran-tesoro] | gran-tesoro | movie film-gold gran-tesoro gambling debt dormant conflict canon-adjacent | The gold city at sea where losers become slaves to their debt. | 7
+- pack | Gold-Armored Enforcer [gold-armored-enforcer] | gran-tesoro | soldier film-gold goru-goru-no-mi | Heavy Gran Tesoro bruisers sheathed head-to-toe in living gold forged and hardened by Gil… | 2
+- pack | Gran Tesoro Floor Security [gran-tesoro-floor-security] | gran-tesoro | swarm film-gold security | Casino security and debt-collection guards of Gran Tesoro in pressed white-and-gold unifo… | 2
+- pack | Candy [candy] | grand-line-paradise | normal pirate captain candy-pirates | The cruel, hard-drinking captain of the Candy Pirates, who pillage harbour towns. | 4
+- pack | Ochanoma Papa [ochanoma-papa] | grand-line-paradise | normal pirate pirate-captain tearoom-pirates family archer film movie-6 | Papa, captain of the Tearoom Pirates, whose crew is his three children Daisy, Roza and Ri… | 4
+- pack | Peachbeard [peachbeard] | grand-line-paradise | normal pirate captain blackbeard-subordinate lulusia | Captain of a small Grand Line pirate crew that raids weak villages. | 4
+- pack | Sukare Tainen [sukare-tainen] | grand-line-paradise | normal pirate captain germ-pirates germ | Captain of the Germ Pirates and older brother of Sukare Karehosui. | 4
+- thread | The Toll at Heaven's Gate [the-toll-at-heavens-gate] | heavens-gate;skypiea;sky-island | phenomenon sky-island skypiea white-sea paradise dormant discovery canon | The gate to Skypiea asks a toll of a billion Extol a head. | 7
+- thread | The Accino Family's Hunt [the-accino-familys-hunt] | hyokaido;lovely-land | filler ice-hunter bounty-hunter hyokaido lovely-land paradise dormant conflict | Bounty hunters in the glaciers of Hyokaido take pirate flags as trophies. | 7
+- storyline | Magellan Seals Impel Down [magellan-seals-impel-down] | impel-down;impel-down-entrance-and-administration;impel-down-level-4-blazing-hell;impel-down-level-5-5-newkama-land;impel-down-level-6-eternal-hell;tarai-current | developing conflict canon impel-down-jailers world-government revolutionary-army blackbeard-pirates | Magellan holds Impel Down's record while a killer jailer, a hidden kingdom and Teach's pl… | 8
+- pack | Basilisk [basilisk] | impel-down;sphinx | normal wild-beast-hell beast basilisk unique | A gigantic chicken-like creature with a reptile's head: a snake hatched from a chicken by… | 4
+- pack | Jailer Beast [jailer-beast] | impel-down | normal jailer world-government awakened-zoan beast | One of Impel Down's four demon guards: a giant, round-bodied beast-man with an animal's h… | 4
+- pack | Sphinx [sphinx] | impel-down;sphinx | normal wild-beast-hell beast unique | A giant sphinx, the boss of Impel Down's Level 2, Wild Beast Hell: a winged lion's body w… | 4
+- pack | Blugori [blugori] | impel-down | soldier jailer world-government beast | A hulking blue-furred gorilla from the sea, as tall as two men, with a skull-marked hood… | 2
+- pack | Government Enforcement Officer [government-enforcement-officer] | impel-down;mary-geoise | soldier | A functionary with authority rather than rank — carrying orders that supersede any local… | 2
+- pack | Impel Down Convicts [impel-down-convicts] | impel-down;impel-down-level-2-wild-beast-hell | soldier prisoner convict | Prisoners of Impel Down's upper levels in striped uniforms and shackles, jailed for bount… | 2
+- pack | Impel Down Level 5 Convicts [impel-down-level-5-convicts] | impel-down;impel-down-level-5-freezing-hell | soldier prisoner convict level-5 | Prisoners of Impel Down's Freezing Hell, each with a bounty over 100,000,000 or near it… | 2
+- storyline | Cricket And The Liar's Name [cricket-and-the-liars-name] | jaya;mock-town;skypiea;shandora | developing canon-adjacent saruyama-alliance bellamy-pirates | Mont Blanc Cricket is trying to prove that Mont Blanc Noland saw a city of gold and remov… | 8
+- thread | The Knock Up Stream [the-knock-up-stream] | jaya;skypiea | phenomenon sea-current skypiea jaya paradise dormant discovery canon | A geyser off Jaya that throws ships up to the White Sea, five times a month. | 7
+- pack | Roshio [roshio] | jaya;mock-town | normal pirate pirate-captain roshio-pirates | Executioner Roshio, a pirate captain with a bounty of 42,000,000 Beri, known in Mock Town… | 4
+- pack | Bellamy Crewman [bellamy-crewman] | jaya;mock-town | flunky | A Mock Town thug who thinks dreamers are the joke and says so loudly, usually in a bar, u… | 2
+- pack | Saruyama Salvager [saruyama-salvager] | jaya | flunky | A diver of the Saruyama Alliance, working the Jaya seabed for a city everyone else says d… | 2
+- thread | The Humandrills of Kuraigana [the-humandrills-of-kuraigana] | kuraigana-island | canon kuraigana-island swordsman paradise dormant discovery | A dark island of ruined castles and baboons that fight with swords. | 7
+- pack | Humandrill [humandrill] | kuraigana-island | soldier beast baboon swordsman humandrill | The baboons of Kuraigana Island, who learned war by watching humans fight it. | 2
+- thread | The Demon Lord of Namakura [the-demon-lord-of-namakura] | lazyness-island | canon namakura-island harahettania paradise dormant discovery | The villagers of Namakura Island live in fear of a demon lord. | 7
+- thread | The Settlers of Little East Blue [the-settlers-of-little-east-blue] | little-east-blue | filler little-east-blue homesick paradise dormant bond canon-adjacent | An island of East Blue settlers who rebuilt their home towns in Paradise. | 7
+- pack | Tyrannosaurus Rex [tyrannosaurus-rex] | little-garden | master | The undisputed apex predator of Little Garden's prehistoric jungle. | 8
+- storyline | Mr. 3 Spoils The Giants' Duel [mr-3-spoils-the-giants-duel] | little-garden | dormant mixed canon giant-warrior-pirates baroque-works | Two giants, one hundred years, one honest quarrel, and a man made of wax who has worked o… | 8
+- pack | Island Eater [island-eater] | little-garden | normal sea-beast goldfish big-savage unique | The Island Eater: a goldfish 715 metres long, red and white, with bulging eyes and a wide… | 4
+- storyline | Foxy's Davy Back Fight On Long Ring Long Land [foxys-davy-back-fight-on-long-ring-long-land] | long-ring-long-land;sexy-foxy | developing rivalry canon foxy-pirates marines | A pirate who has never lost a Davy Back Fight is waiting on the long grass for a crew pro… | 8
+- pack | Chuchun [chuchun] | long-ring-long-land | normal pirate foxy-pirates referee rules-enforcer bird-woman non-combatant | The Whistle of Justice — a tiny, slender bird-woman with the appearance of a swallow or s… | 4
+- pack | Kibagaeru [kibagaeru] | long-ring-long-land | normal foxy-pirates fanged-toad-pirates davy-back-fight former-pirate-captain | Kibagaeru, once captain of the Fanged Toad Pirates. | 4
+- pack | Monda [monda] | long-ring-long-land | normal foxy-pirates beast shark star-shark pet davy-back-fight | Monda, the Foxy Pirates' Star Shark: an orange shark with yellow stars on its back, weari… | 4
+- pack | Foxy Crewman [foxy-crewman] | long-ring-long-land | flunky | A member of the Foxy Pirates, a crew that collects other crews through rigged games and c… | 2
+- storyline | The Scaffold At Marineford [the-scaffold-at-marineford] | marineford;moby-dick;marine-headquarters-battleship;impel-down | developing conflict canon marines whitebeard-pirates seven-warlords-of-the-sea world-government blackbeard-pirates | Sengoku keeps the world's balance at Marineford, and a captured Ace would turn it into a… | 8
+- pack | Comil [comil] | marineford | normal marines vice-admiral | Vice Admiral stationed at Marine Headquarters. | 4
+- pack | Marine Elite Officers [marine-elite-officers] | marineford | soldier marines rear-admiral flag-officer | Marine rear admirals in plumed hats and officer's capes, each commanding a battleship and… | 2
+- pack | Marine Officers [marine-officers] | marineford;delta-island | soldier marines marine-officer | Marine commanders and captains in white officer's coats and caps, each with a squad at hi… | 2
+- pack | Marine Sentry [marine-sentry] | marineford;shell-town;conomi-archipelago;16th-branch | flunky | A young, ambitious Marine sentry on guard duty at the Shell Town barracks — disciplined b… | 2
+- pack | Pasqua's Marines [pasquas-marines] | marineford | soldier marines pumpkin-pirates pasqua | Former chore boys and girls of the Pumpkin Pirates who joined the Marines under Pasqua: o… | 2
+- pack | SWORD Operative [sword-operative] | marineford | soldier | A Marine operating off the books — officially resigned, actually deployed, in an organisa… | 2
+- pack | Karakuri Castle [karakuri-castle] | mecha-island | master | Dr. Ratchet's mechanical castle, which is a machine before it is a building. | 8
+- thread | Ratchet's Machine Army [ratchets-machine-army] | mecha-island | movie movie-7 mecha-island machines paradise dormant conflict canon-adjacent | A boy inventor rules a mechanical island and wants the world to obey. | 7
+- thread | The Floating Islands of Merveille [the-floating-islands-of-merveille] | merveille | movie strong-world merveille golden-lion-pirates beasts dormant conflict canon-adjacent | Islands floating above the sea, full of beasts evolved by a strange plant. | 7
+- pack | Billy [billy] | merveille | normal beast bird lightning siq film-strong-world unique | Billy, a giant yellow duck-peacock bird of Merveille bred by Dr. Indigo and SIQ as a muta… | 4
+- pack | SIQ Apex [siq-apex] | merveille | normal | The serum taken as far as it goes: a beast the size of a building, with an animal’s appet… | 4
+- pack | Merveille Beast [merveille-beast] | merveille | soldier | A thing bred on the floating islands — too large, wrongly proportioned, and carrying feat… | 2
+- pack | SIQ Beast [siq-beast] | merveille | flunky | An ordinary island animal grown to the size of a cart by Dr. Indigo’s SIQ serum — heavier… | 2
+- pack | SIQ Swarm [siq-swarm] | merveille | swarm | A pack of smaller SIQ-dosed creatures — birds, lizards, insects — enlarged just enough to… | 2
+- pack | Whitebeard Division Commanders [whitebeard-division-commanders] | moby-dick;marineford;sphinx | normal division-commander skirmisher swordsman whitebeard-pirates whitebeard-division-commanders | Division commanders of the Whitebeard Pirates who lead their divisions at Marineford. | 4
+- pack | Whitebeard's Allied Captains [whitebeards-allied-captains] | moby-dick;marineford;sphinx | soldier subordinate-captain captain whitebeard-pirates pirate whitebeards-allied-captains | Captains of the pirate crews under Whitebeard's flag. | 2
+- thread | The Kingdom of Kamabakka [the-kingdom-of-kamabakka] | momoiro-island;kamabakka-kingdom | canon momoiro-island kamabakka revolutionary-army paradise dormant bond | A pink island where the okama of the world gather, near Lulusia. | 7
+- pack | Newkama Fighters [newkama-fighters] | momoiro-island;impel-down;impel-down-level-5-5-newkama-land;kamabakka-kingdom | soldier okama newkama-kenpo | Okama warriors of the Kamabakka Kingdom and Newkama Land: Newkama Kenpo masters fed on At… | 2
+- thread | The Calm Belt [the-calm-belt] | north-east-calm-belt;south-east-calm-belt | phenomenon sea-kings windless calm-belt paradise dormant discovery canon | Windless seas around the Grand Line, full of Sea Kings. | 7
+- pack | Lily Carnation [lily-carnation] | omatsuri-island | master | A plant that eats crews. | 8
+- thread | Baron Omatsuri's Trials [baron-omatsuris-trials] | omatsuri-island | movie movie-6 omatsuri-island resort paradise dormant conflict canon-adjacent | A resort for pirates whose games are trials, and whose host hides a grudge. | 7
+- pack | Brief [brief] | omatsuri-island | normal toothbrush-moustache-pirates | The last of the Toothbrush Moustache Pirates. | 4
+- pack | Animated Red Arrow [animated-red-arrow] | omatsuri-island | soldier | The Baron's crew, running his island: the Four Wise Men — Kerojii, Keroko, Keroshot and K… | 2
+- pack | Red-Hair Crewman [red-hair-crewman] | red-force | soldier | Crew of the Red Force — relaxed, hard-drinking, and capable of ending most fights before… | 2
+- storyline | Laboon Waits At The Twin Capes [laboon-waits-at-the-twin-capes] | reverse-mountain;twin-capes | developing bond canon rumbar-pirates roger-pirates baroque-works | The gate of the Grand Line: Laboon's fifty-year wait, Crocus's vigil, and what a passing… | 8
+- thread | The Rainbow Mist [the-rainbow-mist] | ruluka-island | phenomenon filler ruluka-island rainbow-mist mist lost-ships paradise dormant | A mist off Ruluka swallows ships; some come back decades late. | 7
+- storyline | The Auction Block At Sabaody [the-auction-block-at-sabaody] | sabaody-archipelago;the-human-auction-house;celestial-dragon-state-galleon | developing conflict canon world-nobles marines world-government | Disco sells people to the World Nobles on Sabaody's Grove 1 auction block, and striking a… | 8
+- thread | Coating at Sabaody [coating-at-sabaody] | sabaody-archipelago;shakkys-rip-off-bar | phenomenon shipwright underwater sabaody paradise dormant discovery canon | A ship must be coated in mangrove resin to sail down to Fish-Man Island. | 7
+- pack | Fake Straw Hat Recruits [fake-straw-hat-recruits] | sabaody-archipelago | normal return-to-sabaody captain rookie pirate fake-straw-hat-recruits | Rookie pirates recruited by Demaro Black's Fake Straw Hat crew on Sabaody Archipelago. | 4
+- pack | Kairiken and Minoruba [kairiken-and-minoruba] | sabaody-archipelago | normal bounty-hunter kairiken-and-minoruba | A bounty-hunter pair on Sabaody Archipelago, always together. | 4
+- pack | Motobaro [motobaro] | sabaody-archipelago | normal flying-fish-riders beast bison steed unique | Duval's pet bison and steed, a huge bison with small limbs and short horns that can also… | 4
+- pack | Marine Junior Officers [marine-junior-officers] | sabaody-archipelago;marine-base-g-1;gran-tesoro;marineford | soldier marines marine-officer junior-officer | Marine lieutenants and chief petty officers who run a base's patrols and a battleship's d… | 2
+- pack | Gasparde Crewman [gasparde-crewman] | saint-gourmain | flunky | Crew of a former Marine turned pirate, and they carry themselves like it — this is a ship… | 2
+- thread | The Dead End Race [the-dead-end-race] | salamander | movie movie-4 dead-end-race race paradise dormant conflict canon-adjacent | An illegal pirate race for a fortune, run by a former Marine. | 7
+- pack | Foxy Davy Back Team [foxy-davy-back-team] | sexy-foxy;long-ring-long-land | flunky davy-back-fight foxy-pirates filler anime-only foxy-davy-back-team | Foxy Pirates' Davy Back Fight players: a cheetah-man, a fish-man with blunt arm blades an… | 2
+- pack | Foxy Shipwright Trio [foxy-shipwright-trio] | sexy-foxy;long-ring-long-land | flunky mechanic foxy-pirates shipwright foxy-shipwright-trio | Three Foxy Pirates shipwrights, offered together as a Davy Back Fight prize. | 2
+- pack | Giant Python (Nola) [giant-python-nola] | skypiea;upper-yard | master | An enormous snake that has lived in Upper Yard for over 400 years — a descendant of the s… | 8
+- storyline | Enel's Ark [enels-ark] | skypiea;upper-yard;shandora;angel-island;gods-shrine;birka | developing canon gods-army shandian-warriors skypiea-citizens | Enel is preparing the Ark Maxim to leave for Fairy Vearth, taking the Golden Bell and des… | 8
+- pack | Holy [holy] | skypiea | normal gods-army beast dog martial-artist | Holy, Ohm's giant pale dog in Skypiea, trained by Ohm as a martial artist. | 4
+- pack | Hotori and Kotori [hotori-and-kotori] | skypiea;upper-yard;gods-shrine | normal birkan gods-army divine-soldiers lieutenant twin-brothers satori-brother hotori | The twin younger brothers of the Priest Satori, serving together as Lieutenants (Deputy C… | 4
+- pack | Divine Soldiers [divine-soldiers] | skypiea;gods-shrine | swarm | Clay-like automatons animated by Enel's Goro Goro no Mi. | 2
+- pack | Divine Squad [divine-squad] | skypiea;upper-yard;maxim | soldier gods-army divine-squad conscripts | Originally the 650-strong guardian force of Skypiea under Gan Fall, the Divine Squad (God… | 2
+- pack | Enel’s Priest [enels-priest] | skypiea;gods-shrine | soldier | One of the four priests of Skypiea, administering an Ordeal in God's name with a survival… | 2
+- pack | Fuza [fuza] | skypiea;gods-shrine | soldier | A massive predatory bird with cruel yellow eyes, a razor-sharp beak, and a wingspan wider… | 2
+- pack | Shandian Fighter [shandian-fighter] | skypiea;upper-yard;shandora | soldier | A warrior of the Shandia, four hundred years into a war for a city that was stolen into t… | 2
+- pack | Sky Shark [sky-shark] | skypiea | flunky | Aggressive predators native to the White Sea that hunt in the cloud currents around Skypi… | 2
+- pack | Skypiean Militia [skypiean-militia] | skypiea;angel-island | flunky | An ordinary Skypiean handed a dial-weapon and told to defend Angel Island, who would very… | 2
+- pack | Surprise Ball [surprise-ball] | skypiea;gods-shrine | flunky satori construct hazard | A floating white orb the size of a melon — one of Priest Satori's Surprise Balls from the… | 2
+- pack | White Berets [white-berets] | skypiea;angel-island;upper-yard | soldier white-berets police gods-army | Skypiea's uniformed law enforcement unit, commanded by Captain McKinley on Angel Island. | 2
+- thread | Foxy at the Spa [foxy-at-the-spa] | spa-island | filler spa-island foxy-pirates davy-back paradise dormant rivalry canon-adjacent | Foxy the Silver Fox turns up at Spa Island, looking for a rematch. | 7
+- thread | The Tarai Current [the-tarai-current] | tarai-current;enies-lobby;impel-down;marineford | phenomenon sea-current enies-lobby impel-down marineford paradise dormant discovery | A spiral current joining Enies Lobby, Impel Down and Marineford. | 7
+- storyline | Moria's Shadow Harvest On Thriller Bark [morias-shadow-harvest-on-thriller-bark] | thriller-bark;florian-triangle | developing conflict canon thriller-bark-pirates seven-warlords-of-the-sea rumbar-pirates | A Warlord who lost his whole crew in the New World drifts the fog in a ship the size of a… | 8
+- pack | Oars [oars] | thriller-bark | normal zombie giant moria-ace-card | The corpse of Oars, a demon-giant from 500 years ago, repaired by Dr. Hogback and kept fr… | 4
+- pack | Tararan [tararan] | thriller-bark | normal zombie spider-monkey spider-mice webs | A zombie Dr. Hogback stitched together from a giant spider's body and a monkey's head and… | 4
+- pack | General Zombies [general-zombies] | thriller-bark | soldier zombie general-zombie | Thriller Bark's strongest zombies: preserved bodies of famous warriors animated by stolen… | 2
+- pack | Rocks General Zombies [rocks-general-zombies] | thriller-bark | soldier rocks-pirates general-zombie | Corpses of old Rocks Pirates in Gecko Moria's hall on Thriller Bark, animated by strong s… | 2
+- pack | Thriller Bark Zombie [thriller-bark-zombie] | thriller-bark | flunky | A corpse stitched together by Hogback and animated with a stolen shadow, fighting with th… | 2
+- pack | Yorki [yorki] | twin-capes | normal rumbar-pirates captain musician dead | The captain of the Rumbar Pirates, a crew of musicians from the West Blue. | 4
+- storyline | Five Years Undercover In Water 7 [five-years-undercover-in-water-7] | water-7;dock-one;franky-house;puffing-tom | developing mixed canon cipher-pol galley-la-company franky-family toms-workers | Four Government assassins have lived as honest townsfolk in the city of shipwrights for f… | 8
+- thread | Aqua Laguna [aqua-laguna] | water-7 | phenomenon storm flood water-7 paradise dormant conflict canon | Every year a storm tide floods the lower city of Water 7. | 7
+- pack | Mikazuki [mikazuki] | water-7 | normal pirate captain big-helmet-pirates | Captain of the Big Helmet Pirates, with a bounty of 36,000,000 Beri. | 4
+- pack | Franky Family Dismantler [franky-family-dismantler] | water-7;franky-house | flunky | A Water 7 salvage worker who strips wrecks by day and collects debts along the waterfront… | 2
+- pack | Galley-La Shipwright [galley-la-shipwright] | water-7 | flunky | A master shipwright of Water 7's finest company — and a foreman used to hauling timber th… | 2
+- pack | Kairiki Destroyers [kairiki-destroyers] | water-7;franky-house;enies-lobby | soldier franky-family dismantler bounty-hunter kairiki-destroyers | The Franky Family's strongman trio. | 2
+- pack | Zambai's Dismantlers [zambais-dismantlers] | water-7;franky-house | flunky franky-family bounty-hunter dismantler zambais-dismantlers | Members of Zambai's gang in the Franky Family: Water 7 scrappers who rob ships and strip… | 2
+- thread | Weatheria's Weather Science [weatherias-weather-science] | weatheria;sky-island | canon weatheria sky-island weather paradise dormant discovery | An artificial sky island where old scholars study and make the weather. | 7

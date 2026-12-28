@@ -1,0 +1,80 @@
+{
+  "$craft": {
+    "referenceId": "019fb427-717e-7085-a6cd-411443c2bbf1",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Beckman's Rifle",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f0ade7c8-9802-4fa8-b238-d4ea9dc60d3b"
+  },
+  "notes": "",
+  "value": 50000,
+  "origin": "",
+  "rarity": "epic",
+  "weight": 5,
+  "category": "weapon",
+  "keywords": [
+    "red-hair-pirates",
+    "firearm",
+    "signature"
+  ],
+  "valor_use": "Select this rifle for Great Accuracy, Ranged Weapon Wielder 2 and Physical Attacker 2. It adds +1 to attack rolls, +3 spaces to Techniques already carrying Ranged Technique, and +9 physical Attack when the relevant Skills were not already owned.",
+  "item_level": 12,
+  "techniques": [],
+  "two_handed": true,
+  "damage_type": "pierce",
+  "description": "A long combat rifle, carried muzzle-down by a man who smokes while he holds it. Its famous moment involved no shot at all: an Admiral of the Marines stopped where he stood because it was raised and because of who was behind it. The rifle is excellent. The reason it works is the arithmetic the Admiral did.",
+  "is_template": false,
+  "power_class": "major",
+  "source_page": 117,
+  "weapon_form": "ranged-weapon",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "finesse-weapon",
+    "long-rifle",
+    "masterwork",
+    "precision",
+    "ammunition-dependent"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Major level 12: Great Accuracy 1 [8 SP], Ranged Weapon Wielder 2 [6 SP], Physical Attacker 2 [9 SP]; 23/24 SP used.\n\nExcellent long-rifle construction deserves a precise and far-reaching package; the famous standoff remains about its actual wielder.\n\nUse the actual learned shot, ammunition, action and applicable loading restrictions. Existing ranks merge rather than adding a copied flat bonus. Pointing the rifle at an Admiral is not an automatic Intimidate success, Haki grant or transfer of Beckman's reputation. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "reload-limit"
+  ],
+  "unlocks_modifiers": [
+    "indirect-attack"
+  ]
+}

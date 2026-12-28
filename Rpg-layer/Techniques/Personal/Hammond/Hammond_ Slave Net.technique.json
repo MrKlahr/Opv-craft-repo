@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "01a21815-bdce-735c-9196-d94b4008df06"
+  },
+  "key": "hammond-slave-net",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Hammond: Slave Net",
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nHits up to 2 different targets.\n\nA hit leaves the target Immobilized unless it is immune to the hit.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 1
+    }
+  ],
+  "core_power": 13,
+  "damage_type": "crush",
+  "description": "Hammond whirls his weighted net and casts it over a group of humans.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Hammond whirls his weighted net and casts it over a group of humans.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- A thrown net that holds.\n- Range: 4 spaces.\n- Hits up to 2 different targets.\n- A hit leaves the target Immobilized unless it is immune to the hit.\n",
+  "source_page": 80,
+  "requirements": "Hammond's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "owner": {
+    "slug": "hammond",
+    "referenceId": "01a217e9-a5cb-7333-b2cd-019c21d084db",
+    "fileTypeSlug": "character"
+  },
+  "adaptation_notes": "New personal Technique (19 Nov 2026 review): spends Hammond's unspent Technique Points, level 19.",
+  "minimum_core_power": 1
+}

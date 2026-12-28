@@ -1,0 +1,67 @@
+{
+  "$craft": {
+    "referenceId": "01a19e29-800b-7bb8-9f02-040e08494def"
+  },
+  "name": "Impact Dial",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/fc879406-3c86-4ad0-b857-4b338c48bc7a",
+    "generation": {
+      "prompt": "A rare Impact Dial, a palm-sized spiral shell weapon from the White-White Sea, centered and filling most of the frame. Its ivory shell has bold curling ridges, chipped edges, and scuffed patches, bound in a compact brass-and-leather grip with a prominent polished apex button. A charged impact glows within its spiral grooves as vivid amber light and sharp blue-white arcs; a tight shockwave ripples outward from the shell’s mouth, while a subtle recoil flare hints at the force that will kick back into the wielder’s arm. Bold, confident black anime lineart, exaggerated expressive shapes, clean cel-shaded painting, smooth gradients, crisp polished game-item detail. Warm nautical palette with saturated turquoise and gold accents, soft luminous rim light. Aged cream-and-tan sea-chart parchment backdrop with faint compass roses, rolling waves, and coiled-rope motifs, softly vignetted; clean single-item icon composition, no text or watermark.",
+      "status": "success",
+      "startedAt": "2026-11-02T21:28:45.789Z",
+      "finishedAt": "2026-11-02T21:29:22.569Z"
+    }
+  },
+  "notes": "",
+  "value": 35000,
+  "origin": "Skypiea / White-White Sea",
+  "rarity": "rare",
+  "weight": 0.5,
+  "category": "weapon",
+  "keywords": [
+    "dial",
+    "impact-dial",
+    "skypiea",
+    "blunt",
+    "shockwave"
+  ],
+  "valor_use": "Channel a stored impact charge into a close-range physical Technique. When selected as your active equipment package while charged, it grants Physical Attacker 1 (+6 to Strength and Agility Attack before merged-rank adjustments).",
+  "item_level": 6,
+  "techniques": [],
+  "two_handed": false,
+  "damage_type": "crush",
+  "description": "A palm-sized spiral shell from the White-White Sea capable of drinking in blunt kinetic force—a hammer blow, a cannon strike, a falling boulder—and holding it indefinitely until the apex button is pressed. On release, it vents the stored impact directly into whatever it touches as an internal concussive shockwave, at the cost of kicking back into the wielder's own arm.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "weapon_form": "impact-weapon",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "dial",
+    "power-weapon",
+    "stored-impact",
+    "charge-dependent",
+    "recoil"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation. Minor level 6: Physical Attacker 1 [6 SP]; 6/6 SP used.\n\nRecord an actual absorbed impact charge on the owner's instance and expend it when vented; an uncharged shell supplies no bonus. This is not the Effect Capture Skill and does not negate incoming damage for free unless a character also uses an eligible defensive Skill or Technique. Select only this item package or a Boost as the active Skill enhancement source. Grants combine with existing ranks under Boost rules and require the owned, ready, functional instance.",
+  "unlocks_limits": [
+    "ammunition-limit"
+  ],
+  "unlocks_modifiers": [
+    "launching-attack",
+    "damage-shift"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "$craft": {
+    "referenceId": "019f75db-115a-7528-a195-8835f2584d94"
+  },
+  "boss": {
+    "slug": "franky",
+    "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Dismantle ships, cause chaos, and have a SUPER good time doing it. The Franky Family are Water 7's underworld — a gang of ship-dismantling thugs who answer to Franky and Franky alone. They're not evil — they're rowdy, violent, and fiercely loyal. Their true purpose: protect Franky and his secrets at any cost.",
+  "name": "Franky Family",
+  "seat": {
+    "slug": "franky-house",
+    "referenceId": "019f75e2-d428-7ed4-b397-844d5b58d329",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Dismantle ships, cause chaos, and have a SUPER good time doing it. The Franky Family are Water 7's underworld — a gang of ship-dismantling thugs who answer to Franky and Franky alone. They're not evil — they're rowdy, violent, and fiercely loyal. Their true purpose: protect Franky and his secrets at any cost.",
+      "status": "active",
+      "priority": "primary"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/0de95d8a-1c50-459b-a17c-093b8c1d9c8d"
+  },
+  "notes": "",
+  "ships": [
+    {
+      "slug": "king-bull",
+      "referenceId": "01a19d31-36cf-7014-a548-4100a8f38b18",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "Paradise"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "franky",
+        "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+        "fileTypeSlug": "character"
+      }
+    },
+    {
+      "member": {
+        "slug": "zambai",
+        "referenceId": "019f75e1-3309-72f4-b53a-10bd7185143f",
+        "fileTypeSlug": "character"
+      }
+    },
+    {
+      "member": {
+        "slug": "kiwi",
+        "referenceId": "019f75e0-cb70-7800-ba2c-f80f2f35a262",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Kiwi (Square Sister)"
+    },
+    {
+      "member": {
+        "slug": "mozu",
+        "referenceId": "019f75e0-7b21-70d8-84a4-1a796d87ff5d",
+        "fileTypeSlug": "character"
+      },
+      "status": "",
+      "codename": ""
+    },
+    {
+      "member": {
+        "slug": "kiev",
+        "referenceId": "01a22d42-e47a-764c-a877-4fbdcc329e0b",
+        "fileTypeSlug": "character"
+      }
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "purpose": "Dismantle ships, cause chaos, and have a SUPER good time doing it. The Franky Family are Water 7's underworld — a gang of ship-dismantling thugs who answer to Franky and Franky alone. They're not evil — they're rowdy, violent, and fiercely loyal. Their true purpose: protect Franky and his secrets at any cost.",
+  "flagship": {
+    "slug": "king-bull",
+    "referenceId": "01a19d31-36cf-7014-a548-4100a8f38b18",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "franky-family-dismantler",
+      "referenceId": "019fae9e-2dc2-7676-be7e-565f087dbbc9",
+      "fileTypeSlug": "monster"
+    },
+    {
+      "slug": "zambais-dismantlers",
+      "referenceId": "01a2329e-3663-71bd-8c9e-81eb03cd36fd",
+      "fileTypeSlug": "monster"
+    },
+    {
+      "slug": "kairiki-destroyers",
+      "referenceId": "01a2329e-3663-71bd-8c9e-463077dc064e",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "",
+  "locations": [
+    {
+      "slug": "franky-house",
+      "referenceId": "019f75e2-d428-7ed4-b397-844d5b58d329",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "water-7",
+      "referenceId": "019ec250-5c8d-7e90-a921-e89e32bef5d1",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "relations": [
+    {
+      "note": "Iceburg's Dock One is the respectable half of the family; the Family steals its scraps and brags about it, but cross the wrong line and both halves move as one crew.",
+      "stance": "rival",
+      "faction": {
+        "slug": "galley-la-company",
+        "referenceId": "019f75da-ac2d-7990-a9e1-4bb92b81f86b",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Franky would take the Government's dogs apart if he could name them; he does not know their agents are already in his city, two of them in Dock One's aprons and one beside Iceburg's desk.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "cipher-pol",
+        "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The Government killed Tom and made a wanted man of a boy who only built ships; Franky's entire life since is a long answer to that sentence.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "world-government",
+        "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Some kid in a straw hat is about to set the East Blue on fire; the Family has no reason to know his name yet.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Franky is the absolute leader — his word is law. Zambai serves as second-in-command and runs day-to-day operations. The Square Sisters (Kiwi and Mozu) handle intelligence, reconnaissance, and social manipulation. The rest of the ~50 members are organized into squads, each with a squad leader who reports to Zambai.",
+  "reputation": "A gang of violent thugs who terrorize the waters around Water 7. Most citizens fear and avoid them. The Marines have bounties on several members. But the people of Water 7 also know the Franky Family has a line they don't cross — they're criminals, not monsters.",
+  "description": "Water 7's most notorious gang of ship-dismantling thugs, led by the cyborg Franky. The Franky Family operates out of Franky House, a bizarre, half-demolished building on the outskirts of the city. They ambush pirate ships, strip them for parts, and sell everything at a profit — half the underworld in Water 7 runs through them.\n\nBeneath the bravado and the violence, the Franky Family has a code: they don't hurt civilians, they don't betray their own, and they follow Franky's orders without question. Every member would die for their boss — and some have. Their connection to the Pluton blueprints and to Tom's legacy makes them a target for CP9.",
+  "threatLevel": "Dormant",
+  "currentGoals": [],
+  "threat_level": "Dormant",
+  "whatTheyKnow": "",
+  "authoring_notes": "",
+  "outsider_posture": "Predatory toward vulnerable ships and hostile crews on first contact, but highly responsive to courage, strength, loyalty, and heart. A hard fight or meaningful shared cause can shift rivalry into respect and eventual cooperation.",
+  "publicReputation": "A gang of violent thugs who terrorize the waters around Water 7. Most citizens fear and avoid them. The Marines have bounties on several members. But the people of Water 7 also know the Franky Family has a line they don't cross — they're criminals, not monsters.",
+  "posture_to_player": "Hostile on first contact. The Straw Hats are pirates with a ship — that makes them targets for dismantling. If the crew fights back and proves their strength, Franky's attitude shifts from predatory to interested to — eventually — respectful. Trust comes hard, but Franky recognizes real heart when he sees it.",
+  "formation_condition": "",
+  "leadershipStructure": "Franky is the absolute leader — his word is law. Zambai serves as second-in-command and runs day-to-day operations. The Square Sisters (Kiwi and Mozu) handle intelligence, reconnaissance, and social manipulation. The rest of the ~50 members are organized into squads, each with a squad leader who reports to Zambai.",
+  "resource_beri": 400000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "019fb3a7-d575-77a2-a0f8-defddbce7c16",
+        "fileTypeSlug": "equipment",
+        "slug": "boarding-axe"
+      },
+      "quantity": 4
+    },
+    {
+      "item": {
+        "referenceId": "019fb413-20b9-718f-bf93-f1c0b16a416c",
+        "fileTypeSlug": "equipment",
+        "slug": "war-hammer"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "referenceId": "019fb390-3eeb-77dc-a9af-fece739111e0",
+        "fileTypeSlug": "equipment",
+        "slug": "shipwrights-leathers"
+      },
+      "quantity": 4
+    },
+    {
+      "item": {
+        "referenceId": "019f0cd1-bd15-7584-8866-4a7d2d11b49f",
+        "fileTypeSlug": "equipment",
+        "slug": "rum-bottles-6"
+      },
+      "quantity": 4
+    }
+  ]
+}

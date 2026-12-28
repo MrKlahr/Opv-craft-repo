@@ -1,0 +1,31 @@
+{
+  "$craft": {
+    "referenceId": "01a18c67-b9a7-77c4-959d-0963e3789cdb"
+  },
+  "key": "sulong",
+  "name": "Sulong",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2f3f4e53-3a97-4157-94a0-c3238d4eb1ac"
+  },
+  "effect": "Grants the Technique Sulong for free: no Technique Points, no Ultimate slot. Its Core Power is their level (at least 8, at most 23). It works only under a full moon they can see; Transform refuses it otherwise.",
+  "season": 1,
+  "special": "",
+  "category": "Racial (Mink)",
+  "description": "Under a full moon, a mink who gazes upon it transforms into a monstrous beast-form of radically multiplied power — and risk.",
+  "plain_words": "**What it does:** Under a full moon you can become the Sulong beast: white fur, red eyes, far stronger.\n\n**How to use it:** Use the Sulong Technique (Support action, once a scene). It is yours for free and works only when a full moon is up and you can see it.",
+  "progression": "Fixed",
+  "availability": "gm-approval",
+  "initial_cost": 0,
+  "prerequisites": "Mink race",
+  "technique_grants": [
+    {
+      "technique": {
+        "slug": "sulong",
+        "referenceId": "019fb334-7423-753b-8677-e34e3935f44e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "scales_with_level": true
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+---
+name: Index - Items
+$craft:
+  referenceId: 01a23718-165c-7330-aa00-508ae9e3690b
+  settings:
+    contextVisibility: searchable
+---
+
+Every item: Equipment. places = where it is found. Last column: price in Beri. Built by opv-tests/build-index.py; do not edit by hand.
+Each line: kind | Name [file] | places | tags | hook | weight.
+
+- item | Battle Smasher [battle-smasher] |  | weapon legendary seastone prosthetic neo-marines movie | Not a replacement for the arm Zephyr lost. | 9 | 0
+- item | Gryphon [gryphon] |  | weapon legendary named-blade saber red-hair-pirates power-weapon | A long single-edged saber with a scrolled white guard, drawn left-handed because there is… | 9 | 0
+- item | Shiki's Sword Legs [shikis-sword-legs] |  | weapon legendary golden-lion prosthetic sword | Two swords driven into the stumps of his own legs and left there. | 9 | 0
+- item | Beckman's Rifle [beckmans-rifle] |  | weapon epic signature red-hair-pirates firearm | A long combat rifle, carried muzzle-down by a man who smokes while he holds it. | 7 | 50000
+- item | Belo Betty's Battle Standard [belo-bettys-battle-standard] |  | weapon epic signature revolutionary-army flag power-weapon | A heavy flagstaff carrying the Army’s colours, swung like a polearm when it has to be and… | 7 | 30000
+- item | Big Mom's Crimson Dress [big-moms-crimson-dress] |  | gear worn epic signature four-emperors big-mom-pirates | An enormous crimson gown with a high feathered collar, made by a nation of tailors for a… | 7 | 110000
+- item | Doflamingo's Feather Coat [doflamingos-feather-coat] |  | gear worn epic signature warlord donquixote-family | Shocking pink feathers over a bare chest, worn by a man who was born a Celestial Dragon… | 7 | 120000
+- item | Jack's Shotels [jacks-shotels] |  | weapon epic named-weapon beast-pirates paired power-weapon | Two hooked shotels, curved so far that a shield is no use against them — the blade simply… | 7 | 0
+- item | Kaido's Dragon Scarf [kaidos-dragon-scarf] |  | gear worn epic signature four-emperors beast-pirates | A long dragon-patterned scarf over a bare torso and a red sash, which is the entire outfi… | 7 | 75000
+- item | King's Flame Blade [kings-flame-blade] |  | weapon epic named-weapon beast-pirates sword | A long heavy blade carried by the masked one, who answers to exactly one person and to no… | 7 | 0
+- item | Mihawk's Longcoat [mihawks-longcoat] |  | gear worn epic signature warlord swordsman | A long black coat worn open over nothing much, with a wide-brimmed plumed hat and a small… | 7 | 60000
+- item | Mogura [mogura] |  | weapon epic named-weapon trident big-mom-pirates power-weapon | A heavy three-tined trident carried by someone who can already see where the thrust will… | 7 | 0
+- item | Nanashaku Jitte [nanashaku-jitte] |  | weapon epic named-weapon jitte seastone marines | A seven-shaku jitte with a seastone tip — a blunt iron rod with a hook, and the only part… | 7 | 0
+- item | Pretzel [pretzel] |  | weapon epic named-blade big-mom-pirates sword | A long thin blade with a looped, twisted guard, carried by a man who is almost never the… | 7 | 0
+- item | Punisher [punisher] |  | weapon epic named-weapon scythe paired kid-pirates | Two curved scythe-blades strapped along the forearms, spun rather than swung, so that the… | 7 | 0
+- item | Raiu [raiu] |  | weapon epic named-blade blackbeard-pirates sword | The sword of a former Chief Warden who was jailed for killing the prisoners in his own ca… | 7 | 0
+- item | Rayleigh's Blade [rayleighs-blade] |  | weapon epic named-blade roger-pirates sword | A slim, unremarkable sword owned by a man who coats ships for a living and gambles the fe… | 7 | 0
+- item | Shanks's Black Cloak [shankss-black-cloak] |  | gear worn epic signature four-emperors red-hair-pirates | A plain black cloak over an open white shirt, worn by a man who does not need armour and… | 7 | 85000
+- item | Shepherd's Crook [shepherds-crook] |  | weapon epic named-weapon knights-of-god polearm | A long staff with a shepherd’s hook at the head, plain enough to be mistaken for what it… | 7 | 0
+- item | Smoothie's Greatsword [smoothies-greatsword] |  | weapon epic named-weapon big-mom-pirates greatsword | A greatsword scaled for a woman nine metres tall, which makes it a siege weapon by any or… | 7 | 0
+- item | Whitebeard's Captain Coat [whitebeards-captain-coat] |  | gear worn epic signature four-emperors whitebeard-pirates | A white captain’s coat worn as a cape over a bare chest, with the crew’s mark across the… | 7 | 90000
+- item | Bear King's Screw Pistol [bear-kings-screw-pistol] |  | weapon rare trump-pirates firearm boring-round finesse-weapon | A handgun with a screw-threaded barrel that fires rounds which bore in before they go off… | 5 | 90000
+- item | Clima-Tact [clima-tact] |  | weapon rare unique staff weather nami usopp | A three-section blue staff, light enough to twirl. | 5 | 0
+- item | Compass Rose [compass-rose] |  | gear misc rare unique navigation gift silver | A Magellan-class navigation instrument in silver — the grade of piece a working cartograp… | 5 | 40000
+- item | Heavy Cannon Breech [heavy-cannon-breech] |  | consumable misc rare shipbuilding gun-deck component | A forged heavy-caliber cannon breech assembly and recoil carriage fitted into a ship's gu… | 5 | 250000
+- item | Iron Mace [iron-mace] |  | weapon rare signature power-weapon | A brutal iron mace — Alvida's signature weapon. | 5 | 150000
+- item | Limejuice's Staff [limejuices-staff] |  | weapon rare staff | A plain staff that hums faintly, and only when he means it to. | 5 | 45000
+- item | Mad Treasure's Chain [mad-treasures-chain] |  | weapon rare treasure-hunter chain | One working length of chain among the many he is hung with, and the only one that is a we… | 5 | 35000
+- item | Marine Admiral's Coat [marine-admirals-coat] |  | armor worn rare marines uniform admiral flag-officer | The same cut as an officer’s coat and nothing else about it is the same. | 5 | 90000
+- item | Marine Rangefinder Lens [marine-rangefinder-lens] |  | consumable misc rare shipbuilding lookout-station component | A ground optical rangefinder lens assembly and gimbaled sighting mount fitted into a Tier… | 5 | 250000
+- item | Marine Vice Admiral's Coat [marine-vice-admirals-coat] |  | armor worn rare marines uniform vice-admiral flag-officer | Epaulets, and a suit and tie underneath — the flag officer's cut, worn draped from the sh… | 5 | 45000
+- item | Masterson's Rifle [mastersons-rifle] |  | weapon rare bounty-hunter rifle marksman | A long rifle kept in working order rather than in show condition — worn at the grip, unsc… | 5 | 60000
+- item | Masterwork Shipwright Toolset [masterwork-shipwright-toolset] |  | consumable misc rare shipbuilding workshop component | A complete bench-mounted shipwright's lathe, forge fixtures, clamps and precision carpent… | 5 | 250000
+- item | Mr. 4's Four-Ton Bat [mr-4s-four-ton-bat] |  | weapon rare | A massive baseball bat weighing four tons. | 5 | 150000
+- item | Pin Joker's Feathered Motley [pin-jokers-feathered-motley] |  | gear worn rare trump-pirates costume poison | A jester's outfit — strapped vest, purple diamond patterning, a yellow fur collar — and *… | 5 | 70000
+- item | Pin Joker's Rapier [pin-jokers-rapier] |  | weapon rare trump-pirates rapier swordsman | The blade of the Trump Pirates' lead swordsman — thin, quick and used without any of the… | 5 | 80000
+- item | Precision Steering Assembly [precision-steering-assembly] |  | consumable misc rare shipbuilding rigging-and-helm component | A balanced brass-and-hardwood helm linkage, rudder gear and high-tension rigging blocks i… | 5 | 250000
+- item | Reinforced Keel Timber [reinforced-keel-timber] |  | consumable misc rare shipbuilding hull-reinforcement component | Seasoned high-density keel timber and braced structural knees used to reinforce a vessel'… | 5 | 250000
+- item | Sabo's Steel Pipe [sabos-steel-pipe] |  | weapon rare named-weapon pipe revolutionary-army | A length of steel pipe. | 5 | 0
+- item | Seastone Net [seastone-net] |  | gear misc rare seastone kairoseki net marines capture | A heavy cast net with Seastone worked into the cord at every knot. | 5 | 150000
+- item | Shirauo [shirauo] |  | weapon rare named-blade sword nodachi greatsword finesse-weapon big-mom-pirates | A famous nodachi of the Charlotte family, carried across the back and drawn in a movement… | 5 | 16000
+- item | Skunk One's Gas Pack [skunk-ones-gas-pack] |  | gear worn rare trump-pirates gas jet-pack | A fur-covered jet pack with the thruster sitting at his rear, and it has exactly one outp… | 5 | 90000
+- item | Sniper's Long Rifle [snipers-long-rifle] |  | weapon rare firearm ranged sniper finesse-weapon | A long-barrelled rifle built for one shot taken from somewhere nobody thought to look. | 5 | 28000
+- item | Splinter Rifle [splinter-rifle] |  | weapon rare unique shandian heirloom rifle flame-dial finesse-weapon | A Shandian weapon passed from father to son — a long-barreled rifle carved from cloud-har… | 5 | 150000
+- item | Surgical Instrument Set [surgical-instrument-set] |  | consumable misc rare shipbuilding infirmary component | A sterilized cabinet of surgical instruments, bone saws, suture kits and apothecary fixtu… | 5 | 250000
+- item | Toge Toge Armor [toge-toge-armor] |  | armor worn rare signature trump-pirates armour spikes | White furred plate over a pig-motif rig, and it does three things: it throws spikes out o… | 5 | 120000
+- item | Vivre Card [vivre-card] |  | gear misc rare vivre-card life-paper navigation new-world | A slip of pure white, tear-resistant paper forged in the New World from a person's finger… | 5 | 0
+- item | Wapol's Royal Coat [wapols-royal-coat] |  | armor worn rare | A fur-lined royal coat fit for a king — thick white fur trim over heavy crimson fabric, e… | 5 | 150000
+- item | White Den Den Mushi [white-den-den-mushi] |  | gear misc rare den-den-mushi white-den-den-mushi encryption privacy | A pale, rare Transponder Snail that clings to the shell of a standard Den Den Mushi like… | 5 | 45000
+- item | Antidote [antidote] |  | consumable misc uncommon medicine antidote poison doctor cure | A small stoppered vial of cloudy liquid, mixed against the venoms and poisons a sailor is… | 3 | 2500
+- item | Baekryeong Fur Coat [baekryeong-fur-coat] |  | gear worn uncommon baekryeong frost-covenant cold-weather | White, fur-lined, and cut long, from a country that sits behind permanent storms. | 3 | 12000
+- item | Baroque Works Suit [baroque-works-suit] |  | armor worn uncommon baroque-works agent suit | A tailored dark suit with the lining panelled in a light flexible plate, cut so the reinf… | 3 | 16000
+- item | Bazooka [bazooka] |  | weapon uncommon firearm bazooka cannon explosive ranged | A wide iron tube carried on the shoulder that throws one explosive shell at a time. | 3 | 18000
+- item | Bear King's Captain Coat [bear-kings-captain-coat] |  | gear worn uncommon trump-pirates coat | A heavy furred captain's jacket with a golden spade collar, worn over a blue shirt printe… | 3 | 150000
+- item | Black Den Den Mushi [black-den-den-mushi] |  | gear misc uncommon den-den-mushi black-den-den-mushi wiretap marines cipher-pol | A diminutive, jet-black Transponder Snail that never grows to full size and prefers eaves… | 3 | 25000
+- item | Cane Sword [cane-sword] |  | weapon uncommon concealed gentleman sword finesse-weapon | A slim blade inside a lacquered walking cane, with a grip that reads as a handle until it… | 3 | 8000
+- item | Cat Claws [cat-claws] |  | weapon uncommon signature | Kuro's masterwork set — four long, curved blades fixed to each glove, forged to a mirror… | 3 | 25000
+- item | Chess's Dark Uniform [chesss-dark-uniform] |  | armor worn uncommon | A high-collared dark uniform with reinforced shoulders — part military dress, part practi… | 3 | 25000
+- item | Cipher Pol Black Suit [cipher-pol-black-suit] |  | armor worn uncommon cipher-pol world-government suit | Black, unremarkable, and made to a specification that is not published. | 3 | 26000
+- item | Crew Officer's Coat [crew-officers-coat] |  | armor worn uncommon pirate officer coat | The coat of somebody who answers to one person and is answered to by everybody else — a d… | 3 | 15000
+- item | Crocodile's Fur-Lined Coat [crocodiles-fur-lined-coat] |  | armor worn uncommon | A long black coat lined with fur. | 3 | 25000
+- item | Dalton's Fur Coat [daltons-fur-coat] |  | gear worn uncommon | A heavy fur coat worn over simple village clothes — practical, warm, and built for Drum I… | 3 | 25000
+- item | Decken's Motley [deckens-motley] |  | gear worn uncommon flying-pirates coat hat | Frilled green overalls over a pale green shirt, a ruffled yellow cape, and a yellow fedor… | 3 | 9000
+- item | Decken's Throwing Axes [deckens-throwing-axes] |  | weapon uncommon flying-pirates axe thrown paired | A bundle of plain hand axes, carried in numbers because they are ammunition rather than w… | 3 | 20000
+- item | Diving Suit [diving-suit] |  | gear worn uncommon diving salvage underwater suit | A copper helmet with a glass port, a sealed canvas suit, lead boots and a long air hose t… | 3 | 12000
+- item | Eternal Pose [eternal-pose] |  | gear misc uncommon navigation eternal-pose compass grand-line | An hourglass-shaped frame of wood and glass with a needle sealed inside, and the name of… | 3 | 8000
+- item | Fuse Bomb [fuse-bomb] |  | consumable misc uncommon bomb explosive fire thrown powder | A round black iron shell the size of a grapefruit, packed with powder and closed with a s… | 3 | 3000
+- item | Greatsword [greatsword] |  | weapon uncommon greatsword sword two-handed heavy | A straight double-edged sword as long as its owner, with a grip for both hands and a wide… | 3 | 7000
+- item | Halberd [halberd] |  | weapon uncommon polearm guard formation power-weapon | Axe head, spike and hook on a six-foot shaft — the weapon of people whose job is to stand… | 3 | 12000
+- item | Honey Queen's Fur Coat [honey-queens-fur-coat] |  | gear worn uncommon trump-pirates coat | A purple fur coat dotted in pink, worn open over scanty yellow clothing, with red high he… | 3 | 60000
+- item | Hongo's Open Coat [hongos-open-coat] |  | gear worn uncommon coat ships-doctor | A long coat worn open over a bare torso, pockets weighted with the things a ship's doctor… | 3 | 12000
+- item | Indigo's Lab Coat [indigos-lab-coat] |  | gear worn uncommon coat scientist chemist | A chemist's lab coat, kept white in a way that takes deliberate effort given what he does… | 3 | 15000
+- item | Iron Breastplate [iron-breastplate] |  | armor worn uncommon armour breastplate plate soldier | A hammered iron plate for the chest and another for the back, buckled at the shoulders an… | 3 | 7500
+- item | Iron-Plated Captain's Coat [iron-plated-captains-coat] |  | armor worn uncommon | Alvida's captain's coat — a deep burgundy velvet long coat with wide lapels and gold-thre… | 3 | 25000
+- item | Kuromarimo's Jacket [kuromarimos-jacket] |  | armor worn uncommon | A sleeveless combat jacket with reinforced shoulders — built for a man who leads with his… | 3 | 25000
+- item | Lockpicks [lockpicks] |  | gear misc uncommon lockpicks thief burglar locks | A leather roll of thin steel picks and bent bars: a thief's tool kit. | 3 | 1500
+- item | Marine Officer's Coat [marine-officers-coat] |  | gear worn uncommon marines uniform officer | The long white coat worn draped from the shoulders, never through the sleeves, with JUSTI… | 3 | 18000
+- item | Marine Rifle [marine-rifle] |  | weapon uncommon finesse-weapon firearm gun rifle marines | Standard-issue bolt-action rifle carried by Marine sentries throughout the East Blue. | 3 | 25000
+- item | Naomi's Bow [naomis-bow] |  | weapon uncommon bow archer | A bow she does not put down, in the same hand and for the same reason as the bottle. | 3 | 20000
+- item | Narrow Sword [narrow-sword] |  | weapon uncommon baekryeong frost-covenant veiler finesse-weapon | A Veiler’s blade from Baekryeong — straight, unusually narrow, and ground for the thrust… | 3 | 9000
+- item | New World Log Pose [new-world-log-pose] |  | gear misc uncommon log-pose new-world navigation grand-line | A three-chambered wrist Log Pose built for the second half of the Grand Line, where islan… | 3 | 15000
+- item | Pirate Captain’s Coat [pirate-captains-coat] |  | armor worn uncommon pirate captain coat | Long, heavy, and worn open — taken off a dead officer, won at cards, or paid for outright… | 3 | 22000
+- item | Poison Vial [poison-vial] |  | consumable misc uncommon poison venom vial assassin coating | A thumb-sized glass vial of venom, thick and dark, with a wax seal. | 3 | 4000
+- item | Powder Keg [powder-keg] |  | consumable misc uncommon powder gunpowder explosive fire barrel | A sealed oak barrel of black powder, hooped in copper so that nothing strikes a spark. | 3 | 4000
+- item | Revolutionary’s Field Coat [revolutionarys-field-coat] |  | armor worn uncommon revolutionary-army field coat | A hard-wearing coat in nobody’s colours, patched from four climates, with the pockets mov… | 3 | 12000
+- item | Revolver [revolver] |  | weapon uncommon firearm gun revolver pistol ranged | A handgun with a turning cylinder that holds six cartridges. | 3 | 9000
+- item | S-Hawk's Greatsword [s-hawks-greatsword] |  | weapon uncommon | A broad, dark laboratory-forged greatsword with a long cross-shaped hilt, balanced for S… | 3 | 0
+- item | Scythe [scythe] |  | weapon uncommon polearm reach power-weapon | A long haft with a hooked blade set across it, made for harvest and repurposed with almos… | 3 | 8000
+- item | Skull-Marked Bombs [skull-marked-bombs] |  | consumable misc uncommon trump-pirates explosive thrown finesse-weapon | Small black spheres with a skull painted on each, carried by the handful and thrown under… | 3 | 15000
+- item | Stolen Satchel [stolen-satchel] |  | gear misc uncommon unique satchel loot charts gems | A flat, worn leather case designed to be carried snugly against the back. | 3 | 15000
+- item | Visual Den Den Mushi [visual-den-den-mushi] |  | gear misc uncommon den-den-mushi visual-den-den-mushi cameko surveillance broadcast | A specialized Transponder Snail pair consisting of a small camera snail (Cameko) that cap… | 3 | 30000
+- item | War Hammer [war-hammer] |  | weapon uncommon hammer crushing power-weapon | A squared iron head on a shaft as long as a man, built for the one problem a blade cannot… | 3 | 9000
+- item | Abdullah's Fighting Forks [abdullahs-fighting-forks] |  | weapon common | A matched pair of heavy steel forks with sharpened tines and thick handles. | 2 | 0
+- item | Baby Den Den Mushi [baby-den-den-mushi] |  | gear misc common den-den-mushi baby-den-den-mushi transponder-snail communication | A palm-sized juvenile Transponder Snail small enough to strap to a wrist or slip into a c… | 2 | 6000
+- item | Baekryeong Firewine [baekryeong-firewine] |  | gear misc common signature baekryeong frost-covenant drink personal | A flat silver flask and the grain spirit that goes in it — distilled in the Frost Covenan… | 2 | 40
+- item | Baratie Chef's Coat [baratie-chefs-coat] |  | armor worn common | The crisp white double-breasted chef's coat of the Baratie, the finest floating restauran… | 2 | 5000
+- item | Battle Axe [battle-axe] |  | weapon common axe heavy two-handed warrior | A broad single-bitted axe head on a haft as long as an arm and a half, swung with both ha… | 2 | 2800
+- item | Bear King's Bear Hat [bear-kings-bear-hat] |  | gear worn common trump-pirates hat | An oversized teddy bear worn as a hat, and the single thing anybody remembers about him. | 2 | 20000
+- item | Beast Tamer's Whip [beast-tamers-whip] |  | weapon common finesse-weapon | A braided leather whip with a worn oak handle — Mohji's tool of trade. | 2 | 5000
+- item | Beethoven [beethoven] |  | weapon common | Kujaku's steel-core whip, coiled into a compact loop until she flicks it open. | 2 | 0
+- item | Black Cat Coat [black-cat-coat] |  | armor worn common coat pirate officer | A long, dark coat with a high collar — understated and professional. | 2 | 3000
+- item | Black Cat First Mate's Coat [black-cat-first-mates-coat] |  | armor worn common | A long, dark coat with a high collar — the mark of the Black Cat Pirates' first mate. | 2 | 5000
+- item | Black Cat Operative's Coat [black-cat-operatives-coat] |  | armor worn common | A dark, mid-length coat issued to the Black Cat Pirates' senior operatives. | 2 | 5000
+- item | Blackened Throwing Spike [blackened-throwing-spike] |  | weapon common signature krieg-armada hidden-weapon stealth thrown finesse-weapon | A slim, needle-pointed throwing spike with a blackened, non-reflective finish. | 2 | 5000
+- item | Blank Logbook [blank-logbook] |  | gear misc common everyday logbook journal writing navigator | A bound book of ruled pages with a bottle of ink and two pens. | 2 | 800
+- item | Blowpipe [blowpipe] |  | weapon common blowpipe darts silent hunter | A hollow reed as long as an arm and a pouch of thin darts. | 2 | 1500
+- item | Blunderbuss [blunderbuss] |  | weapon common firearm pirate boarding finesse-weapon | A short gun with a flared muzzle that will take nails, gravel, glass or shot, fired once… | 2 | 5200
+- item | Blunt Practice Darts [blunt-practice-darts] |  | consumable misc common | A bundle of light darts with blunt padded tips for use in a practice blowpipe. | 2 | 0
+- item | Boarding Axe [boarding-axe] |  | weapon common pirate axe tool power-weapon | A short axe with a spike opposite the head, carried for rigging, doors and hatches, and u… | 2 | 1800
+- item | Bottle of Cola [bottle-of-cola] |  | consumable misc common everyday drink cola provisions fuel | A glass bottle of sweet dark fizzy cola with a metal cap. | 2 | 200
+- item | Bottle of Rum [bottle-of-rum] |  | consumable misc common everyday drink rum alcohol provisions | A dark glass bottle of ship's rum with a cork and a wax seal. | 2 | 1500
+- item | Brass Compass (East-Southeast) [brass-compass-east-southeast] |  | gear misc common navigation compass navigator | A brass-cased compass, heavy and beautifully made. | 2 | 3000
+- item | Brass Dividers [brass-dividers] |  | gear misc common unique | A pair of brass navigational dividers from the smuggler's crates — used for measuring dis… | 2 | 5000
+- item | Brawler's Gloves [brawlers-gloves] |  | weapon common power-weapon | Thick leather gloves reinforced with iron studs across the knuckles. | 2 | 5000
+- item | Broken Harpoon Head [broken-harpoon-head] |  | weapon common unique finesse-weapon | A heavy iron harpoon head, snapped at the shaft. | 2 | 5000
+- item | Buggy's Goodnight Box [buggys-goodnight-box] |  | gear worn common | A small lacquered keepsake box banded in brass — Buggy's own. | 2 | 22000
+- item | Cabaji's Katana [cabajis-katana] |  | weapon common finesse-weapon | A lean, well-balanced katana carried by Cabaji the Acrobat. | 2 | 5000
+- item | Caltrops [caltrops] |  | consumable misc common everyday caltrops trap spikes escape | A pouch of small iron spikes, each made so that one point always stands up. | 2 | 800
+- item | Captain Aito's Logbook [captain-aitos-logbook] |  | gear misc common | Water-damaged but legible. | 2 | 5000
+- item | Cartridge Box [cartridge-box] |  | gear misc common ammunition firearm pistol | A leather cartridge box with waxed paper cartridges for the flintlock pistols. | 2 | 1200
+- item | Chain Shirt [chain-shirt] |  | armor worn common armour chainmail mail soldier | A hip-length shirt of riveted iron rings, worn over padding and under a coat. | 2 | 4000
+- item | Chakram Ring Blade [chakram-ring-blade] |  | weapon common finesse-weapon thrown ranged | A circular ring blade with a sharpened outer edge and a leather-wrapped grip on the inner… | 2 | 3000
+- item | Chef's Cleaver [chefs-cleaver] |  | weapon common power-weapon | A heavy, well-worn kitchen cleaver — the Baratie fighting cook's weapon of choice. | 2 | 5000
+- item | Chess's Longbow [chesss-longbow] |  | weapon common finesse-weapon | A finely crafted longbow of dark yew, polished to a dull gleam. | 2 | 5000
+- item | Chopper's Medical Satchel [choppers-medical-satchel] |  | gear misc common | A small but well-organized medical satchel, sized for a reindeer's small hybrid form. | 2 | 5000
+- item | Chore Boy Uniform [chore-boy-uniform] |  | gear worn common marines uniform disguise | A standard-issue Marine chore boy uniform — simple white cloth shirt, blue shorts, and a… | 2 | 2000
+- item | Climbing Gear [climbing-gear] |  | gear misc common climbing mountain spikes rope | A canvas bag of climbing tools: iron spikes, a short hammer, a waist harness, clip rings… | 2 | 3000
+- item | Collun's Training Blade [colluns-training-blade] |  | weapon common | A broad, plain village-forged blade made for Collun to practice with. | 2 | 0
+- item | Compass [compass] |  | gear misc common navigation compass navigator blues | A brass case with a magnetic needle under glass. | 2 | 2500
+- item | Cook Knives [cook-knives] |  | gear misc common cook chef kitchen knives | A canvas roll of six kitchen knives, a steel and a paring blade, each in its own pocket. | 2 | 2500
+- item | Crescent Moon Key [crescent-moon-key] |  | gear misc common unique | An iron key with a crescent-moon bow, recovered from the smuggler's crates. | 2 | 5000
+- item | Crocodile's Golden Hook [crocodiles-golden-hook] |  | weapon common finesse-weapon | A massive golden hook replacing Crocodile's left hand. | 2 | 5000
+- item | Cutlass [cutlass] |  | weapon common pirate sword finesse-weapon | Short, broad and heavy toward the tip, with a knuckle bow that doubles as a fist. | 2 | 2400
+- item | Dagger [dagger] |  | weapon common dagger knife blade concealed | A short double-edged blade with a plain crossguard, made to ride in a belt or a boot. | 2 | 2000
+- item | Dalton's Saber [daltons-saber] |  | weapon common finesse-weapon | A standard-issue Drum Kingdom royal guard saber — well-maintained, sharp, but nothing fan… | 2 | 5000
+- item | Deckhand’s Slops [deckhands-slops] |  | gear worn common pirate crew sailor | Canvas trousers, a salt-stiff shirt and a wide sash, sold by the bale in every port on th… | 2 | 2000
+- item | Den Den Mushi [den-den-mushi] |  | gear misc common den-den-mushi transponder-snail communication technology | A rotary transceiver built onto the shell of a living telepathic snail, complete with a w… | 2 | 10000
+- item | First-Aid Kit [first-aid-kit] |  | consumable misc common medicine medical bandages doctor healing | A tin box of rolled bandages, lint, a splint, needle and thread and a small bottle of spi… | 2 | 2500
+- item | Fishing Tackle [fishing-tackle] |  | gear misc common everyday fishing rod food sailor | A jointed rod, a reel of line, hooks, floats and a tin of bait. | 2 | 2500
+- item | Flampe's Practice Blowpipe [flampes-practice-blowpipe] |  | weapon common | A slender blowpipe with a case of ordinary blunt practice darts. | 2 | 0
+- item | Flintlock Musket [flintlock-musket] |  | weapon common firearm gun musket rifle ranged | A long smoothbore gun with a flint lock and a wooden stock, loaded from the muzzle with p… | 2 | 6500
+- item | Flintlock Pistol (Second) [flintlock-pistol-second] |  | weapon common finesse-weapon firearm gun pistol ranged | The matching partner to the other flintlock. | 2 | 4500
+- item | Flintlock Pistol [flintlock-pistol] |  | weapon common finesse-weapon firearm gun pistol ranged | One of a matched pair found in the boathouse sea chest. | 2 | 4500
+- item | Fullbody's Iron Knuckles [fullbodys-iron-knuckles] |  | weapon common | A pair of heavy metal knuckle guards fitted to Fullbody's fists. | 2 | 0
+- item | Gold Coins Pouch [gold-coins-pouch] |  | gear misc common unique | A flat canvas pouch found in the sea chest. | 2 | 5000
+- item | Gotti's Gun Arm [gottis-gun-arm] |  | weapon common | A heavy mechanical gun fitted in place of a forearm, with a rotating barrel assembly and… | 2 | 0
+- item | Grappling Hook [grappling-hook] |  | gear misc common grapple hook boarding climbing rope | A three-pronged iron hook with an eye for a line. | 2 | 2800
+- item | Guard's Sling [guards-sling] |  | weapon common everyday finesse-weapon | A braided leather sling of the kind the Alabastan Royal Guard issues to recruits in their… | 2 | 1000
+- item | Gun-Arm Ammunition [gun-arm-ammunition] |  | consumable misc common | Prepared shot and powder charges fitted to the feed of a mechanical gun arm. | 2 | 0
+- item | Harpoon [harpoon] |  | weapon common harpoon fishing whaler thrown | A barbed iron head on a wooden shaft with a ring for a line. | 2 | 1600
+- item | Healing Potion [healing-potion] |  | consumable misc common medicine healing doctor | A small glass vial of Baratie's own restorative tonic. | 2 | 2000
+- item | Hocker's Sea Chest [hockers-sea-chest] |  | gear misc common | A small tin-banded sea chest, salt-streaked from years at sea, hidden beneath the floorbo… | 2 | 5000
+- item | Hooded Cloak [hooded-cloak] |  | gear worn common cloak hood disguise traveller | A plain cloak of dark wool that falls to the knee, with a deep hood. | 2 | 3000
+- item | Hook Swords [hook-swords] |  | weapon common sword paired pirate | A pair of leaf-shaped hook swords with sharkskin grips. | 2 | 4500
+- item | Hunting Bow [hunting-bow] |  | weapon common bow ranged hunter finesse-weapon | A plain recurve of horn and sinew with a worn grip, meant for deer and for anyone who tho… | 2 | 2200
+- item | Iron Knuckles [iron-knuckles] |  | weapon common knuckles brawler fist blunt | Four iron rings on a bar that sits in the fist, so that the iron lands first. | 2 | 1800
+- item | Iron Shackles [iron-shackles] |  | gear misc common handcuffs shackles marines prisoner | Two iron wrist rings joined by a short chain, with a screw lock and a key. | 2 | 2500
+- item | Jango's Chakram [jangos-chakram] |  | weapon common finesse-weapon | A perfectly balanced steel chakram — a bladed throwing ring with a diameter of roughly 30… | 2 | 5000
+- item | Jet Boots [jet-boots] |  | gear worn common unique shandian dial-tech jet-dial prototype | A prototype pair of armored greaves equipped with salvaged Jet Dials in the soles — desig… | 2 | 5000
+- item | Jitte [jitte] |  | weapon common jitte marines police blunt | An iron truncheon with a single hook beside the grip, made to catch a blade and twist it… | 2 | 1500
+- item | Jolly Roger [jolly-roger] |  | gear misc common flag jolly-roger pirate crew | A black flag two paces wide, sewn double and blank. | 2 | 2000
+- item | Kabuto Slingshot [kabuto-slingshot] |  | weapon common unique finesse-weapon | Usopp's signature collapsible slingshot — the Kabuto. | 2 | 5000
+- item | Katana [katana] |  | weapon common finesse-weapon sword swordsman | A well-balanced standard katana from the East Blue. | 2 | 3000
+- item | Lead Balls Pouch [lead-balls-pouch] |  | gear misc common everyday ammunition firearm pistol | A small leather pouch of lead balls for the flintlock pistols. | 2 | 500
+- item | Leather Jerkin [leather-jerkin] |  | armor worn common armour leather jerkin pirate | A sleeveless vest of thick boiled hide, laced at the sides and worn over a shirt. | 2 | 1800
+- item | Log Pose [log-pose] |  | gear misc common grand-line navigation magnetic | A glass sphere on a brass base housing a suspended magnetic needle. | 2 | 6000
+- item | MH5 Poison Gas Bomb [mh5-poison-gas-bomb] |  | consumable misc common signature poison single-use krieg-armada | A compact flat steel case containing Krieg's signature poison gas — MH5. | 2 | 5000
+- item | Marine Rifle Cartridges [marine-rifle-cartridges] |  | consumable misc common | A complete cartridge suitable for a standard Marine rifle, packed in a waxed paper sleeve. | 2 | 0
+- item | Marine Sentry Uniform [marine-sentry-uniform] |  | gear worn common marines uniform disguise | Standard Marine sentry uniform — white buttoned shirt with the Marine emblem, blue necker… | 2 | 3000
+- item | Marine Standard Saber [marine-standard-saber] |  | weapon common finesse-weapon sword marines | Regulation officer's saber, kept parade-immaculate. | 2 | 2800
+- item | Meat on the Bone [meat-on-the-bone] |  | consumable misc common everyday food meat meal provisions | A roast joint as thick as a forearm with the bone left in for a handle. | 2 | 900
+- item | Medical Bag [medical-bag] |  | gear misc common medicine medical doctor healing | A well-worn leather medical bag packed with bandages, hypodermic needles, vials of unknow… | 2 | 4000
+- item | Medicinal Herbs [medicinal-herbs] |  | consumable misc common everyday medicine herbs remedy doctor | A paper bundle of dried leaves and roots for fever, pain and slow-healing cuts. | 2 | 1200
+- item | Miss Goldenweek's Colors Paint Set [miss-goldenweeks-colors-paint-set] |  | gear misc common | A wooden paint palette and fine brushes, loaded with specially formulated pigments. | 2 | 5000
+- item | Miss Valentine's Parasol [miss-valentines-parasol] |  | weapon common power-weapon | A decorative parasol umbrella that Miss Valentine uses as both a weapon and a mobility to… | 2 | 5000
+- item | Mr. 5's Explosive Revolver [mr-5s-explosive-revolver] |  | weapon common finesse-weapon | A standard flintlock revolver, well-maintained but unremarkable — the gun itself isn't sp… | 2 | 5000
+- item | Navigator's Short Cape [navigators-short-cape] |  | gear worn common | A light, practical short cape in burnt orange with a deep hood — worn clasped at the neck… | 2 | 5000
+- item | Nyaban Claw Gloves [nyaban-claw-gloves] |  | weapon common signature power-weapon | Fingerless leather gauntlets fitted with four curved steel blades extending from the knuc… | 2 | 5000
+- item | Oil Lantern [oil-lantern] |  | gear misc common everyday lantern light lamp night | A tin lantern with glass sides and a sliding shutter, and a flask of lamp oil. | 2 | 2000
+- item | Peacock Slashers [peacock-slashers] |  | weapon common signature finesse-weapon | Wires weighted with spinning cutting blades that fan through the air like a peacock's tai… | 2 | 5000
+- item | Physician’s Apron [physicians-apron] |  | gear worn common medicine physician civilian | Heavy canvas, bleached past the point where bleaching helps, with deep pockets and loops… | 2 | 2000
+- item | Powder Horn [powder-horn] |  | gear misc common everyday ammunition powder firearm | A stoppered powder horn, tightly sealed. | 2 | 900
+- item | Quarterstaff [quarterstaff] |  | weapon common everyday staff civilian monk power-weapon | A length of hardwood, shod at both ends, commonly carried as an ordinary walking staff. | 2 | 1500
+- item | Quiver of Arrows [quiver-of-arrows] |  | consumable misc common everyday ammunition arrows bow archer | Twenty wooden arrows with iron heads and goose feathers, in a hide quiver with a shoulder… | 2 | 1000
+- item | Rapier [rapier] |  | weapon common rapier sword fencing noble | A slim, stiff thrusting sword with a cup or swept guard over the hand. | 2 | 3000
+- item | Ring Chakram [ring-chakram] |  | weapon common finesse-weapon thrown concealed | A circular throwing blade — a steel ring sharpened along its outer edge, balanced for spi… | 2 | 1500
+- item | Rope Coil [rope-coil] |  | gear misc common everyday rope rigging climbing sailor | Fifty feet of three-strand hemp line, as thick as a thumb. | 2 | 1500
+- item | Rum Bottles (6) [rum-bottles-6] |  | consumable misc common drink rum alcohol provisions | Six bottles of aged rum from the smuggler's stash — still sealed, still potent. | 2 | 2900
+- item | Rumble Ball [rumble-ball] |  | consumable misc common signature | A small, yellow, sphere-shaped drug invented by Chopper to disrupt the wavelengths of his… | 2 | 5000
+- item | Sake Jug [sake-jug] |  | consumable misc common everyday drink sake alcohol provisions | A stoneware jug of rice wine with a cord through its neck. | 2 | 1200
+- item | Saldeath's Trident Flute [saldeaths-trident-flute] |  | weapon common | A small three-pronged staff with a flute built into its shaft. | 2 | 0
+- item | Sanji's Black Suit [sanjis-black-suit] |  | gear worn common | A crisp black double-breasted suit — Sanji's signature look and the only thing he'll ever… | 2 | 5000
+- item | Scholar’s Robes [scholars-robes] |  | gear worn common scholar archaeologist civilian | Long plain robes with a satchel strap worn across, ink at the cuffs and the hem gone at t… | 2 | 2200
+- item | Sea Chart [sea-chart] |  | gear misc common navigation chart map navigator | A printed chart of one sea, with its ports, reefs, currents and the usual winds drawn in. | 2 | 2000
+- item | Sea Plums (Provisions) [sea-plums-provisions] |  | consumable misc common food provisions | Several dozen tart purple sea plums gathered from the gnarled trees on the uncharted atol… | 2 | 1500
+- item | Serrated Belt Knife [serrated-belt-knife] |  | weapon common signature krieg-armada hidden-weapon finesse-weapon | A sturdy belt knife with a serrated back edge, taken from Don Krieg's armor. | 2 | 5000
+- item | Ship Rations [ship-rations] |  | consumable misc common food rations provisions hardtack | A sack of hard biscuit, a piece of salt meat, dried beans and a small cask of water. | 2 | 1000
+- item | Shipwright Tools [shipwright-tools] |  | gear misc common shipwright tool carpenter repair ship | A canvas tool roll with a saw, an adze, a mallet, chisels, caulking irons and a ball of o… | 2 | 2500
+- item | Shipwright’s Leathers [shipwrights-leathers] |  | armor worn common shipwright labour leather | A heavy leather apron and bracers, scorched at the front from the pitch pot and cut about… | 2 | 2600
+- item | Short Sword [short-sword] |  | weapon common sword sidearm finesse-weapon | A plain straight blade about the length of a forearm — the sidearm of everyone from a car… | 2 | 1200
+- item | Silver Hypnosis Pendulum [silver-hypnosis-pendulum] |  | gear misc common signature | A small, gleaming silver disc suspended from a fine silver chain — Jango's instrument of… | 2 | 5000
+- item | Skunk One's Pilot Rig [skunk-ones-pilot-rig] |  | gear worn common trump-pirates helmet | A helmet marked with a number one, worn over goggles, above a plain brown shirt. | 2 | 8000
+- item | Sledgehammer [sledgehammer] |  | weapon common hammer heavy tool shipyard | A square iron head on a long ash handle, made for driving spikes and breaking stone. | 2 | 2500
+- item | Slingshot [slingshot] |  | weapon common everyday slingshot sniper ranged cheap | A forked stick with a band of rubber and a leather pouch. | 2 | 1000
+- item | Small Utility Knife [small-utility-knife] |  | weapon common everyday finesse-weapon knife tool sailor | A plain working knife — the kind every sailor, cook, and fisherman in the East Blue carri… | 2 | 1000
+- item | Smoke Bomb [smoke-bomb] |  | consumable misc common bomb escape thrown | A small clay pearl filled with a chemical compound that produces thick, obscuring smoke w… | 2 | 1200
+- item | Smuggler's Chart [smugglers-chart] |  | gear misc common | An annotated nautical chart of the East Blue coast, marked with hidden inlets, smuggling… | 2 | 5000
+- item | Smuggler's Journal [smugglers-journal] |  | gear misc common | A small, leather-bound journal — personal, not professional. | 2 | 5000
+- item | Smuggler's Logbook [smugglers-logbook] |  | gear misc common | A worn leather-bound logbook from the smuggler's crates beneath the 153rd Marine base. | 2 | 5000
+- item | Snack's Long Katana [snacks-long-katana] |  | weapon common | A long, broad katana proportioned for an enormous swordsman. | 2 | 0
+- item | Sniper's Satchel [snipers-satchel] |  | gear worn common | A worn brown leather satchel slung across the body, crammed with slingshot ammunition, ha… | 2 | 5000
+- item | Spear [spear] |  | weapon common polearm infantry finesse-weapon | Ash shaft, leaf-shaped head, and the cheapest way ever devised to make an untrained perso… | 2 | 1500
+- item | Spyglass [spyglass] |  | gear misc common spyglass telescope lookout navigation | A brass telescope in three sliding tubes, as long as a forearm when open. | 2 | 3000
+- item | Starter Provisions [starter-provisions] |  | consumable misc common everyday food provisions drink | A cloth-wrapped day of ordinary food and a filled waterskin, packed before leaving home o… | 2 | 800
+- item | Steel Katana (Left Hand) [steel-katana-left-hand] |  | weapon common finesse-weapon sword swordsman paired | A solid, reliable steel katana with a slightly shorter blade — balanced for the off-hand. | 2 | 2600
+- item | Steel Katana (Right Hand) [steel-katana-right-hand] |  | weapon common finesse-weapon sword swordsman paired | A well-made but unremarkable steel katana — standard issue for a wandering swordsman. | 2 | 3000
+- item | Straw Hat [straw-hat] |  | gear worn common unique | A worn straw hat with a red ribbon — given to Luffy by Red-Haired Shanks with a promise… | 2 | 5000
+- item | Suleiman's Saber [suleimans-saber] |  | weapon common | A slender, slightly curved saber with a plain guard and a travel-worn scabbard. | 2 | 0
+- item | Sunrise Ship's Bell [sunrise-ships-bell] |  | gear misc common | A brass ship's bell, tarnished green by years of salt and weather. | 2 | 5000
+- item | Tailored Suit [tailored-suit] |  | gear worn common suit formal gentleman disguise | A dark jacket and trousers cut to the wearer, with a shirt and a tie. | 2 | 3500
+- item | Three-Sword Haramaki [three-sword-haramaki] |  | armor worn common signature | A dark green fabric haramaki — a wide belly warmer traditionally worn by samurai — that Z… | 2 | 5000
+- item | Throwing Knives [throwing-knives] |  | weapon common thrown concealed finesse-weapon | A set of flat, unbalanced-looking blades that ride in a sleeve, a boot or a sash without… | 2 | 1300
+- item | Traveller’s Coat [travellers-coat] |  | gear worn common generic traveller coat | A serviceable long coat of oiled cloth over whatever the wearer already owns — the garmen… | 2 | 3000
+- item | Twin Metal Bats [twin-metal-bats] |  | weapon common signature power-weapon | Paired metal clubs wielded with acrobatic flair. | 2 | 5000
+- item | Violin [violin] |  | gear misc common music musician instrument violin | A varnished fiddle with a bow, in a hard case lined with cloth. | 2 | 3000
+- item | Vito's Pistol [vitos-pistol] |  | weapon common | An ordinary one-handed flintlock kept clean and ready beneath Vito's coat. | 2 | 0
+- item | Wanted Poster (K) [wanted-poster-k] |  | gear misc common unique marines evidence | An old Marine Wanted poster, ten years old or more. | 2 | 50
+- item | Weighted Net [weighted-net] |  | gear misc common net capture fishing trap | A round cast net of tarred cord with lead weights along the edge. | 2 | 2500
+- item | Whip [whip] |  | weapon common whip lash tamer jailer | Three paces of braided leather on a short stiff handle. | 2 | 2000
+- item | Winter Coat [winter-coat] |  | gear worn common coat winter cold snow | A long coat of thick wool with a hood, a scarf and mittens on a string. | 2 | 3000
+- item | Wooden Club [wooden-club] |  | weapon common everyday club blunt bandit cheap | A length of hardwood shaped to a grip at one end and left thick at the other. | 2 | 1000
+- item | Wooden Sword [wooden-sword] |  | weapon common everyday sword training dojo wooden | A practice sword of oak, cut to the length and balance of a real blade. | 2 | 1000
+- item | Alabastan Guard Cuirass [alabastan-guard-cuirass] | alabasta | armor worn rare royal-guard armour | A moulded bronze breastplate over a padded desert underlayer, with pauldrons shaped to sh… | 5 | 48000
+- item | Igaram's Saxophone [igarams-saxophone] | alabasta | weapon rare signature baroque-works concealed firearm finesse-weapon | A working saxophone with a bank of barrels hidden inside the bell, fired by the keys. | 5 | 22000
+- item | Desert Robes [desert-robes] | alabasta | gear worn common desert civilian | Loose layered linen with a head cloth and face wrap, pale on the outside and dark within. | 2 | 2500
+- item | Eternal Pose — Alabasta [eternal-pose-alabasta] | alabasta | gear misc common navigation eternal-pose compass | A small ornate compass that always points to Alabasta. | 2 | 8000
+- item | Empress's Mantle [empresss-mantle] | amazon-lily | gear worn epic signature warlord | A long white cape worn open over Kuja dress, bearing the Warlord’s crest on one shoulder… | 7 | 70000
+- item | Empress's Serpent Bow [empresss-serpent-bow] | amazon-lily | weapon epic signature bow | A Kuja war bow of dark lacquered horn, drawn with Haki rather than muscle so that the arr… | 7 | 55000
+- item | Kuja Warrior’s Wrap [kuja-warriors-wrap] | amazon-lily | armor worn uncommon warrior | A wound wrap of dyed cloth over a light scale corselet, leaving the arms and legs entirel… | 3 | 17000
+- item | King Cannon [king-cannon] | clockwork-island | gear misc legendary trump-pirates siege emplaced power-weapon | A four-wheeled tank carrying a giant screw-shaped barrel, decorated with the four card su… | 9 | 0
+- item | Donquixote Family Livery [donquixote-family-livery] | dressrosa | gear worn uncommon donquixote-family livery | Loud, expensive and cut with real skill — clashing colour, heavy trim, and a silhouette c… | 3 | 24000
+- item | Rebecca’s Colosseum Armor [rebeccas-colosseum-armor] | dressrosa;dress-rosa;corrida-colosseum | armor worn common gladiator rebecca | Rebecca’s recognizable gladiator kit: a light, fitted metal cuirass and shoulder guards o… | 2 | 12000
+- item | Rebecca’s Colosseum Shield [rebeccas-colosseum-shield] | dressrosa;dress-rosa;corrida-colosseum | armor weapon common gladiator rebecca shield | A compact round shield with a painted Dressrosan sunburst, reinforced rim, and worn leath… | 2 | 5000
+- item | Rebecca’s Colosseum Sword [rebeccas-colosseum-sword] | dressrosa;dress-rosa;corrida-colosseum | weapon common gladiator rebecca sword | A light, single-handed arena sword with a straight, narrow blade and plain guard. | 2 | 8000
+- item | Dockhand Coat [dockhand-coat] | east-blue | armor worn common everyday dockhand workwear | A salt-stiff oilskin dockhand's coat, a cheap East Blue working coat of tarred canvas, me… | 2 | 2500
+- item | Vegapunk's Lab Coat [vegapunks-lab-coat] | egghead | gear worn rare science world-government | A long white coat with more pockets than any garment needs, each holding something the re… | 5 | 30000
+- item | Giant’s Hide Jerkin [giants-hide-jerkin] | elbaf | armor worn rare giant hide | Cured hide from something a giant killed, cut and stitched at giant scale — a single pane… | 5 | 40000
+- item | Elbaf Greatsword [elbaf-greatsword] | elbaf | weapon uncommon giant sword | Nine metres of straight double-edged steel with a grip long enough for four hands, though… | 3 | 30000
+- item | Elbaf Round Shield [elbaf-round-shield] | elbaf | armor worn uncommon giant shield | A limewood round the size of a cottage roof, faced in hide and bossed with iron, painted… | 3 | 18000
+- item | Elbaf War Axe [elbaf-war-axe] | elbaf | weapon uncommon giant axe | A single-bitted axe on a haft the length of a small mast, forged at giant scale and balan… | 3 | 26000
+- item | Cipher Pol Logbook [cipher-pol-logbook] | enies-lobby | gear misc common unique cipher-pol evidence world-government oni-bloodline | A water-damaged leather logbook recovered from the stern captain's quarters of the Namele… | 2 | 5000
+- item | Manboshi's Longsword [manboshis-longsword] | fish-man-island | weapon rare ryugu-kingdom neptune-army longsword greatsword power-weapon | An enormous straight-bladed longsword of a shape a surface swordsman would call medieval… | 5 | 95000
+- item | Otohime's Court Kimono [otohimes-court-kimono] | fish-man-island | gear worn rare ryugu-kingdom royal-family kimono heirloom | A long white kimono edged at the hem with a cream carp-scale motif, worn with a matching… | 5 | 120000
+- item | Ryuboshi's Rapiers [ryuboshis-rapiers] | fish-man-island | weapon rare ryugu-kingdom neptune-army rapier paired | A matched pair of long rapiers, worn crossed behind the small of the back in plain sheath… | 5 | 90000
+- item | Fish-Man Scale Harness [fish-man-scale-harness] | fish-man-island | armor worn uncommon fish-man harness | A strapped harness of overlapping shed scale, laid across chest and shoulders and left en… | 3 | 15000
+- item | Manboshi's Hat and Sash [manboshis-hat-and-sash] | fish-man-island | gear worn uncommon ryugu-kingdom royal-family | A round blue hat and a broad yellow sash — the third prince's court dress, worn loudly an… | 3 | 30000
+- item | Pappag's Tailoring Kit [pappags-tailoring-kit] | fish-man-island | gear misc uncommon | A small waterproof roll of needles, thread, pattern paper and chalk, packed to suit a sta… | 3 | 0
+- item | Ryuboshi's Court Robe [ryuboshis-court-robe] | fish-man-island | gear worn uncommon ryugu-kingdom royal-family robe | An elaborate court robe with wide balloon sleeves, gathered at the waist by an orange sas… | 3 | 40000
+- item | Trident [trident] | fish-man-island | weapon uncommon polearm underwater finesse-weapon | Three barbed tines on a long haft, weighted so it holds a line through water rather than… | 3 | 11000
+- item | Bubble Coral [bubble-coral] | fish-man-island;sabaody-archipelago | gear misc common bubble-coral underwater breathing | A pale coral the size of a fist that blows a large, tough bubble when it is squeezed. | 2 | 2000
+- item | Germa Raid Suit [germa-raid-suit] | germa-kingdom;north-blue | armor worn epic science uniform | A skin-tight powered suit in one flat colour per wearer — red, blue, green, pink — with a… | 7 | 150000
+- item | Seastone Handcuffs [seastone-handcuffs] | impel-down | gear misc rare seastone kairoseki handcuffs marines restraints | Heavy, dull-grey manacles forged with Kairoseki—the mysterious mineral of the sea that ra… | 5 | 100000
+- item | Warder's Coat [warders-coat] | impel-down | armor worn uncommon world-government jailer | Heavy dark canvas over a mail-backed vest, high at the throat, with keys on a chained rin… | 3 | 11000
+- item | Impel Down Prisoner's Rags [impel-down-prisoners-rags] | impel-down | gear worn common prisoner | Striped prison issue, worn to the thread and never replaced, because Impel Down does not… | 2 | 0
+- item | Golden Den Den Mushi [golden-den-den-mushi] | marineford | gear misc legendary den-den-mushi golden-den-den-mushi buster-call marines admiral | An immobilized, solid-gold-plated Transponder Snail with a single plunger button on its b… | 9 | 0
+- item | Celestial Finery [celestial-finery] | mary-geoise | gear worn rare world-nobles status | White silk of an absurd quality, gold at the collar and cuff, cut in a style two centurie… | 5 | 250000
+- item | Straw Hat Bandana [straw-hat-bandana] | organ-archipelago;orange-town | gear worn common unique cloth keepsake | A strip of straw-coloured cloth knotted at the throat, cut from a hat that no longer exis… | 2 | 200
+- item | Delivery Package [delivery-package] | pole-star-archipelago;loguetown | gear misc common unique courier-job sealed | Small, wrapped in brown paper and sealed with grey wax. | 2 | 1500
+- item | Sabaody Bubble Ring [sabaody-bubble-ring] | sabaody-archipelago;fish-man-island | gear misc common bubble-coral bon-chari resin | A compact brass ring cartridge loaded with processed Yarukiman Mangrove resin from the Sa… | 2 | 1500
+- item | Dockhand’s Wool Cap [dockhands-wool-cap] | shell-town | gear worn common everyday dockhand cap wool | A flat cap of worn blue wool, the sort every dockhand in Shell Town owns, with a length o… | 2 | 1000
+- item | Enel's Golden Staff [enels-golden-staff] | skypiea | weapon rare named-weapon staff finesse-weapon | A gold-shod staff carried by a man who does not need one. | 5 | 0
+- item | Impact Dial [impact-dial] | skypiea | weapon rare dial impact-dial blunt shockwave | A palm-sized spiral shell from the White-White Sea capable of drinking in blunt kinetic f… | 5 | 35000
+- item | Jet Dial [jet-dial] | skypiea | gear misc rare dial jet-dial wind | A rare sky island shell that takes in wind as a Breath Dial does and throws it out many t… | 5 | 40000
+- item | Ohm's Iron Cloud Sword [ohms-iron-cloud-sword] | skypiea | weapon rare sword iron-cloud | A sword forged from iron cloud — a unique Skypiean material that exists between solid and… | 5 | 150000
+- item | Axe Dial [axe-dial] | skypiea | weapon uncommon dial slashing | A palm-sized shell that stores and releases cutting force. | 3 | 25000
+- item | Braham's Twin Flintlock Pistols [brahams-twin-flintlock-pistols] | skypiea | weapon uncommon firearm piercing dual | A matched pair of Shandian flintlock pistols — lighter and more accurate than Blue Sea fi… | 3 | 25000
+- item | Flame Dial [flame-dial] | skypiea | weapon uncommon dial fire consumable finesse-weapon | A palm-sized shell that stores and releases fire. | 3 | 25000
+- item | Gan Fall's Lance [gan-falls-lance] | skypiea | weapon uncommon lance piercing | The lance of the former God of Skypiea — a long, elegant weapon forged from Skypiean clou… | 3 | 25000
+- item | Heat Dial [heat-dial] | skypiea | gear misc uncommon dial heat-dial fire | A sky island shell that stores heat and gives it off with no flame. | 3 | 12000
+- item | Kamakiri's War Spear [kamakiris-war-spear] | skypiea | weapon uncommon spear piercing | A Shandian war spear forged from cloud-tempered wood with a sharpened obsidian tip. | 3 | 25000
+- item | Milky Dial [milky-dial] | skypiea | gear misc uncommon dial milky-dial cloud | A sky island shell that blows out a ribbon of firm cloud when its tip is pressed. | 3 | 10000
+- item | Satori's Surprise Ball Launcher [satoris-surprise-ball-launcher] | skypiea | weapon uncommon ranged fire surprise | A compact cloud-powered device that launches Satori's signature surprise balls — floating… | 3 | 25000
+- item | Shura's Heat Dial Lance [shuras-heat-dial-lance] | skypiea | weapon uncommon lance heat-dial fire | A long cavalry lance with a Heat Dial embedded in the tip. | 3 | 25000
+- item | Sorvan's Shandia Spear [sorvans-shandia-spear] | skypiea | weapon uncommon spear | A Shandia warrior's spear, light enough to throw and long enough to keep something at the… | 3 | 25000
+- item | Tone Dial [tone-dial] | skypiea | gear misc uncommon dial tone-dial audio music | A smooth, coiled shell from the Sky Islands that records sound waves when its apex is pre… | 3 | 8000
+- item | Breath Dial [breath-dial] | skypiea | gear misc common dial breath-dial wind gas | A lightweight Sky Island shell that draws in currents of air, scents or gases and vents t… | 2 | 6000
+- item | Cloud-Cutter Blade [cloud-cutter-blade] | skypiea | weapon common unique seastone relic dial-maker-craft gift finesse-weapon | A forearm-length curved blade forged from Seastone-infused Skypiean iron by the old Dial… | 2 | 5000
+- item | Lamp Dial [lamp-dial] | skypiea | gear misc common dial lamp-dial light | A small sky island shell that drinks in light and gives it back when its tip is pressed. | 2 | 3000
+- item | Sky Island Wing-Cloak [sky-island-wing-cloak] | skypiea;sky-island | gear worn common cloak | Woven from island-cloud fibre, so light it has to be weighted at the hem to hang at all… | 2 | 3200
+- item | Water Dial [water-dial] | skypiea | gear misc common dial water-dial water | A sky island shell that takes in water and lets it out again in a stream or a hard jet. | 2 | 4000
+- item | Kage Kiri [kage-kiri] | thriller-bark | weapon epic signature warlord | An enormous pair of shears, carried by a man tall enough to use them one-handed, ground a… | 7 | 45000
+- item | Moria's Greatcoat [morias-greatcoat] | thriller-bark | armor worn epic signature warlord | A vast high-collared coat cut for a man seven metres tall and shaped like an onion, in da… | 7 | 40000
+- item | Captain John's Coat [captain-johns-coat] | thriller-bark | gear worn rare coat zombie | The coat the corpse is kept in, and most of what identifies the corpse as Captain John at… | 5 | 8000
+- item | Hassaikai [hassaikai] | wano-country | weapon legendary named-weapon kanabo beast-pirates power-weapon | A spiked iron club the size of a mast, carried one-handed by the only person on the sea w… | 9 | 0
+- item | Takeru [takeru] | wano-country | weapon epic named-weapon kanabo | A studded kanabo carried by someone who has read one book so many times they can recite i… | 7 | 0
+- item | Lacquered Samurai Armour [lacquered-samurai-armour] | wano-country | armor worn rare samurai armour | Small plates of lacquered iron laced into panels with silk cord — chest, shoulders, thigh… | 5 | 65000
+- item | Beast Pirates Hide Coat [beast-pirates-hide-coat] | wano-country | armor worn uncommon beast-pirates coat | Rough hide over a studded underlayer, cut long and deliberately ugly. | 3 | 13000
+- item | Kanabo [kanabo] | wano-country | weapon uncommon club oni power-weapon | A studded iron club the length of a man, with no edge, no point and no subtlety in it any… | 3 | 9000
+- item | Naginata [naginata] | wano-country | weapon uncommon polearm finesse-weapon | A curved blade on a long lacquered shaft — a sword given reach, and Wano’s answer to figh… | 3 | 14000
+- item | Nodachi [nodachi] | wano-country | weapon uncommon sword greatsword finesse-weapon | A field sword too long to draw from the hip, carried across the back or over the shoulder… | 3 | 16000
+- item | Yakuza Family Kimono [yakuza-family-kimono] | wano-country | armor worn uncommon yakuza kimono | A very good kimono worn deliberately off one shoulder, family crest across the back, over… | 3 | 9000
+- item | Wano Kimono [wano-kimono] | wano-country | gear worn common civilian kimono | Layered cotton cut in the Wano fashion, sashed at the waist and left loose at the sleeve… | 2 | 3000
+- item | Haredas's Weather Instruments [haredass-weather-instruments] | weatheria | gear misc uncommon | A battered case holds a small barometer, rolled observation charts, lengths of wind-knot… | 3 | 0
+- item | Inuarashi's Blade [inuarashis-blade] | zunesha;zou | weapon epic named-blade mink sword finesse-weapon | A single-edged sword carried by the Duke of the Day, fought with one-legged since Jack an… | 7 | 0
+- item | Nekomamushi's Claws [nekomamushis-claws] | zunesha;zou | weapon epic named-weapon mink claws | Steel sheaths fitted over claws that were already weapons, worn by the Duke of the Night. | 7 | 0
+- item | Guardian’s Coat [guardians-coat] | zunesha;zou | armor worn uncommon mink guardian uniform | The same cut as the Musketeer’s — open at the throat, short in the sleeve, reinforced acr… | 3 | 14000
+- item | Musketeer’s Coat [musketeers-coat] | zunesha;zou | armor worn uncommon mink musketeer uniform | Cut for a body with fur under it — open at the throat, short in the sleeve, and reinforce… | 3 | 14000
+- item | Dukedom Coat [dukedom-coat] | zunesha;zou | gear worn common mink mokomo-dukedom civilian | The plain issue of Mokomo, and the pattern both watch coats are cut from — open at the th… | 2 | 4500

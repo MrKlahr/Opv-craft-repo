@@ -1,0 +1,182 @@
+{
+  "$craft": {
+    "referenceId": "01a1a67e-a31b-7f40-b37c-c855e5404bba",
+    "metadata": {
+      "gameStart": {
+        "gmNotes": "COMBAT CRUCIBLE SANDBOX: This game start is a dedicated Valor V4.2 combat testbench at Corrida Colosseum. Skip campaign arc setup, canon event clocks, and lengthy exposition.\n\n1. IMMEDIATE COMBAT ON TURN 1. Follow Do First. Use the player's choice from the five Gates or any Character or Monster file. If asked, recommend a matchup for their Level. Add absent fighters to Arena Floor with update() first, using their files. For a Character duel, even a friendly spar, run Fight with {\"fighters\":[{\"name\":\"<opponent's exact scene name>\"}]}. Fight places both duelists and sets sides. For Monsters, teams or waves, stage the active fighters on Arena Floor with opponents on side enemy, then run Fight with their names in fighters. Use of and count for groups. Only Fight opens the Valor combat tracker, rolls initiative and starts Round 1. Default to 4–6 Valor spaces apart on the 30-space sand floor. Optional stone pillars give Cover (Durability 3). Use the perimeter water moat for Sea-Cursed or ring-out tests.\n\n2. AVOID SELF-DUPLICATION: If the player selected a pregen who is also listed in The Fighters' Cells (e.g. Eustass Kid, Trafalgar Law, Rob Lucci, Enel, Smoker, Roronoa Zoro, Arlong, Polo Marco), treat that character as the PC on the Arena Floor rather than a separate NPC in the cells unless the player explicitly requests a mirror match.\n\n3. ARCHETYPE TESTING FOCUS:\n- Against Physical/Defense walls (Zoro, Arlong, Daz Bonez, X Drake): test Defense absorption, Brace/Iron Defense, Zone of Control, and Ultimate Damage.\n- Against Barrier & Weaken controllers (Galdino, Foxy, Smoker, Galette, Mont-d'Or): actively use Barrier Core (Candle Wall, Butter Shield, Library Fortress) to test barrier crossing/destruction rules, and Weaken Core (Noro Noro Beam, White Snake, Butter Bind, Page Prison) + Provoke to test non-matching defensive substitutions, Flaw rank merging, and the Indomitable Overdrive.\n- Against Ranged/Energy blasters (Perona, Caesar, Enel, Apoo, Hancock): test Resistance absorption, ranged spacing, Cover (+2 defense roll), and Spirit Sight.\n- Against Mobility/Tricksters (Blueno, Hawkins, Brulee, Law): test Clone, Swift Step, Transposition, Portal, and Boost replacement rules.\n- Against Transformations, Healers & Haki (Kid, Lucci, Cracker, Kuma, Katakuri, Marco): test Transformation Ultimate activation (+10 HP/level, +1 all Active Attributes, temporary Skills), Healing Core sustain (Life Return, Pain Extraction, Blue Flame Regeneration), Armament Haki Boost vs Equipment enhancement suspension, and active Flaws (Hot-Blooded, Violent, Berserker, Compulsion, Hubris, Honor Code).\n\n4. BETWEEN BOUTS: Whenever a bout ends or the player asks to reset, offer an instant full restore of HP, Stamina, Valor, and scene uses so they can immediately call out the next challenger or test a different tactic.",
+        "opening": {
+          "kind": "static",
+          "beats": [
+            {
+              "id": "3e53a452-d537-4d01-be60-eb97acf7c52f",
+              "text": "The iron portcullis crashes upward. Forty thousand voices hit you like a physical wave as you step onto the sunlit sand of the Corrida Colosseum's Arena Floor — thirty Valor spaces across, ringed by stone pillars and a deep water moat.",
+              "speaker": {
+                "kind": "gm"
+              }
+            },
+            {
+              "id": "4a0d8d8e-1523-4280-ab88-471c9a230bda",
+              "text": "Across the sand, five heavy challenger gates stand unbarred, each holding fighters of a distinct combat discipline ready to test your build from Turn 1:\n\n• **Gate I — Iron & Muscle (Physical Defense, Melee & Ultimates):** Roronoa Zoro (Lv 3), Arlong (Lv 6), Daz Bonez (Lv 6), X Drake (Lv 12).\n• **Gate II — Barriers & Lockdown (Barrier & Weaken Cores):** Galdino / Mr. 3 (Lv 4 · *Candle Wall*), Foxy (Lv 4 · *Noro Noro Beam*), Smoker (Lv 10 · *White Snake*), Charlotte Galette (Lv 10 · *Butter Shield / Butter Bind*), Charlotte Mont-d'Or (Lv 11 · *Library Fortress / Page Prison*).",
+              "speaker": {
+                "kind": "gm"
+              }
+            },
+            {
+              "id": "0c06da79-1793-434b-a6c4-e06f966570e5",
+              "text": "• **Gate III — Artillery & Elements (Ranged Energy, Logia & Mantra):** Perona (Lv 6), Caesar Clown (Lv 8), Enel (Lv 9 · *Spirit Sight / Raigo*), Scratchmen Apoo (Lv 10), Boa Hancock (Lv 12).\n• **Gate IV — Mobility, Clones & Spatial Tricks (Boosts, Portals & Transposition):** Blueno (Lv 6 · *Rokushiki*), Basil Hawkins (Lv 8), Charlotte Brulee (Lv 11 · *Portal*), Trafalgar Law (Lv 12 · *Clone / Swift Step / Transposition*).\n• **Gate V — Transformations, Sustain & Haki (Transformation & Healing Cores):** Eustass Kid (Lv 9 · *Punk Gibson / Repel / Punk Rotten*), Rob Lucci (Lv 12 · *Leopard Form / Life Return*), Charlotte Cracker (Lv 14 · *Biscuit Soldier*), Bartholomew Kuma (Lv 14 · *Pain Extraction*), Charlotte Katakuri (Lv 15), Polo Marco (Lv 16 · *Blue Flame Regeneration*).",
+              "speaker": {
+                "kind": "gm"
+              }
+            },
+            {
+              "id": "058fed53-415a-415a-b85b-09882a755d43",
+              "text": "High above the ring, the announcer's Den Den Mushi blares over the loudspeakers: *\"FIGHTER AT THE SOUTH GATE! Call out your opponent — 1v1 duel, tag-team, or wave gauntlet, at their true rank or scaled to your level — and let the opening gong sound!\"*",
+              "speaker": {
+                "kind": "gm"
+              }
+            }
+          ],
+          "message": "The iron portcullis crashes upward. Forty thousand voices hit you like a physical wave as you step onto the sunlit sand of the Corrida Colosseum's Arena Floor — thirty Valor spaces across, ringed by stone pillars and a deep water moat.\n\nAcross the sand, five heavy challenger gates stand unbarred, each holding fighters of a distinct combat discipline ready to test your build from Turn 1:\n\n• **Gate I — Iron & Muscle (Physical Defense, Melee & Ultimates):** Roronoa Zoro (Lv 3), Arlong (Lv 6), Daz Bonez (Lv 6), X Drake (Lv 12).\n• **Gate II — Barriers & Lockdown (Barrier & Weaken Cores):** Galdino / Mr. 3 (Lv 4 · *Candle Wall*), Foxy (Lv 4 · *Noro Noro Beam*), Smoker (Lv 10 · *White Snake*), Charlotte Galette (Lv 10 · *Butter Shield / Butter Bind*), Charlotte Mont-d'Or (Lv 11 · *Library Fortress / Page Prison*).\n\n• **Gate III — Artillery & Elements (Ranged Energy, Logia & Mantra):** Perona (Lv 6), Caesar Clown (Lv 8), Enel (Lv 9 · *Spirit Sight / Raigo*), Scratchmen Apoo (Lv 10), Boa Hancock (Lv 12).\n• **Gate IV — Mobility, Clones & Spatial Tricks (Boosts, Portals & Transposition):** Blueno (Lv 6 · *Rokushiki*), Basil Hawkins (Lv 8), Charlotte Brulee (Lv 11 · *Portal*), Trafalgar Law (Lv 12 · *Clone / Swift Step / Transposition*).\n• **Gate V — Transformations, Sustain & Haki (Transformation & Healing Cores):** Eustass Kid (Lv 9 · *Punk Gibson / Repel / Punk Rotten*), Rob Lucci (Lv 12 · *Leopard Form / Life Return*), Charlotte Cracker (Lv 14 · *Biscuit Soldier*), Bartholomew Kuma (Lv 14 · *Pain Extraction*), Charlotte Katakuri (Lv 15), Polo Marco (Lv 16 · *Blue Flame Regeneration*).\n\nHigh above the ring, the announcer's Den Den Mushi blares over the loudspeakers: *\"FIGHTER AT THE SOUTH GATE! Call out your opponent — 1v1 duel, tag-team, or wave gauntlet, at their true rank or scaled to your level — and let the opening gong sound!\"*"
+        },
+        "currentState": {
+          "people": [
+            {
+              "area": "The Fighters' Cells",
+              "note": "Gate I (Lv 3): Melee Physical duelist with Oni Giri, Tatsu Maki, Duel 1, and Intimidate 1.",
+              "side": "neutral",
+              "fileReferenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13"
+            },
+            {
+              "area": "The Fighters' Cells",
+              "note": "Gate II (Lv 4): Barrier Core (Candle Wall) and Immobilize (Candle Lock) test opponent.",
+              "side": "neutral",
+              "fileReferenceId": "019f33b0-5143-7910-a49a-9b3bfd730873"
+            },
+            {
+              "area": "The Fighters' Cells",
+              "note": "Gate II (Lv 4): Weaken Core (Noro Noro Beam, Mirror Reflection) and Provoke 1 test opponent.",
+              "side": "neutral",
+              "fileReferenceId": "019f708d-f3e3-7668-8cdf-1bc40edeec5a"
+            },
+            {
+              "area": "The Fighters' Cells",
+              "note": "Gate I (Lv 6): High-Defense Physical brawler (Defense 43) with Brace and Valor Finishing Strike Ultimate.",
+              "side": "neutral",
+              "fileReferenceId": "019f09fb-6154-7918-8653-986fd28273a5"
+            },
+            {
+              "area": "The Fighters' Cells",
+              "note": "Gate IV (Lv 6): Rokushiki Boost cyclist (Soru, Kami-e, Tekkai, Shigan, Rankyaku).",
+              "side": "neutral",
+              "fileReferenceId": "019f386a-c04c-7e48-bae5-fefc96c536c6"
+            },
+            {
+              "area": "The Fighters' Cells",
+              "note": "Gate III (Lv 9): High-Dexterity/Aura ranged Spirit blaster with Spirit Sight 1 and Raigo Ultimate.",
+              "side": "neutral",
+              "fileReferenceId": "019f4e09-d3b1-71f4-9fe0-6f601e00ffcb"
+            },
+            {
+              "area": "The Fighters' Cells",
+              "note": "Gate V (Lv 9): Paramecia Magnet brawler with Punk Gibson (Ranged Strength), Repel (Weaken), Punk Rotten (Transformation Ultimate), and Armament Haki.",
+              "side": "neutral",
+              "fileReferenceId": "019f9f64-e39f-7609-b7ac-cefcb2ef19ca"
+            },
+            {
+              "area": "The Fighters' Cells",
+              "note": "Gate II (Lv 10): High-Defense Logia lockdown fighter with White Snake (Weaken) and Seastone jitte.",
+              "side": "neutral",
+              "fileReferenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6"
+            },
+            {
+              "area": "The Fighters' Cells",
+              "note": "Gate II (Lv 10): Dedicated control fighter with Butter Bind & Slick Field (Weaken) and Butter Shield (Barrier).",
+              "side": "neutral",
+              "fileReferenceId": "019fae94-624e-70ef-89e7-eaf6e00dff9c"
+            },
+            {
+              "area": "The Fighters' Cells",
+              "note": "Gate IV (Lv 12): Mind/Spirit spatial tactician with Clone 1, Swift Step 1, Transposition 1, Counter Shock, and Haki.",
+              "side": "neutral",
+              "fileReferenceId": "019f9f64-e39f-7609-b7ad-aa29c00c09b0"
+            },
+            {
+              "area": "The Fighters' Cells",
+              "note": "Gate V (Lv 12): Awakened Zoan with Leopard Form (Transformation Ultimate), Life Return (Healing Core), Rokushiki Boosts, and Rokuogan.",
+              "side": "neutral",
+              "fileReferenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a"
+            },
+            {
+              "area": "The Fighters' Cells",
+              "note": "Gate V (Lv 16): Endgame Mythical Zoan with Phoenix: Blue Flame Regeneration (Healing Core) and Flight.",
+              "side": "neutral",
+              "fileReferenceId": "019f9f64-e39f-7609-b7ad-409a02dfd0d3"
+            }
+          ],
+          "purpose": "Test the player character's Valor V4.2 combat build immediately against opponents of any ability archetype, Core mechanic, Flaw interaction, or Season tier.",
+          "trackers": [
+            {
+              "on": true,
+              "key": "time",
+              "fields": [
+                {
+                  "kind": "text",
+                  "text": "High Noon — Corrida Colosseum Combat Crucible"
+                }
+              ]
+            }
+          ],
+          "objectives": [
+            "Call out your opponent(s) and arena setup to start Turn 1 of combat",
+            "Test your character's Attacks, Defenses, Cores, Stamina economy, Overdrives, and Flaws across live combat rounds"
+          ]
+        },
+        "displayOrder": 3,
+        "characterOpenings": [],
+        "startingCharacters": [
+          {
+            "fileReferenceId": "019f9f64-e39f-7609-b7ac-cefcb2ef19ca"
+          },
+          {
+            "fileReferenceId": "019f9f64-e39f-7609-b7ad-aa29c00c09b0"
+          },
+          {
+            "fileReferenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a"
+          },
+          {
+            "fileReferenceId": "019f4e09-d3b1-71f4-9fe0-6f601e00ffcb"
+          },
+          {
+            "fileReferenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6"
+          },
+          {
+            "fileReferenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f"
+          },
+          {
+            "fileReferenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13"
+          },
+          {
+            "fileReferenceId": "019f09fb-6154-7918-8653-986fd28273a5"
+          },
+          {
+            "fileReferenceId": "019f9f64-e39f-7609-b7ad-5d9ec4c3e1f4"
+          },
+          {
+            "fileReferenceId": "019f9f64-e39f-7609-b7ac-a16fcecb9c8b"
+          },
+          {
+            "fileReferenceId": "019f9f64-e39f-7609-b7ad-409a02dfd0d3"
+          }
+        ],
+        "openingInstructions": "",
+        "startingLocationFileReferenceId": "019fa048-c88b-755b-9ac4-bc0f659c3863"
+      },
+      "schemaVersionId": "file-designation-metadata:v12"
+    }
+  },
+  "name": "Corrida Combat Trials",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/0af58349-4c4c-445b-9116-7ed52aaf4f67"
+  },
+  "description": "Test a Valor fighter on the sand of Dressrosa’s Corrida Colosseum. Call out a rival, ask for someone at your level, or bring a partner for a tag match. The announcer has a hand on the gong. Who do you want coming through the other gate?"
+}

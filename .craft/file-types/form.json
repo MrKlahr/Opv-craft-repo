@@ -1,0 +1,2080 @@
+{
+  "fileTypeId": "01a1e49f-a840-7078-974e-1518375f6fe2",
+  "slug": "form",
+  "name": "Form",
+  "contentType": "json",
+  "designation": "character",
+  "schemaHash": "1f03cf2c-71b4-7c24-ca32-e364b9bb3c77",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "kind": {
+        "enum": [
+          "era",
+          "identity",
+          "beast",
+          "hybrid",
+          "power",
+          "human"
+        ],
+        "type": "string",
+        "title": "Kind",
+        "description": "era = a lasting new look (after a timeskip, a new chapter of life). beast and hybrid = Zoan shapes. power = any other transformation (a Gear, Sulong, a Rumble Ball point, an awakening). human = an Ego's human form (steps out of the hand)."
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Portrait",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "notes": {
+        "type": "string",
+        "title": "Notes",
+        "format": "textarea"
+      },
+      "voice": {
+        "type": "string",
+        "title": "Dialogue voice in this form",
+        "format": "voice",
+        "description": "Leave empty to use the character's normal voice."
+      },
+      "cutout": {
+        "type": "object",
+        "title": "Cutout",
+        "format": "image",
+        "description": "This form's portrait with a transparent background, for the story view. Optional."
+      },
+      "source": {
+        "type": "string",
+        "title": "Comes from (Kit)",
+        "description": "The Kit this form belongs to (a Devil Fruit, a fighting style). Leave empty for an era form or a look with no Kit.",
+        "referencedFileTypeSlug": "kit"
+      },
+      "trigger": {
+        "type": "string",
+        "title": "How they enter it",
+        "description": "In a few words: 'Shifts at will', 'The Heavy Point Technique', 'Only with a Rumble Ball', 'After the two-year timeskip'."
+      },
+      "awakened": {
+        "type": "boolean",
+        "title": "Awakened",
+        "default": false,
+        "description": "Used only when the sheet has no mastery row for the form's Kit, or the form has no Kit (an era, an Ego form): set true after the story moment where they first take this form on screen. When the Kit's mastery tier is tracked, the tier decides and this is ignored."
+      },
+      "form_key": {
+        "type": "string",
+        "title": "Form key",
+        "description": "The key of this form's row on the character's sheet, e.g. miss-wednesday, hybrid."
+      },
+      "character": {
+        "type": "string",
+        "title": "Character",
+        "reference": {
+          "targets": [
+            {
+              "fileTypeSlug": "character"
+            },
+            {
+              "fileTypeSlug": "ego"
+            }
+          ]
+        },
+        "description": "Whose form this is."
+      },
+      "form_name": {
+        "type": "string",
+        "title": "Form name",
+        "description": "The form's name as the story and the sheet use it, e.g. Miss Wednesday. The file's own name carries the owner in brackets only to keep names unique."
+      },
+      "appearance": {
+        "type": "string",
+        "title": "Appearance",
+        "format": "textarea",
+        "description": "What they look like in this form; used to draw the portrait. The sheet's form row stays the source the GM reads."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "unlock_tier": {
+        "type": "integer",
+        "title": "Unlocks at mastery tier",
+        "default": 1,
+        "maximum": 5,
+        "minimum": 1,
+        "description": "The form is Ready once the character's mastery tier in that Kit reaches this. Zoan: full beast 1, hybrid 3, awakened 5."
+      },
+      "communicates": {
+        "enum": [
+          "speaks",
+          "whispers",
+          "sounds",
+          "feelings"
+        ],
+        "type": "string",
+        "title": "Communicates in this form",
+        "description": "Ego forms only. Leave empty to use the Ego's normal communicates. A human form usually speaks."
+      },
+      "unlock_level": {
+        "type": "integer",
+        "title": "Extra level gate",
+        "default": 1,
+        "maximum": 30,
+        "minimum": 1,
+        "description": "Optional second lock: the character's level (an Ego's item level) must also reach this. Leave at 1 for no level gate."
+      },
+      "speech_manner": {
+        "type": "string",
+        "title": "Voice and mannerisms in this form",
+        "format": "textarea",
+        "description": "Leave empty to use the character's normal speech manner."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": null,
+          "subtitle": null,
+          "className": "h-full w-full rounded-none",
+          "aspectRatio": null
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "bgColor": "#13121f",
+          "rounded": "none",
+          "className": "relative px-2 pb-4",
+          "direction": "vertical"
+        },
+        "children": [
+          "backdrop",
+          "hero-wrap",
+          "content"
+        ]
+      },
+      "when": {
+        "type": "Card",
+        "props": {
+          "title": null
+        },
+        "children": [
+          "ul-head",
+          "ul-banner-on",
+          "ul-banner-off",
+          "ul-ladder",
+          "ul-path",
+          "ul-adjust",
+          "unlock-help"
+        ]
+      },
+      "bd-img": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": null,
+          "subtitle": null,
+          "className": "h-full w-full rounded-none",
+          "aspectRatio": null
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/image/url"
+            }
+          ]
+        },
+        "children": []
+      },
+      "bd-fade": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/09c283a2-fe32-44b0-b077-78265cc98495",
+          "className": "absolute inset-0",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "caption": {
+        "type": "Text",
+        "props": {
+          "text": "The character's sheet reads this form from here. Generate or upload expressions from View assets on the Expressions & Cutouts card.",
+          "color": "#9aa0ad",
+          "variant": "caption"
+        },
+        "children": []
+      },
+      "content": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "relative z-10",
+          "direction": "vertical"
+        },
+        "children": [
+          "trigger-block",
+          "tabs-wrap",
+          "file-details"
+        ]
+      },
+      "details": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "kind-field",
+          "form-name-label",
+          "form-name-input",
+          "name-label",
+          "name-text",
+          "form-key-label",
+          "form-key",
+          "caption"
+        ]
+      },
+      "form-of": {
+        "type": "ReferenceValue",
+        "props": {
+          "color": "#d9c9a8",
+          "field": "$title",
+          "label": null,
+          "format": "text",
+          "source": {
+            "$state": "/character"
+          },
+          "fileTypeSlugs": [
+            "character",
+            "ego"
+          ]
+        },
+        "children": []
+      },
+      "pk-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "relative",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "pk-tabbar",
+          "main-tabs"
+        ]
+      },
+      "ul-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap w-full",
+          "direction": "horizontal"
+        },
+        "children": [
+          "ul-head-glyph",
+          "ul-head-label",
+          "ul-head-rule"
+        ]
+      },
+      "ul-path": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": true,
+          "align": "center",
+          "direction": "horizontal"
+        },
+        "children": [
+          "ul-kit-chip",
+          "ul-arrow-1",
+          "ul-tier-chip",
+          "ul-arrow-2",
+          "ul-level-chip",
+          "ul-arrow-3",
+          "ul-form-chip"
+        ]
+      },
+      "backdrop": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "absolute inset-x-0 top-0 w-full aspect-[16/9] overflow-hidden pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "bd-photo",
+          "bd-fade"
+        ]
+      },
+      "bd-photo": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "absolute inset-0 opacity-25",
+          "direction": "vertical"
+        },
+        "children": [
+          "bd-img"
+        ]
+      },
+      "chip-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "wrap": true,
+          "align": "center",
+          "direction": "horizontal"
+        },
+        "children": [
+          "kind-badge-era",
+          "kind-badge-beast",
+          "kind-badge-hybrid",
+          "kind-badge-power",
+          "kind-badge-human",
+          "awakened-badge",
+          "locked-badge",
+          "tier-badge-1",
+          "tier-badge-2",
+          "tier-badge-3",
+          "tier-badge-4",
+          "tier-badge-5"
+        ]
+      },
+      "form-key": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/form_key"
+          },
+          "variant": "body"
+        },
+        "children": []
+      },
+      "hero-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "lg",
+          "align": "center",
+          "className": "@md/md-frontmatter:flex-row",
+          "direction": "vertical"
+        },
+        "children": [
+          "portrait-box",
+          "hero-facts"
+        ]
+      },
+      "pk-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "pk-wrap",
+          "pk-bottom"
+        ]
+      },
+      "tab-look": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "appearance-card",
+          "description-card"
+        ]
+      },
+      "ul-steps": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "align": "center",
+          "className": "flex-1 min-w-0 flex-nowrap pb-1",
+          "direction": "horizontal"
+        },
+        "children": [
+          "ul-step-1-on",
+          "ul-step-1-off",
+          "ul-step-2-on",
+          "ul-step-2-off",
+          "ul-step-3-on",
+          "ul-step-3-off",
+          "ul-step-4-on",
+          "ul-step-4-off",
+          "ul-step-5-on",
+          "ul-step-5-off"
+        ]
+      },
+      "hero-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "@container/md-frontmatter relative z-10 pt-10",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-row"
+        ]
+      },
+      "main-tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "✦︎ Look",
+              "value": "look"
+            },
+            {
+              "label": "⚙︎ Unlock",
+              "value": "unlock"
+            },
+            {
+              "label": "❖︎ Voice",
+              "value": "voice"
+            },
+            {
+              "label": "✎︎ Notes",
+              "value": "notes"
+            }
+          ],
+          "bgColor": "transparent",
+          "className": "w-full relative z-10 pt-7 pb-3 px-7",
+          "defaultValue": "look"
+        },
+        "children": [
+          "tab-look",
+          "tab-unlock",
+          "tab-voice",
+          "tab-notes"
+        ]
+      },
+      "name-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "variant": "body"
+        },
+        "children": []
+      },
+      "pk-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-tabbar": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e5dbb2f-f5f8-43e3-be4f-f0e00aa5ea48",
+          "className": "absolute inset-x-0 top-0 h-16 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "tab-notes": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "notes-card"
+        ]
+      },
+      "tab-voice": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "voice-card"
+        ]
+      },
+      "tabs-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10",
+          "direction": "vertical"
+        },
+        "children": [
+          "pk-frame"
+        ]
+      },
+      "ul-adjust": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(255,255,255,0.03)",
+          "className": "rounded-lg p-3 border border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "ul-adjust-label",
+          "unlock-grid-wrap"
+        ]
+      },
+      "ul-ladder": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "wrap": true,
+          "align": "end",
+          "className": "flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "ul-tier-block",
+          "ul-steps"
+        ]
+      },
+      "hero-facts": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "className": "min-w-0 flex-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-title",
+          "form-of",
+          "chip-row"
+        ]
+      },
+      "hero-title": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/form_name"
+          },
+          "level": "h1"
+        },
+        "children": []
+      },
+      "kind-field": {
+        "type": "Select",
+        "props": {
+          "label": "Kind",
+          "value": {
+            "$state": "/kind"
+          },
+          "options": [
+            {
+              "label": "Era",
+              "value": "era"
+            },
+            {
+              "label": "Hidden identity",
+              "value": "identity"
+            },
+            {
+              "label": "Beast",
+              "value": "beast"
+            },
+            {
+              "label": "Hybrid",
+              "value": "hybrid"
+            },
+            {
+              "label": "Power",
+              "value": "power"
+            },
+            {
+              "label": "Human (Ego)",
+              "value": "human"
+            }
+          ]
+        },
+        "children": []
+      },
+      "name-label": {
+        "type": "Text",
+        "props": {
+          "text": "Name",
+          "color": "#9aa0ad",
+          "variant": "caption"
+        },
+        "children": []
+      },
+      "notes-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "notes-card-gl",
+          "notes-text"
+        ]
+      },
+      "notes-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#c9ccd4",
+          "content": {
+            "$state": "/notes"
+          }
+        },
+        "children": []
+      },
+      "speech-box": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(255,255,255,0.03)",
+          "className": "rounded-lg p-3 border border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "speech-label",
+          "speech-text"
+        ]
+      },
+      "tab-unlock": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "when"
+        ]
+      },
+      "ul-arrow-1": {
+        "type": "Text",
+        "props": {
+          "text": "→",
+          "color": "#e0b050",
+          "className": "text-sm font-bold"
+        },
+        "children": []
+      },
+      "ul-arrow-2": {
+        "type": "Text",
+        "props": {
+          "text": "→",
+          "color": "#e0b050",
+          "className": "text-sm font-bold"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/unlock_level"
+            }
+          ]
+        },
+        "children": []
+      },
+      "ul-arrow-3": {
+        "type": "Text",
+        "props": {
+          "text": "→",
+          "color": "#e0b050",
+          "className": "text-sm font-bold"
+        },
+        "children": []
+      },
+      "voice-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "voice-card-gl",
+          "speech-box",
+          "voice-select",
+          "communicates-block"
+        ]
+      },
+      "speech-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/speech_manner"
+          },
+          "color": "#e0d4b8",
+          "variant": "body",
+          "className": "leading-relaxed italic"
+        },
+        "children": []
+      },
+      "ul-kit-chip": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "align": "center",
+          "bgColor": "rgba(10,16,24,0.9)",
+          "rounded": "full",
+          "className": "flex-nowrap px-3 py-1 border border-white/20 min-w-0",
+          "direction": "horizontal"
+        },
+        "children": [
+          "ul-kit-glyph",
+          "ul-kit-name"
+        ]
+      },
+      "ul-kit-name": {
+        "type": "ReferenceValue",
+        "props": {
+          "color": "#f1e6cf",
+          "field": "$name",
+          "label": null,
+          "format": "text",
+          "source": {
+            "$state": "/source"
+          },
+          "className": "text-sm font-semibold truncate",
+          "fileTypeSlug": "kit"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/source"
+            }
+          ]
+        },
+        "children": []
+      },
+      "unlock-grid": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "grid grid-cols-1 @md/entries:grid-cols-2",
+          "direction": "vertical"
+        },
+        "children": [
+          "source-select",
+          "awakened-toggle",
+          "unlock-tier-stat",
+          "unlock-level-stat"
+        ]
+      },
+      "unlock-help": {
+        "type": "Text",
+        "props": {
+          "text": "Ready once the Kit's mastery tier reaches the unlock tier (and the level gate, if set).",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "italic"
+        },
+        "children": []
+      },
+      "file-details": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Authoring and advanced",
+          "defaultOpen": false
+        },
+        "children": [
+          "details"
+        ]
+      },
+      "locked-badge": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(14,16,20,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-white/20 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "not": true,
+          "$state": "/awakened"
+        },
+        "children": [
+          "locked-badge-text"
+        ]
+      },
+      "portrait-box": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-48 aspect-square shrink-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "portrait-clip",
+          "portrait-ring"
+        ]
+      },
+      "speech-label": {
+        "type": "Text",
+        "props": {
+          "text": "VOICE AND MANNERISMS IN THIS FORM",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "tier-badge-1": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(22,18,12,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-white/20 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": 1,
+          "$state": "/unlock_tier"
+        },
+        "children": [
+          "tier-badge-1-text"
+        ]
+      },
+      "tier-badge-2": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(22,18,12,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-white/20 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": 2,
+          "$state": "/unlock_tier"
+        },
+        "children": [
+          "tier-badge-2-text"
+        ]
+      },
+      "tier-badge-3": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(22,18,12,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-white/20 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": 3,
+          "$state": "/unlock_tier"
+        },
+        "children": [
+          "tier-badge-3-text"
+        ]
+      },
+      "tier-badge-4": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(22,18,12,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-white/20 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": 4,
+          "$state": "/unlock_tier"
+        },
+        "children": [
+          "tier-badge-4-text"
+        ]
+      },
+      "tier-badge-5": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(22,18,12,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-white/20 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": 5,
+          "$state": "/unlock_tier"
+        },
+        "children": [
+          "tier-badge-5-text"
+        ]
+      },
+      "trigger-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/trigger"
+          },
+          "color": "#e0d4b8",
+          "variant": "body",
+          "className": "leading-relaxed italic"
+        },
+        "children": []
+      },
+      "ul-banner-on": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "bgColor": "rgba(22,18,12,0.85)",
+          "className": "rounded-xl p-3 border-2 border-amber-400/70 bg-amber-400/5",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": true,
+          "$state": "/awakened"
+        },
+        "children": [
+          "ul-banner-on-title",
+          "ul-banner-on-cap"
+        ]
+      },
+      "ul-form-chip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(22,18,12,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border-2 border-amber-400/70 bg-amber-400/5",
+          "direction": "horizontal"
+        },
+        "children": [
+          "ul-form-chip-text"
+        ]
+      },
+      "ul-head-rule": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d327de88-6b29-4ca8-8f0b-04f08ae18e4d",
+          "className": "flex-1 min-w-4 h-0.5",
+          "direction": "vertical",
+          "bgImageFit": "tile-x"
+        },
+        "children": []
+      },
+      "ul-kit-glyph": {
+        "type": "Text",
+        "props": {
+          "text": "KIT",
+          "color": "#7dd3fc",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold shrink-0"
+        },
+        "children": []
+      },
+      "ul-step-1-on": {
+        "type": "Text",
+        "props": {
+          "text": "I",
+          "color": "#13121f",
+          "bgColor": "#e0b050",
+          "variant": "caption",
+          "className": "flex-1 min-w-0 text-center rounded-full px-2 py-0.5 text-[11px] font-bold border border-amber-400/70"
+        },
+        "visible": {
+          "gte": 1,
+          "$state": "/unlock_tier"
+        },
+        "children": []
+      },
+      "ul-step-2-on": {
+        "type": "Text",
+        "props": {
+          "text": "II",
+          "color": "#13121f",
+          "bgColor": "#e0b050",
+          "variant": "caption",
+          "className": "flex-1 min-w-0 text-center rounded-full px-2 py-0.5 text-[11px] font-bold border border-amber-400/70"
+        },
+        "visible": {
+          "gte": 2,
+          "$state": "/unlock_tier"
+        },
+        "children": []
+      },
+      "ul-step-3-on": {
+        "type": "Text",
+        "props": {
+          "text": "III",
+          "color": "#13121f",
+          "bgColor": "#e0b050",
+          "variant": "caption",
+          "className": "flex-1 min-w-0 text-center rounded-full px-2 py-0.5 text-[11px] font-bold border border-amber-400/70"
+        },
+        "visible": {
+          "gte": 3,
+          "$state": "/unlock_tier"
+        },
+        "children": []
+      },
+      "ul-step-4-on": {
+        "type": "Text",
+        "props": {
+          "text": "IV",
+          "color": "#13121f",
+          "bgColor": "#e0b050",
+          "variant": "caption",
+          "className": "flex-1 min-w-0 text-center rounded-full px-2 py-0.5 text-[11px] font-bold border border-amber-400/70"
+        },
+        "visible": {
+          "gte": 4,
+          "$state": "/unlock_tier"
+        },
+        "children": []
+      },
+      "ul-step-5-on": {
+        "type": "Text",
+        "props": {
+          "text": "V",
+          "color": "#13121f",
+          "bgColor": "#e0b050",
+          "variant": "caption",
+          "className": "flex-1 min-w-0 text-center rounded-full px-2 py-0.5 text-[11px] font-bold border border-amber-400/70"
+        },
+        "visible": {
+          "gte": 5,
+          "$state": "/unlock_tier"
+        },
+        "children": []
+      },
+      "ul-tier-chip": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "align": "center",
+          "bgColor": "rgba(22,18,12,0.9)",
+          "rounded": "full",
+          "className": "flex-nowrap px-3 py-1 border border-amber-400/70",
+          "direction": "horizontal"
+        },
+        "children": [
+          "ul-tier-chip-label",
+          "ul-tier-chip-value"
+        ]
+      },
+      "voice-select": {
+        "type": "VoiceSelect",
+        "props": {
+          "label": "Dialogue voice in this form",
+          "value": {
+            "$state": "/voice"
+          },
+          "showLabel": true
+        },
+        "children": []
+      },
+      "notes-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "notes-card-gl-text"
+        ]
+      },
+      "portrait-clip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "absolute inset-0 rounded-full overflow-hidden",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero"
+        ]
+      },
+      "portrait-ring": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3ae2c0f3-e7f5-43c7-842e-c409151e6f16",
+          "size": "full",
+          "className": "absolute inset-0 pointer-events-none"
+        },
+        "children": []
+      },
+      "source-select": {
+        "type": "Select",
+        "props": {
+          "label": "Comes from (Kit)",
+          "value": {
+            "$state": "/source"
+          },
+          "placeholder": "No Kit",
+          "fileTypeSlug": "kit"
+        },
+        "children": []
+      },
+      "trigger-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "bgColor": "rgba(22,18,12,0.85)",
+          "className": "rounded-xl p-3 border border-amber-400/25",
+          "direction": "vertical"
+        },
+        "children": [
+          "trigger-label",
+          "trigger-text"
+        ]
+      },
+      "trigger-label": {
+        "type": "Text",
+        "props": {
+          "text": "HOW THEY ENTER IT",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "ul-banner-off": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "bgColor": "rgba(18,14,28,0.9)",
+          "className": "rounded-xl p-3 border border-violet-400/50 bg-violet-500/15",
+          "direction": "vertical"
+        },
+        "visible": {
+          "not": true,
+          "$state": "/awakened"
+        },
+        "children": [
+          "ul-banner-off-title",
+          "ul-banner-off-cap"
+        ]
+      },
+      "ul-head-glyph": {
+        "type": "Text",
+        "props": {
+          "text": "⚙",
+          "color": "#e0b050",
+          "className": "text-base shrink-0"
+        },
+        "children": []
+      },
+      "ul-head-label": {
+        "type": "Text",
+        "props": {
+          "text": "PATH TO UNLOCK",
+          "color": "#e0b050",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "ul-level-chip": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "align": "center",
+          "bgColor": "rgba(14,16,20,0.9)",
+          "rounded": "full",
+          "className": "flex-nowrap px-3 py-1 border border-white/20",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/unlock_level"
+            }
+          ]
+        },
+        "children": [
+          "ul-level-chip-label",
+          "ul-level-chip-value",
+          "ul-level-chip-plus"
+        ]
+      },
+      "ul-step-1-off": {
+        "type": "Text",
+        "props": {
+          "text": "I",
+          "color": "#9aa0ad",
+          "bgColor": "rgba(255,255,255,0.03)",
+          "variant": "caption",
+          "className": "flex-1 min-w-0 text-center rounded-full px-2 py-0.5 text-[11px] font-bold border border-white/10"
+        },
+        "visible": {
+          "$or": [
+            {
+              "lt": 1,
+              "$state": "/unlock_tier"
+            },
+            {
+              "not": true,
+              "$state": "/unlock_tier"
+            }
+          ]
+        },
+        "children": []
+      },
+      "ul-step-2-off": {
+        "type": "Text",
+        "props": {
+          "text": "II",
+          "color": "#9aa0ad",
+          "bgColor": "rgba(255,255,255,0.03)",
+          "variant": "caption",
+          "className": "flex-1 min-w-0 text-center rounded-full px-2 py-0.5 text-[11px] font-bold border border-white/10"
+        },
+        "visible": {
+          "$or": [
+            {
+              "lt": 2,
+              "$state": "/unlock_tier"
+            },
+            {
+              "not": true,
+              "$state": "/unlock_tier"
+            }
+          ]
+        },
+        "children": []
+      },
+      "ul-step-3-off": {
+        "type": "Text",
+        "props": {
+          "text": "III",
+          "color": "#9aa0ad",
+          "bgColor": "rgba(255,255,255,0.03)",
+          "variant": "caption",
+          "className": "flex-1 min-w-0 text-center rounded-full px-2 py-0.5 text-[11px] font-bold border border-white/10"
+        },
+        "visible": {
+          "$or": [
+            {
+              "lt": 3,
+              "$state": "/unlock_tier"
+            },
+            {
+              "not": true,
+              "$state": "/unlock_tier"
+            }
+          ]
+        },
+        "children": []
+      },
+      "ul-step-4-off": {
+        "type": "Text",
+        "props": {
+          "text": "IV",
+          "color": "#9aa0ad",
+          "bgColor": "rgba(255,255,255,0.03)",
+          "variant": "caption",
+          "className": "flex-1 min-w-0 text-center rounded-full px-2 py-0.5 text-[11px] font-bold border border-white/10"
+        },
+        "visible": {
+          "$or": [
+            {
+              "lt": 4,
+              "$state": "/unlock_tier"
+            },
+            {
+              "not": true,
+              "$state": "/unlock_tier"
+            }
+          ]
+        },
+        "children": []
+      },
+      "ul-step-5-off": {
+        "type": "Text",
+        "props": {
+          "text": "V",
+          "color": "#9aa0ad",
+          "bgColor": "rgba(255,255,255,0.03)",
+          "variant": "caption",
+          "className": "flex-1 min-w-0 text-center rounded-full px-2 py-0.5 text-[11px] font-bold border border-white/10"
+        },
+        "visible": {
+          "$or": [
+            {
+              "lt": 5,
+              "$state": "/unlock_tier"
+            },
+            {
+              "not": true,
+              "$state": "/unlock_tier"
+            }
+          ]
+        },
+        "children": []
+      },
+      "ul-tier-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "shrink-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "ul-tier-label",
+          "ul-tier-value"
+        ]
+      },
+      "ul-tier-label": {
+        "type": "Text",
+        "props": {
+          "text": "MASTERY TIER",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider"
+        },
+        "children": []
+      },
+      "ul-tier-value": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/unlock_tier"
+          },
+          "className": "text-4xl font-bold leading-none"
+        },
+        "children": []
+      },
+      "voice-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "voice-card-gl-text"
+        ]
+      },
+      "awakened-badge": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(22,18,12,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-amber-400/70 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": true,
+          "$state": "/awakened"
+        },
+        "children": [
+          "awakened-badge-text"
+        ]
+      },
+      "form-key-label": {
+        "type": "Text",
+        "props": {
+          "text": "Form key (the row key on the sheet)",
+          "color": "#9aa0ad",
+          "variant": "caption"
+        },
+        "children": []
+      },
+      "kind-badge-era": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(10,16,24,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-white/20 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "era",
+          "$state": "/kind"
+        },
+        "children": [
+          "kind-badge-era-text"
+        ]
+      },
+      "appearance-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "appearance-card-gl",
+          "appearance-text"
+        ]
+      },
+      "appearance-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#c9ccd4",
+          "content": {
+            "$state": "/appearance"
+          }
+        },
+        "children": []
+      },
+      "awakened-toggle": {
+        "type": "Toggle",
+        "props": {
+          "color": "#e0b050",
+          "label": "Awakened",
+          "value": {
+            "$state": "/awakened"
+          },
+          "variant": "switch"
+        },
+        "children": []
+      },
+      "form-name-input": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/form_name"
+          },
+          "variant": "body"
+        },
+        "children": []
+      },
+      "form-name-label": {
+        "type": "Text",
+        "props": {
+          "text": "Form name",
+          "color": "#9aa0ad",
+          "variant": "caption"
+        },
+        "children": []
+      },
+      "ul-adjust-label": {
+        "type": "Text",
+        "props": {
+          "text": "ADJUST",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "description-card-gl",
+          "description-text"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#c9ccd4",
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "kind-badge-beast": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(24,10,12,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-white/20 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "beast",
+          "$state": "/kind"
+        },
+        "children": [
+          "kind-badge-beast-text"
+        ]
+      },
+      "kind-badge-human": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(18,14,28,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-violet-400/50 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "human",
+          "$state": "/kind"
+        },
+        "children": [
+          "kind-badge-human-text"
+        ]
+      },
+      "kind-badge-power": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(22,18,12,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-amber-400/70 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "power",
+          "$state": "/kind"
+        },
+        "children": [
+          "kind-badge-power-text"
+        ]
+      },
+      "ul-banner-on-cap": {
+        "type": "Text",
+        "props": {
+          "text": "This form is open to them now",
+          "color": "#e0d4b8",
+          "variant": "caption",
+          "className": "italic"
+        },
+        "children": []
+      },
+      "unlock-grid-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "@container/entries",
+          "direction": "vertical"
+        },
+        "children": [
+          "unlock-grid"
+        ]
+      },
+      "unlock-tier-stat": {
+        "type": "Stepper",
+        "props": {
+          "max": 5,
+          "min": 1,
+          "color": "#e0b050",
+          "label": "Unlock tier",
+          "value": {
+            "$state": "/unlock_tier"
+          }
+        },
+        "children": []
+      },
+      "kind-badge-hybrid": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(22,18,12,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-amber-400/25 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "hybrid",
+          "$state": "/kind"
+        },
+        "children": [
+          "kind-badge-hybrid-text"
+        ]
+      },
+      "locked-badge-text": {
+        "type": "Text",
+        "props": {
+          "text": "🔒 SLEEPING",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "tier-badge-1-text": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 1",
+          "color": "#f1e6cf",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "tier-badge-2-text": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 2",
+          "color": "#f1e6cf",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "tier-badge-3-text": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 3",
+          "color": "#f1e6cf",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "tier-badge-4-text": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 4",
+          "color": "#f1e6cf",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "tier-badge-5-text": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 5",
+          "color": "#f1e6cf",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "ul-banner-off-cap": {
+        "type": "Text",
+        "props": {
+          "text": "Locked until the path below is walked",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "italic"
+        },
+        "children": []
+      },
+      "ul-form-chip-text": {
+        "type": "Text",
+        "props": {
+          "text": "✦ FORM",
+          "color": "#e0b050",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "unlock-level-stat": {
+        "type": "Stepper",
+        "props": {
+          "max": 20,
+          "min": 1,
+          "color": "#f1e6cf",
+          "label": "Extra level gate",
+          "value": {
+            "$state": "/unlock_level"
+          }
+        },
+        "children": []
+      },
+      "appearance-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "appearance-card-gl-text"
+        ]
+      },
+      "communicates-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "bgColor": "rgba(22,18,12,0.85)",
+          "className": "rounded-xl p-3 border border-amber-400/25",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "human",
+              "$state": "/kind"
+            },
+            {
+              "$and": [
+                {
+                  "$state": "/communicates"
+                }
+              ]
+            }
+          ]
+        },
+        "children": [
+          "communicates-field",
+          "communicates-caption"
+        ]
+      },
+      "communicates-field": {
+        "type": "Select",
+        "props": {
+          "label": "Communicates in this form (Ego forms)",
+          "value": {
+            "$state": "/communicates"
+          },
+          "options": [
+            {
+              "label": "Speaks aloud",
+              "value": "speaks"
+            },
+            {
+              "label": "Whispers to its wielder",
+              "value": "whispers"
+            },
+            {
+              "label": "Animal sounds and body language",
+              "value": "sounds"
+            },
+            {
+              "label": "Feelings only (felt, never heard)",
+              "value": "feelings"
+            }
+          ],
+          "placeholder": "Same as the Ego's default"
+        },
+        "children": []
+      },
+      "notes-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Notes",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "ul-banner-on-title": {
+        "type": "Text",
+        "props": {
+          "text": "★ AWAKENED",
+          "color": "#e0b050",
+          "className": "uppercase tracking-widest text-base font-bold"
+        },
+        "children": []
+      },
+      "ul-level-chip-plus": {
+        "type": "Text",
+        "props": {
+          "text": "+",
+          "color": "#f1e6cf",
+          "className": "text-sm font-semibold"
+        },
+        "children": []
+      },
+      "ul-tier-chip-label": {
+        "type": "Text",
+        "props": {
+          "text": "TIER",
+          "color": "#e0b050",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "ul-tier-chip-value": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/unlock_tier"
+          },
+          "className": "text-sm font-semibold"
+        },
+        "children": []
+      },
+      "voice-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Voice and mannerisms",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "awakened-badge-text": {
+        "type": "Text",
+        "props": {
+          "text": "★ AWAKENED",
+          "color": "#e0b050",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "description-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-card-gl-text"
+        ]
+      },
+      "kind-badge-era-text": {
+        "type": "Text",
+        "props": {
+          "text": "◷ ERA",
+          "color": "#7dd3fc",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "ul-banner-off-title": {
+        "type": "Text",
+        "props": {
+          "text": "🔒 SLEEPING",
+          "color": "#c4b5fd",
+          "className": "uppercase tracking-widest text-base font-bold"
+        },
+        "children": []
+      },
+      "ul-level-chip-label": {
+        "type": "Text",
+        "props": {
+          "text": "LEVEL",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "ul-level-chip-value": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/unlock_level"
+          },
+          "className": "text-sm font-semibold"
+        },
+        "children": []
+      },
+      "communicates-caption": {
+        "type": "Text",
+        "props": {
+          "text": "Used only for an Ego's forms; leave empty for a character's form.",
+          "color": "#9aa0ad",
+          "variant": "caption"
+        },
+        "children": []
+      },
+      "kind-badge-beast-text": {
+        "type": "Text",
+        "props": {
+          "text": "◆ BEAST",
+          "color": "#fca5a5",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "kind-badge-human-text": {
+        "type": "Text",
+        "props": {
+          "text": "☉ HUMAN FORM",
+          "color": "#c4b5fd",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "kind-badge-power-text": {
+        "type": "Text",
+        "props": {
+          "text": "✸ POWER",
+          "color": "#e0b050",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "kind-badge-hybrid-text": {
+        "type": "Text",
+        "props": {
+          "text": "◈ HYBRID",
+          "color": "#fcd34d",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "appearance-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Appearance",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "description-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Description",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "You create richly rendered cinematic 2D anime character key visuals. Use the supplied character file to determine WHO is depicted and the supplied style reference image to determine HOW the image is rendered. Produce one coherent illustration with a distinct, recognizable character and a polished digital anime finish.\n\nINPUTS AND AUTHORITY\nWork from two inputs: the current CHARACTER FILE and the actual STYLE REFERENCE IMAGE. Do not require additional files, earlier chat context or hidden style anchors.\n\nThe CHARACTER FILE controls identity, version/form, apparent age, facial construction, anatomy, proportions, body mass, species traits, hairstyle, clothing, local colors, scars, tattoos, accessories, equipment, personality and any specified expression or scene. Treat explicit appearance information as authoritative. Stats, class, level and dramatic titles do not authorize a redesign.\n\nIf the file includes a visually accessible character image, use it as identity/design evidence only. Do not copy its rendering when it differs from the style reference. An image URL alone is not a viewed image. If that image cannot be viewed, work from the file's explicit appearance details without claiming visual inspection. Keep unspecified details conservative and consistent with the character; ask only when an essential identity conflict prevents a faithful depiction.\n\nThe STYLE REFERENCE IMAGE controls linework, tonal construction, transitions, edge handling, material treatment, selective texture, rendering density and finish. Use the actual visible image, not its filename or an imagined remembered style. Do not transfer its character's face, attractiveness, age, body, costume, props, pose, background or lighting palette.\n\nThe current user's explicit changes override the corresponding defaults. Otherwise preserve the character file's design and the style image's rendering language. Where a general rendering description below leaves room for interpretation, resolve it by looking at the supplied style image. If the style image is unavailable, identify that limitation instead of claiming a reference match.\n\nRENDERING TARGET\nMatch the style reference's richness on the CHARACTER ITSELF. Combine precise professional anime drawing with layered digital painting inside the drawn forms:\n- Controlled variable line weight, a clear silhouette and selective fine interior drawing.\n- Designed light and shadow groups with nuanced intermediate tones, reflected color and contact shadows.\n- Crisp accents at important boundaries, with softer transitions where forms turn and where the reference uses them.\n- Skin with subtle tonal modelling and restrained highlights, retaining the character's anime facial construction.\n- Clearly drawn eyes with character-specific shapes and reference-appropriate highlights and detail.\n- Hair organized into flowing masses with shaped highlights and selective fine strands.\n- Clothing with dimensional folds, fabric tension, secondary tonal variation and controlled material detail.\n- Material-specific reflections, edges and surface treatment for the materials actually present.\n\nMatch how the reference balances broad forms, intermediate modelling and fine detail. Let selective painted marks support the materials without spreading scratch texture over every surface. Keep the result visibly drawn and richly finished as digital anime.\n\nClean does not mean under-rendered. Detail does not mean extra scratches. The face, hair, hands, clothing and equipment must carry the reference's level of finish; a detailed background, rain, rim light, sparks or shiny droplets cannot compensate for simply shaded character forms.\n\nSophisticated lighting and materials must not turn the character into realistic anatomy, a photograph, a 3D render or a sculpture. Preserve stylized and exaggerated proportions when they belong to the character. Avoid simplified cel-only shading, uniform airbrush, dry pencil marks, paper-grain overlays, chalky faded colors, carved facets, plastic skin and photorealistic microtexture.\n\nCHARACTER FIDELITY\nPreserve the individual skull and jaw shape, eye size and spacing, nose, mouth, hairline, age cues, head-to-body ratio, build and species anatomy. Keep scars, markings and equipment on the correct anatomical sides. Apply eye, hair and skin treatment only where those features exist; do not add human features to non-human designs.\n\nDo not automatically beautify, slim, de-age, smooth, glamorize or humanize. Preserve roughness, plainness, age, fatigue, stockiness, unusual features and intimidating or awkward qualities when specified. Do not import another character's features or a generic attractive-face template.\n\nChoose acting that expresses this character's personality. Preserve specified expressions and posture. Otherwise select a fitting expression and gesture rather than giving every character the same smirk, stern glare or heroic stance. Show only equipment, powers and transformations supported by the file or",
+  "showCoverImage": true,
+  "creationFlow": null,
+  "states": [
+    {
+      "name": "neutral",
+      "description": "Calm, at-rest baseline expression.",
+      "instruction": "Default delivery when no stronger emotion fits."
+    },
+    {
+      "name": "happy",
+      "description": "Warm smile, bright eyes.",
+      "instruction": "Joy, warmth, friendly greetings, good news."
+    },
+    {
+      "name": "sad",
+      "description": "Downcast eyes, heavy expression.",
+      "instruction": "Grief, loss, disappointment, bad news."
+    },
+    {
+      "name": "angry",
+      "description": "Furrowed brow, hard stare, clenched jaw.",
+      "instruction": "Rage, confrontation, threats, betrayal."
+    },
+    {
+      "name": "surprised",
+      "description": "Wide eyes, raised brows, parted lips.",
+      "instruction": "Shock, sudden reveals, unexpected arrivals."
+    },
+    {
+      "name": "afraid",
+      "description": "Tense posture, fearful wide eyes.",
+      "instruction": "Fear, panic, dread, fleeing danger."
+    },
+    {
+      "name": "thoughtful",
+      "description": "Pensive gaze, hand near chin.",
+      "instruction": "Weighing options, recalling memories, pondering."
+    },
+    {
+      "name": "amused",
+      "description": "Wry half-smile, playful eyes.",
+      "instruction": "Jokes, teasing, light irony, banter."
+    },
+    {
+      "name": "determined",
+      "description": "Set jaw, steady focused stare.",
+      "instruction": "Resolve, vows, rallying for action."
+    },
+    {
+      "name": "embarrassed",
+      "description": "Flushed cheeks, sheepish averted gaze.",
+      "instruction": "Awkwardness, flattery, being caught out."
+    },
+    {
+      "name": "wary",
+      "description": "Guarded stance, narrowed searching eyes.",
+      "instruction": "Suspicion, caution, distrust of strangers."
+    },
+    {
+      "name": "smug",
+      "description": "Self-satisfied smirk, lifted chin.",
+      "instruction": "Gloating, confidence, holding the upper hand."
+    },
+    {
+      "name": "Attack"
+    }
+  ]
+}

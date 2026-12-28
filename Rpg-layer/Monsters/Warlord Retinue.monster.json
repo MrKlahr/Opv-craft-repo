@@ -1,0 +1,81 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-c041a4f206f2"
+  },
+  "name": "Warlord Retinue",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/55835907-3e56-4fb5-a15e-e711e903e88f"
+  },
+  "level": 12,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights with the confidence of legal immunity. Will not obey a Marine and will not be arrested by one.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "warlord-retinue-pardoned-pirates-cleave",
+        "referenceId": "01a1f047-6040-763c-9a17-a805be452cfd",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "warlord-retinue-pardon-volley",
+        "referenceId": "01a1f047-6040-763c-9a17-a55276b7f4a8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "The personal crew of a Warlord of the Sea — pirates with a government pardon, who answer to their captain and to nobody else.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "mary-geoise",
+      "referenceId": "019f9f33-74bd-72f8-a9e7-eb409e62b24c",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

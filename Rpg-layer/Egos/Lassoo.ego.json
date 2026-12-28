@@ -1,0 +1,193 @@
+{
+  "$craft": {
+    "referenceId": "10d6200a-6bd1-5839-8315-1b82c92593a9"
+  },
+  "name": "Lassoo",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Dog-gun",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ddfcf2f1-7c32-432c-85d8-fcaa6733544f"
+      },
+      "awakened": true,
+      "appearance": "A long-barrelled gun with a dachshund's face and stubby legs.",
+      "unlock_level": 1
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full dachshund",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4ec429e7-fa9f-4e37-a9cf-bd74aacfae0f"
+      },
+      "awakened": true,
+      "form_file": {
+        "slug": "full-dachshund-lassoo",
+        "referenceId": "01a1e485-c127-7648-a0ed-0a2eeda1969b",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A full, very long sandy-gold dachshund with long floppy ears that can trot, sniff out a target and bark.",
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e8785c4d-46dc-4d52-ba95-0262df35b116",
+        "focalPoint": {
+          "x": 0.3086508293726204,
+          "y": 0.017439019124751976
+        }
+      },
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-lassoo",
+        "referenceId": "01a1e485-c1fd-75ad-9254-9ecac61e5047",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A tall, lanky, excitable young man with long shaggy blond hair, a big wet brown dog nose, a long cream scarf, a dark coat ringed with brass bands like a gun barrel and a gun-barrel tail. He sneezes when nervous, wags when praised and sticks close to Mr. 4.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ddfcf2f1-7c32-432c-85d8-fcaa6733544f",
+    "focalPoint": {
+      "x": 0.038055875800515185,
+      "y": 0.05094125147177453
+    }
+  },
+  "notes": "",
+  "value": 25000,
+  "origin": "",
+  "rarity": "uncommon",
+  "weight": 30,
+  "category": "weapon",
+  "ego_goal": "Stay with Mr. 4 and Miss Merry Christmas, be fed and praised, and fire when Mr. 4 aims.",
+  "keywords": [
+    "finesse-weapon",
+    "ego",
+    "living-item"
+  ],
+  "valor_use": "A living dog-gun Ego. At synchronization 0-2 it grants Ranged Weapon Wielder 2. At 3-5 the Major profile replaces it (Physical Attacker 1, Ranged Weapon Wielder 2). Its exploding-baseball Techniques unlock at synchronization 1, 2 and 4, and its Ultimate at 5. It fires only real exploding-baseball ammunition.",
+  "appearance": "A long-barrelled gun that is also a dachshund: floppy ears, a dog's face at the muzzle and stubby legs that let it trot on its own.",
+  "base_level": 6,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 6,
+  "techniques": [
+    {
+      "slug": "aimed-shot",
+      "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": true,
+  "active_form": "item",
+  "damage_type": "crush",
+  "description": "A bizarre hybrid — a flintlock gun that ate the Inu Inu no Mi: Model Dachshund. Lassoo is a living creature, a dog that is also a cannon. It fires exploding baseballs from its mouth. Loyal to Mr. 4 and Miss Merry Christmas. Can move independently and track targets by scent. Technically a Devil Fruit weapon.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 117,
+  "weapon_form": "impact-weapon",
+  "communicates": "sounds",
+  "skill_grants": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "Never speaks. Barks, whines, wags, sulks and sneezes out exploding baseballs like an excited dachshund. Loyal and affectionate with Mr. 4 and Miss Merry Christmas, nervous with strangers.",
+  "ego_techniques": [
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "aimed-shot",
+        "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "synchronization": 1
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "lassoo-dachshund-cannon",
+        "referenceId": "01a1f04f-761a-740c-8f30-91708d4c37d5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "synchronization": 2
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "concussive-blast",
+        "referenceId": "019f64ad-1c3b-7878-af09-1e300e1cafe6",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "synchronization": 4
+    },
+    {
+      "ultimate": true,
+      "technique": {
+        "slug": "lassoo-doggy-rapid-fire",
+        "referenceId": "01a1f04f-761a-740c-8f30-959362e16e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "weapon",
+  "ego_flaw_grants": [],
+  "ego_personality": "A loyal, easily excited dog that happens to be a cannon. It follows its owners' moods and tracks targets by scent.",
+  "ego_major_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "living-weapon",
+    "creature-operated",
+    "dog-gun",
+    "explosive-ammunition"
+  ],
+  "mechanical_notes": "Campaign Valor Ego adaptation, not official statistics. Ego level 6: Minor 6/6 SP, Major 12/12 SP.\n\nLassoo is a gun that ate the Inu Inu no Mi, Model: Dachshund. Its will is FEELINGS and dog sounds, never words. It never takes its own turn: its shots are the wielder's actions and Stamina. Loyalty to Mr. 4 and Miss Merry Christmas is its synchronization; a stranger starts at 0 and must win the dog over on screen.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

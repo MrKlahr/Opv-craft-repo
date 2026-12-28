@@ -1,0 +1,67 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-3bf52502ee6e"
+  },
+  "key": "gum-gum-bajrang-gun",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Gum-Gum Bajrang Gun",
+  "owner": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRange: 6 spaces.\n\nBlast: radius 2 spaces around the target point; allies in the area are affected.\n\nDestruction: objects lose 6 extra durability.\n\nKnock Down: each target hit becomes Prone.\n\nLaunch: a hit throws the target into the air; the next hit on them is stronger.\n\nCharge Time: its first use only charges it (the Attack action); it fires on the user's next turn.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "gomu-gomu-no-mi-rubber-rubber-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-24331c9722d4",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "destruction",
+      "rank": 3
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "launching-attack",
+      "rank": 1
+    }
+  ],
+  "core_power": 23,
+  "damage_type": "crush",
+  "damage_type_2": "none",
+  "description": "Gomu Gomu no Bajrang Gun. Luffy inflates his fist to the size of an island and wreathes it in the advanced form of Conqueror's Haki. On the roof of Onigashima it met Kaido's flaming dragon form and won: Kaido fell through the earth.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Luffy's biggest punch: a fist the size of a mountain that crushes everything where it lands.\n\n**How to use it:** Spend your Attack for the turn and 61 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 208 + your Strength attack score, minus each target's Defense.\n- Range: 6 spaces.\n- Blast: radius 2 spaces around the target point; allies in the area are affected.\n- Destruction: objects lose 6 extra durability.\n- Knock Down: each target hit becomes Prone.\n- Launch: a hit throws the target into the air; the next hit on them is stronger.\n- Charge Time: its first use only charges it (the Attack action); it fires on the user's next turn.\n\n**Good to know:** It needs a turn to build: the first use only charges it, and it lands on Luffy's next turn. Allies in the area are hit too. You pay the Stamina even on a miss.",
+  "requirements": "Requires actual access to Gomu Gomu no Mi (Rubber-Rubber Fruit) and an earned Ultimate slot. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "variant_limits": [
+    {
+      "key": "charge-time-limit",
+      "rank": 1,
+      "stamina_reduction": 3
+    }
+  ],
+  "minimum_level": 20,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Wano, the final blow on Kaido), added 3 Dec 2026. Charge Time stands for the inflation. Technique Level 30 (Core Power 23, Modifier levels 15), built for Luffy at level 30 ([WAN] 955 - Bajrang Gun).",
+  "minimum_core_power": 1
+}

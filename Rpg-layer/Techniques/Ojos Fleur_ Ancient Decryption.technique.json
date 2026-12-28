@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f7065-b26e-71cc-a700-34acb48054da"
+  },
+  "key": "ojos-fleur-ancient-decryption",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Ojos Fleur: Ancient Decryption",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3399273b-3e1c-4e28-aaf2-faa78961768a"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 2 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nOn a successful hit, Immobilize the target; use Valor’s normal status-removal actions.\n\nAll targeted ground becomes Rough Terrain for the rest of the battle. This is a paid Season 2 modifier.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "hana-hana-no-mi-flower-flower-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-2e4d29dacaf6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    },
+    {
+      "key": "terrain-disruption",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "crush",
+  "description": "Robin applies the grammar of the Poneglyphs — a language that describes the world with such precision it can reshape it. Arms bloom across the battlefield in geometric patterns, seizing enemies and terrain alike. The ground itself becomes difficult terrain for hostiles. Robin cannot act while maintaining the decryption — but she can read the battle like a book.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Robin's arms bloom across the battlefield in spiral patterns, grabbing enemies and warping the ground itself into rough, hard-to-cross terrain.\n\n**How to use it:** Spend your Attack that turn and the Stamina cost.\n\n**The details:**\n- Hits everything within 2 squares of a target point; friends in the area get caught too.\n- Roll d10 + Aura; each target rolls to defend. Match or beat them and they're hit.\n- Damage is 55 + your Spirit attack score, minus their Resistance.\n- A hit also Immobilizes the target (they can't move until they spend a Move to break free).\n- The ground you hit becomes Rough Terrain (slows movement) for the rest of the fight.\n\n**Good to know:** You pay the Stamina even if you miss. Requires the Hana Hana no Mi (Flower-Flower Fruit).",
+  "source_page": 80,
+  "requirements": "Requires actual access to Hana Hana no Mi (Flower-Flower Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

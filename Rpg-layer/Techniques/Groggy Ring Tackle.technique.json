@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019f70bb-c3a2-7a0c-9b8a-f4909c54a35d"
+  },
+  "key": "groggy-ring-tackle",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Groggy Ring Tackle",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9bdbc946-46e8-4b73-bbc4-25ac0b23d1b3"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nCombine with the unused Move Action, ignoring Zones of Control; a successful strike pushes the target along the remaining path. Miss or solid obstacle ends movement. Apply printed collision increments.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "hamburg-groggy-brawling",
+      "referenceId": "019fbf28-3f2b-7353-9b44-872212862f8d",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ramming-attack",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "crush",
+  "description": "Hamburg lowers his horned helmet, digs his boots into the dirt, and launches forward like a battering ram made of muscle and bad intentions. This is his signature Groggy Ring opener, and he's never seen an opponent who stayed upright through it — until now, maybe.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Hamburg lowers his horned helmet, digs in his boots, and launches forward like a battering ram, shoving the target along the way.\n\n**How to use it:** Spend your Attack for the turn and 6 Stamina, and you combine it with your unused Move.\n\n**The details:**\n- Roll d10 + Muscle; the target defends, you win ties.\n- Damage: 30 + your Strength attack score, minus their Defense.\n- If you hit and still have Move left, you keep pushing the target along your remaining path — but a miss or a solid obstacle stops everyone. Collision damage applies if they're forced into something.\n\n**Good to know:** Stamina is paid even on a miss. Requires Hamburg — Groggy Brawling.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Hamburg — Groggy Brawling. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Reach/movement was explicitly rebuilt from the authored method where the old touch label contradicted a stretching limb, polearm or charging attack. Distances now follow paid Valor modifiers in spaces.",
+  "minimum_core_power": 1
+}

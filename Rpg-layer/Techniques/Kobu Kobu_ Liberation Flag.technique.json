@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fc-bd83b5288294"
+  },
+  "key": "kobu-kobu-liberation-flag",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Kobu Kobu: Liberation Flag",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/32c4a2d2-b550-4494-bc3a-587364dfb54f"
+  },
+  "effect": "Support Action. Grant Physical Attacker rank 1 for three rounds including activation. The purchased grants cost 6 SP, so personal Core Power must be at least 3. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nRange: 8 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "kobu-kobu-no-mi-rouse-rouse-fruit",
+      "referenceId": "019fa4e3-a7a3-74b1-88fd-4037622cba6f",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    }
+  ],
+  "core_power": 3,
+  "description": "She points at one person and tells them what they are actually capable of, and they believe her.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** She points at one person and tells them what they're actually capable of — and they believe her, so they hit harder for a while.\n\n**How to use it:** Spend your Support action and 10 Stamina.\n\n**The details:**\n- Reach out to a target within 8 squares (ranged).\n- Grants them Physical Attacker rank 1 for 3 rounds (the round you use it plus the two after) — their physical attacks get stronger.\n- You can use it on allies, not just yourself.\n\n**Good to know:** A new Boost replaces the previous one; they don't stack. Needs your personal Core Power at 3 or higher. Good for firing up your melee fighters right before a big push.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Kobu Kobu no Mi (Rouse-Rouse Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 3
+}

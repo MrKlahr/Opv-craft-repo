@@ -1,0 +1,79 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7d-13a4-75ac-bfae-20bf67f65fad",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[WAN] 942 - Luffy in the Prison Mines",
+  "saga": "wano",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ffe82f1e-5846-482e-a912-055fd87d9e06"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "other",
+      "text": "Hyogoro trains Luffy in Ryuo at Udon Prison Mines while Luffy learns the truth of Wano's suffering."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": null,
+  "authority": "canon",
+  "start_day": 942,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Luffy is captured by Kaido's forces after a reckless charge. At Udon Prisoner Mines he labors in Sea Prism Stone cuffs. Old man Hyo teaches Luffy advanced Armament Haki — the secret of internal destruction. Forces: monkey-d-luffy.",
+  "predecessor": {
+    "slug": "wan-942-kinemon-and-the-nine-red-scabbards",
+    "referenceId": "019f8b7d-13ae-7d64-bf75-82c1356e9efb",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Luffy is captured by Kaido's forces after a reckless charge. At Udon Prisoner Mines he labors in Sea Prism Stone cuffs. Old man Hyo teaches Luffy advanced Armament Haki — the secret of internal destruction. Forces: monkey-d-luffy.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 942,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Hyogoro trains Luffy in Ryuo at Udon Prison Mines while Luffy learns the truth of Wano's suffering.",
+  "danger": {
+    "id": "udon-jailers",
+    "scale": "island",
+    "where": "wano-country",
+    "days": 1,
+    "chance": 0,
+    "threat": "Crisis",
+    "starts": "happened",
+    "meet": "Kaido's jailers seize anyone caught smuggling food to the Udon prisoners",
+    "faction": "Beast Pirates"
+  },
+  "requires": [
+    {
+      "slug": "wan-942-arrival-in-wano",
+      "referenceId": "019f8b7c-c1f2-7054-92af-02b6bd5edf6a",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "hyogoro",
+      "referenceId": "019f9f64-e39f-7609-b7ac-ecf74dc85e1c",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "beast-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

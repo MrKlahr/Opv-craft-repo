@@ -1,0 +1,100 @@
+{
+  "$craft": {
+    "referenceId": "019f1866-d3fb-72bc-b7c4-a6734c6f16cd"
+  },
+  "name": "Krieg Pirate",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/04e5af8f-2dc5-4245-93c6-89e8ab3754e8"
+  },
+  "level": 3,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Rushes in with numbers and boarding axes. Fights dirty — two swings, a shove, a cheap shot. Breaks when the tide turns.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 7,
+    "mind": 3,
+    "spirit": 4,
+    "agility": 7,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "krieg-pirate-boarding-axe-chop",
+        "referenceId": "01a1f047-6040-763c-9a15-cb956e57570d",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "A battle-hardened pirate of the Krieg Armada. Armed with boarding axes, cutlasses, and pragmatic cruelty. Tough enough to survive the Grand Line's edge, but not tough enough to last there.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "threatRank": "Minor",
+  "members": [
+    {
+      "npc": {
+        "slug": "hustle",
+        "referenceId": "01a2367e-74fd-713d-9985-8c51299e5e44",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Hustle",
+      "note": "Krieg Pirates' combat instructor with a curled pompadour; flexes, then hits with drilled brawling combos."
+    },
+    {
+      "npc": {
+        "slug": "ideaman",
+        "referenceId": "01a2367e-74fd-713d-9985-92abbc39df86",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Ideaman",
+      "note": "Krieg Pirates' planning officer with a lamp-tipped hair lure; dazzles a foe with it, then strikes."
+    },
+    {
+      "npc": {
+        "slug": "kagikko",
+        "referenceId": "01a2367e-74fd-713d-9986-35dbbcf6a176",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Kagikko",
+      "note": "Bald, quiet Krieg Pirates locksmith with a key on his head; picks locks and chains a foe in place."
+    }
+  ],
+  "home": [
+    {
+      "slug": "dreadnought-sabre",
+      "referenceId": "019fa38e-eb8c-77cf-b1e5-f0a4b990f9af",
+      "fileTypeSlug": "ship"
+    }
+  ]
+}

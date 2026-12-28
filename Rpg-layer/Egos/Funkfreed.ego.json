@@ -1,0 +1,198 @@
+{
+  "$craft": {
+    "referenceId": "54cc3a33-c4ee-5efa-ac8a-45d0ff96535e"
+  },
+  "name": "Funkfreed",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Sword",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/40ac26ac-4d86-4a70-b75e-3b59e20d164f"
+      },
+      "awakened": true,
+      "appearance": "A long sword with an elephant motif.",
+      "communicates": "whispers",
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid elephant-sword",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/57e28f1a-cf84-44cf-8ebc-158d38c85b0d"
+      },
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-elephant-sword-funkfreed",
+        "referenceId": "01a1e485-becc-75a9-9dd3-4534f0fe9c46",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "An elephant with a white head and tusks whose trunk is a long blade, on a long, curling sword-shaped body that ends in the hilt.",
+      "unlock_level": 1
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full elephant",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0b731766-23fc-4a40-b3ce-106a5e09577d"
+      },
+      "awakened": true,
+      "form_file": {
+        "slug": "full-elephant-funkfreed",
+        "referenceId": "01a1e485-bf26-7089-853d-f62d248ac187",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A full-grown pale elephant that obeys Spandam. It wears a maroon-and-white checked blanket edged with gold discs and a maroon studded cloth over its head and trunk.",
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/66c47c31-3790-46ce-9727-6a0a2e85fe63"
+      },
+      "notes": "Campaign original (soft-canon): Funkfreed is male in canon and has no human form. In this campaign he can take the form of a man.",
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-funkfreed",
+        "referenceId": "01a1e485-bfcc-73ec-9e24-111c6c6ed89c",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "Funkfreed is a broad-shouldered man with a long nose and a white streak in his swept-back indigo hair. Two ivory tusks curve up from the gold clasp at his throat. A cream cape with a red lining hangs over one shoulder of his gold-trimmed navy coat. He grips his red sash in one fist and casts a worried glance to the side.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4a75abc5-b59b-422f-8a04-b35586cfe32c"
+  },
+  "notes": "",
+  "value": 0,
+  "origin": "",
+  "rarity": "uncommon",
+  "weight": 0,
+  "category": "weapon",
+  "ego_goal": "Obey Spandam, who feeds and pampers him, and stay out of harm's way.",
+  "keywords": [
+    "ego",
+    "living-item",
+    "cipher-pol",
+    "enies-lobby",
+    "zou-zou-no-mi",
+    "zoan-object"
+  ],
+  "valor_use": "A living sword Ego. At synchronization 0-2 it grants Physical Attacker 1. At 3-5 the Major profile replaces it (Physical Attacker 1, Tough 1). Its blade and elephant Techniques unlock at synchronization 1, 2 and 4, and its Ultimate at 5.",
+  "appearance": "A long sword with an elephant motif that can turn into a full-grown elephant, or into a hybrid elephant built around the blade.",
+  "base_level": 6,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 6,
+  "techniques": [],
+  "two_handed": false,
+  "active_form": "item",
+  "damage_type": "slash",
+  "description": "Spandam's sword, which ate the Zou Zou no Mi and became an elephant. It can fight as a blade, as a full-grown elephant, or as a hybrid of the two, and it obeys Spandam like a pampered pet.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 118,
+  "weapon_form": "impact-weapon",
+  "communicates": "sounds",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "Never speaks. Trumpets, sulks, nuzzles Spandam and obeys his commands like a pampered pet, and panics when he panics.",
+  "ego_techniques": [
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "synchronization": 1
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "power-slam",
+        "referenceId": "019efb90-d912-7c34-997a-fd75c4eac426",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "synchronization": 2
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "crushing-sweep",
+        "referenceId": "019f2704-9c71-7610-8991-86924da5f045",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "synchronization": 4
+    },
+    {
+      "ultimate": true,
+      "technique": {
+        "slug": "funkfreed-elephant-stampede",
+        "referenceId": "01a1f04f-761a-740c-8f30-85629f252ac5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "weapon",
+  "ego_flaw_grants": [],
+  "ego_personality": "A big, soft, easily spooked pet elephant that happens to be a sword. Proud of being Spandam's, and as cowardly as its owner.",
+  "ego_major_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "living-weapon",
+    "zoan-object"
+  ],
+  "mechanical_notes": "Campaign Valor Ego adaptation, not official statistics. Ego level 6: Minor 6/6 SP, Major 12/12 SP.\n\nFunkfreed's will is FEELINGS and elephant sounds, never words. It never takes its own turn: its attacks are the wielder's actions and Stamina, whatever form it is in. Its loyalty to Spandam is its synchronization; a stranger starts at 0.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

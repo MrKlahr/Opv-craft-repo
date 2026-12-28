@@ -1,0 +1,186 @@
+{
+  "$craft": {
+    "referenceId": "019f4e0c-6b05-70e4-8ada-24e81cc0c8b9"
+  },
+  "name": "Giant Python (Nola)",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c8b1648b-ecfa-4778-88f9-91749cc11669"
+  },
+  "level": 15,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "darksight",
+        "referenceId": "c094d7e7-2309-50e5-931c-7e0a80c8eea1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "intimidate",
+        "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "interrupt-attack",
+        "referenceId": "93dc2a3c-f521-5404-9979-322a708fa0f1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "shrug-off",
+        "referenceId": "77634baf-1588-52cf-8965-012538e0d34d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "jump",
+        "referenceId": "d8aa47fb-b909-569a-a097-5d6175789d15",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "A territorial predator with a paid Valor build, not an automatic swallowing script. Establish its Increased Size 3 footprint before initiative: it occupies its center and three surrounding rings; Techniques may originate from any occupied square. That Skill adds +3 to attack rolls, -3 to Defense rolls and +6 to the margin needed to score a critical hit on it. Apply the Master package too: two Attack Actions, +1 to attack rolls and +2 Valor each eligible round. Unmovable 4 reduces involuntary movement by 8 spaces.\n\nHungry Bite can Immobilize prey; Coil Crush consumes its own paid Sequence permission and causes Sapping damage on the victim's next three turns. Tail Sweep clears nearby enemies with printed Reposition. Nola can instead spend an Attack Action preparing a Counterattack; Interrupt Attack 4 may expend that prepared attack when an enemy enters or crosses its Zone of Control, reducing that Move by 8 on a hit. These are spent actions and one-use preparations, not free attacks for every occupied square. Intimidate 2 can threaten up to two targets through the printed opposed action; Jump costs a Support Action and 2 Stamina before melee can target Flying enemies. Shrug Off is once per scene and opposed, not an extra life.\n\nUse distraction, food, shiny objects, traps and its established fear of lightning as actual fictional leverage or Challenge methods. Lightning does not gain an undeclared damage multiplier. A hit alone does not swallow, silence or remove a player from the board. Establish any swallowing objective or later consequence explicitly, with a reachable way out. Defeat, retreat and successful distraction can all end the encounter without killing the sacred animal.",
+  "keywords": [],
+  "npc_type": "master",
+  "attributes": {
+    "guts": 25,
+    "mind": 3,
+    "spirit": 12,
+    "agility": 15,
+    "strength": 27
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "nola-hungry-bite",
+        "referenceId": "a4394e99-2790-558c-9085-4ffde6130d3f",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "nola-tail-sweep",
+        "referenceId": "eb8b4681-83e5-5238-b2b3-7dff022d94e3",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "nola-coil-crush",
+        "referenceId": "77699dd5-d70b-504b-92e3-19dc5775aac9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Legendary",
+  "description": "An enormous snake that has lived in Upper Yard for over 400 years — a descendant of the serpent god Kashigami worshipped by the ancient Shandians. Nola is the size of a building, with green-black scales and jaws that can swallow a ship whole. Despite its terrifying size and power, Nola is not inherently aggressive — it's an ancient, territorial animal that attacks when threatened or hungry. It has a particular obsession with the Straw Hats (Luffy climbed inside it at one point in canon). It also has an instinctive fear of Enel's lightning. The Shandians consider it a sacred creature — or at least a fact of life to be avoided.",
+  "disposition": "Territorial and hungry. Nola roams Upper Yard consuming anything it can fit in its mouth. It doesn't distinguish between Shandian, Skypiean, or Straw Hat — food is food. It can be temporarily befriended, distracted, or enraged. It fears lightning.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking. Boss build completed with individually purchased size, tactics and signature Techniques. Full NPC package and actual scenario objectives replace retired numerical behavior notes. Unspent SP/TP remain available; the encounter is not automatically escalated to spend them.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "upper-yard",
+      "referenceId": "019f4e07-f9e0-7224-bb4a-5719ba66dc60",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "$craft": {
+    "referenceId": "019f2857-0768-7aa0-b307-b7276a973d75"
+  },
+  "boss": {
+    "slug": "smoker",
+    "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Capture Monkey D. Luffy and the Straw Hat Pirates. Restore Smoker's pride. Prove that Absolute Justice doesn't stop at the Calm Belt.",
+  "name": "Smoker's Pursuit",
+  "seat": {
+    "slug": "loguetown",
+    "referenceId": "019eb7e7-9ae2-7394-b232-12a740834713",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Capture Monkey D. Luffy and the Straw Hat Pirates. Restore Smoker's pride. Prove that Absolute Justice doesn't stop at the Calm Belt.",
+      "status": "active",
+      "priority": "primary"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/256bdeef-5b23-47ca-aa01-8e8a9c17abf2"
+  },
+  "notes": "REGION CORRECTED 2026-07-31 (unchanged): was [\"Paradise\"] while its seat is Loguetown, which is East Blue. Smoker's pursuit follows the party into Paradise later; when it does, this array GAINS \"Paradise\" rather than trading East Blue for it.\n\nROSTER FIX 2026-07-31 (unchanged): Tashigi's roster codename was the literal value `undefined` — a write that landed a missing variable rather than a name. Set to her rank. A codename slot accepts anything, so a broken write shows up as a plausible-looking string rather than a rejection.",
+  "ships": [
+    {
+      "slug": "loguetown-pursuit-brigantine",
+      "referenceId": "01a19d31-5b4d-7bcc-8b1f-1ebdd78db754",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "East Blue"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "smoker",
+        "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Captain Smoker"
+    },
+    {
+      "member": {
+        "slug": "tashigi",
+        "referenceId": "019f09f7-31e3-755c-88fb-30c942d05d1a",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Master Chief Petty Officer"
+    },
+    {
+      "member": {
+        "slug": "chief-petty-officer-mashikaku",
+        "referenceId": "01a23391-3682-779e-b825-ccdb7f3091c5",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Chief Petty Officer"
+    }
+  ],
+  "status": "not_formed",
+  "history": [],
+  "part_of": {
+    "slug": "marines",
+    "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+    "fileTypeSlug": "faction"
+  },
+  "purpose": "Capture Monkey D. Luffy and the Straw Hat Pirates. Restore Smoker's pride. Prove that Absolute Justice doesn't stop at the Calm Belt.",
+  "flagship": {
+    "slug": "loguetown-pursuit-brigantine",
+    "referenceId": "01a19d31-5b4d-7bcc-8b1f-1ebdd78db754",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "marine-pursuit-trooper",
+      "referenceId": "019fae9e-2dc2-7676-be7e-7e906a0f5175",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "",
+  "locations": [
+    {
+      "slug": "loguetown",
+      "referenceId": "019eb7e7-9ae2-7394-b232-12a740834713",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "nanohana",
+      "referenceId": "019f231e-314e-708c-af92-df94aa5938a9",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "rainbase",
+      "referenceId": "019f2317-d3ed-7afc-90db-a094c90cbc02",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "alubarna",
+      "referenceId": "019f2320-a36b-7e00-8a28-4ce51e56dbb7",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "g-5-branch",
+      "referenceId": "019f8132-9dab-71f0-8a6f-480db321eb24",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "relations": [
+    {
+      "note": "Smoker and Tashigi are serving officers; the pursuit flies the Marine flag and answers to its chain — for exactly as long as the chase allows.",
+      "stance": "vassal",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "No bounty, no file. The Loguetown garrison has no reason to know a boy in a straw hat — until the day he walks into Smoker's town.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Government-licensed pirates. Smoker calls the system a disgrace every chance he gets, and the Warlords keep proving him right.",
+      "stance": "wary",
+      "faction": {
+        "slug": "seven-warlords-of-the-sea",
+        "referenceId": "019f3877-9116-7768-9d26-4e3c2c5cb694",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "No syndicate of that name exists in Loguetown's records. Smoker will learn the name during the chase — and what it is will turn his stomach.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "baroque-works",
+        "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A fifteen-million clown on the wanted board. If Buggy shows his painted face in Loguetown, Smoker will put him in irons without needing an excuse.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "buggy-pirates",
+        "referenceId": "019efd64-77d2-77ac-a748-5a398a45bcd3",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "",
+  "reputation": "Captain Smoker — the White Hunter. A Marine who doesn't play politics, doesn't take orders he disagrees with, and never lets prey escape. Feared by pirates across the East Blue. Respected by Marines who value results over protocol. His Logia powers make him one of the deadliest men in any sea.",
+  "description": "A future Marine pursuit detachment that may form if Smoker leaves the Loguetown garrison to chase a specific target beyond his post. Until that causal break happens, Smoker and Tashigi act through the Marines; this faction does not operate.",
+  "threatLevel": "Dormant",
+  "currentGoals": [],
+  "threat_level": "Dormant",
+  "whatTheyKnow": "",
+  "authoring_notes": "",
+  "treasury_closed": true,
+  "outsider_posture": "Hostile but governed by Smoker's personal sense of justice. Targets are pursued for arrest rather than cruelty; he prefers direct confrontation, resists dishonourable shortcuts, and judges by what he witnesses even while remaining relentless.",
+  "publicReputation": "Captain Smoker — the White Hunter. A Marine who doesn't play politics, doesn't take orders he disagrees with, and never lets prey escape. Feared by pirates across the East Blue. Respected by Marines who value results over protocol. His Logia powers make him one of the deadliest men in any sea.",
+  "posture_to_player": "Hostile — but honorable. Smoker wants the Straw Hats in chains, but he won't stab them in the back to do it. He wants a fair fight. He wants to look Luffy in the eye when he slaps on the cuffs. He's an antagonist, not a villain.",
+  "formation_condition": "DOES NOT EXIST YET. This unit forms when Smoker abandons the Loguetown garrison to chase a specific crew out of the East Blue — not before. Until then Smoker and Tashigi serve on the Marines roster and act through that faction.",
+  "leadershipStructure": ""
+}

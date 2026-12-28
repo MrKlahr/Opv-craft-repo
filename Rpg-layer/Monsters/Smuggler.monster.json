@@ -1,0 +1,95 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd39-0bbeb43f67fb"
+  },
+  "haki": false,
+  "name": "Smuggler",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/d7246e94-08d6-497f-bffc-87c6f15a3a47",
+    "generation": {
+      "prompt": "A wary smuggler flunky lunges from behind stacked dockside cargo, firing a compact flintlock pistol as he retreats toward a shadowed boat. Lean, agile build; weather-beaten coat, plain scarf, patched trousers, and a low-brimmed hat that obscures his face—unremarkable clothes, no faction insignia. One accomplice rushes behind him through smoke, clutching a contraband crate and glancing toward the escape route. Rain-dark harbor planks, tangled mooring ropes, broken lantern light, drifting fog and kicked-up dust. Dynamic low-angle three-quarter action framing, pistol and tense trigger hand prominent, the smuggler’s furtive expression caught in a flash of muzzle light. Premium modern pirate-adventure anime illustration: controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte fabrics and worn wood, coherent directional lighting, deep charcoal and indigo shadows with warm amber highlights, subtle impact sparks, dramatic moody edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 4,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Arlong Pirate.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Shoots from cover and falls back toward the boat. Abandons the cargo before the crew.",
+  "keywords": [
+    "generic",
+    "smuggler",
+    "contraband",
+    "black market",
+    "runner"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 8,
+    "mind": 3,
+    "spirit": 5,
+    "agility": 10,
+    "strength": 5
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "smuggler-deck-pistol",
+        "referenceId": "01a20ded-09e1-7302-932c-c4edcc610d7c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Crew of a smuggling run in any port: quiet, quick with a pistol, and very keen not to be remembered. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 2,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "pierce",
+  "members": [
+    {
+      "npc": {
+        "slug": "kamonegi",
+        "referenceId": "01a2367e-74fd-713d-9986-4da4b79bc961",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Kamonegi",
+      "note": "Skinny Nanohana smuggler hoarding Dance Powder; knife in the dark, greedy to the end."
+    }
+  ],
+  "home": [
+    {
+      "slug": "alabasta",
+      "referenceId": "019f2315-9c8f-7f84-aedd-21a60fb34520",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

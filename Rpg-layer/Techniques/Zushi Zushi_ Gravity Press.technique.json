@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-6147885ea102"
+  },
+  "key": "zushi-zushi-gravity-press",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Zushi Zushi: Gravity Press",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e579708b-4bfe-49ba-b38f-908b56fc3914",
+    "focalPoint": {
+      "x": 0.6308971911644395,
+      "y": 0.01701918896667639
+    }
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nRange: 4 spaces.\n\nOn a successful hit, target is Prone.\n\nOn a successful hit, Immobilize the target; use Valor’s normal status-removal actions.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "zushi-zushi-no-mi-press-press-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-9797571901d5",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "crush",
+  "description": "He lowers the cane, and the weight of everything in the district doubles. Buildings sit down. So does everyone in them.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Fujitora lowers his cane and the weight of the area doubles — crushing a small zone, knocking people down, and holding them there.\n\n**How to use it:** Your Attack, costing 15 Stamina, reaching up to 4 squares away.\n\n**The details:**\n- Blast radius 1: hits everything within 1 square of the target point. Friends are included.\n- Roll d10 + Aura [Spirit] against each target's defense roll.\n- Damage: 35 + your Spirit attack score, minus their Resistance.\n- On a hit the target is also **Prone** [knocked down] and **Immobilized** [can't move until they spend a Move action].\n\n**Good to know:** A nasty control-and-damage package, but the Stamina cost is heavy. Pay it even on a miss.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Zushi Zushi no Mi (Press-Press Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 7,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

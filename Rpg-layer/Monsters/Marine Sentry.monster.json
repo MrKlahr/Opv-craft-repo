@@ -1,0 +1,92 @@
+{
+  "$craft": {
+    "referenceId": "019ef0ad-e641-7730-8e5c-b6b0118bcdfe"
+  },
+  "name": "Marine Sentry",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/64e6e0f1-d66e-4951-b41e-cce5918cdcb3"
+  },
+  "level": 2,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights stiffly by the book — stands ground and calls for backup rather than pursuing alone.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 5,
+    "spirit": 5,
+    "agility": 6,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "marine-sentry-rookie-rifle-butt",
+        "referenceId": "01a1f047-6040-763c-9a15-f1390532e602",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "A young, ambitious Marine sentry on guard duty at the Shell Town barracks — disciplined but green, more transactional than loyal.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce",
+  "threatRank": "Minor",
+  "members": [
+    {
+      "npc": {
+        "slug": "asahija",
+        "referenceId": "01a2367e-74fc-7509-bb12-91a7bd8d2c04",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Asahija",
+      "note": "Chief petty officer at Marineford who lost his shadow to Moria; fights from the shade and hates the sun."
+    }
+  ],
+  "home": [
+    {
+      "slug": "marineford",
+      "referenceId": "019ec255-d054-71c8-a3e3-c6f1f23c6a07",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "shell-town",
+      "referenceId": "019eb7e7-b61c-7e80-ad52-c98269499d10",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "16th-branch",
+      "referenceId": "019ef5de-b4b3-7994-987f-2096a1496479",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

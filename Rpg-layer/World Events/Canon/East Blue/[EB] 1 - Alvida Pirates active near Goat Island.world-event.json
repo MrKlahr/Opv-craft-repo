@@ -1,0 +1,74 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-f838-7230-a043-7a26ef409652",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 1 - Alvida Pirates active near Goat Island",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/91ac69d5-de17-48ed-a391-40d92a7a6ab0"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Acknowledge the standing piracy already established at Day 1. Resolve only new causal activity; do not create a new attack or return Koby to captivity."
+    }
+  ],
+  "subject": {
+    "slug": "alvida",
+    "referenceId": "019f09fe-e64a-7bc8-9f77-3de3c26ac876",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "goat-island",
+    "referenceId": "019ef5f5-7943-78d0-ab9f-26734049a28f",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 1,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Iron Mace Alvida terrorizes the local seas. Koby, a timid chore boy, is trapped aboard her ship.",
+  "description": "The Alvida Pirates, led by Iron Mace Alvida, terrorize the local seas near Goat Island.",
+  "predecessor": null,
+  "source_notes": "Original story (canon, not this game): Iron Mace Alvida terrorizes the local seas. Koby, a timid chore boy, is trapped aboard her ship.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 1,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Acknowledge the standing piracy already established at Day 1. Resolve only new causal activity; do not create a new attack or return Koby to captivity. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "alvidas-reputation",
+      "referenceId": "01a01413-037b-7d30-801f-d6d7b68ef414",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "causes": [
+    {
+      "condition": "Alvida’s crew and ship still operate near Goat Island, with actual access to the shipping lanes.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 1 - Alvida Pirates active near Goat Island; re-read Alvida, Koby and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Koby remains captive aboard unless a real escape/release has changed his state; no repeat captivity after freedom.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 1 - Alvida Pirates active near Goat Island; re-read Alvida, Koby and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "alvida-pirates",
+      "referenceId": "019f09fe-9d14-7730-a457-0f60b4ba5870",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "koby",
+      "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

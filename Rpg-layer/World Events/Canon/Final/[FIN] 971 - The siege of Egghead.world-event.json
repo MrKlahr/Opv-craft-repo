@@ -1,0 +1,143 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7e-8218-76f4-af49-2e0e055adf9b",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[FIN] 971 - The siege of Egghead",
+  "saga": "final",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/19ad7be2-b674-4e2b-a85b-1a9afcc71fd8"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Egghead comes under full Marine siege; warships surround the island, Kizaru attacks, and Saint Saturn arrives in demon form."
+    }
+  ],
+  "subject": null,
+  "location": {
+    "slug": "egghead",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-dabfd023deec",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 971,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Admiral Kizaru and a Marine fleet surround the island. Saint Jaygarcia Saturn (saint-jaygarcia-saturn) arrives personally. The Five Elders walk the earth. Forces: marines, world-government, five-elders, saint-jaygarcia-saturn, kizaru.",
+  "predecessor": {
+    "slug": "fin-971-cp0-arrives",
+    "referenceId": "019f8b7e-820c-7bb0-803a-91b135882c05",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Admiral Kizaru and a Marine fleet surround the island. Saint Jaygarcia Saturn (saint-jaygarcia-saturn) arrives personally. The Five Elders walk the earth. Forces: marines, world-government, five-elders, saint-jaygarcia-saturn, kizaru.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 971,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Egghead comes under full Marine siege; warships surround the island, Kizaru attacks, and Saint Saturn arrives in demon form.",
+  "headline": "Marine warships surrounded Egghead",
+  "danger": {
+    "id": "egghead-siege",
+    "scale": "island",
+    "where": "egghead",
+    "days": 3,
+    "chance": 0,
+    "threat": "Developing",
+    "starts": "happened",
+    "meet": "Kizaru's warships turn back crews trying to ferry people off Egghead",
+    "faction": "Marines"
+  },
+  "world_changes": [
+    {
+      "change": "grows",
+      "character": {
+        "slug": "koby",
+        "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+        "fileTypeSlug": "character"
+      },
+      "level": 21,
+      "why": "Canon growth (The siege of Egghead)."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "helmeppo",
+        "referenceId": "019f058d-16f0-7154-a117-c4b755882530",
+        "fileTypeSlug": "character"
+      },
+      "level": 16,
+      "why": "Canon growth (The siege of Egghead)."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "bonney",
+        "referenceId": "019f9f64-e39f-7609-b7ad-06fb107425a7",
+        "fileTypeSlug": "character"
+      },
+      "level": 22,
+      "why": "Canon growth (The siege of Egghead)."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "kaku",
+        "referenceId": "019f386a-2fbd-78dc-88f3-aad1a7b45e21",
+        "fileTypeSlug": "character"
+      },
+      "level": 22,
+      "why": "Canon growth (The siege of Egghead)."
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "borsalino",
+        "referenceId": "019f9f64-e39f-7609-b7ac-8730e633a762",
+        "fileTypeSlug": "character"
+      },
+      "to": "Egghead"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "fin-971-cp0-arrives",
+      "referenceId": "019f8b7e-820c-7bb0-803a-91b135882c05",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "borsalino",
+      "referenceId": "019f9f64-e39f-7609-b7ac-8730e633a762",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "saturn",
+      "referenceId": "019f3864-3682-7548-afb9-ee48c9203579",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "borsalino",
+      "referenceId": "019f9f64-e39f-7609-b7ac-8730e633a762",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

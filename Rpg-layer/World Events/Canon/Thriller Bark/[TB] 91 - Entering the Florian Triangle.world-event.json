@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-a333-7a64-8c6c-d569025df292",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[TB] 91 - Entering the Florian Triangle",
+  "saga": "thriller-bark",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/95fdf50e-509e-43fd-802a-44fd3ef6ac2d"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "The Straw Hats sail blind into the fog-shrouded Florian Triangle, where ships vanish."
+    }
+  ],
+  "subject": null,
+  "location": {
+    "slug": "florian-triangle",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-e281ad1bcf1b",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 91,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The Thousand Sunny sails into the fog-shrouded sea where ships vanish and the dead are said to walk. No wind, no birds, no stars. The Log Pose points through the mist. Forces: straw-hat-pirates.",
+  "predecessor": null,
+  "source_notes": "Original story (canon, not this game): The Thousand Sunny sails into the fog-shrouded sea where ships vanish and the dead are said to walk. No wind, no birds, no stars. The Log Pose points through the mist. Forces: straw-hat-pirates.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 91,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: The Straw Hats sail blind into the fog-shrouded Florian Triangle, where ships vanish.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Thriller Bark"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

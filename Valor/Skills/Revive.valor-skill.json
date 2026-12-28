@@ -1,0 +1,25 @@
+{
+  "$craft": {
+    "referenceId": "1c46a1a4-3037-5dd5-bb17-f220646024e9"
+  },
+  "key": "revive",
+  "name": "Revive",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/651985d8-3e44-45b3-bfec-9163263a1a20"
+  },
+  "action": "Attack",
+  "effect": "Restore a defeated allied Soldier within5 spaces to full Health. Pay2*SoldierLevel Stamina.",
+  "season": 2,
+  "special": "Each Soldier slot may instead revive four Flunkies; each Flunky costs ceil(FlunkyLevel/2) Stamina.",
+  "category": "npc",
+  "level_up": "Revive one additional Soldier per use, paying its cost.",
+  "description": "Restore a defeated allied Soldier within5 spaces to full Health. Pay2*SoldierLevel Stamina.",
+  "plain_words": "**What it does:** Restores a downed allied Soldier (a companion minion) to full Health.\n\n**How to use it:** Spend your Attack action.\n\n**The details:**\n- Target a defeated allied Soldier within 5 squares. Pay Stamina equal to 2 × that Soldier's level.\n- Instead, each Soldier slot can revive four Flunkies; each Flunky costs (half its level, rounded up) Stamina.\n- Upgrades let you revive one extra Soldier per use, paying its cost.\n\n**Good to know:** This works on NPC allies (Soldiers/Flunkies), not player characters. Costs 8 Skill Points first, 3 per upgrade.",
+  "progression": "Slow",
+  "source_page": 100,
+  "availability": "npc-only",
+  "initial_cost": 8,
+  "upgrade_cost": 3,
+  "prerequisites": "",
+  "stat_adjustments": []
+}

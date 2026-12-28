@@ -1,0 +1,76 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-59055eaae16c"
+  },
+  "key": "nami-mirage-tempo-fata-morgana",
+  "core": "weaken",
+  "haki": false,
+  "mode": "technique",
+  "name": "Nami: Mirage Tempo: Fata Morgana",
+  "owner": {
+    "slug": "nami",
+    "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Support Action. Oppose d10 + Intuition against a legal defense; attacker wins ties. On success grant Impaired Accuracy rank 1, Impaired Evasion rank 1, totaling 8 Flaw SP, until the end of the user's turn two turns after activation. A new Weaken overlaps the existing Weaken rather than stacking.\n\nRange: 3 spaces.\n\nBlast: radius 2 spaces around the target point; allies in the area are affected.\n\nSmart Area: the area spares the allies Nami chooses.\n\nNeeds a Weapon: the Clima-Tact.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1,
+      "condition": "the Clima-Tact",
+      "stamina_reduction": 3
+    }
+  ],
+  "sources": [
+    {
+      "slug": "nami-clima-tact",
+      "referenceId": "019fbf28-3f2b-7353-9b44-8ed77f189a70",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "smart-area-of-effect",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "none",
+  "damage_type_2": "none",
+  "description": "Nami bends the light through hot and cold air until the enemy sees a crowd of false Straw Hats and cannot tell which is real. Used against the Marines at Enies Lobby.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "impaired-accuracy",
+        "referenceId": "dca442fb-7eb8-5ad6-8627-da1c22640fbd",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    },
+    {
+      "flaw": {
+        "slug": "impaired-evasion",
+        "referenceId": "562456e0-4aa0-554d-82b0-7338f6fbf290",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** A field of mirages that makes foes in an area aim badly and dodge badly.\n\n**How to use it:** Spend your Support action and 12 Stamina.\n\n**The details:**\n- Roll d10 + Intuition, opposed by each target's defense. On success they get Impaired Accuracy rank 1, Impaired Evasion rank 1 for 3 rounds.\n- Range: 3 spaces.\n- Blast: radius 2 spaces around the target point; allies in the area are affected.\n- Smart Area: the area spares the allies Nami chooses.\n- Needs a Weapon: the Clima-Tact.\n\n**Good to know:** Only with the Clima-Tact. It spares the allies Nami chooses. You pay the Stamina even on a miss.",
+  "requirements": "Only while Nami wields the Clima-Tact.",
+  "skill_grants": [],
+  "minimum_level": 14,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Enies Lobby), added 3 Dec 2026. Weaken Core: the illusions as Impaired Accuracy and Impaired Evasion. Mirage Tempo itself stays the Clone Skill. Technique Level 14 (Core Power 8, Modifier levels 6), built for Nami at level 14 ([W7] 72 - Departure from Water 7).",
+  "minimum_core_power": 1
+}

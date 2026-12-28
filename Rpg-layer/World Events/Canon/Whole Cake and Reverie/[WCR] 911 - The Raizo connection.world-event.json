@@ -1,0 +1,69 @@
+{
+  "$craft": {
+    "referenceId": "019f8b80-66a0-70cc-89cd-8a00644978e6",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[WCR] 911 - The Raizo connection",
+  "saga": "whole-cake-and-reverie",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1655ec4d-473b-46f8-9e50-236f1ccce9a3"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "authority": "canon",
+  "start_day": 911,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The Minks have been protecting Raizo of the Nine Red Scabbards at the cost of their burned city. \"Raizo-dono is safe.\" The pirate-ninja-mink-samurai alliance is born. Forces: straw-hat-pirates.",
+  "predecessor": {
+    "slug": "wcr-911-zou-rises",
+    "referenceId": "019f8b80-6657-77b0-a38f-bf3d7dfe53a0",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The Minks have been protecting Raizo of the Nine Red Scabbards at the cost of their burned city. \"Raizo-dono is safe.\" The pirate-ninja-mink-samurai alliance is born. Forces: straw-hat-pirates.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 911,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: The Minks have been protecting Raizo of the Nine Red Scabbards at the cost of their burned city.",
+  "requires": [
+    {
+      "slug": "wcr-911-zou-rises",
+      "referenceId": "019f8b80-6657-77b0-a38f-bf3d7dfe53a0",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "raizo",
+      "referenceId": "019f9f64-e39f-7609-b7ad-6d1a91185962",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "raizo",
+      "referenceId": "019f9f64-e39f-7609-b7ad-6d1a91185962",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "nine-red-scabbards",
+      "referenceId": "019f9f64-e39f-7609-b7ad-fd9a35947086",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "mokomo-dukedom",
+      "referenceId": "019f8687-e4ed-7430-867c-087d02301718",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

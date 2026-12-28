@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f1512-f4fe-7790-bf13-86df44aac368"
+  },
+  "key": "mh5-poison-gas-bomb",
+  "core": "damage",
+  "mode": "technique",
+  "name": "MH5",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/efb416d3-bfa0-4116-b592-d6a3dddb5cef"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 2 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nRange: 4 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "poison",
+  "description": "A lethal poison gas bomb fired from Krieg's arsenal. The cloud erupts in a wide burst, catching friend and foe alike — Krieg doesn't care who gets caught in the blast as long as he wins.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A lethal poison gas bomb from Krieg's arsenal that erupts in a wide cloud, catching friend and foe alike — he doesn't care who's in it as long as he wins.\n\n**How to use it:** Spend your Attack action and 13 Stamina.\n\n**The details:**\n- Range: 4 squares. Blast radius 2 — everything within 2 squares of your target point is hit, allies included.\n- Roll d10 + Dexterity vs. each target's defense.\n- Damage: 45 + your Agility attack score, minus their Defense.\n\n**Good to know:** The wide area is the strong point and the downside at once — check where your allies are standing before you toss it. Pay Stamina even if everyone dodges.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 3,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

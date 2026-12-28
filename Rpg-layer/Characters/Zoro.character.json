@@ -1,0 +1,629 @@
+{
+  "$craft": {
+    "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+    "metadata": {
+      "playable": true,
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hp": 235,
+  "name": "Zoro",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To defeat Dracule Mihawk and become the undisputed World's Greatest Swordsman, fulfilling his promise to Kuina.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Terrible sense of direction — gets lost constantly, even on a straight road"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "post-mihawk",
+      "kind": "era",
+      "name": "Post-Mihawk",
+      "awakened": true,
+      "form_file": {
+        "slug": "post-mihawk-zoro",
+        "referenceId": "01a2a396-4335-72bc-8361-ce5592dcdc88",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "After the two years",
+      "awakened": false,
+      "form_file": {
+        "slug": "after-the-two-years-zoro",
+        "referenceId": "01a1e62f-43bb-7683-b54f-4d5be5fbb936",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8e76fbc2-26bc-4dba-9ab6-ab487d89fbf7",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.1
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2149f602-280a-4bca-b57a-d844e533ea99"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2a02a343-8ee4-48f4-a27b-38177855be7b"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d42bb618-1497-41cb-aaf8-0ed2122319cd"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c55e2e7a-ba58-4558-91f8-20a605bd66f0"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d9863808-95a8-4979-a426-f166986eceda"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f23b3f4e-b6e2-42c8-94bc-b1d13636e7ee"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/15ec9c8a-5d23-46ae-b054-3a7bd1209719"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5cc01286-ee31-481e-b02a-f72c082602c0"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/05f1a36f-69f0-4082-908e-35e46c7bc1a1"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/627ec3bf-839f-4890-8925-c40b9e3ee007"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d07c37df-3d9c-45bd-8083-117cf317f8c6"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5c446b93-056e-4135-bc55-1532c9bf4780"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/facff9fc-3689-4f63-a4f7-bb0569db6e4a"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/49743088-9390-484b-b485-9bdf2435cd7a"
+  },
+  "level": 4,
+  "links": {
+    "key": "1djbm0l.26",
+    "files": [
+      {
+        "slug": "quick-stab",
+        "referenceId": "019f9e10-2b02-7609-850f-d94ace9f42c2",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "thrust",
+        "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "wado-ichimonji-single-sword-iai",
+        "referenceId": "01a1f04f-761b-735e-849b-6e8cd6e76bba",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
+  "notes": "",
+  "valor": 0,
+  "voice": "78a495fdbb39",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "duel",
+        "referenceId": "0a1e9e68-117a-5039-ab15-15b2bc225c7e",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "intimidate",
+        "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    }
+  ],
+  "traits": [
+    "Fiercely determined",
+    "stoic",
+    "honorable",
+    "directionally challenged",
+    "possesses an intimidating aura"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 300000,
+    "currency": "Beri"
+  },
+  "epithet": "Pirate Hunter",
+  "profile": {
+    "origin": "East Blue (Shimotsuki Village)",
+    "aliases": [
+      "\"Pirate Hunter\" Zoro",
+      "Roronoa Zoro"
+    ],
+    "age_note": "",
+    "heightCm": 178,
+    "weightKg": 70,
+    "birth_year": 1503
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "santoryu-three-sword-style",
+      "referenceId": "019fbf28-3f2b-7353-9b44-9b5d9056a90b",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "swordsman",
+      "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 42,
+  "equipped": {
+    "worn": {
+      "slug": "three-sword-haramaki",
+      "referenceId": "019f1535-e354-7064-bde2-af868ad92b2f",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "wado-ichimonji",
+      "referenceId": "244b5bb4-b2eb-5ef1-af92-7621b1d0a357",
+      "fileTypeSlug": "ego"
+    },
+    "offhand": {
+      "slug": "steel-katana-left-hand",
+      "referenceId": "019f0aee-f9ac-7db0-b07e-af139ad8368c",
+      "fileTypeSlug": "equipment"
+    },
+    "accessories": [
+      {
+        "slug": "steel-katana-right-hand",
+        "referenceId": "019f0aee-f3f4-77d0-9f11-810999aac865",
+        "fileTypeSlug": "equipment"
+      }
+    ]
+  },
+  "keywords": [
+    "pirate-hunter",
+    "swordsman"
+  ],
+  "npc_type": "normal",
+  "crew_role": [
+    "First Mate",
+    "Fighter"
+  ],
+  "inventory": [
+    {
+      "key": "wado-ichimonji",
+      "item": {
+        "slug": "wado-ichimonji",
+        "referenceId": "244b5bb4-b2eb-5ef1-af92-7621b1d0a357",
+        "fileTypeSlug": "ego"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "steel-katana-left-hand",
+        "referenceId": "019f0aee-f9ac-7db0-b07e-af139ad8368c",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "steel-katana-right-hand",
+        "referenceId": "019f0aee-f3f4-77d0-9f11-810999aac865",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "three-sword-haramaki",
+        "referenceId": "019f1535-e354-7064-bde2-af868ad92b2f",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Zoro is serving Helmeppo's sentence in the Shell Town training yard: no food, and freedom if he survives the month. No execution is set. A girl from the restaurant, Rika, keeps watching him from the yard wall. He means to survive and resume his search for Dracule Mihawk.",
+  "appearance": "Zoro is a muscular young man with short, spiky green hair. He wears three identical gold teardrop earrings in his left ear. He typically wears a plain white shirt, dark green trousers, and black boots, with a traditional green haramaki (belly band) around his waist holding his three swords. A dark green bandana is tied around his left bicep.",
+  "attributes": {
+    "guts": 6,
+    "mind": 2,
+    "spirit": 7,
+    "agility": 8,
+    "strength": 11
+  },
+  "background": "Zoro grew up relentlessly training at a sword dojo. He developed a fierce rivalry with the master's daughter, Kuina, making a vow that one of them would become the world's greatest swordsman. After Kuina's tragic death, Zoro took her blade, the Wado Ichimonji, and developed his Three-Sword Style. He recently left his village to find Mihawk but quickly got lost, becoming a bounty hunter by necessity to survive.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "equipment": {
+        "slug": "wado-ichimonji",
+        "referenceId": "244b5bb4-b2eb-5ef1-af92-7621b1d0a357",
+        "fileTypeSlug": "ego"
+      },
+      "technique": {
+        "slug": "oni-giri",
+        "referenceId": "019f0018-8117-75d8-b481-4a6e39ba3ad4",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    },
+    {
+      "equipment": {
+        "slug": "wado-ichimonji",
+        "referenceId": "244b5bb4-b2eb-5ef1-af92-7621b1d0a357",
+        "fileTypeSlug": "ego"
+      },
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    },
+    {
+      "equipment": {
+        "slug": "wado-ichimonji",
+        "referenceId": "244b5bb4-b2eb-5ef1-af92-7621b1d0a357",
+        "fileTypeSlug": "ego"
+      },
+      "technique": {
+        "slug": "nitoryu-taki-nashi",
+        "referenceId": "019f0018-9f2a-72c0-89b1-c8f1ff193c22",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "equipment": {
+        "slug": "wado-ichimonji",
+        "referenceId": "244b5bb4-b2eb-5ef1-af92-7621b1d0a357",
+        "fileTypeSlug": "ego"
+      },
+      "technique": {
+        "slug": "tatsu-maki",
+        "referenceId": "019f0018-8cb2-7178-9cb5-c11ce33a7c20",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "Roronoa Zoro is a feared bounty hunter working the East Blue. A master swordsman and creator of the Three-Sword Style, he wields a katana in each hand and a third gripped in his mouth. He hunts pirates strictly to pay for his food and blade upkeep while searching for Dracule Mihawk.",
+  "factionTies": [],
+  "gear_status": {
+    "wado-ichimonji": {
+      "item": "ego/wado-ichimonji",
+      "attunement": "accepted",
+      "functional": true,
+      "nullified_turns": 0,
+      "synchronization": 3
+    }
+  },
+  "image_brief": {
+    "portrait_prompt": "A muscular swordsman with short cropped green hair and three gold earrings in his left ear. Plain white shirt, dark green haramaki at his waist, black bandana tied around his left bicep. Expression of intense, unwavering resolve — sharp piercing eyes, cold disciplined gaze. Three-quarter view, chest-up, camera slightly below eye level. High-end cinematic anime, bold black lineart, polished cel-shading, dramatic directional key light, deep shadows, strong rim light, a rough port-town backdrop at dusk, dark-fantasy pirate aesthetic."
+  },
+  "personality": "Zoro is stern, serious, and aloof. Despite his terrifying reputation as a bloodthirsty demon, he is deeply honorable and possesses a strong moral compass. He is fiercely competitive and willing to endure unimaginable pain to achieve his goals. He has a terrible sense of direction, capable of getting lost on a straight path, and spends his free time sleeping or drinking.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "crew",
+  "canon_status": "canon",
+  "relationships": [
+    {
+      "bond": "The restaurant girl and the prisoner she watches from the wall",
+      "fear": 0,
+      "name": "Rika",
+      "trust": 1,
+      "person": {
+        "slug": "rika",
+        "referenceId": "019fae64-58f5-7079-8f89-6a562dbefd75",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Zoro has noticed the restaurant girl watching him from the yard wall, where the guards cannot see her. What she wants, he does not know yet.",
+      "history": [
+        "Rika has hung around the training yard wall while Zoro is tied to the post."
+      ],
+      "respect": 2,
+      "affection": 1,
+      "obligation": 0
+    },
+    {
+      "bond": "Former bounty-hunting partner",
+      "fear": 0,
+      "name": "Johnny",
+      "trust": 3,
+      "person": {
+        "slug": "johnny",
+        "referenceId": "019fae64-58f5-7079-8f89-5a547f8b64ba",
+        "fileTypeSlug": "character"
+      },
+      "status": "distant",
+      "current": "Johnny is loud, soft-hearted and loyal past good sense. Zoro trusts him to mean well, and not much further than that in a real fight.",
+      "history": [
+        "Worked bounties together in East Blue for a time."
+      ],
+      "respect": 2,
+      "affection": 2,
+      "obligation": 1
+    },
+    {
+      "bond": "Former bounty-hunting partner",
+      "fear": 0,
+      "name": "Yosaku",
+      "trust": 3,
+      "person": {
+        "slug": "yosaku",
+        "referenceId": "019fae64-58f5-7079-8f89-7bb86ebdcc6a",
+        "fileTypeSlug": "character"
+      },
+      "status": "distant",
+      "current": "Yosaku believes whatever he is told and stands by his friends anyway. Zoro finds him tiring and has never doubted his heart.",
+      "history": [
+        "Worked bounties together in East Blue for a time."
+      ],
+      "respect": 2,
+      "affection": 2,
+      "obligation": 1
+    }
+  ],
+  "speech_manner": "Zoro speaks bluntly and gruffly. When fighting seriously, he unties the green bandana from his arm and ties it around his head. With a sword in his mouth, his speech becomes muffled but deeply intimidating.",
+  "condition_note": "Hale, hard-muscled, and perpetually lost.",
+  "source_mastery": [
+    {
+      "tier": 1,
+      "source": {
+        "slug": "santoryu-three-sword-style",
+        "referenceId": "019fbf28-3f2b-7353-9b44-9b5d9056a90b",
+        "fileTypeSlug": "kit"
+      },
+      "unlocked_day": "1",
+      "milestone_note": "Three-Sword Style is his own — the style he built around his oath to Kuina. Tier 2 milestone (invent and name a new cut) not yet earned."
+    },
+    {
+      "tier": 1,
+      "source": {
+        "slug": "swordsman",
+        "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 7: tier 1), 3 Dec 2026."
+    }
+  ],
+  "conversion_notes": "",
+  "dream_milestones": [
+    {
+      "key": "cut-steel",
+      "done": false,
+      "step": "Cut steel with a sword"
+    },
+    {
+      "key": "beat-a-master-swordsman",
+      "done": false,
+      "step": "Defeat a master swordsman who taught him something new"
+    },
+    {
+      "key": "beat-mihawk",
+      "done": false,
+      "step": "Defeat Dracule Mihawk"
+    }
+  ],
+  "equipment_effect": {
+    "source_key": "019f1535-e354-7064-bde2-af868ad92b2f",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "three-sword-haramaki",
+      "referenceId": "019f1535-e354-7064-bde2-af868ad92b2f",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "secondaryFaction": {
+    "slug": "straw-hat-pirates",
+    "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+    "fileTypeSlug": "faction"
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "personal_attachment": "He holds a deep reverence for his swords, particularly the Wado Ichimonji. He is currently completely independent and fiercely self-reliant.",
+  "operationAvailability": "available"
+}

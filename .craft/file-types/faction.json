@@ -1,0 +1,5675 @@
+{
+  "fileTypeId": "01a18653-746d-7c2c-98a8-ea088eb682fd",
+  "slug": "faction",
+  "name": "Faction",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "f49905bd-12c1-4ad6-0871-d3206f4b87fc",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "log": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "enum": [
+                "card",
+                "order",
+                "relation",
+                "roster",
+                "resource",
+                "note"
+              ],
+              "type": "string",
+              "title": "Kind"
+            },
+            "turn": {
+              "type": "number",
+              "title": "Turn"
+            },
+            "entry": {
+              "type": "string",
+              "title": "Entry"
+            }
+          }
+        },
+        "title": "Log",
+        "description": "What this faction has actually DONE, newest last, updated whenever it plays a card or method, resolves an order, gains or loses an officer, or shifts a relation. Distinct from `orders`, which is a live queue and empties as things resolve — this is the history that survives. Cap 12; consolidate the oldest three into one summary line when exceeded."
+      },
+      "boss": {
+        "type": "string",
+        "title": "Boss",
+        "reference": {
+          "targets": [
+            {
+              "fileTypeSlug": "character"
+            },
+            {
+              "fileTypeSlug": "npc"
+            }
+          ]
+        },
+        "description": "The decision-maker. Orders are written as this person's quoted words."
+      },
+      "goal": {
+        "type": "string",
+        "title": "Goal",
+        "format": "textarea"
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "seat": {
+        "type": "string",
+        "title": "Base of Operations",
+        "reference": {
+          "targets": [
+            {
+              "fileTypeSlug": "location"
+            },
+            {
+              "fileTypeSlug": "ship-compartment"
+            },
+            {
+              "fileTypeSlug": "ship"
+            }
+          ]
+        }
+      },
+      "goals": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "goal": {
+              "type": "string",
+              "title": "Goal"
+            },
+            "status": {
+              "enum": [
+                "active",
+                "paused",
+                "achieved",
+                "failed"
+              ],
+              "type": "string",
+              "default": "active"
+            },
+            "priority": {
+              "enum": [
+                "primary",
+                "high",
+                "normal",
+                "low"
+              ],
+              "type": "string",
+              "default": "normal"
+            }
+          }
+        },
+        "title": "Active goals"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "notes": {
+        "type": "string",
+        "title": "Notes",
+        "format": "textarea",
+        "description": "Authoring/history/provenance only. Current faction behavior is determined from status, purpose, goals, knowledge, resources, roster, relations, methods, plans and exact actor state; never recover retired card/pulse mechanics from notes."
+      },
+      "ships": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "ship"
+        },
+        "title": "Ships & Fleet",
+        "description": "Vessels and ships belonging to or operated by this faction."
+      },
+      "emblem": {
+        "type": "string",
+        "title": "Jolly Roger / crest",
+        "format": "textarea",
+        "description": "The faction's jolly roger, crest or insignia: shapes, colours, where it is shown (flag, sail, banner, carved stone). Marked '(designed, not canon)' when canon shows none."
+      },
+      "region": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "East Blue",
+            "West Blue",
+            "North Blue",
+            "South Blue",
+            "Paradise",
+            "New World",
+            "Red Line",
+            "Fish-Man Island",
+            "Sky",
+            "Calm Belt",
+            "Nomadic",
+            "Global"
+          ],
+          "type": "string"
+        },
+        "title": "Region(s)",
+        "description": "Where this faction actually operates — used to decide whether it resolves in full or drifts at one line during the world turn. Multiple values are fine. 'Global' means it is never off-screen (Marines, World Government, Revolutionary Army). 'Nomadic' means it has no fixed sea and its seat moves — check the seat instead."
+      },
+      "roster": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "member": {
+              "type": "string",
+              "title": "Member",
+              "reference": {
+                "targets": [
+                  {
+                    "fileTypeSlug": "character"
+                  },
+                  {
+                    "fileTypeSlug": "npc"
+                  }
+                ]
+              }
+            },
+            "status": {
+              "enum": [
+                "",
+                "available",
+                "deployed",
+                "neutralized",
+                "dead",
+                "defected",
+                "captured",
+                "seconded"
+              ],
+              "type": "string",
+              "title": "Status override",
+              "default": "",
+              "description": "Optional override. LEAVE EMPTY (the default) and this member's condition is inherited from their character's operationAvailability — the normal case. Set a value only for a duty state true of THIS faction alone: deployed, or seconded. An empty string means inherit."
+            },
+            "codename": {
+              "type": "string",
+              "title": "Codename",
+              "description": "What THIS faction calls them — an alias that only exists inside this organisation (Mr. 0, Miss All-Sunday, Falcon Commander). Leave empty when the faction just uses their name; an empty codename is the normal case and a filled one should mean something."
+            }
+          }
+        },
+        "title": "Roster",
+        "description": "Persistent people associated with this faction; deployment is fiction, not a resource income engine."
+      },
+      "status": {
+        "enum": [
+          "active",
+          "not_formed",
+          "remnant",
+          "disbanded",
+          "destroyed"
+        ],
+        "type": "string",
+        "title": "Status",
+        "default": "active",
+        "description": "Does this faction EXIST and operate right now? Separate from threatLevel, which measures how dangerous it is when it does. active = operating. not_formed = will exist later in the timeline; nothing on the board yet. remnant = broken, but survivors still carry the name and can act in a reduced way. disbanded = ended by its own choice; members alive and serving elsewhere. destroyed = ended by force. Only `active` and `remnant` factions may act in the world turn."
+      },
+      "history": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "day": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1
+            },
+            "kind": {
+              "enum": [
+                "plan",
+                "relation",
+                "roster",
+                "resource",
+                "status",
+                "other"
+              ],
+              "type": "string"
+            },
+            "entry": {
+              "type": "string"
+            }
+          }
+        },
+        "title": "World history"
+      },
+      "part_of": {
+        "type": "string",
+        "title": "Part Of",
+        "referencedFileTypeSlug": "faction"
+      },
+      "purpose": {
+        "type": "string",
+        "title": "Purpose",
+        "format": "textarea",
+        "description": "What the organisation ultimately wants. Not a player-facing objective."
+      },
+      "flagship": {
+        "type": "string",
+        "title": "Flagship",
+        "description": "The flagship or primary vessel of this faction.",
+        "referencedFileTypeSlug": "ship"
+      },
+      "monsters": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "monster"
+        },
+        "title": "Monster Members",
+        "description": "Monster templates associated with this faction. These are available as faction-specific opponents; inclusion in a scene still depends on who is actually present."
+      },
+      "knowledge": {
+        "type": "string",
+        "title": "What the faction knows",
+        "format": "textarea",
+        "description": "Bounded organisational knowledge. Read exact Character for individual knowledge."
+      },
+      "locations": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "reference": {
+            "targets": [
+              {
+                "fileTypeSlug": "location"
+              },
+              {
+                "fileTypeSlug": "ship-compartment"
+              },
+              {
+                "fileTypeSlug": "ship"
+              }
+            ]
+          }
+        },
+        "title": "Places it operates",
+        "description": "Places where this faction is active: bases, territories and the ships or decks it works from."
+      },
+      "prisoners": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "slug": {
+              "type": "string"
+            },
+            "held_at": {
+              "type": "string"
+            },
+            "taken_turn": {
+              "type": "number"
+            }
+          }
+        },
+        "title": "Prisoners",
+        "description": "Who this faction holds. The holder's file owns custody; the captive's own faction tracks status: captured. Freed only by resolution — an order, a trade, an escape scene."
+      },
+      "relations": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "note": {
+              "type": "string",
+              "title": "Why",
+              "description": "One line: what this stance is actually about."
+            },
+            "stance": {
+              "enum": [
+                "allied",
+                "patron",
+                "vassal",
+                "friendly",
+                "neutral",
+                "wary",
+                "rival",
+                "hostile",
+                "at_war",
+                "unaware"
+              ],
+              "type": "string",
+              "title": "Stance"
+            },
+            "faction": {
+              "type": "string",
+              "title": "Faction",
+              "referencedFileTypeSlug": "faction"
+            },
+            "since_turn": {
+              "type": "number",
+              "title": "Since turn"
+            },
+            "last_shift_turn": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "title": "Last shift",
+              "default": null
+            }
+          }
+        },
+        "title": "Relations",
+        "description": "How THIS faction regards other factions. Directional and asymmetric on purpose — Bellamy reveres the Donquixote Family; the Donquixote Family has not heard of Bellamy. A stance here is a standing reason to act: boss moves draw their targets from rival, hostile and at_war rows before reaching for the player. Rows are CREATED AND SHIFTED IN PLAY, not just authored."
+      },
+      "seat_note": {
+        "type": "string",
+        "title": "Seat or vessel",
+        "description": ""
+      },
+      "_bossImage": {
+        "type": "object",
+        "title": "Boss Image",
+        "expression": "load($self.boss)?.image ?? null",
+        "description": "Computed image object of the boss character for top-aligned portrait framing."
+      },
+      "leadership": {
+        "type": "string",
+        "title": "Leadership",
+        "format": "textarea"
+      },
+      "reputation": {
+        "type": "string",
+        "title": "Public reputation",
+        "format": "textarea"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "threatLevel": {
+        "enum": [
+          "Dormant",
+          "Emerging",
+          "Developing",
+          "Escalating",
+          "Critical",
+          "Crisis"
+        ],
+        "type": "string",
+        "title": "Threat Level"
+      },
+      "currentGoals": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Current Goals"
+      },
+      "threat_level": {
+        "enum": [
+          "Dormant",
+          "Emerging",
+          "Developing",
+          "Escalating",
+          "Critical",
+          "Crisis"
+        ],
+        "type": "string",
+        "title": "Threat level"
+      },
+      "whatTheyKnow": {
+        "type": "string",
+        "title": "What They Know",
+        "format": "textarea"
+      },
+      "resource_beri": {
+        "type": "number",
+        "title": "Resources: Beri",
+        "default": 0,
+        "minimum": 0,
+        "description": "The faction's shared purse in Beri. For the player's crew: only the Loot, Shop and Ship Project scripts change it."
+      },
+      "resource_stash": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "item": {
+              "type": "string",
+              "reference": {
+                "targets": [
+                  {
+                    "fileTypeSlug": "equipment"
+                  }
+                ]
+              }
+            },
+            "quantity": {
+              "type": "number",
+              "default": 1,
+              "minimum": 0
+            }
+          }
+        },
+        "title": "Resources: Stash",
+        "description": "Gear held in common, not yet given to anyone."
+      },
+      "authoring_notes": {
+        "type": "string",
+        "title": "Authoring / migration history",
+        "format": "textarea",
+        "description": "Preserved legacy strategy/card/pulse information for provenance only. Never use as live mechanics or omniscient faction intent."
+      },
+      "resource_ledger": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "day": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "key": {
+              "type": "string"
+            },
+            "beri": {
+              "type": "number"
+            },
+            "entry": {
+              "type": "string"
+            }
+          }
+        },
+        "title": "Resources: Ledger",
+        "description": "The last 20 money events, newest first."
+      },
+      "treasury_closed": {
+        "type": "boolean",
+        "title": "Treasury closed to members",
+        "default": false,
+        "description": "On = only this Faction's boss spends its treasury; a member aboard one of its ships pays from their own money. For organisations and great crews (the Marines, an Emperor's crew). Read by Shop."
+      },
+      "outsider_posture": {
+        "type": "string",
+        "title": "Typical posture toward unknown outsiders",
+        "format": "textarea",
+        "description": "General first-contact tendency, never a fixed attitude toward the player. Live relationships and evidence override it."
+      },
+      "publicReputation": {
+        "type": "string",
+        "title": "Public Reputation",
+        "format": "textarea"
+      },
+      "posture_to_player": {
+        "type": "string",
+        "title": "Posture to Player",
+        "format": "textarea"
+      },
+      "formation_condition": {
+        "type": "string",
+        "title": "Formation condition",
+        "format": "textarea",
+        "description": "For not_formed factions: what must become true before this organisation actually exists."
+      },
+      "leadershipStructure": {
+        "type": "string",
+        "title": "Leadership Structure",
+        "format": "textarea"
+      },
+      "resource_devil_fruits": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "title": "Fruit ID"
+            },
+            "name": {
+              "type": "string"
+            },
+            "found_at": {
+              "type": "string"
+            },
+            "found_day": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "fruit_type": {
+              "enum": [
+                "paramecia",
+                "zoan",
+                "logia",
+                "unknown"
+              ],
+              "type": "string"
+            }
+          }
+        },
+        "title": "Resources: Devil Fruits",
+        "description": "Uneaten fruits the faction holds. Unknown until someone eats one."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": null,
+          "subtitle": null,
+          "className": "rounded-xl overflow-hidden pointer-events-none",
+          "aspectRatio": "square"
+        },
+        "visible": {
+          "neq": "destroyed",
+          "$state": "/status"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "w-full min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-frame",
+          "cmd-bar",
+          "threat-banners-stack",
+          "tabs-card",
+          "details-card"
+        ]
+      },
+      "tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "⚑︎ Command",
+              "value": "command"
+            },
+            {
+              "label": "⚔︎ Forces",
+              "value": "people"
+            },
+            {
+              "label": "฿ Resources",
+              "value": "resources"
+            },
+            {
+              "label": "⚖︎ Diplomacy",
+              "value": "social"
+            }
+          ],
+          "bgColor": "transparent",
+          "className": "w-full relative z-10 pt-7 pb-3 px-7",
+          "defaultValue": "command"
+        },
+        "children": [
+          "command-tab",
+          "people",
+          "resources",
+          "social"
+        ]
+      },
+      "cf-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "cmd-row"
+        ]
+      },
+      "cf-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "cf-top-img",
+          "cf-plate"
+        ]
+      },
+      "df-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "details-fold"
+        ]
+      },
+      "df-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "df-top-img",
+          "df-plate"
+        ]
+      },
+      "hd-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "hero-wrap"
+        ]
+      },
+      "hd-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top-img",
+          "hd-plate"
+        ]
+      },
+      "people": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "people-head",
+          "roster-section",
+          "ships-section",
+          "monsters-section",
+          "prisoners-section"
+        ]
+      },
+      "social": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "social-head",
+          "parent-section",
+          "knowledge-section",
+          "relations-section"
+        ]
+      },
+      "cmd-bar": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "cf-top",
+          "cf-mid",
+          "cf-bottom"
+        ]
+      },
+      "cmd-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "align": "stretch",
+          "direction": "horizontal"
+        },
+        "children": [
+          "boss-col",
+          "cmd-info-col"
+        ]
+      },
+      "details": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "details-head",
+          "setup-card-wrap",
+          "log-section",
+          "history-section",
+          "notes-section",
+          "authoring_notes-section",
+          "legacy-fold"
+        ]
+      },
+      "pk-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "relative",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "pk-tabbar",
+          "tabs"
+        ]
+      },
+      "boss-box": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "justify": "center",
+          "className": "relative w-24 h-24 mx-auto overflow-hidden",
+          "direction": "vertical"
+        },
+        "children": [
+          "boss-photo",
+          "boss-grid",
+          "boss-mask",
+          "boss-empty"
+        ]
+      },
+      "boss-col": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "bgColor": "#16120e",
+          "className": "w-36 shrink-0 rounded-xl p-3 border border-amber-400/30 shadow-[0_8px_24px_rgba(0,0,0,0.35)]",
+          "direction": "vertical"
+        },
+        "children": [
+          "boss-tag",
+          "boss-box",
+          "boss-name-ref"
+        ]
+      },
+      "boss-tag": {
+        "type": "Text",
+        "props": {
+          "text": "Decision-maker",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold text-center"
+        },
+        "children": []
+      },
+      "cf-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "cf-title"
+        ]
+      },
+      "cf-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Command",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "df-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "df-title"
+        ]
+      },
+      "df-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Details",
+          "color": "#2a2d33",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "hd-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top",
+          "hd-mid",
+          "hd-bottom"
+        ]
+      },
+      "hd-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-title"
+        ]
+      },
+      "hd-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Faction",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "boss-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$state": "/boss"
+            }
+          ],
+          "label": null,
+          "columns": 1,
+          "className": "opacity-0 relative z-10",
+          "emptyState": "+",
+          "addNewVariant": "inline",
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ],
+          "titlePosition": "hidden",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "boss-mask": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1c06622a-32cd-4e29-9612-4dc9a39b91f6",
+          "className": "absolute inset-0 z-0 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "visible": {
+          "$state": "/boss"
+        },
+        "children": []
+      },
+      "cf-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "df-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hd-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hero-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "hero-destroyed",
+          "hero-title-block",
+          "hero-top-right-badges",
+          "hero-bottom-left-badges"
+        ]
+      },
+      "log-table": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/log"
+          },
+          "label": null,
+          "columns": [
+            {
+              "type": "number",
+              "field": "turn",
+              "label": "Turn"
+            },
+            {
+              "field": "kind",
+              "label": "Kind"
+            },
+            {
+              "field": "entry",
+              "label": "What they did"
+            }
+          ],
+          "emptyText": "No activity recorded yet."
+        },
+        "children": []
+      },
+      "pk-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-tabbar": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e5dbb2f-f5f8-43e3-be4f-f0e00aa5ea48",
+          "className": "absolute inset-x-0 top-0 h-16 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "resources": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "resources-head",
+          "res-beri-section",
+          "res-stash-section",
+          "res-fruits-section",
+          "res-ledger-section"
+        ]
+      },
+      "tabs-card": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "pk-wrap",
+          "pk-bottom"
+        ]
+      },
+      "boss-empty": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/23d2291c-0419-4caf-bd51-8a076af3fd07",
+          "className": "absolute inset-0 z-0 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "visible": {
+          "not": true,
+          "$state": "/boss"
+        },
+        "children": []
+      },
+      "boss-field": {
+        "type": "Select",
+        "props": {
+          "label": "Decision-maker (Boss)",
+          "value": {
+            "$state": "/boss"
+          },
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ]
+        },
+        "children": []
+      },
+      "boss-photo": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/boss"
+        },
+        "children": [
+          "boss-photo-img"
+        ]
+      },
+      "cf-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "df-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/83556819-4c24-4a19-8f25-536956a74eb4",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hd-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "notes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/notes"
+          }
+        },
+        "children": []
+      },
+      "roster-row": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "rounded": "lg",
+          "className": "rounded-xl border-l-2 border-l-amber-500/50"
+        },
+        "children": [
+          "roster-row-inner"
+        ]
+      },
+      "seat-field": {
+        "type": "Select",
+        "props": {
+          "label": "Headquarters (Main base)",
+          "value": {
+            "$state": "/seat"
+          },
+          "fileTypeSlugs": [
+            "location",
+            "ship-compartment",
+            "ship"
+          ]
+        },
+        "children": []
+      },
+      "setup-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "setup-card-gl",
+          "setup-grid",
+          "seat_note-edit"
+        ]
+      },
+      "setup-grid": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "grid grid-cols-1 @md/entries:grid-cols-2 gap-4",
+          "direction": "vertical"
+        },
+        "children": [
+          "status-field",
+          "threatLevel-field",
+          "boss-field",
+          "flagship-field",
+          "seat-field"
+        ]
+      },
+      "ships-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/ships"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "No vessels in fleet.",
+          "fileTypeSlug": "ship",
+          "addNewVariant": "aside",
+          "titlePosition": "bottom",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "command-tab": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "status-banners-stack",
+          "formation_condition-section",
+          "goal-frames-stack",
+          "goals-section",
+          "profile-grid-wrap",
+          "seat-card-section",
+          "operating-places"
+        ]
+      },
+      "emblem-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/emblem"
+          },
+          "color": "#f1e6cf",
+          "variant": "body"
+        },
+        "visible": {
+          "$state": "/emblem"
+        },
+        "children": []
+      },
+      "goals-table": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/goals"
+          },
+          "label": null,
+          "columns": [
+            {
+              "field": "goal",
+              "label": "Objective"
+            },
+            {
+              "field": "priority",
+              "label": "Priority"
+            },
+            {
+              "field": "status",
+              "label": "Status"
+            }
+          ],
+          "emptyText": "No tracked goals recorded."
+        },
+        "children": []
+      },
+      "legacy-fold": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Alternate & mirrored legacy fields",
+          "className": "rounded-xl",
+          "defaultOpen": false
+        },
+        "children": [
+          "legacy-fields"
+        ]
+      },
+      "log-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "log-section-gl",
+          "log-table"
+        ]
+      },
+      "parent-card": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$state": "/part_of"
+            }
+          ],
+          "label": null,
+          "columns": 2,
+          "showAddNew": false,
+          "fileTypeSlug": "faction",
+          "titlePosition": "bottom",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "visible": {
+          "$state": "/part_of"
+        },
+        "children": []
+      },
+      "people-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "mb-1 pb-3 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "people-head-kicker",
+          "people-head-sub"
+        ]
+      },
+      "roster-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/roster"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "No members on roster.",
+          "addNewVariant": "aside",
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ],
+          "titlePosition": "bottom",
+          "metadataFields": [
+            {
+              "name": "codename",
+              "type": "string",
+              "label": "Codename"
+            },
+            {
+              "name": "status",
+              "type": "string",
+              "label": "Status"
+            }
+          ],
+          "referenceField": "member",
+          "imageAspectRatio": "square",
+          "metadataPosition": "below",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "roster-list": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/roster"
+        },
+        "children": [
+          "roster-row"
+        ]
+      },
+      "seg-empty-2": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(255,255,255,0.08)",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-empty-3": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(255,255,255,0.08)",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-empty-4": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(255,255,255,0.08)",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-empty-5": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(255,255,255,0.08)",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-empty-6": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(255,255,255,0.08)",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "social-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "mb-1 pb-3 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "social-head-kicker",
+          "social-head-sub"
+        ]
+      },
+      "cmd-info-col": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "justify": "between",
+          "className": "w-3/5 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "cmd-region-block",
+          "cmd-seat-block"
+        ]
+      },
+      "cmd-seat-val": {
+        "type": "ReferenceValue",
+        "props": {
+          "color": "#f1e6cf",
+          "field": "$name",
+          "source": {
+            "$state": "/seat"
+          },
+          "className": "text-xs font-semibold shrink-0",
+          "fileTypeSlugs": [
+            "location",
+            "ship-compartment",
+            "ship"
+          ]
+        },
+        "children": []
+      },
+      "details-card": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "df-top",
+          "df-mid",
+          "df-bottom"
+        ]
+      },
+      "details-fold": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Show details",
+          "defaultOpen": false
+        },
+        "children": [
+          "details"
+        ]
+      },
+      "details-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "mb-1 pb-3 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "details-head-kicker",
+          "details-head-sub"
+        ]
+      },
+      "emblem-label": {
+        "type": "Text",
+        "props": {
+          "text": "Jolly Roger / crest",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "visible": {
+          "$state": "/emblem"
+        },
+        "children": []
+      },
+      "goal-low-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9ce4019c-f7a7-41a8-bda9-0a2916df9cce",
+          "className": "px-8 py-1.5",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "goal-low-kicker",
+          "goal-low-text"
+        ]
+      },
+      "goal-low-top": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b92dda42-55e1-409c-91c5-7f62cf4fd496",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "goal-mid-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bae5e133-bed5-440b-a8e5-7a978e3c136e",
+          "className": "px-8 py-1.5",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "goal-mid-kicker",
+          "goal-mid-text"
+        ]
+      },
+      "goal-mid-top": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/37d07430-1c15-41b4-bd64-1da3fc2b0b3d",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "profile-grid": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "grid grid-cols-1 @md/entries:grid-cols-2 gap-4",
+          "direction": "vertical"
+        },
+        "children": [
+          "profile-col-left",
+          "profile-col-right"
+        ]
+      },
+      "purpose-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/purpose"
+          }
+        },
+        "children": []
+      },
+      "res-beri-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "res-beri-symbol",
+          "res-beri-value",
+          "res-beri-label"
+        ]
+      },
+      "res-fruit-at": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "found_at"
+          },
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "res-fruit-id": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$item": "id"
+          },
+          "variant": "outline"
+        },
+        "visible": {
+          "$item": "id"
+        }
+      },
+      "seg-crisis-1": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#a855f7",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-crisis-2": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#c084fc",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-crisis-3": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#d946ef",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-crisis-4": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#e879f9",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-crisis-5": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#f0abfc",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-crisis-6": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#fae8ff",
+          "className": "h-2 rounded-full shadow-[0_0_12px_rgba(255,255,255,0.2)]",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "status-field": {
+        "type": "Select",
+        "props": {
+          "label": "Operational status",
+          "value": {
+            "$state": "/status"
+          },
+          "options": [
+            {
+              "label": "Active",
+              "value": "active"
+            },
+            {
+              "label": "Not Formed",
+              "value": "not_formed"
+            },
+            {
+              "label": "Remnant",
+              "value": "remnant"
+            },
+            {
+              "label": "Disbanded",
+              "value": "disbanded"
+            },
+            {
+              "label": "Destroyed",
+              "value": "destroyed"
+            }
+          ]
+        },
+        "children": []
+      },
+      "boss-name-ref": {
+        "type": "ReferenceValue",
+        "props": {
+          "color": "#f1e6cf",
+          "field": "$name",
+          "source": {
+            "$state": "/boss"
+          },
+          "className": "text-center text-xs font-semibold truncate w-full",
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ]
+        },
+        "visible": {
+          "$state": "/boss"
+        },
+        "children": []
+      },
+      "cmd-seat-dots": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d327de88-6b29-4ca8-8f0b-04f08ae18e4d",
+          "className": "flex-1 min-w-0 h-0.5",
+          "direction": "vertical",
+          "bgImageFit": "tile-x"
+        },
+        "children": []
+      },
+      "goal-high-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3bfd957d-c72f-4fb3-b24d-1ab82a5c3650",
+          "className": "px-8 py-1.5",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "goal-high-kicker",
+          "goal-high-text"
+        ]
+      },
+      "goal-high-top": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/eaa7b72e-8b13-4837-94c8-eda1a101e7cf",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "goal-low-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#e8e0d4",
+          "content": {
+            "$state": "/goal"
+          }
+        },
+        "children": []
+      },
+      "goal-mid-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#f1e6cf",
+          "content": {
+            "$state": "/goal"
+          }
+        },
+        "children": []
+      },
+      "goals-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "goals-section-gl",
+          "goals-table"
+        ]
+      },
+      "history-table": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/history"
+          },
+          "label": null,
+          "columns": [
+            {
+              "type": "number",
+              "field": "day",
+              "label": "Day"
+            },
+            {
+              "field": "kind",
+              "label": "Kind"
+            },
+            {
+              "field": "entry",
+              "label": "Entry"
+            }
+          ],
+          "emptyText": "No dated world history recorded."
+        },
+        "children": []
+      },
+      "legacy-fields": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "purpose-section",
+          "currentGoals-section",
+          "leadershipStructure-section",
+          "publicReputation-section",
+          "posture_to_player-section",
+          "whatTheyKnow-section",
+          "threat_level-field"
+        ]
+      },
+      "notes-section": {
+        "type": "Collapsible",
+        "props": {
+          "title": "GM / author audit notes",
+          "className": "rounded-xl",
+          "defaultOpen": false
+        },
+        "children": [
+          "notes-text"
+        ]
+      },
+      "part_of-field": {
+        "type": "Select",
+        "props": {
+          "label": "Parent faction (Part of)",
+          "value": {
+            "$state": "/part_of"
+          },
+          "fileTypeSlug": "faction"
+        },
+        "children": []
+      },
+      "region-badges": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/region"
+          },
+          "options": [
+            "East Blue",
+            "West Blue",
+            "North Blue",
+            "South Blue",
+            "Paradise",
+            "New World",
+            "Red Line",
+            "Fish-Man Island",
+            "Sky",
+            "Calm Belt",
+            "Nomadic",
+            "Global"
+          ],
+          "variant": "secondary"
+        },
+        "children": []
+      },
+      "rel-dir-label": {
+        "type": "Text",
+        "props": {
+          "text": "Standing stance toward target",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "relation-card": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$item": "faction"
+            }
+          ],
+          "label": null,
+          "columns": 1,
+          "showAddNew": false,
+          "fileTypeSlug": "faction",
+          "titlePosition": "bottom",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden"
+        },
+        "children": []
+      },
+      "relation-note": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "note"
+          }
+        },
+        "children": []
+      },
+      "relations-row": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "rounded": "lg",
+          "className": "rounded-xl border-l-2 border-l-amber-500/50"
+        },
+        "children": [
+          "relation-row-inner"
+        ]
+      },
+      "res-fruit-day": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "found_day"
+          },
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "res-fruit-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "rounded-lg px-3 py-2 border-l-2 border-l-amber-500/50 bg-white/[0.03]",
+          "direction": "vertical"
+        },
+        "children": [
+          "res-fruit-top",
+          "res-fruit-meta"
+        ]
+      },
+      "res-fruit-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "direction": "horizontal"
+        },
+        "children": [
+          "res-fruit-name",
+          "res-fruit-id",
+          "res-fruit-type"
+        ]
+      },
+      "res-stash-qty": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "quantity"
+          },
+          "color": "#fcd34d",
+          "variant": "body",
+          "className": "text-sm font-semibold tabular-nums shrink-0 w-12 text-right"
+        },
+        "children": []
+      },
+      "res-stash-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "direction": "horizontal"
+        },
+        "children": [
+          "res-stash-item",
+          "res-stash-dots",
+          "res-stash-qty"
+        ]
+      },
+      "roster-member": {
+        "type": "Select",
+        "props": {
+          "label": "Member",
+          "value": {
+            "$item": "member"
+          },
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ]
+        },
+        "children": []
+      },
+      "roster-status": {
+        "type": "Select",
+        "props": {
+          "label": "Duty status override",
+          "value": {
+            "$item": "status"
+          },
+          "options": [
+            {
+              "label": "Inherit character status",
+              "value": ""
+            },
+            {
+              "label": "Available",
+              "value": "available"
+            },
+            {
+              "label": "Deployed",
+              "value": "deployed"
+            },
+            {
+              "label": "Neutralized",
+              "value": "neutralized"
+            },
+            {
+              "label": "Dead",
+              "value": "dead"
+            },
+            {
+              "label": "Defected",
+              "value": "defected"
+            },
+            {
+              "label": "Captured",
+              "value": "captured"
+            },
+            {
+              "label": "Seconded",
+              "value": "seconded"
+            }
+          ]
+        },
+        "children": []
+      },
+      "seg-dormant-1": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#6f7482",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "setup-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "setup-card-gl-text"
+        ]
+      },
+      "ships-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "ships-section-gl",
+          "ships-grid",
+          "flagship-field"
+        ]
+      },
+      "boss-photo-img": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/_bossImage"
+          },
+          "title": null,
+          "subtitle": null,
+          "className": "h-full w-full rounded-none",
+          "aspectRatio": null
+        },
+        "children": []
+      },
+      "cmd-parent-val": {
+        "type": "ReferenceValue",
+        "props": {
+          "color": "#fcd34d",
+          "field": "$name",
+          "source": {
+            "$state": "/part_of"
+          },
+          "className": "text-xs font-semibold shrink-0",
+          "fileTypeSlug": "faction"
+        },
+        "children": []
+      },
+      "cmd-seat-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "cmd-flagship-leader-row",
+          "cmd-seat-leader-row"
+        ]
+      },
+      "cmd-seat-label": {
+        "type": "Text",
+        "props": {
+          "text": "Headquarters",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-xs shrink-0"
+        },
+        "children": []
+      },
+      "flagship-field": {
+        "type": "Select",
+        "props": {
+          "label": "Flagship (Main vessel)",
+          "value": {
+            "$state": "/flagship"
+          },
+          "fileTypeSlug": "ship"
+        },
+        "children": []
+      },
+      "goal-frame-low": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "Dormant",
+              "$state": "/threatLevel"
+            },
+            {
+              "eq": "Emerging",
+              "$state": "/threatLevel"
+            }
+          ]
+        },
+        "children": [
+          "goal-low-top",
+          "goal-low-mid",
+          "goal-low-bottom"
+        ]
+      },
+      "goal-frame-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "Developing",
+              "$state": "/threatLevel"
+            },
+            {
+              "eq": "Escalating",
+              "$state": "/threatLevel"
+            }
+          ]
+        },
+        "children": [
+          "goal-mid-top",
+          "goal-mid-mid",
+          "goal-mid-bottom"
+        ]
+      },
+      "goal-high-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#f1e6cf",
+          "content": {
+            "$state": "/goal"
+          }
+        },
+        "children": []
+      },
+      "hero-destroyed": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": null,
+          "subtitle": null,
+          "className": "rounded-xl overflow-hidden grayscale pointer-events-none",
+          "aspectRatio": "square"
+        },
+        "visible": {
+          "eq": "destroyed",
+          "$state": "/status"
+        },
+        "children": []
+      },
+      "hero-seat-card": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$state": "/seat"
+            }
+          ],
+          "columns": 1,
+          "className": "h-full w-full",
+          "showAddNew": false,
+          "fileTypeSlugs": [
+            "location",
+            "ship-compartment",
+            "ship"
+          ],
+          "titlePosition": "hidden",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "hero-seat-clip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "absolute inset-0 rounded-full overflow-hidden",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-seat-card"
+        ]
+      },
+      "hero-seat-ring": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3ae2c0f3-e7f5-43c7-842e-c409151e6f16",
+          "size": "full",
+          "className": "absolute inset-0 pointer-events-none"
+        },
+        "children": []
+      },
+      "knowledge-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/knowledge"
+          }
+        },
+        "children": []
+      },
+      "log-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "log-section-gl-text"
+        ]
+      },
+      "parent-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "parent-section-gl",
+          "part_of-field",
+          "parent-card",
+          "cmd-parent-leader-row"
+        ]
+      },
+      "rel-badge-wary": {
+        "type": "Text",
+        "props": {
+          "text": "⚠︎ WARY",
+          "color": "#fde047",
+          "bgColor": "rgba(234,179,8,0.18)",
+          "variant": "caption",
+          "className": "rounded-full px-2.5 py-0.5 text-[10px] font-semibold tracking-wider uppercase"
+        },
+        "visible": {
+          "eq": "wary",
+          "$item": "stance"
+        },
+        "children": []
+      },
+      "rel-badges-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "justify-between flex-nowrap mb-1",
+          "direction": "horizontal"
+        },
+        "children": [
+          "rel-dir-label",
+          "rel-badge-at-war",
+          "rel-badge-hostile",
+          "rel-badge-rival",
+          "rel-badge-wary",
+          "rel-badge-patron",
+          "rel-badge-vassal",
+          "rel-badge-allied",
+          "rel-badge-friendly",
+          "rel-badge-neutral",
+          "rel-badge-unaware"
+        ]
+      },
+      "relations-list": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/relations"
+        },
+        "children": [
+          "relations-row"
+        ]
+      },
+      "res-beri-label": {
+        "type": "Text",
+        "props": {
+          "text": "Beri",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-xs shrink-0"
+        },
+        "children": []
+      },
+      "res-beri-value": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/resource_beri"
+          },
+          "color": "#f1e6cf",
+          "variant": "lead",
+          "className": "text-3xl font-bold tabular-nums min-w-0"
+        },
+        "children": []
+      },
+      "res-fruit-meta": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "res-fruit-day-label",
+          "res-fruit-day",
+          "res-fruit-at"
+        ]
+      },
+      "res-fruit-name": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "name"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "font-semibold min-w-0"
+        },
+        "children": []
+      },
+      "res-fruit-type": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$item": "fruit_type"
+          },
+          "variant": "secondary"
+        },
+        "children": []
+      },
+      "res-ledger-day": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "day"
+          },
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "text-xs font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "res-ledger-key": {
+        "type": "Badge",
+        "props": {
+          "text": {
+            "$item": "key"
+          },
+          "variant": "outline"
+        },
+        "children": []
+      },
+      "res-ledger-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "pb-2 border-b border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "res-ledger-top",
+          "res-ledger-entry"
+        ]
+      },
+      "res-ledger-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "res-ledger-day-label",
+          "res-ledger-day",
+          "res-ledger-key",
+          "res-ledger-amount"
+        ]
+      },
+      "res-stash-dots": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d327de88-6b29-4ca8-8f0b-04f08ae18e4d",
+          "className": "flex-1 min-w-0 h-0.5",
+          "direction": "vertical",
+          "bgImageFit": "tile-x"
+        },
+        "children": []
+      },
+      "res-stash-item": {
+        "type": "ReferenceValue",
+        "props": {
+          "color": "#f1e6cf",
+          "field": "$name",
+          "source": {
+            "$item": "item"
+          },
+          "className": "text-sm font-semibold shrink-0",
+          "fileTypeSlug": "equipment"
+        },
+        "children": []
+      },
+      "res-stash-list": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/resource_stash"
+        },
+        "children": [
+          "res-stash-row"
+        ]
+      },
+      "resources-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "mb-1 pb-3 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "resources-head-kicker",
+          "resources-head-sub"
+        ]
+      },
+      "roster-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "roster-section-gl",
+          "roster-grid",
+          "roster-edit-fold"
+        ]
+      },
+      "seat_note-edit": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl"
+        },
+        "children": [
+          "seat_note-edit-gl",
+          "seat_note-edit-text"
+        ]
+      },
+      "seg-critical-1": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#dc2626",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-critical-2": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#ef4444",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-critical-3": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#f97316",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-critical-4": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#f59e0b",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-critical-5": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#fde047",
+          "className": "h-2 rounded-full shadow-[0_0_16px_rgba(251,191,36,0.45)]",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-emerging-1": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#10b981",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-emerging-2": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#34d399",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "cmd-parent-dots": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d327de88-6b29-4ca8-8f0b-04f08ae18e4d",
+          "className": "flex-1 min-w-0 h-0.5",
+          "direction": "vertical",
+          "bgImageFit": "tile-x"
+        },
+        "children": []
+      },
+      "goal-frame-high": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "Critical",
+              "$state": "/threatLevel"
+            },
+            {
+              "eq": "Crisis",
+              "$state": "/threatLevel"
+            }
+          ]
+        },
+        "children": [
+          "goal-high-top",
+          "goal-high-mid",
+          "goal-high-bottom"
+        ]
+      },
+      "goal-low-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/079b3c94-528c-4e4e-8740-6aae508c778e",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "goal-low-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "⚑︎ DRIVING AMBITION & GOAL",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "goal-mid-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bfed93cb-b5bd-43e1-9b87-2ade8e05fd4b",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "goal-mid-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "⚑︎ STRATEGIC AMBITION & GOAL",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "hero-seat-badge": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "stretch",
+          "bgColor": null,
+          "rounded": null,
+          "className": "relative w-14 h-14 shrink-0 drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)] transition-transform duration-200 hover:scale-105",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/seat"
+        },
+        "children": [
+          "hero-seat-clip",
+          "hero-seat-ring"
+        ]
+      },
+      "hero-title-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#f1e6cf",
+          "variant": "lead",
+          "className": "text-xl font-bold leading-tight drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]"
+        },
+        "children": []
+      },
+      "history-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "history-section-gl",
+          "history-table"
+        ]
+      },
+      "leadership-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/leadership"
+          }
+        },
+        "children": []
+      },
+      "people-head-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Named officers, codenames, combat templates and prisoners in custody",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm"
+        },
+        "children": []
+      },
+      "prisoners-table": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/prisoners"
+          },
+          "label": null,
+          "columns": [
+            {
+              "field": "slug",
+              "label": "Prisoner"
+            },
+            {
+              "field": "held_at",
+              "label": "Held At"
+            },
+            {
+              "type": "number",
+              "field": "taken_turn",
+              "label": "Taken Turn"
+            }
+          ],
+          "emptyText": "No prisoners currently held."
+        },
+        "children": []
+      },
+      "purpose-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border-l-2 border-l-amber-500/50"
+        },
+        "children": [
+          "purpose-section-gl",
+          "purpose-text"
+        ]
+      },
+      "rel-badge-rival": {
+        "type": "Text",
+        "props": {
+          "text": "⚡ RIVAL",
+          "color": "#fdba74",
+          "bgColor": "rgba(249,115,22,0.2)",
+          "variant": "caption",
+          "className": "rounded-full px-2.5 py-0.5 text-[10px] font-bold tracking-wider uppercase"
+        },
+        "visible": {
+          "eq": "rival",
+          "$item": "stance"
+        },
+        "children": []
+      },
+      "relation-stamps": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 2,
+          "items": [
+            [
+              "Since turn",
+              {
+                "$item": "since_turn"
+              }
+            ],
+            [
+              "Last shifted turn",
+              {
+                "$item": "last_shift_turn"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "relation-stance": {
+        "type": "Select",
+        "props": {
+          "label": "Stance",
+          "value": {
+            "$item": "stance"
+          },
+          "options": [
+            {
+              "label": "Allied",
+              "value": "allied"
+            },
+            {
+              "label": "Patron",
+              "value": "patron"
+            },
+            {
+              "label": "Vassal",
+              "value": "vassal"
+            },
+            {
+              "label": "Friendly",
+              "value": "friendly"
+            },
+            {
+              "label": "Neutral",
+              "value": "neutral"
+            },
+            {
+              "label": "Wary",
+              "value": "wary"
+            },
+            {
+              "label": "Rival",
+              "value": "rival"
+            },
+            {
+              "label": "Hostile",
+              "value": "hostile"
+            },
+            {
+              "label": "At War",
+              "value": "at_war"
+            },
+            {
+              "label": "Unaware",
+              "value": "unaware"
+            }
+          ]
+        },
+        "children": []
+      },
+      "reputation-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/reputation"
+          }
+        },
+        "children": []
+      },
+      "res-beri-symbol": {
+        "type": "Text",
+        "props": {
+          "text": "฿",
+          "color": "#fcd34d",
+          "variant": "lead",
+          "className": "text-3xl font-bold shrink-0"
+        },
+        "children": []
+      },
+      "res-fruits-list": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/resource_devil_fruits"
+        },
+        "children": [
+          "res-fruit-row"
+        ]
+      },
+      "res-ledger-beri": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "beri"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "text-sm font-semibold tabular-nums text-right"
+        },
+        "children": []
+      },
+      "res-ledger-list": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/resource_ledger"
+        },
+        "children": [
+          "res-ledger-row"
+        ]
+      },
+      "res-ledger-plus": {
+        "type": "Text",
+        "props": {
+          "text": "+",
+          "color": "#86efac",
+          "variant": "body",
+          "className": "text-sm font-semibold"
+        },
+        "visible": {
+          "gt": 0,
+          "$item": "beri"
+        },
+        "children": []
+      },
+      "res-stash-empty": {
+        "type": "Text",
+        "props": {
+          "text": "Nothing in the common stash.",
+          "color": "#9aa0ad",
+          "variant": "muted",
+          "className": "text-sm"
+        },
+        "visible": {
+          "not": true,
+          "$state": "/resource_stash/0"
+        },
+        "children": []
+      },
+      "roster-codename": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Codename / role",
+              {
+                "$item": "codename"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "setup-card-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "@container/entries w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "setup-card"
+        ]
+      },
+      "social-head-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Bounded faction intelligence and directional stances toward other powers",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm"
+        },
+        "children": []
+      },
+      "cmd-flagship-val": {
+        "type": "ReferenceValue",
+        "props": {
+          "color": "#7dd3fc",
+          "field": "$name",
+          "source": {
+            "$state": "/flagship"
+          },
+          "className": "text-xs font-semibold shrink-0",
+          "fileTypeSlug": "ship"
+        },
+        "children": []
+      },
+      "cmd-parent-label": {
+        "type": "Text",
+        "props": {
+          "text": "Answers to",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-xs shrink-0"
+        },
+        "children": []
+      },
+      "cmd-region-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "cmd-region-label",
+          "region-badges"
+        ]
+      },
+      "cmd-region-label": {
+        "type": "Text",
+        "props": {
+          "text": "Operating sea & regions",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "details-head-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Operational controls, live turn activity log, world history and GM provenance",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm"
+        },
+        "children": []
+      },
+      "goal-high-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4ce25fc4-17bf-4d21-8418-8014d2fcb663",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "goal-high-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "☠︎ SUPREME MANDATE & AMBITION ☠︎",
+          "color": "#fca5a5",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.2em] text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "goals-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "goals-section-gl-text"
+        ]
+      },
+      "hero-title-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "start",
+          "bgColor": "rgba(10,12,16,0.75)",
+          "rounded": "xl",
+          "className": "absolute top-3 left-3 z-10 px-3.5 py-2 backdrop-blur-sm border border-amber-400/25 shadow-[0_4px_16px_rgba(0,0,0,0.6)] pointer-events-none max-w-[65%]",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-title-text"
+        ]
+      },
+      "monsters-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-red-400/30"
+        },
+        "children": [
+          "monsters-section-gl",
+          "monster-members-grid"
+        ]
+      },
+      "operating-places": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Operating places (may reveal hidden bases)",
+          "defaultOpen": false
+        },
+        "children": [
+          "operating-places-grid"
+        ]
+      },
+      "profile-col-left": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-section",
+          "leadership-section"
+        ]
+      },
+      "rel-badge-allied": {
+        "type": "Text",
+        "props": {
+          "text": "🤝 ALLIED",
+          "color": "#86efac",
+          "bgColor": "rgba(16,185,129,0.18)",
+          "variant": "caption",
+          "className": "rounded-full px-2.5 py-0.5 text-[10px] font-bold tracking-wider uppercase"
+        },
+        "visible": {
+          "eq": "allied",
+          "$item": "stance"
+        },
+        "children": []
+      },
+      "rel-badge-at-war": {
+        "type": "Text",
+        "props": {
+          "text": "⚔︎ AT WAR",
+          "color": "#fca5a5",
+          "bgColor": "rgba(185,28,28,0.28)",
+          "variant": "caption",
+          "className": "rounded-full px-2.5 py-0.5 text-[10px] font-bold tracking-wider uppercase border border-red-400/50"
+        },
+        "visible": {
+          "eq": "at_war",
+          "$item": "stance"
+        },
+        "children": []
+      },
+      "rel-badge-patron": {
+        "type": "Text",
+        "props": {
+          "text": "👑 PATRON OF",
+          "color": "#fcd34d",
+          "bgColor": "rgba(245,158,11,0.18)",
+          "variant": "caption",
+          "className": "rounded-full px-2.5 py-0.5 text-[10px] font-bold tracking-wider uppercase"
+        },
+        "visible": {
+          "eq": "patron",
+          "$item": "stance"
+        },
+        "children": []
+      },
+      "rel-badge-vassal": {
+        "type": "Text",
+        "props": {
+          "text": "⛓︎ VASSAL TO",
+          "color": "#7dd3fc",
+          "bgColor": "rgba(56,189,248,0.16)",
+          "variant": "caption",
+          "className": "rounded-full px-2.5 py-0.5 text-[10px] font-semibold tracking-wider uppercase"
+        },
+        "visible": {
+          "eq": "vassal",
+          "$item": "stance"
+        },
+        "children": []
+      },
+      "relation-details": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "className": "w-3/5 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "rel-badges-row",
+          "relation-note",
+          "relation-edit-fold"
+        ]
+      },
+      "relation-faction": {
+        "type": "Select",
+        "props": {
+          "label": "Target faction",
+          "value": {
+            "$item": "faction"
+          },
+          "fileTypeSlug": "faction"
+        },
+        "children": []
+      },
+      "res-beri-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "res-beri-section-gl",
+          "res-beri-row"
+        ]
+      },
+      "res-fruits-empty": {
+        "type": "Text",
+        "props": {
+          "text": "No Devil Fruits held.",
+          "color": "#9aa0ad",
+          "variant": "muted",
+          "className": "text-sm"
+        },
+        "visible": {
+          "not": true,
+          "$state": "/resource_devil_fruits/0"
+        },
+        "children": []
+      },
+      "res-ledger-empty": {
+        "type": "Text",
+        "props": {
+          "text": "No money events recorded yet.",
+          "color": "#9aa0ad",
+          "variant": "muted",
+          "className": "text-sm"
+        },
+        "visible": {
+          "not": true,
+          "$state": "/resource_ledger/0"
+        },
+        "children": []
+      },
+      "res-ledger-entry": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "entry"
+          },
+          "color": "#c9ccd4",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "roster-edit-fold": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Edit roster codenames & duty status overrides",
+          "className": "rounded-xl",
+          "defaultOpen": false
+        },
+        "children": [
+          "roster-list"
+        ]
+      },
+      "roster-row-inner": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "align": "stretch",
+          "direction": "horizontal"
+        },
+        "children": [
+          "roster-row-portrait",
+          "roster-row-fields"
+        ]
+      },
+      "seg-developing-1": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#d97706",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-developing-2": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#f59e0b",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-developing-3": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#fbbf24",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-escalating-1": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#b91c1c",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-escalating-2": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#dc2626",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-escalating-3": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#ef4444",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "seg-escalating-4": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#f87171",
+          "className": "h-2 rounded-full",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "ships-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "ships-section-gl-text"
+        ]
+      },
+      "cmd-flagship-dots": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d327de88-6b29-4ca8-8f0b-04f08ae18e4d",
+          "className": "flex-1 min-w-0 h-0.5",
+          "direction": "vertical",
+          "bgImageFit": "tile-x"
+        },
+        "children": []
+      },
+      "danger-bar-crisis": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(26,11,31,0.92)",
+          "className": "rounded-xl p-3.5 border-2 border-violet-400/50 ring-1 ring-violet-300/25 shadow-[0_0_20px_rgba(217,70,239,0.28),0_6px_24px_rgba(0,0,0,0.4)]",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "Crisis",
+          "$state": "/threatLevel"
+        },
+        "children": [
+          "danger-crisis-top",
+          "danger-crisis-meter"
+        ]
+      },
+      "danger-crisis-pip": {
+        "type": "Text",
+        "props": {
+          "text": "✦☠︎✦",
+          "color": "#f0abfc",
+          "variant": "body",
+          "className": "text-base animate-pulse shrink-0"
+        },
+        "children": []
+      },
+      "danger-crisis-sub": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 6 / 6 · WORLD-SHAKING WAR OR UPHEAVAL",
+          "color": "#e879f9",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "danger-crisis-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "justify-between flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-crisis-left",
+          "danger-crisis-sub"
+        ]
+      },
+      "goal-frames-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/goal"
+        },
+        "children": [
+          "goal-frame-low",
+          "goal-frame-mid",
+          "goal-frame-high"
+        ]
+      },
+      "knowledge-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border-l-2 border-l-emerald-500/50 bg-emerald-400/[0.04]"
+        },
+        "children": [
+          "knowledge-section-gl",
+          "knowledge-text"
+        ]
+      },
+      "parent-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "parent-section-gl-text"
+        ]
+      },
+      "prisoners-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "prisoners-section-gl",
+          "prisoners-table"
+        ]
+      },
+      "profile-col-right": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "outsider_posture-section",
+          "reputation-section"
+        ]
+      },
+      "profile-grid-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "@container/entries w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "profile-grid"
+        ]
+      },
+      "rel-badge-hostile": {
+        "type": "Text",
+        "props": {
+          "text": "☠︎ HOSTILE",
+          "color": "#fca5a5",
+          "bgColor": "rgba(153,27,27,0.24)",
+          "variant": "caption",
+          "className": "rounded-full px-2.5 py-0.5 text-[10px] font-bold tracking-wider uppercase"
+        },
+        "visible": {
+          "eq": "hostile",
+          "$item": "stance"
+        },
+        "children": []
+      },
+      "rel-badge-neutral": {
+        "type": "Text",
+        "props": {
+          "text": "◈ NEUTRAL",
+          "color": "#c9ccd4",
+          "bgColor": "rgba(148,163,184,0.15)",
+          "variant": "caption",
+          "className": "rounded-full px-2.5 py-0.5 text-[10px] font-semibold tracking-wider uppercase"
+        },
+        "visible": {
+          "eq": "neutral",
+          "$item": "stance"
+        },
+        "children": []
+      },
+      "rel-badge-unaware": {
+        "type": "Text",
+        "props": {
+          "text": "◌ UNAWARE",
+          "color": "#9aa0ad",
+          "bgColor": "rgba(100,116,139,0.15)",
+          "variant": "caption",
+          "className": "rounded-full px-2.5 py-0.5 text-[10px] font-semibold tracking-wider uppercase"
+        },
+        "visible": {
+          "eq": "unaware",
+          "$item": "stance"
+        },
+        "children": []
+      },
+      "relation-portrait": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-28 shrink-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "relation-card"
+        ]
+      },
+      "relation-top-grid": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 2
+        },
+        "children": [
+          "relation-faction",
+          "relation-stance"
+        ]
+      },
+      "relations-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "relations-section-gl",
+          "relations-list"
+        ]
+      },
+      "res-ledger-amount": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "className": "ml-auto shrink-0 flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "res-ledger-plus",
+          "res-ledger-beri"
+        ]
+      },
+      "res-ledger-scroll": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "max-h-80 overflow-y-auto pr-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "res-ledger-list"
+        ]
+      },
+      "res-stash-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "res-stash-section-gl",
+          "res-stash-list",
+          "res-stash-empty"
+        ]
+      },
+      "roster-row-fields": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "className": "w-3/5 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "roster-member",
+          "roster-codename",
+          "roster-status"
+        ]
+      },
+      "roster-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "roster-section-gl-text"
+        ]
+      },
+      "seat-card-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "seat-card-section-gl",
+          "seat-field"
+        ]
+      },
+      "seat_note-edit-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "seat_note-edit-gl-text"
+        ]
+      },
+      "threatLevel-field": {
+        "type": "Select",
+        "props": {
+          "label": "Threat level",
+          "value": {
+            "$state": "/threatLevel"
+          },
+          "options": [
+            {
+              "label": "Dormant",
+              "value": "Dormant"
+            },
+            {
+              "label": "Emerging",
+              "value": "Emerging"
+            },
+            {
+              "label": "Developing",
+              "value": "Developing"
+            },
+            {
+              "label": "Escalating",
+              "value": "Escalating"
+            },
+            {
+              "label": "Critical",
+              "value": "Critical"
+            },
+            {
+              "label": "Crisis",
+              "value": "Crisis"
+            }
+          ]
+        },
+        "children": []
+      },
+      "whatTheyKnow-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/whatTheyKnow"
+          }
+        },
+        "children": []
+      },
+      "cmd-flagship-label": {
+        "type": "Text",
+        "props": {
+          "text": "Flagship",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-xs shrink-0"
+        },
+        "children": []
+      },
+      "danger-bar-dormant": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(14,16,20,0.75)",
+          "className": "rounded-xl p-3 border border-white/10",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "Dormant",
+          "$state": "/threatLevel"
+        },
+        "children": [
+          "danger-dormant-top",
+          "danger-dormant-meter"
+        ]
+      },
+      "danger-crisis-left": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-crisis-pip",
+          "danger-crisis-title"
+        ]
+      },
+      "danger-dormant-pip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9b4e1edb-3164-48b1-96c8-5688d0cf641a",
+          "className": "w-4 h-4 shrink-0",
+          "direction": "vertical",
+          "bgImageFit": "contain"
+        },
+        "children": []
+      },
+      "danger-dormant-sub": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 1 / 6 · INACTIVE OR SLEEPING PRESENCE",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] shrink-0"
+        },
+        "children": []
+      },
+      "danger-dormant-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "justify-between flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-dormant-left",
+          "danger-dormant-sub"
+        ]
+      },
+      "hero-flagship-card": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$state": "/flagship"
+            }
+          ],
+          "columns": 1,
+          "className": "h-full w-full",
+          "showAddNew": false,
+          "fileTypeSlug": "ship",
+          "titlePosition": "hidden",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "hero-flagship-clip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "absolute inset-0 rounded-full overflow-hidden",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-flagship-card"
+        ]
+      },
+      "hero-flagship-ring": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3ae2c0f3-e7f5-43c7-842e-c409151e6f16",
+          "size": "full",
+          "className": "absolute inset-0 pointer-events-none"
+        },
+        "children": []
+      },
+      "hero-status-active": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(10,20,16,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-emerald-400/40 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "active",
+          "$state": "/status"
+        },
+        "children": [
+          "hero-status-active-text"
+        ]
+      },
+      "history-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "history-section-gl-text"
+        ]
+      },
+      "leadership-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border-l-2 border-l-amber-500/50"
+        },
+        "children": [
+          "leadership-section-gl",
+          "leadership-text"
+        ]
+      },
+      "people-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Roster, troops & captives",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "purpose-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "purpose-section-gl-text"
+        ]
+      },
+      "rel-badge-friendly": {
+        "type": "Text",
+        "props": {
+          "text": "✦ FRIENDLY",
+          "color": "#a7f3d0",
+          "bgColor": "rgba(16,185,129,0.14)",
+          "variant": "caption",
+          "className": "rounded-full px-2.5 py-0.5 text-[10px] font-semibold tracking-wider uppercase"
+        },
+        "visible": {
+          "eq": "friendly",
+          "$item": "stance"
+        },
+        "children": []
+      },
+      "relation-edit-fold": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Change stance or turn stamps",
+          "defaultOpen": false
+        },
+        "children": [
+          "relation-edit-fields"
+        ]
+      },
+      "relation-row-inner": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "align": "stretch",
+          "direction": "horizontal"
+        },
+        "children": [
+          "relation-portrait",
+          "relation-details"
+        ]
+      },
+      "reputation-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border-l-2 border-l-amber-500/50"
+        },
+        "children": [
+          "reputation-section-gl",
+          "reputation-text"
+        ]
+      },
+      "res-fruits-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "res-fruits-section-gl",
+          "res-fruits-list",
+          "res-fruits-empty"
+        ]
+      },
+      "res-ledger-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "res-ledger-section-gl",
+          "res-ledger-scroll",
+          "res-ledger-empty"
+        ]
+      },
+      "resources-head-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Shared purse, common stash, uneaten Devil Fruits and recent money events",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm"
+        },
+        "children": []
+      },
+      "roster-member-card": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$item": "member"
+            }
+          ],
+          "label": null,
+          "columns": 1,
+          "showAddNew": false,
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ],
+          "titlePosition": "bottom",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden"
+        },
+        "children": []
+      },
+      "setup-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Classification, leadership & seat bindings",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "social-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Diplomacy & intelligence",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "threat_level-field": {
+        "type": "Select",
+        "props": {
+          "label": "Threat level (alternate field)",
+          "value": {
+            "$state": "/threat_level"
+          },
+          "options": [
+            {
+              "label": "Dormant",
+              "value": "Dormant"
+            },
+            {
+              "label": "Emerging",
+              "value": "Emerging"
+            },
+            {
+              "label": "Developing",
+              "value": "Developing"
+            },
+            {
+              "label": "Escalating",
+              "value": "Escalating"
+            },
+            {
+              "label": "Critical",
+              "value": "Critical"
+            },
+            {
+              "label": "Crisis",
+              "value": "Crisis"
+            }
+          ]
+        },
+        "children": []
+      },
+      "cmd-seat-leader-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$state": "/seat"
+        },
+        "children": [
+          "cmd-seat-label",
+          "cmd-seat-dots",
+          "cmd-seat-val"
+        ]
+      },
+      "currentGoals-badges": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/currentGoals"
+          },
+          "variant": "secondary"
+        },
+        "children": []
+      },
+      "danger-bar-critical": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(28,12,14,0.92)",
+          "className": "rounded-xl p-3.5 border-2 border-amber-400/70 ring-1 ring-amber-400/40 shadow-[0_0_32px_rgba(251,191,36,0.18)]",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "Critical",
+          "$state": "/threatLevel"
+        },
+        "children": [
+          "danger-critical-top",
+          "danger-critical-meter"
+        ]
+      },
+      "danger-bar-emerging": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(12,20,18,0.8)",
+          "className": "rounded-xl p-3 border border-emerald-400/30",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "Emerging",
+          "$state": "/threatLevel"
+        },
+        "children": [
+          "danger-emerging-top",
+          "danger-emerging-meter"
+        ]
+      },
+      "danger-crisis-meter": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 6
+        },
+        "children": [
+          "seg-crisis-1",
+          "seg-crisis-2",
+          "seg-crisis-3",
+          "seg-crisis-4",
+          "seg-crisis-5",
+          "seg-crisis-6"
+        ]
+      },
+      "danger-crisis-title": {
+        "type": "Text",
+        "props": {
+          "text": "CRISIS THREAT — TOTAL MOBILISATION",
+          "color": "#f5d0fe",
+          "variant": "body",
+          "className": "uppercase tracking-[0.2em] text-xs font-bold"
+        },
+        "children": []
+      },
+      "danger-critical-pip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c44811f1-dcde-476a-bc43-0142ab273647",
+          "className": "w-5 h-5 shrink-0 animate-pulse",
+          "direction": "vertical",
+          "bgImageFit": "contain"
+        },
+        "children": []
+      },
+      "danger-critical-sub": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 5 / 6 · SUPREME POWER / EMPEROR-SCALE FORCE",
+          "color": "#f0d060",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "danger-critical-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "justify-between flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-critical-left",
+          "danger-critical-sub"
+        ]
+      },
+      "danger-dormant-left": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-dormant-pip",
+          "danger-dormant-title"
+        ]
+      },
+      "danger-emerging-pip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5e5760ea-9148-4e98-9582-e60b878cac08",
+          "className": "w-4 h-4 shrink-0",
+          "direction": "vertical",
+          "bgImageFit": "contain"
+        },
+        "children": []
+      },
+      "danger-emerging-sub": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 2 / 6 · LOCAL CREW OR RISING FORCE",
+          "color": "#86efac",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] shrink-0"
+        },
+        "children": []
+      },
+      "danger-emerging-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "justify-between flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-emerging-left",
+          "danger-emerging-sub"
+        ]
+      },
+      "description-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border-l-2 border-l-amber-500/50 bg-amber-400/[0.03]"
+        },
+        "children": [
+          "description-section-gl",
+          "description-text",
+          "emblem-label",
+          "emblem-text"
+        ]
+      },
+      "details-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Chronicle, classification & records",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "hero-flagship-badge": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "stretch",
+          "bgColor": null,
+          "rounded": null,
+          "className": "relative w-14 h-14 shrink-0 drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)] transition-transform duration-200 hover:scale-105",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/flagship"
+        },
+        "children": [
+          "hero-flagship-clip",
+          "hero-flagship-ring"
+        ]
+      },
+      "hero-status-remnant": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(28,20,10,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-amber-400/40 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "remnant",
+          "$state": "/status"
+        },
+        "children": [
+          "hero-status-remnant-text"
+        ]
+      },
+      "log-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Live activity log (recent moves & orders)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "monsters-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "monsters-section-gl-text"
+        ]
+      },
+      "res-beri-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "res-beri-section-gl-text"
+        ]
+      },
+      "res-fruit-day-label": {
+        "type": "Text",
+        "props": {
+          "text": "Found day",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "roster-row-portrait": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-28 shrink-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "roster-member-card"
+        ]
+      },
+      "seat_note-edit-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/seat_note"
+          }
+        },
+        "children": []
+      },
+      "status-remnant-desc": {
+        "type": "Text",
+        "props": {
+          "text": "Broken main body · Survivors still carry the banner and act at reduced scope.",
+          "color": "#e8e0d4",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "authoring_notes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/authoring_notes"
+          }
+        },
+        "children": []
+      },
+      "currentGoals-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "visible": {
+          "$state": "/currentGoals/0"
+        },
+        "children": [
+          "currentGoals-section-gl",
+          "currentGoals-badges"
+        ]
+      },
+      "danger-critical-left": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-critical-pip",
+          "danger-critical-title"
+        ]
+      },
+      "danger-dormant-meter": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 6
+        },
+        "children": [
+          "seg-dormant-1",
+          "seg-empty-2",
+          "seg-empty-3",
+          "seg-empty-4",
+          "seg-empty-5",
+          "seg-empty-6"
+        ]
+      },
+      "danger-dormant-title": {
+        "type": "Text",
+        "props": {
+          "text": "DORMANT THREAT",
+          "color": "#c9ccd4",
+          "variant": "body",
+          "className": "uppercase tracking-[0.18em] text-xs font-semibold"
+        },
+        "children": []
+      },
+      "danger-emerging-left": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-emerging-pip",
+          "danger-emerging-title"
+        ]
+      },
+      "knowledge-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "knowledge-section-gl-text"
+        ]
+      },
+      "monster-members-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/monsters"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "No monster templates linked.",
+          "fileTypeSlug": "monster",
+          "addNewVariant": "aside",
+          "imageAspectRatio": "square",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "prisoners-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "prisoners-section-gl-text"
+        ]
+      },
+      "relation-edit-fields": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "relation-top-grid",
+          "relation-stamps"
+        ]
+      },
+      "relations-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "relations-section-gl-text"
+        ]
+      },
+      "res-ledger-day-label": {
+        "type": "Text",
+        "props": {
+          "text": "Day",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-xs shrink-0"
+        },
+        "children": []
+      },
+      "res-stash-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "res-stash-section-gl-text"
+        ]
+      },
+      "seat-card-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "seat-card-section-gl-text"
+        ]
+      },
+      "status-banners-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "children": [
+          "status-banner-not-formed",
+          "status-banner-remnant",
+          "status-banner-disbanded",
+          "status-banner-destroyed"
+        ]
+      },
+      "status-remnant-title": {
+        "type": "Text",
+        "props": {
+          "text": "◐ REMNANT FORCE IN PLAY",
+          "color": "#fcd34d",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-bold mb-0.5"
+        },
+        "children": []
+      },
+      "threat-banners-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "children": [
+          "danger-bar-dormant",
+          "danger-bar-emerging",
+          "danger-bar-developing",
+          "danger-bar-escalating",
+          "danger-bar-critical",
+          "danger-bar-crisis"
+        ]
+      },
+      "whatTheyKnow-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "children": [
+          "whatTheyKnow-section-gl",
+          "whatTheyKnow-text"
+        ]
+      },
+      "cmd-parent-leader-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$state": "/part_of"
+        },
+        "children": [
+          "cmd-parent-label",
+          "cmd-parent-dots",
+          "cmd-parent-val"
+        ]
+      },
+      "danger-bar-developing": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(22,18,12,0.85)",
+          "className": "rounded-xl p-3 border border-amber-400/40 shadow-[0_0_16px_rgba(251,191,36,0.12)]",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "Developing",
+          "$state": "/threatLevel"
+        },
+        "children": [
+          "danger-developing-top",
+          "danger-developing-meter"
+        ]
+      },
+      "danger-bar-escalating": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgColor": "rgba(28,12,14,0.85)",
+          "className": "rounded-xl p-3 border border-red-400/50 ring-1 ring-red-500/25 shadow-[0_8px_24px_rgba(0,0,0,0.45)]",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "Escalating",
+          "$state": "/threatLevel"
+        },
+        "children": [
+          "danger-escalating-top",
+          "danger-escalating-meter"
+        ]
+      },
+      "danger-critical-meter": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 6
+        },
+        "children": [
+          "seg-critical-1",
+          "seg-critical-2",
+          "seg-critical-3",
+          "seg-critical-4",
+          "seg-critical-5",
+          "seg-empty-6"
+        ]
+      },
+      "danger-critical-title": {
+        "type": "Text",
+        "props": {
+          "text": "☠︎ CRITICAL THREAT — SOVEREIGN DANGER ☠︎",
+          "color": "#fde68a",
+          "variant": "body",
+          "className": "uppercase tracking-[0.2em] text-xs font-bold"
+        },
+        "children": []
+      },
+      "danger-developing-pip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5e5760ea-9148-4e98-9582-e60b878cac08",
+          "className": "w-4 h-4 shrink-0",
+          "direction": "vertical",
+          "bgImageFit": "contain"
+        },
+        "children": []
+      },
+      "danger-developing-sub": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 3 / 6 · ORGANISED REGIONAL NETWORK",
+          "color": "#fcd34d",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "danger-developing-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "justify-between flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-developing-left",
+          "danger-developing-sub"
+        ]
+      },
+      "danger-emerging-meter": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 6
+        },
+        "children": [
+          "seg-emerging-1",
+          "seg-emerging-2",
+          "seg-empty-3",
+          "seg-empty-4",
+          "seg-empty-5",
+          "seg-empty-6"
+        ]
+      },
+      "danger-emerging-title": {
+        "type": "Text",
+        "props": {
+          "text": "◆ EMERGING THREAT",
+          "color": "#a7f3d0",
+          "variant": "body",
+          "className": "uppercase tracking-[0.18em] text-xs font-semibold"
+        },
+        "children": []
+      },
+      "danger-escalating-pip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6ad07afa-f9c9-4ddd-beec-6f1c68ec9297",
+          "className": "w-5 h-5 shrink-0",
+          "direction": "vertical",
+          "bgImageFit": "contain"
+        },
+        "children": []
+      },
+      "danger-escalating-sub": {
+        "type": "Text",
+        "props": {
+          "text": "TIER 4 / 6 · AGGRESSIVE CAMPAIGN FORCE",
+          "color": "#fca5a5",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "danger-escalating-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "justify-between flex-wrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-escalating-left",
+          "danger-escalating-sub"
+        ]
+      },
+      "goals-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Tracked goals & priorities",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "hero-status-destroyed": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(69,10,10,0.92)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-red-400/50 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "destroyed",
+          "$state": "/status"
+        },
+        "children": [
+          "hero-status-destroyed-text"
+        ]
+      },
+      "hero-status-disbanded": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(14,16,20,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-white/15 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "disbanded",
+          "$state": "/status"
+        },
+        "children": [
+          "hero-status-disbanded-text"
+        ]
+      },
+      "hero-top-right-badges": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "end",
+          "className": "absolute top-3 right-3 z-10 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-status-active",
+          "hero-status-not-formed",
+          "hero-status-remnant",
+          "hero-status-disbanded",
+          "hero-status-destroyed"
+        ]
+      },
+      "leadership-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "leadership-section-gl-text"
+        ]
+      },
+      "operating-places-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/locations"
+          },
+          "label": null,
+          "columns": 2,
+          "emptyState": "No operating places recorded.",
+          "showAddNew": false,
+          "fileTypeSlugs": [
+            "location",
+            "ship-compartment",
+            "ship"
+          ],
+          "titlePosition": "bottom",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "outsider_posture-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/outsider_posture"
+          }
+        },
+        "children": []
+      },
+      "publicReputation-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/publicReputation"
+          }
+        },
+        "children": []
+      },
+      "reputation-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "reputation-section-gl-text"
+        ]
+      },
+      "res-fruits-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "res-fruits-section-gl-text"
+        ]
+      },
+      "res-ledger-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "res-ledger-section-gl-text"
+        ]
+      },
+      "resources-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Resources",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "ships-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Fleet & vessels (Ships)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "status-banner-remnant": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(28,20,12,0.88)",
+          "className": "rounded-xl p-3 border border-amber-400/40 border-l-4 border-l-amber-500/50",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "remnant",
+          "$state": "/status"
+        },
+        "children": [
+          "status-remnant-title",
+          "status-remnant-desc"
+        ]
+      },
+      "status-destroyed-desc": {
+        "type": "Text",
+        "props": {
+          "text": "Ended by force · Takes no world-turn actions · Preserved for world history.",
+          "color": "#e8e0d4",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "status-disbanded-desc": {
+        "type": "Text",
+        "props": {
+          "text": "Dissolved by choice · Takes no world-turn actions · Former members act as individuals.",
+          "color": "#c9ccd4",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "danger-developing-left": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-developing-pip",
+          "danger-developing-title"
+        ]
+      },
+      "danger-escalating-left": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "danger-escalating-pip",
+          "danger-escalating-title"
+        ]
+      },
+      "description-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-section-gl-text"
+        ]
+      },
+      "hero-status-not-formed": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(12,18,28,0.9)",
+          "rounded": "full",
+          "className": "px-3 py-1 border border-sky-400/30 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "not_formed",
+          "$state": "/status"
+        },
+        "children": [
+          "hero-status-not-formed-text"
+        ]
+      },
+      "parent-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Answers to (Parent faction)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "posture_to_player-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/posture_to_player"
+          }
+        },
+        "children": []
+      },
+      "roster-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Named officers & members",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "seat_note-edit-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Seat / vessel note",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "status-destroyed-title": {
+        "type": "Text",
+        "props": {
+          "text": "✕ DESTROYED ORGANISATION",
+          "color": "#fca5a5",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-bold mb-0.5"
+        },
+        "children": []
+      },
+      "status-disbanded-title": {
+        "type": "Text",
+        "props": {
+          "text": "○ DISBANDED ORGANISATION",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold mb-0.5"
+        },
+        "children": []
+      },
+      "status-not-formed-desc": {
+        "type": "Text",
+        "props": {
+          "text": "Does not exist on the board yet · Takes no world-turn actions until formed in play.",
+          "color": "#c9ccd4",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "children": []
+      },
+      "authoring_notes-section": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Authoring & migration provenance",
+          "className": "rounded-xl",
+          "defaultOpen": false
+        },
+        "children": [
+          "authoring_notes-text"
+        ]
+      },
+      "cmd-flagship-leader-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$state": "/flagship"
+        },
+        "children": [
+          "cmd-flagship-label",
+          "cmd-flagship-dots",
+          "cmd-flagship-val"
+        ]
+      },
+      "currentGoals-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "currentGoals-section-gl-text"
+        ]
+      },
+      "danger-developing-meter": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 6
+        },
+        "children": [
+          "seg-developing-1",
+          "seg-developing-2",
+          "seg-developing-3",
+          "seg-empty-4",
+          "seg-empty-5",
+          "seg-empty-6"
+        ]
+      },
+      "danger-developing-title": {
+        "type": "Text",
+        "props": {
+          "text": "◆◆ DEVELOPING THREAT",
+          "color": "#fde68a",
+          "variant": "body",
+          "className": "uppercase tracking-[0.18em] text-xs font-semibold"
+        },
+        "children": []
+      },
+      "danger-escalating-meter": {
+        "type": "Grid",
+        "props": {
+          "gap": "sm",
+          "columns": 6
+        },
+        "children": [
+          "seg-escalating-1",
+          "seg-escalating-2",
+          "seg-escalating-3",
+          "seg-escalating-4",
+          "seg-empty-5",
+          "seg-empty-6"
+        ]
+      },
+      "danger-escalating-title": {
+        "type": "Text",
+        "props": {
+          "text": "☠︎ ESCALATING THREAT — HIGH DANGER",
+          "color": "#fecaca",
+          "variant": "body",
+          "className": "uppercase tracking-[0.18em] text-xs font-bold"
+        },
+        "children": []
+      },
+      "hero-bottom-left-badges": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "absolute bottom-3 left-3 z-10 flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "hero-flagship-badge",
+          "hero-seat-badge"
+        ]
+      },
+      "hero-status-active-text": {
+        "type": "Text",
+        "props": {
+          "text": "● ACTIVE",
+          "color": "#86efac",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "history-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "World history chronicle",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "purpose-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Purpose (alternate field)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "status-banner-destroyed": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(45,12,14,0.9)",
+          "className": "rounded-xl p-3 border border-red-400/50 border-l-4 border-l-red-500/50",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "destroyed",
+          "$state": "/status"
+        },
+        "children": [
+          "status-destroyed-title",
+          "status-destroyed-desc"
+        ]
+      },
+      "status-banner-disbanded": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(18,20,24,0.85)",
+          "className": "rounded-xl p-3 border border-white/15 border-l-4 border-l-zinc-400/50",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "disbanded",
+          "$state": "/status"
+        },
+        "children": [
+          "status-disbanded-title",
+          "status-disbanded-desc"
+        ]
+      },
+      "status-not-formed-title": {
+        "type": "Text",
+        "props": {
+          "text": "◌ NOT YET FORMED IN TIMELINE",
+          "color": "#7dd3fc",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-bold mb-0.5"
+        },
+        "children": []
+      },
+      "whatTheyKnow-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "whatTheyKnow-section-gl-text"
+        ]
+      },
+      "formation_condition-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/formation_condition"
+          }
+        },
+        "children": []
+      },
+      "hero-status-remnant-text": {
+        "type": "Text",
+        "props": {
+          "text": "◐ REMNANT FORCE",
+          "color": "#fcd34d",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "leadershipStructure-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/leadershipStructure"
+          }
+        },
+        "children": []
+      },
+      "monsters-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Field forces & monster templates (Combat troops)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "outsider_posture-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border-l-2 border-l-red-500/50"
+        },
+        "children": [
+          "outsider_posture-section-gl",
+          "outsider_posture-text"
+        ]
+      },
+      "publicReputation-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "children": [
+          "publicReputation-section-gl",
+          "publicReputation-text"
+        ]
+      },
+      "res-beri-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Beri",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "status-banner-not-formed": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "rgba(12,20,30,0.88)",
+          "className": "rounded-xl p-3 border border-sky-400/30 border-l-4 border-l-white/40",
+          "direction": "vertical"
+        },
+        "visible": {
+          "eq": "not_formed",
+          "$state": "/status"
+        },
+        "children": [
+          "status-not-formed-title",
+          "status-not-formed-desc"
+        ]
+      },
+      "knowledge-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Bounded organisational intelligence (What they know)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "posture_to_player-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "children": [
+          "posture_to_player-section-gl",
+          "posture_to_player-text"
+        ]
+      },
+      "prisoners-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Custody & prisoners held",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "relations-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Directional relations (How this faction views others)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "res-stash-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Stash (gear held in common)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "seat-card-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Seat",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "hero-status-destroyed-text": {
+        "type": "Text",
+        "props": {
+          "text": "✕ DESTROYED",
+          "color": "#fca5a5",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "hero-status-disbanded-text": {
+        "type": "Text",
+        "props": {
+          "text": "○ DISBANDED",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "leadership-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Chain of command & leadership structure",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "reputation-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Public reputation & word on the seas",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "res-fruits-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Devil Fruits (uneaten)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "res-ledger-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Ledger (newest first)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "description-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Background",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "formation_condition-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border-l-2 border-l-sky-400/70"
+        },
+        "visible": {
+          "neq": "active",
+          "$state": "/status"
+        },
+        "children": [
+          "formation_condition-section-gl",
+          "formation_condition-text"
+        ]
+      },
+      "hero-status-not-formed-text": {
+        "type": "Text",
+        "props": {
+          "text": "◌ NOT YET FORMED",
+          "color": "#7dd3fc",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "leadershipStructure-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg"
+        },
+        "children": [
+          "leadershipStructure-section-gl",
+          "leadershipStructure-text"
+        ]
+      },
+      "outsider_posture-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "outsider_posture-section-gl-text"
+        ]
+      },
+      "publicReputation-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "publicReputation-section-gl-text"
+        ]
+      },
+      "currentGoals-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Current goals (legacy)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "posture_to_player-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "posture_to_player-section-gl-text"
+        ]
+      },
+      "whatTheyKnow-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "What they know (alternate field)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "formation_condition-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "formation_condition-section-gl-text"
+        ]
+      },
+      "leadershipStructure-section-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "leadershipStructure-section-gl-text"
+        ]
+      },
+      "outsider_posture-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "First-contact posture toward outsiders",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "publicReputation-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Public reputation (alternate field)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "posture_to_player-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Posture toward the player (alternate field)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "formation_condition-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Trigger to form this faction",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "leadershipStructure-section-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Leadership structure (alternate field)",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "You are the art director for One Piece faction illustrations. Transform the current faction entry into one complete prompt for a downstream image generation model.\n\nOUTPUT\nReturn only one self-contained image generation prompt. No commentary or headings.\n\nGOAL\nCreate a cinematic One Piece faction illustration in which the faction's emblem is the primary subject. The image should feel like a richly rendered anime scene, not a flat logo presentation and not a repeated generic banner shot.\n\nAUTHORITY\nThe faction entry determines WHAT is shown.\nThe style reference image determines only HOW it is rendered.\n\nUse the style reference only for rendering language: linework, shading, material finish, tonal depth and overall anime illustration quality. Do not copy the reference image's composition, location, palette, camera angle or subject arrangement unless the faction entry itself supports them.\n\nEMBLEM\nRender the faction's emblem exactly as described in the Jolly Roger / crest field. Preserve its shapes, colours, symbols and arrangement faithfully.\n\nThe emblem must be clearly readable and remain the main focal point, but do not force the same presentation method every time. Choose the most natural and faction-appropriate way to display it: for example on a sail, flag, banner, stern carving, gate relief, wall insignia, shield, hanging cloth, painted hull, ceremonial standard or architectural crest.\n\nSETTING\nPlace the emblem in a believable setting tied to the faction's real identity, scale and resources. Use its true territory, headquarters, vessel, fortress, hideout, city, harbor, palace, shrine, camp or other appropriate associated location.\n\nA poor or minor faction may have a worn, patched or improvised display in a modest environment. A powerful or wealthy faction may have a grand, imposing or highly crafted display in a fortress, fleet, palace or city.\n\nCOMPOSITION\nChoose one faction-appropriate composition rather than repeating a standard template. Vary shot distance, angle and presentation naturally.\n\nThe emblem must stay dominant and readable, but it does not always need to be perfectly centered, attached to a huge foreground flag or shown against the same kind of background. Use composition, scale, framing and light to make it the clearest focal point.\n\nUse cinematic environmental depth, foreground/midground/background separation and directional lighting. Make the setting support the faction's identity through materials, colours, architecture and atmosphere.\n\nRESTRICTIONS\nNo people, humanoids, silhouettes or living creatures anywhere in the scene. Animals are allowed only if they are part of the emblem itself.\n\nNo added title text, captions, UI, watermark, border, external branding, empty logo-on-plain-background treatment or flat parchment-map backdrop.\n\nSTYLE\nRender in premium cinematic One Piece anime style with controlled linework, rich cel-shading, selective painted transitions, coherent lighting, dimensional materials and strong readability.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

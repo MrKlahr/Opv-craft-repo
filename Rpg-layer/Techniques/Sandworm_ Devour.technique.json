@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019fa4ed-346d-75fa-9528-01577fbf2934"
+  },
+  "key": "sandworm-devour",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Sandworm: Devour",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6e87a095-52ad-4283-970a-9c1d00111909"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 12 + 4 × personal Core Power + ceil(Attack / 2); Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 2 spaces.\n\nResolve again at the start of each of the user’s next two turns against everyone in the affected area; use the printed reduced damage formula. Three activations total, not an indefinite hazard.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "mushi-mushi-no-mi-model-sandworm",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-61e8c2ed5071",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "persistent-effect",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "crush",
+  "description": "It comes up under them and closes, and there is nothing left to bury.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You burst up from under your prey and close your jaws on them, swallowing whatever's left. The bite keeps grinding at the start of your next two turns.\n\n**How to use it:** Costs your Attack for the turn and Stamina.\n\n**The details:**\n- Roll d10 + Muscle; the target rolls to defend.\n- Reaches up to 2 squares away.\n- Damage = 36 + about half your Strength attack score, minus the target's Defense.\n- Lingering bite: resolves again at the start of your next two turns against anyone in the area — three activations total.\n\n**Good to know:** Requires the Mushi Mushi no Mi, Model: Sandworm. Pay Stamina on every resolution.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Mushi Mushi no Mi, Model: Sandworm. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

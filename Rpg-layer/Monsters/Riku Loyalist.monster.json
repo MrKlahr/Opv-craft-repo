@@ -1,0 +1,95 @@
+{
+  "$craft": {
+    "referenceId": "7f5016aa-22ae-546a-b0c0-f878e023f23a"
+  },
+  "haki": false,
+  "name": "Riku Loyalist",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/e0cd44fa-cac5-4044-a3f5-801adab07264",
+    "generation": {
+      "prompt": "A former Dressrosa royal soldier turned dockhand, a broad-shouldered veteran with weathered features, practical work clothes beneath a worn remnant of royal guard armor, and an old, meticulously oiled sword. He lunges into a defensive thrust, blade angled to disarm an unseen attacker while his braced stance shields frightened civilians just behind him; two fellow loyalists charge through the haze at his back. Wary eyes and clenched jaw show a man who hides his allegiance until the old king is threatened. Set amid a shadowed Dressrosa harbor lane, with battered stonework, drifting dust, and scattered sparks. Dynamic low-angle three-quarter action composition, foreground fighter in sharp focus, strong directional light catching the blade and worn armor against moody, dark edges. Premium modern pirate-adventure anime illustration: controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte materials, crisp silhouettes, and subtle action streaks.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 6,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide. Day 1: Dressrosa is ruled by the Donquixote Family and the old king is in hiding. These are the few who never believed the story told about him.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights to protect, never to conquer. Stands between civilians and danger, tries to disarm before wounding, and will not strike first. Hides his loyalty in public and drops the pretence the moment a member of the royal family is threatened.",
+  "keywords": [
+    "dressrosa",
+    "riku-family",
+    "royal-army",
+    "loyalist"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 5,
+    "spirit": 6,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "riku-loyalist-royal-guard-thrust",
+        "referenceId": "01a1f047-6040-763c-9a16-ceee0f701f50",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A former soldier of Dressrosa's royal army, now a dock hand, an arena guard or a gladiator, who still keeps his old sword oiled. The Riku kings ruled for centuries without a war, and he was trained in that tradition.",
+  "disposition": "Wary of strangers and of anyone who serves the Donquixote Family. Warm to those who speak well of King Riku.",
+  "default_count": 3,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "links": {
+    "files": [
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    ],
+    "key": "uxcql1.5"
+  }
+}

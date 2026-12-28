@@ -1,0 +1,69 @@
+{
+  "$craft": {
+    "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e"
+  },
+  "key": "thrust",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Thrust",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a9d291e4-9d86-4d10-b39a-b1646d6b9632"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nMove 2 extra spaces before or after the attack; this does not ignore Zones of Control.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [
+    {
+      "slug": "gan-falls-lance",
+      "referenceId": "019f6628-2cd6-7f20-bb2f-5a22da6ae2d6",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "shuras-heat-dial-lance",
+      "referenceId": "019f6628-2cea-717c-95f4-143ba32d90b3",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "sorvans-shandia-spear",
+      "referenceId": "019fd1a8-df4d-708a-b66b-19847eff562c",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "broken-harpoon-head",
+      "referenceId": "019f1339-0f9b-7444-a69e-79cb88c6ffc0",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "kamakiris-war-spear",
+      "referenceId": "019f6628-2d00-72f0-89a7-66109c2a5837",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "ryuboshis-rapiers",
+      "referenceId": "019fd1a5-e359-747a-a810-4e6bbac77074",
+      "fileTypeSlug": "equipment"
+    }
+  ],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "dash",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "pierce",
+  "description": "The whole point of a long weapon: you hit them before they reach you, then give ground so they still cannot. Damage comes from the weapon.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You jab with a long weapon, hitting a distant foe and then stepping back so they still can't reach you.\n\n**How to use it:** Spend your Attack action and Stamina (paid even on a miss).\n\n**The details:**\n- You can hit an enemy up to 4 squares away.\n- Roll d10 + Dexterity; the target rolls to defend. You win ties; beating them by 10+ is a Critical.\n- Damage: 30 + your Agility attack score, minus their Defense, never below 0.\n- You also get to move 2 extra squares before or after the attack.\n\n**Good to know:** That free movement doesn't dodge enemy zones — leaving a foe's Zone of Control still costs the extra square. Requires a long weapon you actually own and can use.",
+  "source_page": 80,
+  "requirements": "Requires the stated equipment to be positively owned, accessible and usable.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,79 @@
+{
+  "$craft": {
+    "referenceId": "01a275d5-90b3-71b5-a8d0-fa039f0578fe"
+  },
+  "haki": false,
+  "home": [],
+  "name": "Guard Captain",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/09f9ab52-200d-47d3-94b9-f58a4c6b52d7",
+    "generation": {
+      "prompt": "A seasoned guard captain surges into the foreground, broad-shouldered and visibly older than the watchmen charging at his back, his weathered face set in a stern command to surrender. He wears practical, faction-neutral town-watch armor: dark padded coat beneath battered steel plates, leather straps, a plain crestless helmet, and a heavy cloak snapping in the wind. One gloved hand signals his troops forward while the other drives a long, well-kept saber through a decisive captain’s cut. Two guards follow close behind through swirling dust, looking to him for orders. Ruined fort gates and shadowed stone ramparts loom in the background. Dynamic low-angle three-quarter action framing, the captain in sharp focus; cinematic dark anime concept art with controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte metal and cloth, deep charcoal and muted navy with warm amber sparks, dramatic directional firelight, smoky atmosphere, crisp highlights, moody dark edges.",
+      "status": "success",
+      "finishedAt": "2026-12-16T22:27:18.962Z"
+    }
+  },
+  "level": 6,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Marine Pursuit Trooper.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Stays behind his guards and gives orders. Steps in against whoever leads the other side. Calls for surrender before he calls for blood.",
+  "keywords": [
+    "generic",
+    "guard captain",
+    "captain",
+    "watch officer",
+    "guard",
+    "officer"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "guard-captain-captains-cut",
+        "referenceId": "01a2741a-c765-74a4-a58c-7fd23dc5599c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "The officer of a town watch, a fort's gate or a rich house's guard in any sea: older, better armed and the one the guards look to. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "slash"
+}

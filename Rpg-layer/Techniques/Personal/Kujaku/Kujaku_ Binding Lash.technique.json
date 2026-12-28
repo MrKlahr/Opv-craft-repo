@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "eb3f65c0-aa84-51c7-98b2-b9731eca76fb"
+  },
+  "key": "kujaku-binding-lash",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Kujaku: Binding Lash",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d4e6ca04-f02c-4a6f-866a-411421d7442b"
+  },
+  "owner": {
+    "slug": "kujaku",
+    "referenceId": "fac073f0-6b4d-593f-9ed7-82e47e0f9649",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's matching Active Attribute or a legal defensive substitution. Attacker wins ties. On a hit, deal 15 + 5 × personal Core Power + the owner's Agility Attack, reduced by Defense, minimum 0. Pay the computed Stamina cost even on a miss. No separate weapon damage or extra attacks are added. Target one enemy in Zone of Control. A successful hit also makes the target Immobilized under the ordinary condition rules; it grants no control over their choices.",
+  "limits": [],
+  "source": {
+    "slug": "muchi-muchi-no-mi-whip-whip-fruit",
+    "referenceId": "5915e40c-b29c-5364-9687-8d2f8b7e7d26",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "muchi-muchi-no-mi-whip-whip-fruit",
+      "referenceId": "5915e40c-b29c-5364-9687-8d2f8b7e7d26",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "modifiers": [
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "slash",
+  "description": "The whip snaps around a limb or weapon arm, tightening as Kujaku pulls the target out of a clean fighting stance.",
+  "flaw_grants": [],
+  "plain_words": "The whip snaps around a limb or weapon arm, tightening as Kujaku pulls the target out of a clean fighting stance. Use the printed action, opposed roll and cost; pay Stamina even if the attempt misses.",
+  "source_page": 80,
+  "requirements": "Kujaku must have the stated training, tools and access; the learned row supplies personal Core Power.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction.",
+  "minimum_core_power": 1
+}

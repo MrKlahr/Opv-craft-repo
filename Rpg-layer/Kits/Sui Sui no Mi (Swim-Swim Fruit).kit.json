@@ -1,0 +1,137 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fd-55670a55b4b1",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Sui Sui no Mi (Swim-Swim Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/260ca06d-a3f7-4f85-a351-5fc6dfcb1eeb"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "sui-sui-ground-dive",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-f5c26b8e4612",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "sui-sui-surfacing-strike",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-fa4ff4c6803b",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "sui-sui-undertow",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-ffc43b609317",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Sui Sui no Mi (Swim-Swim Fruit) — Paramecia-type. The user swims through solid matter as though it were water — stone, sand, steel, walls. No room is sealed against them and no floor is a floor.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. Paradoxically harmless in water: the swim works on solids, and open sea drains the user like any fruit-eater.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Cross a fortress wall from the wrong side of it and take what was thought sealed.",
+      "unlocks": "Skill Practiced Flow (Through the Solid)"
+    },
+    {
+      "tier": 3,
+      "earns": "Hold your course through a surface that fights — steel, living opponent, a moving battle line.",
+      "unlocks": "Skill Phasing"
+    },
+    {
+      "tier": 4,
+      "earns": "Win a fight without ever standing on the battlefield at all.",
+      "unlocks": "Skill Deeper Power (Suited to the Medium)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Sui Sui)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "curving-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-cd594503ac02",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Emergent Strike"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Emergent Strike"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Through the Solid",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "phasing",
+        "referenceId": "2df2dc81-bf7e-5f19-8731-543b375ada38",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Suited to the Medium",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Sui Sui",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "phasing-attack"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019f3868-5489-7db8-ba95-82f64f361f28"
+  },
+  "key": "rankyaku-tempest-kick",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Rankyaku (Tempest Kick)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/52c1588a-72df-4d52-a9e9-f4b94306ba89"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 2 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "rokushiki",
+      "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "slash",
+  "description": "A sweeping kick at such speed that the compressed air becomes a razor-sharp blade, slicing through everything in its path. The crescent-shaped air blade travels in a straight line, cutting through enemies. The user's leg acts as the origin point.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You kick so fast the air itself becomes a razor-sharp blade that cuts everything in a straight line in front of you.\n\n**How to use it:** Costs your Attack for the turn and Stamina.\n\n**The details:**\n- Roll d10 + Muscle; each target rolls to defend (ties go to you).\n- Hits everything in a line 2 squares long from you — including friends and Flying enemies.\n- Damage = 35 + your Strength attack score, minus each target's Defense.\n\n**Good to know:** Requires real access to Rokushiki. You can't just take this from a list — you have to learn it. Pay Stamina even if everyone dodges.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Rokushiki. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.\n\nHARU — DEFERRED LINK NOTE (do not \"fix\"): Haru holds Rokushiki at Mastery T1. The T1 Trait Six Powers (−1 Stamina) is written for Boost Cores; the engine ignores applies_to, so crediting it to this damage core would be an unexplained Stamina discount. While Haru's Rokushiki Mastery is below Tier 4, credit no Rokushiki trait to his Rankyaku. His link takes effect when his Source Mastery reaches T4 — Six-Power Flow (−1 Stamina, every Core) is then true for every linked move and the link becomes honest. NPC practitioners at higher tiers (Lucci, Who's-Who, Blueno, and the like) keep the link as-is.",
+  "minimum_core_power": 1
+}

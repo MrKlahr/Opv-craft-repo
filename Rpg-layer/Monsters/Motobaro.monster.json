@@ -1,0 +1,90 @@
+{
+  "$craft": {
+    "referenceId": "01a22d42-e47a-764c-a878-e5376eb5261f"
+  },
+  "haki": false,
+  "name": "Motobaro",
+  "flaws": [],
+  "level": 8,
+  "notes": "Canon beast added 30 Nov 2026 (charlist batch B). Duval rides him on a saddle with pockets for harpoon cartridges. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Banana Gator.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "He charges with lowered horns under Duval's saddle and can break out of a cage. A foe with overwhelming willpower can frighten him into fleeing.",
+  "keywords": [
+    "paradise",
+    "sabaody",
+    "flying-fish-riders",
+    "beast",
+    "bison",
+    "steed",
+    "unique"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 12,
+    "mind": 3,
+    "spirit": 5,
+    "agility": 7,
+    "strength": 13
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "primal-charge",
+        "referenceId": "019f501d-14c5-7cc0-bff2-04860a810aef",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pounce-attack",
+        "referenceId": "019f141f-fc6c-7774-ac83-ffe9712fd2c8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "Duval's pet bison and steed, a huge bison with small limbs and short horns that can also swim. His horns, called the Heart-smashing Horns, tear holes in village dams and broke Duval out of the Marines' hands.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Missing canon beast added 30 Nov 2026 (charlist batch B, One Piece Fandom wiki). Level by strength on the level-30 scale.",
+  "weapon_damage_type": "crush",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e38a7f6a-7496-42e3-bce7-151730348491"
+  },
+  "home": [
+    {
+      "slug": "sabaody-archipelago",
+      "referenceId": "019ec255-4d55-7c50-9363-0ca522550dd4",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

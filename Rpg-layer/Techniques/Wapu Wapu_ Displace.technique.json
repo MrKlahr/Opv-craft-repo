@@ -1,0 +1,39 @@
+{
+  "$craft": {
+    "referenceId": "01a28639-5edc-7075-9c8a-d02a516c10b3"
+  },
+  "key": "wapu-wapu-displace",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Wapu Wapu: Displace",
+  "effect": "Attack Action. Oppose d10 + Intuition against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Mind + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nOn a hit, move the target up to 3 spaces. Collisions apply the printed Reposition Damage Increment rules; ordinary damage is not rolled again.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "wapu-wapu-no-mi-warp-warp-fruit",
+      "referenceId": "01a2330e-1a94-7189-bf7f-2d7290b43cf0",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "reposition",
+      "rank": 2
+    }
+  ],
+  "core_power": 2,
+  "damage_type": "crush",
+  "description": "One touch and the enemy is somewhere else: a few strides away, into a wall or into a friend.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You warp a foe a short way, into a wall, off a ledge or into their friends.\n\n**How to use it:** Spend your Attack action. Costs Stamina (paid even on a miss).\n\n**The details:**\n- Target one foe within reach; roll d10 + Intuition vs. their defense.\n- Damage 25 + your Mind attack score, minus their Resistance; on a hit they land up to 3 squares away, and slamming into something adds collision damage.\n\n**Good to know:** Requires the Warp-Warp Fruit. The cheapest Wapu Wapu design: learnable from level 1.",
+  "requirements": "Requires actual access to Wapu Wapu no Mi (Warp-Warp Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "template",
+  "adaptation_notes": "Catalogue design for the Warp-Warp Fruit: Reposition 2 (3 spaces for a move that is not Strength). No canon move name is known; the name says what it does.",
+  "minimum_core_power": 1
+}

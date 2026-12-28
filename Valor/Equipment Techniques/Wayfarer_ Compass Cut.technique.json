@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "d644aeda-306c-5ab7-b600-be30c7d0ff8d"
+  },
+  "key": "wayfarer-compass-cut",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Wayfarer: Compass Cut",
+  "image": {
+    "generation": {
+      "prompt": "High-contrast stylized manga finisher illustration of the Wayfarer Compass Cut technique in One Piece. A synced blade wielder carves two crossing cuts that always find their bearing, an emerald wind trail guiding the blade true through its lethal arc. Against a pitch-black and charcoal void with explosive sumi-e black brush-ink splatter and jagged kinetic shockwave arcs, a single explosive burst of emerald wind arcs erupts along the harmonized slash. Ultra-bold black ink linework, dramatic chiaroscuro lighting, dark obsidian edges designed for an ability icon and widescreen banner.",
+      "status": "generating"
+    }
+  },
+  "effect": "Use one Attack Action to send a precise physical cutting arc at one target within 4 spaces (Agility Ranged Technique rank 1). Oppose d10 + Dexterity with the legal defense. On a hit deal 35 + Agility Attack before Defense. Pay 3 Stamina after Synchronization Limit. The item does not remove cover or grant automatic hits.",
+  "limits": [
+    {
+      "key": "synchronization-limit",
+      "rank": 2,
+      "condition": "Requires the functional Wayfarer instance with synchronization at least 2.",
+      "stamina_reduction": 4
+    }
+  ],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [
+    {
+      "slug": "wayfarer-ego-weapon-template",
+      "referenceId": "efae595b-f904-5c82-8c00-191fcaa1cf00",
+      "fileTypeSlug": "equipment"
+    }
+  ],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "slash",
+  "description": "A Technique intrinsic to the noncanon Wayfarer Ego Weapon template. It becomes usable only through the actual wielded item and its synchronization.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A precise cutting arc from the Wayfarer weapon that reaches an enemy at a distance.\n\n**How to use it:** Spend your Attack for the turn and 3 Stamina. It requires the Wayfarer at Synchronization 2 or higher.\n\n**The details:**\n- Range: 4 squares.\n- Roll d10 + Dexterity; the target rolls to defend.\n- Damage: 35 + your [Agility] attack score, minus the target's Defense.\n\n**Good to know:** It does not ignore cover or give automatic hits. This Technique only works through the actual Wayfarer item — using it doesn't spend your own personnel points or a personal Ultimate slot.",
+  "source_page": 119,
+  "requirements": "Intrinsic item access only. Wield the actual functional Wayfarer instance and meet synchronization 2. Item-granted access does not spend permanent PC TP or a personal Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Noncanon static Ego Weapon level-4 example. Authored Technique Level 5; Synchronization Limit rank 2 reduces Stamina by 4. Its item Core Power is the authored value, not a free player purchase. No additional Weapon Requirement discount is applied.",
+  "minimum_core_power": 4
+}

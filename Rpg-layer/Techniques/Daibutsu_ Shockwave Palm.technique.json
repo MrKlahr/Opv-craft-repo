@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019fa4ed-346c-743c-981b-fc31ce2dcd56"
+  },
+  "key": "daibutsu-shockwave-palm",
+  "core": "ultimate-damage",
+  "mode": "technique",
+  "name": "Daibutsu: Shockwave Palm",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6e8e0be3-b80e-4545-8f44-6605d07331c6"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nLine: 7 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nObjects hit suffer 2 additional durability damage. Structures collapse only when their durability/supports actually fail.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "hito-hito-no-mi-model-daibutsu",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-3ac3060339fe",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "crush",
+  "description": "An open palm, held out almost gently, and the shockwave takes the street off the map.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You hold out your palm and a shockwave rolls down the field, crushing everything in a straight line — friends included.\n\n**How to use it:** This is an **Ultimate** that uses your **Attack action**. Costs 18 Stamina, once per scene on an earned Ultimate slot.\n\n**The details:**\n- Hits everything in a **line 7 squares** long from you.\n- Roll d10 + Spirit against each target; beat their roll and they're hit.\n- Damage: **24 + 8 × your Core Power + your Spirit attack score**, minus their Resistance (never below 0).\n- Objects struck take 2 extra durability damage.\n\n**Good to know:** Allies in the line get hit too, so aim carefully. You pay the Stamina even if you miss. Needs the Hito Hito no Mi, Model: Daibutsu.",
+  "source_page": 94,
+  "requirements": "Requires actual access to Hito Hito no Mi, Model: Daibutsu. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

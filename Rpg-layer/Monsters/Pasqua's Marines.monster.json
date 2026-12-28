@@ -1,0 +1,178 @@
+{
+  "$craft": {
+    "referenceId": "01a236bf-f44a-715a-8ba4-6ed803c0a20b"
+  },
+  "haki": false,
+  "home": [
+    {
+      "slug": "marineford",
+      "referenceId": "019ec255-d054-71c8-a3e3-c6f1f23c6a07",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "name": "Pasqua's Marines",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "reckless-protector",
+        "referenceId": "01a1a1b7-2466-7520-826d-2e4ff185d486",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/11390cab-495b-452b-8c26-12484578dd0e",
+    "generation": {
+      "prompt": "A young Marine in a fresh uniform mid-swing with a cutlass, a Marine archer drawing her bow behind him, a harbour pier and Marine pennant.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.809Z",
+      "finishedAt": "2026-12-11T10:42:12.428Z"
+    }
+  },
+  "level": 7,
+  "notes": "Named group of 4: Akibi, Rongo, Pukau and Isoka. Each has a row in Members with a note and their NPC file. The GM picks which member it is; use one or a few, and promote one to a Character only if the story needs them alone.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "combination-attack",
+        "referenceId": "7c8107e7-ab3b-5434-ad19-3d3515700298",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Stealth"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    }
+  ],
+  "members": [
+    {
+      "npc": {
+        "slug": "akibi",
+        "referenceId": "01a2367e-74fc-7509-bb12-583870a35045",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Akibi",
+      "note": "Marine under Pasqua; loyal to his old friends.",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/43bf04dc-c6ec-405c-a1de-3f56ff098131"
+      }
+    },
+    {
+      "npc": {
+        "slug": "rongo",
+        "referenceId": "01a2367e-7500-71a8-9cf6-8def9964b745",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Rongo",
+      "note": "Youngest of the old Pumpkin Pirates; energetic, carries a sword."
+    },
+    {
+      "npc": {
+        "slug": "pukau",
+        "referenceId": "01a2367e-7500-71a8-9cf6-33fb47f74d2a",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Pukau",
+      "note": "Archer who hits targets from a great distance."
+    },
+    {
+      "npc": {
+        "slug": "isoka",
+        "referenceId": "01a2367e-74fd-713d-9985-b65e6858f7f9",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Isoka",
+      "note": "High-ranking Marine with a sword; calm in any situation."
+    }
+  ],
+  "behavior": "They look after each other first. They argue over old loyalties but fight as one. They set ambushes and shoot from range before closing in.",
+  "keywords": [
+    "marines",
+    "pumpkin-pirates",
+    "pasqua"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 8,
+    "mind": 5,
+    "spirit": 8,
+    "agility": 14,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "pasquas-marines-long-shot",
+        "referenceId": "01a236bf-f44b-7084-a878-afb4635fb173",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pasquas-marines-old-crew-ambush",
+        "referenceId": "01a236bf-f44b-7084-a878-b3a9098cc1d9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pasquas-marines-cover-for-a-friend",
+        "referenceId": "01a236bf-f44b-7084-a878-aaa6c6433875",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "Former chore boys and girls of the Pumpkin Pirates who joined the Marines under Pasqua: old friends in uniform, with swords and a bow.",
+  "disposition": "neutral",
+  "default_count": 1,
+  "conversion_notes": "Fighting-NPC block made on 2 Dec 2026 (briefs/fighting-npcs-plan.md). Shared soldier stat block at level 7: attributes 43/43, Skill Points 31/31, Technique Points 20/20.",
+  "weapon_damage_type": "pierce"
+}

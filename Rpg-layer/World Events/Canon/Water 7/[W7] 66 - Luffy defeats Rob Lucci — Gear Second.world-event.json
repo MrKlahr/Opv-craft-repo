@@ -1,0 +1,152 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-def9-7a08-a213-27ad862f762e",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[W7] 66 - Luffy defeats Rob Lucci — Gear Second",
+  "saga": "water-7",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a9b53f67-6e0e-4520-a137-4aac2557c6f4"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Read both combatants before resolution. A dead, imprisoned, absent or allied Lucci means no recreated boss fight. Persist the real result and downstream escape/custody changes; never mark Lucci defeated or grant Gear Second merely from day 66."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "enies-lobby",
+    "referenceId": "019ec255-2865-7720-bda4-e1a6938959e7",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 66,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Luffy unveils Gear Second and defeats Rob Lucci in a climactic battle at the Gates of Justice. The strongest CP9 agent falls. Forces: monkey-d-luffy, rob-lucci.",
+  "predecessor": {
+    "slug": "w7-66-cp9-battles-the-crew-fights-the-assassins",
+    "referenceId": "019f8b7c-def1-78e4-b1f9-3eeb96036ff5",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Luffy unveils Gear Second and defeats Rob Lucci in a climactic battle at the Gates of Justice. The strongest CP9 agent falls. Forces: monkey-d-luffy, rob-lucci.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 66,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Read both combatants before resolution. A dead, imprisoned, absent or allied Lucci means no recreated boss fight. Persist the real result and downstream escape/custody changes; never mark Lucci defeated or grant Gear Second merely from day 66. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [],
+  "causes": [
+    {
+      "condition": "Luffy AND Rob Lucci remain alive, able to fight and actually co-located at the reachable Enies Lobby battlefield; capturing, killing, recruiting, diverting or removing Lucci earlier breaks this confrontation even if Luffy is available.",
+      "status": "intact",
+      "evidence": "Authored dependency from [W7] 66 - Luffy defeats Rob Lucci — Gear Second; re-read Monkey D. Luffy, Rob Lucci, Nico Robin and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Lucci remains willing and able to oppose the rescue under actual orders/loyalty; Robin’s custody/rescue circumstances still give the conflict a cause.",
+      "status": "intact",
+      "evidence": "Authored dependency from [W7] 66 - Luffy defeats Rob Lucci — Gear Second; re-read Monkey D. Luffy, Rob Lucci, Nico Robin and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Luffy’s use of Gear Second requires the actually learned technique, capability and resources; the event never grants it as a prerequisite to its own result.",
+      "status": "intact",
+      "evidence": "Authored dependency from [W7] 66 - Luffy defeats Rob Lucci — Gear Second; re-read Monkey D. Luffy, Rob Lucci, Nico Robin and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "The duel actually resolves with Luffy defeating Lucci; PC actions, dice, injury, withdrawal or a different victor are not selected by the schedule.",
+      "status": "intact",
+      "evidence": "Authored dependency from [W7] 66 - Luffy defeats Rob Lucci — Gear Second; re-read Monkey D. Luffy, Rob Lucci, Nico Robin and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "cipher-pol",
+      "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Canon: Luffy unveils Gear Second and defeats Rob Lucci in a climactic battle at the Gates of Justice.",
+  "ends_danger": [
+    "cp9-witnesses"
+  ],
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "lucci",
+        "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "kaku",
+        "referenceId": "019f386a-2fbd-78dc-88f3-aad1a7b45e21",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "kalifa",
+        "referenceId": "019f386b-1c95-7008-99f3-f45a8064a47b",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "blueno",
+        "referenceId": "019f386a-c04c-7e48-bae5-fefc96c536c6",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "w7-66-arrival-at-enies-lobby",
+      "referenceId": "019f8b7c-deca-7b38-bd00-7c028fe6c265",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "lucci",
+      "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "lucci",
+      "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "robin",
+      "referenceId": "019f33af-f53e-7868-bf13-a54cdf54d0b5",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

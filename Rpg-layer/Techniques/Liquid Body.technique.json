@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "019fd403-856b-749c-b820-7ec23241b393"
+  },
+  "key": "liquid-body",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Liquid Body",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ee047293-fca1-460f-9025-ab782b87e91d"
+  },
+  "effect": "Support Action. Grant Great Evasion rank 1 for three rounds including activation. The purchased grants cost 8 SP, so personal Core Power must be at least 4. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "toro-toro-no-mi-melt-melt-fruit",
+      "referenceId": "019fd404-1846-70ac-9a45-37a308425467",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 4,
+  "description": "Toro Toro no Mi. The body comes apart into an unidentified liquid and a blow passes through where a person was standing.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The Toro Toro no Mi lets you turn your body into liquid so a blow passes right through where a person used to be — making you a lot harder to land a solid hit on.\n\n**How to use it:** Spend a Support action and 7 Stamina.\n\n**The details:**\n- Grants you the Great Evasion skill at rank 1.\n- Only you (self-limit) can get this Boost.\n- Lasts 3 rounds, counting the round you activate it.\n- A new Boost replaces any old Boost — no stacking Boosts.\n\n**Good to know:** Requires the Toro Toro no Mi (Melt-Melt Fruit). A slippery defensive opener that makes you tough to pin down.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Toro Toro no Mi (Melt-Melt Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 4
+}

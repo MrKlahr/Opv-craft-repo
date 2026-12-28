@@ -1,0 +1,33 @@
+{
+  "$craft": {
+    "referenceId": "c8e82666-a099-5e22-b7da-7a43a379b039"
+  },
+  "key": "extra-action",
+  "name": "Extra Action",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8de7f846-f8aa-4ca0-9ede-a81d837635fe"
+  },
+  "action": "",
+  "effect": "You may use two Support Actions every turn.",
+  "season": 4,
+  "special": "If you use a Slow Action, it denies both of your Support Actions. If you gain this Skill through a Boost or Transformation during your own turn, you don’t get an additional Support Action until the following turn.",
+  "category": "permanent",
+  "level_up": "",
+  "description": "You are able to act more frequently in battle.",
+  "plain_words": "**What it does:** You get more done in each turn of combat.\n\n**How to use it:** Always on (permanent).\n\n**The details:**\n- Every turn you can take two Support actions instead of one.\n\n**Good to know:** Using a Slow action (which takes your whole turn) cancels both of your Support actions that turn. If you gain this skill mid-turn from a Boost or Transformation, the extra Support action doesn't come until your next turn.",
+  "in_play": "By itself: two Support actions every turn.",
+  "progression": "Fixed",
+  "source_page": 39,
+  "availability": "purchasable",
+  "initial_cost": 12,
+  "upgrade_cost": 0,
+  "prerequisites": "",
+  "stat_adjustments": [],
+  "triggers": [
+    {
+      "when": "turn",
+      "does": "support",
+      "amount": 1
+    }
+  ]
+}

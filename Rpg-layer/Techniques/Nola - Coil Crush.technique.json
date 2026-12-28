@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "77699dd5-d70b-504b-92e3-19dc5775aac9"
+  },
+  "key": "nola-coil-crush",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Nola - Coil Crush",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a55fd329-a15c-46b9-92a8-39085df50d81"
+  },
+  "effect": "Attack Action. Damage Core Power 9 with Sapping Strike (+0) gives Technique level 9. Base cost is 2 + 9 = 11 Stamina; Sequence Limit reduces it by 4, for 7 Stamina. Before each activation Nola must have used Nola - Hungry Bite earlier in this scene since its previous Coil Crush; consume that sequence permission once. Target one enemy in actual Zone of Control. Roll d10 + Muscle, including the Master +1, Increased Size and other applicable roll adjustments, against the target's permitted matching or substituted Active Attribute. Sapping Strike replaces normal Damage Core damage with 12 + 4 x personal Core Power + ceil(Strength Attack / 2). Strength Attack is 3 x (Strength + Level), plus purchased Attack adjustments under the campaign Master ruling. Subtract the target's Defense from normal physical damage, to a minimum of zero. If the attack hits, after Defense determine the actual initial damage; on the target's next three turns apply an additional ceil(initial damage / 3) each turn, ignoring Defense and Resistance for that ongoing damage. Track the source, amount and remaining target turns. Escaping Immobilized does not itself erase this separately paid ongoing effect. There is no automatic ongoing Immobilized condition from Coil Crush.\n\nUse the acting participant's learned Core Power and current purchased effects. Spend the activation cost once, including a miss; keep all ongoing effects and expenditures on that participant, not the shared definition. Ordinary opposed ties favor the aggressor.",
+  "limits": [
+    {
+      "key": "sequence-limit",
+      "rank": 1,
+      "condition": "Must have used Nola - Hungry Bite earlier in this battle since the previous use of Nola - Coil Crush; spend that sequence permission on activation.",
+      "stamina_reduction": 4,
+      "target": "Nola - Hungry Bite"
+    }
+  ],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "sapping-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 9,
+  "damage_type": "crush",
+  "description": "After closing its jaws, Nola drives another loop of its body through the contested space. The pressure leaves a victim struggling for breath even after they escape the immediate coil.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** After Nola's bite, it drives another loop of its huge body through the space, crushing a victim and leaving them gasping for breath even after they squirm out.\n\n**How to use it:** Spend your Attack action and 7 Stamina. You can only use it after using **Nola - Hungry Bite** earlier in this battle (and you lose that permission once used).\n\n**The details:**\n- Targets one enemy right next to Nola.\n- Roll d10 + Strength; on a hit the target takes 48 + half your Strength attack score, minus their Defense.\n- For the target's next 3 turns they also take extra ongoing damage equal to one-third of the initial hit each turn.\n\n**Good to know:** The ongoing crush keeps hurting even if the target escapes an Immobilized state. Needs Nola's specific boss body.",
+  "source_page": 80,
+  "requirements": "Requires the specific named boss body and this personally learned Technique. A Source, narrative description or visible appendage does not grant an extra activation.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "adaptation_notes": "Authored One Piece boss adaptation using printed Valor V4.2 Cores, Modifiers and Limits, not an official named-monster statistic. Apply the complete Master NPC package and the project's declared interpretation of Master Attack.",
+  "minimum_core_power": 9
+}

@@ -1,0 +1,202 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ae-3ee9dae704a9",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Magu Magu no Mi (Magma-Magma Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c27f646e-73ec-4ccf-be92-357586e6c876"
+  },
+  "notes": "Elementally dominant over fire. Its Logia intangibility is standard — Haki, Seastone, or ice. Sakazuki is the only holder.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "logia",
+    "magu-magu-no-mi"
+  ],
+  "fruit_type": "Logia",
+  "techniques": [
+    {
+      "slug": "magu-magu-magma-body",
+      "referenceId": "01a1a868-ec47-766c-aa01-79742e17b766",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "magu-magu-great-eruption",
+      "referenceId": "019f9f64-e39f-7609-b7ab-8e7fe8c37232",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "magu-magu-hound-blaze",
+      "referenceId": "019f9f64-e39f-7609-b7ab-939f73d6e381",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Magu Magu no Mi (Magma-Magma Fruit) — Logia. The user becomes magma. It is the superior of the Mera Mera no Mi in the elemental hierarchy: magma burns fire itself, which is why Ace could not defend against it. Sakazuki can sink a warship by standing on the deck and can turn an island into a volcanic field in an afternoon.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "damage_traits": [
+    {
+      "type": "all",
+      "level": "immune",
+      "haki_bypasses": true
+    },
+    {
+      "note": "cools it to rock",
+      "type": "ice",
+      "level": "normal"
+    },
+    {
+      "note": "cools it to rock",
+      "type": "ice",
+      "level": "weak"
+    }
+  ],
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers and the Logia intangibility while contact lasts. Its element dominates fire: a magma strike overwhelms the Flame-Flame Fruit's intangibility and beats it outright. Ice cools the magma to rock: an ice strike gets through the Magma-Magma intangibility and leaves the body solid.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Start a fire the enemy cannot put out — burn where the ground ends.",
+      "unlocks": "Skill Lingering Harm (Burning Ground); Proficiency (Negotiation) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Sink a deck or scorch a harbour by standing on it — make the world burn under a working volcano.",
+      "unlocks": "Skill Violent Aura; Proficiency (Negotiation) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Overpower an element that should have answered fire — magma over a blaze.",
+      "unlocks": "Skill Deeper Power (Supervolcano); Proficiency (Negotiation) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Magu Magu)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "logia-body",
+        "referenceId": "01a1a868-2871-7734-a7ee-901f15abfb51",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "magma"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Magma Reach"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Burning Ground",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "violent-aura",
+        "referenceId": "078c6a0f-1002-5aa2-9ed1-1d3bf43e99d6",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Supervolcano",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Magu Magu",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_damage_types": [
+    "fire"
+  ],
+  "unlocks_modifiers": [
+    "phasing-attack",
+    "light-zone",
+    "violent-barrier"
+  ],
+  "unlocks_cores": [
+    "weather"
+  ]
+}

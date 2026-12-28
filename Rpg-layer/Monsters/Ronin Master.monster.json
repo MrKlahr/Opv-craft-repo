@@ -1,0 +1,78 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-f452323af6ec"
+  },
+  "haki": true,
+  "name": "Ronin Master",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/7de53b65-ce2b-42e0-951f-3a8d9b4c2a87",
+    "generation": {
+      "prompt": "A weathered Wano ronin master lunges into a decisive sword stroke, captured three-quarter view from a dramatic low angle. His grey hair is tied back beneath a battered straw kasa; an old scarred face, hard eyes, and worn samurai armor speak of wars survived and lords long gone. His frayed haori snaps around a powerful, battle-hardened frame as his timeworn katana sweeps toward the viewer, its polished edge catching a sharp streak of light. Show a single veteran swordsman, masterless and faction-free, silent and immovable even mid-attack. Set him on a rain-darkened, ruined Wano street, with broken timber, drifting smoke, and scattered embers framing the action. Premium dark anime adventure illustration: controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte cloth and weathered steel, coherent directional lighting, crisp silhouette, subtle impact sparks, moody dark edges, intense but disciplined composition.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 18,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Cipher Pol Field Agent.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Speaks little and waits to be attacked. Ends a fight in few strokes. Will stand aside for a cause he judges worthy.",
+  "keywords": [
+    "generic",
+    "samurai",
+    "ronin",
+    "master swordsman",
+    "wano",
+    "veteran"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "ronin-master-two-heads-one-breath",
+        "referenceId": "01a20ded-09e1-7302-932c-b24ee866492c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 17,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A masterless veteran of Wano's old wars, grey and scarred, whose sword has outlived every lord he swore to. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "slash"
+}

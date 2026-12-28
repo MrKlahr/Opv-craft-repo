@@ -1,0 +1,157 @@
+{
+  "$craft": {
+    "referenceId": "019fae94-624e-70ef-89e8-25f9420355dc",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Netsu Netsu no Mi (Heat-Heat Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c498e2ad-ae31-434b-a12b-cba38fe7eed9"
+  },
+  "notes": "Oven holds it. He can boil a sea and he uses it to seal harbours.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "netsu-netsu-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "netsu-netsu-heat-body",
+      "referenceId": "019fae94-624e-70ef-89e7-c0e1749a21d4",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "netsu-netsu-boiling-sea",
+      "referenceId": "019fae94-624e-70ef-89e7-be70fb2b9cc6",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "netsu-netsu-red-wall",
+      "referenceId": "019fae94-624e-70ef-89e7-c414509547e2",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Netsu Netsu no Mi (Heat-Heat Fruit) — Paramecia. The user heats their own body to whatever temperature they choose, up to and past the point where metal runs. They are not fire and cannot be doused; they are simply hot.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "damage_traits": [
+    {
+      "type": "fire",
+      "level": "immune",
+      "haki_bypasses": false
+    }
+  ],
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The body is its own element and cannot be doused; but the heat the user throws also runs through himself, so pushing it past his own limits can scald the hand that made it.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Touch something that should have burned you and leave it ruined anyway — the body that punishes contact.",
+      "unlocks": "Skill Practiced Flow (Radiant Heat)"
+    },
+    {
+      "tier": 3,
+      "earns": "Seal a harbour with heat — hold a whole approach by making it unusably hot.",
+      "unlocks": "Skill Violent Aura"
+    },
+    {
+      "tier": 4,
+      "earns": "Win against a race or a power without a counter to your heat — metal runs, and so does he.",
+      "unlocks": "Skill Deeper Power (White Body)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Netsu Netsu)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hazard-body",
+        "referenceId": "01a1a868-28d6-74c4-8646-7882792f3ca6",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "heat"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Scalding Contact"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Scalding Contact"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Radiant Heat",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "violent-aura",
+        "referenceId": "078c6a0f-1002-5aa2-9ed1-1d3bf43e99d6",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "White Body",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Netsu Netsu",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_damage_types": [
+    "fire"
+  ],
+  "unlocks_modifiers": [
+    "light-zone"
+  ]
+}

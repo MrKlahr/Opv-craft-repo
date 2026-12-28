@@ -1,0 +1,49 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2b-75a4-833d-6e8a30c01ed9"
+  },
+  "key": "komei-empty-fortress-stratagem",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Komei: Empty Fortress Stratagem",
+  "owner": {
+    "slug": "komei",
+    "referenceId": "019fb933-db16-7359-a8fd-9973e2f1de5c",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Intellect against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Mind + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 9 spaces away; can reach Flying targets.\n\nBlast: radius 2 around the target point; allies in the area are hit too, the user is not.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 3
+    },
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 17,
+  "damage_type": "wind",
+  "description": "The trap he set three moves ago closes, and the whole formation is swept off its feet.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A far ranged blast that hits an area and knocks targets down.\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Intellect (Mind); each target rolls to defend. Match or beat them to hit.\n- Damage: 160 + your Mind attack score, minus each target's Resistance.\n- Ranged: targets up to 9 spaces away; can reach Flying targets.\n- Blast: radius 2 around the target point; allies in the area are hit too, the user is not.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 17.",
+  "source_page": 94,
+  "requirements": "Komei must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Core Power +3 keeps the same Technique level.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/130d68ea-97b6-4262-b73d-faf593f056e1"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019f64ad-1c3b-7878-af09-1e300e1cafe6"
+  },
+  "key": "concussive-blast",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Concussive Blast",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ded2cbcb-23f9-4f62-83e2-d4d23200a7b5"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "crush",
+  "description": "The Surprise Ball ruptures in a violent burst of concussive force. Shrapnel and pressure slam outward in a small radius — the payload everyone fears.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The Surprise Ball ruptures in a violent burst of concussive force and shrapnel that slams into everything nearby.\n\n**How to use it:** Your Attack action, costing 7 Stamina.\n\n**The details:**\n- Hits everything in a small area (radius 1 square around the target point), not just one enemy.\n- Roll d10 + Aura [Spirit]; each target defends. Match or beat them and they're hit.\n- Damage: 30 + your Spirit attack score, minus their Resistance [energy toughness].\n\n**Good to know:** Friends in the blast area get caught too. You pay the Stamina even if you miss.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

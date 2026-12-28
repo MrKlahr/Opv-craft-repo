@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "019f9e10-2b02-7609-850f-b568201f8ea2"
+  },
+  "key": "bash",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Bash",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bf493f0d-6e31-4ceb-9ca8-50615a4f5057"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nOn a successful hit, target is Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [
+    {
+      "slug": "mr-4s-four-ton-bat",
+      "referenceId": "019f33b2-27f4-7f90-b867-e0432c05776b",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "iron-mace",
+      "referenceId": "019f2704-6a53-7428-aaf1-bbe3e9ce5b5e",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "miss-valentines-parasol",
+      "referenceId": "019f33b2-2141-7b20-a5ec-fa239abdfa95",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "twin-metal-bats",
+      "referenceId": "019f319e-34d9-7a90-a017-bb31ac0f0604",
+      "fileTypeSlug": "equipment"
+    }
+  ],
+  "modifiers": [
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "crush",
+  "description": "Not a cut — a concussion. You hit to rattle the body rather than open it, and something in their rhythm breaks. Damage comes from the weapon.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You smash someone with your weapon to rattle their body rather than cut it — the damage comes from the weapon, and it knocks them off their feet.\n\n**How to use it:** Spend your Attack for the turn and 8 Stamina.\n\n**The details:**\n- Roll d10 + Muscle; the target rolls to defend. Tie goes to you. Beat them and you hit.\n- Damage: 30 + your Strength attack score, minus their Defense (physical toughness). It never drops below 0.\n- On a hit the target is knocked Prone (halves their move and gives them −1 to defend).\n\n**Good to know:** You pay the 8 Stamina even if you miss. Requires you to actually own and be able to use the weapon you're swinging.",
+  "source_page": 80,
+  "requirements": "Requires the stated equipment to be positively owned, accessible and usable.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019efb90-df77-7648-bf7e-116c5c45652a"
+  },
+  "key": "unbreakable",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Unbreakable",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d425e10a-7203-4cec-a533-232c32960bb8"
+  },
+  "effect": "Support Action. Grant Iron Defense rank 1 for three rounds including activation. The purchased grants cost 4 SP, so personal Core Power must be at least 2. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 2,
+  "description": "The Domingos flex and brace, taking hits that would fell lesser men. Their bodies are hardened from years of strongman performance — cannonball catches, steel bending, and lion wrestling.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You harden up and brace, shrugging off hits that would normally hurt — like a strongman setting himself before catching a cannonball.\n\n**How to use it:** A Support action, costing 3 Stamina.\n\n**The details:**\n- Grants you (and only you — no allies) **Iron Defense** rank 1 for 3 rounds, counting the turn you use it on.\n- While it's up, you're much tougher against physical blows.\n\n**Good to know:** It only helps yourself. If you use another Boost later, it replaces this one — they don't stack. You pay the Stamina even if things go wrong, and you need Core Power 2+ to learn it.",
+  "source_page": 79,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

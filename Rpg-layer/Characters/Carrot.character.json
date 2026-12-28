@@ -1,0 +1,654 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-9a96eea46fe0"
+  },
+  "hp": 555,
+  "name": "Carrot",
+  "race": {
+    "slug": "mink",
+    "referenceId": "01a18c2b-387b-721c-9fb1-9ce6ae62d882",
+    "fileTypeSlug": "race"
+  },
+  "dream": "See the outside world and come back able to describe it.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "malevolent-entity",
+        "referenceId": "7d5d2cda-7a06-5bd0-8b14-d2d04c688621",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "oblivious",
+        "referenceId": "f6d20e94-f381-5858-970f-ea32d852c06b",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Bites people when excited, then apologises afterwards"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "sulong",
+      "kind": "power",
+      "name": "Sulong",
+      "awakened": true,
+      "form_file": {
+        "slug": "sulong-carrot",
+        "referenceId": "01a20ad1-5a12-760e-9ed7-9f58432815f7",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/53d5dde6-8cc5-4311-81d6-5a0e838b1e2a",
+    "focalPoint": {
+      "x": 0.5400332646475438,
+      "y": 0.20427276296748925
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8eaead02-d9f0-47ab-9fb8-77f8d5cd4637"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2d82a963-6981-48d9-8cd7-e6d596bb2440"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0f1a8597-e5fa-4535-87ec-126f25884c5e"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7c1e4527-6eec-43db-8b77-d1069b94eb91"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/519f7df2-dd89-490d-bf0a-dea1decf038d"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/98828e3f-aa2d-4ef1-9c68-628a34460605"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2d0ec0ca-2418-4c72-9e25-f7ed58d8adb1"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/15e51b71-e482-4429-9f43-5c97d084d515"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cb909866-bb41-4a6f-beb2-dda04d5be89f"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c9c24433-e58b-4fbb-b62a-b22983cf4fbc"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/13c687b7-7040-45d9-96cd-3942b2f95f43"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/458c29a8-e211-41e5-8da4-c56579226d54"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c2295d26-e343-4c7d-b611-eeda17d2fb21"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/370357b1-8331-4d37-819f-10fcd3835640"
+  },
+  "level": 20,
+  "notes": "",
+  "valor": 0,
+  "voice": "f8cf5c2c78d4",
+  "bounty": 0,
+  "gender": "Female",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "darksight",
+        "referenceId": "c094d7e7-2309-50e5-931c-7e0a80c8eea1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "swift-step",
+        "referenceId": "6318c2b0-addb-5612-a2bc-9c5bf37b14d4",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "acrobatic-dodge",
+        "referenceId": "01a1b5a0-e059-7a4c-9aa1-71f7436067f7",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Electro through both feet",
+    "Bites people when excited and apologises later",
+    "Sulong under a full moon, and cannot control it yet"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 20000,
+    "currency": "Beri"
+  },
+  "epithet": "Carrot of the Musketeers",
+  "profile": {
+    "origin": "Zou — the Mokomo Dukedom",
+    "heightCm": 158,
+    "weightKg": 45,
+    "birth_year": 1509
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "mink-tribe-electro-sulong",
+      "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 192,
+  "equipped": {
+    "worn": {
+      "slug": "musketeers-coat",
+      "referenceId": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "brawlers-gloves",
+      "referenceId": "019f38fa-c30e-755c-b168-29fd7f908c46",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null
+  },
+  "keywords": [
+    "mink-tribe",
+    "zou",
+    "musketeer",
+    "electro",
+    "sulong",
+    "rabbit"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "brawlers-gloves",
+        "referenceId": "019f38fa-c30e-755c-b168-29fd7f908c46",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "musketeers-coat",
+        "referenceId": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Patrols the Whale Forest and the edges of the Musketeers' ground with the other young musketeers, looking for anything interesting to happen.",
+  "appearance": "Small, white-furred with long ears and a striped dress, permanently in motion. Under a full moon she goes Sulong: white, elongated, and considerably beyond her own ability to steer.",
+  "attributes": {
+    "guts": 12,
+    "mind": 12,
+    "spirit": 18,
+    "agility": 27,
+    "strength": 13
+  },
+  "background": "A musketeer of the Mokomo Dukedom, raised in the Whale Forest on Zou. She is young enough to have grown up on stories of Oden rather than memories of him, and she chafes at how seldom anything exciting happens on the giant elephant's back.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "electro-strike",
+        "referenceId": "019fb334-7423-753b-8677-d91cb5ca99f7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "electro-surge",
+        "referenceId": "019fb334-7422-74ac-9b12-c1994f6f7f84",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "flurry",
+        "referenceId": "019f9e10-2b02-7609-850f-c833f7493da1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "carrot-electro-pounce",
+        "referenceId": "01a1ea50-2d2e-7490-8237-24c0d5df8cd0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 21,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "carrot-electro-storm-dance",
+        "referenceId": "01a1ea50-2d2e-7490-8237-2a50c27b4278",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "carrot-sulong-moon-rampage",
+        "referenceId": "01a1ea50-2d2e-7490-8237-2dc57e5ea657",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 21,
+      "ultimate_slot": 4
+    },
+    {
+      "technique": {
+        "slug": "carrot-eleclaw",
+        "referenceId": "01a1f420-bf4d-734a-8e45-416a1ca7e1a4",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 21,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "power-slam",
+        "referenceId": "019efb90-d912-7c34-997a-fd75c4eac426",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "A young Mink musketeer from Zou, rabbit-tribe, extremely fast and extremely enthusiastic. Carrot fights with Electro — the Minks' natural electrical discharge — and a jumping style that gets her above most opponents before they have decided where she is.",
+  "factionTies": [],
+  "personality": "Cheerful, curious and reckless. She stows away on things. She takes an interest in strangers roughly ten seconds after meeting them and has no defensive instincts at all.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "crew",
+  "canon_status": "canon",
+  "relationships": [
+    {
+      "bond": "An old duke and the young mink who is not frightened of him",
+      "fear": 0,
+      "name": "Inuarashi",
+      "trust": 5,
+      "person": {
+        "slug": "inuarashi",
+        "referenceId": "019f9f64-e39f-7609-b7ac-f3ffb6e2f4c8",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Carrot treats him as something between a commander and a grandfather and has never worked out that this is unusual.",
+      "history": [
+        "She grew up inside the day watch rather than joining it, and he has watched her do it."
+      ],
+      "respect": 4,
+      "affection": 4,
+      "obligation": 4
+    },
+    {
+      "bond": "The night’s master and a day-watch mink who is not frightened of the forest",
+      "fear": 0,
+      "name": "Nekomamushi",
+      "trust": 3,
+      "person": {
+        "slug": "nekomamushi",
+        "referenceId": "019f9f64-e39f-7609-b7ad-5330c9f484f1",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Carrot has been over the line more than once and never reported herself.",
+      "history": [
+        "A handful of unauthorised visits to the Whale Forest that nobody on either watch has formally noticed."
+      ],
+      "respect": 3,
+      "affection": 3,
+      "obligation": 1
+    },
+    {
+      "bond": "A Guardian captain and the young Musketeer who is not supposed to like him",
+      "fear": 0,
+      "name": "Pedro",
+      "trust": 3,
+      "person": {
+        "slug": "pedro",
+        "referenceId": "019fb334-7423-753b-8678-1355b185994b",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Carrot has decided the feud does not apply to her and talks to him anyway.",
+      "history": [
+        "She started talking to him at a dawn handover and simply never stopped."
+      ],
+      "respect": 4,
+      "affection": 3,
+      "obligation": 1
+    },
+    {
+      "bond": "A captain and the fastest thing on his roster",
+      "fear": 0,
+      "name": "Shishilian",
+      "trust": 4,
+      "person": {
+        "slug": "shishilian",
+        "referenceId": "019fb334-7423-753b-8678-1848472425dd",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Carrot wants his approval badly and covers it by being loud.",
+      "history": [
+        "He has been catching her by the scruff since she was small enough to be caught by it."
+      ],
+      "respect": 5,
+      "affection": 3,
+      "obligation": 3
+    },
+    {
+      "bond": "A physician and her most frequent patient",
+      "fear": 0,
+      "name": "Tristan",
+      "trust": 3,
+      "person": {
+        "slug": "tristan",
+        "referenceId": "019fb334-7423-753b-8678-2260c3a53453",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Carrot treats the infirmary as a place she passes through at speed.",
+      "history": [
+        "An extremely well-established pattern of minor injuries sustained enthusiastically."
+      ],
+      "respect": 2,
+      "affection": 2,
+      "obligation": 1
+    },
+    {
+      "bond": "The mink who raised her and the mink she is trying to become",
+      "fear": 0,
+      "name": "Wanda",
+      "trust": 5,
+      "person": {
+        "slug": "wanda",
+        "referenceId": "019fb334-7423-753b-8678-2aca38d88c89",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Carrot copies her without noticing she is doing it and would deny it if asked.",
+      "history": [
+        "Wanda took her in hand young and has been the one answering for her ever since."
+      ],
+      "respect": 5,
+      "affection": 5,
+      "obligation": 3
+    },
+    {
+      "bond": "The loudest mink on the watch and the one who does not react to her",
+      "fear": 0,
+      "name": "Yomo",
+      "trust": 3,
+      "person": {
+        "slug": "yomo",
+        "referenceId": "019fb334-7423-753b-8678-2d4d97f7ded2",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Carrot has made it a project to get a real laugh out of him.",
+      "history": [
+        "She has been trying since she joined the roster."
+      ],
+      "respect": 2,
+      "affection": 3,
+      "obligation": 1
+    }
+  ],
+  "speech_manner": "Bright, quick and curious. Greets people with 'Garchu!' and a nuzzle, asks question after question and gasps aloud at new things. Fearless cheer, even in danger. She calls the mink who raised her “Wanda” and, once they voyage together, calls Chopper “Cho-bro.”",
+  "condition_note": "Healthy, restless, permanently in motion.",
+  "primaryFaction": {
+    "slug": "mokomo-mink-musketeers",
+    "referenceId": "019f9f64-e39f-7609-b7ad-fb6f12e2e0e4",
+    "fileTypeSlug": "faction"
+  },
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "mink-tribe-electro-sulong",
+        "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 20: tier 3), 3 Dec 2026."
+    }
+  ],
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "musketeers-coat",
+      "referenceId": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "links": {
+    "files": [
+      {
+        "slug": "sulong",
+        "referenceId": "019fb334-7423-753b-8677-e34e3935f44e",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "discriminated",
+        "referenceId": "01a22944-0e0b-7337-b1fa-62df600a9d26",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "electro",
+        "referenceId": "01a18c67-df99-7ed0-aa5e-5a3f6a04011c",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sulong",
+        "referenceId": "01a18c67-b9a7-77c4-959d-0963e3789cdb",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1ieppgh.31"
+  }
+}

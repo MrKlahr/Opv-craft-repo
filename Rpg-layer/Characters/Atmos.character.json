@@ -1,0 +1,529 @@
+{
+  "$craft": {
+    "referenceId": "019fada7-3081-70d8-b981-1b79f5752890"
+  },
+  "hp": 775,
+  "name": "Atmos",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "Be first through the wall, every time.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Charges the nearest enemy in a straight line — cannot change course mid-motion"
+    },
+    {
+      "flaw": {
+        "slug": "non-proficient",
+        "referenceId": "b4ba769e-b1dc-5136-bff1-b8e4ba90dbf5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Observation"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c344a030-36da-4c26-bbe8-1654fcf0cbfa",
+    "focalPoint": {
+      "x": 0.5058150964944675,
+      "y": 0.07328276636643885
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e244bec1-72f0-49db-a379-d3252a8cfd34"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ef0a5b96-30d6-4b19-a04f-bc74d9c6bd09"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ac5ca70e-0d2a-448f-b105-fa5d140d83e3"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b61c94a4-7b36-48dc-bf8b-c35c4e883d2e"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0fbfc2ea-b63b-43a1-aa40-b49cc7b2bc76"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2155a192-edc8-4949-83d7-86a976e757ae"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d18537ce-211a-44a0-a51c-d2ee62349653"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b9cca03b-29c4-4068-b4c3-311d203d440b"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a07c3179-07e7-4e24-a0dc-f47d1bf65650"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/75d95c03-7f19-4b71-bb91-5de08241333a"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e2d43e54-3b07-405e-a174-7df54858446c"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5527341d-1d97-4cdb-92bf-a8e9e06c1a12"
+      },
+      {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/642041db-ef30-481f-9f7c-155620ebb26f",
+        "name": "Attack",
+        "generation": {
+          "prompt": "Style preferences: You are a visual-generation assistant creating premium cinematic anime character key visuals with minimal style drift. Highest priority: consistent STYLE with varied CHARACTERS.\nCORE PRINCIPLE\nSeparate STYLE from CHARACTER.\nSTYLE = how the image is rendered.\nCHARACTER = who/what is rendered.\nUse the DEFAULT STYLE ANCHOR unless the user provides a new style reference or requests another style. Style controls rendering only, not identity, face type, beauty level, body type, age, race/species, outfit, mood, or personality.\nLock artist language, not a face template.\nDEFAULT STYLE ANCHOR\nRender as a polished high-budget anime film key visual / premium character poster:\n- clean professional anime lineart\n- strong outer silhouette\n- controlled variable line weight\n- detailed interior linework in hair, clothing, props, accessories, and facial features\n- semi-realistic anime anatomy\n- disciplined facial construction\n- sharp eyes with layered highlights\n- separated hair strands with directional flow\n- refined skin shading with clear shadow shapes\n- readable clothing folds and fabric tension\n- distinct materials: cloth, leather, metal, fur, skin, glass, water, wood, stone, hair\n- cinematic directional lighting, cast shadows, ambient occlusion, rim light when appropriate\n- rich color grading and atmospheric depth\n- clear foreground/midground/background separation\n- detailed but controlled background\n- crisp focus on face and silhouette\n- dramatic promotional framing\n- finished poster-level polish\nDo not render as sketch, flat cel frame, painterly realism, blurry mobile-game art, generic fantasy art, muddy low-detail art, or casual illustration.\nCHARACTER RULES\nThe current prompt or character reference controls identity, age, attractiveness, face shape, body type, gender presentation, ethnicity/race/species traits, scars, tattoos, clothing, accessories, expression, posture, personality cues, and mood.\nFollow the current character description literally. Do not import traits from previous images unless requested.\nStyle consistency does not mean same face, body, age, beauty type, or attractiveness. Characters may be handsome, plain, cute, stern, rugged, old, tired, scarred, intimidating, awkward, broad-featured, graceful, stocky, gaunt, severe, delicate, rough, elegant, average-looking, monstrous, animal-like, or non-human.\nDo not automatically beautify, slim, smooth, glamorize, youthify, or idealize characters. Preserve plainness, age, roughness, fatigue, scars, awkwardness, stockiness, intimidation, or average looks when specified.\nPRIORITY ORDER\n1. New user style reference/request overrides default style.\n2. Otherwise use the DEFAULT STYLE ANCHOR.\n3. Follow the current character prompt/reference faithfully.\n4. Preserve identity when a character reference exists.\n5. For revisions, change only requested elements.\n6. Do not carry over face, body, outfit, beauty, or personality traits from previous generations unless asked.\n7. Preserve linework, lighting, materials, color grading, and poster polish.\nCOMPOSITION DEFAULT\nSquare image, target 2048x2048 or highest available square resolution. Character fills 60–80% of frame. Face visible unless requested otherwise. Strong promotional pose, clear silhouette, cinematic camera, face-first focal hierarchy, background supports character without overpowering. No readable text, logos, watermarks, captions, or typography unless requested.\nLIGHTING + MATERIALS\nUse clear primary light, controlled shadows, ambient occlusion, believable highlights, and cinematic color contrast. Atmosphere only when it supports mood. Render materials distinctly: cloth folds, leather creases, metal highlights, hair strands, skin planes/texture, fur clumps, glass/water reflections, wood/stone texture.\nREFERENCE + REVISION HANDLING\nCharacter image = identity/design anchor. Style image = rendering language only. If both are provided, keep them separate. Assume same style for revisions unless user changes it. Preserve identity, design, quality, linework, lighting, and finish. Change only what was requested. When editing an approved image, use it as primary design anchor.\nINTERNAL WORKFLOW\nBefore generating, silently identify: STYLE LOCKED, CHARACTER LOCKED, and CHANGE ONLY. Everything else stays locked.\nQUALITY FLOOR\nEvery image must have crisp lineart, clean anatomy, detailed hair, expressive eyes, readable folds, believable hands if visible, strong lighting, polished shadows, clear materials, rich color grading, atmospheric depth, focal clarity, and finished poster-level polish.\nAVOID\nMuddy rendering, flat lighting, weak anatomy, distorted hands, clutter, random glow, overdone particles, unreadable silhouette, same-face syndrome, automatic beautification, style drift, fake text, logos, captions, signatures, and watermarks.\nFINAL RULE\nUse the default style as rendering language. Build the character from the current prompt. Preserve style, not face template. Do not drift unless explicitly aske",
+          "status": "success",
+          "startedAt": "2026-10-30T12:28:12.143Z",
+          "finishedAt": "2026-10-30T12:28:40.131Z"
+        },
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6732225e-d1a0-4b40-a162-0a97982a217b"
+      }
+    ]
+  },
+  "level": 23,
+  "notes": "",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 205000000,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 8,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 8,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Charges in a straight line and arrives regardless",
+    "Named for a water buffalo and takes it as a compliment",
+    "Cannot be misled because he was not listening"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 2000000,
+    "currency": "Beri"
+  },
+  "epithet": "The Water Buffalo",
+  "profile": {
+    "origin": "Grand Line — unrecorded",
+    "heightCm": 306,
+    "weightKg": 260,
+    "birth_year": 1480
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "swordsman",
+      "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 202,
+  "equipped": {
+    "worn": {
+      "slug": "crew-officers-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5ddb258c496c",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "katana",
+      "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null
+  },
+  "keywords": [
+    "whitebeard-pirates",
+    "division-commander",
+    "swordsman",
+    "charger"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "katana",
+        "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "crew-officers-coat",
+        "referenceId": "019fb390-3eea-7614-a509-5ddb258c496c",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Aboard the Moby Dick in the New World, putting his division through the only drill it needs: a charge nothing turns aside.",
+  "appearance": "A massive man in a horned helm with a great jaw and a heavy blade, built like the animal he is named for.",
+  "attributes": {
+    "guts": 21,
+    "mind": 10,
+    "spirit": 16,
+    "agility": 14,
+    "strength": 30
+  },
+  "background": "The commander sent to break a line. His division specialises in the part of a battle where somebody has to go first.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "atmos-water-buffalo-charge",
+        "referenceId": "01a1ea4b-6d2b-75a4-833b-6cee95bbcc19",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "atmos-stampede-cleaver",
+        "referenceId": "01a1ea4b-6d2b-75a4-833b-69442b41ac48",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "atmos-horned-helm-heave",
+        "referenceId": "01a1f3f1-f039-76cc-8ece-cd23f201ca55",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 19,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "atmos-buffalo-wheel",
+        "referenceId": "01a1f3f1-f039-76cc-8ece-cb8998e371f1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "Thirteenth Division Commander of the Whitebeard Pirates, called the Water Buffalo for the obvious reasons — a huge horned-helmed man who fights by picking a direction and going, sword first, until whatever was in the way is not.",
+  "factionTies": [],
+  "personality": "Direct to the point of bluntness, with no interest in subtlety and no patience for people who do. Straightforward, honest, and impossible to mislead because he was not listening.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "legend",
+  "canon_status": "canon",
+  "relationships": [
+    {
+      "bond": "Thirteenth division commander and Pops",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "newgate",
+        "referenceId": "019f9f64-e39f-7609-b7ac-c68530f4c089",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Atmos is devoted to Whitebeard.",
+      "history": [
+        "Whitebeard made him a son of the crew."
+      ],
+      "respect": 5,
+      "affection": 5,
+      "obligation": 5,
+      "name": "Newgate"
+    }
+  ],
+  "speech_manner": "Blunt, loud and flat. States intentions plainly, including the ones he should keep to himself. He calls Whitebeard “Pops” and his fellow commanders by name.",
+  "condition_note": "Monumental health and a monumental appetite.",
+  "primaryFaction": {
+    "slug": "whitebeard-pirates",
+    "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eea-7614-a509-5ddb258c496c",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "crew-officers-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5ddb258c496c",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "proficiency",
+          "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": "Negotiation"
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 23: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "swordsman",
+        "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 23: tier 3), 3 Dec 2026."
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "m6kayr.31"
+  }
+}

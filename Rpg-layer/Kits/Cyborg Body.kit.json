@@ -1,0 +1,175 @@
+{
+  "$craft": {
+    "referenceId": "01a1b667-e60f-7438-a24d-90f956f76cc2"
+  },
+  "name": "Cyborg Body",
+  "notes": "A body, not a style: this cannot be bought, taught or trained into — a character is engineered or simply is not one. Built-in mechanisms are permissions that become concrete only through the Techniques and equipment you actually design. Pace upgrades one arm-cannon or new limb at a time, and make fuel (colas, fizzes, whatever the build runs on) a real resource the party plans around.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "cyborg"
+  ],
+  "fruit_type": "",
+  "techniques": [],
+  "description": "The Cyborg Body is less a fighting style than a living machine: meaningful mechanical augmentation fused to flesh — hardened plating, an engine that drinks fuel, parts that fold out into weapons and tools. Its strength is only as good as the engineering that built it, and its growth comes not from training a muscle but from a surgeon's table and a workshop full of new parts.",
+  "source_type": "body-source",
+  "requirements": "Represents the body itself, not training: it cannot be bought, learned, or trained into. A character engineered as a cyborg has this body, or does not.",
+  "damage_traits": [
+    {
+      "type": "slash",
+      "level": "immune",
+      "haki_bypasses": true
+    },
+    {
+      "type": "crush",
+      "level": "immune",
+      "haki_bypasses": true
+    },
+    {
+      "type": "pierce",
+      "level": "immune",
+      "haki_bypasses": true
+    },
+    {
+      "note": "internal shockwaves, overwhelming heat or a master swordsman's steel-cutting strike",
+      "type": "other",
+      "level": "normal"
+    }
+  ],
+  "weakness_text": "The machine needs fuel. A cyborg runs on cola or whatever its engine consumes, and a drained tank means a stalled body — the granted Flaw reflects the energy dependence baked into the frame. Run dry in a drawn-out fight and your output craters until you refuel.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Rebuild part of your own damaged body — replace a broken limb or fitting with an integrated mechanism that changes what you can do.",
+      "unlocks": "Skill Reaching Strikes (Integrated Arsenal); Proficiency (Engineering) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Design and install an upgrade, then put it to work in a real fight or task.",
+      "unlocks": "Skill Iron Defense; Proficiency (Engineering) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Push the machine past its rated limits and hold it together — through fuel, grit, or both.",
+      "unlocks": "Skill Practiced Flow (Cola-Powered Drive); Proficiency (Engineering) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Be recognized as a master of cyborg engineering whose body is a work of craft.",
+      "unlocks": "Skill Style Mastery (Cyborg Body)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hardened-body",
+        "referenceId": "01a1a868-28bf-7acc-94e7-443e773bf414",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Cola-Reinforced Steel-Sheathed Body"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Integrated Arsenal",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Cola-Powered Drive",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Cyborg Body",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "fuel-dependency",
+        "referenceId": "01a1a1b7-246e-777c-8d8f-02fe1338bc0f",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Cola (or the character's specified engine fuel)"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7f47389b-9fe7-4a0f-8c22-95eb327ab4d1"
+  },
+  "unlocks_limits": [
+    "ammunition-limit",
+    "reload-limit",
+    "health-limit"
+  ],
+  "unlocks_modifiers": [
+    "launching-attack"
+  ]
+}

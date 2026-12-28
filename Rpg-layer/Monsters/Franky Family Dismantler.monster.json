@@ -1,0 +1,69 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-565f087dbbc9"
+  },
+  "name": "Franky Family Dismantler",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/92f13c74-0bd0-42de-aded-83799fbe952f"
+  },
+  "level": 4,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights in numbers, targets property before people, and stops immediately if the boss says so.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "franky-family-dismantler-crowbar-collection",
+        "referenceId": "01a1f047-603f-77a8-a5ce-712851b012b9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A Water 7 salvage worker who strips wrecks by day and collects debts along the waterfront by night, with a crowbar.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "water-7",
+      "referenceId": "019ec250-5c8d-7e90-a921-e89e32bef5d1",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "franky-house",
+      "referenceId": "019f75e2-d428-7ed4-b397-844d5b58d329",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

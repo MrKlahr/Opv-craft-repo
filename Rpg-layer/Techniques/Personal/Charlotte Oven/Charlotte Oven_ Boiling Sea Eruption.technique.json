@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-2d2e-7490-8237-ae992263e313"
+  },
+  "key": "charlotte-oven-boiling-sea-eruption",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Charlotte Oven: Boiling Sea Eruption",
+  "owner": {
+    "slug": "charlotte-oven",
+    "referenceId": "019fae94-624e-70ef-89e7-f9f96d3dff92",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 6 spaces away; can reach Flying targets.\n\nBlast: radius 4 around the target point; allies in the area are hit too, the user is not.\n\nDestruction: objects lose 4 extra durability.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "netsu-netsu-no-mi-heat-heat-fruit",
+      "referenceId": "019fae94-624e-70ef-89e8-25f9420355dc",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 3
+    },
+    {
+      "key": "blast-radius",
+      "rank": 4
+    },
+    {
+      "key": "destruction",
+      "rank": 2
+    }
+  ],
+  "core_power": 17,
+  "damage_type": "fire",
+  "description": "He plunges his arms in the sea and the water explodes into boiling steam around the enemy ship.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A huge far ranged burst of scalding steam that breaks terrain.\n\n**How to use it:** Spend your Attack for the turn and 50 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 160 + your Strength attack score, minus each target's Defense.\n- Ranged: targets up to 6 spaces away; can reach Flying targets.\n- Blast: radius 4 around the target point; allies in the area are hit too, the user is not.\n- Destruction: objects lose 4 extra durability.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 17.",
+  "source_page": 94,
+  "requirements": "Charlotte Oven must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3ef1c8fd-905b-44f3-bbad-98d7f4cc50e7"
+  }
+}

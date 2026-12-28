@@ -1,0 +1,199 @@
+{
+  "$craft": {
+    "referenceId": "019f38f5-6959-725c-946a-12d53e4b290c"
+  },
+  "boss": {
+    "slug": "wapol",
+    "referenceId": "019f38f7-e820-7400-b2a6-222cb878d5aa",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Return to Drum Island and reclaim the throne by force. Crush Dalton's militia. Resume absolute rule over the kingdom.",
+  "name": "Wapol's Regime",
+  "seat": {
+    "slug": "drum-island",
+    "referenceId": "019ec250-45d7-7700-916c-1bdc8233d55c",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Return to Drum Island and reclaim the throne by force. Crush Dalton's militia. Resume absolute rule over the kingdom.",
+      "status": "active",
+      "priority": "primary"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5c31da79-6338-4e62-9ad4-84d7a0207ad9"
+  },
+  "notes": "RELATIONS SEEDED 2026-07-30. Every row here is traceable to something already written in this project — this faction’s own goal, description, posture or notes — rather than invented for the occasion. Rows are DIRECTIONAL: this is how this faction sees the other one, and the other file may say something completely different on purpose. These can shift during play, so treat the seed as a starting position rather than a fixed map.\nAlso called: Black Drum Kingdom.",
+  "ships": [
+    {
+      "slug": "bliking",
+      "referenceId": "01a19d31-3694-7580-9e60-82905237157e",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "Paradise"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "wapol",
+        "referenceId": "019f38f7-e820-7400-b2a6-222cb878d5aa",
+        "fileTypeSlug": "character"
+      },
+      "codename": "King"
+    },
+    {
+      "member": {
+        "slug": "chess",
+        "referenceId": "019f38f7-f681-78b4-ad8e-a95c2fbb87c9",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Strategist"
+    },
+    {
+      "member": {
+        "slug": "kuromarimo",
+        "referenceId": "019f38f8-098e-7a04-8ef1-6e40b96c93bd",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Enforcer"
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "part_of": null,
+  "purpose": "Return to Drum Island and reclaim the throne by force. Crush Dalton's militia. Resume absolute rule over the kingdom.",
+  "flagship": {
+    "slug": "bliking",
+    "referenceId": "01a19d31-3694-7580-9e60-82905237157e",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "wapols-soldier",
+      "referenceId": "019fae9e-2dc2-7676-be7e-bfe9329fd9c1",
+      "fileTypeSlug": "monster"
+    },
+    {
+      "slug": "wapols-crewman",
+      "referenceId": "019f3be5-efd7-7590-8b55-2417ca339bea",
+      "fileTypeSlug": "monster"
+    },
+    {
+      "slug": "robson",
+      "referenceId": "01a22d42-e47a-764c-a878-ed9cb8b68964",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "",
+  "locations": [
+    {
+      "slug": "drum-island",
+      "referenceId": "019ec250-45d7-7700-916c-1bdc8233d55c",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "dr-kurehas-castle",
+      "referenceId": "01a1846b-8dd2-7f1c-8e95-85d5e53b2d40",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "inside-dr-kurehas-castle",
+      "referenceId": "01a1846b-b190-7db4-b521-7d8af7cf64cd",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "bighorn",
+      "referenceId": "019f3be8-2a86-7460-8e8f-e999babbe8f5",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "relations": [
+    {
+      "note": "Teach came through Drum and took what he wanted.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "blackbeard-pirates",
+        "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The Marines never lifted a finger when Teach landed on Drum; Wapol expects nothing from Marineford and owes it nothing.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Drum's seat at Mary Geoise sits empty and the World Government has made no move to restore its exiled king; Wapol intends to win the throne back without them.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "world-government",
+        "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A boy in a straw hat rowing an East Blue dinghy; the ex-king has never heard of him and would dismiss him on sight.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Absolute monarchy. Wapol is king — his word is law. Chess (strategist/archer) and Kuromarimo (berserker) are his enforcers. No one else matters.",
+  "reputation": "To the people of Drum Island, Wapol is the coward-king who abandoned them. To the world, he's a footnote — a minor Grand Line monarch who fled when real pirates came. His return would be a nightmare for the island, but no one outside Drum cares.",
+  "description": "The deposed royal regime of the Drum Kingdom, led by the gluttonous ex-king Wapol. When the Blackbeard Pirates attacked Drum Island, Wapol fled like a coward rather than defend his people. Now he drifts at sea with his loyal minions Chess and Kuromarimo, waiting for the right moment to return and reclaim his throne. Wapol cares nothing for his former subjects — only for the power, luxury, and obedience that kingship gave him. His Baku Baku no Mi (Munch-Munch Fruit) lets him eat anything and incorporate it into his body.",
+  "threatLevel": "Dormant",
+  "currentGoals": [],
+  "threat_level": "Dormant",
+  "whatTheyKnow": "",
+  "authoring_notes": "",
+  "outsider_posture": "Arrogant and dismissive toward minor outsiders unless they possess something Wapol wants or obstruct his return to power. Wapol expects obedience and tends to escalate when contradicted rather than negotiate in good faith.",
+  "publicReputation": "To the people of Drum Island, Wapol is the coward-king who abandoned them. To the world, he's a footnote — a minor Grand Line monarch who fled when real pirates came. His return would be a nightmare for the island, but no one outside Drum cares.",
+  "posture_to_player": "Unaware. Wapol is drifting at sea somewhere in Paradise with Chess and Kuromarimo. He does not know the Straw Hats exist and would dismiss them as minor nuisances.",
+  "formation_condition": "",
+  "leadershipStructure": "Absolute monarchy. Wapol is king — his word is law. Chess (strategist/archer) and Kuromarimo (berserker) are his enforcers. No one else matters.",
+  "resource_beri": 4000000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "019fb3a7-d575-77a2-a0f8-eb2879ada556",
+        "fileTypeSlug": "equipment",
+        "slug": "halberd"
+      },
+      "quantity": 4
+    },
+    {
+      "item": {
+        "referenceId": "019f0aef-2d78-7a98-9eed-6cbad702cb57",
+        "fileTypeSlug": "equipment",
+        "slug": "marine-rifle"
+      },
+      "quantity": 4
+    },
+    {
+      "item": {
+        "referenceId": "019fb347-cda7-73ae-a1d9-cccbcfc87c32",
+        "fileTypeSlug": "equipment",
+        "slug": "baekryeong-fur-coat"
+      },
+      "quantity": 4
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ae-490a3a70b960",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Mochi Mochi no Mi (Mochi-Mochi Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a69575ab-06a9-4c68-a6ea-f0ac861ae046"
+  },
+  "notes": "The one true weakness is water — mochi dissolves. Katakuri is the only holder.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "special-paramecia",
+    "mochi-mochi-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "mochi-power-mochi",
+      "referenceId": "019f9f64-e39f-7609-b7ab-b71b9898555f",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "mochi-mochi-body",
+      "referenceId": "019f9f64-e39f-7609-b7ab-b24355982417",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Mochi Mochi no Mi — a Special Paramecia that behaves like a Logia. The user becomes mochi: attacks sink into it and stop, the body reforms around a wound, and limbs can be stretched, hardened or spun into weapons. Combined with Future Sight it produces the closest thing to an unhittable fighter the world has produced.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "damage_traits": [
+    {
+      "type": "all",
+      "level": "immune",
+      "haki_bypasses": true
+    },
+    {
+      "note": "water dissolves the mochi",
+      "type": "water",
+      "level": "normal"
+    },
+    {
+      "note": "water dissolves the mochi",
+      "type": "water",
+      "level": "weak"
+    }
+  ],
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The true, single weakness is water — mochi dissolves in it: a water strike gets through the Mochi-Mochi body and leaves it solid.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Take a hit the man could not have — and roll on fighting as it mends.",
+      "unlocks": "Skill Practiced Flow (Reforms Around a Wound); Proficiency (Athletic) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Become the full mochi man and fight as a body with a mind in every limb.",
+      "unlocks": "Skill Reaching Strikes (Mochi in Full); Proficiency (Athletic) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Land the one strike that could not be dodged — through a defense that had never been broken.",
+      "unlocks": "Skill Deeper Power (Hardened Blow); Proficiency (Athletic) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — let the mochi reach out and take the battlefield in its grip.",
+      "unlocks": "Skill Awakening (Mochi Mochi)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hazard-body",
+        "referenceId": "01a1a868-28d6-74c4-8646-7882792f3ca6",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "sticky mochi"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Stretched Limb"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Stretched Limb"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Reforms Around a Wound",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Mochi in Full",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Hardened Blow",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Mochi Mochi",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

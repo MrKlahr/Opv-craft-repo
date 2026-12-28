@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "c6f64390-78f5-5f37-a35e-60fbb8edaeaa"
+  },
+  "key": "lily-carnation-pollen-court",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Lily Carnation - Pollen Court",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b5f87c5c-60db-4143-b2ba-aa9ae59e47fe"
+  },
+  "effect": "Support Action. Weaken Core Power 4 + Ranged Technique 1 (+1) + Blast Radius 1 (+2) + Persistent Effect (+0) gives Technique level 7 and a cost of 8 Stamina, with no Limits. Place a radius-1-space zone with its origin within 4 spaces of an occupied square. The zone is fixed there. On activation and at the beginning of Lily's next two turns, resolve a separate d10 + Aura opposed Weaken roll against each character in the area, allies included but excluding the user. A success grants Impaired Accuracy 1, a 4-SP package, until the beginning of Lily's next turn. A later pulse must hit again to renew it. Apply permitted defensive substitutions and Weaken replacement; Impaired Accuracy and Impaired Evasion never combine contrary to their overwrite rule. Persistent Effect on a Weaken Core deals no damage. There is no fear immunity bypass, mind control, automatic extra attack or relationship-tier multiplier.\n\nUse the acting participant's learned Core Power and current purchased effects. Spend the activation cost once, including a miss; keep all ongoing effects and expenditures on that participant, not the shared definition. Ordinary opposed ties favor the aggressor.",
+  "limits": [],
+  "sources": [],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "persistent-effect",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "description": "The flower opens and a fine cloud settles over a patch of ground. The air is sweet enough to taste; outlines seem to arrive a fraction too late to aim at.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "impaired-accuracy",
+        "referenceId": "dca442fb-7eb8-5ad6-8627-da1c22640fbd",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** A cloud of pollen settles over a patch of ground and makes everyone in it clumsy at aiming.\n\n**How to use it:** Spend a Support action and 8 Stamina.\n\n**The details:**\n- Plants a 1-square-radius zone whose center must be within 4 squares of a square you occupy. The zone stays put.\n- On activation and at the start of your next two turns (3 pulses total), everyone in the area rolls d10 + Aura against you — allies included, but never you.\n- Success gives Impaired Accuracy 1 (hurts their aim) until the start of your next turn.\n\n**Good to know:** A later pulse must hit again to keep the effect going. Weaken effects don't stack with a similar one already applied. This is a boss move that needs Lily's specific named body and a personally learned Technique.",
+  "source_page": 81,
+  "requirements": "Requires the specific named boss body and this personally learned Technique. A Source, narrative description or visible appendage does not grant an extra activation.",
+  "skill_grants": [],
+  "minimum_level": 13,
+  "adaptation_notes": "Authored One Piece boss adaptation using printed Valor V4.2 Cores, Modifiers and Limits, not an official named-monster statistic. Apply the complete Master NPC package and the project's declared interpretation of Master Attack.",
+  "minimum_core_power": 4
+}

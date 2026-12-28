@@ -1,0 +1,140 @@
+{
+  "$craft": {
+    "referenceId": "01a1fdf6-fb47-7792-abfe-0ab87d64ce43"
+  },
+  "name": "[WAN] 969 - Cross Guild issues Marine bounties",
+  "saga": "wano",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/509ceee4-9707-49c0-a97f-62c1f0d1f188",
+    "generation": {
+      "prompt": "A printing press running off a fresh stack of wanted posters in a cluttered workshop, the topmost poster pinned to the wall showing a Marine in uniform, a bright price stamped across it.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:47:25.373Z",
+      "finishedAt": "2026-12-11T10:47:52.230Z"
+    }
+  },
+  "causes": [
+    {
+      "status": "intact",
+      "evidence": "Check [WCR] 911 - The Warlord system abolished and the live Marine response.",
+      "condition": "The Warlord system has been abolished and the Marines have moved against the former Warlords."
+    },
+    {
+      "status": "intact",
+      "evidence": "Check Cross Guild's formation condition and the three partners' live positions and dealings.",
+      "condition": "Crocodile and Mihawk can fund the rewards and have secured Buggy's distribution network."
+    }
+  ],
+  "danger": {
+    "id": "marine-bounties",
+    "days": 0,
+    "meet": "Bounty hunters seize Marines to collect the rewards on Cross Guild's posters",
+    "scale": "world",
+    "where": "world",
+    "chance": 0,
+    "starts": "happened",
+    "threat": "Escalating",
+    "faction": "Cross Guild"
+  },
+  "status": "scheduled",
+  "factions": [
+    {
+      "slug": "cross-guild",
+      "referenceId": "aeb85de3-cc1f-50c4-8ece-bfa9418b88aa",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "headline": "Cross Guild put prices on Marines' heads",
+  "location": {
+    "slug": "karai-bari-island",
+    "referenceId": "019f80e0-3754-7824-b789-d669088b324b",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 969,
+  "event_role": "canon-timeline",
+  "canon_notes": "After the Warlord system falls, Crocodile and Mihawk join forces. Buggy supplies the printing and distribution. His men give him top billing on the guild flyer, leading the Navy to mistake him for the leader. The Marine bounties draw pirates and civilians alike.",
+  "description": "At Karai Bari-Island, Buggy's printers give the world a new kind of wanted poster. The faces are Marines, and Cross Guild offers cash for their heads. Even a Marine coming home to a friendly port now has to wonder who will collect.",
+  "predecessor": {
+    "slug": "wan-960-dawn-in-wano",
+    "referenceId": "019f8b7d-102e-7820-9a7a-b3cb407c7300",
+    "fileTypeSlug": "world-event"
+  },
+  "schedule_type": "one_time",
+  "world_changes": [
+    {
+      "change": "grows",
+      "character": {
+        "slug": "buggy",
+        "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+        "fileTypeSlug": "character"
+      },
+      "level": 8,
+      "why": "Canon growth (Cross Guild issues Marine bounties)."
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "buggy",
+        "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: New World"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "crocodile",
+        "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: New World"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "mihawk",
+        "referenceId": "019f09ff-2192-7344-8aad-53a219154092",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: New World"
+    }
+  ],
+  "authoring_notes": "",
+  "next_occurrence": 969,
+  "requires_people": [
+    {
+      "slug": "buggy",
+      "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "crocodile",
+      "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mihawk",
+      "referenceId": "019f09ff-2192-7344-8aad-53a219154092",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "resolution_notes": "Mark happened when the funded offers enter circulation. A Marine on the crew or under its protection gives local hunters a target. Other crews can hear the news or witness a claim.",
+  "cast": [
+    {
+      "slug": "buggy",
+      "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "crocodile",
+      "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mihawk",
+      "referenceId": "019f09ff-2192-7344-8aad-53a219154092",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec3-2370-75c8-a4c4-70e4534a902e",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Suna Suna no Mi (Sand-Sand Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a765edff-621d-45da-b246-5f39e915f6a5"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "logia"
+  ],
+  "fruit_type": "Logia",
+  "techniques": [
+    {
+      "slug": "suna-suna-sand-body",
+      "referenceId": "01a1a868-e897-7358-97ac-ecf35ecc3cd8",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "desert-spada",
+      "referenceId": "019f4d2d-076e-73d0-91dc-dbc241c4a81e",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "sables",
+      "referenceId": "019f33b2-ad74-7738-af2a-640983bdace2",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Suna Suna no Mi (Sand-Sand Fruit) — Logia type. Can transform into and control sand. Currently WEAKENED by water.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "damage_traits": [
+    {
+      "type": "all",
+      "level": "immune",
+      "haki_bypasses": true
+    },
+    {
+      "note": "any liquid, blood too",
+      "type": "water",
+      "level": "normal"
+    },
+    {
+      "note": "any liquid, blood too",
+      "type": "water",
+      "level": "weak"
+    }
+  ],
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers and the Logia intangibility while contact lasts. Water and blood clump the sand: a water strike gets through the Sand-Sand intangibility and leaves the body solid.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Dry a battlefield — take the water out of the enemy's position and his fight.",
+      "unlocks": "Skill Lingering Harm (Shifting Dune); Proficiency (Stealth) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Become the desert — drift and travel as living sand no ground argues with.",
+      "unlocks": "Skill Phasing; Proficiency (Stealth) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Beat a water-logged enemy on equal footing — hold your desert where damp should doom it.",
+      "unlocks": "Skill Deeper Power (Drifting Murder); Proficiency (Stealth) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Suna Suna)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "logia-body",
+        "referenceId": "01a1a868-2871-7734-a7ee-901f15abfb51",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "sand"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Sand Reach"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Stealth"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Shifting Dune",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Stealth"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "phasing",
+        "referenceId": "2df2dc81-bf7e-5f19-8731-543b375ada38",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Stealth"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Drifting Murder",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Stealth"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Suna Suna",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_damage_types": [
+    "earth"
+  ],
+  "unlocks_modifiers": [
+    "phasing-attack",
+    "terrain-repair"
+  ],
+  "unlocks_cores": [
+    "weather"
+  ]
+}

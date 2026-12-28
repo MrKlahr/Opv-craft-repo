@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "01a236b2-6a71-745b-a4bc-c3d9734a83b4"
+  },
+  "key": "marine-officers-arrest-order",
+  "core": "weaken",
+  "haki": false,
+  "mode": "technique",
+  "name": "Marine Officers: Arrest Order",
+  "effect": "Use one Support action. Oppose d10 + muscle with the defender's matching Active Attribute or a legal defensive substitution. \n\nFlaws worth up to Core Power in Skill Points.\n\nOn a hit, for 3 rounds: Slow 1.\n\nImmobilize: A hit stops the target moving until they break free.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 5,
+  "damage_type": "none",
+  "description": "\"Seize him!\": the officer and his men pin one target, who cannot move until he breaks free.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** \"Seize him!\": the officer and his men pin one target, who cannot move until he breaks free.\n\n**How to use it:** Spend your Support action and pay Stamina.\n\n**The details:**\n- Flaws worth up to Core Power in Skill Points\n- Slow 1 for 3 rounds\n- Immobilize: A hit stops the target moving until they break free.\n",
+  "requirements": "Marine Officers' personal Technique.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "variant_limits": [],
+  "adaptation_notes": "Officer block Technique (2 Dec 2026), built with Build Technique's rules.",
+  "variant_modifiers": [],
+  "minimum_core_power": 1
+}

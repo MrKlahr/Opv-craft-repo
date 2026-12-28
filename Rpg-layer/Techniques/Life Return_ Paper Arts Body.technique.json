@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "019f3868-9c0d-7484-8336-cbaceb82245b"
+  },
+  "key": "life-return-paper-arts-body",
+  "core": "healing",
+  "mode": "technique",
+  "name": "Life Return: Paper Arts Body",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a89c6e42-d3ef-4678-aefb-d058c27c8481"
+  },
+  "effect": "Support Action. A willing target restores 9 + 3 × personal Core Power + ceil(Spirit / 2) Health, capped at maximum. An unwilling target can resist as a Weaken. Limits cannot lower Stamina cost below 2. This uses the printed Value formula, as documented in the edition rulings.\n\nLimit: Only the user can receive this Healing Technique.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can receive this Healing Technique.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 4,
+  "description": "An advanced form of Kami-e combined with Life Return.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A Life Return healing technique, a crafty form of Kami-e, that mends your own body.\n\n**How to use it:** Spend a Support action and 4 Stamina.\n\n**The details:**\n- Restores 21 + half your Spirit (rounded up) Health, up to your max.\n- Only you can receive this healing (self-limit) — it won't work on allies.\n- Healing costs can't be pushed below 2 Stamina by any limits.\n\n**Good to know:** Good for a slick fighter who keeps alive by repairing themself rather than tanking. You pay the Stamina even if something interrupts it.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. This build restores Health only. It does not also clear conditions, restore Stamina, increase damage or grant free regeneration. Those require separate paid Skills/Techniques.",
+  "minimum_core_power": 1
+}

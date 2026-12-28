@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "01a1f047-603f-77a8-a5ce-3599b9921a7e"
+  },
+  "key": "domino-restraint-protocol",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Domino: Restraint Protocol",
+  "owner": {
+    "slug": "domino",
+    "referenceId": "25e1a83e-b4a9-53c1-bfd4-96b2e79729e9",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Use one Attack Action. Oppose d10 + Dexterity with the defender's matching Active Attribute or a legal defensive substitution. On a hit deal 15 + 5*personal Core Power + Agility Attack, reduced by Defense. Targets one adjacent enemy in Zone of Control.\n\nA hit leaves the target Immobilized.\n\n+2 to the attack roll.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 15,
+  "damage_type": "crush",
+  "description": "Domino sidesteps, twists the prisoner's arm behind them and snaps on the cuffs before they understand what happened.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Domino sidesteps, twists the prisoner's arm behind them and snaps on the cuffs before they understand what happened.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- +2 to hit and Immobilizes the target.\n- A hit leaves the target Immobilized.\n- +2 to the attack roll.\n",
+  "source_page": 80,
+  "requirements": "Domino's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Personal Technique replacing Valor Agile Strike (18 Nov 2026). Same Technique level (21); Core Power paid for the effects.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1beae0bc-9331-4e2d-b7a7-979daa297da6"
+  }
+}

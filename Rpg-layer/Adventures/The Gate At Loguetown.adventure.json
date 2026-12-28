@@ -1,0 +1,231 @@
+{
+  "$craft": {
+    "referenceId": "01a01412-df64-7180-8bcd-dbac3cbbc1f0"
+  },
+  "name": "The Gate At Loguetown",
+  "hooks": [
+    {
+      "hook": "The Marine captain walks the market while Tashigi's checkpoint logs every hull.",
+      "source": "stage 1 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: The Marine captain walks the market while Tashigi's checkpoint logs every hull."
+    },
+    {
+      "hook": "the harbour bar's informant has stopped talking and a Marine occupies the regulars' place.",
+      "source": "stage 2 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: the harbour bar's informant has stopped talking and a Marine occupies the regulars' place."
+    },
+    {
+      "hook": "Officers from another branch are studying Loguetown's harbour operation.",
+      "source": "stage 3 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Officers from another branch are studying Loguetown's harbour operation."
+    },
+    {
+      "hook": "Printed harbour rules appear in port offices rather than only in Loguetown.",
+      "source": "stage 4 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Printed harbour rules appear in port offices rather than only in Loguetown."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/71475673-28fe-4023-b17c-57392e98fa6e",
+    "focalPoint": {
+      "x": 0.38404737935780536,
+      "y": 0.012398907798107749
+    }
+  },
+  "scale": "saga-pressure",
+  "truth": "GM-ONLY. The gate is already running from day 1: Tashigi's checkpoint logs every hull and Smoker visibly holds the harbour. Canon days 35 and 40 resolve this pressure through the timeline, not through the player; a prior player breach would change Smoker's outlook but would not cancel those events.\n\n1. ORIGIN (Smoker's posting, years before Day 1): Loguetown is the last East Blue port before Reverse Mountain — the funnel every rookie pirate must pass. Smoker was stationed there deliberately, and he witnessed Roger's execution as a child. He is the White Hunter: neither corrupt nor cruel, he despises Marines who abuse authority, and he would rather let a pirate escape than arrest an innocent. He is the honest counter-current inside this chain.\n2. THE POLICY (running at Day 1): Smoker keeps Loguetown an unbroken gate — a visible captain, Tashigi's every-hull checkpoint, and pressure on the grey-market routes (a harbour bar's information channel, Daddy Masterson's paid passage, first-light crossings that never reach any register). The 'perfect record' is that no pirate crew has reached the Grand Line through Loguetown.\n3. WHO PUSHES THE 'PERFECT RECORD' POLICY: Smoker himself drives it — it is his honest conviction and his political bet. Tashigi enforces it in good faith. It finds a receptive ear at Headquarters precisely because the same report-fed command that confirmed Morgan's silent branch (see Morgan's Shell Town, step 1) rewards an impressive clean file with no audit party: a clean narrative is free to accept. Smoker hopes the record will be adopted at every East Blue entrance.\n4. THE STRUCTURAL BLINDSPOT — how this relates to Nezumi: PART OF ONE CHAIN with Arlong's Tribute On The Conomi Islands and The East Blue Ledger. Shared CAUSE: the East Blue's Marine command is administered from distant Marineford by written reports, and Headquarters rewards a clean file over honest enforcement. Shared BACKER (offstage): the report-fed command above the branches (Marineford's East Blue desk). MIDDLEMAN (shared): Nezumi, Officer 0090 at the 16th Branch — the flagship corrupt branch officer whose forged reports are the template. In the Ledger he runs an unmarked second desk selling exemptions using Smoker's registration model as cover. ENFORCER (local, this file): the registration clerks and paid route-holders (Daddy, the harbour bar); Smoker is the HONEST local captain — do not make him corrupt. The danger is structural: Smoker's perfect-record narrative is both the genuine counter and the cover a Nezumi-type racket can hide inside. The corruption is parallel, not coordinated.\n5. CANON (the file's own timing): Day 35 — the town of the beginning and the end — Buggy and Alvida converge on Luffy for revenge while Smoker closes in; Zoro gains Sandai Kitetsu and Yubashiri at Ipponmatsu's shop. Day 40 — Luffy, pinned to the execution platform by Buggy, survives as lightning strikes, and the Straw Hats sail for the Grand Line. The number stops being zero, publicly, and the perfect record is breached through the timeline; these events resolve or transform the pressure whether or not the player intervenes.\n6. WHERE IT STANDS (Day 1): Smoker holds the harbour; the checkpoint runs; the record is zero; the grey routes persist under his pressure; the report to Headquarters that would adopt the method everywhere is still being shaped.\n7. WHAT EACH SIDE WANTS / IF NOBODY ACTS: Smoker wants the unbroken record made policy and no crew past; Tashigi wants the gate kept honest; Daddy wants to keep selling passage; the harbour bar wants to keep listening; Headquarters wants a cheap impressive file. If nobody acts, the record stays zero until day 40 breaches it, and the registration model stays available as cover for a Ledger-style racket.\n8. POSSIBLE ENDINGS (never decided, never a promised win): the record survives and the method is adopted honestly; the day-40 breach discredits it and Smoker pursues the crew into the Grand Line; the grey-market routes are actually sealed; the perfect-record policy is co-opted into the Ledger racket (sister) and exposed; Smoker learns the audit behind his own policy never happened and turns on his own command. Only an actual crew breach changes the record.",
+  "actors": [
+    {
+      "goal": "Keep every pirate crew from passing through Loguetown into the Grand Line so the record remains at zero — and use that record to make the gate policy everywhere.",
+      "actor": {
+        "slug": "smoker",
+        "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+        "fileTypeSlug": "character"
+      },
+      "knows": "A visible captain, a checkpoint record, and control of the town's informal routes can make the harbour a wall rather than a door; he is the honest counter-current in an otherwise corrupt East Blue chain.",
+      "limit": "His forces, evidence, orders and actual opponents limit enforcement. Any crew can escape if its attempt succeeds; a date neither preserves nor breaks his record.",
+      "assumes": "A perfect local record can persuade Headquarters to adopt Loguetown's method everywhere.",
+      "current_plan": "Hold the harbour publicly, compromise or close the grey-market routes, turn the record into policy, and preserve the wall."
+    },
+    {
+      "goal": "Enforce the gate, maintain the checkpoint record, and support its protective purpose.",
+      "actor": {
+        "slug": "tashigi",
+        "referenceId": "019f09f7-31e3-755c-88fb-30c942d05d1a",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The registration and checkpoint system are meant to make harbour control visible and repeatable, not merely stage arrests.",
+      "limit": "She believes in the gate and is not a corrupt alternative to it.",
+      "assumes": "Strict enforcement and a complete harbour record can keep pirate crews from reaching the Grand Line.",
+      "current_plan": "Enforce Smoker's checkpoint, oversee the harbour hull logs, and help make the gate credible."
+    },
+    {
+      "goal": "Take money from either side as a cheap way through the gate.",
+      "actor": {
+        "slug": "masterson",
+        "referenceId": "019fb88f-0487-7191-b95a-df73ed45e205",
+        "fileTypeSlug": "character"
+      },
+      "knows": "He can serve as a transactional route around formal control, and he knows the checkpoint's blind spots from the inside.",
+      "limit": "Each bargain depends on his interests, actual route access and the opposition; there is no automatic one-use expiry.",
+      "assumes": "Both sides will continue paying for access.",
+      "current_plan": "Remain on retainer or take payment while Smoker's pressure increases."
+    },
+    {
+      "goal": "(Backer, offstage.) Reward and copy a clean file at the lowest cost, without auditing whether the written record matches the coast.",
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "Only the harbour record Smoker files; the same report-fed desk that confirmed Morgan's silent branch.",
+      "limit": "It never verifies a quiet sea; a breach, exposure or a contradictory report is what forces it to actually look.",
+      "assumes": "A clean, impressive record is evidence the method works.",
+      "current_plan": "Study Loguetown's perfect record and, if it survives, read its method as a proven model to copy."
+    },
+    {
+      "goal": "(Middleman, shared chain.) Profit from Marine authority without it being distinguishable from honest registration.",
+      "actor": {
+        "slug": "nezumi",
+        "referenceId": "019f09fc-06cc-7e60-a900-19c0b56b3d6a",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Forged paper, from his 16th Branch template, can make corruption and honest regulation look identical.",
+      "limit": "He is the 16th Branch, not Loguetown; he does not operate here and does not coordinate with Smoker.",
+      "assumes": "The registration model can hide an exemption racket from the outside.",
+      "current_plan": "Watch Loguetown with interest; his unmarked second desk is a sister scheme (The East Blue Ledger), not this harbour."
+    }
+  ],
+  "places": [
+    {
+      "slug": "loguetown",
+      "referenceId": "019eb7e7-9ae2-7394-b232-12a740834713",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "developing",
+  "premise": "Smoker is trying to make Loguetown an unbroken Marine gate to the Grand Line, keeping every pirate crew from passing until a perfect public record becomes policy.",
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "CHAIN: PART OF ONE CHAIN with Arlong's Tribute On The Conomi Islands and The East Blue Ledger — “Marine authority in the East Blue”. Backer = the report-fed Marine command above the branches (Marineford’s East Blue desk; offstage; acts by never auditing). Cause = a chain administered by written branch reports that rewards a clean file over honest enforcement. Middleman = Nezumi (Officer 0090, 16th Branch), whose template the Ledger rides. Enforcer role here is split: the local route-holders (Daddy, the harbour bar) and clerks carry the leaks; Smoker is the HONEST local counter — never make him corrupt or the chain's backer. Keep the backer, cause and Nezumi-as-middleman identical with the sisters. Secret: Loguetown's Record Outruns The Gate.",
+  "characters": [
+    {
+      "slug": "smoker",
+      "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "tashigi",
+      "referenceId": "019f09f7-31e3-755c-88fb-30c942d05d1a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "masterson",
+      "referenceId": "019fb88f-0487-7191-b95a-df73ed45e205",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "nezumi",
+      "referenceId": "019f09fc-06cc-7e60-a900-19c0b56b3d6a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "buggy",
+      "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "alvida",
+      "referenceId": "019f09fe-e64a-7bc8-9f77-3de3c26ac876",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "zoro",
+      "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "description": "Smoker is trying to make Loguetown an unbroken Marine gate to the Grand Line, keeping every pirate crew from passing until a perfect public record becomes policy.",
+  "source_kind": "migrated-redthread",
+  "consequences": [
+    "Record the actual interdiction and custody/route. No automatic ban on unregistered civilians or Marine political bonus.",
+    "Update only affected contacts and routes. the harbour bar's silence, Daddy’s retainer and loss of the whole grey market are not automatic.",
+    "Record that decision and resources actually assigned. A request for information alone creates no new travel law.",
+    "Record the policy’s actual scope and result. It does not close all East Blue exits or confer combat power. Escape, lawful travel, alternate routes and later repeal remain possible."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "smoker",
+        "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+        "fileTypeSlug": "character"
+      },
+      "action": "Hold the harbour visibly and turn away a crew intending to sail for the Grand Line.",
+      "status": "prepared",
+      "condition": "Smoker’s available forces detect a real pirate departure and successfully prevent it after any escape or opposition is resolved.",
+      "consequence": "Record the actual interdiction and custody/route. No automatic ban on unregistered civilians or Marine political bonus."
+    },
+    {
+      "actor": {
+        "slug": "smoker",
+        "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+        "fileTypeSlug": "character"
+      },
+      "action": "Buy, pressure, or arrest the people maintaining informal routes out of town.",
+      "status": "prepared",
+      "condition": "Smoker obtains evidence and actually closes, buys or watches specific informal routes after their owners respond.",
+      "consequence": "Update only affected contacts and routes. the harbour bar's silence, Daddy’s retainer and loss of the whole grey market are not automatic."
+    },
+    {
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Study Loguetown's perfect record as a model for other entrance towns.",
+      "status": "prepared",
+      "condition": "A real report reaches Headquarters, is assessed and receives an explicit decision to adopt or resource the method.",
+      "consequence": "Record that decision and resources actually assigned. A request for information alone creates no new travel law."
+    },
+    {
+      "actor": {
+        "slug": "smoker",
+        "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+        "fileTypeSlug": "character"
+      },
+      "action": "Preserve the unbroken record as a formally adopted routine.",
+      "status": "prepared",
+      "condition": "Adopting branches actually sustain enforcement through a stated review interval and no identified target has escaped through those enforced routes.",
+      "consequence": "Record the policy’s actual scope and result. It does not close all East Blue exits or confer combat power. Escape, lawful travel, alternate routes and later repeal remain possible."
+    },
+    {
+      "actor": {
+        "slug": "smoker",
+        "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+        "fileTypeSlug": "character"
+      },
+      "action": "Choose whether to pursue a crew that actually breaches his interception operation.",
+      "status": "prepared",
+      "condition": "A known pirate crew actually escapes, Smoker learns its trail and has willing personnel and a ship to pursue.",
+      "consequence": "Record the actual breach and any chosen pursuit. Day 40 is only a scheduled review; no automatic escape, faction formation or PC order."
+    }
+  ],
+  "canon_relation": "canon-adjacent",
+  "last_changed_day": 1
+}

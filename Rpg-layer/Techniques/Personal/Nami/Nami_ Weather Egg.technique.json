@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-5dd53dcbbe05"
+  },
+  "key": "nami-weather-egg",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Nami: Weather Egg",
+  "owner": {
+    "slug": "nami",
+    "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Intuition against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Mind + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 6 spaces.\n\nBlast: radius 1 space around the target point; allies in the area are affected.\n\nNeeds a Weapon: the Sorcery Clima-Tact.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1,
+      "condition": "the Sorcery Clima-Tact",
+      "stamina_reduction": 3
+    }
+  ],
+  "sources": [
+    {
+      "slug": "nami-clima-tact",
+      "referenceId": "019fbf28-3f2b-7353-9b44-8ed77f189a70",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 16,
+  "damage_type": "lightning",
+  "damage_type_2": "none",
+  "description": "A Weather Egg from Weatheria hatches at the end of the Sorcery Clima-Tact into a thundercloud over the enemy, and Nami calls the lightning down. Part of the new Clima-Tact she showed on Fish-Man Island.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Nami hatches a storm cloud over the foes and drops lightning on them and the space around them.\n\n**How to use it:** Spend your Attack for the turn and 19 Stamina.\n\n**The details:**\n- Roll d10 + Intuition (Mind); each target rolls to defend. Match or beat them to hit.\n- Damage: 95 + your Mind attack score, minus each target's Resistance.\n- Range: 6 spaces.\n- Blast: radius 1 space around the target point; allies in the area are affected.\n- Needs a Weapon: the Sorcery Clima-Tact.\n\n**Good to know:** Only with the Clima-Tact. Allies in the area are hit too. You pay the Stamina even on a miss.",
+  "requirements": "Only while Nami wields the Clima-Tact.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Fish-Man Island, the Sorcery Clima-Tact), added 3 Dec 2026. A Damage Core, not Weather: no Weather Technique exists in this world yet. Technique Level 20 (Core Power 16, Modifier levels 4), built for Nami at level 20 ([DRE] 887 - Departure from Dressrosa).",
+  "minimum_core_power": 1
+}

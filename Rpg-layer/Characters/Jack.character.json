@@ -1,0 +1,644 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-fc7a5f558739"
+  },
+  "hp": 860,
+  "name": "Jack",
+  "race": {
+    "slug": "fishman",
+    "referenceId": "01a18c2b-385e-7f04-a22a-0700f4866fca",
+    "fileTypeSlug": "race"
+  },
+  "dream": "None. Jack does not appear to want anything except the next order.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "violent",
+        "referenceId": "f7eb6c30-dfb4-54fb-9efd-bac7a37fdf2a",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "oblivious",
+        "referenceId": "f6d20e94-f381-5858-970f-ea32d852c06b",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "non-proficient",
+        "referenceId": "b4ba769e-b1dc-5136-bff1-b8e4ba90dbf5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Negotiation"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid mammoth",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-mammoth-jack",
+        "referenceId": "01a1e485-9d80-72ed-a636-f1d7ce697118",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full mammoth",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-mammoth-jack",
+        "referenceId": "01a1e485-9dd1-77c9-8515-a66c7f19cacb",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/5901ba91-9911-40fb-9a71-127520343945",
+    "focalPoint": {
+      "x": 0.5911764705882353,
+      "y": 0.06764705882352941
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/82585246-3501-41ee-8442-93ad15947721"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9b7ac826-d41a-42a9-8566-90d8e8c47306"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/777c903a-649a-4ee4-a9f3-f710a36f4b07"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e1d41a45-ba0c-4bf8-8f86-7a634a91da2c"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a1335e7f-6103-4f3f-bbd6-378ec38e2a61"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3cf98c76-c133-43dd-a7f2-7eb3ffc6bec4"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4eebcd82-8095-4437-8367-7f79324b65b6"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a3e200a2-7440-458f-a9ef-d2a78c741a82"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/024aee01-55cf-4cdd-9958-bd621ec5970e"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2c2829b9-d8f0-433f-8a1c-1e0636fa8ce8"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8870090e-bce5-483c-8f3b-ba54d36ed685"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b1a23b9b-5844-4d62-848a-0ae1c5d39bb5"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/56c33a92-1d97-4879-928b-a0a5928a96e2"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/382ca8ad-f6f9-4698-82bb-aaf6bcb7f270"
+  },
+  "level": 25,
+  "notes": "",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 1000000000,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 9,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 9,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "destructive-stride",
+        "referenceId": "01a1ca74-0d7c-7ad0-9ebb-fc177b848f77",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "unstoppable",
+        "referenceId": "e64cd24f-e078-50d5-a7d2-4f1b29cd2162",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "One of Kaido's three right hands",
+    "Fish-man: fights underwater despite the fruit",
+    "Does not retreat, ever, including when ordered to"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 8000000,
+    "currency": "Beri"
+  },
+  "epithet": "Jack the Drought",
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "zou-zou-no-mi-model-mammoth",
+      "referenceId": "019f9f64-e39f-7609-b7ae-92509b3025c5",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 220,
+  "keywords": [
+    "beast-pirates",
+    "all-star",
+    "fish-man",
+    "zou-zou-no-mi-mammoth",
+    "ancient-zoan",
+    "wano"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "jacks-shotels",
+        "referenceId": "019fb3ad-ad24-76e1-9713-7f46e2c2111c",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "beast-pirates-hide-coat",
+        "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Commands one of Kaido's raiding flotillas out of Onigashima, crushing crews that refuse to swear to the Beast Pirates.",
+  "appearance": "A grouper fish-man of titanic size with human-pale skin and a huge torso on short limbs, blond hair in a ponytail and two long braids, a metal jaw mask and a curved horn on each side of his head. He wears a sleeveless feathered coat with spiked shoulder guards. His mammoth form is a small building with legs.",
+  "attributes": {
+    "guts": 25,
+    "mind": 7,
+    "spirit": 21,
+    "agility": 12,
+    "strength": 32
+  },
+  "background": "A fish-man who rose through the Beast Pirates on sheer destructive capacity. Kaido keeps him as one of his three right hands, and his raiding flotillas collect tribute up and down the New World. He does not negotiate, and the places he is sent to rarely need negotiating with twice.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "mammoth-beast-form",
+        "referenceId": "019f9f64-e39f-7609-b7ab-95e324e8aac5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "mammoth-rampage",
+        "referenceId": "019f9f64-e39f-7609-b7ab-9b4f47e83fe6",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "mammoth-hybrid-form",
+        "referenceId": "e8623354-2b6b-5b76-996e-fb9ed1255453",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "jack-drought-stampede",
+        "referenceId": "01a1ea4f-408f-778e-a488-995697b17936",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "jack-twin-shotel-reap",
+        "referenceId": "01a1f420-bf4d-734a-8e45-7911491e0c66",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "One of Kaido's three right hands, and the blunt instrument of the three. Jack is a fish-man with an Ancient Zoan mammoth fruit — a combination that should not work, since Devil Fruit users sink, and he compensates by simply being too stubborn to drown. Ports pay tribute when they hear the drought is coming.",
+  "factionTies": [],
+  "personality": "Single-minded to the point of stupidity, and unstoppable because of it. He does not negotiate, does not stop when winning, and does not stop when losing.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "legend",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "speech_manner": "Low, heavy and humourless. Gives one order or one threat and repeats it instead of negotiating. Never banters and never acknowledges losing.",
+  "primaryFaction": {
+    "slug": "beast-pirates",
+    "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+    "fileTypeSlug": "faction"
+  },
+  "equipment_effect": {
+    "source_key": "019fb390-3eea-7614-a509-5007dc38506b",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "beast-pirates-hide-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "relationships": [
+    {
+      "bond": "Captain and All-Star",
+      "fear": 2,
+      "trust": 5,
+      "person": {
+        "slug": "kaido",
+        "referenceId": "019f9f64-e39f-7609-b7ad-086fbdd2a36d",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Jack obeys Kaido without question and takes any punishment as deserved.",
+      "history": [
+        "He rose to the third All-Star seat through sheer destruction."
+      ],
+      "respect": 5,
+      "affection": 3,
+      "obligation": 5,
+      "name": "Kaido"
+    },
+    {
+      "bond": "Senior All-Star",
+      "fear": 2,
+      "trust": 3,
+      "person": {
+        "slug": "king",
+        "referenceId": "019f9f64-e39f-7609-b7ad-1e710eeba4f5",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Jack calls King big brother and takes his orders.",
+      "history": [
+        "The youngest of the three All-Stars, he defers to the other two."
+      ],
+      "respect": 5,
+      "affection": 1,
+      "obligation": 2,
+      "name": "King"
+    },
+    {
+      "bond": "Senior All-Star",
+      "fear": 2,
+      "trust": 3,
+      "person": {
+        "slug": "queen",
+        "referenceId": "019f9f64-e39f-7609-b7ad-6b4300dd30dd",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Jack calls Queen big brother and puts up with his jokes.",
+      "history": [
+        "The youngest of the three All-Stars, he defers to the other two."
+      ],
+      "respect": 4,
+      "affection": 1,
+      "obligation": 2,
+      "name": "Queen"
+    }
+  ],
+  "conversion_notes": "",
+  "condition_note": "Hale and tireless; sleeps in his armor half the time.",
+  "profile": {
+    "origin": "Grand Line — Fish-Man",
+    "heightCm": 890,
+    "weightKg": 700,
+    "birth_year": 1484
+  },
+  "equipped": {
+    "weapon": {
+      "slug": "jacks-shotels",
+      "referenceId": "019fb3ad-ad24-76e1-9713-7f46e2c2111c",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null,
+    "worn": {
+      "slug": "beast-pirates-hide-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "zou-zou-no-mi-model-mammoth",
+        "referenceId": "019f9f64-e39f-7609-b7ae-92509b3025c5",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 25: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 25: tier 3), 3 Dec 2026."
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "discriminated",
+        "referenceId": "01a22944-0e0b-7337-b1fa-62df600a9d26",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "feint",
+        "referenceId": "ba02a179-3d55-5b7c-8584-f4eedb893bae",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "water-born",
+        "referenceId": "01a18c67-b9be-7b4c-85b3-3e8a19c0ac12",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "kqvkej.34"
+  }
+}

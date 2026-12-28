@@ -1,0 +1,265 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ae-112b1499d299"
+  },
+  "boss": {
+    "slug": "jinbe",
+    "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Protect Fish-Man Island and keep the Sun mark from becoming a war flag.",
+  "name": "Sun Pirates",
+  "seat": {
+    "slug": "fish-man-island",
+    "referenceId": "019ec255-6233-76bc-b4e3-05e22e63af45",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Protect Fish-Man Island and keep the Sun mark from becoming a war flag.",
+      "status": "active",
+      "priority": "primary"
+    },
+    {
+      "goal": "Keep the Warlord seat that keeps the Marines off Fish-Man Island",
+      "status": "active",
+      "priority": "normal"
+    },
+    {
+      "goal": "Contain the New Fish-Man Pirates before they move on the palace",
+      "status": "active",
+      "priority": "normal"
+    },
+    {
+      "goal": "Honour Otohime's petition without getting more people killed",
+      "status": "active",
+      "priority": "normal"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ecd4cd55-c048-4ffc-ae6d-abb6a86cc229"
+  },
+  "notes": "AUDIT 2026-07-30.\n\nROSTER WAS TWO, ONE OF THEM DEAD. Jinbe as `face` plus Fisher Tiger, deceased — who correctly stays on the roster paying nothing, the same convention as Thatch on the Whitebeard Pirates and Sora on Germa. That left one living member and zero military income against their own card FISH MAN KARATE at 15 military.\n\n[[Aladine]] ADDED as `muscle`. I did not flip Jinbe instead, because his political income is not decorative: The Sun Mark costs 10 political and Warlord Shield costs 15, and the Warlord seat is the only reason Fish-Man Island is not currently a target. Making him muscle would have solved one starvation by creating two.\n\nSTATUS 2026-07-30: `status: remnant` — broken, but survivors still carry the name. This faction was previously carrying `threatLevel: Dormant` to mean this, which is the wrong axis: Dormant is supposed to mean QUIET, not GONE, and the World Nobles and the Skypiea Citizens were sharing that value while being perfectly real. The two are now separate.\n\nRELATIONS SEEDED 2026-07-30. Every row here is traceable to something already written in this project — this faction’s own goal, description, posture or notes — rather than invented for the occasion. Rows are DIRECTIONAL: this is how this faction sees the other one, and the other file may say something completely different on purpose. These can shift during play, so treat the seed as a starting position rather than a fixed map.",
+  "ships": [
+    {
+      "slug": "snapper-head",
+      "referenceId": "01a19d31-30ca-7500-8790-717e4895b84c",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "Fish-Man Island"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "jinbe",
+        "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Captain"
+    },
+    {
+      "member": {
+        "slug": "tiger",
+        "referenceId": "01a236bf-f44b-7084-a877-cbe400625fe8",
+        "fileTypeSlug": "npc"
+      },
+      "codename": "Founder (deceased)",
+      "status": "dead"
+    },
+    {
+      "member": {
+        "slug": "aladine",
+        "referenceId": "019fb446-bf6d-75a9-86f5-2825838f737d",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Second — Ship’s Doctor"
+    }
+  ],
+  "status": "remnant",
+  "history": [],
+  "part_of": null,
+  "purpose": "Protect Fish-Man Island and keep the Sun mark from becoming a war flag.",
+  "flagship": {
+    "slug": "snapper-head",
+    "referenceId": "01a19d31-30ca-7500-8790-717e4895b84c",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "sun-pirate",
+      "referenceId": "019fae9e-2dc2-7676-be7e-b3d13e48aef7",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "The Celestial Dragons' slave operations in detail. Where the freed slaves ended up. The Fish-Man District's mood, accurately, which the palace does not have.",
+  "locations": [
+    {
+      "slug": "fish-man-island",
+      "referenceId": "019ec255-6233-76bc-b4e3-05e22e63af45",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "fish-man-district",
+      "referenceId": "019f9f64-e39f-7609-b7ae-aee1fabcff7e",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "sea-forest",
+      "referenceId": "019f9f79-a73c-7021-993e-6331066faf77",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "foolshout-island",
+      "referenceId": "019f281b-f807-7170-b598-e2f21b5ca513",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "prisoners": [],
+  "relations": [
+    {
+      "note": "Jinbe's Warlord seat is the only thing keeping the Marines off the island.",
+      "stance": "friendly",
+      "faction": {
+        "slug": "ryugu-kingdom",
+        "referenceId": "019f9f64-e39f-7609-b7ae-08f301716231",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Arlong spat on Tiger's memory and carried the Sun mark into a petty empire of terror; Jinbe has spent years hoping the boy who cried at the funeral is still in there, and the East Blue proves otherwise.",
+      "stance": "rival",
+      "faction": {
+        "slug": "arlong-pirates",
+        "referenceId": "019f09fd-4003-7514-8fbb-ca75ffd34b16",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Jinbe reads the District's mood better than the palace does; he can feel the Sun mark being sharpened into a war flag by men who never bled for it.",
+      "stance": "wary",
+      "faction": {
+        "slug": "new-fish-man-pirates",
+        "referenceId": "019fb48a-73f1-72dc-a7de-a7662c68f3bc",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The sister empresses wear the mark Tiger gave them; Amazon Lily is the one island in the Calm Belt that does not count as an enemy.",
+      "stance": "friendly",
+      "faction": {
+        "slug": "kuja-pirates",
+        "referenceId": "019f9f64-e39f-7609-b7ad-f7777459c579",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The seat buys the island a decade and costs Jinbe his pride; he pays the price daily and never lets the crew see the receipt.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "seven-warlords-of-the-sea",
+        "referenceId": "019f3877-9116-7768-9d26-4e3c2c5cb694",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "They own the brands the mark covers and the market the crew escaped; Tiger's climb was the only sermon the Sun Pirates ever needed.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "world-nobles",
+        "referenceId": "019f386e-212d-75cc-aabf-9e2a0e4f9860",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The Government that branded his people now grants him a seat; Jinbe knows a pardon bought with obedience can be revoked with one signature.",
+      "stance": "wary",
+      "faction": {
+        "slug": "world-government",
+        "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The treaty holds Marine patrols off the island and keeps old warrants closed; neither side believes the other for a moment, but the sea stays quiet.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A boy in a straw hat is not yet a name anywhere; when he is, Jinbe is the kind of man who will hear it early.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Jinbe captains what remains, though most of the crew has dispersed into Fish-Man Island's civil life. Aladine runs the day-to-day. The organisation is now closer to a veterans' association with a Warlord attached.",
+  "reputation": "Revered on Fish-Man Island and remembered across two seas by anyone wearing the Sun. To the World Government, a closed file they would rather not reopen.",
+  "description": "The crew founded by Fisher Tiger after he broke open Mary Geoise and freed every slave in it. The Sun mark was burned over each freed slave's Celestial Dragon brand so that no one could be identified as property again — which meant the crew's flag became a symbol carried by hundreds of people who never sailed with them. After Tiger's death Jinbe took the crew, took a Warlord seat to protect Fish-Man Island, and has spent every year since trying to keep the anger from becoming another war.",
+  "threatLevel": "Dormant",
+  "currentGoals": [
+    "Keep the Warlord seat that keeps the Marines off Fish-Man Island",
+    "Contain the New Fish-Man Pirates before they move on the palace",
+    "Honour Otohime's petition without getting more people killed"
+  ],
+  "threat_level": "Dormant",
+  "whatTheyKnow": "The Celestial Dragons' slave operations in detail. Where the freed slaves ended up. The Fish-Man District's mood, accurately, which the palace does not have.",
+  "resource_beri": 400000,
+  "resource_stash": [
+    {
+      "item": {
+        "slug": "trident",
+        "referenceId": "019fb3a7-d575-77a2-a0f9-0eccf488a42b",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 3
+    },
+    {
+      "item": {
+        "slug": "fish-man-scale-harness",
+        "referenceId": "019fb390-3eeb-77dc-a9af-d2489c46794f",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 3
+    },
+    {
+      "item": {
+        "slug": "healing-potion",
+        "referenceId": "019f1ce1-366e-7af8-a263-818916891f9f",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 2
+    }
+  ],
+  "authoring_notes": "",
+  "outsider_posture": "Honourable and wary. Jinbe judges people by what they do in front of him and will side with a crew that treats fish-men as people, at cost to himself.",
+  "publicReputation": "Revered on Fish-Man Island and remembered across two seas by anyone wearing the Sun. To the World Government, a closed file they would rather not reopen.",
+  "posture_to_player": "Honourable and wary. Jinbe judges people by what they do in front of him and will side with a crew that treats fish-men as people, at cost to himself.",
+  "formation_condition": "",
+  "leadershipStructure": "Jinbe captains what remains, though most of the crew has dispersed into Fish-Man Island's civil life. Aladine runs the day-to-day. The organisation is now closer to a veterans' association with a Warlord attached."
+}

@@ -1,0 +1,61 @@
+{
+  "$craft": {
+    "referenceId": "019f38fb-2706-77c8-bc7f-ff9e5751b587",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Medical Bag",
+  "slot": "misc",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/91ecd82e-9529-40f0-9a09-463154e6628e"
+  },
+  "notes": "",
+  "value": 4000,
+  "origin": "",
+  "rarity": "common",
+  "weight": 8,
+  "category": "gear",
+  "keywords": [
+    "medicine",
+    "medical",
+    "doctor",
+    "healing"
+  ],
+  "valor_use": "Ready and select the bag for Proficiency (Healing)1 and Size Up 2. Its instruments support treatment checks; a Support Action and the printed opposed Intuition resolution can assess up to two targets through Size Up.",
+  "item_level": 6,
+  "techniques": [],
+  "two_handed": false,
+  "description": "A well-worn leather medical bag packed with bandages, hypodermic needles, vials of unknown liquids, surgical tools, and at least one bottle of plum wine (for medicinal purposes). Dr. Kureha has carried this bag for decades. It's seen more battlefields than most Marines.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Healing"
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "size-up",
+        "referenceId": "438f280c-e835-5ca4-ba7c-713b765b5902",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "tool",
+  "equipment_traits": [
+    "medical-kit",
+    "surgical-tools",
+    "finite-supplies"
+  ],
+  "mechanical_notes": "Campaign adaptation: Minor level 6, 6/6 SP (Proficiency: Healing 1, 2 SP; Size Up 2, 4 SP). A successful assessment reveals the actual target statistics and Flaws specified by Size Up, not every disease’s cause. Proficiency uses its printed +2 Healing bonus, without copying an already-owned identical Fixed bonus. The bag does not grant Kureha’s memories, an automatic cure, regeneration or limitless medicine; expended supplies must be replaced."
+}

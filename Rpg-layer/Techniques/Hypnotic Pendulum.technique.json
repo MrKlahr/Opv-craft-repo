@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "019f141d-3dfc-76c4-8915-de5e47722258"
+  },
+  "key": "hypnotic-pendulum",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Hypnotic Pendulum",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bb0a354f-1b2a-4b54-aca3-d429a2179493"
+  },
+  "effect": "Support Action. Oppose d10 + Intuition against a legal defense; attacker wins ties. On success grant Slow rank 1, totaling 2 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 2. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nRange: 3 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "description": "Jango lets the silver pendulum swing — a slow, rhythmic arc that catches the light and the target's attention. The effect lingers until Jango's concentration breaks or the target takes damage.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** Jango swings a silver pendulum in a slow, rhythmic arc that catches the light and the target's attention, slowing them down.\n\n**How to use it:** Support action, 4 Stamina.\n\n**The details:**\n- Range 3 squares.\n- Roll d10 + Intuition (Mind); the target rolls to defend. Match or beat them to land the effect.\n- Success gives them Slow (rank 1) until the end of your second turn after you activate it.\n\n**Good to know:** It only applies Slow — no free sleep, petrification, or mind-control capture of a fighting enemy. Pay Stamina even if it fails.",
+  "source_page": 81,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

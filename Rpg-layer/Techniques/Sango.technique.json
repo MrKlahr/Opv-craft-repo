@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019f4e0c-9ccb-7e58-87f0-e7e3903679e7"
+  },
+  "key": "sango",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Sango",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/064eb498-421c-45a7-8ac1-0630382103e7"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "goro-goro-no-mi-rumble-rumble-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-2a94ee1238b6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "lightning",
+  "description": "Enel discharges a 360-degree shockwave of lightning from his body, electrocuting everyone around him. The blast expands outward in a ring of crackling electricity, frying anyone caught in the radius. Unlike El Thor's precision, Sango is indiscriminate — an eruption of divine annoyance rather than execution. Enel uses this when surrounded or when he wants to remind everyone in the room who God is.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You discharge a 360-degree ring of lightning from your body, electrocuting everyone around you — Enel's response to being surrounded, pure divine annoyance.\n\n**How to use it:** Costs your Attack for the turn and Stamina.\n\n**The details:**\n- Roll d10 + Aura; each target rolls to defend.\n- Hits everyone in a 1-square blast radius around you — no range needed, it's all around. Friends nearby are caught too.\n- Damage = 35 + your Spirit attack score, minus each target's Resistance.\n\n**Good to know:** Blunt and indiscriminate — good for crowds, bad near allies. Requires the Goro Goro no Mi. Pay Stamina even on a miss.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Goro Goro no Mi (Rumble-Rumble Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

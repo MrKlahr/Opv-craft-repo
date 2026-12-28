@@ -1,0 +1,509 @@
+{
+  "$craft": {
+    "referenceId": "019fb446-bf6e-7596-87a4-c29d57c5893b"
+  },
+  "hp": 660,
+  "name": "Marigold",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To never be hungry, cold or owned again, in that order.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "violent",
+        "referenceId": "f7eb6c30-dfb4-54fb-9efd-bac7a37fdf2a",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "non-proficient",
+        "referenceId": "b4ba769e-b1dc-5136-bff1-b8e4ba90dbf5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Negotiation"
+    },
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid king cobra",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-king-cobra-marigold",
+        "referenceId": "01a1e485-a65b-76b6-b333-58c8b6b53c5c",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full Giant king cobra",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-giant-king-cobra-marigold",
+        "referenceId": "01a1e485-a67e-7662-8937-0d6d920a3cf5",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/1847bce0-fc32-4dd7-943b-ff05db506516",
+    "focalPoint": {
+      "x": 0.5080065353810771,
+      "y": 0.16705907174887247
+    },
+    "variations": [
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5f3a9ffd-f3d4-4bd1-9355-7761f4457942"
+      },
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c8fe211c-ed29-4381-b69e-f9e37470213c"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f99e142c-919a-4208-8dde-e88ee850df28"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/913ddfe8-1ef4-49e3-b9e0-900acaec836d"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/61283026-2710-459e-b19f-bca34ec6a17b"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/24874bc0-8207-4115-8fe5-825704d951b7"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bdc8fec1-b1f4-4046-939a-87e347456ace"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7bc5a8eb-c583-478b-b344-750cd69ec6e0"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8bcb0cb8-6e53-43dc-9684-e91f8e3d80aa"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e09d9ec0-ecf0-4181-bfd6-0c7bc2b94610"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a7181f64-2b8c-4304-bef3-0d37173b919e"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e9a1da5c-153c-46a1-9e23-4bb638fc9b55"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/80b51fe7-8674-4ec0-89ca-5b464105211a"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/16881e59-534c-4ba4-a91b-17fd6ed35a2e"
+  },
+  "level": 19,
+  "notes": "",
+  "valor": 0,
+  "voice": "ara",
+  "bounty": 40000000,
+  "gender": "Female",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "constrict",
+        "referenceId": "01a1ca74-0058-7128-94f8-6ddd55be0c3a",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "combination-attack",
+        "referenceId": "7c8107e7-ab3b-5434-ad19-3d3515700298",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Hebi Hebi no Mi, Model: King Cobra — breathes fire in serpent form",
+    "Larger and heavier than Sandersonia and considerably less patient",
+    "Keeps her back covered in company"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 400000,
+    "currency": "Beri"
+  },
+  "epithet": "The Snake Sister",
+  "profile": {
+    "origin": "Amazon Lily — Island of Women, Calm Belt",
+    "aliases": [
+      "Boa Marigold"
+    ],
+    "heightCm": 432,
+    "weightKg": 280,
+    "birth_year": 1494
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 180,
+  "subrace": {
+    "slug": "kuja-tribe",
+    "referenceId": "01a18c33-5981-77f4-bd36-775f69d150bf",
+    "fileTypeSlug": "race"
+  },
+  "keywords": [
+    "kuja-pirates",
+    "amazon-lily",
+    "zoan",
+    "hebi-hebi-no-mi",
+    "boa-sister",
+    "celestial-dragon-survivor",
+    "kuja"
+  ],
+  "npc_type": "normal",
+  "inventory": [],
+  "situation": "Loafs through Amazon Lily's training days until the arena calls, then fights beside Sandersonia as the other head of a single serpent.",
+  "appearance": "The biggest of the three by some margin, orange-haired, and given to lounging in a way that makes people underestimate how fast she gets up. Covered from shoulder to waist at all times.",
+  "attributes": {
+    "guts": 17,
+    "mind": 10,
+    "spirit": 16,
+    "agility": 10,
+    "strength": 26
+  },
+  "background": "The youngest of the three, and the one who remembers the least of Mary Geoise — which the other two have quietly decided is a mercy and have never corrected. She was four years a slave and has spent twelve years being told by her own island that a curse did it.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "marigold-hebigami-lash",
+        "referenceId": "01a1ea4b-6d2b-75a4-833d-ca029b2b8cbf",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "marigold-salamander-fire",
+        "referenceId": "01a1ea4b-6d2b-75a4-833d-ce51104505c9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "marigold-king-cobra-firebomb",
+        "referenceId": "01a1f3e6-9785-7134-a57e-d629ef6d8a06",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 19,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "marigold-paralysis-fang",
+        "referenceId": "01a1f3e6-9785-7134-a57e-daa79e52cce9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "marigold-cobra-coil-sweep",
+        "referenceId": "01a1f3e6-9785-7134-a57e-d227cd0be9d7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "The youngest Boa sister and the other Snake Sister — a fire-breathing king cobra Zoan who fights as Sandersonia’s other half, and the one most likely to end a negotiation by eating the table.",
+  "factionTies": [],
+  "personality": "Blunt, hot-tempered and openly bored by anything that is not a fight or a meal. The one who says the thing Sandersonia was tactfully not saying.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "officer",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "The other sister who came back from Mary Geoise",
+      "fear": 0,
+      "name": "Hancock",
+      "trust": 5,
+      "person": {
+        "slug": "hancock",
+        "referenceId": "019f387b-f7d4-7584-9cb2-02929192db9e",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Marigold would burn the country down before letting the truth out.",
+      "history": [
+        "Taken, enslaved and escaped together; the three of them agreed on the story of the Gorgon before they ever reached home."
+      ],
+      "respect": 5,
+      "affection": 5,
+      "obligation": 5
+    },
+    {
+      "bond": "The two who hold the story up",
+      "fear": 0,
+      "name": "Sandersonia",
+      "trust": 5,
+      "person": {
+        "slug": "sandersonia",
+        "referenceId": "019fb446-bf6e-7596-87a4-c47d76582769",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Marigold is the harder of the two and does the frightening.",
+      "history": [
+        "The same captivity and the same escape; between them they have maintained the Gorgon lie for their sister's sake for years."
+      ],
+      "respect": 3,
+      "affection": 5,
+      "obligation": 4
+    }
+  ],
+  "speech_manner": "Loud, flat, and quick to complain about the heat. Calls people 'you' rather than learning their names. Among her sisters she addresses Hancock as “Big Sis” and Sandersonia as “Sonia.”",
+  "condition_note": "Powerful and healthy, and always hungry.",
+  "primaryFaction": {
+    "slug": "kuja-pirates",
+    "referenceId": "019f9f64-e39f-7609-b7ad-f7777459c579",
+    "fileTypeSlug": "faction"
+  },
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 19: tier 2), 3 Dec 2026."
+    }
+  ],
+  "conversion_notes": "",
+  "temporary_effects": [],
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "own_kit": [
+    {
+      "kind": "element",
+      "key": "fire",
+      "why": "Held before Day 1.",
+      "day": ""
+    },
+    {
+      "kind": "element",
+      "key": "poison",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "haki-tradition",
+        "referenceId": "01a18c68-1981-7684-8405-7ace2fda0fa4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1h5ok1z.30"
+  }
+}

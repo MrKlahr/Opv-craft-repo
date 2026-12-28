@@ -1,0 +1,331 @@
+{
+  "$craft": {
+    "referenceId": "01a22cf2-85ca-7310-ad79-9d18c5c44edc"
+  },
+  "name": "Kid Strips The South Blue For Iron",
+  "hooks": [
+    {
+      "hook": "Every nail in a harbour's piers stands half pulled out, all pointing the same way, and the boats at the dock lie on the bottom.",
+      "source": "Development 2",
+      "available": false,
+      "availability_condition": "A raid has happened in a harbour the party reaches within a few days of it."
+    },
+    {
+      "hook": "A fishing village is burying its anchors and cooking pots in the sand and painting its iron gate to look like wood.",
+      "source": "Development 2",
+      "available": false,
+      "availability_condition": "Word of Kid's raids has reached the island the party is on."
+    },
+    {
+      "hook": "Swords twitch in their sheaths and a ship's bell rings by itself as a scrap-metal ship rounds the headland.",
+      "source": "Development 2",
+      "available": false,
+      "availability_condition": "Kid's ship is approaching the party's harbour."
+    },
+    {
+      "hook": "On Karate Island two rival schools are shouting at each other across the Great Dojo's floor about who has the right to defend it.",
+      "source": "Development 4",
+      "available": false,
+      "availability_condition": "On Karate Island after word of Kid's raids has arrived."
+    },
+    {
+      "hook": "A tall man in a long coat is asleep on a bicycle on the beach, and the sea for a hundred metres around him has a thin skin of ice.",
+      "source": "Development 6",
+      "available": false,
+      "availability_condition": "Kuzan is on the party's island."
+    },
+    {
+      "hook": "On Baterilla an old woman tends a grave with no name on the headstone, and goes quiet if asked about the year the Marines searched every house.",
+      "source": "Truth 5",
+      "available": false,
+      "availability_condition": "On Baterilla, near the cemetery."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/01429248-7657-4fbe-9d04-a6208e57897a"
+  },
+  "scale": "adventure",
+  "truth": "GM-ONLY.\n\n1 KID. Eustass Kid was born and raised in the South Blue. His Jiki Jiki no Mi pulls metal to him and shapes it: swords leave their sheaths, cannons tear out of walls. His crew of misfits follows him with real devotion: Killer, his masked first mate, talks him out of the worst half of his plans; Heat and Wire have stood beside him since the start. Ports he raids count civilian dead, which is why his bounty outruns every other rookie's.\n\n2 THE SHIP. Before the Grand Line, Kid wants a ship that can take it. The Victoria Punk is bolted together from whatever metal he dragged out of the last harbour he ruined. At Day 1 it is unfinished. So Kid raids harbours for iron: anchors, chains, rails, cannons, bells. A raid is quick, loud and absurd, and it leaves ships sinking at their moorings.\n\n3 THE SEA. Marine coverage is thin and stretched; most island chains have never seen a patrol. Admiral Kuzan is in the South Blue between postings, napping on his bicycle. He follows a private code, not Absolute Justice: he protects the people in front of him and does not hunt a rookie across a sea.\n\n4 KARATE ISLAND. Rival karate schools seek recognition at the Great Dojo, and they quarrel more than they train. CP6's Jerry trained here (as a boxer) and is far away on the Puffing Tom. A fist cannot be pulled away by a magnet: Karate Island is the one place in the South Blue that fights Kid on even terms of gear, if its schools stand together.\n\n5 BATERILLA. A quiet tropical island. After Roger died, twenty-two years ago, the Marines searched every house for a woman carrying his child. Portgas D. Rouge held her pregnancy for twenty months until they left, gave birth to Ace twenty years ago and died; Garp took the baby. Her grave is here. The Secret 'Ace Is Gol D. Roger's Son' holds it. The world learns it on the scaffold at Marineford (canon Day 125).\n\n6 SORBET. Kuma was once king of the Sorbet Kingdom; Bonney grew up there too. Neither is here at Day 1.\n\n7 IF NOBODY ACTS. Kid strips two or three harbours, finishes the Victoria Punk and sails for Reverse Mountain; he is at Sabaody by canon Day 121. Possible endings (none decided): a port hides its iron and Kid leaves empty-handed; Karate Island's schools hold the Great Dojo; Kuzan freezes the chase; a raid kills a town. A young crew cannot beat Kid; it can warn, hide, evacuate and unite.",
+  "actors": [
+    {
+      "goal": "Take the Grand Line and then the Emperors' seas.",
+      "actor": {
+        "slug": "kid",
+        "referenceId": "019f9f64-e39f-7609-b7ac-cefcb2ef19ca",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Which harbours have iron and how little the Marines can do here.",
+      "limit": "He is level 19 and reckless. Men stronger than any metal, like Kuzan, are outside his power.",
+      "assumes": "The South Blue is too small for him and owes him a ship.",
+      "current_plan": "Finish the Victoria Punk with stolen iron and leave for Reverse Mountain."
+    },
+    {
+      "goal": "Keep Kid alive and the crew together.",
+      "actor": {
+        "slug": "killer",
+        "referenceId": "019f9f64-e39f-7609-b7ad-159637cc9dea",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Kid's moods; what a raid will cost.",
+      "limit": "He wins the argument with Kid only half the time.",
+      "assumes": "A crew that kills too many people gets hunted to the end.",
+      "current_plan": "Pick the raids' targets so they cost the fewest lives, and talk Kid down after."
+    },
+    {
+      "goal": "Stand in front of his captain.",
+      "actor": {
+        "slug": "heat",
+        "referenceId": "019f9f64-e39f-7609-b7ac-e7edc42ab675",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Every fight the crew has had.",
+      "limit": "He is level 16 and charges first.",
+      "assumes": "The crew can take anything if Kid is standing.",
+      "current_plan": "Lead the landing party on every raid."
+    },
+    {
+      "goal": "Hold the far end of the deck.",
+      "actor": {
+        "slug": "wire",
+        "referenceId": "019f9f64-e39f-7609-b7ad-d2766de1a9d2",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The crew's routes and lookouts.",
+      "limit": "He is level 17 and says little.",
+      "assumes": "Nobody gets past his reach.",
+      "current_plan": "Guard the ship and the loot during raids."
+    },
+    {
+      "goal": "Live by his own justice at his own pace.",
+      "actor": {
+        "slug": "kuzan",
+        "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+        "fileTypeSlug": "character"
+      },
+      "knows": "More than he says about the Government; Ohara; Garp's old secrets.",
+      "limit": "He is level 29 and acts only on what is in front of him.",
+      "assumes": "Most problems can wait until after a nap.",
+      "current_plan": "Drift through the South Blue between postings and file reports that say very little."
+    },
+    {
+      "goal": "Earn his pay honestly and trust only what he sees.",
+      "actor": {
+        "slug": "suleiman",
+        "referenceId": "438621f8-532c-5f35-834c-01ee05af7ea0",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Sword work, ports and how patrons lie.",
+      "limit": "He works alone and leaves employers who lie.",
+      "assumes": "An observed action is worth more than a medal or an oath.",
+      "current_plan": "Take a berth as an armed escort on a South Blue merchant ship."
+    }
+  ],
+  "places": [
+    {
+      "slug": "south-blue",
+      "referenceId": "019eac95-023c-7b08-807e-ba68556e4fed",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "victoria-punk",
+      "referenceId": "019fa38e-eb8c-77cf-b1e6-0c71348952c5",
+      "fileTypeSlug": "ship"
+    },
+    {
+      "slug": "karate-island",
+      "referenceId": "019f875b-402c-793c-891e-2d5440cd294f",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "karate-island-great-dojo",
+      "referenceId": "01a2041c-4d3d-70df-b31b-a8d1a3d3f89b",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "baterilla",
+      "referenceId": "019ec257-cc73-7d88-97ea-d0d8b453fd7f",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "sorbet-kingdom",
+      "referenceId": "019f8751-9276-73dc-aabd-69e1c0d1fd10",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "developing",
+  "premise": "The South Blue is warm, scattered and badly policed. Eustass Kid, born here, is building the ship that will carry his crew into the Grand Line, the Victoria Punk, out of the metal of the harbours he ruins. Every anchor, cannon and church bell in the South Blue is a piece of his ship that has not been taken yet. On Baterilla an old grave keeps the Pirate King's last secret, and on Karate Island the schools fight barehanded.",
+  "purpose": "conflict",
+  "factions": [
+    {
+      "slug": "kid-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ad-f1fee7d251f7",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Canon place in the story: none of the canon chapters happen in the South Blue; Kid meets the Straw Hats at Sabaody (canon Day 121). Canon is a clock, not a script: every step below needs its own cause.\n\nSTATS: Kid's raiders are Kid Pirate Crewman (Monster, level 8); Karate Island's fighters are Martial Artist (Monster); a port's watch is Town Guard; Marines are Marine Sergeant. Kid, Killer, Heat and Wire are level 16 to 19 and Kuzan level 29: never a fight for a young crew. A young party warns, hides metal, evacuates and unites the schools.\n\nHOW A RAID LOOKS: everything iron flies toward Kid at once. Swords leave hands, cannons crawl off walls, buttons pop. Make it loud and absurd first, then frightening.\n\nHIDDEN TRUTH: the Secret file Ace Is Gol D. Roger's Son holds Baterilla's secret. Rouge is dead: her file is history. Record every disclosure there.\n\nCHAIN: raider Kid with Killer, Heat and Wire; absent law the thin South Blue Marines; wild card Kuzan; victims the harbours; possible defenders Karate Island's schools.",
+  "characters": [
+    {
+      "slug": "kid",
+      "referenceId": "019f9f64-e39f-7609-b7ac-cefcb2ef19ca",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "killer",
+      "referenceId": "019f9f64-e39f-7609-b7ad-159637cc9dea",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "heat",
+      "referenceId": "019f9f64-e39f-7609-b7ac-e7edc42ab675",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "wire",
+      "referenceId": "019f9f64-e39f-7609-b7ad-d2766de1a9d2",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kuzan",
+      "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "suleiman",
+      "referenceId": "438621f8-532c-5f35-834c-01ee05af7ea0",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "description": "The South Blue at Day 1: Kid's crew strips harbours for iron to finish the Victoria Punk, Kuzan naps between postings, Karate Island's schools could stand, and Baterilla keeps Rouge's grave.",
+  "source_kind": "authored",
+  "canon_events": [
+    {
+      "slug": "w7-62-aokiji-appears",
+      "referenceId": "019f8b7c-a752-74b0-b47c-928c754ae305",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-121-encounter-with-the-eleven-supernovas",
+      "referenceId": "019f8b7c-9e64-7f60-92e5-aa835bcc72d3",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-the-execution-platform",
+      "referenceId": "019f8b7d-007b-7e48-a645-259335e967e7",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-ace-falls",
+      "referenceId": "019f8b7c-fcdf-753c-b961-d1ec81b1406f",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Record what is taken, which ships sank and who was hurt. The Victoria Punk grows. Kid's bounty climbs with every raid; ports start hiding their metal.",
+    "Record the town spared. Survivors remember the masked man who stopped it; Killer's half of the crew's reputation is quieter.",
+    "Record the fight's resolved result. Fists cannot be pulled away by magnetism: the schools hold longer than any port, but Kid's crew is still far stronger. Win or lose, the island's schools have stopped quarrelling.",
+    "Record whom he trusts afterwards. He stays near anyone whose actions matched their words.",
+    "Record who is frozen in place and who gets away. Kid learns there are men in this world he cannot pull apart, and grins about it.",
+    "Record the South Blue he leaves behind: raided ports, a famous name and a sea that is quieter.",
+    "Record who comes to Rouge's grave and what the islanders tell them. The old women who hid Rouge's secret are questioned again."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "kid",
+        "referenceId": "019f9f64-e39f-7609-b7ac-cefcb2ef19ca",
+        "fileTypeSlug": "character"
+      },
+      "action": "Drill his gunners and shout at his crew at a South Blue hideout while the Victoria Punk sits half-built from stolen metal.",
+      "status": "occurred",
+      "condition": "Starting fact.",
+      "consequence": "Already established before Day 1; acknowledgment only. No raid is created by this row."
+    },
+    {
+      "actor": {
+        "slug": "kid",
+        "referenceId": "019f9f64-e39f-7609-b7ac-cefcb2ef19ca",
+        "fileTypeSlug": "character"
+      },
+      "action": "Sail into a harbour and tear every piece of iron out of it with his power: anchors, chains, cannons, bells, nails from the pier. The moored ships sink. Then load it aboard and leave.",
+      "status": "prepared",
+      "condition": "The Kid Pirates reach a harbour with metal worth taking and nobody stops them before Kid lands.",
+      "consequence": "Record what is taken, which ships sank and who was hurt. The Victoria Punk grows. Kid's bounty climbs with every raid; ports start hiding their metal."
+    },
+    {
+      "actor": {
+        "slug": "killer",
+        "referenceId": "019f9f64-e39f-7609-b7ad-159637cc9dea",
+        "fileTypeSlug": "character"
+      },
+      "action": "Talk Kid out of burning the town after a raid, and pay a fisherman for the boat they wrecked, without explaining why.",
+      "status": "prepared",
+      "condition": "A raid has happened and Killer is close enough to Kid to argue.",
+      "consequence": "Record the town spared. Survivors remember the masked man who stopped it; Killer's half of the crew's reputation is quieter."
+    },
+    {
+      "actor": {
+        "slug": "kid",
+        "referenceId": "019f9f64-e39f-7609-b7ac-cefcb2ef19ca",
+        "fileTypeSlug": "character"
+      },
+      "action": "Raid Karate Island for the iron gates and bell of the Great Dojo. The island's rival schools stand together, barehanded, against a man who controls metal.",
+      "status": "prepared",
+      "condition": "Kid's crew lands on Karate Island and its schools have agreed to defend the Great Dojo together.",
+      "consequence": "Record the fight's resolved result. Fists cannot be pulled away by magnetism: the schools hold longer than any port, but Kid's crew is still far stronger. Win or lose, the island's schools have stopped quarrelling."
+    },
+    {
+      "actor": {
+        "slug": "suleiman",
+        "referenceId": "438621f8-532c-5f35-834c-01ee05af7ea0",
+        "fileTypeSlug": "character"
+      },
+      "action": "Take a berth as escort on a South Blue merchant ship carrying iron, find out the owner lied about the cargo, and walk off the deck in the next port.",
+      "status": "prepared",
+      "condition": "A merchant hires him and lies to him about why the voyage is dangerous.",
+      "consequence": "Record whom he trusts afterwards. He stays near anyone whose actions matched their words."
+    },
+    {
+      "actor": {
+        "slug": "kuzan",
+        "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+        "fileTypeSlug": "character"
+      },
+      "action": "Freeze a stretch of sea on a lazy afternoon: the fleeing ships stop, and so do the pirates chasing them.",
+      "status": "prepared",
+      "condition": "A Kid raid or chase happens in front of Kuzan. He acts by his own code: he protects people in front of him and does not hunt Kid across the sea.",
+      "consequence": "Record who is frozen in place and who gets away. Kid learns there are men in this world he cannot pull apart, and grins about it."
+    },
+    {
+      "actor": {
+        "slug": "kid",
+        "referenceId": "019f9f64-e39f-7609-b7ac-cefcb2ef19ca",
+        "fileTypeSlug": "character"
+      },
+      "action": "Finish the Victoria Punk and sail out of the South Blue for Reverse Mountain.",
+      "status": "prepared",
+      "condition": "The ship has enough metal and Kid is free to leave. In canon he is at Sabaody by Day 121 with the highest bounty of the rookies.",
+      "consequence": "Record the South Blue he leaves behind: raided ports, a famous name and a sea that is quieter."
+    },
+    {
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Marines and newspapermen come to Baterilla after the Fleet Admiral names Ace's mother on the scaffold at Marineford.",
+      "status": "prepared",
+      "condition": "Ace's parentage is revealed at Marineford (canon Day 125).",
+      "consequence": "Record who comes to Rouge's grave and what the islanders tell them. The old women who hid Rouge's secret are questioned again."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1,
+  "campaign_connection": "The South Blue is off the Straw Hats' route (pace 24 for an arriving crew). It is a starting place for any character born there: a fisherman whose harbour Kid stripped, a karate student, a Baterilla islander who knew Rouge. It touches Kid's rise to the Supernovas, Kuzan's private code, and Ace's secret."
+}

@@ -1,0 +1,68 @@
+{
+  "$craft": {
+    "referenceId": "019f6628-50b8-7864-a478-d3bf9c300012",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Flame Dial",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/020f863f-70c4-4f37-9adf-f5c74685b85c"
+  },
+  "notes": "",
+  "value": 25000,
+  "origin": "",
+  "rarity": "uncommon",
+  "weight": 0.5,
+  "category": "weapon",
+  "keywords": [
+    "dial",
+    "skypiea",
+    "fire",
+    "consumable",
+    "finesse-weapon"
+  ],
+  "valor_use": "A charged Flame Dial can light cooking fuel, signal visibly or provide the flame-release method for an actual learned shot. Select its package for Ranged Weapon Wielder 1, adding 2 spaces only when that Technique already has Ranged Technique.",
+  "item_level": 4,
+  "techniques": [
+    {
+      "slug": "aimed-shot",
+      "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "damage_type": "fire",
+  "description": "A palm-sized shell that stores and releases fire. Flame Dials absorb ambient heat and flame over time, then vent the stored energy in a concentrated burst. Used for cooking, signaling, and — in the hands of Shandian warriors — as weapons. The flame burst is short-range but intense. Used as the core component in Burn Bazookas.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "weapon_form": "wounding-weapon",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "dial",
+    "stored-flame",
+    "charge-dependent",
+    "signal-and-cooking"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Minor level 4: Ranged Weapon Wielder 1 [4 SP]; 4/4 SP used.\n\nThe stored-flame vent is a distinct useful device; a modest range package works with its current ranged shot methods without silently changing their Attributes.\n\nRecord actual stored flame/heat and vent it when used; an empty or obstructed shell cannot supply a ready firing package. The dial gives no unlimited fire, Mera Mera no Mi, automatic burn damage or free energy-based Technique. The current learned design determines Attribute, damage and action; its fire description does not rewrite that build. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules.",
+  "unlocks_limits": [
+    "ammunition-limit"
+  ],
+  "unlocks_modifiers": [
+    "light-zone"
+  ]
+}

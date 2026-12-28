@@ -1,0 +1,49 @@
+{
+  "$craft": {
+    "referenceId": "019f141d-5825-7598-86c1-41c660e45295",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Ring Chakram",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/805179e3-d58f-4dc6-8181-04e59a9bd311"
+  },
+  "notes": "",
+  "value": 1500,
+  "origin": "",
+  "rarity": "common",
+  "weight": 3,
+  "category": "weapon",
+  "keywords": [
+    "finesse-weapon",
+    "thrown",
+    "concealed"
+  ],
+  "valor_use": "Throw or hold the sharpened ring as the method of an appropriate learned Technique. The coat-sized profile can support a concealed carry attempt, and the blade’s spin and slight curve explain its actual flight through the available space.",
+  "item_level": 1,
+  "techniques": [
+    {
+      "slug": "slash",
+      "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "damage_type": "slash",
+  "description": "A circular throwing blade — a steel ring sharpened along its outer edge, balanced for spin and accuracy. Jango carries several of these concealed beneath his long coat. Thrown with a flick of the wrist, the chakram hums through the air and curves slightly in flight, making it hard to predict — and harder to dodge.",
+  "is_template": false,
+  "power_class": "ordinary",
+  "skill_grants": [],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "thrown-blade",
+    "retrievable"
+  ],
+  "mechanical_notes": "The ring is a balanced throwing blade, with no independent homing or supernatural return mechanism.\n\nOrdinary equipment: no SP package. The stored item_level 1 is a schema placeholder, not a mechanical level. Each thrown ring is physically away from the user until retrieved. A curved trajectory is not automatic hit, cover negation or an extra attack. The linked Slash remains a paid design and needs its targeting conditions.",
+  "unlocks_modifiers": [
+    "chain-attack"
+  ]
+}

@@ -1,0 +1,3175 @@
+{
+  "fileTypeId": "01a18653-7468-77ac-a739-9216dbac6a5e",
+  "slug": "ship",
+  "name": "Ship",
+  "contentType": "json",
+  "designation": "location",
+  "schemaHash": "d9f00633-eafa-885f-2b69-0166d17701ea",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "hull": {
+        "type": "number",
+        "title": "Hull",
+        "default": 100,
+        "maximum": 100,
+        "minimum": 0,
+        "description": "Current hull integrity (0–100)"
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "notes": {
+        "type": "string",
+        "title": "Notes",
+        "format": "textarea"
+      },
+      "speed": {
+        "type": "number",
+        "title": "Speed (km/h)",
+        "expression": "($self.base_speed ?? 0) + sum(($self.active_upgrade_effects ?? []).filter(e => e.kind == \"speed_bonus\").map(e => e.amount))",
+        "description": "Effective vessel speed in km/h (base_speed plus active speed_bonus effects)."
+      },
+      "aboard": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "character"
+          ],
+          "properties": {
+            "role": {
+              "enum": [
+                "Captain",
+                "First Mate",
+                "Navigator",
+                "Cook",
+                "Sniper / Gunner",
+                "Doctor",
+                "Shipwright",
+                "Helmsman",
+                "Musician",
+                "Lookout",
+                "Deckhand",
+                "Officer",
+                "Passenger",
+                "Prisoner"
+              ],
+              "type": "string",
+              "title": "Shipboard Role",
+              "description": "Their role or station aboard the ship (e.g. Captain, First Mate, Navigator, Cook, Sniper / Gunner, Doctor, Shipwright, Helmsman, Musician, Lookout, Deckhand, Passenger, Prisoner)."
+            },
+            "character": {
+              "type": "string",
+              "title": "Character",
+              "description": "The character aboard this vessel.",
+              "referencedFileTypeSlug": "character"
+            }
+          }
+        },
+        "title": "Currently Aboard",
+        "description": "Characters (crew, officers, passengers, or prisoners) currently aboard this vessel, along with their shipboard role. Update this manifest whenever characters board, join the crew's voyage, or disembark."
+      },
+      "captain": {
+        "type": "string",
+        "title": "Captain",
+        "reference": {
+          "targets": [
+            {
+              "fileTypeSlug": "character"
+            },
+            {
+              "fileTypeSlug": "npc"
+            }
+          ]
+        },
+        "description": "The captain or commander of this ship."
+      },
+      "faction": {
+        "type": "string",
+        "title": "Faction",
+        "description": "The pirate crew, Marine branch, kingdom, or organization this ship sails under.",
+        "referencedFileTypeSlug": "faction"
+      },
+      "heading": {
+        "type": "string",
+        "title": "Heading",
+        "description": "Direction the ship is moving"
+      },
+      "capacity": {
+        "type": "number",
+        "title": "Capacity",
+        "description": "Maximum crew size"
+      },
+      "supplies": {
+        "type": "object",
+        "title": "Supplies",
+        "properties": {
+          "ammo": {
+            "type": "number",
+            "title": "Ammo"
+          },
+          "food": {
+            "type": "number",
+            "title": "Food (days)"
+          },
+          "water": {
+            "type": "number",
+            "title": "Water (days)"
+          }
+        }
+      },
+      "condition": {
+        "enum": [
+          "Poor",
+          "Fair",
+          "Good",
+          "Excellent"
+        ],
+        "type": "string",
+        "title": "Condition",
+        "description": "Current state of the ship's hull and rigging"
+      },
+      "ship_type": {
+        "enum": [
+          "Dinghy",
+          "Rowboat",
+          "Raft",
+          "Cutter",
+          "Sloop",
+          "Caravel",
+          "Brigantine",
+          "Barque",
+          "Galleon",
+          "Frigate",
+          "Warship",
+          "Man O' War",
+          "Airship",
+          "Submarine",
+          "Ironclad",
+          "Snail Ship"
+        ],
+        "type": "string",
+        "title": "Ship Type",
+        "description": "The vessel class"
+      },
+      "base_speed": {
+        "type": "number",
+        "title": "Base Speed (km/h)",
+        "minimum": 0,
+        "description": "Baseline vessel speed in km/h before rigging and helm upgrades."
+      },
+      "refit_used": {
+        "type": "integer",
+        "title": "Refit Used",
+        "expression": "count(values($self.upgrade_state ?? {}).filter(s => (s.tier ?? 0) >= 2))",
+        "description": "Refit capacity occupied by installed Tier II/III facilities (including disabled ones)."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "destination": {
+        "type": "string",
+        "title": "Destination",
+        "description": "Where the ship is heading"
+      },
+      "currentState": {
+        "type": "string",
+        "title": "Current State",
+        "format": "textarea",
+        "description": "Narrative state of the ship — what's happening right now"
+      },
+      "hull_profile": {
+        "type": "string",
+        "title": "Hull Profile",
+        "description": "Hull profile governing base Hull Meter maximum and Tier II/III refit capacity.",
+        "referencedFileTypeSlug": "ship-hull-profile"
+      },
+      "project_refs": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "ship-project"
+        },
+        "title": "Ship Projects",
+        "keyField": false,
+        "description": "Index of Ship Project records for this vessel."
+      },
+      "upgrade_rows": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string"
+            },
+            "tier": {
+              "type": "integer"
+            },
+            "uses": {
+              "type": "object",
+              "properties": {
+                "heavy_volley": {
+                  "type": "integer"
+                },
+                "disabling_volley": {
+                  "type": "integer"
+                },
+                "emergency_repair": {
+                  "type": "integer"
+                }
+              }
+            },
+            "state": {
+              "type": "string"
+            },
+            "effects": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string"
+                  },
+                  "amount": {
+                    "type": "number"
+                  },
+                  "material_cost": {
+                    "type": "integer"
+                  },
+                  "uses_per_scene": {
+                    "type": "integer"
+                  },
+                  "extra_ammo_cost": {
+                    "type": "integer"
+                  }
+                }
+              }
+            },
+            "location": {
+              "type": "string",
+              "referencedFileTypeSlug": "ship-compartment"
+            },
+            "operator": {
+              "type": "string",
+              "referencedFileTypeSlug": "character"
+            },
+            "use_scene": {
+              "type": "string"
+            },
+            "definition": {
+              "type": "string",
+              "referencedFileTypeSlug": "ship-upgrade"
+            },
+            "specialization": {
+              "type": "string"
+            }
+          }
+        },
+        "title": "Installed Facilities",
+        "expression": "entries($self.upgrade_state ?? {}).map(e => ({key: e.key, definition: e.value?.definition, tier: e.value?.tier ?? 0, state: e.value?.state ?? \"planned\", location: e.value?.location ?? null, operator: e.value?.operator ?? null, specialization: e.value?.specialization ?? \"none\", use_scene: e.value?.use_scene ?? \"\", uses: {heavy_volley: e.value?.uses?.heavy_volley ?? 0, disabling_volley: e.value?.uses?.disabling_volley ?? 0, emergency_repair: e.value?.uses?.emergency_repair ?? 0}, effects: (e.value?.state == \"operational\" && (e.value?.tier ?? 0) >= 1) ? ((load(e.value?.definition)?.tiers ?? []).filter(t => t.tier == (e.value?.tier ?? 0)).at(-1)?.effects ?? []).filter(ef => (ef.kind != \"heavy_volley\" || (e.value?.specialization ?? \"none\") == \"heavy\") && (ef.kind != \"disabling_volley\" || (e.value?.specialization ?? \"none\") == \"disabling\")) : []}))",
+        "description": "Computed facility rows joining upgrade_state entries with their Ship Upgrade definitions and active effects."
+      },
+      "upgrade_state": {
+        "type": "object",
+        "title": "Upgrade State",
+        "keyField": false,
+        "properties": {
+          "gun-deck": {
+            "type": "object",
+            "required": [
+              "definition",
+              "tier",
+              "state"
+            ],
+            "properties": {
+              "tier": {
+                "type": "integer",
+                "title": "Tier",
+                "maximum": 3,
+                "minimum": 0
+              },
+              "uses": {
+                "type": "object",
+                "title": "Uses This Scene",
+                "properties": {
+                  "heavy_volley": {
+                    "type": "integer",
+                    "title": "Heavy Volley Uses",
+                    "minimum": 0
+                  },
+                  "disabling_volley": {
+                    "type": "integer",
+                    "title": "Disabling Volley Uses",
+                    "minimum": 0
+                  },
+                  "emergency_repair": {
+                    "type": "integer",
+                    "title": "Emergency Repair Uses",
+                    "minimum": 0
+                  }
+                }
+              },
+              "state": {
+                "enum": [
+                  "planned",
+                  "operational",
+                  "disabled"
+                ],
+                "type": "string",
+                "title": "State"
+              },
+              "location": {
+                "type": "string",
+                "title": "Installed Deck Location",
+                "referencedFileTypeSlug": "ship-compartment"
+              },
+              "operator": {
+                "type": "string",
+                "title": "Assigned Operator",
+                "referencedFileTypeSlug": "character"
+              },
+              "use_scene": {
+                "type": "string",
+                "title": "Scene Identity"
+              },
+              "definition": {
+                "type": "string",
+                "title": "Upgrade Definition",
+                "referencedFileTypeSlug": "ship-upgrade"
+              },
+              "specialization": {
+                "enum": [
+                  "none",
+                  "heavy",
+                  "disabling"
+                ],
+                "type": "string",
+                "title": "Specialization",
+                "default": "none"
+              },
+              "last_project_key": {
+                "type": "string",
+                "title": "Last Project Key"
+              }
+            }
+          },
+          "workshop": {
+            "type": "object",
+            "required": [
+              "definition",
+              "tier",
+              "state"
+            ],
+            "properties": {
+              "tier": {
+                "type": "integer",
+                "title": "Tier",
+                "maximum": 3,
+                "minimum": 0
+              },
+              "uses": {
+                "type": "object",
+                "title": "Uses This Scene",
+                "properties": {
+                  "heavy_volley": {
+                    "type": "integer",
+                    "title": "Heavy Volley Uses",
+                    "minimum": 0
+                  },
+                  "disabling_volley": {
+                    "type": "integer",
+                    "title": "Disabling Volley Uses",
+                    "minimum": 0
+                  },
+                  "emergency_repair": {
+                    "type": "integer",
+                    "title": "Emergency Repair Uses",
+                    "minimum": 0
+                  }
+                }
+              },
+              "state": {
+                "enum": [
+                  "planned",
+                  "operational",
+                  "disabled"
+                ],
+                "type": "string",
+                "title": "State"
+              },
+              "location": {
+                "type": "string",
+                "title": "Installed Deck Location",
+                "referencedFileTypeSlug": "ship-compartment"
+              },
+              "operator": {
+                "type": "string",
+                "title": "Assigned Operator",
+                "referencedFileTypeSlug": "character"
+              },
+              "use_scene": {
+                "type": "string",
+                "title": "Scene Identity"
+              },
+              "definition": {
+                "type": "string",
+                "title": "Upgrade Definition",
+                "referencedFileTypeSlug": "ship-upgrade"
+              },
+              "specialization": {
+                "enum": [
+                  "none",
+                  "heavy",
+                  "disabling"
+                ],
+                "type": "string",
+                "title": "Specialization",
+                "default": "none"
+              },
+              "last_project_key": {
+                "type": "string",
+                "title": "Last Project Key"
+              }
+            }
+          },
+          "infirmary": {
+            "type": "object",
+            "required": [
+              "definition",
+              "tier",
+              "state"
+            ],
+            "properties": {
+              "tier": {
+                "type": "integer",
+                "title": "Tier",
+                "maximum": 3,
+                "minimum": 0
+              },
+              "uses": {
+                "type": "object",
+                "title": "Uses This Scene",
+                "properties": {
+                  "heavy_volley": {
+                    "type": "integer",
+                    "title": "Heavy Volley Uses",
+                    "minimum": 0
+                  },
+                  "disabling_volley": {
+                    "type": "integer",
+                    "title": "Disabling Volley Uses",
+                    "minimum": 0
+                  },
+                  "emergency_repair": {
+                    "type": "integer",
+                    "title": "Emergency Repair Uses",
+                    "minimum": 0
+                  }
+                }
+              },
+              "state": {
+                "enum": [
+                  "planned",
+                  "operational",
+                  "disabled"
+                ],
+                "type": "string",
+                "title": "State"
+              },
+              "location": {
+                "type": "string",
+                "title": "Installed Deck Location",
+                "referencedFileTypeSlug": "ship-compartment"
+              },
+              "operator": {
+                "type": "string",
+                "title": "Assigned Operator",
+                "referencedFileTypeSlug": "character"
+              },
+              "use_scene": {
+                "type": "string",
+                "title": "Scene Identity"
+              },
+              "definition": {
+                "type": "string",
+                "title": "Upgrade Definition",
+                "referencedFileTypeSlug": "ship-upgrade"
+              },
+              "specialization": {
+                "enum": [
+                  "none",
+                  "heavy",
+                  "disabling"
+                ],
+                "type": "string",
+                "title": "Specialization",
+                "default": "none"
+              },
+              "last_project_key": {
+                "type": "string",
+                "title": "Last Project Key"
+              }
+            }
+          },
+          "lookout-station": {
+            "type": "object",
+            "required": [
+              "definition",
+              "tier",
+              "state"
+            ],
+            "properties": {
+              "tier": {
+                "type": "integer",
+                "title": "Tier",
+                "maximum": 3,
+                "minimum": 0
+              },
+              "uses": {
+                "type": "object",
+                "title": "Uses This Scene",
+                "properties": {
+                  "heavy_volley": {
+                    "type": "integer",
+                    "title": "Heavy Volley Uses",
+                    "minimum": 0
+                  },
+                  "disabling_volley": {
+                    "type": "integer",
+                    "title": "Disabling Volley Uses",
+                    "minimum": 0
+                  },
+                  "emergency_repair": {
+                    "type": "integer",
+                    "title": "Emergency Repair Uses",
+                    "minimum": 0
+                  }
+                }
+              },
+              "state": {
+                "enum": [
+                  "planned",
+                  "operational",
+                  "disabled"
+                ],
+                "type": "string",
+                "title": "State"
+              },
+              "location": {
+                "type": "string",
+                "title": "Installed Deck Location",
+                "referencedFileTypeSlug": "ship-compartment"
+              },
+              "operator": {
+                "type": "string",
+                "title": "Assigned Operator",
+                "referencedFileTypeSlug": "character"
+              },
+              "use_scene": {
+                "type": "string",
+                "title": "Scene Identity"
+              },
+              "definition": {
+                "type": "string",
+                "title": "Upgrade Definition",
+                "referencedFileTypeSlug": "ship-upgrade"
+              },
+              "specialization": {
+                "enum": [
+                  "none",
+                  "heavy",
+                  "disabling"
+                ],
+                "type": "string",
+                "title": "Specialization",
+                "default": "none"
+              },
+              "last_project_key": {
+                "type": "string",
+                "title": "Last Project Key"
+              }
+            }
+          },
+          "rigging-and-helm": {
+            "type": "object",
+            "required": [
+              "definition",
+              "tier",
+              "state"
+            ],
+            "properties": {
+              "tier": {
+                "type": "integer",
+                "title": "Tier",
+                "maximum": 3,
+                "minimum": 0
+              },
+              "uses": {
+                "type": "object",
+                "title": "Uses This Scene",
+                "properties": {
+                  "heavy_volley": {
+                    "type": "integer",
+                    "title": "Heavy Volley Uses",
+                    "minimum": 0
+                  },
+                  "disabling_volley": {
+                    "type": "integer",
+                    "title": "Disabling Volley Uses",
+                    "minimum": 0
+                  },
+                  "emergency_repair": {
+                    "type": "integer",
+                    "title": "Emergency Repair Uses",
+                    "minimum": 0
+                  }
+                }
+              },
+              "state": {
+                "enum": [
+                  "planned",
+                  "operational",
+                  "disabled"
+                ],
+                "type": "string",
+                "title": "State"
+              },
+              "location": {
+                "type": "string",
+                "title": "Installed Deck Location",
+                "referencedFileTypeSlug": "ship-compartment"
+              },
+              "operator": {
+                "type": "string",
+                "title": "Assigned Operator",
+                "referencedFileTypeSlug": "character"
+              },
+              "use_scene": {
+                "type": "string",
+                "title": "Scene Identity"
+              },
+              "definition": {
+                "type": "string",
+                "title": "Upgrade Definition",
+                "referencedFileTypeSlug": "ship-upgrade"
+              },
+              "specialization": {
+                "enum": [
+                  "none",
+                  "heavy",
+                  "disabling"
+                ],
+                "type": "string",
+                "title": "Specialization",
+                "default": "none"
+              },
+              "last_project_key": {
+                "type": "string",
+                "title": "Last Project Key"
+              }
+            }
+          },
+          "hull-reinforcement": {
+            "type": "object",
+            "required": [
+              "definition",
+              "tier",
+              "state"
+            ],
+            "properties": {
+              "tier": {
+                "type": "integer",
+                "title": "Tier",
+                "maximum": 3,
+                "minimum": 0
+              },
+              "uses": {
+                "type": "object",
+                "title": "Uses This Scene",
+                "properties": {
+                  "heavy_volley": {
+                    "type": "integer",
+                    "title": "Heavy Volley Uses",
+                    "minimum": 0
+                  },
+                  "disabling_volley": {
+                    "type": "integer",
+                    "title": "Disabling Volley Uses",
+                    "minimum": 0
+                  },
+                  "emergency_repair": {
+                    "type": "integer",
+                    "title": "Emergency Repair Uses",
+                    "minimum": 0
+                  }
+                }
+              },
+              "state": {
+                "enum": [
+                  "planned",
+                  "operational",
+                  "disabled"
+                ],
+                "type": "string",
+                "title": "State"
+              },
+              "location": {
+                "type": "string",
+                "title": "Installed Deck Location",
+                "referencedFileTypeSlug": "ship-compartment"
+              },
+              "operator": {
+                "type": "string",
+                "title": "Assigned Operator",
+                "referencedFileTypeSlug": "character"
+              },
+              "use_scene": {
+                "type": "string",
+                "title": "Scene Identity"
+              },
+              "definition": {
+                "type": "string",
+                "title": "Upgrade Definition",
+                "referencedFileTypeSlug": "ship-upgrade"
+              },
+              "specialization": {
+                "enum": [
+                  "none",
+                  "heavy",
+                  "disabling"
+                ],
+                "type": "string",
+                "title": "Specialization",
+                "default": "none"
+              },
+              "last_project_key": {
+                "type": "string",
+                "title": "Last Project Key"
+              }
+            }
+          }
+        },
+        "description": "Installed facility state keyed by Ship Upgrade key."
+      },
+      "combat_scale_m": {
+        "type": "number",
+        "title": "Combat Scale (meters)",
+        "description": "Height of the mapped play area in meters. Fight uses this value to identify travel maps over 300 m."
+      },
+      "refit_capacity": {
+        "type": "integer",
+        "title": "Refit Capacity",
+        "expression": "load($self.hull_profile)?.refit_capacity ?? 0",
+        "description": "Maximum number of Tier II/III facilities supported by this hull profile."
+      },
+      "refit_reserved": {
+        "type": "integer",
+        "title": "Refit Reserved",
+        "expression": "sum(($self.project_refs ?? []).map(p => ([\"funding\", \"building\", \"paused\", \"completing\", \"blocked\"].includes(load(p)?.status) && [\"prepared\", \"paid\"].includes(load(p)?.funding_state) && (load(p)?.from_tier ?? 0) < 2 && (load(p)?.to_tier ?? 0) >= 2 && (($self.upgrade_state?.[load(p)?.upgrade_key ?? \"\"])?.tier ?? 0) < 2) ? 1 : 0))",
+        "description": "Refit capacity reserved by funded in-progress projects crossing from below Tier II to Tier II+."
+      },
+      "ship_locations": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "ship-compartment"
+        },
+        "title": "Other Ship Locations",
+        "description": "The spaces aboard below or beside the main deck (cabins, galley, hold, workshop, infirmary). Each is a Ship Compartment file in /Ship Compartments/ linked as part of this ship. The main deck is this Ship file's own map. A new space is added only when a ship project that builds it is completed."
+      },
+      "ship_materials": {
+        "type": "integer",
+        "title": "Ship Materials",
+        "default": 0,
+        "minimum": 0,
+        "description": "Canonical balance of usable ship salvage and materials aboard."
+      },
+      "refit_remaining": {
+        "type": "integer",
+        "title": "Refit Remaining",
+        "expression": "$self.refit_capacity - $self.refit_used - $self.refit_reserved",
+        "description": "Remaining unallocated Tier II/III refit capacity."
+      },
+      "current_location": {
+        "type": "string",
+        "title": "Current location",
+        "description": "Where the ship is now: a sea, island or port, in words."
+      },
+      "facility_bonuses": {
+        "type": "object",
+        "title": "Facility Bonuses",
+        "expression": "({broadside: sum(($self.active_upgrade_effects ?? []).filter(e => e.kind == \"broadside_bonus\").map(e => e.amount)), damage_control: sum(($self.active_upgrade_effects ?? []).filter(e => e.kind == \"damage_control_bonus\").map(e => e.amount)), observation: sum(($self.active_upgrade_effects ?? []).filter(e => e.kind == \"observation_bonus\").map(e => e.amount)), healing: sum(($self.active_upgrade_effects ?? []).filter(e => e.kind == \"healing_bonus\").map(e => e.amount))})",
+        "properties": {
+          "healing": {
+            "type": "number"
+          },
+          "broadside": {
+            "type": "number"
+          },
+          "observation": {
+            "type": "number"
+          },
+          "damage_control": {
+            "type": "number"
+          }
+        },
+        "description": "Summed active passive bonuses by shipboard check category."
+      },
+      "base_hull_maximum": {
+        "type": "integer",
+        "title": "Base Hull Maximum",
+        "expression": "$self.base_hull_override ?? load($self.hull_profile)?.base_hull_maximum ?? 4",
+        "description": "Baseline Hull Meter Maximum from base_hull_override or the ship's hull_profile."
+      },
+      "base_hull_override": {
+        "type": "integer",
+        "title": "Base Hull Override",
+        "maximum": 10,
+        "minimum": 2,
+        "description": "Optional explicitly established custom base Hull Meter maximum (2–10). Omit to use the hull_profile default."
+      },
+      "hull_meter_maximum": {
+        "type": "integer",
+        "title": "Hull Meter Maximum",
+        "expression": "min(10, $self.base_hull_maximum + sum(($self.active_upgrade_effects ?? []).filter(e => e.kind == \"hull_max_bonus\").map(e => e.amount)))",
+        "description": "Effective Hull & Rigging Meter maximum (capped at 10)."
+      },
+      "applied_salvage_keys": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Applied Salvage Keys",
+        "description": "Stable completed salvage event keys preventing duplicate Ship Material awards."
+      },
+      "active_upgrade_effects": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string"
+            },
+            "amount": {
+              "type": "number"
+            },
+            "material_cost": {
+              "type": "integer"
+            },
+            "uses_per_scene": {
+              "type": "integer"
+            },
+            "extra_ammo_cost": {
+              "type": "integer"
+            }
+          }
+        },
+        "title": "Active Upgrade Effects",
+        "expression": "($self.upgrade_rows ?? []).flatMap(r => r.effects ?? [])",
+        "description": "Flattened active effects from operational ship facilities."
+      }
+    },
+    "description": "A vessel, warship, or seafaring platform. The Ship file is its own main deck: give it a top-down deck-plan map with a 2 m square grid and set it as a transport (ship, water, speed from base_speed in km/h, capacity). Create Ship Compartment files (.ship-compartment.json) only for below-deck spaces the description names, linked as part of this ship and added to ship_locations. Everyone currently sailing on or stationed aboard the vessel is tracked in aboard."
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": null,
+          "subtitle": null,
+          "className": "rounded-xl overflow-hidden pointer-events-none",
+          "aspectRatio": "square"
+        },
+        "visible": {
+          "gt": 0,
+          "$state": "/hull"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "w-full min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-wrap",
+          "cmd-bar",
+          "tabs-card",
+          "details-card"
+        ]
+      },
+      "tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "⚓︎ Decks & Boarding",
+              "value": "decks"
+            },
+            {
+              "label": "🧭 Voyage & Stores",
+              "value": "voyage"
+            },
+            {
+              "label": "⚒︎ Shipbuilding & Refits",
+              "value": "shipbuilding"
+            }
+          ],
+          "bgColor": "transparent",
+          "className": "w-full relative z-10 pt-7 pb-3 px-3",
+          "defaultValue": "decks"
+        },
+        "children": [
+          "decks-tab",
+          "voyage-tab",
+          "shipbuilding-tab"
+        ]
+      },
+      "cf-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "cmd-leaders-stack"
+        ]
+      },
+      "cf-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "cf-top-img",
+          "cf-plate"
+        ]
+      },
+      "df-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "details-fold"
+        ]
+      },
+      "df-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "df-top-img",
+          "df-plate"
+        ]
+      },
+      "cmd-bar": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "cf-top",
+          "cf-mid",
+          "cf-bottom"
+        ]
+      },
+      "details": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "details-head",
+          "setup-card-wrap",
+          "state-edit-section",
+          "notes-section"
+        ]
+      },
+      "cf-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "cf-title"
+        ]
+      },
+      "cf-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Command",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "df-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "df-title"
+        ]
+      },
+      "df-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Details",
+          "color": "#2a2d33",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "nav-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "nav-card-plate",
+          "nav-fields",
+          "specs-grid"
+        ]
+      },
+      "cf-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "decks-tab": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "decks-head",
+          "current-state-frame",
+          "description-section",
+          "aboard-section",
+          "other-decks-section"
+        ]
+      },
+      "df-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hero-sunk": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": null,
+          "subtitle": null,
+          "className": "rounded-xl overflow-hidden grayscale pointer-events-none",
+          "aspectRatio": "square"
+        },
+        "visible": {
+          "lte": 0,
+          "$state": "/hull"
+        },
+        "children": []
+      },
+      "hero-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero",
+          "hero-sunk",
+          "hero-title-block",
+          "hero-speed-badge",
+          "hero-cond-excellent",
+          "hero-cond-good",
+          "hero-cond-fair",
+          "hero-cond-poor",
+          "hero-captain-badge",
+          "hero-hull-block",
+          "hero-faction-badge"
+        ]
+      },
+      "tabs-card": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgColor": "#211510",
+          "className": "w-full rounded-xl border border-border overflow-hidden",
+          "direction": "vertical"
+        },
+        "children": [
+          "tabs-wrap"
+        ]
+      },
+      "tabs-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative",
+          "direction": "vertical"
+        },
+        "children": [
+          "tabbar-plank",
+          "tabs"
+        ]
+      },
+      "cf-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "decks-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "mb-1 pb-3 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "decks-head-kicker",
+          "decks-head-sub"
+        ]
+      },
+      "df-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/83556819-4c24-4a19-8f25-536956a74eb4",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "nav-fields": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Destination",
+              {
+                "$state": "/destination"
+              }
+            ],
+            [
+              "Heading / orders",
+              {
+                "$state": "/heading"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "notes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/notes"
+          }
+        },
+        "children": []
+      },
+      "setup-card": {
+        "type": "Card",
+        "props": {
+          "title": "Vessel registry & command bindings",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "setup-grid"
+        ]
+      },
+      "setup-grid": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "grid grid-cols-1 @md/entries:grid-cols-2 gap-4",
+          "direction": "vertical"
+        },
+        "children": [
+          "ship-type-field",
+          "hull-profile-field",
+          "condition-field",
+          "captain-field",
+          "faction-field"
+        ]
+      },
+      "specs-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "items": [
+            [
+              "Speed (km/h)",
+              {
+                "$state": "/speed"
+              }
+            ],
+            [
+              "Crew capacity",
+              {
+                "$state": "/capacity"
+              }
+            ],
+            [
+              "Hull integrity",
+              {
+                "$state": "/hull"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "voyage-tab": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "voyage-head",
+          "supplies-wrap",
+          "nav-card"
+        ]
+      },
+      "aboard-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/aboard"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "No characters currently recorded aboard.",
+          "fileTypeSlug": "character",
+          "addNewVariant": "aside",
+          "titlePosition": "bottom",
+          "metadataFields": [
+            {
+              "name": "role",
+              "type": "string",
+              "label": "Role"
+            }
+          ],
+          "referenceField": "character",
+          "imageAspectRatio": "square",
+          "metadataPosition": "below",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "cmd-cap-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$state": "/captain"
+        },
+        "children": [
+          "cmd-cap-label",
+          "cmd-cap-dots",
+          "cmd-cap-val"
+        ]
+      },
+      "cmd-cap-val": {
+        "type": "ReferenceValue",
+        "props": {
+          "color": "#f1e6cf",
+          "field": "$name",
+          "source": {
+            "$state": "/captain"
+          },
+          "className": "text-xs font-semibold shrink-0",
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ]
+        },
+        "children": []
+      },
+      "cmd-fac-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$state": "/faction"
+        },
+        "children": [
+          "cmd-fac-label",
+          "cmd-fac-dots",
+          "cmd-fac-val"
+        ]
+      },
+      "cmd-fac-val": {
+        "type": "ReferenceValue",
+        "props": {
+          "color": "#fcd34d",
+          "field": "$name",
+          "source": {
+            "$state": "/faction"
+          },
+          "className": "text-xs font-semibold shrink-0",
+          "fileTypeSlug": "faction"
+        },
+        "children": []
+      },
+      "voyage-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "mb-1 pb-3 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "voyage-head-kicker",
+          "voyage-head-sub"
+        ]
+      },
+      "cmd-cap-dots": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d327de88-6b29-4ca8-8f0b-04f08ae18e4d",
+          "className": "flex-1 min-w-0 h-0.5",
+          "direction": "vertical",
+          "bgImageFit": "tile-x"
+        },
+        "children": []
+      },
+      "cmd-dest-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$state": "/destination"
+        },
+        "children": [
+          "cmd-dest-label",
+          "cmd-dest-dots",
+          "cmd-dest-val"
+        ]
+      },
+      "cmd-dest-val": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/destination"
+          },
+          "color": "#86efac",
+          "variant": "body",
+          "className": "text-xs font-semibold shrink-0 truncate max-w-[65%]"
+        },
+        "children": []
+      },
+      "cmd-fac-dots": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d327de88-6b29-4ca8-8f0b-04f08ae18e4d",
+          "className": "flex-1 min-w-0 h-0.5",
+          "direction": "vertical",
+          "bgImageFit": "tile-x"
+        },
+        "children": []
+      },
+      "details-card": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "df-top",
+          "df-mid",
+          "df-bottom"
+        ]
+      },
+      "details-fold": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Show details & GM records",
+          "defaultOpen": false
+        },
+        "children": [
+          "details"
+        ]
+      },
+      "details-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "mb-1 pb-3 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "details-head-kicker",
+          "details-head-sub"
+        ]
+      },
+      "tabbar-plank": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/83633772-3199-4da0-ba1a-a54917d91ea4",
+          "className": "absolute inset-x-0 top-0 h-16 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "captain-field": {
+        "type": "Select",
+        "props": {
+          "label": "Captain / Commander",
+          "value": {
+            "$state": "/captain"
+          },
+          "placeholder": "Select captain...",
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ]
+        },
+        "children": []
+      },
+      "cmd-cap-label": {
+        "type": "Text",
+        "props": {
+          "text": "Captain",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-xs shrink-0"
+        },
+        "children": []
+      },
+      "cmd-dest-dots": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d327de88-6b29-4ca8-8f0b-04f08ae18e4d",
+          "className": "flex-1 min-w-0 h-0.5",
+          "direction": "vertical",
+          "bgImageFit": "tile-x"
+        },
+        "children": []
+      },
+      "cmd-fac-label": {
+        "type": "Text",
+        "props": {
+          "text": "Sails under",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-xs shrink-0"
+        },
+        "children": []
+      },
+      "faction-field": {
+        "type": "Select",
+        "props": {
+          "label": "Faction / Flag",
+          "value": {
+            "$state": "/faction"
+          },
+          "placeholder": "Select faction...",
+          "fileTypeSlug": "faction"
+        },
+        "children": []
+      },
+      "hero-hull-bar": {
+        "type": "Progress",
+        "props": {
+          "max": 100,
+          "color": "#c64949",
+          "label": "Hull",
+          "value": {
+            "$state": "/hull"
+          },
+          "stepper": true,
+          "showValue": true,
+          "trackColor": "rgba(255,255,255,0.15)"
+        },
+        "children": []
+      },
+      "notes-section": {
+        "type": "Card",
+        "props": {
+          "title": "GM / author notes & coordinates",
+          "rounded": "lg",
+          "className": "rounded-xl border-l-2 border-l-amber-500/50"
+        },
+        "children": [
+          "notes-text"
+        ]
+      },
+      "projects-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "projects-card-plate",
+          "projects-grid"
+        ]
+      },
+      "projects-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/project_refs"
+          },
+          "label": null,
+          "columns": 2,
+          "emptyState": "No ship construction projects recorded.",
+          "showAddNew": true,
+          "fileTypeSlug": "ship-project",
+          "addNewVariant": "aside",
+          "referenceField": null,
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "supplies-ammo": {
+        "type": "Stepper",
+        "props": {
+          "min": 0,
+          "color": "#fca5a5",
+          "label": "Ammo (rounds)",
+          "value": {
+            "$state": "/supplies/ammo"
+          }
+        },
+        "children": []
+      },
+      "supplies-card": {
+        "type": "Card",
+        "props": {
+          "title": "Ship stores & provisions",
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "supplies-grid"
+        ]
+      },
+      "supplies-food": {
+        "type": "Stepper",
+        "props": {
+          "min": 0,
+          "color": "#fcd34d",
+          "label": "Food (days)",
+          "value": {
+            "$state": "/supplies/food"
+          }
+        },
+        "children": []
+      },
+      "supplies-grid": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "grid grid-cols-1 @md/entries:grid-cols-3 gap-4",
+          "direction": "vertical"
+        },
+        "children": [
+          "supplies-food",
+          "supplies-water",
+          "supplies-ammo"
+        ]
+      },
+      "supplies-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "@container/entries w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "supplies-card"
+        ]
+      },
+      "aboard-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "aboard-section-plate",
+          "aboard-grid"
+        ]
+      },
+      "cmd-dest-label": {
+        "type": "Text",
+        "props": {
+          "text": "Destination",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-xs shrink-0"
+        },
+        "children": []
+      },
+      "decks-head-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Ship profile, manifest of everyone aboard, main deck map and interior compartments",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm"
+        },
+        "children": []
+      },
+      "hero-cond-fair": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(28,20,10,0.9)",
+          "rounded": "full",
+          "className": "absolute top-3 right-3 px-3 py-1 border border-amber-400/40 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "Fair",
+          "$state": "/condition"
+        },
+        "children": [
+          "hero-cond-fair-text"
+        ]
+      },
+      "hero-cond-good": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(12,18,28,0.9)",
+          "rounded": "full",
+          "className": "absolute top-3 right-3 px-3 py-1 border border-sky-400/40 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "Good",
+          "$state": "/condition"
+        },
+        "children": [
+          "hero-cond-good-text"
+        ]
+      },
+      "hero-cond-poor": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(69,10,10,0.92)",
+          "rounded": "full",
+          "className": "absolute top-3 right-3 px-3 py-1 border border-red-400/50 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "Poor",
+          "$state": "/condition"
+        },
+        "children": [
+          "hero-cond-poor-text"
+        ]
+      },
+      "hero-speed-val": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/speed"
+          },
+          "className": "font-semibold text-xs shrink-0"
+        },
+        "children": []
+      },
+      "nav-card-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "nav-card-plate-ptext"
+        ]
+      },
+      "supplies-water": {
+        "type": "Stepper",
+        "props": {
+          "min": 0,
+          "color": "#7dd3fc",
+          "label": "Water (days)",
+          "value": {
+            "$state": "/supplies/water"
+          }
+        },
+        "children": []
+      },
+      "condition-field": {
+        "type": "Select",
+        "props": {
+          "label": "Hull & rigging condition",
+          "value": {
+            "$state": "/condition"
+          },
+          "options": [
+            {
+              "label": "Excellent",
+              "value": "Excellent"
+            },
+            {
+              "label": "Good",
+              "value": "Good"
+            },
+            {
+              "label": "Fair",
+              "value": "Fair"
+            },
+            {
+              "label": "Poor",
+              "value": "Poor"
+            }
+          ]
+        },
+        "children": []
+      },
+      "facilities-list": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "key": "key",
+          "statePath": "/upgrade_rows"
+        },
+        "children": [
+          "facility-row-card"
+        ]
+      },
+      "hero-hull-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "stretch",
+          "bgColor": "rgba(10,12,16,0.85)",
+          "rounded": "xl",
+          "className": "absolute bottom-3 left-1/2 -translate-x-1/2 z-10 w-1/2 px-3 py-1.5 backdrop-blur-sm border border-amber-400/25 drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)] pointer-events-auto",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-hull-bar"
+        ]
+      },
+      "hero-speed-unit": {
+        "type": "Text",
+        "props": {
+          "text": "km/h",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-[10px] shrink-0"
+        },
+        "children": []
+      },
+      "hero-title-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#f1e6cf",
+          "variant": "lead",
+          "className": "text-xl font-bold leading-tight drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]"
+        },
+        "children": []
+      },
+      "hull-refit-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "hull-refit-card-plate",
+          "hull-controls-wrap",
+          "shipbuilding-stats"
+        ]
+      },
+      "setup-card-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "@container/entries w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "setup-card"
+        ]
+      },
+      "ship-type-field": {
+        "type": "Select",
+        "props": {
+          "label": "Vessel class (Ship Type)",
+          "value": {
+            "$state": "/ship_type"
+          },
+          "options": [
+            {
+              "label": "Dinghy",
+              "value": "Dinghy"
+            },
+            {
+              "label": "Rowboat",
+              "value": "Rowboat"
+            },
+            {
+              "label": "Raft",
+              "value": "Raft"
+            },
+            {
+              "label": "Cutter",
+              "value": "Cutter"
+            },
+            {
+              "label": "Sloop",
+              "value": "Sloop"
+            },
+            {
+              "label": "Caravel",
+              "value": "Caravel"
+            },
+            {
+              "label": "Brigantine",
+              "value": "Brigantine"
+            },
+            {
+              "label": "Barque",
+              "value": "Barque"
+            },
+            {
+              "label": "Galleon",
+              "value": "Galleon"
+            },
+            {
+              "label": "Frigate",
+              "value": "Frigate"
+            },
+            {
+              "label": "Warship",
+              "value": "Warship"
+            },
+            {
+              "label": "Man O' War",
+              "value": "Man O' War"
+            },
+            {
+              "label": "Airship",
+              "value": "Airship"
+            },
+            {
+              "label": "Submarine",
+              "value": "Submarine"
+            },
+            {
+              "label": "Ironclad",
+              "value": "Ironclad"
+            },
+            {
+              "label": "Snail Ship",
+              "value": "Snail Ship"
+            }
+          ]
+        },
+        "children": []
+      },
+      "state-edit-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/currentState"
+          }
+        },
+        "children": []
+      },
+      "voyage-head-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Course, sailing speed, crew capacity and consumable stores",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm"
+        },
+        "children": []
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "details-head-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Vessel class, command assignments, narrative state and GM calibration notes",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm"
+        },
+        "children": []
+      },
+      "facilities-empty": {
+        "type": "Text",
+        "props": {
+          "text": "No ship facilities installed or planned yet.",
+          "color": "#9aa0ad",
+          "variant": "caption"
+        },
+        "visible": {
+          "not": true,
+          "$state": "/upgrade_rows/0"
+        },
+        "children": []
+      },
+      "facility-op-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$item": "operator"
+            }
+          ],
+          "label": "Assigned Operator",
+          "columns": 1,
+          "showAddNew": false,
+          "fileTypeSlug": "character",
+          "referenceField": null,
+          "showAddNewOnHover": false
+        },
+        "visible": {
+          "$item": "operator"
+        },
+        "children": []
+      },
+      "hero-speed-badge": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "bgColor": "rgba(10,12,16,0.85)",
+          "rounded": "full",
+          "className": "absolute top-1/2 -translate-y-1/2 right-3 z-10 px-3 py-1 border border-amber-400/30 pointer-events-none drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)]",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "gt": 0,
+          "$state": "/speed"
+        },
+        "children": [
+          "hero-speed-label",
+          "hero-speed-val",
+          "hero-speed-unit"
+        ]
+      },
+      "hero-speed-label": {
+        "type": "Text",
+        "props": {
+          "text": "⛵︎ SPEED",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "hero-title-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "start",
+          "bgColor": "rgba(10,12,16,0.75)",
+          "rounded": "xl",
+          "className": "absolute top-3 left-3 z-10 px-3.5 py-2 backdrop-blur-sm border border-amber-400/25 shadow-[0_4px_16px_rgba(0,0,0,0.6)] pointer-events-none max-w-[65%]",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-title-text",
+          "hero-subtitle-text"
+        ]
+      },
+      "other-decks-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/ship_locations"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "No additional compartments or decks linked.",
+          "fileTypeSlug": "ship-compartment",
+          "addNewVariant": "aside",
+          "titlePosition": "bottom",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "shipbuilding-tab": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "shipbuilding-head",
+          "hull-refit-card",
+          "facility-bonuses-card",
+          "installed-facilities-card",
+          "projects-card",
+          "salvage-state-card"
+        ]
+      },
+      "cmd-leaders-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "cmd-cap-row",
+          "cmd-fac-row",
+          "cmd-dest-row"
+        ]
+      },
+      "current-state-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bae5e133-bed5-440b-a8e5-7a978e3c136e",
+          "className": "px-8 py-1.5",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "current-state-kicker",
+          "current-state-text"
+        ]
+      },
+      "current-state-top": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/37d07430-1c15-41b4-bd64-1da3fc2b0b3d",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "decks-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Vessel, crew aboard & boarding decks",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "facility-def-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$item": "definition"
+            }
+          ],
+          "label": "Facility Definition",
+          "columns": 1,
+          "showAddNew": false,
+          "fileTypeSlug": "ship-upgrade",
+          "referenceField": null,
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "facility-loc-grid": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$item": "location"
+            }
+          ],
+          "label": "Installed Location Deck",
+          "columns": 1,
+          "showAddNew": false,
+          "fileTypeSlug": "ship-compartment",
+          "referenceField": null,
+          "showAddNewOnHover": false
+        },
+        "visible": {
+          "$item": "location"
+        },
+        "children": []
+      },
+      "facility-row-card": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/20"
+        },
+        "children": [
+          "facility-def-grid",
+          "facility-loc-grid",
+          "facility-op-grid",
+          "facility-row-stats",
+          "facility-effects-table",
+          "facility-uses-stats"
+        ]
+      },
+      "hero-captain-card": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$state": "/captain"
+            }
+          ],
+          "columns": 1,
+          "className": "h-full w-full",
+          "showAddNew": false,
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ],
+          "titlePosition": "hidden",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "hero-captain-clip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "absolute inset-0 rounded-full overflow-hidden",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-captain-card"
+        ]
+      },
+      "hero-captain-ring": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3ae2c0f3-e7f5-43c7-842e-c409151e6f16",
+          "size": "full",
+          "className": "absolute inset-0 pointer-events-none"
+        },
+        "children": []
+      },
+      "hero-faction-card": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": [
+            {
+              "$state": "/faction"
+            }
+          ],
+          "columns": 1,
+          "className": "h-full w-full",
+          "showAddNew": false,
+          "fileTypeSlug": "faction",
+          "titlePosition": "hidden",
+          "referenceField": null,
+          "imageAspectRatio": "square",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "hero-faction-clip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "absolute inset-0 rounded-full overflow-hidden",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-faction-card"
+        ]
+      },
+      "hero-faction-ring": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3ae2c0f3-e7f5-43c7-842e-c409151e6f16",
+          "size": "full",
+          "className": "absolute inset-0 pointer-events-none"
+        },
+        "children": []
+      },
+      "shipbuilding-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "mb-1 pb-3 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "shipbuilding-head-kicker",
+          "shipbuilding-head-sub"
+        ]
+      },
+      "current-state-text": {
+        "type": "Markdown",
+        "props": {
+          "color": "#f1e6cf",
+          "content": {
+            "$state": "/currentState"
+          }
+        },
+        "children": []
+      },
+      "facility-row-stats": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "items": [
+            [
+              "Installed Tier",
+              {
+                "$item": "tier"
+              }
+            ],
+            [
+              "State",
+              {
+                "$item": "state"
+              }
+            ],
+            [
+              "Specialization",
+              {
+                "$item": "specialization"
+              }
+            ],
+            [
+              "Scene (use_scene)",
+              {
+                "$item": "use_scene"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "hero-captain-badge": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "stretch",
+          "bgColor": null,
+          "rounded": null,
+          "className": "absolute bottom-3 left-3 w-14 h-14 z-10 drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)] transition-transform duration-200 hover:scale-105",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/captain"
+        },
+        "children": [
+          "hero-captain-clip",
+          "hero-captain-ring"
+        ]
+      },
+      "hero-faction-badge": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "stretch",
+          "bgColor": null,
+          "rounded": null,
+          "className": "absolute bottom-3 right-3 w-14 h-14 z-10 drop-shadow-[0_2px_10px_rgba(0,0,0,0.9)] transition-transform duration-200 hover:scale-105",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/faction"
+        },
+        "children": [
+          "hero-faction-clip",
+          "hero-faction-ring"
+        ]
+      },
+      "hero-subtitle-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/ship_type"
+          },
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[11px] font-semibold mt-0.5"
+        },
+        "visible": {
+          "$state": "/ship_type"
+        },
+        "children": []
+      },
+      "hull-controls-grid": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "grid grid-cols-1 @md/entries:grid-cols-2 gap-4",
+          "direction": "vertical"
+        },
+        "children": [
+          "hull-profile-select",
+          "ship-materials-stepper"
+        ]
+      },
+      "hull-controls-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "@container/entries w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hull-controls-grid"
+        ]
+      },
+      "hull-profile-field": {
+        "type": "Select",
+        "props": {
+          "label": "Hull Profile",
+          "value": {
+            "$state": "/hull_profile"
+          },
+          "placeholder": "Select hull profile...",
+          "fileTypeSlug": "ship-hull-profile"
+        },
+        "children": []
+      },
+      "salvage-state-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "salvage-state-card-plate",
+          "applied-salvage-keys-section"
+        ]
+      },
+      "shipbuilding-stats": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 3,
+          "items": [
+            [
+              "Hull Meter Maximum",
+              {
+                "$state": "/hull_meter_maximum"
+              }
+            ],
+            [
+              "Base Hull Maximum",
+              {
+                "$state": "/base_hull_maximum"
+              }
+            ],
+            [
+              "Base Hull Override",
+              {
+                "$state": "/base_hull_override"
+              }
+            ],
+            [
+              "Refit Capacity",
+              {
+                "$state": "/refit_capacity"
+              }
+            ],
+            [
+              "Refit Used",
+              {
+                "$state": "/refit_used"
+              }
+            ],
+            [
+              "Refit Reserved",
+              {
+                "$state": "/refit_reserved"
+              }
+            ],
+            [
+              "Refit Remaining",
+              {
+                "$state": "/refit_remaining"
+              }
+            ],
+            [
+              "Base Speed (km/h)",
+              {
+                "$state": "/base_speed"
+              }
+            ],
+            [
+              "Effective Speed (km/h)",
+              {
+                "$state": "/speed"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "state-edit-section": {
+        "type": "Card",
+        "props": {
+          "title": "Current narrative state (Live scene status)",
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "state-edit-text"
+        ]
+      },
+      "voyage-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Navigation & provisions",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "current-state-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/currentState"
+        },
+        "children": [
+          "current-state-top",
+          "current-state-mid",
+          "current-state-bottom"
+        ]
+      },
+      "description-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border-l-2 border-l-amber-500/50 bg-amber-400/[0.03]"
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-section-plate",
+          "description-text"
+        ]
+      },
+      "details-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Registry, command & GM notes",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "facility-uses-stats": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "items": [
+            [
+              "Use Scene",
+              {
+                "$item": "use_scene"
+              }
+            ],
+            [
+              "Heavy Volley Uses",
+              {
+                "$item": "uses/heavy_volley"
+              }
+            ],
+            [
+              "Disabling Volley Uses",
+              {
+                "$item": "uses/disabling_volley"
+              }
+            ],
+            [
+              "Emergency Repair Uses",
+              {
+                "$item": "uses/emergency_repair"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "hero-cond-excellent": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "bgColor": "rgba(10,20,16,0.9)",
+          "rounded": "full",
+          "className": "absolute top-3 right-3 px-3 py-1 border border-emerald-400/40 pointer-events-none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "eq": "Excellent",
+          "$state": "/condition"
+        },
+        "children": [
+          "hero-cond-excellent-text"
+        ]
+      },
+      "hero-cond-fair-text": {
+        "type": "Text",
+        "props": {
+          "text": "◐ FAIR CONDITION",
+          "color": "#fcd34d",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "hero-cond-good-text": {
+        "type": "Text",
+        "props": {
+          "text": "◆ GOOD CONDITION",
+          "color": "#7dd3fc",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "hero-cond-poor-text": {
+        "type": "Text",
+        "props": {
+          "text": "✕ POOR / DAMAGED",
+          "color": "#fca5a5",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "hull-profile-select": {
+        "type": "Select",
+        "props": {
+          "label": "Hull Profile",
+          "value": {
+            "$state": "/hull_profile"
+          },
+          "placeholder": "Select hull profile...",
+          "fileTypeSlug": "ship-hull-profile"
+        },
+        "children": []
+      },
+      "other-decks-section": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "other-decks-section-plate",
+          "other-decks-grid"
+        ]
+      },
+      "projects-card-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "projects-card-plate-ptext"
+        ]
+      },
+      "aboard-section-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "aboard-section-plate-ptext"
+        ]
+      },
+      "current-state-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bfed93cb-b5bd-43e1-9b87-2ade8e05fd4b",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "current-state-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "⚓︎ CURRENT SITUATION ABOARD",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-[10px] font-semibold"
+        },
+        "children": []
+      },
+      "nav-card-plate-ptext": {
+        "type": "Text",
+        "props": {
+          "text": "Course and waters",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "facility-bonuses-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "facility-bonuses-card-plate",
+          "facility-bonuses-grid",
+          "active-upgrade-effects-table"
+        ]
+      },
+      "facility-bonuses-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 4,
+          "items": [
+            [
+              "Broadside Bonus",
+              {
+                "$state": "/facility_bonuses/broadside"
+              }
+            ],
+            [
+              "Damage Control Bonus",
+              {
+                "$state": "/facility_bonuses/damage_control"
+              }
+            ],
+            [
+              "Observation Bonus",
+              {
+                "$state": "/facility_bonuses/observation"
+              }
+            ],
+            [
+              "Healing Bonus",
+              {
+                "$state": "/facility_bonuses/healing"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "hull-refit-card-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "hull-refit-card-plate-ptext"
+        ]
+      },
+      "shipbuilding-head-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Hull architecture, refit capacity, facility bonuses, active projects and salvage records",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm"
+        },
+        "children": []
+      },
+      "facility-effects-table": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$item": "effects"
+          },
+          "label": "Active Effects & Per-Scene Limits",
+          "columns": [
+            {
+              "field": "kind",
+              "label": "Effect"
+            },
+            {
+              "field": "amount",
+              "label": "Amount"
+            },
+            {
+              "field": "uses_per_scene",
+              "label": "Uses / Scene Limit"
+            },
+            {
+              "field": "extra_ammo_cost",
+              "label": "Extra Ammo"
+            },
+            {
+              "field": "material_cost",
+              "label": "Material Cost"
+            }
+          ],
+          "emptyText": "No active numerical effects (basic Tier I, planned, or disabled)."
+        },
+        "children": []
+      },
+      "ship-materials-stepper": {
+        "type": "Stepper",
+        "props": {
+          "min": 0,
+          "color": "#fcd34d",
+          "label": "Ship Materials",
+          "value": {
+            "$state": "/ship_materials"
+          }
+        },
+        "children": []
+      },
+      "hero-cond-excellent-text": {
+        "type": "Text",
+        "props": {
+          "text": "● EXCELLENT TRIM",
+          "color": "#86efac",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-[10px] font-bold"
+        },
+        "children": []
+      },
+      "salvage-state-card-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "salvage-state-card-plate-ptext"
+        ]
+      },
+      "shipbuilding-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Hull profile, refits & shipboard facilities",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "description-section-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-section-plate-ptext"
+        ]
+      },
+      "installed-facilities-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "installed-facilities-card-plate",
+          "facilities-empty",
+          "facilities-list"
+        ]
+      },
+      "other-decks-section-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "other-decks-section-plate-ptext"
+        ]
+      },
+      "projects-card-plate-ptext": {
+        "type": "Text",
+        "props": {
+          "text": "Ship projects",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "aboard-section-plate-ptext": {
+        "type": "Text",
+        "props": {
+          "text": "Currently aboard",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "applied-salvage-keys-badges": {
+        "type": "BadgeList",
+        "props": {
+          "color": null,
+          "items": {
+            "$state": "/applied_salvage_keys"
+          },
+          "variant": "secondary",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "facility-bonuses-card-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "facility-bonuses-card-plate-ptext"
+        ]
+      },
+      "hull-refit-card-plate-ptext": {
+        "type": "Text",
+        "props": {
+          "text": "Hull and refits",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "active-upgrade-effects-table": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/active_upgrade_effects"
+          },
+          "label": "Active Upgrade Effects",
+          "columns": [
+            {
+              "field": "kind",
+              "label": "Effect"
+            },
+            {
+              "field": "amount",
+              "label": "Amount"
+            },
+            {
+              "field": "uses_per_scene",
+              "label": "Uses / Scene Limit"
+            },
+            {
+              "field": "extra_ammo_cost",
+              "label": "Extra Ammo"
+            },
+            {
+              "field": "material_cost",
+              "label": "Material Cost"
+            }
+          ],
+          "emptyText": "No active upgrade effects."
+        },
+        "children": []
+      },
+      "applied-salvage-keys-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Applied Salvage Keys",
+          "level": "h4"
+        },
+        "children": []
+      },
+      "applied-salvage-keys-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "applied-salvage-keys-heading",
+          "applied-salvage-keys-badges"
+        ]
+      },
+      "salvage-state-card-plate-ptext": {
+        "type": "Text",
+        "props": {
+          "text": "Salvage records",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "description-section-plate-ptext": {
+        "type": "Text",
+        "props": {
+          "text": "The vessel",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "installed-facilities-card-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "installed-facilities-card-plate-ptext"
+        ]
+      },
+      "other-decks-section-plate-ptext": {
+        "type": "Text",
+        "props": {
+          "text": "Decks and cabins",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "facility-bonuses-card-plate-ptext": {
+        "type": "Text",
+        "props": {
+          "text": "Facility bonuses",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "installed-facilities-card-plate-ptext": {
+        "type": "Text",
+        "props": {
+          "text": "Installed facilities",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Cinematic low water-level three-quarter bow shot of the ship in One Piece crashing through churning, foam-crested Grand Line ocean swells (or surging through sea-clouds / surfacing from dark waters as fitting). Depict the vessel's canonical hull material, carved figurehead integrated into the prow, billowing sails/Jolly Roger, and distinctive deck features (never a cutout sticker on a parchment map). Moody twilight storm sky with dramatic golden-amber lantern glow from the deck and cabin windows and crashing sea spray. High-end dark anime illustration, bold black ink lineart, rich cel-shading, moody dark vignette edges.",
+  "showCoverImage": true,
+  "creationFlow": {
+    "id": "create-ship",
+    "edges": [
+      {
+        "id": "e1",
+        "source": "concept",
+        "target": "class_and_crew"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "concept",
+        "data": {
+          "prompt": "What is this ship, who captains her, and which flag does she sail under?",
+          "placeholder": "Vessel name, figurehead, sails, hull style, who captains her, which faction she sails under, and where she is moored or sailing right now.",
+          "ai_instruction": "Establish the vessel's name, appearance, figurehead, captain (character reference), faction (faction reference), and current sea or harbor. This Ship file is the main deck: give it a top-down deck-plan map with a 2 m square grid, and set it as a transport (ship, water, speed from base_speed in km/h, capacity)."
+        },
+        "type": "longText",
+        "field": "description"
+      },
+      {
+        "id": "class_and_crew",
+        "data": {
+          "prompt": "What class of vessel is she, and what decks or compartments does she have?",
+          "optional": true,
+          "placeholder": "Ship class (e.g. Caravel, Brigantine, Galleon, Warship), condition, crew capacity, and any notable decks or compartments aboard.",
+          "ai_instruction": "Set ship_type, speed, capacity, condition, captain, faction, and starting supplies (food, water, ammo). This Ship file is the main deck: give it a top-down deck-plan map with a 2 m square grid, and set it as a transport (ship, water, speed from base_speed in km/h, capacity). Create Ship Compartments only for spaces the description names below deck."
+        },
+        "type": "longText",
+        "field": "notes"
+      }
+    ],
+    "start": "concept",
+    "title": "Commission a Ship",
+    "version": 1,
+    "settings": {
+      "generationInstructions": "Generate a One Piece Ship (.ship.json) with authentic ship_type, speed, condition, capacity, captain (character slug), faction (faction slug), supplies, destination, heading, and currentState. This Ship file is the main deck: give it a top-down deck-plan map with a 2 m square grid, and set it as a transport (ship, water, speed from base_speed in km/h, capacity). Create Ship Compartments only for spaces the description names below deck. On regional Sea maps the Ship is placed as one pin linked to the Ship file (never on Bluestar), while characters aboard are placed as tokens on the Ship's own map or on its Ship Compartments."
+    }
+  }
+}

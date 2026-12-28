@@ -1,0 +1,200 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec3-2370-75c8-a4c4-3068dbb9fc5b",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Hie Hie no Mi (Ice-Ice Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/442a8fd3-643e-40c7-b13f-3c2f1ba583c7"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "logia"
+  ],
+  "fruit_type": "Logia",
+  "techniques": [
+    {
+      "slug": "hie-hie-ice-body",
+      "referenceId": "019fa4ed-346d-75fa-9527-972b288b6277",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "hie-hie-pheasant-beak",
+      "referenceId": "019fa4ed-346d-75fa-9527-9b3d48c1e6f9",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "hie-hie-ice-age",
+      "referenceId": "019fa4ed-346d-75fa-9527-9059a8bcdb0b",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Hie Hie no Mi (Ice-Ice Fruit) — Logia. Transforms the user's body into ice, grants near-complete immunity to physical attacks (via Logia intangibility), and allows creation and manipulation of ice on a massive scale. Kuzan can freeze entire sections of ocean solid, create ice weapons, and lower the temperature of his surroundings to lethal levels. The fruit's elemental weakness is fire/heat — but good luck finding fire hot enough to melt Kuzan's ice.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "damage_traits": [
+    {
+      "type": "all",
+      "level": "immune",
+      "haki_bypasses": true
+    },
+    {
+      "note": "overwhelming heat or magma",
+      "type": "fire",
+      "level": "normal"
+    },
+    {
+      "note": "overwhelming heat or magma",
+      "type": "fire",
+      "level": "weak"
+    }
+  ],
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers and the Logia intangibility while contact lasts. Fire melts the ice: a fire or magma strike gets through the Ice-Ice intangibility and leaves the body solid.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Freeze a sea or a square solid and hold it through a full fight.",
+      "unlocks": "Skill Lingering Harm (Lingering Frost); Proficiency (Athletic) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Stop a landscape — turn water, ground and air into ice under your judgement.",
+      "unlocks": "Skill Violent Aura; Proficiency (Athletic) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Win against heat an ordinary man would have melted before — hold your ground warm-blooded enemies can't.",
+      "unlocks": "Skill Deeper Power (Cold Burn); Proficiency (Athletic) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Hie Hie)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "logia-body",
+        "referenceId": "01a1a868-2871-7734-a7ee-901f15abfb51",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "ice"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Frozen Reach"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Lingering Frost",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "violent-aura",
+        "referenceId": "078c6a0f-1002-5aa2-9ed1-1d3bf43e99d6",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Cold Burn",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Hie Hie",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_damage_types": [
+    "ice"
+  ],
+  "unlocks_modifiers": [
+    "phasing-attack",
+    "terrain-repair"
+  ],
+  "unlocks_cores": [
+    "weather"
+  ]
+}

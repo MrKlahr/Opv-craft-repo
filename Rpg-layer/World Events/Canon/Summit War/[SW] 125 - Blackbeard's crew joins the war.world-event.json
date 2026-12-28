@@ -1,0 +1,221 @@
+{
+  "$craft": {
+    "referenceId": "01a2bc12-a6f1-7167-84d0-2aa820bbe8a3"
+  },
+  "name": "[SW] 125 - Blackbeard's crew joins the war",
+  "saga": "summit-war",
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "The whole Blackbeard crew, with the prisoners freed from Level 6, appears on the execution platform and attacks the wounded Whitebeard."
+    }
+  ],
+  "subject": {
+    "slug": "teach",
+    "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "marineford",
+    "referenceId": "019ec255-d054-71c8-a3e3-c6f1f23c6a07",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 125,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Marshall D. Teach comes to Marineford with everyone he has: Burgess, Augur, Laffitte, Doc Q, and Shiryu, Devon, Pizarro, Vasco and Wolf from Impel Down. Wolf's huge shape rises behind the fortress. Whitebeard, badly wounded, fights Teach for killing Thatch and nearly crushes him. Teach begs, then his whole crew shoots and cuts Whitebeard at once. Whitebeard's last words follow.",
+  "source_notes": "Original story (canon, not this game): Marshall D. Teach comes to Marineford with everyone he has: Burgess, Augur, Laffitte, Doc Q, and Shiryu, Devon, Pizarro, Vasco and Wolf from Impel Down. Wolf's huge shape rises behind the fortress. Whitebeard, badly wounded, fights Teach for killing Thatch and nearly crushes him. Teach begs, then his whole crew shoots and cuts Whitebeard at once. Whitebeard's last words follow.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 125,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: The whole Blackbeard crew, with the prisoners freed from Level 6, appears on the execution platform and attacks the wounded Whitebeard.",
+  "headline": "Blackbeard brought the worst prisoners of Impel Down to the war at Marineford",
+  "requires": [
+    {
+      "slug": "sw-118-impel-down-level-6-breaks-open",
+      "referenceId": "019fa38e-eb8d-761f-959d-78d522277328",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-whitebeard-enters-the-war",
+      "referenceId": "019f8b7c-fcc8-7f80-99bb-fdcd0d34f8f4",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "teach",
+      "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "burgess",
+      "referenceId": "019f9f64-e39f-7609-b7ad-01deeebed8bf",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "augur",
+      "referenceId": "019f4fcf-a9f0-77a8-bf6d-effd858309d4",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "laffitte",
+      "referenceId": "019f9f64-e39f-7609-b7ad-3be574e7dc2d",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "doc-q",
+      "referenceId": "019f4fcf-aa03-7194-a99a-d9f228a0a266",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "shiryu",
+      "referenceId": "019f9f64-e39f-7609-b7ad-9adac8c49788",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "devon",
+      "referenceId": "019f9f64-e39f-7609-b7ac-9cc1fcdf22ee",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "pizarro",
+      "referenceId": "019f9f64-e39f-7609-b7ac-7549ec5bef9f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "vasco",
+      "referenceId": "019f9f64-e39f-7609-b7ad-b718a65fd43e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "wolf",
+      "referenceId": "019f9f64-e39f-7609-b7ad-82e242329075",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "newgate",
+      "referenceId": "019f9f64-e39f-7609-b7ac-c68530f4c089",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "blackbeard-pirates",
+      "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "whitebeard-pirates",
+      "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "shiryu",
+        "referenceId": "019f9f64-e39f-7609-b7ad-9adac8c49788",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "burgess",
+        "referenceId": "019f9f64-e39f-7609-b7ad-01deeebed8bf",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "augur",
+        "referenceId": "019f4fcf-a9f0-77a8-bf6d-effd858309d4",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "laffitte",
+        "referenceId": "019f9f64-e39f-7609-b7ad-3be574e7dc2d",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "doc-q",
+        "referenceId": "019f4fcf-aa03-7194-a99a-d9f228a0a266",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "devon",
+        "referenceId": "019f9f64-e39f-7609-b7ac-9cc1fcdf22ee",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "pizarro",
+        "referenceId": "019f9f64-e39f-7609-b7ac-7549ec5bef9f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "vasco",
+        "referenceId": "019f9f64-e39f-7609-b7ad-b718a65fd43e",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "wolf",
+        "referenceId": "019f9f64-e39f-7609-b7ad-82e242329075",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    }
+  ],
+  "predecessor": {
+    "slug": "sw-125-ace-falls",
+    "referenceId": "019f8b7c-fcdf-753c-b961-d1ec81b1406f",
+    "fileTypeSlug": "world-event"
+  }
+}

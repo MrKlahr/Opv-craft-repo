@@ -1,0 +1,60 @@
+{
+  "$craft": {
+    "referenceId": "019fd1a8-df4d-708a-b66b-0dff13c24f40",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Masterson's Rifle",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/508377ad-be3a-4b78-819f-3fb0e1297125"
+  },
+  "notes": "",
+  "value": 60000,
+  "origin": "",
+  "rarity": "rare",
+  "weight": 6,
+  "category": "weapon",
+  "keywords": [
+    "bounty-hunter",
+    "rifle",
+    "marksman"
+  ],
+  "valor_use": "Select its 8-SP precision package for Great Accuracy: +1 to attack rolls. It remains a two-handed rifle needing real ammunition and a learned shooting Technique; careful barrel maintenance is the physical basis of this campaign adaptation.",
+  "item_level": 8,
+  "techniques": [],
+  "two_handed": true,
+  "damage_type": "pierce",
+  "description": "A long rifle kept in working order rather than in show condition — worn at the grip, unscratched at the barrel. Daddy Masterson treats it as a tool rather than a trophy, which is the difference between a man who owns a famous gun and a man who can hit what he aims at.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "weapon_form": "ranged-weapon",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "finesse-weapon",
+    "precision-rifle",
+    "requires-ammunition"
+  ],
+  "mechanical_notes": "The worn grip and carefully preserved barrel describe a precision-maintained working rifle, suitable for a small accuracy package rather than borrowed bounty-hunter skill.\n\nCampaign Valor equipment adaptation. Minor level 8; 8/8 SP in the standard package. Great Accuracy affects the roll, not the Attack damage statistic, and conflicts with Great Evasion under their printed overwrite rule. This does not copy Daddy Masterson’s judgment, experience or reputation. The selected item Skill package shares the enhancement source with a Boost; it is not added to every other worn item. Granted ranks merge with existing ranks and end when the item is unavailable or its special profile is suppressed.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "reload-limit"
+  ],
+  "unlocks_modifiers": [
+    "indirect-attack"
+  ]
+}

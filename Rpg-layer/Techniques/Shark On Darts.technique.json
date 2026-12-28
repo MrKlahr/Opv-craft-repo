@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f09fb-018c-7cec-9d25-7d3197271446"
+  },
+  "key": "shark-on-darts",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Shark On Darts",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/038e19bf-0b7c-47d6-9c8e-a5d8d91638fe"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 2 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "pierce",
+  "description": "Arlong rips out his own teeth and hurls them as high-velocity darts. His sawshark physiology instantly regrows the lost teeth, allowing him to fire a continuous barrage. Each tooth strikes with the force of a pistol shot.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Arlong rips out his own teeth and hurls them as high-velocity darts; his sawshark body instantly regrows them, so he keeps the barrage coming.\n\n**How to use it:** Spend your Attack action and 9 Stamina.\n\n**The details:**\n- The teeth fly in a line 2 squares long, and the impact splashes 1 square around it (allies get caught).\n- Roll d10 + Agility; each target rolls to defend. Ties go to you.\n- Damage: 35 + your Agility attack score, minus each target's Defense.\n\n**Good to know:** Each tooth hits like a pistol shot. You pay the Stamina even on a miss. Flying targets can be reached.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

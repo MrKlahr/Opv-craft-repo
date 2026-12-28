@@ -1,0 +1,3001 @@
+{
+  "fileTypeId": "01a1c0e0-5f9a-7040-b4f1-2885ba9f6ad2",
+  "slug": "technique",
+  "name": "Technique",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "c554cfbc-bf67-62bf-bc7a-c2dd66fa22e1",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "key": {
+        "type": "string",
+        "title": "Stable technique key",
+        "description": ""
+      },
+      "core": {
+        "enum": [
+          "damage",
+          "healing",
+          "boost",
+          "weaken",
+          "barrier",
+          "mimic",
+          "summoning",
+          "transformation",
+          "ultimate-damage",
+          "shield",
+          "move",
+          "creation",
+          "weather",
+          "ultimate-healing",
+          "none"
+        ],
+        "type": "string",
+        "title": "Valor Core"
+      },
+      "haki": {
+        "type": "boolean",
+        "title": "Always Armament Haki",
+        "default": false,
+        "description": "On only for a Technique that is Armament Haki by itself, such as Imbue or Emission. Leave off otherwise: a Haki user's ordinary hits already count as Haki through their sheet."
+      },
+      "mode": {
+        "enum": [
+          "technique",
+          "skill",
+          "challenge",
+          "permission"
+        ],
+        "type": "string",
+        "title": "How it is used"
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "owner": {
+        "type": "string",
+        "title": "Owner (personal techniques)",
+        "referencedFileTypeSlug": "character"
+      },
+      "effect": {
+        "type": "string",
+        "title": "Resolved effect",
+        "description": ""
+      },
+      "limits": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "enum": [
+                "airborne-limit",
+                "ally-limit",
+                "ammunition-limit",
+                "clone-limit",
+                "companion-limit",
+                "cooldown-limit",
+                "dark-power-limit",
+                "drop-limit",
+                "falling-limit",
+                "form-limit",
+                "grant-flaw-limit",
+                "grant-skill-limit",
+                "health-limit",
+                "immobile-limit",
+                "initiative-limit",
+                "injury-limit",
+                "mercy-limit",
+                "landbound-limit",
+                "minimum-range-limit",
+                "movement-limit",
+                "node-sacrifice-limit",
+                "pull-limit",
+                "push-limit",
+                "reaction-limit",
+                "refraction-limit",
+                "reload-limit",
+                "revert-limit",
+                "self-limit",
+                "sequence-limit",
+                "set-up-limit",
+                "single-companion-limit",
+                "slow-limit",
+                "temporary-limit",
+                "time-limit",
+                "unstable-summon-limit",
+                "upkeep-limit",
+                "valor-limit",
+                "valor-consumption-limit",
+                "vitality-limit",
+                "dark-surrender-limit",
+                "final-limit",
+                "ultimate-cooldown-limit",
+                "ultimate-health-limit",
+                "ultimate-valor-limit",
+                "weapon-requirement-limit",
+                "weapon-reliant-limit",
+                "expendable-ammunition-limit",
+                "synchronization-limit",
+                "team-limit"
+              ],
+              "type": "string",
+              "title": ""
+            },
+            "rank": {
+              "type": "integer",
+              "title": "Rank",
+              "minimum": 1
+            },
+            "target": {
+              "type": "string",
+              "title": "Target",
+              "description": "Transformed Only: the form key it needs. Combo: the Technique that must come first. Needs a Weapon: the item."
+            },
+            "condition": {
+              "type": "string",
+              "title": "Exact condition",
+              "description": ""
+            },
+            "stamina_reduction": {
+              "type": "number",
+              "title": "Reduction from the stated limit",
+              "minimum": 0
+            }
+          }
+        },
+        "title": "Limits"
+      },
+      "source": {
+        "type": "string",
+        "title": "Source whose Traits apply",
+        "referencedFileTypeSlug": "kit"
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "kit"
+        },
+        "title": "Sources"
+      },
+      "based_on": {
+        "type": "string",
+        "title": "Based on (template copied)",
+        "referencedFileTypeSlug": "technique"
+      },
+      "attribute": {
+        "enum": [
+          "strength",
+          "agility",
+          "mind",
+          "spirit",
+          "guts"
+        ],
+        "type": "string",
+        "title": "Base Attribute"
+      },
+      "equipment": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "reference": {
+            "targets": [
+              {
+                "fileTypeSlug": "equipment"
+              },
+              {
+                "fileTypeSlug": "ego"
+              }
+            ]
+          }
+        },
+        "title": "Equipment",
+        "description": "Associated equipment designs. The actual dependency and ammunition are bound on the participant learned row; this catalogue does not automatically grant a move."
+      },
+      "modifiers": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "enum": [
+                "blast-radius",
+                "chain-attack",
+                "line-attack",
+                "line-variation",
+                "multiple-targets",
+                "indirect-attack",
+                "ranged-technique",
+                "rush-attack",
+                "smart-area-of-effect",
+                "whirlwind-attack",
+                "debilitating-strike",
+                "drain",
+                "persistent-effect",
+                "piercing-strike",
+                "sapping-strike",
+                "accurate-strike",
+                "aura-strike",
+                "dexterous-strike",
+                "intuitive-strike",
+                "muscular-strike",
+                "damage-shift",
+                "darkness-zone",
+                "dash",
+                "destruction",
+                "drop-attack",
+                "high-barrier",
+                "immobilizing-strike",
+                "knock-down",
+                "launching-attack",
+                "light-zone",
+                "phasing-attack",
+                "quick-summon",
+                "ramming-attack",
+                "reposition",
+                "selective-barrier",
+                "terrain-disruption",
+                "terrain-repair",
+                "throw",
+                "violent-barrier",
+                "consecutive-transformation",
+                "intimidating-transformation",
+                "transform-ally",
+                "unerring-attack"
+              ],
+              "type": "string",
+              "title": ""
+            },
+            "rank": {
+              "type": "integer",
+              "title": "Rank",
+              "minimum": 1
+            }
+          }
+        },
+        "title": "Modifiers"
+      },
+      "core_power": {
+        "type": "integer",
+        "title": "Suggested Core Power",
+        "maximum": 23,
+        "minimum": 1
+      },
+      "damage_type": {
+        "enum": [
+          "none",
+          "weapon",
+          "slash",
+          "crush",
+          "pierce",
+          "fire",
+          "water",
+          "wind",
+          "earth",
+          "lightning",
+          "ice",
+          "poison"
+        ],
+        "type": "string",
+        "title": "Damage type",
+        "default": "none",
+        "description": "What kind of hit this Technique deals. weapon = the type of the weapon it is used with, or crush with bare hands. Pick a fixed type when the move is always that. slash = swords, axes, claws, whips · crush = fists, kicks, hammers, clubs, cannonballs · pierce = guns, bows, spears, fangs, horns · fire, water, wind, earth, lightning, ice, poison = a hit that is that element (magma and explosions are fire, gas is poison, snow is ice, sand and stone are earth). none = deals no damage."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "flaw_grants": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "flaw": {
+              "type": "string",
+              "referencedFileTypeSlug": "valor-flaw"
+            },
+            "rank": {
+              "type": "integer",
+              "title": "Rank",
+              "minimum": 1
+            },
+            "specialization": {
+              "type": "string",
+              "title": "Specialization",
+              "description": ""
+            }
+          }
+        },
+        "title": "Flaws Granted"
+      },
+      "plain_words": {
+        "type": "string",
+        "title": "In Plain Words",
+        "description": "Beginner-friendly explanation of what this does in play, written for someone who has never played Valor."
+      },
+      "source_page": {
+        "type": "integer",
+        "title": "Printed page",
+        "minimum": 1
+      },
+      "linked_skill": {
+        "type": "string",
+        "title": "Linked Skill",
+        "referencedFileTypeSlug": "valor-skill"
+      },
+      "requirements": {
+        "type": "string",
+        "title": "Fictional requirements",
+        "description": ""
+      },
+      "skill_grants": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "rank": {
+              "type": "integer",
+              "title": "Rank",
+              "minimum": 1
+            },
+            "skill": {
+              "type": "string",
+              "referencedFileTypeSlug": "valor-skill"
+            },
+            "specialization": {
+              "type": "string",
+              "title": "Specialization",
+              "description": ""
+            }
+          }
+        },
+        "title": "Skills Granted"
+      },
+      "stamina_base": {
+        "type": "number",
+        "title": "Stamina: flat part",
+        "expression": "$self.core == 'summoning' ? 3 : ($self.core == 'ultimate-damage' || $self.core == 'ultimate-healing') ? 4 : $self.core == 'damage' ? 2 : ['boost','transformation','mimic','creation'].includes($self.core) ? 0 : 1"
+      },
+      "stamina_cost": {
+        "type": "number",
+        "title": "Suggested Stamina Cost",
+        "expression": "$self.mode != 'technique' ? 0 : max($self.core == 'healing' ? 2 : 0, $self.stamina_base + $self.stamina_rate * ($self.technique_level) + $self.stamina_cp_rate * ($self.core_power) - $self.limit_reduction)"
+      },
+      "stamina_rate": {
+        "type": "number",
+        "title": "Stamina per Technique Level",
+        "expression": "['boost','summoning','ultimate-damage','creation'].includes($self.core) ? 2 : $self.core == 'transformation' ? 3 : ['mimic','ultimate-healing'].includes($self.core) ? 0 : 1"
+      },
+      "damage_type_2": {
+        "enum": [
+          "none",
+          "weapon",
+          "slash",
+          "crush",
+          "pierce",
+          "fire",
+          "water",
+          "wind",
+          "earth",
+          "lightning",
+          "ice",
+          "poison"
+        ],
+        "type": "string",
+        "title": "Second damage type",
+        "default": "none",
+        "description": "Only with a Source or Skill that has dual_damage_types (Black Leg Style). weapon or an unlocked element. Each hit deals whichever of damage_type and this does more to that defender; Attack picks. none = a single type."
+      },
+      "minimum_level": {
+        "type": "integer",
+        "title": "Minimum Character Level",
+        "maximum": 30,
+        "minimum": 1
+      },
+      "catalogue_role": {
+        "enum": [
+          "template",
+          "personal",
+          "npc-signature",
+          "basic-action"
+        ],
+        "type": "string",
+        "title": "Catalogue role",
+        "default": "template"
+      },
+      "variant_limits": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "enum": [
+                "boost-field-limit",
+                "charge-time-limit",
+                "skill-suppression-limit",
+                "companion-sacrifice-limit",
+                "run-and-burst-limit",
+                "sole-weapon-limit"
+              ],
+              "type": "string",
+              "title": ""
+            },
+            "rank": {
+              "type": "integer",
+              "title": "Rank",
+              "minimum": 1
+            },
+            "condition": {
+              "type": "string",
+              "title": "Exact condition",
+              "description": ""
+            },
+            "stamina_reduction": {
+              "type": "number",
+              "title": "Reduction from the stated limit",
+              "minimum": 0
+            }
+          }
+        },
+        "title": "Variant limits (playtest)"
+      },
+      "limit_reduction": {
+        "type": "number",
+        "title": "Stamina reduction from limits",
+        "expression": "sum(($self.limits ?? []).map(l => l.stamina_reduction ?? 0)) + sum(($self.variant_limits ?? []).map(l => l.stamina_reduction ?? 0))"
+      },
+      "modifier_levels": {
+        "type": "number",
+        "title": "Modifier levels (before Ultimate halving)",
+        "expression": "sum(($self.modifiers ?? []).map(m => (m.key == 'rush-attack' || m.key == 'whirlwind-attack' ? (['strength','agility'].includes($self.attribute) ? (m.key == 'rush-attack' ? 2 : 1) : (m.key == 'rush-attack' ? 3 : 2)) : m.key == 'smart-area-of-effect' ? ($self.attribute == 'mind' ? 1 : 2) : m.key == 'accurate-strike' ? ($self.attribute == 'agility' && $self.core == 'damage' ? 3 : 4) : m.key == 'ramming-attack' || m.key == 'throw' ? ($self.attribute == 'strength' && $self.core == 'damage' ? 1 : 2) : (({ 'blast-radius':2,'chain-attack':1,'line-attack':1,'line-variation':1,'multiple-targets':1,'indirect-attack':3,'ranged-technique':1,'aura-strike':1,'dexterous-strike':1,'intuitive-strike':1,'muscular-strike':1,'damage-shift':1,'darkness-zone':2,'dash':1,'destruction':1,'drop-attack':1,'high-barrier':1,'immobilizing-strike':3,'knock-down':3,'launching-attack':3,'light-zone':1,'phasing-attack':1,'quick-summon':3,'reposition':1,'selective-barrier':1,'terrain-disruption':1,'terrain-repair':1,'violent-barrier':1,'consecutive-transformation':1,'intimidating-transformation':1,'transform-ally':1,'unerring-attack':1 })[m.key] ?? 0)) * (m.rank ?? 1))) + sum(($self.variant_modifiers ?? []).map(m => ({key: m.key, r: m.rank ?? 1})).map(m => m.key == 'mark-of-challenge' ? (['guts'].includes($self.attribute) ? 1 : 2) * m.r : m.key == 'mark-of-vulnerability' ? (['strength','spirit'].includes($self.attribute) ? 3 : 4) * m.r : m.key == 'targeting-mark' ? (['agility','mind'].includes($self.attribute) ? 4 : 5) * m.r : m.key == 'close-the-distance' ? (['agility','mind'].includes($self.attribute) ? 2 : 3) * m.r : m.key == 'dive' ? (['agility'].includes($self.attribute) ? 1 : 2) * m.r : m.key == 'grappling-attack' ? (['strength'].includes($self.attribute) ? 1 : 3) * m.r : m.key == 'hypnosis-strike' ? (['mind'].includes($self.attribute) ? 2 : 3) * m.r : m.key == 'reviving-heal' ? (['mind'].includes($self.attribute) ? 1 : 2) * m.r : m.key == 'sapping-escalation' ? (['mind'].includes($self.attribute) ? 1 : 2) * m.r : m.key == 'versatile-grappling-attack' ? (['strength'].includes($self.attribute) ? 2 : 4) * m.r : m.key == 'extended-area' ? (['spirit','mind'].includes($self.attribute) ? 1 : 2) * m.r : m.key == 'cleansing' ? (2 + max(0, m.r - 1) * 1) : m.key == 'nullifying-technique' ? (2 + max(0, m.r - 1) * 1) : m.key == 'enlarged-tornado' ? (['spirit'].includes($self.attribute) ? (1 + max(0, m.r - 1) * 2) : (2 + max(0, m.r - 1) * 2)) : m.key == 'extended-duration' ? (['mind'].includes($self.attribute) ? (1 + max(0, m.r - 1) * 2) : (2 + max(0, m.r - 1) * 2)) : (({'drenching':1,'electrifying':2,'frost-over':2,'ignite':2,'overgrowth':2,'volatile-coating':2,'blizzard':4,'rain':1,'wind':3,'fast-tornado':1,'increased-power':1,'revealing-mark':1,'repelling-mark':3,'bounce':1,'delaying-strike':1,'sealing-strike':1,'shattering-strike':1,'unlimited-variation':2,'protective-healing':0,'regenerating-shield':0,'sustained-recovery':0,'versatile-shield':0,'breakable-walls':0,'door':1,'extra-floor':2,'furnishings':1,'hollow-creation':0,'interior-walls':1,'sturdy-creation':3,'resistant-creation':3,'perfect-cleansing':1,'perfect-nullification':2,'blast-weapon':1,'weapon-toss':1})[m.key] ?? 0) * m.r))"
+      },
+      "stamina_cp_rate": {
+        "type": "number",
+        "title": "Stamina per Core Power",
+        "expression": "$self.core == 'ultimate-healing' ? 2 : 0"
+      },
+      "technique_level": {
+        "type": "number",
+        "title": "Suggested Technique Level",
+        "expression": "$self.mode == 'technique' ? ($self.core == 'ultimate-damage' || $self.core == 'ultimate-healing' ? ($self.core_power) + ceil(max(0, $self.modifier_levels - ($self.core == 'ultimate-damage' ? 2 : 0)) / 2) : ($self.core_power) + $self.modifier_levels) : 0"
+      },
+      "adaptation_notes": {
+        "type": "string",
+        "title": "Conversion and interpretation",
+        "description": ""
+      },
+      "variant_modifiers": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "enum": [
+                "drenching",
+                "electrifying",
+                "frost-over",
+                "ignite",
+                "overgrowth",
+                "volatile-coating",
+                "blizzard",
+                "rain",
+                "wind",
+                "fast-tornado",
+                "increased-power",
+                "revealing-mark",
+                "repelling-mark",
+                "bounce",
+                "delaying-strike",
+                "sealing-strike",
+                "shattering-strike",
+                "unlimited-variation",
+                "protective-healing",
+                "regenerating-shield",
+                "sustained-recovery",
+                "versatile-shield",
+                "breakable-walls",
+                "door",
+                "extra-floor",
+                "furnishings",
+                "hollow-creation",
+                "interior-walls",
+                "sturdy-creation",
+                "resistant-creation",
+                "perfect-cleansing",
+                "perfect-nullification",
+                "blast-weapon",
+                "weapon-toss",
+                "mark-of-challenge",
+                "mark-of-vulnerability",
+                "targeting-mark",
+                "close-the-distance",
+                "dive",
+                "grappling-attack",
+                "hypnosis-strike",
+                "reviving-heal",
+                "sapping-escalation",
+                "versatile-grappling-attack",
+                "extended-area",
+                "cleansing",
+                "nullifying-technique",
+                "enlarged-tornado",
+                "extended-duration"
+              ],
+              "type": "string",
+              "title": ""
+            },
+            "rank": {
+              "type": "integer",
+              "title": "Rank",
+              "minimum": 1
+            }
+          }
+        },
+        "title": "Variant modifiers (playtest)"
+      },
+      "free_barrier_shape": {
+        "enum": [
+          "line",
+          "blast"
+        ],
+        "type": "string",
+        "title": "Barrier inherent area"
+      },
+      "minimum_core_power": {
+        "type": "integer",
+        "title": "Smallest valid personal Core Power",
+        "maximum": 23,
+        "minimum": 1
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "use": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "use-head",
+          "plain-words",
+          "description",
+          "effect",
+          "requirements"
+        ]
+      },
+      "core": {
+        "type": "Select",
+        "props": {
+          "label": "Valor Core",
+          "value": {
+            "$state": "/core"
+          },
+          "options": [
+            {
+              "label": "Damage",
+              "value": "damage"
+            },
+            {
+              "label": "Healing",
+              "value": "healing"
+            },
+            {
+              "label": "Boost",
+              "value": "boost"
+            },
+            {
+              "label": "Weaken",
+              "value": "weaken"
+            },
+            {
+              "label": "Barrier",
+              "value": "barrier"
+            },
+            {
+              "label": "Mimic",
+              "value": "mimic"
+            },
+            {
+              "label": "Summoning",
+              "value": "summoning"
+            },
+            {
+              "label": "Transformation",
+              "value": "transformation"
+            },
+            {
+              "label": "Ultimate Damage",
+              "value": "ultimate-damage"
+            },
+            {
+              "label": "None",
+              "value": "none"
+            }
+          ]
+        },
+        "children": []
+      },
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": null,
+          "subtitle": null,
+          "className": "rounded-xl overflow-hidden pointer-events-none",
+          "aspectRatio": "video"
+        },
+        "children": []
+      },
+      "mode": {
+        "type": "Select",
+        "props": {
+          "label": "How it is used",
+          "value": {
+            "$state": "/mode"
+          },
+          "options": [
+            {
+              "label": "Technique",
+              "value": "technique"
+            },
+            {
+              "label": "Skill",
+              "value": "skill"
+            },
+            {
+              "label": "Challenge",
+              "value": "challenge"
+            },
+            {
+              "label": "Permission",
+              "value": "permission"
+            }
+          ]
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "w-full min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-frame",
+          "summary-strip",
+          "tabs-card",
+          "details-card"
+        ]
+      },
+      "tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "⚔︎ Use",
+              "value": "use"
+            },
+            {
+              "label": "⚙︎ Build",
+              "value": "build"
+            },
+            {
+              "label": "✧ Grants",
+              "value": "grants"
+            },
+            {
+              "label": "✦ Sources",
+              "value": "access"
+            }
+          ],
+          "bgColor": "transparent",
+          "className": "w-full relative z-10 pt-7 pb-3 px-7",
+          "defaultValue": "use"
+        },
+        "children": [
+          "use",
+          "build",
+          "grants",
+          "access"
+        ]
+      },
+      "build": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "build-head",
+          "build-grid-wrap",
+          "cost-wrap",
+          "modifiers",
+          "variant-modifiers",
+          "limits",
+          "variant-limits"
+        ]
+      },
+      "owner": {
+        "type": "Select",
+        "props": {
+          "label": "Owner (personal techniques)",
+          "value": {
+            "$state": "/owner"
+          },
+          "fileTypeSlug": "character"
+        },
+        "children": []
+      },
+      "access": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "access-head",
+          "catalogue-card",
+          "sources",
+          "equipment",
+          "source-select",
+          "owner-select",
+          "based-on-select",
+          "catalogue-role-field"
+        ]
+      },
+      "df-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "details-fold"
+        ]
+      },
+      "df-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "df-top-img",
+          "df-plate"
+        ]
+      },
+      "effect": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-2 border-l-sky-400/60"
+        },
+        "children": [
+          "effect-gl",
+          "effect-text"
+        ]
+      },
+      "grants": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "grants-head",
+          "skill-grants",
+          "flaw-grants",
+          "linked-skill-card"
+        ]
+      },
+      "hd-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "hero-wrap",
+          "plain-head"
+        ]
+      },
+      "hd-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top-img",
+          "hd-plate"
+        ]
+      },
+      "limits": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/limits"
+          },
+          "label": "Limits and exact conditions",
+          "columns": [
+            {
+              "field": "key",
+              "label": "Limit"
+            },
+            {
+              "field": "rank",
+              "label": "Rank"
+            },
+            {
+              "field": "condition",
+              "label": "Exact condition"
+            },
+            {
+              "field": "stamina_reduction",
+              "label": "Stamina reduction"
+            }
+          ],
+          "emptyText": "No Limits applied."
+        },
+        "children": []
+      },
+      "sf-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "suggested-values"
+        ]
+      },
+      "sf-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "sf-top-img",
+          "sf-plate"
+        ]
+      },
+      "details": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "provenance-card",
+          "adaptation"
+        ]
+      },
+      "key-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "justify": "between",
+          "direction": "horizontal"
+        },
+        "children": [
+          "key-label",
+          "key-dots",
+          "key-value"
+        ]
+      },
+      "sources": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/sources"
+          },
+          "label": "Sources (Devil Fruit, Haki, Fighting Style)",
+          "columns": 2,
+          "emptyState": "Universal or unassigned source.",
+          "fileTypeSlug": "kit",
+          "addNewVariant": "aside",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "based-on": {
+        "type": "Select",
+        "props": {
+          "label": "Based on (template copied)",
+          "value": {
+            "$state": "/based_on"
+          },
+          "fileTypeSlug": "technique"
+        },
+        "children": []
+      },
+      "df-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "df-title"
+        ]
+      },
+      "df-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Details",
+          "color": "#2a2d33",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "hd-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top",
+          "hd-mid",
+          "hd-bottom"
+        ]
+      },
+      "hd-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-title"
+        ]
+      },
+      "hd-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Technique",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "key-dots": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "flex-1 min-w-0 h-0 border-t border-dashed border-white/15",
+          "direction": "vertical"
+        },
+        "children": []
+      },
+      "sf-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "sf-title"
+        ]
+      },
+      "sf-title": {
+        "type": "Heading",
+        "props": {
+          "text": "At the table",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "use-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "mb-1 pb-3 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "use-head-kicker"
+        ]
+      },
+      "attribute": {
+        "type": "Select",
+        "props": {
+          "label": "Base Attribute",
+          "value": {
+            "$state": "/attribute"
+          },
+          "options": [
+            {
+              "label": "Strength",
+              "value": "strength"
+            },
+            {
+              "label": "Agility",
+              "value": "agility"
+            },
+            {
+              "label": "Mind",
+              "value": "mind"
+            },
+            {
+              "label": "Spirit",
+              "value": "spirit"
+            },
+            {
+              "label": "Guts",
+              "value": "guts"
+            }
+          ]
+        },
+        "children": []
+      },
+      "cost-grid": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "grid grid-cols-2 @md/entries:grid-cols-3 gap-2.5",
+          "direction": "vertical"
+        },
+        "children": [
+          "stamina-base-stat",
+          "stamina-rate-stat",
+          "stamina-cp-rate-stat",
+          "modifier-levels-stat",
+          "limit-reduction-stat"
+        ]
+      },
+      "cost-wrap": {
+        "type": "Stack",
+        "props": {
+          "className": "@container/entries w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "cost-breakdown"
+        ]
+      },
+      "df-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "effect-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "effect-gl-text"
+        ]
+      },
+      "equipment": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/equipment"
+          },
+          "label": "Associated equipment",
+          "columns": 2,
+          "emptyState": "No associated equipment required.",
+          "addNewVariant": "aside",
+          "fileTypeSlugs": [
+            "equipment",
+            "ego"
+          ],
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "hd-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hero-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/image/url"
+            }
+          ]
+        },
+        "children": [
+          "hero",
+          "hero-title-block",
+          "hero-level-badge",
+          "hero-attr-badge",
+          "hero-core-badge",
+          "hero-method"
+        ]
+      },
+      "key-label": {
+        "type": "Text",
+        "props": {
+          "text": "Stable key",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-widest text-xs shrink-0"
+        },
+        "children": []
+      },
+      "key-value": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/key"
+          },
+          "color": "#f1e6cf",
+          "variant": "code",
+          "className": "shrink-0"
+        },
+        "children": []
+      },
+      "min-level": {
+        "type": "Stepper",
+        "props": {
+          "max": 20,
+          "min": 1,
+          "step": 1,
+          "label": "Minimum Character Level",
+          "value": {
+            "$state": "/minimum_level"
+          }
+        },
+        "children": []
+      },
+      "modifiers": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/modifiers"
+          },
+          "label": "Modifiers",
+          "columns": [
+            {
+              "field": "key",
+              "label": "Modifier"
+            },
+            {
+              "field": "rank",
+              "label": "Rank"
+            }
+          ],
+          "emptyText": "No Modifiers applied."
+        },
+        "children": []
+      },
+      "sf-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "tabs-card": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "tabs-wrap",
+          "tabs-bottom"
+        ]
+      },
+      "tabs-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "relative",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "tabbar-plank",
+          "tabs"
+        ]
+      },
+      "adaptation": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-2 border-l-amber-500/50"
+        },
+        "children": [
+          "adaptation-gl",
+          "adaptation-text"
+        ]
+      },
+      "build-grid": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "grid grid-cols-1 @md/entries:grid-cols-2 gap-4",
+          "direction": "vertical"
+        },
+        "children": [
+          "construction",
+          "power-bounds"
+        ]
+      },
+      "build-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "mb-1 pb-3 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "build-head-kicker",
+          "build-head-sub"
+        ]
+      },
+      "core-power": {
+        "type": "Stepper",
+        "props": {
+          "max": 23,
+          "min": 1,
+          "step": 1,
+          "label": "Suggested Core Power",
+          "value": {
+            "$state": "/core_power"
+          }
+        },
+        "visible": {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "eq": "technique",
+                  "$state": "/mode"
+                },
+                {
+                  "eq": null,
+                  "$state": "/mode"
+                }
+              ]
+            },
+            {
+              "neq": "none",
+              "$state": "/core"
+            }
+          ]
+        },
+        "children": []
+      },
+      "df-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/83556819-4c24-4a19-8f25-536956a74eb4",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hd-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "plain-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "className": "px-4 py-4",
+          "direction": "vertical"
+        },
+        "visible": {
+          "not": true,
+          "$state": "/image/url"
+        },
+        "children": [
+          "plain-head-kicker",
+          "plain-head-title",
+          "plain-head-tags",
+          "plain-head-method"
+        ]
+      },
+      "sf-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "access-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "mb-1 pb-3 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "access-head-kicker",
+          "access-head-sub"
+        ]
+      },
+      "description": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-2 border-l-amber-500/50 bg-amber-400/[0.03]"
+        },
+        "children": [
+          "description-gl",
+          "description-text"
+        ]
+      },
+      "effect-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/effect"
+          }
+        },
+        "children": []
+      },
+      "flaw-grants": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/flaw_grants"
+          },
+          "label": "Granted Flaws",
+          "columns": 2,
+          "emptyState": "No Flaws granted.",
+          "fileTypeSlug": "valor-flaw",
+          "addNewVariant": "aside",
+          "metadataFields": [
+            {
+              "name": "rank",
+              "type": "number",
+              "label": "Rank"
+            },
+            {
+              "name": "specialization",
+              "type": "string",
+              "label": "Specialization"
+            }
+          ],
+          "referenceField": "flaw",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "grants-head": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "mb-1 pb-3 border-b border-amber-400/20",
+          "direction": "vertical"
+        },
+        "children": [
+          "grants-head-kicker",
+          "grants-head-sub"
+        ]
+      },
+      "haki-toggle": {
+        "type": "Toggle",
+        "props": {
+          "label": "Always Armament Haki",
+          "value": {
+            "$state": "/haki"
+          },
+          "variant": "switch"
+        },
+        "children": []
+      },
+      "hero-method": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "bgColor": "rgba(10,12,16,0.85)",
+          "rounded": "full",
+          "className": "absolute bottom-3 right-3 px-3 py-1 pointer-events-none border border-amber-400/30",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$or": [
+            {
+              "$and": [
+                {
+                  "neq": "technique",
+                  "$state": "/mode"
+                },
+                {
+                  "neq": null,
+                  "$state": "/mode"
+                }
+              ]
+            },
+            {
+              "eq": "none",
+              "$state": "/core"
+            }
+          ]
+        },
+        "children": [
+          "hero-method-text",
+          "hero-method-fallback"
+        ]
+      },
+      "plain-words": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-4 border-l-emerald-400/70 bg-emerald-400/[0.05]"
+        },
+        "visible": {
+          "$state": "/plain_words"
+        },
+        "children": [
+          "plain-words-gl",
+          "plain-words-text"
+        ]
+      },
+      "source-page": {
+        "type": "Stepper",
+        "props": {
+          "min": 1,
+          "step": 1,
+          "label": "Printed page",
+          "value": {
+            "$state": "/source_page"
+          }
+        },
+        "children": []
+      },
+      "tabs-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "construction": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl"
+        },
+        "children": [
+          "construction-gl",
+          "mode",
+          "core",
+          "damage-type-select",
+          "haki-toggle",
+          "attribute",
+          "barrier-shape"
+        ]
+      },
+      "details-card": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "df-top",
+          "df-mid",
+          "df-bottom"
+        ]
+      },
+      "details-fold": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Rule provenance and adaptation notes",
+          "defaultOpen": false
+        },
+        "children": [
+          "details"
+        ]
+      },
+      "linked-skill": {
+        "type": "Select",
+        "props": {
+          "label": "Linked paid Skill",
+          "value": {
+            "$state": "/linked_skill"
+          },
+          "fileTypeSlug": "valor-skill"
+        },
+        "children": []
+      },
+      "owner-select": {
+        "type": "Select",
+        "props": {
+          "label": "Owner (personal techniques)",
+          "value": {
+            "$state": "/owner"
+          },
+          "options": null,
+          "placeholder": null,
+          "fileTypeSlug": "character"
+        },
+        "visible": {
+          "$state": "/owner"
+        },
+        "children": []
+      },
+      "power-bounds": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl"
+        },
+        "children": [
+          "power-bounds-gl",
+          "core-power",
+          "min-core-power",
+          "min-level"
+        ]
+      },
+      "requirements": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-2 border-l-emerald-500/50"
+        },
+        "visible": {
+          "$state": "/requirements"
+        },
+        "children": [
+          "requirements-gl",
+          "requirements-text"
+        ]
+      },
+      "skill-grants": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/skill_grants"
+          },
+          "label": "Granted Skills",
+          "columns": 2,
+          "emptyState": "No Skills granted.",
+          "fileTypeSlug": "valor-skill",
+          "addNewVariant": "aside",
+          "metadataFields": [
+            {
+              "name": "rank",
+              "type": "number",
+              "label": "Rank"
+            },
+            {
+              "name": "specialization",
+              "type": "string",
+              "label": "Specialization"
+            }
+          ],
+          "referenceField": "skill",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "tabbar-plank": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e5dbb2f-f5f8-43e3-be4f-f0e00aa5ea48",
+          "className": "absolute inset-x-0 top-0 h-16 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "adaptation-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "adaptation-gl-text"
+        ]
+      },
+      "barrier-shape": {
+        "type": "Select",
+        "props": {
+          "label": "Barrier inherent area",
+          "value": {
+            "$state": "/free_barrier_shape"
+          },
+          "options": [
+            {
+              "label": "Line",
+              "value": "line"
+            },
+            {
+              "label": "Blast",
+              "value": "blast"
+            }
+          ]
+        },
+        "visible": {
+          "eq": "barrier",
+          "$state": "/core"
+        },
+        "children": []
+      },
+      "source-select": {
+        "type": "Select",
+        "props": {
+          "label": "Source whose Traits apply",
+          "value": {
+            "$state": "/source"
+          },
+          "options": null,
+          "placeholder": null,
+          "fileTypeSlug": "kit"
+        },
+        "visible": {
+          "$state": "/source"
+        },
+        "children": []
+      },
+      "summary-strip": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "sf-top",
+          "sf-mid",
+          "sf-bottom"
+        ]
+      },
+      "build-head-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Core, attribute, power bounds, modifiers and limits",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm"
+        },
+        "children": []
+      },
+      "catalogue-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl"
+        },
+        "children": [
+          "catalogue-card-gl",
+          "catalogue-role",
+          "technique-source",
+          "owner",
+          "based-on"
+        ]
+      },
+      "catalogue-role": {
+        "type": "Select",
+        "props": {
+          "label": "Catalogue role",
+          "value": {
+            "$state": "/catalogue_role"
+          },
+          "options": [
+            {
+              "label": "Template (example to copy)",
+              "value": "template"
+            },
+            {
+              "label": "Personal (one character's build)",
+              "value": "personal"
+            },
+            {
+              "label": "NPC signature (canon move)",
+              "value": "npc-signature"
+            },
+            {
+              "label": "Basic action",
+              "value": "basic-action"
+            }
+          ]
+        },
+        "children": []
+      },
+      "cost-breakdown": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "cost-breakdown-gl",
+          "cost-grid"
+        ]
+      },
+      "description-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-gl-text"
+        ]
+      },
+      "effect-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Valor resolution",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "min-core-power": {
+        "type": "Stepper",
+        "props": {
+          "max": 23,
+          "min": 1,
+          "step": 1,
+          "label": "Smallest valid personal Core Power",
+          "value": {
+            "$state": "/minimum_core_power"
+          }
+        },
+        "children": []
+      },
+      "plain-head-dmg": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/damage_type"
+          },
+          "color": "#fdba74",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-xs font-semibold"
+        },
+        "children": []
+      },
+      "plain-head-sep": {
+        "type": "Text",
+        "props": {
+          "text": "/",
+          "color": "#8a6a52",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "visible": {
+          "$state": "/attribute"
+        },
+        "children": []
+      },
+      "plain-words-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "plain-words-gl-text"
+        ]
+      },
+      "variant-limits": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/variant_limits"
+          },
+          "label": "Variant limits",
+          "columns": [
+            {
+              "field": "key",
+              "label": "Limit"
+            },
+            {
+              "field": "rank",
+              "label": "Rank"
+            },
+            {
+              "field": "condition",
+              "label": "Exact condition"
+            },
+            {
+              "field": "stamina_reduction",
+              "label": "Stamina reduction"
+            }
+          ],
+          "emptyText": "No variant limits."
+        },
+        "visible": {
+          "$state": "/variant_limits"
+        },
+        "children": []
+      },
+      "access-head-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Devil Fruits, Haki disciplines, fighting schools and associated gear",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm"
+        },
+        "children": []
+      },
+      "adaptation-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/adaptation_notes"
+          }
+        },
+        "children": []
+      },
+      "based-on-select": {
+        "type": "Select",
+        "props": {
+          "label": "Based on (template copied)",
+          "value": {
+            "$state": "/based_on"
+          },
+          "options": null,
+          "placeholder": null,
+          "fileTypeSlug": "technique"
+        },
+        "visible": {
+          "$state": "/based_on"
+        },
+        "children": []
+      },
+      "build-grid-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "@container/entries w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "build-grid"
+        ]
+      },
+      "construction-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "construction-gl-text"
+        ]
+      },
+      "grants-head-sub": {
+        "type": "Text",
+        "props": {
+          "text": "Skills and Flaws applied by Boost, Weaken, Transformation or linked Skills",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-sm"
+        },
+        "children": []
+      },
+      "hero-attr-badge": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "bgColor": "rgba(10,12,16,0.85)",
+          "rounded": "full",
+          "className": "absolute bottom-3 left-3 px-3 py-1 pointer-events-none border border-white/10",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$and": [
+                {
+                  "$or": [
+                    {
+                      "eq": "technique",
+                      "$state": "/mode"
+                    },
+                    {
+                      "eq": null,
+                      "$state": "/mode"
+                    }
+                  ]
+                },
+                {
+                  "neq": "none",
+                  "$state": "/core"
+                }
+              ]
+            },
+            {
+              "$state": "/attribute"
+            }
+          ]
+        },
+        "children": [
+          "hero-attr-label",
+          "hero-attr-value"
+        ]
+      },
+      "hero-attr-label": {
+        "type": "Text",
+        "props": {
+          "text": "ATTR",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] shrink-0"
+        },
+        "children": []
+      },
+      "hero-attr-value": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/attribute"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "uppercase tracking-wider text-xs font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "hero-core-badge": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "bgColor": "rgba(10,12,16,0.85)",
+          "rounded": "full",
+          "className": "absolute bottom-3 right-3 px-3 py-1 pointer-events-none border border-amber-400/30",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "eq": "technique",
+                  "$state": "/mode"
+                },
+                {
+                  "eq": null,
+                  "$state": "/mode"
+                }
+              ]
+            },
+            {
+              "neq": "none",
+              "$state": "/core"
+            }
+          ]
+        },
+        "children": [
+          "hero-core-label",
+          "hero-core-value",
+          "hero-core-damage-dot",
+          "hero-core-damage-value"
+        ]
+      },
+      "hero-core-label": {
+        "type": "Text",
+        "props": {
+          "text": "CORE",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] shrink-0"
+        },
+        "children": []
+      },
+      "hero-core-value": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/core"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "uppercase tracking-wider text-xs font-semibold shrink-0"
+        },
+        "children": []
+      },
+      "hero-title-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#f1e6cf",
+          "variant": "lead",
+          "className": "text-xl font-bold leading-tight drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]"
+        },
+        "children": []
+      },
+      "plain-head-attr": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/attribute"
+          },
+          "color": "#e7c9a0",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-xs font-semibold"
+        },
+        "children": []
+      },
+      "plain-head-core": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/core"
+          },
+          "color": "#e7c9a0",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-xs font-semibold"
+        },
+        "children": []
+      },
+      "plain-head-sep2": {
+        "type": "Text",
+        "props": {
+          "text": "/",
+          "color": "#8a6a52",
+          "variant": "caption",
+          "className": "text-xs"
+        },
+        "visible": {
+          "$state": "/damage_type"
+        },
+        "children": []
+      },
+      "plain-head-tags": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-wrap",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "eq": "technique",
+                  "$state": "/mode"
+                },
+                {
+                  "eq": null,
+                  "$state": "/mode"
+                }
+              ]
+            },
+            {
+              "neq": "none",
+              "$state": "/core"
+            }
+          ]
+        },
+        "children": [
+          "plain-head-attr",
+          "plain-head-sep",
+          "plain-head-core",
+          "plain-head-sep2",
+          "plain-head-dmg"
+        ]
+      },
+      "power-bounds-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "power-bounds-gl-text"
+        ]
+      },
+      "provenance-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl"
+        },
+        "children": [
+          "provenance-card-gl",
+          "key-row",
+          "source-page"
+        ]
+      },
+      "requirements-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "requirements-gl-text"
+        ]
+      },
+      "use-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "In play",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "hero-level-badge": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "bgColor": "rgba(10,12,16,0.85)",
+          "rounded": "full",
+          "className": "absolute top-3 right-3 px-3 py-1 pointer-events-none border border-amber-400/30",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "eq": "technique",
+                  "$state": "/mode"
+                },
+                {
+                  "eq": null,
+                  "$state": "/mode"
+                }
+              ]
+            },
+            {
+              "neq": "none",
+              "$state": "/core"
+            }
+          ]
+        },
+        "children": [
+          "hero-level-label",
+          "hero-level-value"
+        ]
+      },
+      "hero-level-label": {
+        "type": "Text",
+        "props": {
+          "text": "TECH LV",
+          "color": "#d5c58e",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] shrink-0"
+        },
+        "children": []
+      },
+      "hero-level-value": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#f1e6cf",
+          "value": {
+            "$state": "/technique_level"
+          },
+          "className": "font-bold text-sm shrink-0"
+        },
+        "children": []
+      },
+      "hero-method-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/mode"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "uppercase tracking-wider text-xs font-semibold shrink-0"
+        },
+        "visible": {
+          "$and": [
+            {
+              "neq": "technique",
+              "$state": "/mode"
+            },
+            {
+              "neq": null,
+              "$state": "/mode"
+            }
+          ]
+        },
+        "children": []
+      },
+      "hero-title-block": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "start",
+          "bgColor": "rgba(10,12,16,0.75)",
+          "rounded": "xl",
+          "className": "absolute top-3 left-3 z-10 px-3.5 py-2 backdrop-blur-sm border border-amber-400/25 shadow-[0_4px_16px_rgba(0,0,0,0.6)] pointer-events-none max-w-[85%]",
+          "direction": "vertical"
+        },
+        "children": [
+          "hero-title-text"
+        ]
+      },
+      "plain-head-title": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#f5d9a8",
+          "level": "h1"
+        },
+        "children": []
+      },
+      "plain-words-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/plain_words"
+          }
+        },
+        "children": []
+      },
+      "suggested-values": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 2,
+          "items": [
+            [
+              "Suggested stamina",
+              {
+                "$state": "/stamina_cost"
+              }
+            ],
+            [
+              "Suggested tech level",
+              {
+                "$state": "/technique_level"
+              }
+            ],
+            [
+              "Suggested core power",
+              {
+                "$state": "/core_power"
+              }
+            ],
+            [
+              "Min. character level",
+              {
+                "$state": "/minimum_level"
+              }
+            ]
+          ]
+        },
+        "visible": {
+          "$and": [
+            {
+              "$or": [
+                {
+                  "eq": "technique",
+                  "$state": "/mode"
+                },
+                {
+                  "eq": null,
+                  "$state": "/mode"
+                }
+              ]
+            },
+            {
+              "neq": "none",
+              "$state": "/core"
+            }
+          ]
+        },
+        "children": []
+      },
+      "technique-source": {
+        "type": "Select",
+        "props": {
+          "label": "Source whose Traits apply",
+          "value": {
+            "$state": "/source"
+          },
+          "fileTypeSlug": "kit"
+        },
+        "children": []
+      },
+      "build-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Technique construction",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "catalogue-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "catalogue-card-gl-text"
+        ]
+      },
+      "cost-breakdown-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "cost-breakdown-gl-text"
+        ]
+      },
+      "linked-skill-card": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl"
+        },
+        "children": [
+          "linked-skill-card-gl",
+          "linked-skill"
+        ]
+      },
+      "plain-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Technique",
+          "color": "#c9884f",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.2em] text-[11px] font-semibold"
+        },
+        "children": []
+      },
+      "plain-head-method": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$or": [
+            {
+              "$and": [
+                {
+                  "neq": "technique",
+                  "$state": "/mode"
+                },
+                {
+                  "neq": null,
+                  "$state": "/mode"
+                }
+              ]
+            },
+            {
+              "eq": "none",
+              "$state": "/core"
+            }
+          ]
+        },
+        "children": [
+          "plain-head-method-text",
+          "plain-head-method-fallback"
+        ]
+      },
+      "requirements-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/requirements"
+          }
+        },
+        "children": []
+      },
+      "stamina-base-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Stamina: flat part",
+              {
+                "$state": "/stamina_base"
+              }
+            ]
+          ],
+          "bgColor": null
+        },
+        "visible": {
+          "$state": "/stamina_base"
+        },
+        "children": []
+      },
+      "stamina-rate-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Stamina per Technique Level",
+              {
+                "$state": "/stamina_rate"
+              }
+            ]
+          ],
+          "bgColor": null
+        },
+        "visible": {
+          "$state": "/stamina_rate"
+        },
+        "children": []
+      },
+      "variant-modifiers": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/variant_modifiers"
+          },
+          "label": "Variant modifiers",
+          "columns": [
+            {
+              "field": "key",
+              "label": "Modifier"
+            },
+            {
+              "field": "rank",
+              "label": "Rank"
+            }
+          ],
+          "emptyText": "No variant modifiers."
+        },
+        "visible": {
+          "$state": "/variant_modifiers"
+        },
+        "children": []
+      },
+      "access-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Catalogue and loadout",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "adaptation-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Conversion and campaign rulings",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "damage-type-select": {
+        "type": "Select",
+        "props": {
+          "label": "Damage type",
+          "value": {
+            "$state": "/damage_type"
+          },
+          "options": [
+            {
+              "label": "None — deals no damage",
+              "value": "none"
+            },
+            {
+              "label": "Weapon (type of the weapon used)",
+              "value": "weapon"
+            },
+            {
+              "label": "Slash",
+              "value": "slash"
+            },
+            {
+              "label": "Crush",
+              "value": "crush"
+            },
+            {
+              "label": "Pierce",
+              "value": "pierce"
+            },
+            {
+              "label": "Fire",
+              "value": "fire"
+            },
+            {
+              "label": "Water",
+              "value": "water"
+            },
+            {
+              "label": "Wind",
+              "value": "wind"
+            },
+            {
+              "label": "Earth",
+              "value": "earth"
+            },
+            {
+              "label": "Lightning",
+              "value": "lightning"
+            },
+            {
+              "label": "Ice",
+              "value": "ice"
+            },
+            {
+              "label": "Poison",
+              "value": "poison"
+            }
+          ]
+        },
+        "children": []
+      },
+      "grants-head-kicker": {
+        "type": "Text",
+        "props": {
+          "text": "Granted effects",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "provenance-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "provenance-card-gl-text"
+        ]
+      },
+      "description-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "In the world",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "plain-words-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "In plain words",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "catalogue-role-field": {
+        "type": "FieldList",
+        "props": {
+          "items": [
+            [
+              "Catalogue role",
+              {
+                "$state": "/catalogue_role"
+              }
+            ]
+          ],
+          "labelColor": null,
+          "valueColor": null
+        },
+        "visible": {
+          "$state": "/catalogue_role"
+        },
+        "children": []
+      },
+      "construction-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Core and classification",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "hero-core-damage-dot": {
+        "type": "Text",
+        "props": {
+          "text": "·",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "text-xs shrink-0"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/damage_type"
+            },
+            {
+              "neq": "none",
+              "$state": "/damage_type"
+            }
+          ]
+        },
+        "children": []
+      },
+      "hero-method-fallback": {
+        "type": "Text",
+        "props": {
+          "text": "Special ability",
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "uppercase tracking-wider text-xs font-semibold shrink-0"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "technique",
+              "$state": "/mode"
+            },
+            {
+              "eq": null,
+              "$state": "/mode"
+            }
+          ]
+        },
+        "children": []
+      },
+      "limit-reduction-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Stamina reduction from limits",
+              {
+                "$state": "/limit_reduction"
+              }
+            ]
+          ],
+          "bgColor": null
+        },
+        "visible": {
+          "$state": "/limit_reduction"
+        },
+        "children": []
+      },
+      "linked-skill-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "linked-skill-card-gl-text"
+        ]
+      },
+      "modifier-levels-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Modifier levels (before Ultimate halving)",
+              {
+                "$state": "/modifier_levels"
+              }
+            ]
+          ],
+          "bgColor": null
+        },
+        "visible": {
+          "$state": "/modifier_levels"
+        },
+        "children": []
+      },
+      "power-bounds-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Power and level bounds",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "requirements-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Access and requirements",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "stamina-cp-rate-stat": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 1,
+          "color": null,
+          "items": [
+            [
+              "Stamina per Core Power",
+              {
+                "$state": "/stamina_cp_rate"
+              }
+            ]
+          ],
+          "bgColor": null
+        },
+        "visible": {
+          "$state": "/stamina_cp_rate"
+        },
+        "children": []
+      },
+      "catalogue-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Catalogue & Source",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "cost-breakdown-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Stamina cost breakdown",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "hero-core-damage-value": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/damage_type"
+          },
+          "color": "#fdba74",
+          "variant": "body",
+          "className": "uppercase tracking-wider text-xs font-semibold shrink-0"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/damage_type"
+            },
+            {
+              "neq": "none",
+              "$state": "/damage_type"
+            }
+          ]
+        },
+        "children": []
+      },
+      "plain-head-method-text": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/mode"
+          },
+          "color": "#e7c9a0",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-xs font-semibold"
+        },
+        "visible": {
+          "$and": [
+            {
+              "neq": "technique",
+              "$state": "/mode"
+            },
+            {
+              "neq": null,
+              "$state": "/mode"
+            }
+          ]
+        },
+        "children": []
+      },
+      "provenance-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Rule provenance",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "linked-skill-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Skill linkage",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "plain-head-method-fallback": {
+        "type": "Text",
+        "props": {
+          "text": "Special ability",
+          "color": "#e7c9a0",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.18em] text-xs font-semibold"
+        },
+        "visible": {
+          "$or": [
+            {
+              "eq": "technique",
+              "$state": "/mode"
+            },
+            {
+              "eq": null,
+              "$state": "/mode"
+            }
+          ]
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "High-contrast stylized manga finisher illustration of the technique in One Piece. Focus tightly on the striking limb, weapon motion, energy release, or transformation silhouette described in the ability (never misread metaphor names like \"Pistol\", \"Cannon\", or \"Bazooka\" as literal firearms when the technique is a martial or Devil Fruit strike). Set against a pitch-black and charcoal void with explosive sumi-e black brush-ink splatter and jagged kinetic shockwave arcs (never on a parchment map or plain background), accented by a single explosive burst of signature color matched to the technique's element or nature (crimson-and-gold impact sparks for physical/Haki strikes, blazing orange-gold for fire, glacial cyan for ice/water, emerald wind arcs for sword slashes, violet-obsidian for dark/gravity/poison, golden radiance for light/healing/boost). Ultra-bold black ink linework, dramatic chiaroscuro lighting, dark obsidian edges designed for an ability icon and widescreen banner.\nNo blood, hurt characters or gore.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

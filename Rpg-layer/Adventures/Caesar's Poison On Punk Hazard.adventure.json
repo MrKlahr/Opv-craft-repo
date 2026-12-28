@@ -1,0 +1,339 @@
+{
+  "$craft": {
+    "referenceId": "01a2286b-e7b7-763d-85f7-7c0686f774d6"
+  },
+  "name": "Caesar's Poison On Punk Hazard",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ab060208-421e-419b-8763-861c138ce448",
+    "generation": {
+      "status": "success",
+      "startedAt": "2026-11-29T17:56:09.463Z",
+      "finishedAt": "2026-11-29T17:56:18.081Z",
+      "prompt": "Punk Hazard: an island split in half, one side burning volcanic ground, the other side frozen snowfield. In the middle stands a sealed research facility with smokestacks. Through a window, giant children in striped pyjamas eat candy from a bowl, while a purple gas cloud drifts low over the snow outside."
+    }
+  },
+  "hooks": [
+    {
+      "hook": "Families near the G-5 Branch report children gone missing, and the Marines file the cases as drownings.",
+      "source": "Pressure stage 1 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Families near the G-5 Branch report children gone missing, and the Marines file the cases as drownings."
+    },
+    {
+      "hook": "A cargo ship with no papers sails from the direction of Punk Hazard, an island no Log Pose points to, under G-5's escort.",
+      "source": "Pressure stage 2 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: A cargo ship with no papers sails from the direction of Punk Hazard, an island no Log Pose points to, under G-5's escort."
+    },
+    {
+      "hook": "Children in the Third Research Institute grow far too large for their age and beg for more of the doctor's candy.",
+      "source": "Pressure stage 3 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Children in the Third Research Institute grow far too large for their age and beg for more of the doctor's candy."
+    },
+    {
+      "hook": "A distress call from Punk Hazard reaches passing ships: a man screams that he is freezing to death, then the line goes dead.",
+      "source": "Pressure stage 4 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: A distress call from Punk Hazard reaches passing ships: a man screams that he is freezing to death, then the line goes dead."
+    }
+  ],
+  "scale": "major-adventure",
+  "truth": "GM-ONLY. The campaign starts at Day 1, more than two years before the canon arrival (Day 881). Punk Hazard is the start of the SMILE chain that ends in Kaido's army.\n\n1. ORIGIN (before Day 1). Punk Hazard was Dr. Vegapunk's laboratory for the World Government. His former MADS colleague Caesar Clown, user of the Gas-Gas Fruit, set off a chemical weapon there. The island was covered in poison gas. The Government evacuated and left its prisoners behind. Caesar escaped Government custody, entered the service of the broker Joker (Doflamingo), and came back to the abandoned Third Research Institute. He posed as the saviour of the poisoned prisoners, who now call him Master.\n\n2. THE SAD LINE (running at Day 1). Caesar produces SAD, the chemical base of the artificial SMILE fruits. It ships to the SMILE Factory under Dressrosa. The SMILEs go to Kaido's Beast Pirates, who turn their soldiers into Gifters. Caesar also refines his own gas weapons and wants a buyer for the deadliest of them, which canon calls Shinokuni.\n\n3. THE CHILDREN (running at Day 1). Caesar keeps kidnapped children in the institute, Mocha among them. He feeds them drugged candy (NHC10) to study gigantification and to keep them obedient. The children believe they are being cured of an illness and will be sent home.\n\n4. THE GUARDS. Monet, user of the Snow-Snow Fruit, is Caesar's secretary and Doflamingo's watcher; she holds the switch that would destroy the lab if the young master orders it. Vergo is a Vice Admiral commanding G-5 and secretly a Donquixote Family officer; his clean reports keep the shipments out of every Marine file. Smiley, a living mass of poison gas Caesar made, is kept sealed: it has no file, so it is described, not played as a fighter.\n\n5. COVER-UP. No Log Pose points to Punk Hazard. The Government calls it off-limits. G-5 escorts what Vergo tells it to and asks nothing. The families near the G-5 Branch are told their children drowned.\n\n6. WHERE IT STANDS NOW (Day 1). Caesar runs the lab. Monet watches him. Vergo commands G-5. The children are held. Law sails the Grand Line gathering what he knows of Doflamingo's trade; he has not come to Punk Hazard. Smoker and Tashigi are still in Loguetown. The island is one poisoned ruin; in canon it is split into a burning half and a frozen half only after Marineford, when Akainu and Aokiji fight there for the post of Fleet Admiral (linked World Event, Day 135).\n\n7. WHAT EACH SIDE WANTS, AND IF NOBODY ACTS. Caesar wants money, his weapon sold and proof he outdid Vegapunk. Doflamingo wants the SAD to keep flowing to Kaido. Law wants to cut the line and start a war between Doflamingo and Kaido. If nobody acts, the SAD flows, Kaido's Gifter army grows, and the children's bodies give out to the drug.\n\n8. POSSIBLE ENDINGS (none promised). Caesar is captured and handed to someone who can use him; the lab is destroyed and the SAD line cut; the children are freed and cured or lost; Monet triggers the destruction; Vergo is exposed inside the Marines; Caesar escapes to Doflamingo. Along the canon path the events wait at the linked World Events (Days 881 and 882).",
+  "actors": [
+    {
+      "goal": "Keep producing SAD, sell his gas weapon, and prove himself greater than Vegapunk.",
+      "actor": {
+        "slug": "caesar",
+        "referenceId": "019f9f64-e39f-7609-b7ac-8ecad2faeec8",
+        "fileTypeSlug": "character"
+      },
+      "knows": "His lab, his gas, his stock of SAD, the children and what the candy does to them.",
+      "limit": "He relies on Joker's protection and on Monet; outside his gas he is a coward.",
+      "assumes": "Every visitor is a test subject, and the island is his alone.",
+      "current_plan": "Run the lab, feed the children, ship SAD on schedule, and look for a buyer."
+    },
+    {
+      "goal": "Keep Caesar working and loyal for Doflamingo.",
+      "actor": {
+        "slug": "monet",
+        "referenceId": "019f9f64-e39f-7609-b7ad-445d1a7b0298",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Everything in the lab; that she reports to the young master; where the destruction switch is.",
+      "limit": "She will die before she betrays Doflamingo.",
+      "assumes": "Caesar is useful and can be replaced.",
+      "current_plan": "Watch Caesar, charm the staff and keep the children calm."
+    },
+    {
+      "goal": "Keep the SAD shipments invisible and G-5 under his command.",
+      "actor": {
+        "slug": "vergo",
+        "referenceId": "019f9f64-e39f-7609-b7ad-bebe27683695",
+        "fileTypeSlug": "character"
+      },
+      "knows": "That he is a Donquixote Family officer; which ships G-5 escorts and why.",
+      "limit": "Exposure inside the Marines ends his cover.",
+      "assumes": "No Marine will check what a Vice Admiral reports.",
+      "current_plan": "File clean reports, escort the shipments and silence questions."
+    },
+    {
+      "goal": "Cut Doflamingo's SAD supply and turn Kaido against him.",
+      "actor": {
+        "slug": "law",
+        "referenceId": "019f9f64-e39f-7609-b7ad-aa29c00c09b0",
+        "fileTypeSlug": "character"
+      },
+      "knows": "That Caesar makes the SAD and that it goes through Dressrosa to Kaido.",
+      "limit": "His crew is small; Doflamingo would kill him on sight.",
+      "assumes": "Doflamingo can only be beaten by setting an Emperor against him.",
+      "current_plan": "Gather what he knows of the trade and wait for a way onto Punk Hazard."
+    },
+    {
+      "goal": "Get well and go home with the other children.",
+      "actor": {
+        "slug": "mocha",
+        "referenceId": "01a1f99e-288e-750a-a648-be298a82a66e",
+        "fileTypeSlug": "character"
+      },
+      "knows": "What the doctor tells her; that the candy makes her feel better and then worse.",
+      "limit": "She is a child, drugged and far from home.",
+      "assumes": "Caesar is a kind doctor curing them.",
+      "current_plan": "Do as she is told and look after the younger ones."
+    },
+    {
+      "goal": "Keep the SMILE trade with Kaido running.",
+      "actor": {
+        "slug": "donquixote-family",
+        "referenceId": "019f9f64-e39f-7609-b7ad-e9d76183339c",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "That Punk Hazard makes the SAD and Dressrosa makes the SMILEs.",
+      "limit": "The trade depends on Caesar staying alive and hidden.",
+      "assumes": "The Government will never look at the island.",
+      "current_plan": "Protect Caesar through Monet and Vergo."
+    }
+  ],
+  "places": [
+    {
+      "slug": "punk-hazard",
+      "referenceId": "019ec255-74ee-7d3c-be54-69f83c41df55",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "third-research-institute-ph-006",
+      "referenceId": "01a188c8-082e-7c18-9dce-c68b02410669",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "g-5-branch",
+      "referenceId": "019f8132-9dab-71f0-8a6f-480db321eb24",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "smile-factory",
+      "referenceId": "01a2041c-4d3d-70df-b31b-eabb06ef8df6",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "premise": "On Punk Hazard, an island no Log Pose points to, Caesar Clown makes SAD for the SMILE fruits of Kaido's army and keeps kidnapped children on drugged candy, under the protection of Doflamingo's watchers Monet and Vergo. The line runs every day, and nobody outside knows it exists.",
+  "purpose": "conflict",
+  "factions": [
+    {
+      "slug": "donquixote-family",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e9d76183339c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "beast-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "neo-mads",
+      "referenceId": "16a98535-cc4f-5273-a536-fd5a877c04c3",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "heart-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ad-ecdd8f620bb6",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "The lab, the children and the SAD line already exist at Day 1. Nobody reaches Punk Hazard by accident: a crew needs a Vivre Card, an Eternal Pose, a heard distress call or a pilot who knows the way. Caesar's gas works only where he is; it does not choke the whole island unless he releases it. Monet's switch is real; using it is Doflamingo's order or her own last act.\n\nCaesar is worth more alive than dead to every side: Law, Doflamingo, Kaido and the Marines all want him. Brownbeard's crew is sailing toward the New World at Day 1 and has not yet come to the island.\n\nStages are conditional milestones: completed baseline rows are not reapplied. Check each pending row's own causes even if an independent earlier branch was invalidated. Preserve actual owners, witnesses and one-time transfers.\n\nAdventure actor rows are bounded starting models. Re-read the current Character, Relationship and Fact Sheet for relevant knowledge; goals and assumptions do not reveal GM truth. The player controls any canon actor selected as PC.\n\nCHAIN: PART OF ONE CHAIN with The Toys Doflamingo Made Of Dressrosa. Backer = Doflamingo (Joker). Cause = Kaido's demand for SMILEs. Middleman = Vergo and the Dressrosa underground. Enforcer here = Caesar, watched by Monet. Victims = the children and the abandoned prisoners. Kin'emon and Momonosuke come to the island only in the canon story after the timeskip; until their files make them available, they are not here. No new Character, Location or Faction is needed.",
+  "characters": [
+    {
+      "slug": "caesar",
+      "referenceId": "019f9f64-e39f-7609-b7ac-8ecad2faeec8",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "monet",
+      "referenceId": "019f9f64-e39f-7609-b7ad-445d1a7b0298",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "vergo",
+      "referenceId": "019f9f64-e39f-7609-b7ad-bebe27683695",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mocha",
+      "referenceId": "01a1f99e-288e-750a-a648-be298a82a66e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "law",
+      "referenceId": "019f9f64-e39f-7609-b7ad-aa29c00c09b0",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "doflamingo",
+      "referenceId": "019f387b-111f-7c10-ac6a-1e1e45b66882",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "smoker",
+      "referenceId": "019f09f6-dec5-7768-8f51-fd086296b6f6",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "tashigi",
+      "referenceId": "019f09f7-31e3-755c-88fb-30c942d05d1a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "brownbeard",
+      "referenceId": "6f99ff86-2e06-50ae-9168-5e49df81e7bd",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "vegapunk",
+      "referenceId": "019f9f64-e39f-7609-b7ad-bbe58a27c2e0",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kinemon",
+      "referenceId": "019f9f64-e39f-7609-b7ad-1b33c64de238",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "momonosuke",
+      "referenceId": "019f9f64-e39f-7609-b7ad-2a1526ab6d6f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "canon_events": [
+    {
+      "slug": "sw-135-fleet-admiral-change",
+      "referenceId": "019f8b7d-1b7e-7380-8e55-27c91e5648d8",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "dre-881-the-distress-call",
+      "referenceId": "019f8b7c-41df-7634-a287-5a6af0cdf8cd",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "dre-881-caesar-clown-revealed",
+      "referenceId": "019f8b7c-41fc-76d8-bd70-581128d4aa11",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "dre-881-trafalgar-laws-alliance",
+      "referenceId": "019f8b7c-4204-7b08-9893-33e0693f6cf3",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "dre-881-the-sad-factory",
+      "referenceId": "019f8b7c-4216-77dc-826a-81bab77b7f3d",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "dre-882-monet-and-vergo",
+      "referenceId": "019f8b7c-4231-73f8-a2db-41c5cfa85d00",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "dre-882-departure-for-dressrosa",
+      "referenceId": "019f8b7c-421d-75bc-a7e8-06e6bad6b502",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "caesar",
+        "referenceId": "019f9f64-e39f-7609-b7ac-8ecad2faeec8",
+        "fileTypeSlug": "character"
+      },
+      "action": "Produce SAD and ship it to Dressrosa under G-5 escort.",
+      "status": "occurred",
+      "condition": "Caesar runs the lab and Vergo commands G-5 at Day 1.",
+      "consequence": "Already established before Day 1; acknowledgement only. No extra SAD or Gifters are paid for this row."
+    },
+    {
+      "actor": {
+        "slug": "caesar",
+        "referenceId": "019f9f64-e39f-7609-b7ac-8ecad2faeec8",
+        "fileTypeSlug": "character"
+      },
+      "action": "Take new children or prisoners for his experiments.",
+      "status": "prepared",
+      "condition": "A ship or a group of children actually comes within reach of Caesar's men.",
+      "consequence": "Record who is taken and where they are held. Their families and any witness can be found."
+    },
+    {
+      "actor": {
+        "slug": "law",
+        "referenceId": "019f9f64-e39f-7609-b7ad-aa29c00c09b0",
+        "fileTypeSlug": "character"
+      },
+      "action": "Come to Punk Hazard to take Caesar and the SAD line.",
+      "status": "prepared",
+      "condition": "Law has a way onto the island and Doflamingo is not watching him.",
+      "consequence": "Record what Law takes or destroys. His plan aims at Doflamingo and Kaido, not at the children."
+    },
+    {
+      "actor": {
+        "slug": "caesar",
+        "referenceId": "019f9f64-e39f-7609-b7ac-8ecad2faeec8",
+        "fileTypeSlug": "character"
+      },
+      "action": "Test his gas weapon on the island to win a buyer.",
+      "status": "prepared",
+      "condition": "Intruders are inside the lab, Caesar is free, and a buyer or Joker is watching.",
+      "consequence": "Record who is caught in the gas and who escapes. A cure or a quick flight saves the caught."
+    },
+    {
+      "actor": {
+        "slug": "monet",
+        "referenceId": "019f9f64-e39f-7609-b7ad-445d1a7b0298",
+        "fileTypeSlug": "character"
+      },
+      "action": "Trigger the destruction of the lab on Doflamingo's order.",
+      "status": "prepared",
+      "condition": "Caesar is lost or captured and Doflamingo gives the order.",
+      "consequence": "Record what is destroyed and who is still inside. The children die only if they are actually left there."
+    }
+  ],
+  "description": "On Punk Hazard, Caesar Clown makes SAD for the SMILE fruits of Kaido's army and keeps kidnapped children on drugged candy.",
+  "campaign_connection": "Punk Hazard is the first door into the New World's war. Whoever takes Caesar holds the key to Doflamingo's trade with Kaido.",
+  "status": "developing",
+  "canon_relation": "canon",
+  "visibility": "open",
+  "opened_day": 1,
+  "last_changed_day": 1,
+  "source_kind": "authored",
+  "consequences": [
+    "Record who is taken and where they are held. Their families and any witness can be found.",
+    "Record what Law takes or destroys. His plan aims at Doflamingo and Kaido, not at the children.",
+    "Record who is caught in the gas and who escapes. A cure or a quick flight saves the caught.",
+    "Record what is destroyed and who is still inside. The children die only if they are actually left there."
+  ]
+}

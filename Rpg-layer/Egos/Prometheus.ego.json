@@ -1,0 +1,292 @@
+{
+  "$craft": {
+    "referenceId": "11d97af6-6448-54ee-b6f8-9b89eb4f13fb"
+  },
+  "name": "Prometheus",
+  "slot": "misc",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Living sun",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1807ee69-4835-410b-a746-65e79ef5b6f3"
+      },
+      "awakened": true,
+      "appearance": "A small blazing sun with a grinning face and flame hair.",
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-prometheus",
+        "referenceId": "01a1e485-c4ad-73f9-a636-c570180de331",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A wiry, grinning young man with wild golden hair crowned with sun-ray spikes, a yellow sun mask with rosy cheeks over the upper half of his face, a white toga under a golden cloak with sun brooches, gold bracelets and a small flame dancing in one palm. Heat shimmer surrounds him and the ground darkens where he stands.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1807ee69-4835-410b-a746-65e79ef5b6f3",
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/da4f5fe7-4527-4f2c-9f87-eababa6bc85d"
+  },
+  "notes": "WHAT THE SOURCE ESTABLISHES: Prometheus the Sun is a homie summoned from Big Mom's right hand, a miniature sun she manipulates freely, giving her access to the flames of the sun. Made from her own soul.\n\nPAIRS WITH ZEUS AND THAT PAIRING IS THE FIGHT. Sun and thundercloud together are how she throws weather at people; either one alone is much less. A party that separates them has done something.",
+  "value": 0,
+  "origin": "",
+  "rarity": "legendary",
+  "weight": 0,
+  "category": "gear",
+  "ego_goal": "Burn brightest at Mama's side and outshine Zeus in every fight.",
+  "keywords": [
+    "homie",
+    "totto-land",
+    "soru-soru-no-mi",
+    "ego",
+    "living-item"
+  ],
+  "valor_use": "With actual cooperation and owner-specific synchronization, ready Prometheus as an Ego fire focus. Synchronization0-2 uses Energy Attacker 3 and Resistant 1;3-5 uses the complete Major profile. His intrinsic attacks consume the wielder’s actions and Stamina, not an autonomous extra turn.",
+  "appearance": "A small blazing sun with a round grinning face, wild flame hair and heat shimmer all around him.",
+  "base_level": 16,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 16,
+  "techniques": [
+    {
+      "slug": "prometheus-solar-flare-shot",
+      "referenceId": "01a1f04f-761b-735e-849b-417018321f24",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "concussive-blast",
+      "referenceId": "019f64ad-1c3b-7878-af09-1e300e1cafe6",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "pearl-fire",
+      "referenceId": "019f1513-0487-7e98-84a4-59f4dda0b7c7",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "prometheus-heavenly-fire",
+      "referenceId": "01a1f04f-761b-735e-849b-3ce17f303342",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "active_form": "item",
+  "damage_type": "fire",
+  "description": "A miniature sun that Big Mom summons from her right hand — cheerful, eager, and on fire. Prometheus gives her the heat she does not otherwise have, and he enjoys it.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 118,
+  "weapon_form": "wounding-weapon",
+  "communicates": "speaks",
+  "skill_grants": [
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "energy-attacker",
+        "referenceId": "a9e0b842-ab36-551d-9030-87b868aa2494",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "Loud, cheerful and fiery. Shouts \"Yes, Mama!\", boasts about how hot he burns and laughs at anyone who tries to put him out.",
+  "ego_techniques": [
+    {
+      "key": "prometheus-solar-flare-shot",
+      "core": "damage",
+      "name": "Prometheus: Solar Flare Shot",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "spirit",
+      "modifiers": [
+        {
+          "key": "ranged-technique",
+          "rank": 1
+        },
+        {
+          "key": "blast-radius",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "prometheus-solar-flare-shot",
+        "referenceId": "01a1f04f-761b-735e-849b-417018321f24",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "description": "Prometheus spits a fireball that bursts over the target and everyone near it.",
+      "level_offset": 3,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 1
+    },
+    {
+      "key": "concussive-blast",
+      "core": "damage",
+      "name": "Concussive Blast",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "spirit",
+      "modifiers": [
+        {
+          "key": "blast-radius",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "concussive-blast",
+        "referenceId": "019f64ad-1c3b-7878-af09-1e300e1cafe6",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "description": "The Surprise Ball ruptures in a violent burst of concussive force. Shrapnel and pressure slam outward in a small radius — the payload everyone fears.",
+      "level_offset": 2,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 2
+    },
+    {
+      "key": "pearl-fire",
+      "core": "damage",
+      "name": "Pearl Fire",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "mind",
+      "modifiers": [
+        {
+          "key": "line-attack",
+          "rank": 1
+        },
+        {
+          "key": "blast-radius",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "pearl-fire",
+        "referenceId": "019f1513-0487-7e98-84a4-59f4dda0b7c7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 16,
+      "description": "Pearl sprays flame from vents built into his iron shields. He only unleashes this when panicked — usually the moment he sees his own blood.",
+      "level_offset": 3,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 4
+    },
+    {
+      "key": "prometheus-heavenly-fire",
+      "core": "ultimate-damage",
+      "name": "Prometheus: Heavenly Fire",
+      "limits": [],
+      "ultimate": true,
+      "attribute": "spirit",
+      "modifiers": [
+        {
+          "key": "ranged-technique",
+          "rank": 1
+        },
+        {
+          "key": "blast-radius",
+          "rank": 2
+        }
+      ],
+      "technique": {
+        "slug": "prometheus-heavenly-fire",
+        "referenceId": "01a1f04f-761b-735e-849b-3ce17f303342",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 17,
+      "description": "Prometheus grows into a small sun and falls on the battlefield in a wave of flame.",
+      "level_offset": 2,
+      "stamina_base": 4,
+      "stamina_rate": 2,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "focus",
+  "ego_flaw_grants": [],
+  "ego_personality": "Boisterous, hot-headed and loyal. A miniature sun who loves Mama, loves burning things and gets jealous whenever Zeus or Napoleon gets her attention; easily wounded in pride, but always eager to blaze.",
+  "ego_major_grants": [
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "energy-attacker",
+        "referenceId": "a9e0b842-ab36-551d-9030-87b868aa2494",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "intimidate",
+        "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "enhanced-range",
+        "referenceId": "a97eafc1-e902-5a79-9556-d4223cafe18e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "homie",
+    "animate",
+    "summoned",
+    "sentient",
+    "fire-focus"
+  ],
+  "mechanical_notes": "Campaign Ego adaptation, static level 16: Minor 16/16 SP (Energy Attacker 3,12; Resistant 1,4). Major replacement 32/32 SP (Energy Attacker 4,15; Resistant 3,8; Intimidate 1,5; Enhanced Range 2,4). It is one selected Skill enhancement, not Minor plus Major or a stack with Boost. Granted ranks merge with owned ranks; do not copy flat bonuses twice.\n\nIntrinsic unlocks: synchronization 1 — Valor Energy Strike, CP15/TL16,18 Stamina;2—Concussive Blast, CP15/TL17,19 Stamina;4—Pearl Fire numerical template, CP16/TL19,21 Stamina, described as a fire fan rather than Pearl’s shield vents;5—Valor Energy Finisher, CP19/TL19,42 Stamina, one item Ultimate per scene. The linked Attributes, opposed rolls, area and friendly-fire rules remain real. These designs have no Synchronization Limit discount; only the item unlock gate applies. The Ultimate is item access, not a personal Ultimate purchase.\n\nPrometheus’s heat and cooperation provide the method. This grants no Soru-Soru ownership, soul creation, generic fire immunity, flight for the wielder or independent initiative actor. Keep his existing loyalty and personality; possession of a record or attempted coercion does not establish willing service. Functional, unsuppressed availability and the normal Ego rules still apply.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

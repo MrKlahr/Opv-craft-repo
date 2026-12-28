@@ -1,0 +1,59 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-061f453a5462"
+  },
+  "key": "pteranodon-wing-form",
+  "core": "transformation",
+  "mode": "technique",
+  "name": "Pteranodon: Wing Form",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9a82388a-ee43-44ec-b15c-54c50d634340"
+  },
+  "effect": "Ultimate Transformation, Support Action, once per scene using an earned Ultimate slot. Restore 10 × character Level Health up to maximum; while transformed gain +1 to every Active Attribute and Physical Attacker rank 1, Tough rank 1, Fly rank 1. Grants cost 18 SP; personal Core Power must be at least 9. Duration is the scene unless ended early. It cannot be Nullified. Other Transformations do not stack Active Attribute or Skill bonuses without Consecutive Transformation.\n\nThe ordinary cosmetic/species form can exist outside combat, but these combat benefits require the paid Ultimate. It never copies an ally’s whole sheet or grants every Source catalogue Technique.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "ryu-ryu-no-mi-model-pteranodon",
+      "referenceId": "019f9f64-e39f-7609-b7ae-697cfbb15445",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 9,
+  "description": "The wings come out and the fight stops being on the ground.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The user's wings come out and the fight stops being on the ground — a full pteranodon transformation for the scene.\n\n**How to use it:** Spend your Support action and one earned Ultimate slot (once per scene). Personal Core Power at least 9.\n\n**The details:**\n- Restores up to 10 × your Level in Health.\n- While transformed, +1 to every Active Attribute, Physical Attacker rank 1, Tough rank 1, and Fly rank 1 (you can fly).\n- Lasts the whole scene unless you end it early.\n\n**Good to know:** Can't be Nullified; Transformations don't stack. Requires the Ryu Ryu no Mi, Model: Pteranodon.",
+  "source_page": 94,
+  "requirements": "Requires actual access to Ryu Ryu no Mi, Model: Pteranodon. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 9
+}

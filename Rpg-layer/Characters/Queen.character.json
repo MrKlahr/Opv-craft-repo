@@ -1,0 +1,656 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ad-6b4300dd30dd"
+  },
+  "hp": 945,
+  "name": "Queen",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "A stage big enough. He would say the science, but it is the stage.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Showmanship — cannot resist an audience; must monologue and perform mid-fight, and rages when not the centre of attention"
+    },
+    {
+      "flaw": {
+        "slug": "aggravated-wounds",
+        "referenceId": "9f388355-b74f-5c9c-a10c-daf7ab215367",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid brachiosaurus",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-brachiosaurus-queen",
+        "referenceId": "01a1e485-ad7e-73f2-aed4-ba991c0d26cc",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full brachiosaurus",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-brachiosaurus-queen",
+        "referenceId": "01a1e485-ada9-71ce-9bb2-af97fd2d95bb",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/6b1053d0-cb12-4884-b575-bab66fa3fd9b",
+    "focalPoint": {
+      "x": 0.49117647058823527,
+      "y": 0.07352941176470588
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/012c3e77-7eab-46f2-8324-8a02ef477aba"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0bda2162-9eb5-4a0f-8957-b1772f2da38d"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6a1ddacd-a4ce-4df1-81ab-4f3b1c610e5a"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/04c1960c-30cf-4df1-9b0c-d931693b27cb"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1b455cd3-d902-4cf6-8560-128ce34fde12"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6f6fb62c-0c4a-4248-96c5-2620ce6d9145"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ee57dc60-5250-4b29-b2b0-bd59a752d247"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c57fa4b1-e81c-4e46-9630-8ec4059aeb76"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1ffaa8b2-15bb-453b-aa82-de29f768945c"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8240cb9d-e0c3-4d5d-8201-c900229863b0"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/25f5f7e2-e6f7-4a24-9fa5-e0f555526ce2"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9fe5ebd6-74cb-4c17-8cab-badcd6237364"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/730e4340-f5d8-4b3c-930a-fbcbc12432a4"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/25b8c707-e188-4991-aa26-e04c76380223"
+  },
+  "level": 28,
+  "notes": "",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 1320000000,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Healing"
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 10,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 10,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "exploit-weakness",
+        "referenceId": "04377ef4-e1fe-55cd-90f7-75ab28b2a33e",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Cybernetic limbs full of weapons he built himself",
+    "Runs his laboratory like a travelling circus, with himself as the headliner",
+    "Cannot resist an audience"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 15000000,
+    "currency": "Beri"
+  },
+  "epithet": "Queen the Plague",
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "ryu-ryu-no-mi-model-brachiosaurus",
+      "referenceId": "019f9f64-e39f-7609-b7ae-6415fe8904bc",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "cyborg-body",
+      "referenceId": "01a1b667-e60f-7438-a24d-90f956f76cc2",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 256,
+  "keywords": [
+    "beast-pirates",
+    "all-star",
+    "cyborg",
+    "ryu-ryu-no-mi-brachiosaurus",
+    "ancient-zoan",
+    "mads",
+    "wano"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "beast-pirates-hide-coat",
+        "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Runs the prison camp at Udon as a travelling variety show — staged performances, starving prisoners, and an audience he demands at all hours.",
+  "appearance": "Vast and round, with a small face behind strapped-on blue-lensed sunglasses, a big cigar, a long blond braid and a drooping moustache that hangs to his chest, bare-chested in high-waisted striped overalls, his left arm mechanical. Brachiosaurus form is a long-necked wrecking machine. Dances constantly and badly.",
+  "attributes": {
+    "guts": 35,
+    "mind": 19,
+    "spirit": 18,
+    "agility": 14,
+    "strength": 20
+  },
+  "background": "A Wano-born scientist who worked at MADS with Vegapunk and Vinsmoke Judge before the Government shut it down. Kaido gave him a laboratory, a prison full of subjects, and no oversight whatsoever, and he has been happy ever since.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "brachiosaurus-beast-form",
+        "referenceId": "019f9f64-e39f-7609-b7ab-516c7dc0e3a0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "brachiosaurus-wrecking-neck",
+        "referenceId": "019f9f64-e39f-7609-b7ab-56ad70b262f2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brachiosaurus-hybrid-form",
+        "referenceId": "d3931958-e819-56db-b032-0b9b2c2af754",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "queen-brachio-bomber",
+        "referenceId": "01a1ea50-2d2e-7490-8239-267fe1dbfdc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "queen-plague-rounds",
+        "referenceId": "01a1ea50-2d2e-7490-8239-2b70a6bff29c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 4
+    },
+    {
+      "technique": {
+        "slug": "queen-rocket-arm-knockout",
+        "referenceId": "01a1f413-193c-775b-8f06-765b56d88f9e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "All-Star of the Beast Pirates, former member of MADS alongside Vegapunk and Judge, and the reason Kaido has a bioweapon programme at all. Queen runs Udon's prison camp as a variety show, builds his own cybernetics, and treats every cruelty as entertainment.",
+  "factionTies": [
+    {
+      "slug": "beast-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Loud, vain, and genuinely funny, which makes the cruelty land worse. He treats atrocity as content. Furious the instant he is not the centre of attention.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "legend",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "speech_manner": "Loud, vain and funny on purpose. Emcees his own cruelty with songs, dance steps and catchphrases, laughing 'Muhahaha!'. Snaps into fury the instant the spotlight leaves him.",
+  "primaryFaction": {
+    "slug": "beast-pirates",
+    "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+    "fileTypeSlug": "faction"
+  },
+  "equipment_effect": {
+    "source_key": "019fb390-3eea-7614-a509-5007dc38506b",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "beast-pirates-hide-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "relationships": [
+    {
+      "bond": "Captain and All-Star",
+      "fear": 3,
+      "trust": 4,
+      "person": {
+        "slug": "kaido",
+        "referenceId": "019f9f64-e39f-7609-b7ad-086fbdd2a36d",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Queen serves Kaido with gusto and fears his temper more than he admits.",
+      "history": [
+        "He has run Kaido's weapons, plagues and prison works for years."
+      ],
+      "respect": 5,
+      "affection": 2,
+      "obligation": 4,
+      "name": "Kaido"
+    },
+    {
+      "bond": "Fellow All-Stars who cannot stand each other",
+      "fear": 1,
+      "trust": 2,
+      "person": {
+        "slug": "king",
+        "referenceId": "019f9f64-e39f-7609-b7ad-1e710eeba4f5",
+        "fileTypeSlug": "character"
+      },
+      "status": "strained",
+      "current": "Queen wants King's seat and loses every argument with him.",
+      "history": [
+        "They have traded insults across Kaido's table for decades."
+      ],
+      "respect": 3,
+      "affection": -3,
+      "obligation": 1,
+      "name": "King"
+    },
+    {
+      "bond": "Old colleagues turned rivals",
+      "fear": 0,
+      "trust": -2,
+      "person": {
+        "slug": "judge",
+        "referenceId": "019f9f64-e39f-7609-b7ad-c6c4b48cd78e",
+        "fileTypeSlug": "character"
+      },
+      "status": "hostile",
+      "current": "Queen sneers at Judge's science and means to prove his own is better.",
+      "history": [
+        "Both worked in Vegapunk's MADS research team before going their own ways."
+      ],
+      "respect": 2,
+      "affection": -3,
+      "obligation": 0,
+      "name": "Judge"
+    }
+  ],
+  "conversion_notes": "",
+  "condition_note": "Vain, boisterous and in perfect health by his own expensive design.",
+  "profile": {
+    "origin": "Wano — formerly of MADS",
+    "heightCm": 610,
+    "weightKg": 480,
+    "birth_year": 1461
+  },
+  "equipped": {
+    "offhand": null,
+    "worn": {
+      "slug": "beast-pirates-hide-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "ryu-ryu-no-mi-model-brachiosaurus",
+        "referenceId": "019f9f64-e39f-7609-b7ae-6415fe8904bc",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 28: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 28: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "cyborg-body",
+        "referenceId": "01a1b667-e60f-7438-a24d-90f956f76cc2",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 28: tier 3), 3 Dec 2026."
+    }
+  ],
+  "own_kit": [
+    {
+      "kind": "element",
+      "key": "fire",
+      "why": "Held before Day 1.",
+      "day": ""
+    },
+    {
+      "kind": "element",
+      "key": "poison",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "fuel-dependency",
+        "referenceId": "01a1a1b7-246e-777c-8d8f-02fe1338bc0f",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "hardened-body",
+        "referenceId": "01a1a868-28bf-7acc-94e7-443e773bf414",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1ldjtz7.37"
+  }
+}

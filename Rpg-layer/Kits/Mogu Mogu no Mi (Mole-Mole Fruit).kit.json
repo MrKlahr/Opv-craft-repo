@@ -1,0 +1,132 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec3-2370-75c8-a4c4-5925e6992618",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Mogu Mogu no Mi (Mole-Mole Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9c95917c-2e7b-4c58-af2a-cf17cff1a055"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "mole-claw-moleton-kop",
+      "referenceId": "019f33b3-6428-7134-9d95-0faae39afe90",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "tunnel-burrow",
+      "referenceId": "019f33b3-681c-788c-aa84-5ae91ec16a8d",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Mogu Mogu no Mi (Mole-Mole Fruit) — Paramecia-type. User gains mole-like abilities: can burrow through earth and rock at high speed, has sharp claws for digging and slashing, and can sense vibrations in the ground to track targets.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The mole thrives in earth and rock and is thrown off by open air: it can neither dig nor track the same on clean surfaces, and a body caught climbing is no ambusher at all.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Win a fight fought through the ground — a battle decided by where you chose to surface.",
+      "unlocks": "Skill Practiced Flow (Tunnels Save Breath)"
+    },
+    {
+      "tier": 3,
+      "earns": "Open a tunnel network under a battlefield and fight it on your own routes.",
+      "unlocks": "Skill Teleportation"
+    },
+    {
+      "tier": 4,
+      "earns": "Bring down a foe who trained for the surface and never the shaking ground beneath it.",
+      "unlocks": "Skill Deeper Power (Mole Claw)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — let the deep claim the field for the mole.",
+      "unlocks": "Skill Awakening (Mogu Mogu)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Eruption Pounce"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Eruption Pounce"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Tunnels Save Breath",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "teleportation",
+        "referenceId": "7b22a7e8-d5a8-5dc2-ad59-690f34250e13",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Mole Claw",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Mogu Mogu",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_damage_types": [
+    "earth"
+  ]
+}

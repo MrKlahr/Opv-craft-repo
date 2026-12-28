@@ -1,0 +1,68 @@
+{
+  "$craft": {
+    "referenceId": "01a27a72-54b0-750a-8433-3197805987d4"
+  },
+  "name": "[EB] 4 - Koby joins the Marines",
+  "saga": "east-blue",
+  "causes": [
+    {
+      "status": "intact",
+      "evidence": "Check the live character files, commitments, whereabouts and actual offer and acceptance.",
+      "condition": "Koby is free of Alvida and chooses to request enlistment."
+    },
+    {
+      "status": "intact",
+      "evidence": "Check the live character files, commitments, whereabouts and actual offer and acceptance.",
+      "condition": "Koby reaches an operating Marine post and an officer with authority accepts him."
+    },
+    {
+      "status": "intact",
+      "evidence": "Check the live character files, commitments, whereabouts and actual offer and acceptance.",
+      "condition": "A wish to serve, an old roster entry or another person's departure is insufficient."
+    }
+  ],
+  "status": "scheduled",
+  "subject": {
+    "slug": "koby",
+    "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+    "fileTypeSlug": "character"
+  },
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "authority": "canon",
+  "start_day": 4,
+  "event_role": "scheduled-world",
+  "description": "Check whether Koby has chosen this affiliation.",
+  "schedule_type": "one_time",
+  "world_changes": [
+    {
+      "change": "joins_faction",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "primary": true,
+      "character": {
+        "slug": "koby",
+        "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+        "fileTypeSlug": "character"
+      }
+    }
+  ],
+  "authoring_notes": "",
+  "next_occurrence": 4,
+  "resolution_notes": "Away from the player it happens on its day once the event before it has happened. With the player, or when play changed the people or that event, Do First asks for a ruling. Another crew, a gift or no invitation from the player does not settle it.",
+  "requires": [
+    {
+      "slug": "eb-3-morgan-arc-luffy-and-zoro-vs-morgan",
+      "referenceId": "019f8b77-f872-7110-96b2-20af7b528745",
+      "fileTypeSlug": "world-event"
+    }
+  ]
+}

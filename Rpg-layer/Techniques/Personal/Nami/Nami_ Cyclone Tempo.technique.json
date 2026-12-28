@@ -1,0 +1,65 @@
+{
+  "$craft": {
+    "referenceId": "01a20af3-f795-74ad-93d9-3d8a09685d4f"
+  },
+  "key": "nami-cyclone-tempo",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Nami: Cyclone Tempo",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/447af744-6d95-41ad-8f35-750af7e56cd4",
+    "generation": {
+      "prompt": "Dynamic anime action illustration of Nami executing Cyclone Tempo: she whips a segmented Clima-Tact into a spinning cross and hurls it, the staff suspended mid-flight as its rotating pieces generate a compact, door-shaped blast of wind that bowls an armored foe off their feet. Show Nami in a sharp, athletic throwing pose in the left foreground, one hand extended as the weapon curves back toward her; the foreshortened staff and spiraling gust dominate the frame. Tight wind arcs, torn fabric, dust, and scattered debris convey the impact, with no literal door or firearm. Pitch-black and charcoal void, explosive sumi-e brush splatter and jagged kinetic shockwaves, accented by glacial cyan wind highlights. Premium modern pirate-adventure anime, bold controlled black ink, rich cel-shading, dramatic chiaroscuro, restrained painted transitions, tactile matte materials, crisp silhouette, vivid motion and high-contrast finish. no text, no labels, no watermarks",
+      "status": "success",
+      "finishedAt": "2026-11-24T22:08:38.041Z"
+    }
+  },
+  "owner": {
+    "slug": "nami",
+    "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Use one Attack Action. Oppose d10 + Dexterity with the defender's matching Active Attribute or a legal defensive substitution. On a hit deal 15 + 5*Core Power + Agility Attack as wind damage, reduced by Defense, and the target is knocked Prone. A ranged attack.\n\nThe Core Power comes from the Clima-Tact. Pay the Stamina once per use, including misses.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1
+    }
+  ],
+  "source": {
+    "slug": "nami-clima-tact",
+    "referenceId": "019fbf28-3f2b-7353-9b44-8ed77f189a70",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "nami-clima-tact",
+      "referenceId": "019fbf28-3f2b-7353-9b44-8ed77f189a70",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "wind",
+  "description": "Nami snaps the Clima-Tact into a cross and hurls it. The spinning pieces whip up a tight gust that slams into a foe like a thrown door, then the staff arcs back to her hand.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Nami throws the Clima-Tact as a spinning cross and the gust it makes bowls a foe over.\n\n**How to use it:** Spend your Attack action and pay Stamina. It reaches foes at short range.\n\n**The details:**\n- Wind damage, reduced by Defense.\n- A hit knocks the target Prone.\n- Only while she wields the Clima-Tact.\n",
+  "requirements": "Only while Nami wields the Clima-Tact: the staff gives her this Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon Clima-Tact Tempo (24 Nov 2026). Granted by the Clima-Tact item through wielder_techniques: never on Nami's own techniques list, no Technique Points.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,255 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ad-f1fee7d251f7"
+  },
+  "boss": {
+    "slug": "kid",
+    "referenceId": "019f9f64-e39f-7609-b7ac-cefcb2ef19ca",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Be Pirate King, and make the Emperors say the name out loud first.",
+  "name": "Kid Pirates",
+  "seat": null,
+  "goals": [
+    {
+      "goal": "Be Pirate King, and make the Emperors say the name out loud first.",
+      "status": "active",
+      "priority": "primary"
+    },
+    {
+      "goal": "Beat a Supernova rival publicly",
+      "status": "active",
+      "priority": "normal"
+    },
+    {
+      "goal": "Find enough scrap metal to matter before the next fight",
+      "status": "active",
+      "priority": "normal"
+    },
+    {
+      "goal": "Get an Emperor to acknowledge the crew exists",
+      "status": "active",
+      "priority": "normal"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b114846a-d6d6-47a4-b84b-95c2e181e30c"
+  },
+  "notes": "AUDIT 2026-07-30 (second pass).\n\nKILLER IS `logistics` HERE, overriding the `face` on his file. Two things were wrong at once and they cancelled each other out. Economic income was ZERO while Scrap Assembly costs 10 economic — and at the same time his `face` role was generating 8 political THIS CREW CAN NEVER SPEND, because their hand is Raze The Port, Challenge and Scrap Assembly and not one of the three costs a single point of political. The roster was funding a column with no cards and starving the column that had one.\n\nWHY HIM AND NOT KID. I nearly moved Kid instead — Scrap Assembly reads \"strip a location of metal: KID gains +10 military there\", so the captain is visibly the one doing it. But that card is a CONVERSION: it spends the crew’s economy to buy Kid military on the spot. Kid is what the money is spent ON, not where it comes from. Killer is the first mate, and a first mate is a quartermaster — he runs the scavenging, the hauling and the supply while the captain fights. It is also the only reading under which Kid keeps the 8 military this crew obviously needs.\n\nHIS OWN TRAIT SURVIVES THE CHANGE. \"The only person who can talk Kid down\" is what earned him `face`, and it is why I left this role alone on the first pass. Read again, it does not describe diplomacy — it describes the level head on a crew of four, which is the same person who counts the supplies. Nothing about the character changed; only which column the engine bills him to.\n\nROSTER IS FOUR AND THAT IS THE COMPLETE CANONICAL CREW at this point in the story — Kid, Killer, Heat, Wire. No fifth member was invented to pad a column.",
+  "ships": [
+    {
+      "slug": "victoria-punk",
+      "referenceId": "019fa38e-eb8c-77cf-b1e6-0c71348952c5",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "New World"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "kid",
+        "referenceId": "019f9f64-e39f-7609-b7ac-cefcb2ef19ca",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Captain"
+    },
+    {
+      "member": {
+        "slug": "killer",
+        "referenceId": "019f9f64-e39f-7609-b7ad-159637cc9dea",
+        "fileTypeSlug": "character"
+      },
+      "codename": "First Mate"
+    },
+    {
+      "member": {
+        "slug": "heat",
+        "referenceId": "019f9f64-e39f-7609-b7ac-e7edc42ab675",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Combatant"
+    },
+    {
+      "member": {
+        "slug": "wire",
+        "referenceId": "019f9f64-e39f-7609-b7ad-d2766de1a9d2",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Combatant"
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "part_of": null,
+  "purpose": "Be Pirate King, and make the Emperors say the name out loud first.",
+  "flagship": {
+    "slug": "victoria-punk",
+    "referenceId": "019fa38e-eb8c-77cf-b1e6-0c71348952c5",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "kid-pirate-crewman",
+      "referenceId": "019fae9e-2dc2-7676-be7e-73e82f7573d6",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "Very little, deliberately. Kid does not gather intelligence. What the crew does know is which ports have shipyards, foundries and armouries, because that is where Kid can fight at full strength.",
+  "locations": [],
+  "prisoners": [],
+  "relations": [
+    {
+      "note": "Kid sinks their ships and burns their ports; the civilian casualties are why his head is worth more than any rookie's. The Marines want this crew at the bottom of the sea.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Four thrones sit between Kid and Pirate King. He wants their names said out loud before he takes them.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "four-emperors",
+        "referenceId": "019f3878-ff08-71c8-8e99-bc3bac11fd5d",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A fellow rookie with a submarine and a plan. Kid has not decided whether Law is a rival or the only one of them worth watching.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "heart-pirates",
+        "referenceId": "019f9f64-e39f-7609-b7ad-ecdd8f620bb6",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The card-reader talks to no one and loses to no one. Kid respects nerve more than caution, and Hawkins has both.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "hawkins-pirates",
+        "referenceId": "019fb48a-73f1-72dc-a7de-9dcce049148e",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A loud-mouthed rookie who eats like a navy mess. Kid does not understand her and does not care to.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "bonney-pirates",
+        "referenceId": "019fb48a-73f1-72dc-a7de-8d6dbf33eb3f",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The musician sells word of Kid's movements to anyone with coin. One day Kid will break that trade over Apoo's head.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "on-air-pirates",
+        "referenceId": "019fb48a-73f1-72dc-a7de-aa4914b1dc7a",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A mafia Don playing pirate. Kid cannot stand a man who treats the sea like a ledger.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "fire-tank-pirates",
+        "referenceId": "019fb48a-73f1-72dc-a7de-9b753aa94a4c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A monk from the sky who laughs when he is hit. Kid filed that under 'interesting' and moved on.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "fallen-monk-pirates",
+        "referenceId": "019fb48a-73f1-72dc-a7de-940ad79b2e3c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A boy in a straw hat setting out in a dinghy. Nobody in the New World has heard of him.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Kid captains by being the loudest and strongest. Killer runs everything else and is quietly deferred to by Wire and Heat in an emergency, which Kid has never noticed.",
+  "reputation": "The rookie everyone has heard of for the wrong reasons. Marines treat a Kid Pirates sighting as a civilian evacuation problem rather than a combat one.",
+  "description": "The loudest and most destructive of the Supernova crews, and the one with the highest bounty. The Kid Pirates sink Marine ships, raze ports, and leave survivors purely by accident — the civilian casualties on Kid's record are why his bounty outstrips every other rookie's. The crew is genuinely devoted to him, which surprises everyone who meets them.",
+  "threatLevel": "Escalating",
+  "currentGoals": [
+    "Beat a Supernova rival publicly",
+    "Find enough scrap metal to matter before the next fight",
+    "Get an Emperor to acknowledge the crew exists"
+  ],
+  "threat_level": "Escalating",
+  "whatTheyKnow": "Very little, deliberately. Kid does not gather intelligence. What the crew does know is which ports have shipyards, foundries and armouries, because that is where Kid can fight at full strength.",
+  "authoring_notes": "",
+  "outsider_posture": "Aggressively competitive toward rival crews. Kid is more likely to answer a challenge with a public brawl, humiliation, or rivalry than immediate execution; strength and nerve can turn hostility into grudging respect.",
+  "publicReputation": "The rookie everyone has heard of for the wrong reasons. Marines treat a Kid Pirates sighting as a civilian evacuation problem rather than a combat one.",
+  "posture_to_player": "Aggressively competitive. Kid treats a rival crew as something to beat in public, not to kill — a party that crosses him gets a brawl and can end up grudgingly allied.",
+  "formation_condition": "",
+  "leadershipStructure": "Kid captains by being the loudest and strongest. Killer runs everything else and is quietly deferred to by Wire and Heat in an emergency, which Kid has never noticed.",
+  "resource_beri": 400000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "019fb3a7-d575-77a2-a0f8-e4d51272824c",
+        "fileTypeSlug": "equipment",
+        "slug": "cutlass"
+      },
+      "quantity": 3
+    },
+    {
+      "item": {
+        "referenceId": "019f0e41-c305-7454-9e30-fd84789e545f",
+        "fileTypeSlug": "equipment",
+        "slug": "flintlock-pistol"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "referenceId": "019f0e41-cf89-7924-b123-3558aef0a489",
+        "fileTypeSlug": "equipment",
+        "slug": "lead-balls-pouch"
+      },
+      "quantity": 3
+    },
+    {
+      "item": {
+        "referenceId": "019f0cd1-bd15-7584-8866-4a7d2d11b49f",
+        "fileTypeSlug": "equipment",
+        "slug": "rum-bottles-6"
+      },
+      "quantity": 2
+    }
+  ]
+}

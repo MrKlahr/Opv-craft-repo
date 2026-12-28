@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019fae94-624e-70ef-89e7-afafcdd3efc7"
+  },
+  "key": "kuri-kuri-scalding-spray",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Kuri Kuri: Scalding Spray",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/39950cbe-be20-4949-a0b5-97a901ed0f09"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "kuri-kuri-no-mi-cream-cream-fruit",
+      "referenceId": "019fae94-624e-70ef-89e8-1ef5a34d8e94",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "fire",
+  "description": "Straight from the pan, at pressure.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Straight from the pan, at pressure — you blast a roiling line of scalding-hot cream that scorches everyone in a strip ahead of you.\n\n**How to use it:** Spend your Attack action and 9 Stamina.\n\n**The details:**\n- It covers a line 4 squares long from you, plus a 1-square splash around that line.\n- Everyone in the area (allies included) gets hit and defends. Flying targets can be caught.\n- Roll d10 + Aura (Spirit); you win ties.\n- Each hit deals 35 + your Spirit attack score damage, minus the target's Resistance (their energy toughness).\n\n**Good to know:** Your allies in the spray line get scalded too, so aim carefully. Pay the Stamina even if targets dodge.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Kuri Kuri no Mi (Cream-Cream Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

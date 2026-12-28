@@ -1,0 +1,249 @@
+{
+  "$craft": {
+    "referenceId": "5e7bee6e-d12f-516c-b118-9e54f13ca31e"
+  },
+  "name": "Mr. 3 Spoils The Giants' Duel",
+  "hooks": [
+    {
+      "hook": "Something huge is walking through the jungle: the ground shakes in a steady rhythm and trees lean out of its way.",
+      "source": "Development 1",
+      "available": false,
+      "availability_condition": "A ship anchors at Little Garden."
+    },
+    {
+      "hook": "The volcano at the island's heart smokes; when it erupts, two war cries answer from opposite ends of the island.",
+      "source": "The duel",
+      "available": false,
+      "availability_condition": "The crew is on or near the island when the volcano erupts."
+    },
+    {
+      "hook": "In a clearing stands a small tidy house made entirely of white wax, with a table laid for tea.",
+      "source": "Development 4",
+      "available": false,
+      "availability_condition": "Someone goes into the deep jungle away from the giants' camps."
+    },
+    {
+      "hook": "Someone who walked the jungle is flushed and unsteady a day later, with a small bite mark on the skin.",
+      "source": "The island's sickness",
+      "available": false,
+      "availability_condition": "A character was bitten in play: a failed Challenge in the deep jungle, or a wound left untreated."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4e05aaab-30c5-48c2-b08d-0a740f5bad40",
+    "focalPoint": {
+      "x": 0.8324202550699735,
+      "y": 0.07517482517482517
+    }
+  },
+  "scale": "adventure",
+  "truth": "GM-ONLY.\n\n1. ORIGIN (a hundred years before Day 1): Dorry the Blue Ogre and Brogy the Red Ogre, the two captains of the Giant Warrior Pirates of Elbaf, quarrelled over a hunt. By Elbaf's custom two warriors who cannot settle a quarrel fight until their god lets the one in the right live. They have fought one bout every time the central volcano erupts, more than seventy-three thousand of them, every one a draw. Neither remembers the cause. They eat apart, each in his own camp, and are the closest of friends.\n2. BASELINE, Day 1: the island is prehistoric: dinosaurs, sabre-toothed cats, giant insects, and sicknesses the rest of the world has forgotten (one tick's bite gives a fever that kills in about five days without a doctor). A Log Pose needs a full year to set here. The quick ways off are an Eternal Pose, or the giants' own send-off.\n3. THE HIDDEN POST: Mr. 3 (Galdino) and Miss Goldenweek (Marianne) keep a house of wax in the jungle as a Baroque Works post. Mr. 3 knows the giants' old bounties, a hundred million each, were never withdrawn, and wants both without ever facing a giant. He needs one bout to be unfair, and he has had no way to get anything past a giant's guard, until visitors arrive and share food and drink with them.\n4. THE SPOILING: an explosive goes into drink or meat that visitors pass to a giant. It goes off inside him at his next meal. He suspects his guests or his rival, and answers the volcano anyway, because the duel matters more than his life. A slick of wax under his foot does the rest. The other giant wins for the first time in a hundred years and weeps, and is pinned through hands and feet with wax when he learns why.\n5. THE CANDLE SERVICE: Mr. 3 sets captives on a great wax cake whose candles rain wax until they are statues. Miss Goldenweek's painted symbols hold the will: a mark someone stands on or wears works on them until it is smeared, covered or they are moved off it. Mr. 3's wax is as hard as steel and melts in fire.\n6. THE LINE TO MR. 0: a Den Den Mushi in the wax house takes Mr. 0's call for Mr. 3's report on the princess and her escort. The Unluckies bring Mr. 3 an Eternal Pose to Alabasta as his way home once the job is done. If Mr. 5 and Miss Valentine survived Whisky Peak they arrive here in disgrace, and the explosive is Mr. 5's work.\n7. WHAT EACH SIDE WANTS: Dorry and Brogy want an honest bout, for ever. Mr. 3 wants two hundred million and Mr. 0's favour. Miss Goldenweek wants her tea and as little effort as possible. Mr. 0 wants to hear that the princess and everyone who heard his name are dead.\n8. IF NOBODY INTERFERES: with no visitors the duel goes on as it has and Mr. 3 keeps waiting. With visitors who share a drink and leave, one giant is killed or crippled, the other is taken, and Mr. 3 claims both heads.\n9. NEVER DECIDED: whether the wounded giant lives (a century of bouts has blunted both their weapons, which can save him), whether the trick is exposed before the bout, what Mr. 0 is told on the call, who holds the Eternal Pose at the end, and who is bitten.",
+  "actors": [
+    {
+      "goal": "Fight his friend honestly every time the volcano calls, until Elbaf's god decides.",
+      "actor": {
+        "slug": "dorry",
+        "referenceId": "019f34ee-0867-747c-a022-5cd7d6d23cb4",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Every habit of Brogy's axe, and this island's beasts. Nothing of Baroque Works.",
+      "limit": "He will fight wounded rather than miss a bout, and he cannot see small people hiding.",
+      "assumes": "Nobody would dishonour a duel.",
+      "current_plan": "Hunt, feast, welcome any guest loudly, answer the volcano."
+    },
+    {
+      "goal": "The same, from the other camp.",
+      "actor": {
+        "slug": "brogy",
+        "referenceId": "019f34ee-4553-7570-85b5-b8c5403e5f6a",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Every habit of Dorry's sword.",
+      "limit": "A victory he did not earn would break his heart; told the truth, he turns on whoever spoiled it.",
+      "assumes": "A win, when it comes, will be a clean one.",
+      "current_plan": "Hunt, feast, laugh, answer the volcano."
+    },
+    {
+      "goal": "Collect both giants' bounties and deliver the princess's death to Mr. 0, without risk to himself.",
+      "actor": {
+        "slug": "mr-3",
+        "referenceId": "019f33b0-5143-7910-a49a-9b3bfd730873",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The giants' routine after long watching, the bounties, and whatever orders have reached him about the princess.",
+      "limit": "He flees a straight fight, and fire undoes all his work.",
+      "assumes": "Planning beats strength, and nobody finds a house the colour of the mist.",
+      "current_plan": "Spoil one bout through the visitors' gift, pin the winner, then take the visitors one or two at a time for the Candle Service."
+    },
+    {
+      "goal": "Do what the plan needs and get back to her tea.",
+      "actor": {
+        "slug": "miss-goldenweek",
+        "referenceId": "019f33b1-a119-7c84-ab8f-948fa21efa84",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Mr. 3's plan and how each of her colours takes hold.",
+      "limit": "She has no strength of her own and gives up when the paint is ruined.",
+      "assumes": "Someone else will do the running.",
+      "current_plan": "Paint the marks that hold the captives; paint more when one breaks."
+    },
+    {
+      "goal": "Wipe out the failure at Whisky Peak.",
+      "actor": {
+        "slug": "mr-5",
+        "referenceId": "019f33b1-0882-7d58-bca7-fd380a4e7c25",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The crew's faces and that the princess is with them, if he fought them there.",
+      "limit": "He is already beaten once and Mr. 3 treats him as expendable.",
+      "assumes": "An explosive nobody sees is better than a fight.",
+      "current_plan": "Report to Mr. 3, plant the explosive, shoot from cover."
+    }
+  ],
+  "places": [
+    {
+      "slug": "little-garden",
+      "referenceId": "019ec254-be21-714c-a072-dbcdc514469c",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "dormant",
+  "premise": "Little Garden is a prehistoric island where two giants have fought the same duel for a hundred years, one bout each time the volcano erupts. A Log Pose needs a year to set here.",
+  "purpose": "mixed",
+  "factions": [
+    {
+      "slug": "giant-warrior-pirates",
+      "referenceId": "019f34ee-ce3c-7a84-8d00-bc82cc8562d3",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "baroque-works",
+      "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Canon place in the story: [PAR] 44 (Arrival at Little Garden, Dorry and Brogy's duel, Baroque Works intervention) and [PAR] 46 (Departure for Drum Island). Canon is a clock, not a script: every step needs its own cause.\n\nTHE GIANTS ARE NOT OPPONENTS. They are Level 14 with a giant's size: a new crew cannot beat one, and the story never asks them to. They are hosts, a bond to win, and the people being wronged.\n\nSTATS: Tyrannosaurus Rex and Giant Jungle Mantis (Monsters) for the island; Baroque Works Agent for any hired hands. Mr. 3 and Miss Goldenweek have Character files (Galdino, Marianne).\n\nTHE CANDLE SERVICE AS A CLOCK: run it as a Challenge Meter for whoever is free; each failed round the captives stiffen further.\n\nLEAVING: with no Eternal Pose, grateful giants point the crew's bow at the next island and tell them to sail straight ahead whatever rises in front of them; what rises is a sea beast big enough to swallow islands, and the two giants cut it open from the shore. Run Sail with guide local_guide and destination Drum Island: the giants' bearing replaces the unset Log Pose. Without the giants' friendship the crew needs the Pose from the wax house, or a year.\n\nTHE FEVER leads to Drum Island: only a doctor cures it, and the nearest are there (Wapol Comes Back For Drum).\n\nCHAIN: backer Crocodile (Mr. 0); middlemen the Unluckies; planner Mr. 3; enforcers Miss Goldenweek, and Mr. 5 and Miss Valentine if they lived; victims Dorry and Brogy; witness whoever answers the Den Den Mushi. Sister Adventures: A Hundred Bounty Hunters At Whisky Peak (the island before) and The Drought Crocodile Sells.",
+  "characters": [
+    {
+      "slug": "dorry",
+      "referenceId": "019f34ee-0867-747c-a022-5cd7d6d23cb4",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "brogy",
+      "referenceId": "019f34ee-4553-7570-85b5-b8c5403e5f6a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-3",
+      "referenceId": "019f33b0-5143-7910-a49a-9b3bfd730873",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-goldenweek",
+      "referenceId": "019f33b1-a119-7c84-ab8f-948fa21efa84",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-5",
+      "referenceId": "019f33b1-0882-7d58-bca7-fd380a4e7c25",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-valentine",
+      "referenceId": "019f33b0-d82d-77e4-838e-1f7ba5705cdd",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-wednesday",
+      "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "hidden",
+  "description": "Two giants, one hundred years, one honest quarrel, and a man made of wax who has worked out how to cheat it.",
+  "related_arc": {
+    "slug": "paradise-the-princess-and-mr-0",
+    "referenceId": "f30aea60-3a39-5125-8523-6286d6357c3e",
+    "fileTypeSlug": "arc"
+  },
+  "source_kind": "authored",
+  "canon_events": [
+    {
+      "slug": "par-44-arrival-at-little-garden",
+      "referenceId": "019f8b7c-8ca0-786c-86f4-b4a61bcfa6c6",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-44-dorry-and-brogys-duel",
+      "referenceId": "019f8b7c-8c89-7f18-9d24-7c07348abb22",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-44-baroque-works-intervention",
+      "referenceId": "019f8b7c-8caa-7270-a5f9-ec893eb6b899",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-46-departure-for-drum-island",
+      "referenceId": "019f8b7c-8cc7-714c-b741-987762b71e27",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Record each giant's real state: unhurt, wounded, pinned or dead. Neither dies without a played cause.",
+    "The hundred-year draw ends only if a bout is really decided; a spoiled bout counts for nothing once both know.",
+    "Record what Mr. 0 was told on the call. A report he believes changes what Baroque Works sends next.",
+    "A fever from the island is cured only by a doctor.",
+    "Friends of these two are friends of Elbaf: write the debt on the Giant Warrior Pirates Faction."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "dorry",
+        "referenceId": "019f34ee-0867-747c-a022-5cd7d6d23cb4",
+        "fileTypeSlug": "character"
+      },
+      "action": "A giant finds the newcomers, laughs, and asks them to eat at his camp; the other finds whoever stayed with the ship.",
+      "status": "prepared",
+      "condition": "Visitors land and make noise, smoke or a kill on the island.",
+      "consequence": "The crew can learn the duel, Elbaf's custom and that the Log Pose needs a year. Sharing food and drink with a giant is what gives Mr. 3 his opening."
+    },
+    {
+      "actor": {
+        "slug": "mr-3",
+        "referenceId": "019f33b0-5143-7910-a49a-9b3bfd730873",
+        "fileTypeSlug": "character"
+      },
+      "action": "An explosive is slipped into a gift for a giant, and wax is laid where he will plant his foot.",
+      "status": "prepared",
+      "condition": "Visitors have given or are about to give a giant food or drink, and one of Mr. 3's people can reach it unseen.",
+      "consequence": "It goes off at the giant's next meal. He suspects his guests or his rival, fights anyway when the volcano erupts, and falls. The winner mourns, then is pinned with wax."
+    },
+    {
+      "actor": {
+        "slug": "mr-3",
+        "referenceId": "019f33b0-5143-7910-a49a-9b3bfd730873",
+        "fileTypeSlug": "character"
+      },
+      "action": "Mr. 3 and Miss Goldenweek take the visitors one or two at a time and set them on the Candle Service.",
+      "status": "prepared",
+      "condition": "Crew members are apart in the jungle, or come to the fallen giant, while Mr. 3 is free to act.",
+      "consequence": "Captives stiffen into wax as the candles burn: a clock for whoever is still free. Fire melts the wax; paint that is smeared or covered loses its hold."
+    },
+    {
+      "actor": {
+        "slug": "mr-3",
+        "referenceId": "019f33b0-5143-7910-a49a-9b3bfd730873",
+        "fileTypeSlug": "character"
+      },
+      "action": "Mr. 3 claims both giants' heads and reports the princess's escort dead or fled.",
+      "status": "prepared",
+      "condition": "The crew leaves or hides without exposing the trick.",
+      "consequence": "The Giant Warrior Pirates lose both captains and Elbaf hears of it in time. Mr. 0 stops hunting the crew only if he believes the report."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1
+}

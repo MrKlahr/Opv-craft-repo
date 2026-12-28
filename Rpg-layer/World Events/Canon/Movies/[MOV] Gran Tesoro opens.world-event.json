@@ -1,0 +1,49 @@
+{
+  "$craft": {
+    "referenceId": "019fb900-4958-722c-abfb-26a3562cc6c6",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[MOV] Gran Tesoro opens",
+  "saga": "movies",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e894aae0-489a-4c8e-a32d-557d0bc22296"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "The Gran Tesoro faction becomes active and the floating city opens for business."
+    },
+    {
+      "kind": "world_condition",
+      "text": "Gran Tesoro is recognized, lit, and taking money; there is no night there."
+    }
+  ],
+  "subject": {
+    "slug": "tesoro",
+    "referenceId": "019fb900-4957-76c0-be0d-64bf578d4a94",
+    "fileTypeSlug": "character"
+  },
+  "authority": "canon",
+  "start_day": 320,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): FILM MATERIAL. Placed on a far day deliberately — the exact date is invented, the EVENT is not. Move it to where your campaign wants it; what matters is that a formation event exists at all, so the faction has a way to become real other than a GM deciding it has.",
+  "description": "The floating city is recognised and opens for business.",
+  "predecessor": null,
+  "source_notes": "Original story (canon, not this game): FILM MATERIAL. Placed on a far day deliberately — the exact date is invented, the EVENT is not. Move it to where your campaign wants it; what matters is that a formation event exists at all, so the faction has a way to become real other than a GM deciding it has.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 320,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "factions": [
+    {
+      "slug": "gran-tesoro-government",
+      "referenceId": "019fb900-4958-722c-abfb-0f360c88ef13",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "headline": "The floating city of Gran Tesoro opened for business"
+}

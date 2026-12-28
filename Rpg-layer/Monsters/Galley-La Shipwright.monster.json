@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-5885fae6787f"
+  },
+  "name": "Galley-La Shipwright",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2c410bf4-b9ac-4f38-9499-40a9edd60a5c"
+  },
+  "level": 6,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights with tools and leverage rather than weapons. Protects the docks and the work above all.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "galley-la-shipwright-timber-haul-swing",
+        "referenceId": "01a1f047-603f-77a8-a5ce-83e68fe88289",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A master shipwright of Water 7's finest company — and a foreman used to hauling timber that weighs more than he does.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "water-7",
+      "referenceId": "019ec250-5c8d-7e90-a921-e89e32bef5d1",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fc-5d242160f65a"
+  },
+  "key": "buki-buki-scythe-sweep",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Buki Buki: Scythe Sweep",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1d3aabfb-2aeb-4eae-951e-cab1c4b25e82"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "buki-buki-no-mi-arms-arms-fruit",
+      "referenceId": "019fa4e3-a7a3-74b1-88fd-227d4111f539",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "slash",
+  "description": "The arm lengthens into a scythe and takes the whole front rank in one pass.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Your arm lengthens into a scythe and cuts a sweep through the whole front rank — a wide horizontal slash.\n\n**How to use it:** Spend your Attack for the turn and 9 Stamina. It hits a line 4 squares from you plus a 1-square splash around that line.\n\n**The details:**\n- Roll d10 + Aura (Spirit) vs each target's defense. Damage: 35 + your Spirit attack score, minus Resistance. Min 0.\n- Allies in the line and splash are caught too.\n\n**Good to know:** Stamina is paid even if everyone dodges. Requires the Buki Buki no Mi (Arms-Arms Fruit).",
+  "source_page": 80,
+  "requirements": "Requires actual access to Buki Buki no Mi (Arms-Arms Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

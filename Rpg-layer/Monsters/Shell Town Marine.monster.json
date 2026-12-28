@@ -1,0 +1,85 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-a579fdb04900"
+  },
+  "name": "Shell Town Marine",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/77d0e350-a4b7-4c25-bb0f-0fd827deb574"
+  },
+  "level": 2,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights only while an officer is watching and surrenders readily once one is not. Will not pursue.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 3,
+    "spirit": 4,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "shell-town-marine-hungry-bayonet-charge",
+        "referenceId": "01a1f047-6040-763c-9a17-22b91a34cae4",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A garrison Marine of the corrupt 153rd Branch — underfed, badly paid, and far more afraid of Captain Morgan than of any pirate.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "members": [
+    {
+      "npc": {
+        "slug": "ukkari",
+        "referenceId": "01a2367e-7502-70e8-919f-203b3f40141e",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Ukkari",
+      "note": "Short seaman recruit of the 153rd Branch; rifle and bayonet, and he jumps whenever Captain Morgan's name comes up."
+    }
+  ],
+  "home": [
+    {
+      "slug": "marine-153rd-branch-interior",
+      "referenceId": "01a22d0b-6035-725d-8051-69f75006b3f0",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "shell-town",
+      "referenceId": "019eb7e7-b61c-7e80-ad52-c98269499d10",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "marineford",
+      "referenceId": "019ec255-d054-71c8-a3e3-c6f1f23c6a07",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

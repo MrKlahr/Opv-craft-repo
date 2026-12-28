@@ -1,0 +1,33 @@
+{
+  "$craft": {
+    "referenceId": "01a1ca74-0e1c-751c-a8cb-128477cc0ef5"
+  },
+  "key": "riposte",
+  "name": "Riposte",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2803c984-cf6c-4fd6-bd41-1226c07f0a1b"
+  },
+  "action": "",
+  "effect": "If you hit with a Counterattack, Interrupt Attack or Clash, you gain an extra Damage Increment on that hit.",
+  "season": 2,
+  "special": "You must have the Feint skill to take this skill. This counts as a use of the Feint skill and does not stack with any other use of Feint. From the Valor Variant Rules V0.2, in use in every game.",
+  "category": "situational",
+  "level_up": "",
+  "description": "You can strike at an enemy's weak point as you counterattack.",
+  "plain_words": "**What it does:** When you turn an enemy's attack back on them, you aim for the gap in their guard and hit harder.\n\n**How to use it:** Always on — passive. It triggers when you land a Counterattack, Interrupt Attack or Clash.\n\n**The details:**\n- That hit deals one extra Damage Increment.\n- It counts as your use of Feint, and it does not stack with any other Feint bonus.\n\n**Good to know:** Fixed, 6 SP, from Season 2. You need Feint first. Best for duelists who already react to attacks.",
+  "progression": "Fixed",
+  "availability": "purchasable",
+  "initial_cost": 6,
+  "upgrade_cost": 0,
+  "prerequisites": "Feint",
+  "requires": {
+    "skills": [
+      {
+        "slug": "feint",
+        "referenceId": "ba02a179-3d55-5b7c-8584-f4eedb893bae",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": []
+}

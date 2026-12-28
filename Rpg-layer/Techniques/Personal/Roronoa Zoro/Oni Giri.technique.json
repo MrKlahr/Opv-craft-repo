@@ -1,0 +1,62 @@
+{
+  "$craft": {
+    "referenceId": "019f0018-8117-75d8-b481-4a6e39ba3ad4"
+  },
+  "key": "oni-giri",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Oni Giri",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c03d540b-131a-4ca5-9180-4fb69b33899a"
+  },
+  "owner": {
+    "slug": "zoro",
+    "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.\n\nFLOURISH (One Piece ruling, One Piece - Valor Adaptation): on a hit that lands with margin 10 or more, the crossing blades do not stop at the target — one rope, rail, mast-line, chain or thin obstacle standing in the path behind them is sheared through, and the target is driven back up to 2 spaces before it can answer. No extra roll, no Weaken, no extra damage beyond the margin-10 Attack score bonus.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1,
+      "condition": "three swords equipped"
+    }
+  ],
+  "source": {
+    "slug": "santoryu-three-sword-style",
+    "referenceId": "019fbf28-3f2b-7353-9b44-9b5d9056a90b",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "santoryu-three-sword-style",
+      "referenceId": "019fbf28-3f2b-7353-9b44-9b5d9056a90b",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "based_on": {
+    "slug": "santoryu-onigiri",
+    "referenceId": "019f0018-ee08-7870-9ecd-3215307f13b4",
+    "fileTypeSlug": "technique"
+  },
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 6,
+  "damage_type": "slash",
+  "description": "Zoro crosses his three swords and rushes forward in a devastating triple-slash — his signature Santoryu technique refined to a razor's edge. Three blades strike as one in a decisive X-cut that cleaves through armor, bone, and steel. The speed is blinding; the cut is clean. By the time the target realizes they've been slashed, they're already falling.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Zoro crosses his three swords and rushes forward in a razor-edged triple slash — his signature Santoryu X-cut, three blades striking as one.\n\n**How to use it:** Spend your Attack for the turn and 8 Stamina.\n\n**The details:**\n- A melee strike as Zoro closes and cuts.\n- Roll d10 + Muscle; the target rolls to defend, and ties go to you.\n- Damage = 45 + your [Strength] attack score, minus the target's Defense.\n\n**Good to know:** You pay the Stamina even if you miss. Requires all three swords equipped (It's a weapon-requirement — no three swords, no technique). Big, decisive single-target damage.\n\n**Signature moment (Flourish):** land the roll by a margin of 10 or more and the X-cut carries on past him — one rope, rail, chain or thin wall behind the target is sheared clean through, and he's driven two spaces back before he can answer.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

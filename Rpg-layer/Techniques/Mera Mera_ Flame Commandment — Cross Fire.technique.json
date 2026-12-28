@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ab-ad3343828a44"
+  },
+  "key": "mera-mera-flame-commandment-cross-fire",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Mera Mera: Flame Commandment — Cross Fire",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f8f33aaa-1a0d-4e82-992a-d4a3c9db135c"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 12 + 4 × personal Core Power + ceil(Attack / 2); Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 7 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nResolve again at the start of each of the user’s next two turns against everyone in the affected area; use the printed reduced damage formula. Three activations total, not an indefinite hazard.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "mera-mera-no-mi-flame-flame-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-4791d85178a1",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "persistent-effect",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "fire",
+  "description": "Two fingers, crossed, and a burning X that widens as it travels. It is meant for a crowd.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Two fingers crossed launch a burning X that widens as it travels — meant for a crowd, and it keeps burning after the first surge.\n\n**How to use it:** Spend your Attack action and 12 Stamina.\n\n**The details:**\n- Line: 7 squares from you, plus a 1-square-radius splash around it. Allies in the area get hit too; reaches Flying enemies.\n- Roll d10 + Aura vs. each target's defense.\n- Hits for 36 + half your Spirit attack score, minus their Resistance.\n- The area stays burning: it deals damage again at the start of your next two turns (same reduced formula). Three activations total.\n\n**Good to know:** Persistent fire is best aimed somewhere enemies can't easily escape. Pay Stamina once regardless of hits. Requires the Flame-Flame Fruit.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Mera Mera no Mi (Flame-Flame Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

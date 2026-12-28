@@ -1,0 +1,582 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ad-d6afef269e84"
+  },
+  "hp": 610,
+  "name": "Drake",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To build a crew strong enough to go the whole length of the Grand Line.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "honor-code",
+        "referenceId": "01a1a1b7-243d-73d8-9176-3d4f7076464f",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "SWORD undercover duty — refuses to use lethal force against Marines or innocents"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid Allosaurus form",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-allosaurus-form-drake",
+        "referenceId": "01a1e485-9a94-70c0-a0e8-f1becb54eba4",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full allosaurus",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-allosaurus-drake",
+        "referenceId": "01a1e485-9af9-73ef-a8db-9a972d686c91",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/7710765f-9a4c-4d36-a14d-db2c63a8f4ab",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.058823529411764705
+    },
+    "variations": [
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1e604dc0-e8f2-4d43-b793-96605ca983ff"
+      },
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3f169fdf-10e8-4eaa-b2a9-8039d5f4a912"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/07eb6f65-3b0a-45c9-8a1c-87e85f5e8dc6"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/06a0e567-7f26-4d24-a618-5c2d8dd6625e"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d718ebc5-4f30-4d4f-8c2f-768e53923993"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1eb058de-0109-4640-938d-3eb4015e2212"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/97e72f6d-3f86-49d8-825f-e42a8608a131"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/cda5ccbc-3761-40e0-b1bf-21fb1531ebd5"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/72107e06-4d63-48d5-a16e-ed0e44679e86"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6511300f-f9f9-4cf7-92b9-a5297612dacf"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/0a1b6eda-7846-4b3f-a8a4-8624e3f9ba74"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5a40a0ed-32ab-451f-82d6-5f57ce379070"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c7425901-8a25-458d-ba9c-36d076e5b118"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/80c190e3-648c-492b-9ffb-7b1fefea86d9"
+  },
+  "level": 19,
+  "notes": "",
+  "valor": 0,
+  "voice": "78a495fdbb39",
+  "bounty": 222000000,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Leadership"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Ancient Zoan allosaurus",
+    "X-shaped scar across the chest",
+    "Keeps Marine discipline even flying a pirate flag"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 800000,
+    "currency": "Beri"
+  },
+  "epithet": "Red Flag",
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "ryu-ryu-no-mi-model-allosaurus",
+      "referenceId": "019f9f64-e39f-7609-b7ae-61dc92f8294d",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 182,
+  "keywords": [
+    "supernova",
+    "north-blue",
+    "ryu-ryu-no-mi-allosaurus",
+    "ancient-zoan",
+    "marines"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "katana",
+        "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "beast-pirates-hide-coat",
+        "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Works up the Grand Line under his own flag, hunting weaker crews for their bounties and supplies, and running his ship in shifts because he still thinks like a naval officer.",
+  "appearance": "A tall, lean, muscular man with reddish-brown hair under a plumed hat and a black mask over his eyes, dressed in black leather with armoured gloves that pass his elbows and knee-high boots. Long jaw, hard eyes, an X scar. Hybrid form is a dinosaur's head and jaws on a soldier's frame.",
+  "attributes": {
+    "guts": 12,
+    "mind": 14,
+    "spirit": 13,
+    "agility": 14,
+    "strength": 26
+  },
+  "background": "Son of a pirate who taught him the sea is a ledger of debts, Drake joined the Marines instead and rose to Rear Admiral on clean, careful work. Then he walked away from the uniform, took up the Ryu Ryu no Mi, and raised the flag of the Drake Pirates — carrying the Marines' discipline into a trade he was trained to hunt.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "allosaurus-hybrid-form",
+        "referenceId": "019f9f64-e39f-7609-b7ab-43ca31d13b7c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "allosaurus-shear-bite",
+        "referenceId": "019f9f64-e39f-7609-b7ab-4715f63c9d1a",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 21,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "allosaurus-beast-form",
+        "referenceId": "769977ab-f60c-54dc-ad2d-596db8220a57",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 17,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "drake-allosaurus-rampage",
+        "referenceId": "01a1ea4b-6d2b-75a4-833c-6230b2446f3e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 16,
+      "ultimate_slot": 3
+    }
+  ],
+  "active_form": "base",
+  "description": "Captain of the Drake Pirates — a former Marine Rear Admiral who put up his own flag and now hunts other crews across the Grand Line. The Ryu Ryu no Mi turns him into an allosaurus, and he fights the way he was drilled: by the book, and to the death.",
+  "factionTies": [],
+  "personality": "Grim, controlled and permanently braced. He does not enjoy anything. Every conversation is one he is calculating the cost of.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "Two of the same generation, not yet in the same room",
+      "fear": 0,
+      "trust": 1,
+      "person": {
+        "slug": "hawkins",
+        "referenceId": "019f9f64-e39f-7609-b7ac-791ea42e2587",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Drake has a file on him, which is a different kind of divination.",
+      "history": [
+        "Both rose in the same year as part of the wave of rookies the Marines have started counting."
+      ],
+      "respect": 2,
+      "affection": 0,
+      "obligation": 0,
+      "name": "Hawkins"
+    },
+    {
+      "bond": "His father",
+      "fear": 3,
+      "trust": -3,
+      "person": {
+        "slug": "diez-barrels",
+        "referenceId": "01a24a4f-f792-7608-a5e9-496ab66071f0",
+        "fileTypeSlug": "npc"
+      },
+      "status": "ended",
+      "current": "Drake remembers a hero who became a brute.",
+      "history": [
+        "He was freed from his father's crew on Minion Island."
+      ],
+      "respect": -3,
+      "affection": 1,
+      "obligation": 0,
+      "name": "Diez Barrels"
+    }
+  ],
+  "speech_manner": "Grim, formal and braced. Speaks like an officer giving a report, weighing each word for what it will cost. No jokes, no small talk; long pauses before he commits. In memories aboard his father’s ship he calls Diez Barrels “Dad.”",
+  "primaryFaction": {
+    "slug": "sword",
+    "referenceId": "019f9f64-e39f-7609-b7ae-16518ace207f",
+    "fileTypeSlug": "faction"
+  },
+  "equipment_effect": {
+    "source_key": "019fb390-3eea-7614-a509-5007dc38506b",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "beast-pirates-hide-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "threat_rank": "boss",
+  "secondaryFaction": {
+    "slug": "beast-pirates",
+    "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "condition_note": "Hard, fit and permanently braced.",
+  "profile": {
+    "origin": "North Blue",
+    "heightCm": 233,
+    "weightKg": 120,
+    "birth_year": 1489,
+    "aliases": [
+      "X Drake"
+    ]
+  },
+  "equipped": {
+    "weapon": {
+      "slug": "katana",
+      "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null,
+    "worn": {
+      "slug": "beast-pirates-hide-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "crew_role": [
+    "Captain"
+  ],
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "ryu-ryu-no-mi-model-allosaurus",
+        "referenceId": "019f9f64-e39f-7609-b7ae-61dc92f8294d",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 19: tier 2), 3 Dec 2026. Raised to 3: own form opens there."
+    },
+    {
+      "tier": 2,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 19: tier 2), 3 Dec 2026."
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "mb2ckx.30"
+  },
+  "rank_held": "Rear Admiral"
+}

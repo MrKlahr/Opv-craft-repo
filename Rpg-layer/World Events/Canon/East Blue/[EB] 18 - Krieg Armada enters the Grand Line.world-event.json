@@ -1,0 +1,129 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-e781-7628-8cc5-2e494ab4fc1f",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 18 - Krieg Armada enters the Grand Line",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5846b9c9-d7cf-4ab7-b3d1-614ad5ea61c7"
+  },
+  "causes": [
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 18 - Krieg Armada enters the Grand Line; re-read Don Krieg, Dracule Mihawk, Gin, Pearl and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "Don Krieg’s explicit DAY 1 PLACEMENT establishes the original fleet’s destruction and the surviving galleon’s return as pre-campaign history."
+    },
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 18 - Krieg Armada enters the Grand Line; re-read Don Krieg, Dracule Mihawk, Gin, Pearl and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "Current ship, crew and supplies retain their actual state; no fifty-ship fleet can be restored for the printed day."
+    },
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 18 - Krieg Armada enters the Grand Line; re-read Don Krieg, Dracule Mihawk, Gin, Pearl and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "Later arrival, resupply or a new Grand Line attempt needs its own real travel, recruitment and provisioning."
+    }
+  ],
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: This row’s original departure/destruction already happened before Day 1. Resolve as historical acknowledgment when reviewed; apply no repeat destruction, new damage, automatic Mihawk pursuit or fresh arrival."
+    }
+  ],
+  "subject": {
+    "slug": "krieg",
+    "referenceId": "019f1514-a70d-7f10-9eb5-1e60887fc43e",
+    "fileTypeSlug": "character"
+  },
+  "factions": [
+    {
+      "slug": "krieg-pirates",
+      "referenceId": "019f09fd-815d-7eb8-9393-b819b3702647",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "location": {
+    "slug": "baratie",
+    "referenceId": "01a19be5-a8e5-7304-9e76-0a6232babd61",
+    "fileTypeSlug": "ship"
+  },
+  "authority": "canon",
+  "start_day": 18,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Don Krieg leads a fleet of 50+ ships into the Grand Line. They are shattered within seven days — Dracule \"Hawk-Eyes\" Mihawk, the world's greatest swordsman, destroys the armada for sport. Krieg limps back to the East Blue on a single battered galleon.",
+  "description": "Historical fleet departure and destruction, already completed before Day 1 according to Don Krieg’s explicit placement note. This retained day-18 row reviews the surviving remnant; it cannot repeat the loss or restore the fleet.",
+  "predecessor": {
+    "slug": "eb-18-baratie-the-floating-restaurant",
+    "referenceId": "019f8b77-e78d-79d8-86f8-ddad71385544",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Don Krieg leads a fleet of 50+ ships into the Grand Line. They are shattered within seven days — Dracule \"Hawk-Eyes\" Mihawk, the world's greatest swordsman, destroys the armada for sport. Krieg limps back to the East Blue on a single battered galleon.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 18,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. This row’s original departure/destruction already happened before Day 1. Resolve as historical acknowledgment when reviewed; apply no repeat destruction, new damage, automatic Mihawk pursuit or fresh arrival. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "kriegs-second-armada",
+      "referenceId": "01a01413-102f-7060-9261-79d1deba01d7",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "mihawk",
+        "referenceId": "019f09ff-2192-7344-8aad-53a219154092",
+        "fileTypeSlug": "character"
+      },
+      "to": "Baratie"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "krieg",
+        "referenceId": "019f1514-a70d-7f10-9eb5-1e60887fc43e",
+        "fileTypeSlug": "character"
+      },
+      "to": "Baratie"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "gin",
+        "referenceId": "019f1514-b6fd-76c8-a8ee-d1a23af6d8fa",
+        "fileTypeSlug": "character"
+      },
+      "to": "Baratie"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "krieg",
+      "referenceId": "019f1514-a70d-7f10-9eb5-1e60887fc43e",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "mihawk",
+      "referenceId": "019f09ff-2192-7344-8aad-53a219154092",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "gin",
+      "referenceId": "019f1514-b6fd-76c8-a8ee-d1a23af6d8fa",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "pearl",
+      "referenceId": "019f1514-c397-7960-b1fe-4e93fb4ebcd6",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ae-4791d85178a1",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Mera Mera no Mi (Flame-Flame Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b6e05a75-9dec-4322-8ed8-a1925d1cc5ed"
+  },
+  "notes": "Beaten elementally by magma, which is precisely how Ace died. Inherited by Sabo, who considers it his brother's rather than his own.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "logia",
+    "mera-mera-no-mi"
+  ],
+  "fruit_type": "Logia",
+  "techniques": [
+    {
+      "slug": "mera-mera-fire-fist",
+      "referenceId": "019f9f64-e39f-7609-b7ab-a9f4187a6581",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "mera-mera-flame-commandment-cross-fire",
+      "referenceId": "019f9f64-e39f-7609-b7ab-ad3343828a44",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "mera-mera-fire-body",
+      "referenceId": "019f9f64-e39f-7609-b7ab-a79c6f6fefde",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Mera Mera no Mi (Flame-Flame Fruit) — Logia. The user becomes fire — intangible to ordinary weapons, able to fly on his own heat, and able to put a burning fist through a warship. One of the most sought-after fruits in the world, and after Ace's death it was put up as the prize in a colosseum tournament at Dressrosa.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "damage_traits": [
+    {
+      "type": "all",
+      "level": "immune",
+      "haki_bypasses": true
+    },
+    {
+      "note": "dousing",
+      "type": "water",
+      "level": "normal"
+    },
+    {
+      "note": "magma attacks",
+      "type": "other",
+      "level": "normal"
+    },
+    {
+      "note": "dousing",
+      "type": "water",
+      "level": "weak"
+    }
+  ],
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers and the Logia intangibility while contact lasts. Water douses the flame: a water strike gets through the Flame-Flame intangibility and leaves the body solid. Magma overwhelms fire: a magma strike ignores the intangibility too.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Turn a battlefield into your element — a fight won by fire and weather, not fists.",
+      "unlocks": "Skill Lingering Harm (Lingering Flames); Proficiency (Athletic) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Take to the sky on your own heat and fight where the ground can't follow.",
+      "unlocks": "Skill Fly; Proficiency (Athletic) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Fight through a counter-element — an opponent the fire cannot simply burn — and win anyway.",
+      "unlocks": "Skill Deeper Power (White-Hot); Proficiency (Athletic) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "logia-body",
+        "referenceId": "01a1a868-2871-7734-a7ee-901f15abfb51",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "fire"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Flame Reach"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Lingering Flames",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "White-Hot",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Mera Mera",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_damage_types": [
+    "fire"
+  ],
+  "unlocks_modifiers": [
+    "phasing-attack",
+    "light-zone",
+    "violent-barrier"
+  ],
+  "unlocks_cores": [
+    "weather"
+  ]
+}

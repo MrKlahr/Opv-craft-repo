@@ -1,0 +1,1461 @@
+{
+  "fileTypeId": "01a18653-746d-7d20-8d8a-905002019464",
+  "slug": "kit",
+  "name": "Kit",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "73bf60a5-0a5c-5827-aca2-3b497b63d304",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "notes": {
+        "type": "string",
+        "title": "GM truth",
+        "description": ""
+      },
+      "access": {
+        "enum": [
+          "innate-on-acquire",
+          "trained",
+          "awakened",
+          "heritage"
+        ],
+        "type": "string",
+        "title": "Access",
+        "default": "trained"
+      },
+      "traits": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string",
+              "title": "Key"
+            },
+            "name": {
+              "type": "string",
+              "title": "Name"
+            },
+            "tier": {
+              "type": "integer",
+              "title": "Tier",
+              "maximum": 5,
+              "minimum": 1
+            },
+            "effect": {
+              "type": "string",
+              "title": "Effect"
+            },
+            "applies_to": {
+              "type": "string",
+              "title": "Applies to"
+            },
+            "roll_bonus": {
+              "type": "number",
+              "title": "Roll bonus"
+            },
+            "free_modifier": {
+              "enum": [
+                "blast-radius",
+                "chain-attack",
+                "line-attack",
+                "line-variation",
+                "multiple-targets",
+                "indirect-attack",
+                "ranged-technique",
+                "rush-attack",
+                "smart-area-of-effect",
+                "whirlwind-attack",
+                "debilitating-strike",
+                "drain",
+                "persistent-effect",
+                "piercing-strike",
+                "sapping-strike",
+                "accurate-strike",
+                "aura-strike",
+                "dexterous-strike",
+                "intuitive-strike",
+                "muscular-strike",
+                "damage-shift",
+                "darkness-zone",
+                "dash",
+                "destruction",
+                "drop-attack",
+                "high-barrier",
+                "immobilizing-strike",
+                "knock-down",
+                "launching-attack",
+                "light-zone",
+                "phasing-attack",
+                "quick-summon",
+                "ramming-attack",
+                "reposition",
+                "selective-barrier",
+                "terrain-disruption",
+                "terrain-repair",
+                "throw",
+                "violent-barrier",
+                "consecutive-transformation",
+                "intimidating-transformation",
+                "transform-ally",
+                "unerring-attack"
+              ],
+              "type": "string",
+              "title": "Free modifier (no level, no TP)"
+            },
+            "damage_increments": {
+              "type": "number",
+              "title": "Damage increments",
+              "minimum": 0
+            },
+            "requires_equipped": {
+              "type": "number",
+              "title": "Equipped carry items required",
+              "minimum": 0
+            },
+            "stamina_reduction": {
+              "type": "number",
+              "title": "Stamina reduction",
+              "minimum": 0
+            }
+          }
+        },
+        "title": "Source Traits"
+      },
+      "keywords": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Keywords",
+        "default": [],
+        "description": "Search metadata only; never rule conditions."
+      },
+      "fruit_type": {
+        "enum": [
+          "",
+          "Paramecia",
+          "Logia",
+          "Zoan"
+        ],
+        "type": "string",
+        "title": "Fruit Type",
+        "default": "",
+        "description": "Devil Fruit class. Blank for anything that is not a fruit."
+      },
+      "techniques": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "technique"
+        },
+        "title": "Techniques"
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "source_type": {
+        "enum": [
+          "universal",
+          "devil-fruit",
+          "fighting-style",
+          "body-source",
+          "haki-source",
+          "equipment-style",
+          "other",
+          "legacy-statecraft"
+        ],
+        "type": "string",
+        "title": "Source Type",
+        "default": "other"
+      },
+      "requirements": {
+        "type": "string",
+        "title": "Who may use it",
+        "description": ""
+      },
+      "damage_traits": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "type",
+            "level"
+          ],
+          "properties": {
+            "note": {
+              "type": "string",
+              "title": "Note",
+              "maxLength": 120,
+              "description": "A few words shown in brackets after the type, for example: also round bullets."
+            },
+            "type": {
+              "enum": [
+                "all",
+                "slash",
+                "crush",
+                "pierce",
+                "fire",
+                "water",
+                "wind",
+                "earth",
+                "lightning",
+                "ice",
+                "poison",
+                "other"
+              ],
+              "type": "string",
+              "title": "Damage type",
+              "description": "all = every attack. other = something that is not a damage type; write it in the note."
+            },
+            "level": {
+              "enum": [
+                "immune",
+                "strong",
+                "weak",
+                "normal"
+              ],
+              "type": "string",
+              "title": "Level",
+              "description": "immune = 0 damage · strong = bonus to Defense and Resistance against it · weak = penalty to Defense and Resistance against it · normal = this still hits normally, even through an immunity (a Logia's counter)."
+            },
+            "haki_bypasses": {
+              "type": "boolean",
+              "title": "Haki or Seastone gets through",
+              "default": true,
+              "description": "Only for immune rows. On = a Haki or Seastone hit deals damage anyway (Logia, Rubber). Off = immune even to Haki (Chop-Chop against cuts)."
+            }
+          }
+        },
+        "title": "Damage traits",
+        "description": "What a user of this Source is immune to, strong against or weak against. One row per damage type. The sheet's damage_profile turns these rows into the lines the GM reads."
+      },
+      "unlocks_cores": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "healing",
+            "barrier",
+            "summoning",
+            "transformation",
+            "weather",
+            "mimic"
+          ],
+          "type": "string"
+        },
+        "title": "Kinds of move it opens",
+        "default": [],
+        "description": "The special kinds of Technique this Kit lets its holder build: healing, barrier, summoning, transformation, weather, mimic. Damage, Weaken, Boost and Ultimate Damage are open to everyone. Filled by build-kit-gates.py: a Kit the rules miss goes in that tool's HAND table, never here by hand."
+      },
+      "weakness_text": {
+        "type": "string",
+        "title": "Weakness"
+      },
+      "unlocks_limits": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "ammunition-limit",
+            "valor-consumption-limit",
+            "reload-limit",
+            "health-limit",
+            "sequence-limit",
+            "airborne-limit",
+            "drop-limit",
+            "team-limit"
+          ],
+          "type": "string"
+        },
+        "title": "Unlocks limits",
+        "description": "Technique Limits this Source lets its owner take in Build Technique (Ammunition, Burns Valor, Reload, Pays Health, Combo, Airborne, Dive, Team-Up need a source)."
+      },
+      "valor_guidance": {
+        "type": "string",
+        "title": "Build advice",
+        "description": ""
+      },
+      "dual_damage_types": {
+        "type": "boolean",
+        "title": "Dual damage types",
+        "default": false,
+        "description": "true: a Technique built with this Source may carry a second damage type (Build Technique offers it). Each hit deals whichever of the two does more to that defender; Attack picks. Black Leg Style: weapon or fists + fire."
+      },
+      "unlocks_modifiers": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "ranged-technique",
+            "line-attack",
+            "blast-radius",
+            "multiple-targets",
+            "whirlwind-attack",
+            "rush-attack",
+            "chain-attack",
+            "smart-area-of-effect",
+            "line-variation",
+            "indirect-attack",
+            "knock-down",
+            "immobilizing-strike",
+            "launching-attack",
+            "reposition",
+            "throw",
+            "ramming-attack",
+            "dash",
+            "accurate-strike",
+            "drop-attack",
+            "destruction",
+            "phasing-attack",
+            "damage-shift",
+            "muscular-strike",
+            "dexterous-strike",
+            "intuitive-strike",
+            "aura-strike",
+            "terrain-disruption",
+            "darkness-zone",
+            "light-zone",
+            "terrain-repair",
+            "high-barrier",
+            "selective-barrier",
+            "violent-barrier",
+            "quick-summon",
+            "transform-ally",
+            "intimidating-transformation"
+          ],
+          "type": "string"
+        },
+        "title": "Unlocks modifiers",
+        "description": "Technique Modifiers this Source lets its owner take in Build Technique when the Modifier needs a source."
+      },
+      "mastery_milestones": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "tier": {
+              "type": "integer",
+              "title": "Tier",
+              "maximum": 5,
+              "minimum": 1
+            },
+            "earns": {
+              "type": "string",
+              "title": "What earns it"
+            },
+            "unlocks": {
+              "type": "string",
+              "title": "What it unlocks"
+            }
+          }
+        },
+        "title": "Mastery milestones"
+      },
+      "innate_skill_grants": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "rank": {
+              "type": "integer",
+              "title": "Rank",
+              "minimum": 1
+            },
+            "tier": {
+              "type": "integer",
+              "title": "From mastery tier",
+              "maximum": 5,
+              "minimum": 1,
+              "description": "Empty or 1: always granted. 2 to 5: granted once the sheet's source_mastery tier for this Kit reaches it (the milestone is the story gate)."
+            },
+            "skill": {
+              "type": "string",
+              "referencedFileTypeSlug": "valor-skill"
+            },
+            "specialization": {
+              "type": "string"
+            }
+          }
+        },
+        "title": "Skills it grants (free, by mastery tier)"
+      },
+      "unlocks_damage_types": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "fire",
+            "water",
+            "wind",
+            "earth",
+            "lightning",
+            "ice",
+            "poison"
+          ],
+          "type": "string"
+        },
+        "title": "Unlocks damage types",
+        "description": "Elements this Source lets its owner give their own Techniques in Build Technique. Weapon or fists is always open; each element needs a source like this."
+      },
+      "weakness_flaw_grants": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "flaw": {
+              "type": "string",
+              "referencedFileTypeSlug": "valor-flaw"
+            },
+            "rank": {
+              "type": "integer",
+              "title": "Rank",
+              "minimum": 1
+            },
+            "specialization": {
+              "type": "string"
+            }
+          }
+        },
+        "title": "Weakness flaw grants (free, no SP)"
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "aspectRatio": "square"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/image/url"
+            }
+          ]
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-frame",
+          "pk-frame"
+        ]
+      },
+      "tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "✦ Source",
+              "value": "source"
+            },
+            {
+              "label": "⬆︎ Mastery",
+              "value": "mastery"
+            },
+            {
+              "label": "❖ Details",
+              "value": "details"
+            }
+          ],
+          "bgColor": "transparent",
+          "className": "w-full relative z-10 pt-7 pb-3 px-7",
+          "defaultValue": "source"
+        },
+        "children": [
+          "overview",
+          "mastery",
+          "details"
+        ]
+      },
+      "access": {
+        "type": "Select",
+        "props": {
+          "label": "Access",
+          "value": {
+            "$state": "/access"
+          },
+          "options": [
+            {
+              "label": "Innate on acquire (Devil Fruit)",
+              "value": "innate-on-acquire"
+            },
+            {
+              "label": "Trained (style)",
+              "value": "trained"
+            },
+            {
+              "label": "Awakened (Haki)",
+              "value": "awakened"
+            },
+            {
+              "label": "Heritage",
+              "value": "heritage"
+            }
+          ]
+        },
+        "children": []
+      },
+      "hd-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "hero",
+          "plain-title"
+        ]
+      },
+      "hd-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top-img",
+          "hd-plate"
+        ]
+      },
+      "details": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "classification",
+          "keywords",
+          "gm-truth"
+        ]
+      },
+      "mastery": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "traits-section",
+          "mastery-milestones-section",
+          "mastery-empty"
+        ]
+      },
+      "pk-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "relative",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "pk-tabbar",
+          "tabs"
+        ]
+      },
+      "gm-truth": {
+        "type": "Collapsible",
+        "props": {
+          "title": "GM / author truth",
+          "defaultOpen": false
+        },
+        "children": [
+          "notes-text"
+        ]
+      },
+      "guidance": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$state": "/valor_guidance"
+        },
+        "children": [
+          "guidance-gl",
+          "guidance-text"
+        ]
+      },
+      "hd-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top",
+          "hd-mid",
+          "hd-bottom"
+        ]
+      },
+      "hd-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-title"
+        ]
+      },
+      "hd-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Power",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "keywords": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "keywords-gl",
+          "keywords-badges"
+        ]
+      },
+      "overview": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "description",
+          "requirements",
+          "weakness-text-section",
+          "damage-traits-section",
+          "innate-skill-grants-references",
+          "weakness-flaw-grants-references",
+          "techniques",
+          "guidance"
+        ]
+      },
+      "pk-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "pk-wrap",
+          "pk-bottom"
+        ]
+      },
+      "hd-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-tabbar": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e5dbb2f-f5f8-43e3-be4f-f0e00aa5ea48",
+          "className": "absolute inset-x-0 top-0 h-16 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "trait-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "bgColor": "rgba(18,22,28,0.85)",
+          "className": "rounded-lg p-2.5 border border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "trait-top",
+          "trait-effect",
+          "trait-applies"
+        ]
+      },
+      "trait-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap",
+          "direction": "horizontal"
+        },
+        "children": [
+          "trait-tier",
+          "trait-tier-num",
+          "trait-name"
+        ]
+      },
+      "fruit-type": {
+        "type": "Select",
+        "props": {
+          "label": "Fruit Type",
+          "value": {
+            "$state": "/fruit_type"
+          },
+          "options": [
+            {
+              "label": "None",
+              "value": ""
+            },
+            {
+              "label": "Paramecia",
+              "value": "Paramecia"
+            },
+            {
+              "label": "Logia",
+              "value": "Logia"
+            },
+            {
+              "label": "Zoan",
+              "value": "Zoan"
+            }
+          ]
+        },
+        "children": []
+      },
+      "hd-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "notes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/notes"
+          }
+        },
+        "children": []
+      },
+      "techniques": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/techniques"
+          },
+          "label": "Available Technique designs",
+          "columns": 2,
+          "fileTypeSlug": "technique",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "trait-name": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "name"
+          },
+          "variant": "body",
+          "className": "font-semibold min-w-0"
+        },
+        "children": []
+      },
+      "trait-tier": {
+        "type": "Text",
+        "props": {
+          "text": "TIER",
+          "color": "#fdba74",
+          "variant": "caption",
+          "className": "rounded-full px-2 py-0.5 text-[10px] font-semibold tracking-wider shrink-0"
+        },
+        "children": []
+      },
+      "description": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-gl",
+          "description-text"
+        ]
+      },
+      "guidance-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "guidance-gl-text"
+        ]
+      },
+      "keywords-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "keywords-gl-text"
+        ]
+      },
+      "plain-title": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "level": "h1"
+        },
+        "visible": {
+          "not": true,
+          "$state": "/image/url"
+        },
+        "children": []
+      },
+      "source-type": {
+        "type": "Select",
+        "props": {
+          "label": "Source Type",
+          "value": {
+            "$state": "/source_type"
+          },
+          "options": [
+            {
+              "label": "Universal",
+              "value": "universal"
+            },
+            {
+              "label": "Devil Fruit",
+              "value": "devil-fruit"
+            },
+            {
+              "label": "Fighting Style",
+              "value": "fighting-style"
+            },
+            {
+              "label": "Body Source",
+              "value": "body-source"
+            },
+            {
+              "label": "Haki Source",
+              "value": "haki-source"
+            },
+            {
+              "label": "Equipment Style",
+              "value": "equipment-style"
+            },
+            {
+              "label": "Other",
+              "value": "other"
+            },
+            {
+              "label": "Legacy Statecraft",
+              "value": "legacy-statecraft"
+            }
+          ]
+        },
+        "children": []
+      },
+      "traits-list": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "key": "key",
+          "statePath": "/traits"
+        },
+        "children": [
+          "trait-row"
+        ]
+      },
+      "requirements": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$state": "/requirements"
+        },
+        "children": [
+          "requirements-gl",
+          "requirements-text"
+        ]
+      },
+      "trait-effect": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "effect"
+          }
+        },
+        "children": []
+      },
+      "guidance-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/valor_guidance"
+          }
+        },
+        "children": []
+      },
+      "mastery-empty": {
+        "type": "Text",
+        "props": {
+          "text": "No source traits or mastery milestones for this Source.",
+          "color": "#9a8f80",
+          "variant": "caption"
+        },
+        "visible": [
+          {
+            "not": true,
+            "$state": "/traits/0"
+          },
+          {
+            "not": true,
+            "$state": "/mastery_milestones/0"
+          }
+        ],
+        "children": []
+      },
+      "milestone-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "xs",
+          "className": "rounded-lg p-2.5 border border-white/10",
+          "direction": "vertical"
+        },
+        "children": [
+          "milestone-tier",
+          "milestone-earns",
+          "milestone-unlocks"
+        ]
+      },
+      "trait-applies": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "applies_to"
+          },
+          "color": "#9a8f80",
+          "variant": "caption"
+        },
+        "visible": {
+          "$item": "applies_to"
+        },
+        "children": []
+      },
+      "classification": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "classification-gl",
+          "source-type",
+          "fruit-type",
+          "access"
+        ]
+      },
+      "description-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-gl-text"
+        ]
+      },
+      "milestone-list": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "key": "tier",
+          "statePath": "/mastery_milestones"
+        },
+        "children": [
+          "milestone-row"
+        ]
+      },
+      "milestone-tier": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "horizontal"
+        },
+        "children": [
+          "milestone-tier-pill",
+          "milestone-tier-num"
+        ]
+      },
+      "trait-tier-num": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#fdba74",
+          "value": {
+            "$item": "tier"
+          },
+          "className": "font-bold shrink-0"
+        },
+        "children": []
+      },
+      "traits-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Source Traits",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "traits-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/traits/0"
+        },
+        "children": [
+          "traits-heading",
+          "traits-list"
+        ]
+      },
+      "keywords-badges": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/keywords"
+          },
+          "variant": "outline"
+        },
+        "children": []
+      },
+      "milestone-earns": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "earns"
+          },
+          "variant": "body"
+        },
+        "children": []
+      },
+      "requirements-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "requirements-gl-text"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "guidance-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Valor build guidance",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "keywords-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Keywords",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "classification-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "classification-gl-text"
+        ]
+      },
+      "milestone-unlocks": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$item": "unlocks"
+          },
+          "variant": "body"
+        },
+        "children": []
+      },
+      "requirements-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/requirements"
+          }
+        },
+        "children": []
+      },
+      "milestone-tier-num": {
+        "type": "FormattedNumber",
+        "props": {
+          "color": "#fdba74",
+          "value": {
+            "$item": "tier"
+          }
+        },
+        "children": []
+      },
+      "weakness-text-text": {
+        "type": "Markdown",
+        "props": {
+          "color": null,
+          "content": {
+            "$state": "/weakness_text"
+          }
+        },
+        "children": []
+      },
+      "damage-traits-table": {
+        "type": "DataTable",
+        "props": {
+          "items": {
+            "$state": "/damage_traits"
+          },
+          "label": null,
+          "columns": [
+            {
+              "field": "type",
+              "label": "Type"
+            },
+            {
+              "field": "level",
+              "label": "Level"
+            },
+            {
+              "type": "boolean",
+              "field": "haki_bypasses",
+              "label": "Haki gets through"
+            },
+            {
+              "field": "note",
+              "label": "Note"
+            }
+          ],
+          "emptyText": "No immunities or counters. Add a row for each damage type users of this Source treat differently."
+        },
+        "children": []
+      },
+      "description-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Source",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "milestone-tier-pill": {
+        "type": "Text",
+        "props": {
+          "text": "TIER",
+          "color": "#fdba74",
+          "variant": "caption",
+          "className": "rounded-full px-2 py-0.5 text-[10px] font-semibold tracking-wider shrink-0"
+        },
+        "children": []
+      },
+      "requirements-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Who may use it",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "damage-traits-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Immunities and counters",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "damage-traits-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/damage_traits/0"
+            }
+          ]
+        },
+        "children": [
+          "damage-traits-heading",
+          "damage-traits-table"
+        ]
+      },
+      "milestone-earns-label": {
+        "type": "Text",
+        "props": {
+          "text": "Earned by",
+          "color": "#9a8f80",
+          "variant": "caption"
+        },
+        "children": []
+      },
+      "weakness-text-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Weakness",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "weakness-text-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "className": "rounded-xl p-3 border border-red-400/30 border-l-4 border-l-red-500/50",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/weakness_text"
+        },
+        "children": [
+          "weakness-text-heading",
+          "weakness-text-text"
+        ]
+      },
+      "classification-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Source settings",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "milestone-unlocks-label": {
+        "type": "Text",
+        "props": {
+          "text": "Unlocks",
+          "color": "#9a8f80",
+          "variant": "caption"
+        },
+        "children": []
+      },
+      "mastery-milestones-heading": {
+        "type": "Heading",
+        "props": {
+          "text": "Mastery milestones",
+          "level": "h3"
+        },
+        "children": []
+      },
+      "mastery-milestones-section": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "visible": {
+          "$state": "/mastery_milestones/0"
+        },
+        "children": [
+          "mastery-milestones-heading",
+          "milestone-list"
+        ]
+      },
+      "innate-skill-grants-references": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/innate_skill_grants"
+          },
+          "label": "Innate grants (free, always on)",
+          "columns": 3,
+          "fileTypeSlug": "valor-skill",
+          "metadataFields": [
+            {
+              "name": "rank",
+              "type": "string"
+            },
+            {
+              "name": "specialization",
+              "type": "string"
+            }
+          ],
+          "referenceField": "skill"
+        },
+        "visible": {
+          "$state": "/innate_skill_grants"
+        },
+        "children": []
+      },
+      "weakness-flaw-grants-references": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "md",
+          "items": {
+            "$state": "/weakness_flaw_grants"
+          },
+          "label": "Weakness flaw grants (free, no SP)",
+          "columns": 3,
+          "fileTypeSlug": "valor-flaw",
+          "metadataFields": [
+            {
+              "name": "rank",
+              "type": "string"
+            },
+            {
+              "name": "specialization",
+              "type": "string"
+            }
+          ],
+          "referenceField": "flaw"
+        },
+        "visible": {
+          "$state": "/weakness_flaw_grants"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Premium modern One Piece pirate-adventure anime illustration with controlled bold black ink, rich cel-shading, restrained painted transitions, tactile matte materials and coherent directional lighting. Use a strong central silhouette, clear focal hierarchy and cinematic depth, readable in a square profile crop. Create an emblematic portrait of the kit's defining power, discipline or inherited trait. Make its actual source immediately readable through a meaningful figure, signature object or power manifestation, with flowing ink ribbons and restrained energy accents matched to that source. The composition should suggest a complete identity or system of power. Use deep cobalt-charcoal shadows and silver rim light while preserving the subject's signature colors. Include a specific canonical user only when the entry identifies one; otherwise keep any representative figure original and anonymous. A training or lineage kit does not automatically need a Devil Fruit, weapon or attack pose. Preserve the actual designs, colors and details described by the entry. No title, captions, UI frame, watermark, external branding or flat parchment-map background. Canonical in-world insignia may appear when relevant.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

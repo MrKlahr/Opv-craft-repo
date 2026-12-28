@@ -1,0 +1,32 @@
+{
+  "$craft": {
+    "referenceId": "e64cd24f-e078-50d5-a7d2-4f1b29cd2162"
+  },
+  "key": "unstoppable",
+  "name": "Unstoppable",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e07772ee-d15a-4f56-840f-9cdb5865b929"
+  },
+  "action": "",
+  "effect": "If you have at least 2 Valor, you are not Incapacitated until you are reduced to one Health Increment below 0 Health.",
+  "season": 3,
+  "special": "",
+  "category": "situational",
+  "level_up": "",
+  "description": "You can remain standing even when you would otherwise be rendered unconscious.",
+  "plain_words": "**What it does:** You stay standing long past the point where you'd normally drop.\n\n**How to use it:** Always on, as long as you have Valor.\n\n**The details:**\n- Normally, hitting 0 Health knocks you out (Incapacitated).\n- If you have at least 2 Valor, you're not Incapacitated until you drop one full Health Increment below 0 Health — so you keep fighting at negative Health for a bit.\n- A Health Increment is 1/5 of your max Health.\n\n**Good to know:** Costs 6 Skill Points, one rank. Great for clutch moments, but you can burn through that extra buffer fast if you're taking heavy hits.",
+  "in_play": "By itself: with 2 Valor or more, you stay up until one Health Increment below 0.",
+  "progression": "Fixed",
+  "source_page": 47,
+  "availability": "purchasable",
+  "initial_cost": 6,
+  "upgrade_cost": 0,
+  "prerequisites": "",
+  "stat_adjustments": [],
+  "triggers": [
+    {
+      "when": "falls",
+      "does": "stand"
+    }
+  ]
+}

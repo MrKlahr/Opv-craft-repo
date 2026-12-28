@@ -1,0 +1,60 @@
+{
+  "$craft": {
+    "referenceId": "019f8b80-a3da-72d0-b723-ce20f7608a68",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[WCR] 911 - The Warlord system abolished",
+  "saga": "whole-cake-and-reverie",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b3e2496a-8cbe-4d15-b29f-6f02962d7384"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "location": {
+    "slug": "mary-geoise",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-eb409e62b24c",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 911,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Kings vote. Crocodile's fall, Moria's defeat, Doflamingo's crimes — the system is broken. The Seven Warlords are no more. Forces: world-government, seven-warlords-of-the-sea.",
+  "predecessor": {
+    "slug": "wcr-911-the-revolutionaries-move",
+    "referenceId": "019f8b80-a3ae-787c-b136-1fde7945a793",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Kings vote. Crocodile's fall, Moria's defeat, Doflamingo's crimes — the system is broken. The Seven Warlords are no more. Forces: world-government, seven-warlords-of-the-sea.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 911,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Kings vote. Crocodile's fall, Moria's defeat, Doflamingo's crimes — the system is broken. The Seven Warlords are no more. Forces: world-government, seven-warlords-of-the-sea.",
+  "headline": "The Reverie voted to end the Warlord system",
+  "danger": {
+    "id": "warlord-writ",
+    "scale": "world",
+    "where": "world",
+    "days": 5,
+    "chance": 0,
+    "threat": "Developing",
+    "starts": "happened",
+    "meet": "Marines seize ships sheltering former Warlords and arrest their captains",
+    "faction": "Marines"
+  },
+  "factions": [
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "seven-warlords-of-the-sea",
+      "referenceId": "019f3877-9116-7768-9d26-4e3c2c5cb694",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

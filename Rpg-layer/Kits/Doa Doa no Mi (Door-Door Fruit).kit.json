@@ -1,0 +1,132 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec3-2370-75c8-a4c4-1fd5a7c862b1",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Doa Doa no Mi (Door-Door Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a452282b-74d8-42c9-bc97-35399803edef"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "doa-doa-air-door",
+      "referenceId": "019f3869-1f07-7a34-b213-d3351a75fc24",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "doa-doa-dimension-door",
+      "referenceId": "019f3869-3727-7210-af84-5d23580ba1ed",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Doa Doa no Mi (Door-Door Fruit) — Paramecia. Allows the user to open doors on any surface — air, walls, floors, even living beings (though this is non-lethal). The user can also access a personal pocket dimension (a green-tinted subspace) that serves as a transit hub between doors. The pocket dimension can also be used to trap targets.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. Doors need a surface to open into — a body already moving at speed can force a closing door — and a threshold trapped mid-passage can hold friend and foe alike.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Cross a sealed, barred, impossible room by opening a door no one placed.",
+      "unlocks": "Skill Practiced Flow (Threshold Economy)"
+    },
+    {
+      "tier": 3,
+      "earns": "Build a transit that spans a battlefield — a pocket world between doors you always keep open.",
+      "unlocks": "Skill Portal"
+    },
+    {
+      "tier": 4,
+      "earns": "Move a whole group at once — carry a crew through a door they never saw opened.",
+      "unlocks": "Skill Spreading Strikes (Group Door)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Doa Doa)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "curving-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-cd594503ac02",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Threshold Door"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Threshold Door"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Threshold Economy",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "portal",
+        "referenceId": "26456b05-9be4-5f7e-8c3d-83cbbd1a4b03",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Group Door",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Doa Doa",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "phasing-attack"
+  ]
+}

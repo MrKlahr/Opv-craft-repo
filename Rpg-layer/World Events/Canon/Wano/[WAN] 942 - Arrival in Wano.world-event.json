@@ -1,0 +1,90 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-c1f2-7054-92af-02b6bd5edf6a",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[WAN] 942 - Arrival in Wano",
+  "saga": "wano",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2c93dd25-e11b-48b9-9a04-492cbb05f2a6"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "The Straw Hats arrive in occupied Wano and are separated on landing."
+    }
+  ],
+  "subject": null,
+  "location": {
+    "slug": "wano-country",
+    "referenceId": "019ec255-c367-7920-92eb-0a74958bed64",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 942,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The Straw Hats reach the isolated country of samurai, closed off from the world for twenty years. The Beast Pirates rule through Kaido, the strongest creature alive. Orochi, the cowardly shogun, is propped up by the dragon's power. Forces: straw-hat-pirates, four-emperors.",
+  "predecessor": null,
+  "source_notes": "Original story (canon, not this game): The Straw Hats reach the isolated country of samurai, closed off from the world for twenty years. The Beast Pirates rule through Kaido, the strongest creature alive. Orochi, the cowardly shogun, is propped up by the dragon's power. Forces: straw-hat-pirates, four-emperors.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 942,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: The Straw Hats arrive in occupied Wano and are separated on landing.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Wano Country"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "kaido",
+      "referenceId": "019f9f64-e39f-7609-b7ad-086fbdd2a36d",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "orochi",
+      "referenceId": "019f9f64-e39f-7609-b7ad-33702a41e462",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "four-emperors",
+      "referenceId": "019f3878-ff08-71c8-8e99-bc3bac11fd5d",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "beast-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

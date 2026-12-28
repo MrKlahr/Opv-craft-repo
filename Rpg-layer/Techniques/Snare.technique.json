@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "019f9e10-2b02-7609-850f-ea349b1094af"
+  },
+  "key": "snare",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Snare",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e2bcaabb-2897-42bd-95c8-b0eb3e772701"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nOn a hit, move the target up to 2 spaces. Collisions apply the printed Reposition Damage Increment rules; ordinary damage is not rolled again.\n\nRange: 4 spaces.\n\nLimit: Every space of forced movement must move the target closer to the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "pull-limit",
+      "rank": 1,
+      "condition": "Every space of forced movement must move the target closer to the user.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [
+    {
+      "slug": "beast-tamers-whip",
+      "referenceId": "019f1083-0e6e-7854-8880-e5aae27fb561",
+      "fileTypeSlug": "equipment"
+    }
+  ],
+  "modifiers": [
+    {
+      "key": "reposition",
+      "rank": 1
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "weapon",
+  "description": "The lash wraps rather than cuts — around an ankle, a wrist, the barrel of a raised gun. Damage comes from the weapon.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You lash your whip out to wrap around a target instead of cutting — around an ankle, a wrist, a rifle barrel — so you can drag them around.\n\n**How to use it:** Spend your Attack for the turn (and Stamina), from up to 4 spaces away.\n\n**The details:**\n- Roll d10 + [Agility]; the target rolls to defend. Match or beat them and they're hit.\n- Damage: 30 + your Agility attack score, minus their Defense.\n- On a hit you also shove the target up to 2 spaces, and every space of that pull must move them **closer** to you. If they're shoved into something, collision damage applies.\n\n**Good to know:** You pay the Stamina even if you miss. Requires the whip. The damage comes from the weapon, not magic.",
+  "source_page": 80,
+  "requirements": "Requires the stated equipment to be positively owned, accessible and usable.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Reach/movement was explicitly rebuilt from the authored method where the old touch label contradicted a stretching limb, polearm or charging attack. Distances now follow paid Valor modifiers in spaces.",
+  "minimum_core_power": 1
+}

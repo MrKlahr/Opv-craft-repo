@@ -1,0 +1,82 @@
+{
+  "$craft": {
+    "referenceId": "019f33b2-5673-7dc4-b61c-57654f872a18",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Miss Goldenweek's Colors Paint Set",
+  "slot": "misc",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e6268ee7-39e4-4e43-b973-ee92d794b28d"
+  },
+  "notes": "",
+  "value": 5000,
+  "origin": "",
+  "rarity": "common",
+  "weight": 3,
+  "category": "gear",
+  "keywords": [],
+  "valor_use": "Ready the palette and select its Provoke 1, Intimidate 1 and Proficiency (Legerdemain) 1 package. Use the actual Support Actions and opposed checks when directing an opponent’s attention; use the separately learned Colors Trap builds for their declared Weaken effects.",
+  "item_level": 6,
+  "techniques": [
+    {
+      "slug": "colors-trap-blue",
+      "referenceId": "019f33b3-7d14-7088-a46d-29c41b77788c",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "colors-trap-red",
+      "referenceId": "019f33b3-6f10-7020-a6bc-c5768f782282",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "colors-trap-green",
+      "referenceId": "019f33b3-797b-7850-af2e-463711879363",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": true,
+  "description": "A wooden paint palette and fine brushes, loaded with specially formulated pigments. Each color triggers a different psychological response in anyone who sees it. Red inspires aggression. Blue induces sadness. Yellow forces laughter. Green calms and encourages retreat. Black betrays allies. Not a Devil Fruit — pure psychological warfare through color theory. Miss Goldenweek's only weapon.",
+  "is_template": false,
+  "power_class": "major",
+  "source_page": 117,
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "provoke",
+        "referenceId": "ffa9e2d0-ad89-5b6a-bc3e-4f3b9e58b6f6",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "intimidate",
+        "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Legerdemain"
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "focus",
+  "equipment_traits": [
+    "palette",
+    "visual-focus",
+    "finite-pigments",
+    "two-handed"
+  ],
+  "mechanical_notes": "Campaign adaptation: Major level 6, 11/12 SP (Provoke 1, 4 SP; Intimidate 1, 5 SP; Proficiency: Legerdemain 1, 2 SP). Provoke uses Resolve against one target within 5 spaces and the printed next-turn targeting/Valor consequence. Intimidate uses Aura or Resolve against the target’s choice and causes Shaken on success. The palette grants no unpriced charm, paralysis, forced betrayal or permanent control. Blue/Red/Green links are compatible learned designs, not free Techniques. Pigments are finite; physical paint use and visibility still matter."
+}

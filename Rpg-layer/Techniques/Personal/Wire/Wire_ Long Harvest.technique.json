@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "01a1f3e6-9785-7134-a57f-6381e62ae8eb"
+  },
+  "key": "wire-long-harvest",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Wire: Long Harvest",
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 2 spaces.\n\nHits up to 3 different targets.\n\nA hit knocks the target Prone unless it is Flying or immune to the hit.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 12,
+  "damage_type": "slash",
+  "description": "One long reaping sweep from the far end of the deck cuts the feet out from under three people.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** One long reaping sweep from the far end of the deck cuts the feet out from under three people.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- A reaping sweep that hits up to 3 different targets up to 2 spaces away and knocks them Prone.\n- Range: 2 spaces.\n- Hits up to 3 different targets.\n- A hit knocks the target Prone unless it is Flying or immune to the hit.\n",
+  "source_page": 80,
+  "requirements": "Wire's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "owner": {
+    "slug": "wire",
+    "referenceId": "019f9f64-e39f-7609-b7ad-d2766de1a9d2",
+    "fileTypeSlug": "character"
+  },
+  "adaptation_notes": "New personal Technique (19 Nov 2026 review): spends Wire's unspent Technique Points, level 18.",
+  "minimum_core_power": 1
+}

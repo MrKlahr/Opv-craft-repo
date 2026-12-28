@@ -1,0 +1,140 @@
+{
+  "$craft": {
+    "referenceId": "01a1a86f-aaf9-787c-8bda-2fa28b2c8ca4"
+  },
+  "name": "Gold-Armored Enforcer",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Goru Goru gold armor loses Tesoro's control when doused in seawater"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0a06bffe-0a74-4c62-b3af-8cf26938f5ba",
+    "focalPoint": {
+      "x": 0.5405893610058534,
+      "y": 0.11279152657397
+    },
+    "generation": {
+      "prompt": "One Piece anime style illustration of a heavy bruiser enforcer encased in gleaming articulated golden armor and oversized gold gauntlets, glowing golden aura, standing on a golden street of Gran Tesoro, dynamic pose, dramatic lighting",
+      "status": "success",
+      "startedAt": "2026-11-04T21:21:08.085Z",
+      "finishedAt": "2026-11-04T21:21:35.559Z"
+    }
+  },
+  "level": 16,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Advances side-by-side as a golden phalanx while Gild Tesoro's Goru Goru no Mi hardens and repairs their armor on the move. Pins and crowds high-priority targets so Tesoro or Dice can finish them, ignoring ordinary gunfire and blades unless the gold is stripped with seawater or broken by overwhelming force.",
+  "keywords": [
+    "gran-tesoro",
+    "film-gold",
+    "goru-goru-no-mi"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 10,
+    "mind": 5,
+    "spirit": 8,
+    "agility": 6,
+    "strength": 13
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "gold-armored-enforcer-bullion-sledge",
+        "referenceId": "01a1f047-603f-77a8-a5ce-ca11a4c6af38",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "goru-goru-gilded-guard",
+        "referenceId": "019fbdd3-f600-7136-8081-d58bcc7b64b9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Major",
+  "description": "Heavy Gran Tesoro bruisers sheathed head-to-toe in living gold forged and hardened by Gild Tesoro's Goru Goru no Mi. So long as Tesoro is conscious and the gold has not been washed in seawater, their gauntlets hit like bullion sledges and their breastplates reform between blows.",
+  "disposition": "Fanatically confident. They fight in the certainty that the Gold Emperor owns the room and the armor on their backs cannot be cut.",
+  "default_count": 4,
+  "conversion_notes": "Campaign-selected Level and NPC type representing Tesoro's gold-clad combat enforcers during an active Goru Goru defense; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "gran-tesoro",
+      "referenceId": "01a19c70-12c2-7920-9f78-a96f0fe28b0b",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    ],
+    "key": "4frawq.9"
+  }
+}

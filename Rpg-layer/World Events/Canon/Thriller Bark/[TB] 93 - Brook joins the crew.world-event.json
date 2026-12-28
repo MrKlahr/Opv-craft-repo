@@ -1,0 +1,114 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-caf0-7330-98a5-3d95f260b578",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[TB] 93 - Brook joins the crew",
+  "saga": "thriller-bark",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ae65ef07-9044-4648-b97f-48ead98330b8"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Brook joins the Straw Hat Pirates as their eighth crew member."
+    }
+  ],
+  "subject": {
+    "slug": "brook",
+    "referenceId": "019f9f64-e39f-7609-b7ac-8919cccc24e0",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "thriller-bark",
+    "referenceId": "01a19d31-309a-7268-844b-7110d5495ccc",
+    "fileTypeSlug": "ship"
+  },
+  "authority": "canon",
+  "start_day": 93,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): With his shadow restored and the Rumbar Pirates' final performance complete, Brook accepts Luffy's invitation. The musician the crew has wanted since the beginning — a living skeleton who plays Binks's Sake and carries fifty years of promises. The eighth Straw Hat. He brings the Tone Dial of the Rumbar Pirates' last song to play for Laboon one day. Forces: straw-hat-pirates.",
+  "predecessor": {
+    "slug": "tb-92-zoros-sacrifice-nothing-nothing-at-all",
+    "referenceId": "019f8b7c-caff-7260-8955-d5d62e35a5b7",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): With his shadow restored and the Rumbar Pirates' final performance complete, Brook accepts Luffy's invitation. The musician the crew has wanted since the beginning — a living skeleton who plays Binks's Sake and carries fifty years of promises. The eighth Straw Hat. He brings the Tone Dial of the Rumbar Pirates' last song to play for Laboon one day. Forces: straw-hat-pirates.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 93,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Brook joins the Straw Hat Pirates as their eighth crew member.",
+  "world_changes": [
+    {
+      "change": "joins_faction",
+      "character": {
+        "slug": "brook",
+        "referenceId": "019f9f64-e39f-7609-b7ac-8919cccc24e0",
+        "fileTypeSlug": "character"
+      },
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "primary": true
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "brook",
+        "referenceId": "019f9f64-e39f-7609-b7ac-8919cccc24e0",
+        "fileTypeSlug": "character"
+      },
+      "to": "crew"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "tb-91-arrival-at-thriller-bark",
+      "referenceId": "019f8b7c-a369-74b4-b0ca-3ee34f0cdf8c",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "tb-91-the-drifting-ghost-ship",
+      "referenceId": "019f8b7c-a335-7d4c-a9c2-1501c978dcac",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "brook",
+      "referenceId": "019f9f64-e39f-7609-b7ac-8919cccc24e0",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "rumbar-pirates",
+      "referenceId": "1f247c26-c03f-5b43-abe1-2d45d5d9afa1",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

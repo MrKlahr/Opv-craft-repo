@@ -1,0 +1,171 @@
+{
+  "$craft": {
+    "referenceId": "019fbd74-41c7-715d-acde-ff898f1d1ab4"
+  },
+  "name": "Lily Carnation",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2992cefc-9cc3-4ca9-96ea-39f5abff85ae"
+  },
+  "level": 13,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 7,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "regeneration",
+        "referenceId": "10d9d10c-0629-5972-909f-9bc4fe33f2b7",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "extra-action",
+        "referenceId": "c8e82666-a099-5e22-b7da-7a43a379b039",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "energy-attacker",
+        "referenceId": "a9e0b842-ab36-551d-9030-87b868aa2494",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "The sheet represents the huge root-colony as one Master participant. Establish its Increased Size 3 footprint and actual reach on the board; the shoulder flower is the established true body, not an additional actor with free attacks. Size contributes +3 attack rolls, -3 Defense rolls and +6 critical-hit margin. Apply the Master +1 attack-roll bonus, two Attack Actions and +2 round-end Valor. Extra Action grants two Support Actions; a Slow Action consumes both. Regeneration 3 restores 30 Health at the end of each combat round, capped at maximum. A living Incapacitated colony can regain positive Health through that scheduled paid recovery; a destroyed true flower or a dead colony is not restored by Regeneration. It never resets Health to maximum or grants an unscheduled turn. Unmovable 4 resists 8 spaces of forced movement.\n\nRoot Snare holds and exposes a target; Siphoning Vine pulls prey closer and restores only its actual resolved damage. Pollen Court threatens a fixed area and must win each pulse's opposed rolls. Root Bulwark is a breakable paid Barrier. Boost/Weaken replacement and the accuracy/evasion Flaws' overwrite rules still apply. Use the actual action economy: a divided party can be tactically easier to reach, but relationship tiers never create extra attacks or free damage. No separate Perception statistic, old fixed Defense target, automatic grapple or unlimited root regrowth applies.\n\nEncounter adaptation: expose and destroy the shoulder flower as an alternative objective. Tell players what can be observed; use an Observation action with a fitting Active Attribute and a declared opposed roll or Obstacle to recognize the true body when uncertain. Before attacks on the flower, establish its actual position, exposure, range and protection. When exposed and no longer screened by the colony, a guardian or a paid Barrier, treat it as a fragile structure with 1 Durability and no absorption; a successful eligible Damage Technique destroys it under the ordinary object rules. It has no independent turn. Destroying it ends the colony and its borrowed dead crew. This is a declared scenario weak point, not a universal Master rule.\n\nReducing the root-colony to 0 Health Incapacitates it normally and stops its actions while Health is nonpositive. Any return to action requires actual scheduled healing and positive Health, never a free refill or automatic second phase. A resolved combat does not keep ticking rounds solely to undo the result. If the true flower survives, any later escape or regrowth is a separate, causally established story development, not a reversal of the earned combat result. Living captives are released when the actual colony can no longer hold them; do not resurrect genuinely dead people.",
+  "keywords": [],
+  "npc_type": "master",
+  "attributes": {
+    "guts": 27,
+    "mind": 5,
+    "spirit": 21,
+    "agility": 2,
+    "strength": 27
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "lily-carnation-siphoning-vine",
+        "referenceId": "f9365a49-2507-5645-8c17-94b5e1eefa87",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "lily-carnation-root-snare",
+        "referenceId": "b981555a-4ecc-59e9-8f70-a14b267c49b1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "lily-carnation-pollen-court",
+        "referenceId": "c6f64390-78f5-5f37-a35e-60fbb8edaeaa",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "lily-carnation-root-bulwark",
+        "referenceId": "312c5e7e-2488-5e09-8841-5e01123c8550",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Legendary",
+  "description": "A plant that eats crews. The thing on the volcano is a tubular root the size of a hillside, and it is not what you need to kill — the Lily Carnation's real body is a small, ordinary-looking flower pinned to Baron Omatsuri's left shoulder, which anyone who has met him has already looked straight at. It absorbs the life out of people and gives back what it has taken in another shape: the Baron's dead crew, walking around, made of it. When it is hungry they shrivel, and it needs feeding again.",
+  "disposition": "Patient, and not really an animal. It bargains — the arrangement with Omatsuri is a deal it offered and keeps, and it has kept it for a long time. It does not hunt; it is brought food. It has no interest in a fight it can avoid and every interest in a crew that arrives cheerful and leaves in pieces, because the pieces are the point. It feeds on people who have been separated from each other, and it is very good at arranging that before anyone notices it is there.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking. Boss build completed with individually purchased size, tactics and signature Techniques. Full NPC package and actual scenario objectives replace retired numerical behavior notes. Unspent SP/TP remain available; the encounter is not automatically escalated to spend them.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "omatsuri-island",
+      "referenceId": "019fb909-2d6e-71dd-aa3b-0e9d6175c39a",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "01a26153-a2b8-762a-b912-8fe6b979b7e0"
+  },
+  "name": "Revolver",
+  "slot": "weapon",
+  "notes": "",
+  "value": 9000,
+  "origin": "",
+  "rarity": "uncommon",
+  "weight": 2.5,
+  "category": "weapon",
+  "keywords": [
+    "firearm",
+    "gun",
+    "revolver",
+    "pistol",
+    "ranged"
+  ],
+  "seastone": false,
+  "valor_use": "Load real cartridges and fire the owner's learned ranged Technique through it with one hand. It can be the actual weapon of an Ammunition or Reload Limit on that Technique.",
+  "armor_form": "none",
+  "armor_type": "none",
+  "item_level": 1,
+  "techniques": [
+    {
+      "slug": "aimed-shot",
+      "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "damage_type": "pierce",
+  "description": "A handgun with a turning cylinder that holds six cartridges. Marine officers, gang bosses and well-paid agents carry one under a coat. It costs more than a flintlock and it is worth it the second time the trigger is pulled.",
+  "is_template": false,
+  "power_class": "ordinary",
+  "source_page": 117,
+  "weapon_form": "none",
+  "skill_grants": [],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "reload-limit"
+  ],
+  "equipment_traits": [
+    "revolver",
+    "six-shot",
+    "requires-ammunition"
+  ],
+  "mechanical_notes": "Ordinary equipment: no Skill package or SP budget. The stored item_level 1 is a schema placeholder, not a mechanical level. Six shots are six uses of real ammunition, not six attacks in a turn. The Technique sets range, damage and action.",
+  "current_form_kind": "item",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4ab1d12b-4a5e-4a9c-86c9-b112e388980a"
+  }
+}

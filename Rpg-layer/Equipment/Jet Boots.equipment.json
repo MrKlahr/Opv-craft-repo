@@ -1,0 +1,61 @@
+{
+  "$craft": {
+    "referenceId": "019f9092-22de-7208-b0ae-22d1003d40ac",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Jet Boots",
+  "slot": "worn",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7414b3ac-83e5-47df-ae25-abff090adf21"
+  },
+  "notes": "",
+  "value": 5000,
+  "origin": "",
+  "rarity": "common",
+  "weight": 3,
+  "category": "gear",
+  "keywords": [
+    "shandian",
+    "dial-tech",
+    "jet-dial",
+    "prototype",
+    "mobility",
+    "unique"
+  ],
+  "valor_use": "Wear the functional Dial greaves and select their Jump 1 equipment profile. Spend 2 Stamina and a Support Action to target Flying enemies with melee Techniques for the rest of that turn; use Jump’s printed +1 when making Athletic jumping checks.",
+  "item_level": 4,
+  "techniques": [
+    {
+      "slug": "dial-flight",
+      "referenceId": "019f9e10-2b02-7609-850f-cc02bb946912",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "description": "A prototype pair of armored greaves equipped with salvaged Jet Dials in the soles — designed for short-burst aerial dashes. Originally built by a Shandian tinkerer who studied Shura's sky combat tactics, the boots allow a warrior to close vertical distance in seconds, turning ground-bound fighters into threats the priests can't ignore. The Dials are unstable at high output — extended flight risks overheating or catastrophic misfire. They've been sitting in the village armory for two years, waiting for someone crazy enough to wear them into combat. Nobody has.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "jump",
+        "referenceId": "d8aa47fb-b909-569a-a097-5d6175789d15",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "tool",
+  "equipment_traits": [
+    "dial-tech",
+    "worn-greaves",
+    "short-burst",
+    "prototype"
+  ],
+  "mechanical_notes": "Campaign adaptation: Minor level 4, 4/4 SP for Jump 1. These prototypes support short aerial bursts. The linked Fly catalogue entry remains a separate paid Skill with its own prerequisites, costs and Level requirement; it is not granted by this4-SP package. No sustained flight, free Move Action, automatic safe landing or invented misfire damage is added. Existing Jump ranks/bonuses follow the actual Skill’s combination rules."
+}

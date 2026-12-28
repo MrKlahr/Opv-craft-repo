@@ -1,0 +1,68 @@
+{
+  "$craft": {
+    "referenceId": "019fd403-8574-77b0-9cb7-3b3f705a4a89",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Pin Joker's Feathered Motley",
+  "slot": "worn",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8a38c651-14fc-47c0-960a-54d3115ca992"
+  },
+  "notes": "",
+  "value": 70000,
+  "origin": "",
+  "rarity": "rare",
+  "weight": 3,
+  "category": "gear",
+  "keywords": [
+    "trump-pirates",
+    "costume",
+    "poison"
+  ],
+  "valor_use": "Select the loaded feather rig for Dirty Trick and Ranged Weapon Wielder 1. Dirty Trick costs 2 Valor and makes one target in your Zone of Control Surprised until the beginning of that target’s next turn. Ranged Weapon Wielder adds 2 spaces to a real Technique with Ranged Technique.",
+  "item_level": 5,
+  "techniques": [
+    {
+      "slug": "pin-jokers-feathered-motley-poison-feather-volley",
+      "referenceId": "01a1f04f-761b-735e-849b-60609c459045",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "damage_type": "pierce",
+  "description": "A jester's outfit — strapped vest, purple diamond patterning, a yellow fur collar — and **THE COSTUME IS THE WEAPON.** Its feathers are steeped in poison gas, and Hari Hari Ken scatters a volley of them across a room in one motion. Stripping him of it takes the technique with it.",
+  "is_template": false,
+  "power_class": "major",
+  "source_page": 117,
+  "weapon_form": "wounding-weapon",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "dirty-trick",
+        "referenceId": "861cb30b-54bf-5712-aef1-1068942bb70e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "clothing",
+  "equipment_traits": [
+    "worn-weapon",
+    "poison-feathers",
+    "projectile-reservoir"
+  ],
+  "mechanical_notes": "Major level 5, 9/10 SP: Dirty Trick (5), Ranged Weapon Wielder 1 (4). The poisoned feathers are a physical method, not a free poison debuff or purchased volley. The linked Valor Ranged Shot is a compatible paid-build example; a poison/area effect needs its own approved Technique. Track actual feather stock without consuming the entire costume as one shot. Loss of the rig removes this method and its equipment grants. Authored Valor equipment adaptation. The selected, functional and unsuppressed item grants this package instead of a Boost; it does not stack with other item packages."
+}

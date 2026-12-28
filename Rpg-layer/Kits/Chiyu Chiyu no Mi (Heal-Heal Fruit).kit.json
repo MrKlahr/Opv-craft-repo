@@ -1,0 +1,118 @@
+{
+  "$craft": {
+    "referenceId": "019fbf28-3f2b-7353-9b44-78089c55fba9",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Chiyu Chiyu no Mi (Heal-Heal Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1846a537-a00a-4523-ac4f-6b7a13a82299"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "soothing-palm",
+      "referenceId": "019eeddc-588d-7f70-85c0-fcbc1deb9815",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "A Paramecia that heals others through touch, at a cost paid by the user rather than the patient.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. Healing is paid for by the healer rather than the patient — every mended wound costs the user something — and no touch reaches a wound the user is too spent to share.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "unlocks_modifiers": [
+    "transform-ally"
+  ],
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Pull a crewmate back from the edge at a cost you carried yourself.",
+      "unlocks": "Skill Passive Healing"
+    },
+    {
+      "tier": 3,
+      "earns": "Mend something the world called a lost cause — a life, a limb, a fleet's worth of wounds.",
+      "unlocks": "Skill Health Transference"
+    },
+    {
+      "tier": 4,
+      "earns": "Keep a whole crew standing through a battle that should have dropped them.",
+      "unlocks": "Skill Extended Range"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Chiyu Chiyu)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Gentle Touch"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "passive-healing",
+        "referenceId": "335899e2-72d7-5621-b957-7c94135cc9c5",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "health-transference",
+        "referenceId": "51750377-f343-508f-9097-d1a18193a5d4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "extended-range",
+        "referenceId": "6e1d7da3-4258-5bf4-aed9-5c19ad02f361",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Chiyu Chiyu",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_cores": [
+    "healing"
+  ]
+}

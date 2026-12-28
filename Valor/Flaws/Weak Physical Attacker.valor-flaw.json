@@ -1,0 +1,37 @@
+{
+  "$craft": {
+    "referenceId": "e385be28-d449-552c-aa4e-0c291201f5cf"
+  },
+  "key": "weak-physical-attacker",
+  "name": "Weak Physical Attacker",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e670abe-7916-4a74-a2a7-528b9ee62589"
+  },
+  "action": "",
+  "effect": "Strength and Agility Attack decrease by 6.",
+  "season": 1,
+  "special": "",
+  "category": "flaw",
+  "level_up": "Attack decreases by a further 3.",
+  "description": "You have difficulty inflicting great amounts of Physical Damage.",
+  "plain_words": "**What it means:** Your physical, muscle-and-speed offense is weak — your brute-force hits don't land hard.\n\n**When it kicks in:** Always — it's a flat stat penalty.\n\n**The downside:** Your Strength and Agility Attack scores (used for physical melee/ranged damage that targets Defense) drop by **6** each. Each rank you buy (this upgrades fast) drops them another **3**, so it stacks quickly.\n\n**Why take it:** Gives you 3 Skill Points and cheap ranks after. Only hurts builds that rely on physical attacks. If you're a caster, energy, or Aura specialist who never fights with Strength/Agility, it's a strong source of points at almost no cost. Steer clear if you're a brawler or martial powerhouse.",
+  "in_play": "Strength and Agility Attack -6, -3 more a rank.",
+  "progression": "Fast",
+  "source_page": 38,
+  "availability": "purchasable",
+  "initial_cost": 3,
+  "upgrade_cost": 2,
+  "prerequisites": "",
+  "stat_adjustments": [
+    {
+      "stat": "strength_attack",
+      "initial": -6,
+      "per_rank": -3
+    },
+    {
+      "stat": "agility_attack",
+      "initial": -6,
+      "per_rank": -3
+    }
+  ]
+}

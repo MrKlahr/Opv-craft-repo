@@ -1,0 +1,107 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7e-8226-7bb8-a069-834305d831ac",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[FIN] 975 - Vegapunk's broadcast",
+  "saga": "final",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a010d539-ac1c-4cde-b01c-177bf5656680"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Vegapunk's dying broadcast reveals to the world that it is sinking, shattering the World Government's control of information."
+    }
+  ],
+  "subject": null,
+  "location": {
+    "slug": "egghead",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-dabfd023deec",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 975,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The scientist dies, but his final message reaches the entire world. \"The world is going to sink.\" The Void Century's truth begins to reach every ear. The Revolutionary Army rises. Forces: world-government.",
+  "predecessor": {
+    "slug": "fin-971-the-siege-of-egghead",
+    "referenceId": "019f8b7e-8218-76f4-af49-2e0e055adf9b",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The scientist dies, but his final message reaches the entire world. \"The world is going to sink.\" The Void Century's truth begins to reach every ear. The Revolutionary Army rises. Forces: world-government.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 975,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Vegapunk's dying broadcast reveals to the world that it is sinking, shattering the World Government's control of information.",
+  "headline": "Vegapunk warned the world it was sinking",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "vegapunk",
+        "referenceId": "019f9f64-e39f-7609-b7ad-bbe58a27c2e0",
+        "fileTypeSlug": "character"
+      },
+      "to": "gone"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "lucci",
+        "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: New World"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "kaku",
+        "referenceId": "019f386a-2fbd-78dc-88f3-aad1a7b45e21",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: New World"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "borsalino",
+        "referenceId": "019f9f64-e39f-7609-b7ac-8730e633a762",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: New World"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "vegapunk",
+      "referenceId": "019f9f64-e39f-7609-b7ad-bbe58a27c2e0",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "vegapunk",
+      "referenceId": "019f9f64-e39f-7609-b7ad-bbe58a27c2e0",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "revolutionary-army",
+      "referenceId": "019f9f64-e39f-7609-b7ae-019f10b397cd",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019fb4ec-3a69-71aa-b2df-6385e233a6dd"
+  },
+  "name": "On Air Crewman",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d094fd46-377e-4806-85c7-2817f9b61c6a"
+  },
+  "level": 8,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Skirmishes and gathers. Prefers to withdraw with information rather than win, because information is what the crew actually sells.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 4,
+    "mind": 5,
+    "spirit": 4,
+    "agility": 8,
+    "strength": 4
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "on-air-crewman-showstopper-spin-kick",
+        "referenceId": "01a1f047-6040-763c-9a16-800dc72d7dfd",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A crewman of the On Air Pirates — half performer, half pirate, and listening a good deal more than he is talking.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "onigashima",
+      "referenceId": "019f9f33-74bd-72f8-a9e7-eea0dfaa79f1",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-75ba-72f4-9b3d-2fb25302cb3e",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[DRE] 884 - The Birdcage",
+  "saga": "dressrosa",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a798a58e-da48-428d-a047-d4bdba4242c1"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": {
+    "slug": "doflamingo",
+    "referenceId": "019f387b-111f-7c10-ac6a-1e1e45b66882",
+    "fileTypeSlug": "character"
+  },
+  "location": null,
+  "authority": "canon",
+  "start_day": 884,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Doflamingo's ultimate technique: strings cage the entire island, contracting inward to shred everything inside. The crew must stop him before the cage closes. Forces: donquixote-doflamingo, straw-hat-pirates.",
+  "predecessor": {
+    "slug": "dre-884-usopp-becomes-god",
+    "referenceId": "019f8b7c-75ad-7ebc-bfea-4e1de2ea7ba6",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Doflamingo's ultimate technique: strings cage the entire island, contracting inward to shred everything inside. The crew must stop him before the cage closes. Forces: donquixote-doflamingo, straw-hat-pirates.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 884,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Doflamingo's ultimate technique: strings cage the entire island, contracting inward to shred everything inside.",
+  "headline": "A cage of strings closed around Dressrosa",
+  "danger": {
+    "id": "birdcage",
+    "scale": "island",
+    "where": "dress-rosa",
+    "days": 2,
+    "chance": 0,
+    "threat": "Critical",
+    "starts": "happened",
+    "meet": "Doflamingo's closing strings cut through every escape route to the harbor",
+    "faction": "Donquixote Family",
+    "ended_by": "[DRE] 885 - King Kong Gun"
+  },
+  "requires": [
+    {
+      "slug": "dre-883-arrival-at-dressrosa",
+      "referenceId": "019f8b7c-7580-7704-a3b9-402cbc09efa8",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "doflamingo",
+      "referenceId": "019f387b-111f-7c10-ac6a-1e1e45b66882",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "donquixote-family",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e9d76183339c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

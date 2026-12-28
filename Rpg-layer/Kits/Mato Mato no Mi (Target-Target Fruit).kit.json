@@ -1,0 +1,134 @@
+{
+  "$craft": {
+    "referenceId": "019fd1fe-483a-75bd-8633-b446c3f1fc85",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Mato Mato no Mi (Target-Target Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c1811bdd-251c-4025-b98e-a45c5e22a0ff"
+  },
+  "notes": "CANON. Two abilities because the fruit is two acts and they happen at different moments: the touch that marks, and every throw afterwards. The mark is the dangerous half — it is the throws that kill, but it is the touch that decides who dies, and it cannot be undone while the user is awake.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "flying-pirates"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "target-mark",
+      "referenceId": "019fd1fc-c51d-7128-88ee-a2255aa8349b",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "homing-throw",
+      "referenceId": "019fd1fc-c51b-7058-8600-adfc598ac356",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Mato Mato no Mi (Target-Target Fruit) - Paramecia. One bare-handed touch brands a target; anything thrown by that hand then chases the brand until it strikes or is stopped. The mark ends only when the user is knocked out or killed. It also took the user's ability to swim, which for a fish-man is a joke the sea has not stopped telling.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The mark cannot be lifted while the user is awake and standing — but it is made bare-handed at contact, and an enemy who keeps the caster from ever touching him can never be branded at all.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Mark a foe and let a thrown thing finish the fight with the mark as witness.",
+      "unlocks": "Skill Lingering Harm (The Mark Holds)"
+    },
+    {
+      "tier": 3,
+      "earns": "Put a doom on one enemy — a target that will be hunted until you fall.",
+      "unlocks": "Skill Curving Strikes (Doomed Brand)"
+    },
+    {
+      "tier": 4,
+      "earns": "Bring down an enemy who saw the throw coming — and was taken anyway.",
+      "unlocks": "Skill Deeper Power (Harder Throw)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — let the brand rule the whole field.",
+      "unlocks": "Skill Awakening (Mato Mato)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sure-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e876efffe5a5",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "A Throw That Cannot Miss"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "A Throw That Cannot Miss"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "The Mark Holds",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "curving-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-cd594503ac02",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Doomed Brand",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Harder Throw",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Mato Mato",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "indirect-attack",
+    "line-variation"
+  ]
+}

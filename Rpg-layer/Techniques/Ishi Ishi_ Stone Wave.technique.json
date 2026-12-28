@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fc-b4cbef307b3e"
+  },
+  "key": "ishi-ishi-stone-wave",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Ishi Ishi: Stone Wave",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a9730841-0939-4bbf-886c-416e71792f32"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nAll targeted ground becomes Rough Terrain for the rest of the battle. This is a paid Season 2 modifier.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "ishi-ishi-no-mi-stone-stone-fruit",
+      "referenceId": "019fa4e3-a7a3-74b1-88fd-3c8660590af7",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "terrain-disruption",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "earth",
+  "description": "The floor of the city stands up and walks in one direction.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The floor of the city stands up and walks in one direction — a rolling wave of stone that mows down everything in a straight strip ahead of you.\n\n**How to use it:** Spend your Attack for the turn and 8 Stamina.\n\n**The details:**\n- **Line, 4 squares long** starting at you. Everyone in that strip is a target (get ready for that) — and it can reach Flying foes.\n- Roll d10 + Spirit against each target's defense; ties go to you.\n- Damage = 35 + your [Spirit] attack score, minus each target's Resistance.\n- The ground it rolls over becomes Rough Terrain for the rest of the battle.\n\n**Good to know:** Friends caught in the line are hit too. You pay the Stamina even if you miss. Needs the Stone-Stone Fruit.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Ishi Ishi no Mi (Stone-Stone Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

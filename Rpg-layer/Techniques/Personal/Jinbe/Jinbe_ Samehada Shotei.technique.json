@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-373aeb8d4c95"
+  },
+  "key": "jinbe-samehada-shotei",
+  "core": "boost",
+  "haki": false,
+  "mode": "technique",
+  "name": "Jinbe: Samehada Shotei",
+  "owner": {
+    "slug": "jinbe",
+    "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Support Action. Grant Iron Defense rank 4, Great Evasion rank 1, Resistant rank 3 (26 SP) for 3 rounds.\n\nSelf Only: it works on the user alone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "fish-man-karate",
+      "referenceId": "01a1b668-6bf4-7338-a9a7-ede544fd3ded",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 14,
+  "damage_type": "none",
+  "damage_type_2": "none",
+  "description": "Shark Skin Palm. Jinbe meets the blow with an open palm of Fish-Man Karate and turns it aside. He guarded Luffy with it in the Summit War.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Jinbe's guard: for 3 rounds he is much harder to hurt and to hit.\n\n**How to use it:** Spend your Support action and 27 Stamina.\n\n**The details:**\n- For 3 rounds: Iron Defense rank 4, Great Evasion rank 1, Resistant rank 3.\n- Self Only: it works on the user alone.\n\n**Good to know:** Works on Jinbe alone. You pay the Stamina even if it fails.",
+  "requirements": "Requires actual access to Fish-Man Karate. Source ownership alone does not purchase this entry.",
+  "skill_grants": [
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 20,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Summit War), added 3 Dec 2026. Boost Core, Self Only: Skills worth 26 SP (up to 2 × Core Power). Technique Level 14 (Core Power 14, Modifier levels 0), built for Jinbe at level 22 ([WCR] 918 - Jinbe stays behind).",
+  "minimum_core_power": 1
+}

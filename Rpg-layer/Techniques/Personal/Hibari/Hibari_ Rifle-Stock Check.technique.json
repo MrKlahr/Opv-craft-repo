@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "a6d3b42f-763c-5dff-a86a-d69788c85a02"
+  },
+  "key": "hibari-rifle-stock-check",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Hibari: Rifle-Stock Check",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5941e3cc-a132-4c8e-96fe-70fc11ad4cbe"
+  },
+  "owner": {
+    "slug": "hibari",
+    "referenceId": "f0186951-3d99-5486-bcd2-1f255c20710a",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's matching Active Attribute or a legal defensive substitution. Attacker wins ties. On a hit, deal 15 + 5 × personal Core Power + the owner's Agility Attack, reduced by Defense, minimum 0. Pay the computed Stamina cost even on a miss. No separate weapon damage or extra attacks are added. Target one enemy in Zone of Control.",
+  "limits": [],
+  "source": {
+    "slug": "universal-kit",
+    "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "modifiers": [],
+  "core_power": 2,
+  "damage_type": "crush",
+  "description": "Caught too close for a clear shot, she turns the wooden stock into a hurried strike and tries to make room.",
+  "flaw_grants": [],
+  "plain_words": "Caught too close for a clear shot, she turns the wooden stock into a hurried strike and tries to make room. Use the printed action, opposed roll and cost; pay Stamina even if the attempt misses.",
+  "source_page": 80,
+  "requirements": "Hibari must have the stated training, tools and access; the learned row supplies personal Core Power.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction.",
+  "minimum_core_power": 1
+}

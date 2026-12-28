@@ -1,0 +1,146 @@
+{
+  "$craft": {
+    "referenceId": "019fb933-db16-7359-a8fd-bb8ba287bf66"
+  },
+  "log": [],
+  "boss": {
+    "slug": "mad-treasure",
+    "referenceId": "019fb933-db16-7359-a8fd-9c71c7fc7875",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Find what other people have lost, and get paid by whoever wanted it most. The crew has no flag worth dying for and no sea it wants — it wants the contract, and it will take one from anybody.",
+  "name": "Treasure Pirates",
+  "seat": null,
+  "goals": [
+    {
+      "goal": "Find what other people have lost, and get paid by whoever wanted it most. The crew has no flag worth dying for and no sea it wants — it wants the contract, and it will take one from anybody.",
+      "status": "active",
+      "priority": "primary"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/da3b6855-02d7-4fc1-a95b-202e88dc0175"
+  },
+  "notes": "A MERCENARY CREW, WHICH THIS PROJECT DID NOT HAVE. Every other hostile faction here wants territory, a title or revenge. This one wants to be paid, which means any faction with an economic column can rent it — including ones that cannot be seen acting directly. `intelligence` and `economic` are deliberately close to `military`: the crew is worth more as a service than as an enemy.\n\nIN THE SPECIAL THEY ARE UNDER CONTRACT TO GILD TESORO, hunting Olga for the Pure Gold. That contract is left UNWRITTEN here — Gran Tesoro is `not_formed` until day 320 and this crew is active now. It is a hook a GM can spend the moment they want Tesoro to have a reach he should not yet have.",
+  "ships": [
+    {
+      "slug": "trazou",
+      "referenceId": "01a19d31-3675-7174-98d8-f36943659215",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "Paradise",
+    "New World"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "mad-treasure",
+        "referenceId": "019fb933-db16-7359-a8fd-9c71c7fc7875",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Captain"
+    },
+    {
+      "member": {
+        "slug": "naomi",
+        "referenceId": "019fb933-db16-7359-a8fd-a952851620a3",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Archer"
+    },
+    {
+      "member": {
+        "slug": "psycho-p",
+        "referenceId": "019fb933-db16-7359-a8fd-b350e93668bb",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Enforcer"
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "purpose": "Find what other people have lost, and get paid by whoever wanted it most. The crew has no flag worth dying for and no sea it wants — it wants the contract, and it will take one from anybody.",
+  "flagship": {
+    "slug": "trazou",
+    "referenceId": "01a19d31-3675-7174-98d8-f36943659215",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "treasure-pirate-hunter",
+      "referenceId": "019fce38-6a07-71b4-b500-1237cae2e6d7",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "",
+  "locations": [],
+  "relations": [
+    {
+      "note": "The standing retainer: Tesoro pays and Mad Treasure's crew finishes — off-the-books retrieval work, with the hunt for Olga and the Pure Gold as the current commission.",
+      "stance": "vassal",
+      "faction": {
+        "slug": "gran-tesoro-government",
+        "referenceId": "019fb900-4958-722c-abfb-0f360c88ef13",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A straw-hat rookie weighs nothing on the contract boards; the crew would not know the name until somebody pays them to.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Professional enough to keep most jobs off Navy registers, pirate enough that a patrol boarding on a bad day ends in gunfire.",
+      "stance": "wary",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Mad Treasure decides and the crew executes. Naomi Drunk and Psycho P are the only two he tells anything in advance.",
+  "reputation": "Treasure hunters with a reputation for delivering. Not feared the way a pirate crew is feared; hired the way a pirate crew is not.",
+  "description": "Several dozen treasure hunters under Mad Treasure, of whom only Naomi Drunk and Psycho P hold any seniority. They work for hire and they finish. What separates them from a pirate crew is that they have no ambition beyond the job in front of them — which makes them available to people who would never employ pirates.",
+  "threatLevel": "Emerging",
+  "currentGoals": [],
+  "threat_level": "Emerging",
+  "whatTheyKnow": "",
+  "authoring_notes": "",
+  "outsider_posture": "Transactional. Not hostile until somebody is paying them to be, at which point completely.",
+  "publicReputation": "Treasure hunters with a reputation for delivering. Not feared the way a pirate crew is feared; hired the way a pirate crew is not.",
+  "posture_to_player": "Transactional. Not hostile until somebody is paying them to be, at which point completely.",
+  "formation_condition": "",
+  "leadershipStructure": "Mad Treasure decides and the crew executes. Naomi Drunk and Psycho P are the only two he tells anything in advance.",
+  "resource_beri": 4000000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "019fd1a8-df4d-708a-b66b-082156120054",
+        "fileTypeSlug": "equipment",
+        "slug": "mad-treasures-chain"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "referenceId": "019fb347-cda9-7770-af8d-08c889e5e7c8",
+        "fileTypeSlug": "equipment",
+        "slug": "compass-rose"
+      },
+      "quantity": 1
+    }
+  ]
+}

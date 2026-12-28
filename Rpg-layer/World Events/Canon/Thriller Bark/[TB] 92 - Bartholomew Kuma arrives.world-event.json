@@ -1,0 +1,116 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-cae6-78dc-877c-9fefa9ca9942",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[TB] 92 - Bartholomew Kuma arrives",
+  "saga": "thriller-bark",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e1de91c2-a79e-4b09-b096-24170d6b4122"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Kuma arrives at Thriller Bark under orders to eliminate witnesses of Moria's defeat."
+    }
+  ],
+  "subject": {
+    "slug": "kuma",
+    "referenceId": "019f387d-6d8c-775c-a2a8-f8288cc9978f",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "thriller-bark",
+    "referenceId": "01a19d31-309a-7268-844b-7110d5495ccc",
+    "fileTypeSlug": "ship"
+  },
+  "authority": "canon",
+  "start_day": 92,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Before the crew can celebrate, another Warlord appears. Bartholomew Kuma (bartholomew-kuma) has orders: eliminate every witness to Moria's defeat and protect the Warlords' reputation. He offers a deal — give him Luffy's head, and the rest live. The crew refuses. Forces: bartholomew-kuma, seven-warlords-of-the-sea, straw-hat-pirates, world-government.",
+  "predecessor": {
+    "slug": "tb-92-moria-defeated-shadows-return",
+    "referenceId": "019f8b7c-cacf-7d74-8e5d-3f1188c78bb5",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Before the crew can celebrate, another Warlord appears. Bartholomew Kuma (bartholomew-kuma) has orders: eliminate every witness to Moria's defeat and protect the Warlords' reputation. He offers a deal — give him Luffy's head, and the rest live. The crew refuses. Forces: bartholomew-kuma, seven-warlords-of-the-sea, straw-hat-pirates, world-government.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 92,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Kuma arrives at Thriller Bark under orders to eliminate witnesses of Moria's defeat.",
+  "danger": {
+    "id": "kumas-witnesses",
+    "scale": "island",
+    "where": "thriller-bark",
+    "days": 1,
+    "chance": 0,
+    "threat": "Critical",
+    "starts": "happened",
+    "meet": "Kuma hunts witnesses to Moria's defeat under Government orders",
+    "faction": "World Government",
+    "ended_by": "[TB] 92 - Zoro's sacrifice — \"Nothing... nothing at all\""
+  },
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "kuma",
+        "referenceId": "019f387d-6d8c-775c-a2a8-f8288cc9978f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Thriller Bark"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "perona",
+        "referenceId": "019f9f64-e39f-7609-b7ad-5d9ec4c3e1f4",
+        "fileTypeSlug": "character"
+      },
+      "to": "Kuraigana Island"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "tb-92-moria-defeated-shadows-return",
+      "referenceId": "019f8b7c-cacf-7d74-8e5d-3f1188c78bb5",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "kuma",
+      "referenceId": "019f387d-6d8c-775c-a2a8-f8288cc9978f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "seven-warlords-of-the-sea",
+      "referenceId": "019f3877-9116-7768-9d26-4e3c2c5cb694",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

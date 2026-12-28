@@ -1,0 +1,80 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-e196cca5c51c"
+  },
+  "haki": false,
+  "name": "New World Pirate",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/5a6fb3fb-b362-4487-9fb5-d088855d2e7b",
+    "generation": {
+      "prompt": "A battle-hardened New World pirate crewman lunges toward the viewer, swinging a heavy, nicked cutlass in a brutal killing stroke. Broad-shouldered and rugged, with weather-beaten skin, a scarred grin, and a battered tricorn hat, he wears mismatched dark seafarer’s gear, a frayed sash, and scuffed leather armor—generic kit, no recognizable faction insignia. Two fellow pirates rush behind him through smoke and flying grit, one raising a curved blade, the other bracing behind a crude shield. Frame the lead fighter in a dynamic low-angle three-quarter view, his weapon cutting diagonally across the foreground. Set the clash amid a wrecked New World port at night: broken timber, shattered stone, and distant ship silhouettes under storm clouds. Bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte fabrics and weathered metal; dramatic firelit highlights against deep indigo shadows, with sparks and dust catching the light. Vivid, forceful premium anime adventure concept art.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 12,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Caribou Pirate.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Tests a stranger with one hard exchange. Presses the weak without mercy and gives ground to real strength.",
+  "keywords": [
+    "generic",
+    "pirate",
+    "new world pirate",
+    "crewman",
+    "veteran"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "new-world-pirate-killing-stroke",
+        "referenceId": "01a20ded-09e1-7302-932c-9ca149504677",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Rank-and-file of the many nameless crews that scrape a living in the New World under no Emperor's flag. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 3,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "members": [
+    {
+      "npc": {
+        "slug": "columbus",
+        "referenceId": "01a2367e-74fd-713d-9983-78cb2aa22b59",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Columbus",
+      "note": "Yonta Maria fleet officer with orange curls; orderly, leads in Orlumbus's place."
+    }
+  ]
+}

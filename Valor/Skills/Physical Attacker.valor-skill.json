@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea"
+  },
+  "key": "physical-attacker",
+  "name": "Physical Attacker",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2b06cf8e-5211-4195-b602-c92af9e423dc"
+  },
+  "action": "",
+  "effect": "Strength and Agility Attack increases by 6.",
+  "season": 1,
+  "special": "",
+  "category": "permanent",
+  "level_up": "Strength and Agility Attack increases by a further 3.",
+  "description": "You are an aggressive fighter capable of striking powerful blows.",
+  "plain_words": "**What it does:** You're an aggressive brawler whose raw physical strikes hurt more than the average fighter's.\n\n**How to use it:** Always on — no action needed.\n\n**The details:**\n- Your Strength Attack and Agility Attack scores each increase by 6.\n- Each additional rank adds another 3 to both.\n\n**Good to know:** A straightforward damage boost for anyone who fights with their body (fists, blades, bows). Costs 6 Skill Points, then 3 per upgrade, and it scales across a long campaign.",
+  "in_play": "Strength and Agility Attack +6, +3 more a rank. Opens the Launch Extra.",
+  "progression": "Slow",
+  "source_page": 40,
+  "availability": "purchasable",
+  "initial_cost": 6,
+  "upgrade_cost": 3,
+  "prerequisites": "",
+  "stat_adjustments": [
+    {
+      "stat": "strength_attack",
+      "initial": 6,
+      "per_rank": 3
+    },
+    {
+      "stat": "agility_attack",
+      "initial": 6,
+      "per_rank": 3
+    }
+  ],
+  "unlocks_modifiers": [
+    "launching-attack"
+  ]
+}

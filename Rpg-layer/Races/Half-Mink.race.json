@@ -1,0 +1,81 @@
+{
+  "$craft": {
+    "referenceId": "01a18c2b-3873-7dd4-9b5c-99b05bebc0de"
+  },
+  "name": "Half-Mink",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6c8e5bb7-3c40-4c33-9626-ad36515a852f",
+    "focalPoint": {
+      "x": 0.43,
+      "y": 0.11
+    }
+  },
+  "powers": [
+    "Electro — half-minks generate and channel lightning from their fur, as strong as any full mink",
+    "Bestial traits by degree — claws, ears, agility or senses inherited unevenly",
+    "A mink's loyalty with a human's comfort among humans",
+    "Sulong — tied to the strength of their mink blood; for some it flickers, for others it burns"
+  ],
+  "status": "rare",
+  "traits": [
+    "A light dusting of fur, animal ears or a tail — mink traits softened into a human silhouette",
+    "The mink spark, as bright as in their furred kin",
+    "Accepted on Zou, at home on ships, welcome almost nowhere else completely",
+    "Loyal to a fault, like their furred kin"
+  ],
+  "culture": "Half-minks live between the wild and the settled world, often raised on Zou but drawn outward by the human half of their blood. They keep a mink's loyalty, spark and beast-heart while fitting into human society more easily than their furred kin — a bridge, and sometimes a lonely one, between the two peoples.",
+  "history": "Born where mink and human life touches — usually when a mink leaves Zou for the world and finds a family there. Half-minks are rare, and their history is written in individual lives: warriors, sailors, wanderers who belong fully to neither world and make their own way in both.",
+  "homeland": "Zou, and the human ports where their bloodlines were founded",
+  "parentRace": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "description": "A rare people born of mink and human blood — carrying the full spark of Electro, a trace of fur, and a mink's loyal heart in a human shape. Half-minks live in both worlds and belong fully to neither.",
+  "relatedRaces": [
+    {
+      "slug": "mink",
+      "referenceId": "01a18c2b-387b-721c-9fb1-9ce6ae62d882",
+      "fileTypeSlug": "race"
+    },
+    {
+      "slug": "human",
+      "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+      "fileTypeSlug": "race"
+    }
+  ],
+  "initiativeBonus": 1,
+  "racialForms": [
+    {
+      "key": "sulong",
+      "kind": "power",
+      "name": "Sulong",
+      "trigger": "Only under a full moon they can see. Ends when the moon is hidden, when they choose, or when they fall.",
+      "appearance": "Their fur turns white and grows long and wild, their eyes burn red, and their body swells larger, faster and fiercer: the Moon Lion of the Mink Tribe.",
+      "unlock_level": 1
+    }
+  ],
+  "racialPowers": [
+    {
+      "slug": "electro",
+      "referenceId": "01a18c67-df99-7ed0-aa5e-5a3f6a04011c",
+      "fileTypeSlug": "valor-skill"
+    },
+    {
+      "slug": "sulong",
+      "referenceId": "01a18c67-b9a7-77c4-959d-0963e3789cdb",
+      "fileTypeSlug": "valor-skill"
+    }
+  ],
+  "racialSkills": [
+    "electro",
+    "sulong"
+  ],
+  "racialFlaws": [
+    {
+      "slug": "discriminated",
+      "referenceId": "01a22944-0e0b-7337-b1fa-62df600a9d26",
+      "fileTypeSlug": "valor-flaw"
+    }
+  ]
+}

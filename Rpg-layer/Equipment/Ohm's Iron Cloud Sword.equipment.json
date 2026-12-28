@@ -1,0 +1,69 @@
+{
+  "$craft": {
+    "referenceId": "019f6628-2cd6-788c-bdc4-71887db4254f",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Ohm's Iron Cloud Sword",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/fc9614e0-8451-444d-8144-ea4d2b78ea0a"
+  },
+  "notes": "",
+  "value": 150000,
+  "origin": "",
+  "rarity": "rare",
+  "weight": 4,
+  "category": "weapon",
+  "keywords": [
+    "sword",
+    "skypiea",
+    "iron-cloud"
+  ],
+  "valor_use": "Select the 14-SP iron-cloud package: Long Reach extends Techniques without targeting Modifiers one space beyond Zone of Control, while Great Accuracy adds +1 to attack rolls. The material’s slight reshaping explains the blade’s changing line, not unlimited transformation.",
+  "item_level": 7,
+  "techniques": [
+    {
+      "slug": "slash",
+      "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "damage_type": "slash",
+  "description": "A sword forged from iron cloud — a unique Skypiean material that exists between solid and vapor. The blade is impossibly sharp, lighter than steel, and can reshape slightly mid-swing. Ohm's weapon is an extension of his will, guided by his powerful Mantra. It hums faintly when drawn — the sound of compressed air trapped in metal.",
+  "is_template": false,
+  "power_class": "major",
+  "source_page": 117,
+  "weapon_form": "rending-strike",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "long-reach",
+        "referenceId": "41dc8cac-7b10-5b1e-82e2-ec9d874324d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "sword",
+    "finesse-weapon",
+    "iron-cloud",
+    "shape-changing-blade"
+  ],
+  "mechanical_notes": "The unusual cloud material and mid-swing reshaping support a reach-changing, light and precise weapon rather than a copy of its owner’s Mantra.\n\nCampaign Valor equipment adaptation. Major level 7; 14/14 SP in the standard package. Ohm’s Mantra, prediction and knowledge are not granted. Existing targeting geometry still applies, Great Accuracy conflicts with Great Evasion, and cloud material does not provide automatic armor penetration or invulnerability. The selected item Skill package shares the enhancement source with a Boost; it is not added to every other worn item. Granted ranks merge with existing ranks and end when the item is unavailable or its special profile is suppressed."
+}

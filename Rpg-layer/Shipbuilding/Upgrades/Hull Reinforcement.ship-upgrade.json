@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "01a1a1bf-1c86-7c68-90c2-372b5b340c10"
+  },
+  "key": "hull-reinforcement",
+  "name": "Hull Reinforcement",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2cbc63c9-df25-41b9-92bc-05c7ffc92bd5"
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "effects": [],
+      "cost_beri": 50000,
+      "work_days": 1,
+      "cost_materials": 2,
+      "component_quantity": 0,
+      "specialist_requirement": "A competent shipwright."
+    },
+    {
+      "tier": 2,
+      "effects": [
+        {
+          "kind": "hull_max_bonus",
+          "amount": 1,
+          "material_cost": 0,
+          "uses_per_scene": 0,
+          "extra_ammo_cost": 0
+        }
+      ],
+      "cost_beri": 200000,
+      "work_days": 3,
+      "cost_materials": 6,
+      "component_quantity": 0,
+      "specialist_requirement": "A competent shipwright experienced in hull framing."
+    },
+    {
+      "tier": 3,
+      "effects": [
+        {
+          "kind": "hull_max_bonus",
+          "amount": 2,
+          "material_cost": 0,
+          "uses_per_scene": 0,
+          "extra_ammo_cost": 0
+        }
+      ],
+      "cost_beri": 800000,
+      "work_days": 7,
+      "cost_materials": 12,
+      "component_quantity": 1,
+      "required_component": {
+        "slug": "reinforced-keel-timber",
+        "referenceId": "01a1a1bd-d7da-7c08-a74b-7d28072848ad",
+        "fileTypeSlug": "equipment"
+      },
+      "specialist_requirement": "A shipwright with established keel and structural-reinforcement experience."
+    }
+  ],
+  "description": "Structural bracing, reinforced ribs and keel plating that increase a vessel's resilience in sea-range battles. Tier I establishes standard structural bracing; Tier II increases Hull Meter Maximum by 1; Tier III increases Hull Meter Maximum by 2 (capped at 10).",
+  "suggested_roles": [
+    "Shipwright"
+  ],
+  "requires_dockyard": true,
+  "suggested_deck_type": "Main Deck",
+  "requires_enclosed_room": false,
+  "allowed_specializations": [
+    "none"
+  ]
+}

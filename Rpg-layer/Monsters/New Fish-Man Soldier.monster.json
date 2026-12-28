@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019fb4ec-3a69-71aa-b2df-5c1b5c7447cb"
+  },
+  "name": "New Fish-Man Soldier",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/642bac1f-40de-400b-a480-c7edab78d43b"
+  },
+  "level": 9,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights in numbers and expects to win by them. Far stronger underwater; a fight taken into the water is a fight already lost.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 2,
+    "spirit": 6,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "new-fish-man-soldier-ten-man-rifle-butt",
+        "referenceId": "01a1f047-6040-763c-9a16-59e4f6685e1e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A fish-man of the District with a rifle and a grievance he inherited, ten times stronger than a human and considerably angrier.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "pierce",
+  "home": [
+    {
+      "slug": "fish-man-district",
+      "referenceId": "019f9f64-e39f-7609-b7ae-aee1fabcff7e",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

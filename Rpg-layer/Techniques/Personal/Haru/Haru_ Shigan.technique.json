@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "01a1f036-b200-7602-8620-4bcc234b4f2a"
+  },
+  "key": "haru-shigan",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Haru: Shigan",
+  "owner": {
+    "slug": "haru",
+    "referenceId": "019f9bc5-1e20-781c-a45f-e1328e8488ce",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Agility Attack. Subtract Defense, minimum 0. Targets one adjacent enemy in Zone of Control.\n\nSource: Rokushiki.",
+  "limits": [],
+  "source": {
+    "slug": "rokushiki",
+    "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "rokushiki",
+      "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "based_on": {
+    "slug": "shigan-finger-pistol",
+    "referenceId": "019f3868-42fc-7dc8-9d6b-1e7ee0fe556b",
+    "fileTypeSlug": "technique"
+  },
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 3,
+  "damage_type": "pierce",
+  "description": "The first of the Six Powers Cipher Pol taught him: a fingertip driven at bullet speed. Haru's Shigan is quick rather than heavy, aimed at the gap in a guard more than at the bone behind it.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Haru's Shigan, the Finger Pistol: one fingertip strikes at bullet speed and punches through like a gunshot.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Hits one enemy right next to you.\n- Roll d10 + Dexterity; the target rolls to defend. You win ties.\n- Damage: 15 + 5 × Core Power + your Agility attack score, minus their Defense.\n\n**Good to know:** You pay the Stamina even if you miss. Needs Rokushiki.",
+  "source_page": 80,
+  "requirements": "Haru's personal Technique. Requires the Rokushiki Source.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Personal rebuild for Haru replacing Valor Agile Strike (18 Nov 2026). Same build: plain Damage Core on Agility, no Modifiers or Limits.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1ee7862d-571d-459b-b805-b59134bbb9cb"
+  }
+}

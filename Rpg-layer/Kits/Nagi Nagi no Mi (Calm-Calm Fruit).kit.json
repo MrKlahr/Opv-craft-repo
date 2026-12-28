@@ -1,0 +1,134 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fd-4750106e87ec",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Nagi Nagi no Mi (Calm-Calm Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/cb7eb341-c259-4f3b-b653-0338d47077ce"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "nagi-nagi-silent-sphere",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-c7aa7797e1c8",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "nagi-nagi-soundless-approach",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-ca8cae48f096",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "nagi-nagi-words-for-one",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-cfe81f3895eb",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Nagi Nagi no Mi (Calm-Calm Fruit) — Paramecia-type. The user creates a soundless field. Nothing inside it can be heard from outside — no voice, no gunshot, no scream. It is a fruit for saying things that must not be overheard, and for killing quietly.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The silence walls sound in, not sense — it hides nothing from a Watching eye or a working nose, and it does nothing against ears that do not rely on hearing, so a foe who watches rather than listens walks straight through the still air.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Do what must not be heard and leave no one the wiser — a kill, a meeting, a theft, all of it quiet.",
+      "unlocks": "Skill Practiced Flow (Quiet Effort)"
+    },
+    {
+      "tier": 3,
+      "earns": "Mute a whole scene at once — say or do what the rest of the world is meant never to know.",
+      "unlocks": "Skill Shadow Meld"
+    },
+    {
+      "tier": 4,
+      "earns": "Close a fight soundlessly end to end — where the first strike was never the last thing heard.",
+      "unlocks": "Skill Bursting Strikes (A Wider Silence)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — let the quiet take a field that tried to shout.",
+      "unlocks": "Skill Awakening (Nagi Nagi)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "careful-blasts",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c1704bcf9856",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Soundless Sphere"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Soundless Sphere"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Quiet Effort",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "shadow-meld",
+        "referenceId": "561ab18a-1347-5ad6-8a01-93c6b8a9cd06",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bursting-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-bc810d59e072",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "A Wider Silence",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Nagi Nagi",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

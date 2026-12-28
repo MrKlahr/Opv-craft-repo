@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "36518d70-3d98-5787-9336-0966dda50fd6"
+  },
+  "key": "empower-attack",
+  "name": "Empower Attack",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d8d0e3f0-74a6-4d18-bd56-79c4690c0e8e"
+  },
+  "action": "",
+  "effect": "When using a Damage Core Technique that requires only an Attack Action, you can instead use a Slow Action. If you do, the damage inflicted by the Technique is increased by 6.",
+  "season": 1,
+  "special": "",
+  "category": "situational",
+  "level_up": "Damage increases by a further 3.",
+  "description": "You can spend more time preparing an attack to increase its power.",
+  "plain_words": "**What it does:** You take extra time to line up and wind up an attack so it lands much harder.\n\n**How to use it:** Uses your whole turn (a Slow action) instead of just your one Attack for the turn.\n\n**The details:**\n- For a damage technique that normally only needs an Attack action, you may instead spend a Slow action.\n- If you do, that technique deals 6 extra damage.\n\n**Good to know:** Upgradeable: each rank adds 3 more damage. Bigger hit, but you give up the rest of your turn.",
+  "in_play": "On your attack card: spend the whole turn on a Damage move for +6 damage, +3 a rank.",
+  "progression": "Fast",
+  "source_page": 43,
+  "availability": "purchasable",
+  "initial_cost": 6,
+  "upgrade_cost": 3,
+  "prerequisites": "",
+  "stat_adjustments": [],
+  "triggers": [
+    {
+      "when": "attack",
+      "does": "empower",
+      "amount": 6,
+      "per_rank": 3
+    }
+  ]
+}

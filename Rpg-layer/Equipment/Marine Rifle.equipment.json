@@ -1,0 +1,56 @@
+{
+  "$craft": {
+    "referenceId": "019f0aef-2d78-7a98-9eed-6cbad702cb57",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Marine Rifle",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/65c68d7a-38c2-498c-bfbb-6cd859a3eaf2"
+  },
+  "notes": "",
+  "value": 25000,
+  "origin": "",
+  "rarity": "uncommon",
+  "weight": 7,
+  "category": "weapon",
+  "keywords": [
+    "finesse-weapon",
+    "firearm",
+    "gun",
+    "rifle",
+    "marines"
+  ],
+  "valor_use": "Fire real suitable ammunition through a personally learned ranged Technique such as Aimed Shot. The long stock gives a stable firing method; its Marine crest is visible evidence of issue and may affect an inspection.",
+  "item_level": 1,
+  "techniques": [
+    {
+      "slug": "aimed-shot",
+      "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": true,
+  "damage_type": "pierce",
+  "description": "Standard-issue bolt-action rifle carried by Marine sentries throughout the East Blue. Reliable at range, slow to reload. Stamped with the Marine seagull crest on the stock.",
+  "is_template": false,
+  "power_class": "ordinary",
+  "skill_grants": [],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "firearm",
+    "requires-ammunition",
+    "marine-issue"
+  ],
+  "mechanical_notes": "This is reliable standard-issue hardware, with no exceptional scope, mechanism or material described.\n\nOrdinary equipment: no SP package. The stored item_level 1 is a schema placeholder, not a mechanical level. Keep the firearm loaded, usable and in both hands. Aimed Shot retains its own immobility and action rules. Ammunition or reload discounts/requirements exist only in the actual learned build; the crest neither makes the carrier a Marine nor creates ammunition.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "reload-limit"
+  ],
+  "unlocks_modifiers": [
+    "indirect-attack"
+  ]
+}

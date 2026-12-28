@@ -1,0 +1,386 @@
+{
+  "$craft": {
+    "referenceId": "01a22cee-15a6-74b0-bd9a-d14a4eb0dc71"
+  },
+  "name": "High Town Wants The Gray Terminal Gone",
+  "hooks": [
+    {
+      "hook": "A boat came back to Foosha at dawn: the fishermen saw the Lord of the Coast surface off the bay and sink again with a fist-shaped bruise on its head.",
+      "source": "Development 1",
+      "available": false,
+      "availability_condition": "Day 1 to 3, in Foosha Village, talking with fishermen or at Party's Bar."
+    },
+    {
+      "hook": "Dadan's bandits come down the forest road asking every traveller whether a boat with a straw-hatted boy went past, then deny they asked.",
+      "source": "Development 1",
+      "available": false,
+      "availability_condition": "On the road between Foosha Village and Goa, Day 1 to 7."
+    },
+    {
+      "hook": "High Town footmen nail a notice to the Gray Terminal gate: the gate shuts at sunset 'for the beautification of the kingdom'.",
+      "source": "Development 3",
+      "available": false,
+      "availability_condition": "Development 3 has occurred and the party is at the Terminal or in Edge Town."
+    },
+    {
+      "hook": "The old scavengers of the Gray Terminal keep buckets of water by every shack and go quiet when anyone says the name Bluejam.",
+      "source": "Truth 5",
+      "available": false,
+      "availability_condition": "In the Gray Terminal, talking with any long-time resident."
+    },
+    {
+      "hook": "Sterry walks through Edge Town in a new coat, holding a handkerchief to his nose, telling a servant which streets the royal visitor must not see.",
+      "source": "Development 2",
+      "available": false,
+      "availability_condition": "Development 2 is under way and the party is in Edge Town or near the High Town gate."
+    },
+    {
+      "hook": "A wanted poster of a grinning boy, 30,000,000 Berries, is pinned over the counter at Party's Bar, and the mayor keeps tearing it down.",
+      "source": "Development 6",
+      "available": false,
+      "availability_condition": "Development 6 has occurred."
+    },
+    {
+      "hook": "A Marine warship with a dog's-head figurehead lies at anchor off the Goa coast.",
+      "source": "Development 7",
+      "available": false,
+      "availability_condition": "Garp is in Dawn Island's waters and the party can see the coast."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5b477fb4-68db-4918-a87f-5dc9ded7d05c"
+  },
+  "scale": "adventure",
+  "truth": "GM-ONLY.\n\n1 THE THREE GOAS. The Goa Kingdom is High Town (the nobles, behind the wall), Edge Town (the poor who serve them) and the Gray Terminal (the dump outside the gate, where scavengers, runaways and criminals live). Foosha Village is a small port on the other side of Mt. Colubo.\n\n2 THE FIRE (ten years ago). When a World Noble came to judge the kingdom, the king had the Gray Terminal burned with its people inside so the visitor would see a clean country. The pirate Bluejam laid the oil for the promise of a noble title, found the gates shut against him too, fought the boy Ace and then Dadan, and died in the fire. Ace and Luffy got out because Dadan stayed behind for them. The same day Sabo, the runaway son of Outlook III, sailed out alone and the World Noble's ship shot his boat to pieces. Everyone on Dawn Island believes Sabo is dead.\n\n3 WHAT REALLY HAPPENED TO SABO. Monkey D. Dragon pulled Sabo from the sea. He lost his memory and grew up in the Revolutionary Army; he is now its rising officer. The Secret 'Sabo Is Alive' holds it. Nobody on Dawn Island knows. Outlook III adopted Sterry in his place and has never looked back.\n\n4 THE BOYS. Garp left his grandson Luffy and Ace with Dadan because a Marine's house was the worst place to hide Gol D. Roger's son (Secret 'Ace Is Gol D. Roger's Son'). Luffy is Dragon's son (Secret 'Luffy Is Dragon's Son'); Garp has told almost nobody. Ace sailed three years ago and is now a Whitebeard commander. Luffy sailed on Day 1.\n\n5 THE PRESSURE NOW (Day 1). The Terminal has filled again because High Town still dumps there. High Town wants the kingdom spotless: Sterry wants a royal introduction and Outlook III wants his family married upward. Nobody has ordered a second fire. But every step Sterry climbs makes a 'cleaning' more useful to him, and the old-timers of the Terminal keep buckets of water by their shacks. Bluejam's name still frightens them.\n\n6 IF NOBODY ACTS. Sterry rises: betrothal, then the crown, and by the Reverie (canon Day 911) he is King Sterry of Goa. The Terminal is cleared by order and, if Outlook III gets his way, by night fires. Luffy's poster reaches Foosha (Day 30), Garp's secret about Dragon comes out at Water 7 (Day 70), and Ace dies at Marineford (Day 125). Sabo remembers when he reads the news.\n\n7 POSSIBLE ENDINGS (none decided): the Terminal is protected; a witness ties Outlook III to the night fires; Sterry's climb breaks on a scandal; or the Terminal burns again.",
+  "actors": [
+    {
+      "goal": "Win a royal introduction and, through it, a place in the ruling family of Goa.",
+      "actor": {
+        "slug": "sterry",
+        "referenceId": "01a28106-7978-703b-b2fb-981309f440ef",
+        "fileTypeSlug": "npc"
+      },
+      "knows": "Which nobles matter, what to say to them, and that a clean, quiet kingdom pleases the crown.",
+      "limit": "He is a coward with no strength of his own. A public scandal ends his climb.",
+      "assumes": "Anyone below him will obey if spoken to firmly enough.",
+      "current_plan": "Rehearse compliments for the High Town gathering and stay close to his adoptive father's contacts."
+    },
+    {
+      "goal": "Marry his family upward and erase every embarrassment, including the son who ran away.",
+      "actor": {
+        "slug": "outlook-iii",
+        "referenceId": "01a217e9-a5cb-7333-b2cd-42dfb1ed2e3d",
+        "fileTypeSlug": "character"
+      },
+      "knows": "How High Town works and whom to pay. He believes Sabo is dead and calls it a mercy for the family name.",
+      "limit": "He is a civilian. He works only through paid men and the guards.",
+      "assumes": "Terminal people are not quite people.",
+      "current_plan": "Back Sterry's climb and push the guard captains to keep the road to the wall clean."
+    },
+    {
+      "goal": "Keep her family fed and never admit how much she misses the boys.",
+      "actor": {
+        "slug": "dadan",
+        "referenceId": "019fae64-58f5-7079-8f89-49abbc5a080a",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Every road on Mt. Colubo; that Luffy has gone to sea; what the Terminal fire was and who was paid to start it.",
+      "limit": "She is a level 6 bandit; she cannot fight a kingdom, and Garp still scares her.",
+      "assumes": "High Town will burn the poor again the moment it is useful.",
+      "current_plan": "Shout at her men, send Dogra into Goa for supplies and news of Luffy, and pretend she is not worried."
+    },
+    {
+      "goal": "Bring home food and news.",
+      "actor": {
+        "slug": "dogra",
+        "referenceId": "01a217e9-a5cb-7333-b2cc-e3e29a5708b5",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Goa's back alleys and gates; he saw the Terminal burn and Sabo's boat explode.",
+      "limit": "He runs from any real fight.",
+      "assumes": "Bad news always comes from inside the wall.",
+      "current_plan": "Run errands into Goa and listen for talk of the Terminal and of a boy in a straw hat."
+    },
+    {
+      "goal": "Keep Party's Bar open and keep faith with Luffy.",
+      "actor": {
+        "slug": "makino",
+        "referenceId": "019fae64-58f5-7079-8f89-6192fe42eecc",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Everyone in Foosha; Shanks's crew drank here; Luffy's dream.",
+      "limit": "She is a civilian with no power but respect.",
+      "assumes": "Luffy will come back famous.",
+      "current_plan": "Pour drinks, chalk Luffy's tab, and send newcomers to the mayor before they cause trouble."
+    },
+    {
+      "goal": "Keep Foosha Village quiet and respectable.",
+      "actor": {
+        "slug": "woop-slap",
+        "referenceId": "01a280e7-2c2f-748e-87a7-8fc8631e6296",
+        "fileTypeSlug": "npc"
+      },
+      "knows": "That the village's boy is now a pirate and that the Marines will notice.",
+      "limit": "He is an old civilian.",
+      "assumes": "Pirates bring trouble to the people who raised them.",
+      "current_plan": "Shout at the sea, rule on fence disputes, and defend Luffy to any outsider who insults him."
+    },
+    {
+      "goal": "Make Luffy a Marine, or at least keep him alive.",
+      "actor": {
+        "slug": "garp",
+        "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Ace's father and Luffy's father; where Dadan lives; what the Terminal fire was.",
+      "limit": "He is a Marine Vice Admiral with orders, and he hates Celestial Dragons but serves the Government they rule.",
+      "assumes": "His grandson will fail fast and come home.",
+      "current_plan": "Patrol off the Goa coast and pretend he has not heard that Luffy sailed."
+    },
+    {
+      "goal": "Free the world from the nobles he despises without knowing why he hates them so much.",
+      "actor": {
+        "slug": "sabo",
+        "referenceId": "019f9f64-e39f-7609-b7ad-784b527093b9",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Revolutionary missions. He does not remember Dawn Island, Ace or Luffy.",
+      "limit": "His memory is gone until Ace's death.",
+      "assumes": "He was always a revolutionary.",
+      "current_plan": "Carry out the Army's missions far from the East Blue."
+    },
+    {
+      "goal": "Find a crew and become King of the Pirates.",
+      "actor": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Nothing about the Terminal's new danger; he left at dawn.",
+      "limit": "He is at sea in a barrel-sized boat with no navigator.",
+      "assumes": "The sea is a party.",
+      "current_plan": "Sail to Goat Island and on to Shell Town (canon Days 2 and 3)."
+    }
+  ],
+  "places": [
+    {
+      "slug": "goa-kingdom",
+      "referenceId": "019eb7f7-7915-7a8c-b584-3920467cdb12",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "foosha-village",
+      "referenceId": "019ec2b2-bed6-7810-8ec2-b8ff1e9c99a0",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "goat-island",
+      "referenceId": "019ef5f5-7943-78d0-ab9f-26734049a28f",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "developing",
+  "premise": "The Goa Kingdom on Dawn Island has a wall between its nobles and its trash. High Town wants to be the most beautiful kingdom in the East Blue, and the Gray Terminal, the dump outside the wall where the poor live, has filled up again ten years after the fire that was meant to clean it. Sterry, the boy High Town adopted to replace a runaway son, is climbing toward the crown. In Foosha Village the morning is quiet, because Luffy just rowed out to sea.",
+  "purpose": "mixed",
+  "factions": [
+    {
+      "slug": "dadan-family",
+      "referenceId": "e288c9e1-4d1c-5815-892f-ac9fdc3c1f55",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-nobles",
+      "referenceId": "019f386e-212d-75cc-aabf-9e2a0e4f9860",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "revolutionary-army",
+      "referenceId": "019f9f64-e39f-7609-b7ae-019f10b397cd",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Canon place in the story: [EB] 1 (Luffy sets sail). Canon is a clock, not a script: every step below needs its own cause.\n\nSTATS: High Town's guards are Castle Guard; the men Outlook III hires are Hired Thug; Dadan's men are Bandit; Mt. Colubo's beasts are Wild Boar Herd, Wolf Pack and Wild Bear (Monster files). The Lord of the Coast is a Monster file, level 9: a real danger for a new crew at sea. Garp is level 29 and Sabo level 22: never a fight here.\n\nHIDDEN TRUTHS: the Secret files Sabo Is Alive, Ace Is Gol D. Roger's Son and Luffy Is Dragon's Son hold who knows what. Nobody on Dawn Island knows Sabo lives. Record every disclosure there.\n\nCHAIN: backer the World Nobles (the visit that caused the first fire); middlemen Outlook III and the High Town guard; climber Sterry; protectors Dadan's family; victims the people of the Gray Terminal. Bluejam and Porchemy are dead: their files are history. The king of Goa has no file: name him in text only. The World Noble who shot Sabo is Saint Jalmack (no file).\n\nFOOSHA IS A HOME, NOT A BATTLEFIELD: Makino and the mayor are bond and respite scenes. A crew that starts here meets the Alvida Pirates near Goat Island next (Alvida's Reputation).",
+  "characters": [
+    {
+      "slug": "sterry",
+      "referenceId": "01a28106-7978-703b-b2fb-981309f440ef",
+      "fileTypeSlug": "npc"
+    },
+    {
+      "slug": "outlook-iii",
+      "referenceId": "01a217e9-a5cb-7333-b2cd-42dfb1ed2e3d",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "dadan",
+      "referenceId": "019fae64-58f5-7079-8f89-49abbc5a080a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "dogra",
+      "referenceId": "01a217e9-a5cb-7333-b2cc-e3e29a5708b5",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "makino",
+      "referenceId": "019fae64-58f5-7079-8f89-6192fe42eecc",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "woop-slap",
+      "referenceId": "01a280e7-2c2f-748e-87a7-8fc8631e6296",
+      "fileTypeSlug": "npc"
+    },
+    {
+      "slug": "garp",
+      "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sabo",
+      "referenceId": "019f9f64-e39f-7609-b7ad-784b527093b9",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "description": "Dawn Island at Day 1: Luffy has just sailed; the Gray Terminal fears a second fire; Sterry climbs toward the throne of Goa; Dadan, Makino and Garp each react to a boy who left.",
+  "source_kind": "authored",
+  "canon_events": [
+    {
+      "slug": "eb-1-monkey-d-luffy-sets-sail-from-foosha-village",
+      "referenceId": "019f8b77-f833-70d8-a859-5dbd24154d3c",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "eb-30-arlong-park-falls",
+      "referenceId": "019f8b77-bbab-73a0-9228-435f0aa47062",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-70-garps-visit",
+      "referenceId": "019f8b7d-0073-7a00-b35e-69abbb52afa2",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "w7-70-new-bounties-issued",
+      "referenceId": "019f8b7d-005f-7b14-88e0-bc43f679a40f",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-ace-falls",
+      "referenceId": "019f8b7c-fcdf-753c-b961-d1ec81b1406f",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "dre-883-the-colosseum",
+      "referenceId": "019f8b7c-7582-7b5c-b9c7-7fb617be591c",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "wcr-911-the-reverie-convenes",
+      "referenceId": "019f8b80-a3a9-71a0-8ef5-8487353168b3",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Record the introduction or betrothal. Sterry gains standing, not combat strength. Each step up makes him more eager to show the crown a clean kingdom.",
+    "Record which shacks are cleared and who is driven where. Edge Town hears the word 'clean' again and remembers the fire. This is a warning, not a burning.",
+    "Record every fire, injury and death. If a big fire is set, the Terminal burns as it did ten years ago unless someone stops it. A survivor who saw who paid becomes a witness against High Town.",
+    "Record who she saves and what it costs her. The Dadan Family becomes an open enemy of High Town and will be hunted by its guards.",
+    "Record the party and who saw the poster. Marines and bounty hunters now ask in Foosha about the boy. Garp's family name is no longer a quiet matter.",
+    "Record what he says and to whom. He does not arrest Dadan or the village. He will not fight a young crew: he punches once and leaves."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "action": "Row out of Foosha Village's bay alone under a home-made pirate flag, punch the Lord of the Coast on the way out, and sail on toward Goat Island.",
+      "status": "occurred",
+      "condition": "Canon Day 1: Luffy's departure is a starting fact.",
+      "consequence": "Already established before Day 1; acknowledgment only. Foosha is short one loud boy; Dadan, Makino and the mayor each react in their own way."
+    },
+    {
+      "actor": {
+        "slug": "sterry",
+        "referenceId": "01a28106-7978-703b-b2fb-981309f440ef",
+        "fileTypeSlug": "npc"
+      },
+      "action": "Charm his way into the High Town gathering and come out with a royal introduction, then a betrothal into the ruling circle.",
+      "status": "prepared",
+      "condition": "Sterry actually attends the gathering, no scandal touches his family that day, and a royal patron takes notice.",
+      "consequence": "Record the introduction or betrothal. Sterry gains standing, not combat strength. Each step up makes him more eager to show the crown a clean kingdom."
+    },
+    {
+      "actor": {
+        "slug": "outlook-iii",
+        "referenceId": "01a217e9-a5cb-7333-b2cd-42dfb1ed2e3d",
+        "fileTypeSlug": "character"
+      },
+      "action": "Outlook III and the High Town council have the Gray Terminal's dumping gate shut and its people moved off the road to the wall, 'for beautification', before a royal or noble visit.",
+      "status": "prepared",
+      "condition": "A visit by a royal patron or a World Noble is announced and nobody inside the wall objects in public.",
+      "consequence": "Record which shacks are cleared and who is driven where. Edge Town hears the word 'clean' again and remembers the fire. This is a warning, not a burning."
+    },
+    {
+      "actor": {
+        "slug": "outlook-iii",
+        "referenceId": "01a217e9-a5cb-7333-b2cd-42dfb1ed2e3d",
+        "fileTypeSlug": "character"
+      },
+      "action": "Hire rough men to 'clean' the Terminal by night: knock down shacks near the gate, rob the scavengers and set small fires to drive them off.",
+      "status": "prepared",
+      "condition": "The gate order is in force, the Terminal people refuse to leave, and Outlook III finds men willing to work for coin and a promise.",
+      "consequence": "Record every fire, injury and death. If a big fire is set, the Terminal burns as it did ten years ago unless someone stops it. A survivor who saw who paid becomes a witness against High Town."
+    },
+    {
+      "actor": {
+        "slug": "dadan",
+        "referenceId": "019fae64-58f5-7079-8f89-49abbc5a080a",
+        "fileTypeSlug": "character"
+      },
+      "action": "Come down Mt. Colubo with Dogra and Magra to stand between the Terminal people and the noble's men, cursing the whole way.",
+      "status": "prepared",
+      "condition": "Dadan learns that the Terminal is being burned or cleared by force. She does not go for a quieter wrong.",
+      "consequence": "Record who she saves and what it costs her. The Dadan Family becomes an open enemy of High Town and will be hunted by its guards."
+    },
+    {
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Luffy's first wanted poster, 30,000,000 Berries, reaches Foosha Village. Party's Bar throws a party; the mayor rages; Dadan's bandits cheer and cry.",
+      "status": "prepared",
+      "condition": "Arlong Park falls (canon Day 30) and the news has had time to reach Dawn Island.",
+      "consequence": "Record the party and who saw the poster. Marines and bounty hunters now ask in Foosha about the boy. Garp's family name is no longer a quiet matter."
+    },
+    {
+      "actor": {
+        "slug": "garp",
+        "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+        "fileTypeSlug": "character"
+      },
+      "action": "Come ashore, eat at Party's Bar, punch somebody he loves, and visit Dadan's hut before sailing off on Marine business.",
+      "status": "prepared",
+      "condition": "Garp's ship actually lands at Foosha or the Goa coast, between his patrols. He leaves for Water 7 business before canon Day 70.",
+      "consequence": "Record what he says and to whom. He does not arrest Dadan or the village. He will not fight a young crew: he punches once and leaves."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1,
+  "campaign_connection": "Dawn Island is where the story starts (pace 1). It touches any character born in Goa or Foosha, anyone who lost a home to the nobles, anyone who knows Luffy, Ace or Sabo, and any crew that wants to help the poor of the Gray Terminal before sailing. It pays off much later: Luffy's poster, Ace's death and King Sterry at the Reverie all echo back here."
+}

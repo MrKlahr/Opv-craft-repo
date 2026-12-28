@@ -1,0 +1,71 @@
+{
+  "$craft": {
+    "referenceId": "01a275d5-90b3-71b5-a8d0-feb63a1e9ccb"
+  },
+  "haki": false,
+  "home": [],
+  "name": "Gunslinger",
+  "flaws": [],
+  "level": 6,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Marine Pursuit Trooper.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Keeps a few spaces away and shoots whoever moves first. Takes cover behind barrels and walls. Walks off a fight that is lost.",
+  "keywords": [
+    "generic",
+    "gunslinger",
+    "gunman",
+    "pistol",
+    "duellist",
+    "shooter"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 10,
+    "strength": 5
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "gunslinger-quick-draw",
+        "referenceId": "01a2741a-c765-74a4-a58c-828eb572e080",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A lone pistol fighter of any sea: a duellist for hire, a crew's sharpshooter, a deserter who kept his sidearm. Not one of a crew's gun line. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "pierce"
+}

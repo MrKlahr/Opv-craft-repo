@@ -1,0 +1,118 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-e742-7f30-bc98-d18315a83f6a",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 7 - Nami appears",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/eb53ad80-f368-420d-a272-fae3e487d5cb"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve a real encounter; her eight-year profession and bargain are not newly granted on day 7. Preserve refusal, a different destination and hidden knowledge."
+    }
+  ],
+  "subject": {
+    "slug": "nami",
+    "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "orange-town",
+    "referenceId": "019ec250-2b79-7cdc-adc9-8c9867247eac",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 7,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): A thief with a sharp mind, sharper tongue, and a deep hatred of pirates crosses paths with Luffy. She's after Buggy's treasure — for reasons she won't explain.",
+  "predecessor": {
+    "slug": "eb-7-orange-town-buggy-the-clown",
+    "referenceId": "019f8b77-e744-7f8c-a4b9-64ffb43efd42",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): A thief with a sharp mind, sharper tongue, and a deep hatred of pirates crosses paths with Luffy. She's after Buggy's treasure — for reasons she won't explain.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 7,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve a real encounter; her eight-year profession and bargain are not newly granted on day 7. Preserve refusal, a different destination and hidden knowledge. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "namis-hundred-million",
+      "referenceId": "01a01412-fd29-7590-810a-8841dd03df2c",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "causes": [
+    {
+      "condition": "Nami actually travels from her current whereabouts to a place where Luffy is present.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 7 - Nami appears; re-read Nami, Monkey D. Luffy, Buggy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "If the hook concerns Buggy’s treasure, that treasure still exists under reachable custody and Nami knows enough to target it.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 7 - Nami appears; re-read Nami, Monkey D. Luffy, Buggy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Nami chooses whether to steal, cooperate or share information; being encountered does not reveal her hidden motive.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 7 - Nami appears; re-read Nami, Monkey D. Luffy, Buggy and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "buggy-pirates",
+      "referenceId": "019efd64-77d2-77ac-a748-5a398a45bcd3",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Canon: A thief with a sharp mind, sharper tongue, and a deep hatred of pirates crosses paths with Luffy.",
+  "requires": [
+    {
+      "slug": "eb-7-orange-town-buggy-the-clown",
+      "referenceId": "019f8b77-e744-7f8c-a4b9-64ffb43efd42",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "nami",
+      "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "nami",
+        "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+        "fileTypeSlug": "character"
+      },
+      "to": "Orange Town"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "buggy",
+      "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

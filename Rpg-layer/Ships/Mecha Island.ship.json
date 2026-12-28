@@ -1,0 +1,256 @@
+{
+  "$craft": {
+    "referenceId": "01a19d31-71f1-75ec-9807-b7924348f7da",
+    "metadata": {
+      "map": {
+        "grid": {
+          "mode": "square",
+          "color": "#d1d5db",
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "opacity": 0.15,
+          "cellSize": {
+            "unit": "m",
+            "value": 20
+          },
+          "snapTokens": true
+        },
+        "areas": [
+          {
+            "id": "91698d7f-231c-5939-8f3b-836b2c6eb0a8",
+            "label": "South Quays",
+            "style": {
+              "fillColor": "#3f6d69",
+              "fillOpacity": 0,
+              "strokeColor": "#385e5c",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.28,
+                "y": 0.58
+              },
+              {
+                "x": 0.46,
+                "y": 0.61
+              },
+              {
+                "x": 0.69,
+                "y": 0.59
+              },
+              {
+                "x": 0.7,
+                "y": 0.73
+              },
+              {
+                "x": 0.48,
+                "y": 0.78
+              },
+              {
+                "x": 0.3,
+                "y": 0.7
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "d6b2422c-832d-5336-8957-d2a6675f55a6",
+            "label": "Central clockwork castle",
+            "style": {
+              "fillColor": "#716851",
+              "fillOpacity": 0,
+              "strokeColor": "#716851",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.67,
+                "y": 0.39
+              },
+              {
+                "x": 0.654155,
+                "y": 0.481116
+              },
+              {
+                "x": 0.609758,
+                "y": 0.554185
+              },
+              {
+                "x": 0.545603,
+                "y": 0.594735
+              },
+              {
+                "x": 0.474397,
+                "y": 0.594735
+              },
+              {
+                "x": 0.410242,
+                "y": 0.554185
+              },
+              {
+                "x": 0.365845,
+                "y": 0.481116
+              },
+              {
+                "x": 0.35,
+                "y": 0.39
+              },
+              {
+                "x": 0.365845,
+                "y": 0.298884
+              },
+              {
+                "x": 0.410242,
+                "y": 0.225815
+              },
+              {
+                "x": 0.474397,
+                "y": 0.185265
+              },
+              {
+                "x": 0.545603,
+                "y": 0.185265
+              },
+              {
+                "x": 0.609758,
+                "y": 0.225815
+              },
+              {
+                "x": 0.654155,
+                "y": 0.298884
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 1100
+        },
+        "walls": [],
+        "points": [
+          {
+            "id": "547a54c7-25ea-5362-82e7-89724f78e4e7",
+            "kind": "pin",
+            "label": "Castle Approach",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.49,
+              "y": 0.5
+            },
+            "fileReferenceId": null
+          },
+          {
+            "id": "a1102c81-339f-5ef1-87ec-60d1a3ce0501",
+            "exit": {
+              "to": "019eacb2-b6e7-73d4-b10c-2b52cadc195a",
+              "kind": "dock",
+              "arriveAt": "976f82ee-7b02-496b-ae76-e81eff5990d6",
+              "direction": "out"
+            },
+            "kind": "pin",
+            "label": "Central Harbor Pier",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.535,
+              "y": 0.847007
+            },
+            "fileReferenceId": null
+          },
+          {
+            "id": "8b8e835c-6d84-5fca-81a6-d00e20c47bd3",
+            "kind": "token",
+            "label": "Ratchet",
+            "style": {
+              "icon": null,
+              "color": "#756750"
+            },
+            "position": {
+              "x": 0.508,
+              "y": 0.468
+            },
+            "fileReferenceId": "019fb909-2d6d-7308-b89c-69079459e0b9"
+          }
+        ],
+        "terrain": [],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f23b7261-861a-41b4-b852-2a5b7e8d3add",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "transport": {
+        "kind": "mount",
+        "speed": {
+          "unit": "km/h",
+          "value": 4
+        },
+        "travels": "water",
+        "capacity": 2000
+      },
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hull": 55,
+  "name": "Mecha Island",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9c382085-6489-4863-b8a5-8c99abf2a9b4",
+    "focalPoint": {
+      "x": 0.5028409090909091,
+      "y": 0.6449229148789778
+    }
+  },
+  "notes": "Day 1: the dormant thousand-year-old island-turtle that forms Mecha Island itself, retrofitted by Dr. Ratchet with steam engines and fortress artillery. Ratchet's Regime rules it.\n\nSOURCE: film 7, One Piece: The Giant Mechanical Soldier of Karakuri Castle (2006). Paradise.\n\nCrews arrive at Central Harbor Pier on the turtle’s back. The South Quays lead past the workshops to the Castle Approach. Ratchet governs from Karakuri Castle, where he builds his war machines. His machinery covers the shell and leaves the harbor open to visiting boats.",
+  "captain": {
+    "slug": "ratchet",
+    "referenceId": "019fb909-2d6d-7308-b89c-69079459e0b9",
+    "fileTypeSlug": "character"
+  },
+  "faction": {
+    "slug": "ratchets-regime",
+    "referenceId": "019fb909-2d6e-71dd-aa3a-f29926ba7dbf",
+    "fileTypeSlug": "faction"
+  },
+  "heading": "",
+  "capacity": 2000,
+  "supplies": {
+    "ammo": 80,
+    "food": 120,
+    "water": 120
+  },
+  "condition": "Fair",
+  "ship_type": "Man O' War",
+  "base_speed": 4,
+  "description": "A colossal, thousand-year-old sea turtle grown so immense that its back is an island — forested, settled, and ruled as a sum of its parts. Dr. Ratchet has wired the creature into a floating fortress, bolting steam engines and heavy fortress artillery onto its shell and turning an ancient animal asleep at sea into his private weapon's platform. Beneath the bolts and gun emplacements the slow beast still breathes and swims, carrying his whole feudal holding upon its back.",
+  "destination": "",
+  "currentState": "Day 1. The turtle drifts through Paradise under its own power. Ratchet is in residence at Karakuri Castle, and the harbor and workshops are operating.",
+  "hull_profile": {
+    "slug": "large-hull",
+    "referenceId": "01a1a1bf-1bdb-7cb0-8b5d-c4ad9ed63470",
+    "fileTypeSlug": "ship-hull-profile"
+  },
+  "combat_scale_m": 733,
+  "ship_materials": 0,
+  "current_location": "Paradise, drifting with the giant turtle."
+}

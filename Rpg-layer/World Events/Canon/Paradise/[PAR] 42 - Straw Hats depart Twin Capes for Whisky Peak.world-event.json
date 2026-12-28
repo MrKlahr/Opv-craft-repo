@@ -1,0 +1,96 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-57dd-70a8-b309-b64c267a10ae",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 42 - Straw Hats depart Twin Capes for Whisky Peak",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e1fa2739-1dae-4e83-bade-21c6fe875d96"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": {
+    "slug": "twin-capes",
+    "referenceId": "019f22c7-b3de-7b18-bb23-9c6615345a8b",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 42,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The Going Merry sailed into the Paradise open sea with Vivi and Mr. 9 aboard. Laboon saluted. Crocus raised one hand.",
+  "predecessor": {
+    "slug": "par-42-crocus-gives-a-letter",
+    "referenceId": "019f8b7c-57c2-76ec-9b45-1a2f7050337b",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The Going Merry sailed into the Paradise open sea with Vivi and Mr. 9 aboard. Laboon saluted. Crocus raised one hand.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 42,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: The Going Merry sailed into the Paradise open sea with Vivi and Mr. 9 aboard.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "par-42-straw-hats-cross-reverse-mountain",
+      "referenceId": "019f8b7c-579d-7ea0-8970-733549a4450b",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "crocus",
+      "referenceId": "019f285c-8dea-7620-ae93-378ae6fb253c",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "laboon",
+      "referenceId": "01a1ad97-df22-7760-ba4f-bb5a585f4a55",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-wednesday",
+      "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-9",
+      "referenceId": "019f3169-24f6-7d78-95a6-f0dca3fb315a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97"
+  },
+  "key": "brace",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Brace",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9e031207-0b93-4108-8f62-905a205347f9"
+  },
+  "effect": "Support Action. Grant Iron Defense rank 1, Unmovable rank 1 for three rounds including activation. The purchased grants cost 8 SP, so personal Core Power must be at least 4. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 4,
+  "description": "You plant, tuck, and take it. Everything you have goes into not being moved and not being broken.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You plant your feet, tuck in, and take the hit — hardening your body and making yourself very hard to move or break for a few rounds.\n\n**How to use it:** Spend your Support action and 7 Stamina. It only works on you.\n\n**The details:**\n- Grants Iron Defense 1 (you take less damage) and Unmovable 1 (barely moved or knocked around).\n- Lasts for three rounds, the round you activate it counting as the first.\n\n**Good to know:** A new Boost replaces the old one rather than stacking, so re-casting or an ally's Boost can overwrite it. Stamina is paid even if it doesn't change anything. Comes from the Universal Kit.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Universal Kit. Source ownership alone does not purchase this entry.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 4
+}

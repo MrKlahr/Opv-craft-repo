@@ -1,0 +1,99 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-8cdd-7264-8880-2662985f5a67",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 47 - Chopper joins the crew",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3904cd23-b832-4027-892c-770032b94968"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": {
+    "slug": "chopper",
+    "referenceId": "019f38f8-6e51-714c-b784-e4143a90a60c",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "drum-island",
+    "referenceId": "019ec250-45d7-7700-916c-1bdc8233d55c",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 47,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Tony Tony Chopper — reindeer, doctor, and monster — sailed with the Straw Hats.",
+  "predecessor": {
+    "slug": "par-47-wapol-returns",
+    "referenceId": "019f8b7c-8cd4-7748-9468-77c077532eff",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Tony Tony Chopper — reindeer, doctor, and monster — sailed with the Straw Hats.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 47,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Tony Tony Chopper — reindeer, doctor, and monster — sailed with the Straw Hats.",
+  "world_changes": [
+    {
+      "change": "joins_faction",
+      "character": {
+        "slug": "chopper",
+        "referenceId": "019f38f8-6e51-714c-b784-e4143a90a60c",
+        "fileTypeSlug": "character"
+      },
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "primary": true
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "chopper",
+        "referenceId": "019f38f8-6e51-714c-b784-e4143a90a60c",
+        "fileTypeSlug": "character"
+      },
+      "to": "crew"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "par-47-arrival-at-drum-island",
+      "referenceId": "019f8b7c-8cbe-7830-96be-345585255827",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "chopper",
+      "referenceId": "019f38f8-6e51-714c-b784-e4143a90a60c",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

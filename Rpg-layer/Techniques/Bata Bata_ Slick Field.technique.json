@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "019fae94-624e-70ef-89e7-718aca212e43"
+  },
+  "key": "bata-bata-slick-field",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Bata Bata: Slick Field",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2e2aeae1-5ee9-4659-9fe9-d2d55b183349"
+  },
+  "effect": "Support Action. Oppose d10 + Aura against a legal defense; attacker wins ties. On success grant Slow rank 1, totaling 2 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 2. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nOn a successful hit, Immobilize the target; use Valor’s normal status-removal actions.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "bata-bata-no-mi-butter-butter-fruit",
+      "referenceId": "019fae94-624e-70ef-89e8-0b847eace264",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "description": "The floor stops being a floor.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** You coat a small area of the ground in slick butter so enemies slip and get stuck.\n\n**How to use it:** Spend your Support action and 8 Stamina. It affects an area 1 square around a target point.\n\n**The details:**\n- Roll d10 + Aura (Spirit); those in the area roll to defend. Tie goes to you.\n- On a hit each target is Immobilized (can't move until they spend a Move action) and slowed.\n- Lasts until the end of your turn two turns from now.\n- Watch out: allies in the area are affected too, though not you.\n\n**Good to know:** Other weakened effects overlap rather than stack. Stamina is paid even if everyone dodges. Requires the Bata Bata no Mi (Butter-Butter Fruit).",
+  "source_page": 81,
+  "requirements": "Requires actual access to Bata Bata no Mi (Butter-Butter Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 4,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

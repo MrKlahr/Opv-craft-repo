@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "019fae94-624e-70ef-89e7-9156638bfb3c"
+  },
+  "key": "kame-kame-shell-guard",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Kame Kame: Shell Guard",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6251a205-564a-404e-b5bd-f2d0eae25d8d"
+  },
+  "effect": "Support Action. Grant Iron Defense rank 1 for three rounds including activation. The purchased grants cost 4 SP, so personal Core Power must be at least 2. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "kame-kame-no-mi-turtle-turtle-fruit",
+      "referenceId": "019fae94-624e-70ef-89e8-16ff68cf4ddf",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 2,
+  "description": "He withdraws, and the thing that was going to kill him bounces.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You pull yourself into a defensive pose and toughen up, so the attack that was about to finish you mostly bounces off.\n\n**How to use it:** Spend your Support action and 3 Stamina.\n\n**The details:**\n- Grants you Iron Defense rank 1 for 3 rounds (the round you activate it plus the two after).\n- Only works on yourself — you can't cast it on allies.\n- Costs Stamina once per use.\n\n**Good to know:** A new Boost you use replaces any previous Boost; they don't stack. Needs your personal Core Power at 2 or higher. Recast it if you want the protection up longer.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Kame Kame no Mi (Turtle-Turtle Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

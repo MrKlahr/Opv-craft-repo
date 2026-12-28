@@ -1,0 +1,108 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-d5ec-765c-b0e5-726f4ad70fbf",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 60 - God's Shrine — confrontation with Enel",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/67ce8078-254e-40fa-af0c-7e7008b648e5"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": {
+    "slug": "gods-shrine",
+    "referenceId": "019f4e08-499e-7ec4-96ff-2cc50ad715cd",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 60,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The crew, Shandians, and Gan Fall faced Enel at God's Shrine. Six rounds of combat against Enel, Ohm, Gedatsu, and Divine Soldiers.",
+  "predecessor": {
+    "slug": "par-60-ordeal-of-string-shura-defeated",
+    "referenceId": "019f8b7c-d5e0-7334-9642-84c104196332",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The crew, Shandians, and Gan Fall faced Enel at God's Shrine. Six rounds of combat against Enel, Ohm, Gedatsu, and Divine Soldiers.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 60,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [
+    {
+      "slug": "enels-ark",
+      "referenceId": "01a01413-101f-76e0-b985-e780c97faa96",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "description": "Canon: The crew, Shandians, and Gan Fall faced Enel at God's Shrine.",
+  "danger": {
+    "id": "shrine-cordon",
+    "scale": "island",
+    "where": "gods-shrine",
+    "days": 6,
+    "chance": 0,
+    "threat": "Escalating",
+    "starts": "happened",
+    "meet": "Enel's Divine Soldiers drive intruders from the shrine with their Dials",
+    "faction": "God's Army",
+    "ended_by": "[PAR] 61 - Enel defeated"
+  },
+  "requires": [
+    {
+      "slug": "par-60-arrival-in-the-white-white-sea",
+      "referenceId": "019f8b7c-d5b0-7318-befb-1591be0c7ee6",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "enel",
+      "referenceId": "019f4e09-d3b1-71f4-9fe0-6f601e00ffcb",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "gan-fall",
+      "referenceId": "019f4e0a-0125-7880-9006-2473cbe6013c",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "gedatsu",
+      "referenceId": "019f4e0b-a4c0-7730-94d8-e1553e016172",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "ohm",
+      "referenceId": "019f4e0b-2d77-72b8-a026-d2d17acda101",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "shandian-warriors",
+      "referenceId": "019f4e09-137d-73c0-ba93-267557931faf",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "gods-army",
+      "referenceId": "019f4e08-da7d-7b28-80d1-741de68f4b3f",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "enel",
+      "referenceId": "019f4e09-d3b1-71f4-9fe0-6f601e00ffcb",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

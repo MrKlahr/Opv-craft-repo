@@ -1,0 +1,33 @@
+{
+  "$craft": {
+    "referenceId": "01a1ca74-0ec7-7650-beae-de6875550481"
+  },
+  "key": "redirect-momentum",
+  "name": "Redirect Momentum",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/340bc454-9f5e-4840-84ca-2b585c6afcfc"
+  },
+  "action": "",
+  "effect": "Whenever you succeed on a Defense roll with Intuition or Dexterity against a target within your Feint range, your next attack against that target gains a Damage Increment.",
+  "season": 2,
+  "special": "Counts as a use of Feint and does not stack with other Feint uses. From the Valor Variant Rules V0.2, in use in every game.",
+  "category": "reaction",
+  "level_up": "",
+  "description": "In dodging an attack, you open up your attacker to your own attacks.",
+  "plain_words": "**What it does:** Dodging an attack leaves your attacker exposed to your counterattack.\n\n**How to use it:** Always on — passive. It triggers when you succeed on a Defense roll with Intuition or Dexterity.\n\n**The details:**\n- The attacker must be within your Feint range.\n- Your next attack against that target gains a Damage Increment.\n- Counts as a use of Feint and does not stack with other Feint uses.\n\n**Good to know:** Fixed, 5 SP, from Season 2. You need Feint first. Best for defensive duelists — dodge well, then hit harder.",
+  "progression": "Fixed",
+  "availability": "purchasable",
+  "initial_cost": 5,
+  "upgrade_cost": 0,
+  "prerequisites": "Feint",
+  "requires": {
+    "skills": [
+      {
+        "slug": "feint",
+        "referenceId": "ba02a179-3d55-5b7c-8584-f4eedb893bae",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": []
+}

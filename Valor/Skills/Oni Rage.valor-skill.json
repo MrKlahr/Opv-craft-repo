@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "01a18c67-df93-7904-b6fd-695fa872cb08"
+  },
+  "key": "oni-rage",
+  "name": "Oni Rage",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9c90be4b-a3cc-43cf-99ba-5ac5cf228f4b"
+  },
+  "effect": "Automatic: whenever you drop into Critical Health, the fury takes hold until you are healed out of Critical Health — your attack rolls gain +1, your Attack scores increase by 10, and your Defense and Resistance are reduced by 10.",
+  "season": 1,
+  "special": "This is the Berserker effect as a racial gift, not a purchased flaw — Oni do not choose the fury, they survive it. The GM may rule that characters who fight the fury (refusing to attack while it burns) lose 1 Valor per round.",
+  "category": "Racial (Oni)",
+  "description": "When an Oni is brought low, the demon wakes — and the demon does not fight fair.",
+  "plain_words": "**What it does:** When an Oni is badly hurt, the demon inside wakes up, trading defense for a savage burst of offense.\n\n**How to use it:** Automatic — it kicks in the moment you drop into Critical Health (roughly your last 40% of Health) and ends when someone heals you out of it.\n\n**The details:**\n- While active: +1 to your attack rolls, and your Attack scores jump up by 10.\n- But your Defense and Resistance drop by 10.\n\n**Good to know:** A free racial trait for Oni — you don't choose the fury, you survive it. The GM may rule that fighting it (refusing to attack while it burns) costs you 1 Valor per round. You're a glass cannon until somebody patches you up.",
+  "progression": "Fixed",
+  "availability": "gm-approval",
+  "initial_cost": 0,
+  "prerequisites": "Oni race",
+  "unlocks_limits": [
+    "health-limit"
+  ],
+  "unlocks_modifiers": [
+    "intimidating-transformation"
+  ],
+  "triggers": [
+    {
+      "when": "critical",
+      "does": "attack_roll",
+      "amount": 1
+    },
+    {
+      "when": "critical",
+      "does": "attack_score",
+      "amount": 10
+    },
+    {
+      "when": "critical",
+      "does": "defense_score",
+      "amount": -10
+    },
+    {
+      "when": "critical",
+      "does": "resistance_score",
+      "amount": -10
+    }
+  ]
+}

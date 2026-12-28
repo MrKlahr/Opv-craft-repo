@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ab-5835cda8d17f"
+  },
+  "key": "dive-bomb",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Dive Bomb",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a5f4ba8b-d8f1-4992-a298-8866c920775a"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 8 spaces.\n\nOn a successful hit, target is Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "weapon",
+  "description": "It folds its wings at the top of the climb and stops being a bird. What comes down is a weight with a beak on the front, and it does not pull up until afterwards.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You fold in your wings and drop out of the sky like a guided weight, slamming into a target from up to 8 squares away and knocking them off their feet.\n\n**How to use it:** Spend your **Attack action** and 11 Stamina.\n\n**The details:**\n- Range: 8 squares.\n- Roll d10 + Agility; the target rolls to defend. Beat them to hit.\n- Damage: **35 + your Agility attack score** (Core Power 4), minus their Defense (never below 0).\n- On a hit, the target is knocked **Prone** (down on the ground).\n\n**Good to know:** You pay Stamina even if you miss. Needs a plausible body or training (you need a way to be airborne).",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 3,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,228 @@
+{
+  "$craft": {
+    "referenceId": "01a20795-a3bd-7830-a895-494da93bced6",
+    "metadata": {
+      "map": {
+        "grid": {
+          "mode": "square",
+          "color": "#d1d5db",
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "opacity": 0.3,
+          "cellSize": {
+            "unit": "m",
+            "value": 1
+          },
+          "snapTokens": true
+        },
+        "areas": [
+          {
+            "id": "081980d9-c1b4-4159-97db-43f151b10869",
+            "exit": {
+              "to": "019eb7e7-9ae2-7394-b232-12a740834713",
+              "kind": "door",
+              "main": true,
+              "arriveAt": "943a59c0-23e1-4248-a5ae-460a6a910e58",
+              "direction": "out"
+            },
+            "label": "Main entrance",
+            "style": {
+              "fillColor": "#3b82f6",
+              "fillOpacity": 0,
+              "strokeColor": "#946130",
+              "strokeWidth": 0.5
+            },
+            "vertices": [
+              {
+                "x": 0.4298961010813563,
+                "y": 0.8139576334101638
+              },
+              {
+                "x": 0.6096598326377283,
+                "y": 0.8139576334101638
+              },
+              {
+                "x": 0.6096598326377283,
+                "y": 0.8978269221158334
+              },
+              {
+                "x": 0.4298961010813563,
+                "y": 0.8978269221158334
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 15
+        },
+        "walls": [
+          {
+            "id": "04305c9e-2b3c-4d1e-b932-85bd916a790b",
+            "points": [
+              {
+                "x": 0.6,
+                "y": 0.799805
+              },
+              {
+                "x": 0.8,
+                "y": 0.799805
+              },
+              {
+                "x": 0.8,
+                "y": 0.266602
+              },
+              {
+                "x": 0.266667,
+                "y": 0.266602
+              },
+              {
+                "x": 0.266667,
+                "y": 0.799805
+              }
+            ]
+          },
+          {
+            "id": "e47f2504-618d-497a-89b7-988aeadf5e0c",
+            "points": [
+              {
+                "x": 0.466667,
+                "y": 0.799805
+              },
+              {
+                "x": 0.266667,
+                "y": 0.799805
+              }
+            ]
+          }
+        ],
+        "points": [
+          {
+            "id": "e26d11e5-1fce-4336-b5f5-69ba65d79e92",
+            "kind": "token",
+            "style": {
+              "icon": null,
+              "color": "#8b5cf6"
+            },
+            "token": {
+              "mode": "grid",
+              "width": 1,
+              "height": 1
+            },
+            "position": {
+              "x": 0.43333333333333335,
+              "y": 0.31103515625
+            },
+            "fileReferenceId": "019f2530-b124-73f0-a17a-e46de7ff3c23"
+          },
+          {
+            "id": "2bdf8929-d3cc-4d5a-b2c1-f7fd15215963",
+            "kind": "token",
+            "style": {
+              "icon": null,
+              "color": "#8b5cf6"
+            },
+            "token": {
+              "mode": "grid",
+              "width": 1,
+              "height": 1
+            },
+            "position": {
+              "x": 0.5666666666666668,
+              "y": 0.31103515625
+            },
+            "fileReferenceId": "01a232b0-c399-717d-b021-eea688b0e0a3"
+          },
+          {
+            "id": "6e592553-d419-4397-a8ef-020543e6d4e6",
+            "kind": "token",
+            "style": {
+              "icon": null,
+              "color": "#8b5cf6"
+            },
+            "token": {
+              "mode": "grid",
+              "width": 1,
+              "height": 1
+            },
+            "position": {
+              "x": 0.3666666666666667,
+              "y": 0.66650390625
+            },
+            "fileReferenceId": "019f09f7-31e3-755c-88fb-30c942d05d1a"
+          }
+        ],
+        "terrain": [],
+        "background": {
+          "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/327dc983-c0d6-47cf-a12b-491dbd2ba503",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1365,
+          "height": 1024
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "relations": [
+        {
+          "id": "04c9daf1-9c1c-4130-8904-ffe05cc66be4",
+          "to": "019eb7e7-9ae2-7394-b232-12a740834713",
+          "type": "inside"
+        }
+      ],
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "name": "Ipponmatsu's Weapon Shop",
+  "tags": [
+    "east-blue",
+    "loguetown",
+    "weapon-shop",
+    "swordsmith",
+    "arms-shop"
+  ],
+  "type": "Landmark",
+  "hooks": [
+    "It is the last shop a crew visits before the Grand Line, and the last chance to buy a blade that will not break",
+    "The sign over the door reads EST. 1320, and the family behind it has never let anyone forget it",
+    "A cursed katana is in the racks with the ordinary ones, and Ipponmatsu will not move it out of reach",
+    "The shop's heirloom blade is behind the counter and not on sale — unless someone proves what they are worth first"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/675dec07-d632-430f-b078-0ab556cb0bec"
+  },
+  "notes": "Canon, East Blue — Loguetown. The Ipponmatsu family's arms shop, established 1320: two centuries and eight generations of the same family selling weapons at the last town before Reverse Mountain. The Sandai Kitetsu sits in his racks and he warns buyers it is cursed rather than hide it. The Ryo Wazamono blade Yubashiri is the family's heirloom, kept behind the counter and not on offer until a customer proves himself — Zoro's arm under the falling Sandai Kitetsu is the test in canon, after which he leaves with both blades and Ipponmatsu becomes a regular supplier of his crew. Ipponmatsu haggles everything upward; Ipponume tells customers what a thing is actually worth.",
+  "aliases": [
+    "The Loguetown Arms Shop",
+    "Ipponmatsu's Arms Shop"
+  ],
+  "atmosphere": "Close, warm and quiet in a way most of Loguetown is not. Swords tick against each other when the door swings. Ipponmatsu's hand never stops moving — a rag on a blade, a scabbard set straight, a bandana adjusted — and his squint follows anything with an edge. Ipponume behind the counter tells the truth about a blade, and the silence after it does the haggling.",
+  "description": "A narrow, crowded shop on a Loguetown street, two centuries of trade packed into one room. Katanas, cutlasses, sabres and short blades lie in ordered banks along every wall, with hammers, whetstones and spare fittings in trays beneath them. The counter runs the length of the back wall, and behind it Ipponmatsu keeps the blades he does not sell to anyone who walks in. The whole of it smells of oil, dust and old iron. The sign over the door carries a single proud line: EST. 1320.",
+  "image_brief": "Hand-drawn top-down fantasy map on aged parchment, inked linework, muted watercolour wash, no text labels, no people. A narrow two-century-old weapon shop in a harbour town, seen from above as a floor plan. Layout: a long counter running the full length of the UPPER edge, with a small locked rack of three exceptional blades mounted behind it; banks of katana, cutlasses, sabres and short blades racked in ordered rows along the LEFT and RIGHT walls with trays of fittings beneath; a low table with whetstones and an oil pot at the CENTRE; a cramped forge and grinding wheel in a back room at the UPPER LEFT, one door, soot-blackened; a single display rack set slightly apart at the CENTRE RIGHT, one blade lying on it and nothing else; the street doorway and a small window at the LOWER edge; oil lamp amber, blackened steel and worn dark timber.",
+  "currentState": "Day 1. Open and busy. Ipponmatsu is behind the counter and Ipponume has the books. The cursed katana is still in the racks and the shop's heirloom is still behind the counter.",
+  "frequentNPCs": [
+    {
+      "slug": "ipponmatsu",
+      "referenceId": "019f2530-b124-73f0-a17a-e46de7ff3c23",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "combat_scale_m": 15,
+  "pointsOfInterest": [
+    "The counter — Ipponmatsu haggles here and Ipponume tells the truth here",
+    "The rack behind the counter — the blades not for sale, and the family heirloom among them",
+    "The cursed-blade rack — the Sandai Kitetsu, kept in the open where ordinary swords hang",
+    "The blade racks — everything a crew bound for the Grand Line needs, in every grade",
+    "The forge and grinding room — a soot-black workroom behind the shop floor",
+    "The sign over the door — EST. 1320, two centuries and eight generations of the same family"
+  ]
+}

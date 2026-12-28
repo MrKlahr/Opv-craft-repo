@@ -1,0 +1,67 @@
+{
+  "$craft": {
+    "referenceId": "019fd45f-720a-7208-8eeb-1969bf6e7bd6",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Bear King's Screw Pistol",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/fd344892-1e4f-4b0e-8b83-0a4cda334ea4"
+  },
+  "notes": "",
+  "value": 90000,
+  "origin": "",
+  "rarity": "rare",
+  "weight": 3,
+  "category": "weapon",
+  "keywords": [
+    "trump-pirates",
+    "firearm",
+    "boring-round",
+    "finesse-weapon"
+  ],
+  "valor_use": "Select the screw pistol's package for Physical Attacker 1 and Ranged Weapon Wielder 2. Its physical Attack contribution is +6 before merged ranks, and an already-ranged Technique gains +3 spaces. Load and fire a real drilling round through the user's learned shot.",
+  "item_level": 6,
+  "techniques": [],
+  "two_handed": false,
+  "damage_type": "pierce",
+  "description": "A handgun with a screw-threaded barrel that fires rounds which bore in before they go off — the King Cannon in the palm of a hand, and built to the same idea. **HE DRAWS IT ON HIS OWN PEOPLE.** The two scientists who told him the cannon had cost too much blood were answered with it.",
+  "is_template": false,
+  "power_class": "major",
+  "source_page": 117,
+  "weapon_form": "armor-piercing",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "firearm",
+    "drilling-ammunition",
+    "engineered-barrel"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Major level 6: Physical Attacker 1 [6 SP], Ranged Weapon Wielder 2 [6 SP]; 12/12 SP used.\n\nThe specially engineered drilling ammunition and screw barrel warrant more than the standard flintlock profile.\n\nDrilling, detonation and armour penetration require the actual Technique's Modifiers and real ammunition; the pistol alone adds neither Piercing Strike nor a second explosion. The wielder does not inherit Bear King's cruelty, training or King Cannon operation. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "reload-limit"
+  ]
+}

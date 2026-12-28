@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "01a230cf-147f-7162-b58d-531ec5714419"
+  },
+  "key": "gear-fifth",
+  "core": "transformation",
+  "haki": false,
+  "mode": "technique",
+  "name": "Gear Fifth",
+  "effect": "Transformation, Support action, once per scene. Free from the Gear Fifth Skill: no Technique Points, no Ultimate slot. While transformed gain +1 to every Active Attribute and Physical Attacker rank 1, Unstoppable rank 1, Tireless rank 1; the ground, objects and air nearby turn to rubber as the user wills (the GM rules each use).",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "gomu-gomu-no-mi-rubber-rubber-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-24331c9722d4",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 20,
+  "damage_type": "none",
+  "description": "The drums of liberation: the awakened Rubber-Rubber Fruit.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The fruit awakens: you laugh and the whole fight bends like a cartoon.\n\n**How to use it:** Spend your Support action, once per scene. Run Transform with technique Gear Fifth and form Gear Fifth.",
+  "requirements": "The Gear Fifth Skill (Gomu Gomu no Mi, mastery tier 5).",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "unstoppable",
+        "referenceId": "e64cd24f-e078-50d5-a7d2-4f1b29cd2162",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "damage_type_2": "none",
+  "catalogue_role": "template",
+  "adaptation_notes": "Kit model pilot (1 Dec 2026): granted free by the Skill Gear Fifth; Core Power follows the holder's level.",
+  "minimum_core_power": 20
+}

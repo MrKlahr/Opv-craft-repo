@@ -1,0 +1,77 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-cb07f2739a53"
+  },
+  "haki": false,
+  "name": "Giant Sea Bird",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/424cfc55-bd84-420a-93ff-94d820ec9dbb",
+    "generation": {
+      "prompt": "A colossal giant sea bird dives toward the viewer above a storm-lashed island cliff, wings spread wider than a ship’s beam and nearly filling the frame. Its hooked beak thrusts forward to snatch prey, talons curled beneath its powerful body; wind-torn feathers flare in layered charcoal, deep brown, and muted ivory, with keen predatory eyes fixed on its target. Show the creature in a dynamic low-angle mid-strike, its immense scale clear against distant cliffs and tiny seabirds wheeling over dark, churning sea. Sea spray, dust, and loose feathers whip through the air as its wings buffet the rocks. Premium modern pirate-adventure anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte feather textures, dramatic directional storm light with warm sparks of sunset against cool blue-black shadows, subtle action streaks, crisp focus on the bird, moody dark edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 6,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Cliff Crab.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Snatches food, shiny things and small people. Carries prey off to its nest rather than fight on the ground.",
+  "keywords": [
+    "generic",
+    "bird",
+    "giant bird",
+    "sea bird",
+    "flying beast"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 9,
+    "mind": 2,
+    "spirit": 3,
+    "agility": 9,
+    "strength": 4
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "giant-sea-bird-diving-beak",
+        "referenceId": "01a20ded-09e1-7302-932c-8f9a5449e91c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A sea bird with a wingspan wider than a ship's beam, common over open water and island cliffs. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "pierce"
+}

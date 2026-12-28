@@ -1,0 +1,85 @@
+{
+  "fileTypeId": "01a18653-746e-7e04-82f9-ad304ca72fab",
+  "slug": "game-start",
+  "name": "Game Start",
+  "contentType": "json",
+  "designation": "game_start",
+  "schemaHash": "18561dca-88aa-9762-50ea-5baf86fb9c4f",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      }
+    }
+  },
+  "layout": null,
+  "imageStyleInstructions": "Premium modern One Piece pirate-adventure anime illustration with controlled bold black ink, rich cel-shading, restrained painted transitions, tactile matte materials and coherent directional lighting. Use a strong central silhouette, clear focal hierarchy and cinematic depth, readable in a square profile crop. Create an inviting opening-moment illustration based on the game start's actual place and situation. Use a close, accessible viewpoint and clear visual leading lines that draw the viewer into the first scene. A threshold, arena entrance, harbor, palace space or other setting should follow the entry rather than a fixed travel motif. Use expressive environmental detail, readable silhouettes and light suited to the opening's mood, balancing opportunity with its real tensions. Keep the player identity open unless an established protagonist is explicitly part of this start. Avoid automatically adding a famous hero, crew emblem, fixed outfit, blank journal, destiny symbol or parchment map. Preserve the actual designs, colors and details described by the entry. No title, captions, UI frame, watermark, external branding or flat parchment-map background. Canonical in-world insignia may appear when relevant.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

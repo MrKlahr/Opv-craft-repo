@@ -1,0 +1,103 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-caff-7260-8955-d5d62e35a5b7",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[TB] 92 - Zoro's sacrifice — \"Nothing... nothing at all\"",
+  "saga": "thriller-bark",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ad4a2314-3387-4522-ad3d-29c563ecd375"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "other",
+      "text": "Zoro takes all of Luffy's accumulated pain and fatigue and survives the sacrifice without acknowledging his wounds."
+    }
+  ],
+  "subject": {
+    "slug": "zoro",
+    "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "thriller-bark",
+    "referenceId": "01a19d31-309a-7268-844b-7110d5495ccc",
+    "fileTypeSlug": "ship"
+  },
+  "authority": "canon",
+  "start_day": 92,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Kuma extracts Luffy's accumulated pain and fatigue into a bubble. Zoro, already grievously wounded, volunteers to take it all. Sanji also steps forward, but Zoro knocks him out — the first mate's burden is his alone. When Sanji wakes and asks what happened, Zoro stands in a pool of his own blood: \"Nothing... nothing at all.\" Forces: roronoa-zoro, vinsmoke-sanji, bartholomew-kuma.",
+  "predecessor": {
+    "slug": "tb-92-bartholomew-kuma-arrives",
+    "referenceId": "019f8b7c-cae6-78dc-877c-9fefa9ca9942",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Kuma extracts Luffy's accumulated pain and fatigue into a bubble. Zoro, already grievously wounded, volunteers to take it all. Sanji also steps forward, but Zoro knocks him out — the first mate's burden is his alone. When Sanji wakes and asks what happened, Zoro stands in a pool of his own blood: \"Nothing... nothing at all.\" Forces: roronoa-zoro, vinsmoke-sanji, bartholomew-kuma.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 92,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Zoro takes all of Luffy's accumulated pain and fatigue and survives the sacrifice without acknowledging his wounds.",
+  "ends_danger": [
+    "kumas-witnesses"
+  ],
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "kuma",
+        "referenceId": "019f387d-6d8c-775c-a2a8-f8288cc9978f",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "tb-92-bartholomew-kuma-arrives",
+      "referenceId": "019f8b7c-cae6-78dc-877c-9fefa9ca9942",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "zoro",
+      "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kuma",
+      "referenceId": "019f387d-6d8c-775c-a2a8-f8288cc9978f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "kuma",
+      "referenceId": "019f387d-6d8c-775c-a2a8-f8288cc9978f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sanji",
+      "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

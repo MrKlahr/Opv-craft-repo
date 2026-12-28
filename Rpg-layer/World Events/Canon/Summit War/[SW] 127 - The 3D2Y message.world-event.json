@@ -1,0 +1,94 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7d-1b65-7930-b354-bfccf6658374",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 127 - The 3D2Y message",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/68c11c09-3a49-4e3e-a611-87e82b1fe97d"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": null,
+  "authority": "canon",
+  "start_day": 127,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Rayleigh arrives at Amazon Lily where Luffy recovers. Luffy cuts a message into his left arm: \"3D\" crossed out, replaced with \"2Y\" — the crew will reunite in two years. Each Straw Hat trains alone across the world. **NOTE: With Luffy party-bound, the crew-separation premise may not hold — see DIVERGENCE AWARENESS.** Forces: monkey-d-luffy, straw-hat-pirates.",
+  "predecessor": {
+    "slug": "sw-125-shanks-ends-the-war",
+    "referenceId": "01a2bc12-a6f2-71e5-bde5-3a7715cf3914",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Rayleigh arrives at Amazon Lily where Luffy recovers. Luffy cuts a message into his left arm: \"3D\" crossed out, replaced with \"2Y\" — the crew will reunite in two years. Each Straw Hat trains alone across the world. **NOTE: With Luffy party-bound, the crew-separation premise may not hold — see DIVERGENCE AWARENESS.** Forces: monkey-d-luffy, straw-hat-pirates.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 127,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Rayleigh arrives at Amazon Lily where Luffy recovers.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "rayleigh",
+        "referenceId": "019f9f64-e39f-7609-b7ad-9e8ddd067aaa",
+        "fileTypeSlug": "character"
+      },
+      "to": "Amazon Lily"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "jinbe",
+        "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: New World"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "law",
+        "referenceId": "019f9f64-e39f-7609-b7ad-aa29c00c09b0",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: New World"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "sw-125-law-saves-luffy",
+      "referenceId": "019f8b7c-fcfb-71c0-bafc-b8fd5bc55fed",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "rayleigh",
+      "referenceId": "019f9f64-e39f-7609-b7ad-9e8ddd067aaa",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

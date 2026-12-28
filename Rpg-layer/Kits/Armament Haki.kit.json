@@ -1,0 +1,156 @@
+{
+  "$craft": {
+    "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Armament Haki",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f47729a8-febf-42d5-8cd0-de900c240427"
+  },
+  "notes": "The Logia counter. Any fight where the enemy turns to smoke, sand or lightning is unwinnable without this or Seastone. Teachable with training, unlike Conqueror's.",
+  "access": "awakened",
+  "traits": [],
+  "keywords": [
+    "haki",
+    "armament-haki"
+  ],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "armament-hardening",
+      "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "armament-imbue",
+      "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "armament-black-fist",
+      "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "armament-emission",
+      "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Busoshoku — the will made into armour. The oldest and most teachable of the three: harden the body, imbue the weapon, and at mastery send the force out of the body entirely. Its real significance is not defence but CONTACT — armament is what lets a fist touch a Logia.",
+  "source_type": "haki-source",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style.",
+  "weakness_text": "Will-bound: hardening is sustained will made visible. It drains as it holds, fails when the user is spent or broken, and cannot be kept up indefinitely.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Hold the black through a real blow — harden under fire and do not let go.",
+      "unlocks": "Imbue: weapon hits count as Armament Haki too (the sheet's attack line says it; no new Skill); Proficiency (Athletic) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Touch what cannot be touched — strike a Logia and land it.",
+      "unlocks": "Skill Reaching Strikes (Emission); Proficiency (Athletic) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Destroy what no blade could — damage something from within.",
+      "unlocks": "Skill Inner Force (Internal Destruction); Proficiency (Athletic) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Make the will itself visible — black lightning trails your strikes.",
+      "unlocks": "Skill Style Mastery (Advanced Armament)"
+    }
+  ],
+  "unlocks_limits": [
+    "valor-consumption-limit"
+  ],
+  "unlocks_modifiers": [
+    "launching-attack",
+    "damage-shift"
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Emission",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Internal Destruction",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Advanced Armament",
+      "tier": 5
+    }
+  ]
+}

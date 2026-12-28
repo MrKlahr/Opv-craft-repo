@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-2d2e-7490-8237-a80827edf68b"
+  },
+  "key": "charlotte-opera-g-teau-inferno",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Charlotte Opera: Gâteau Inferno",
+  "owner": {
+    "slug": "charlotte-opera",
+    "referenceId": "019fae94-624e-70ef-89e7-f6dfe949a89e",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 6 spaces away; can reach Flying targets.\n\nBlast: radius 3 around the target point; allies in the area are hit too, the user is not.\n\nDestruction: objects lose 4 extra durability.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "kuri-kuri-no-mi-cream-cream-fruit",
+      "referenceId": "019fae94-624e-70ef-89e8-1ef5a34d8e94",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 3
+    },
+    {
+      "key": "blast-radius",
+      "rank": 3
+    },
+    {
+      "key": "destruction",
+      "rank": 2
+    }
+  ],
+  "core_power": 18,
+  "damage_type": "fire",
+  "description": "A tidal wave of scalding cream crashes over the street and the cobbles bubble.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A far ranged area flood that wrecks the ground.\n\n**How to use it:** Spend your Attack for the turn and 50 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 168 + your Strength attack score, minus each target's Defense.\n- Ranged: targets up to 6 spaces away; can reach Flying targets.\n- Blast: radius 3 around the target point; allies in the area are hit too, the user is not.\n- Destruction: objects lose 4 extra durability.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 18.",
+  "source_page": 94,
+  "requirements": "Charlotte Opera must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/545a9854-808b-4bc6-8658-f6271503e9eb"
+  }
+}

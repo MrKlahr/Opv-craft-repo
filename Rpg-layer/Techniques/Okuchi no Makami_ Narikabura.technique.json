@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ab-d28efd10909c"
+  },
+  "key": "okuchi-no-makami-narikabura",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Okuchi no Makami: Narikabura",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3cfc5107-a96e-4aad-8354-a3f0d2ae2863"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nAll targeted ground becomes Rough Terrain for the rest of the battle. This is a paid Season 2 modifier.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "inu-inu-no-mi-model-okuchi-no-makami",
+      "referenceId": "019f9f64-e39f-7609-b7ae-37efd485ca67",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "terrain-disruption",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "ice",
+  "description": "The kanabo comes down and the shockwave leaves as a whistling arrow of ice — a signal arrow, the kind that opens a war rather than settles one.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The wolf brings its kanabo (club) down, sending a whistling arrow of ice down a straight lane that wrecks the ground it passes over.\n\n**How to use it:** Spend your Attack that turn and the Stamina cost.\n\n**The details:**\n- Hits everything in a line 4 squares long from you; friends in the way get hit too.\n- Roll d10 + Aura; each target rolls to defend. Match or beat them and they're hit.\n- Damage is 35 + your Spirit attack score, minus their Resistance.\n- The ground it crosses becomes Rough Terrain (slows movement) for the whole fight.\n\n**Good to know:** You pay the Stamina even if you miss. Requires the Inu Inu no Mi, Model: Okuchi no Makami.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Inu Inu no Mi, Model: Okuchi no Makami. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

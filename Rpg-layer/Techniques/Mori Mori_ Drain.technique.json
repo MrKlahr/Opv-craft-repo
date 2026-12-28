@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ab-ba66ca9081f2"
+  },
+  "key": "mori-mori-drain",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Mori Mori: Drain",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/0410fdad-90db-43cb-92da-81634f7c4b85"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 12 + 4 × personal Core Power + ceil(Attack / 2); Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRestore Health equal to the largest damage dealt to a single target, capped at maximum. This does not restore Stamina.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "mori-mori-no-mi-forest-forest-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-4fbda989ae0f",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "drain",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "earth",
+  "description": "Roots go in and something comes out. The ground behind him goes grey. So does whoever he was holding.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Roots go into a target, pull life out of them and feed it back to you — you hurt one enemy and heal yourself.\n\n**How to use it:** Spend your Attack for the turn and 6 Stamina.\n\n**The details:**\n- Roll d10 + Spirit; on a hit the target takes 28 + half your Spirit attack score, minus their Resistance.\n- You heal Health equal to the largest chunk of damage you dealt to any one target, capped at your maximum.\n- It does not restore your Stamina.\n\n**Good to know:** Pay Stamina even on a miss. Needs the Forest-Forest Fruit; swimming weakness applies.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Mori Mori no Mi (Forest-Forest Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

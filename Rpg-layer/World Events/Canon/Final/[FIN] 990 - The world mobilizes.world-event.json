@@ -1,0 +1,72 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7e-8263-7478-858a-a9415f6f47f5",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[FIN] 990 - The world mobilizes",
+  "saga": "final",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a002ee57-d679-4105-a0a6-715717c76b34"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "The Revolutionary Army declares war on the World Government, the Straw Hat Grand Fleet sails, and every ally converges for the final battle."
+    }
+  ],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 990,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The Revolutionary Army declares war on the World Government. The Straw Hat Grand Fleet sails. Every ally the crew has ever made converges. Forces: straw-hat-pirates, world-government.",
+  "predecessor": {
+    "slug": "fin-985-shanks-makes-his-move",
+    "referenceId": "019f8b7e-8255-7030-97aa-cb9b30e0b601",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The Revolutionary Army declares war on the World Government. The Straw Hat Grand Fleet sails. Every ally the crew has ever made converges. Forces: straw-hat-pirates, world-government.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 990,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: The Revolutionary Army declares war on the World Government, the Straw Hat Grand Fleet sails, and every ally converges for the final battle.",
+  "headline": "The Revolutionary Army declared war on the World Government",
+  "danger": {
+    "id": "war-convoy",
+    "scale": "sea",
+    "where": "new_world",
+    "days": 5,
+    "chance": 2,
+    "threat": "Escalating",
+    "starts": "happened",
+    "meet": "Revolutionary ships turn back Government troop transports and their escorts",
+    "faction": "Revolutionary Army"
+  },
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "revolutionary-army",
+      "referenceId": "019f9f64-e39f-7609-b7ae-019f10b397cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-grand-fleet",
+      "referenceId": "607a77e7-2f3b-523f-9402-0a702d9af592",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

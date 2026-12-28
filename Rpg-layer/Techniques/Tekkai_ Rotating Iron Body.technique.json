@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019f3869-4ec4-7ae8-a31b-4289da824428"
+  },
+  "key": "tekkai-rotating-iron-body",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Tekkai: Rotating Iron Body",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9067c376-5c0a-4dad-88d1-fc420ae8842c"
+  },
+  "effect": "Support Action. Grant Iron Defense rank 1 for three rounds including activation. The purchased grants cost 4 SP, so personal Core Power must be at least 2. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 2,
+  "description": "Fukurou activates Tekkai while maintaining limited mobility — not as fluid as Jabra's Tekkai Kenpo, but effective. Can still use basic attacks while active.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You tense up with Iron Body but keep enough mobility to move and throw basic attacks — not as fluid as Tekkai Kenpo, but handy.\n\n**How to use it:** Spend your Support action and Stamina (paid even on a miss). The effect is on you only.\n\n**The details:**\n- You gain **Iron Defense rank 1** for three rounds (including the round you use it in).\n- Iron Defense makes you tougher against physical attacks.\n\n**Good to know:** Requires plausible training. Because it only targets yourself, its Stamina cost is reduced, but you can't share it. A newer Boost replaces this one rather than stacking.",
+  "source_page": 79,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

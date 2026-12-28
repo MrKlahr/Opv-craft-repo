@@ -1,0 +1,204 @@
+{
+  "$craft": {
+    "referenceId": "01a21853-20d9-7139-9bf9-a26d4fc11671"
+  },
+  "haki": false,
+  "home": [
+    {
+      "slug": "punk-hazard",
+      "referenceId": "019ec255-74ee-7d3c-be54-69f83c41df55",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "name": "Yeti Cool Brothers",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5a4a597f-a1ee-46a4-940b-562e434760e7",
+    "generation": {
+      "prompt": "A twenty-five-metre fur-covered assassin mid-stride levelling a cannon-sized rifle through a blizzard, a second hulking shape behind it, sleeping gas curling across the ice field of Punk Hazard.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.878Z",
+      "finishedAt": "2026-12-11T10:42:09.424Z"
+    }
+  },
+  "level": 16,
+  "notes": "Named pair: Rock and Scotch, one row in Members and one NPC file. They fight together (Default Count 2). Create separate participant state per individual; never write encounter damage into this definition.",
+  "skills": [
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "challenge-technique",
+        "referenceId": "e2c78e33-5645-507e-a928-69565a74fc95",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Read the Other Table"
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "intimidate",
+        "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "versatile-fighter",
+        "referenceId": "cbeb7d5c-aba7-5250-94c6-99cdb515bd15",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "members": [
+    {
+      "npc": {
+        "slug": "yeti-cool-brothers",
+        "referenceId": "01a23723-0e78-73f4-9b23-0085fa74c148",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Yeti Cool Brothers",
+      "note": "Rock and Scotch: furry white giant assassins hired by Caesar. Rock: striped hat, big rifle, calls everything cool. Scotch: the quieter one."
+    }
+  ],
+  "behavior": "They work only as a pair. They shoot from inside the blizzard and move after every shot. They use the sleeping gas on a target too tough to drop. They leave when the contract is void or one brother is down.",
+  "keywords": [
+    "new-world",
+    "punk-hazard",
+    "assassin",
+    "yeti-cool-brothers"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 11,
+    "mind": 19,
+    "spirit": 13,
+    "agility": 25,
+    "strength": 11
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "aimed-shot",
+        "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 15,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "yeti-cool-brothers-cool-shot",
+        "referenceId": "01a21815-bdce-735c-9197-51b60bf9f295",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "yeti-cool-brothers-sleeping-gas-round",
+        "referenceId": "01a21815-bdce-735c-9197-55a594c6f0d1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "The Yeti Cool Brothers, Rock and Scotch: giant-sized, fur-covered assassins hired by Caesar Clown on Punk Hazard. 25 metres tall and never seen clearly, they kill in the blizzard with cannon-sized rifles and sleeping gas. Rock wears a striped hat and calls everything 'cool'.",
+  "disposition": "hostile",
+  "default_count": 2,
+  "conversion_notes": "Turned from a Character into a Monster on 26 Nov 2026. Level by the pace table, not an official One Piece ranking. Renamed from Yeti Cool Brother Rock to the brothers' shared block on 2 Dec 2026 (briefs/named-monsters-plan.md); Scotch's identical sheet removed.",
+  "weapon_damage_type": "pierce"
+}

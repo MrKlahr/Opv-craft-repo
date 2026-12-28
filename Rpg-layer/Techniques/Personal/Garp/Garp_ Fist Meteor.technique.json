@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2b-75a4-833c-a53bdd7c04f8"
+  },
+  "key": "garp-fist-meteor",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Garp: Fist Meteor",
+  "owner": {
+    "slug": "garp",
+    "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 6 spaces away; can reach Flying targets.\n\nMultiple Targets: up to 3 different targets; never the same target twice.\n\nDestruction: objects lose 4 extra durability.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "garp-the-fist",
+      "referenceId": "019fbf28-3f2b-7353-9b44-826be9a7caa0",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 3
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    },
+    {
+      "key": "destruction",
+      "rank": 2
+    }
+  ],
+  "core_power": 15,
+  "damage_type": "crush",
+  "description": "He throws cannonballs by hand like they weigh nothing, and each one hits like a meteor.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** His canon cannonball throw: several targets far away are hit hard.\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 144 + your Strength attack score, minus each target's Defense.\n- Ranged: targets up to 6 spaces away; can reach Flying targets.\n- Multiple Targets: up to 3 different targets; never the same target twice.\n- Destruction: objects lose 4 extra durability.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 15.",
+  "source_page": 94,
+  "requirements": "Garp must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f07c024b-c79d-40bc-97da-427d488f7677"
+  }
+}

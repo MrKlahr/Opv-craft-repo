@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "01a25a3c-1af5-776c-8a36-5613d7d7b57d"
+  },
+  "key": "franky-fresh-fire",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Franky: Fresh Fire",
+  "owner": {
+    "slug": "franky",
+    "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nHits everyone in a line of 6 spaces; allies in the line are hit too.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "cyborg-body",
+      "referenceId": "01a1b667-e60f-7438-a24d-90f956f76cc2",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 3
+    }
+  ],
+  "core_power": 16,
+  "damage_type": "fire",
+  "description": "Franky takes a deep breath and blows a long jet of cola-fuelled flame from his mouth. Shown in Water 7.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Franky takes a deep breath and blows a long jet of cola-fuelled flame from his mouth. Shown in Water 7.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- A jet of flame burns everyone in a straight line in front of Franky.\n- Hits everyone in a line of 6 spaces; allies in the line are hit too.\n",
+  "source_page": 80,
+  "requirements": "Franky's Cyborg Body; the learned row supplies personal Core Power.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Water 7). Technique Level 19 (Core Power 16, Modifier levels 3), built for Franky at level 16.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,282 @@
+{
+  "$craft": {
+    "referenceId": "a948a799-0f77-5fb0-82bf-f1331c8937e2"
+  },
+  "name": "The Leftover Nefertari — Palace Anomalies",
+  "hooks": [
+    {
+      "hook": "A dispatch, ledger entry or official record does not reconcile with another authoritative record.",
+      "source": "Palace bureaucracy and records",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. Neither a date nor this prepared hook creates evidence. Required sign: A dispatch, ledger entry or official record does not reconcile with another authoritative record."
+    },
+    {
+      "hook": "A trusted adult changes the subject or admits they do not have an answer when asked about Vivi, Nanohana or the drought.",
+      "source": "Bounded NPC knowledge",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. Neither a date nor this prepared hook creates evidence. Required sign: A trusted adult changes the subject or admits they do not have an answer when asked about Vivi, Nanohana or the drought."
+    },
+    {
+      "hook": "Outside Alubarna, the visible civilian cost of the drought contradicts the palace’s insulated view.",
+      "source": "Travel and direct perception",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. Neither a date nor this prepared hook creates evidence. Required sign: Outside Alubarna, the visible civilian cost of the drought contradicts the palace’s insulated view."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c83c5a51-6c80-4722-bff8-30076d8a2df2"
+  },
+  "scale": "major-adventure",
+  "truth": "In The Second Nefertari only, this palace investigation shares a chain with The Drought Crocodile Sells. Backer: Crocodile (Warlord, Mr. 0). Middleman/enforcer: Baroque Works officer pairs (through Miss All Sunday). Cause: Pluton — Alabasta's collapse is the means to take the country and strip the Poneglyph's guard. This Adventure is the palace-side view of that chain; the country-side detail lives in the sister Adventure.\n\n1. ORIGIN (~4 years before Day 1): Crocodile founded Baroque Works (see The Drought Crocodile Sells). ~3 years before Day 1 the Dance Powder drought began; the Rebel Army was built and armed; ~2 years before Day 1 Princess Vivi infiltrated Baroque Works as Miss Wednesday. Those events predate Naja's reach inside the palace.\n2. THE PALACE'S SECRET (from ~2 years before Day 1): Vivi did not go on an ordinary diplomatic posting. She is undercover inside Baroque Works. Igaram, the palace's captain, went the same road to cover for her and still sits in Alubarna, feeding what he learns home by routes he invented. Cobra knows. Chaka suspects. Pell was never told — and that omission is the seam Naja (raised on the falcons with him) can actually pull.\n3. THE LIED-TO PALACE (same timeline): the rain stopped everywhere but Nanohana in the same year Vivi left, and the southern towns began walking north. The palace's insulated records do not reconcile with the visible country, because the truth is actively buried (the diplomatic-posting cover) and Baroque Works' tampering leaves the traces. A dispatch that never arrived, a ledger that does not add up, an adult who changes the subject are all real and findable.\n4. WHERE IT STANDS NOW (Day 1, third year without rain): Naja is inside Alubarna Palace with a private map of everything it will not say. Igaram — who has never lied to her — changes the subject. Pell genuinely does not know, which is what keeps him the one adult she trusts. Cobra and Chaka stay quiet to protect the cover. Crocodile remains the trusted Warlord who keeps Rainbase green and has not yet appeared at court.\n5. ESCALATION (GM-triggered, no fixed days): whenever someone actually compares palace records or traces a missing dispatch, the trail approaches a Baroque Works cell that protects itself according to its Faction plan — evidence may move, a witness may be warned, no mandatory attack. Crocodile first surfaces to these characters as 'the man who owns Rain Dinners', long before he appears as a Warlord.\n6. WHAT EACH SIDE WANTS | if nobody acts: Naja wants the truth about her sister and the drought; Cobra wants to prove the crown blameless; Baroque Works wants its cover intact until the armies reach Alubarna; Vivi wants to get the boss's name home. If nobody acts, the rebellion and drought continue on the live Pressure, and the palace's crack stays unexposed.\n7. POSSIBLE ENDINGS (never decided): Naja proves who the hidden hand is; she reunites with her sister; Baroque Works learns of the investigation and adapts; the crown acquires credible proof and acts; the drought and rebellion end only when their fabricated causes are removed. Canon anchor: along the canon path the reveal and the battle for Alubarna wait at the linked World Events (PAR day 50), and that path is this campaign's possible-but-promised-nothing terminus.",
+  "actors": [
+    {
+      "goal": "Protect Alabasta and its people and keep the crown legitimate through the drought.",
+      "actor": {
+        "slug": "cobra",
+        "referenceId": "019f4742-fa6e-7724-b4c5-6ca5d4257c7f",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Vivi is alive and working to uncover who is destroying the country (not public knowledge); a hidden hand is behind the rising, but not who, and not that the drought is manufactured.",
+      "limit": "He will not make war on his own people; royal resources and public trust erode with each month of drought.",
+      "assumes": "The drought is natural and the rebellion is a genuine grievance he cannot crush with war.",
+      "current_plan": "Hold the crown together, keep the search for Vivi quiet, and act on any proof a messenger brings home."
+    },
+    {
+      "goal": "Protect the Nefertari royals and the kingdom no matter what.",
+      "actor": {
+        "slug": "pell",
+        "referenceId": "019f4749-cebc-7c10-8b7e-1c42c37b61cd",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Less than he should — he has not been told Vivi's real mission or its danger; he believes the drought is a natural tragedy and the rebellion is a threat he may have to fight.",
+      "limit": "Unaware of the hidden cause; his honest, protocol-free bond with Naja is what the palace's secret is vulnerable to.",
+      "assumes": "When Vivi returns or when war comes, his duty will be to fight and protect.",
+      "current_plan": "Guard the palace from the air, keep the coffee falcons and the Royal Guard ready, and wait."
+    },
+    {
+      "goal": "Protect the kingdom and the throne with force.",
+      "actor": {
+        "slug": "chaka",
+        "referenceId": "019f474a-1592-70b8-8a9a-a3fec547549e",
+        "fileTypeSlug": "character"
+      },
+      "knows": "He suspects something is off about Vivi's disappearance and the drought, but has no proof and no name; he has not been told the full truth either.",
+      "limit": "Blunt and direct — negotiation is not his strength; he lacks the full picture, but he can marshal the Guard fast.",
+      "assumes": "The crown's enemies are political and can be fought directly once they are revealed.",
+      "current_plan": "Shore up Alubarna's defenses, watch the roads for rebel movement, and await orders."
+    },
+    {
+      "goal": "Protect Vivi and get real evidence against the hidden organisation to the palace.",
+      "actor": {
+        "slug": "mr-8",
+        "referenceId": "019f331b-50a5-7858-9ca2-4f4e439fd915",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Vivi is undercover in Baroque Works and he is covering for her in Alubarna; he knows the organisation and its numbered pyramid from the inside and feeds the palace what he can; he does not yet know Mr. 0's true name.",
+      "limit": "He cannot reveal the operation without endangering Vivi; his position 'covering for her' narrows what he can say, especially to Naja.",
+      "assumes": "The longer the cover holds, the more evidence will reach the palace; once it has a name it can act.",
+      "current_plan": "Cover for Vivi, keep the cover story airtight, and pass what he learns to the crown without breaking her cover."
+    },
+    {
+      "goal": "Locate Pluton and take Alabasta while remaining the trusted Warlord who saves it.",
+      "actor": {
+        "slug": "crocodile",
+        "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Everything — he is Mr. 0, the drought is Dance Powder, the rebellion is his weapon; Nico Robin is the only agent who knows his face.",
+      "limit": "His cover as a Warlord and Baroque Works' compartmentalisation must stay credible; he does not yet appear in Alubarna court, and the arc design keeps him as 'the man who owns Rain Dinners' long before the Warlord reveal.",
+      "assumes": "A country that blames its king will accept the Warlord who appears to save it; the palace is too insulated and fractured to find him.",
+      "current_plan": "Run operations untraceably from Rainbase, arm the rebellion, and wait for both armies to converge on Alubarna."
+    },
+    {
+      "goal": "Engineer Alabasta's collapse and locate Pluton while remaining a ghost.",
+      "actor": {
+        "slug": "baroque-works",
+        "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "Its officers act in pairs under codenames and most have never met Mr. 0; each cell knows only what its current job requires.",
+      "limit": "It cannot be traced to Crocodile; exposure of that link ends the organisation.",
+      "assumes": "Compartmentalisation means an arrest ends at codenames.",
+      "current_plan": "Move weapons south, keep Rainbase's casino cover, redirect rain, and protect its cells if an investigation gets too close."
+    },
+    {
+      "goal": "Protect Alabasta and its people through the drought and the rising.",
+      "actor": {
+        "slug": "alabasta-royal-family",
+        "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "A hidden hand is behind the collapse but not whose; the princess's real mission is not public; it does not know the drought is manufactured.",
+      "limit": "Its forces, public trust and treasury are shrinking, and it will not war on its own people.",
+      "assumes": "The crown can endure if it keeps its legitimacy and acts on proof.",
+      "current_plan": "Keep the government running, keep the search for the princess quiet, and defend Alubarna until proof or Vivi returns."
+    },
+    {
+      "goal": "Overthrow the monarchy it believes is letting the south die.",
+      "actor": {
+        "slug": "rebel-army",
+        "referenceId": "019f4744-83d8-70d4-8d42-05136316009c",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "It does not know the drought is manufactured or that Baroque Works armed it; its grievance against the crown is real and growing.",
+      "limit": "It is a real, growing force that can tip the country into war, and has no idea it is being used as a weapon.",
+      "assumes": "The king is hoarding the rain; removing him ends the suffering.",
+      "current_plan": "March the southern towns north toward Alubarna."
+    }
+  ],
+  "places": [
+    {
+      "slug": "alubarna-palace",
+      "referenceId": "019f4bd0-ec97-7a90-807d-111bc0803bf6",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "engaged",
+  "premise": "Alabasta’s drought, Vivi’s unexplained absence and inconsistencies inside the palace record create a real mystery around what is happening to the country. The palace contains clues, but no one owes the player a complete explanation.",
+  "factions": [
+    {
+      "slug": "baroque-works",
+      "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "alabasta-royal-family",
+      "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "rebel-army",
+      "referenceId": "019f4744-83d8-70d4-8d42-05136316009c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "seven-warlords-of-the-sea",
+      "referenceId": "019f3877-9116-7768-9d26-4e3c2c5cb694",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Migrated from the old beat-script Arc. The old beats were intentionally not preserved as required player scenes. Their useful truths became hooks and conditional developments.\n\nCHAIN: Baroque Works / Crocodile in Alabasta. In The Second Nefertari only, this palace investigation shares a chain with The Drought Crocodile Sells (same backer Crocodile as Mr. 0, same enforcers — Baroque Works officer pairs — same cause, Pluton via Alabasta's collapse). All chain roles are covered by existing files: backer (Crocodile), the palace's man inside (Igaram), keeper/witness (Nico Robin, Vivi), victims (Alabasta Royal Family), unwitting weapon (Rebel Army), plus the player's own Nefertari Naja. No new Character, Location or Faction is needed for this Adventure.",
+  "characters": [
+    {
+      "slug": "naja",
+      "referenceId": "019fb310-ead7-72eb-849a-ad7fce0dc926",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "cobra",
+      "referenceId": "019f4742-fa6e-7724-b4c5-6ca5d4257c7f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "pell",
+      "referenceId": "019f4749-cebc-7c10-8b7e-1c42c37b61cd",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "chaka",
+      "referenceId": "019f474a-1592-70b8-8a9a-a3fec547549e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-8",
+      "referenceId": "019f331b-50a5-7858-9ca2-4f4e439fd915",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "crocodile",
+      "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-wednesday",
+      "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "robin",
+      "referenceId": "019f33af-f53e-7868-bf13-a54cdf54d0b5",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "hidden",
+  "related_arc": {
+    "slug": "the-leftover-nefertari",
+    "referenceId": "019fb54b-ee0e-77b9-875b-08304afaa274",
+    "fileTypeSlug": "arc"
+  },
+  "source_kind": "migrated-arc",
+  "consequences": [
+    "The royal family may gain or lose credible evidence.",
+    "Baroque Works may alter its plans if its cover is genuinely threatened.",
+    "The rebellion and drought continue according to their live Pressure if nobody changes the causes."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "baroque-works",
+        "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The inconsistency can become evidence and point toward an external network; do not skip the investigation.",
+      "status": "prepared",
+      "condition": "Someone actually compares multiple palace records or traces a missing dispatch.",
+      "consequence": "The mystery becomes more concrete and may expose an Adventure actor or location."
+    },
+    {
+      "actor": {
+        "slug": "baroque-works",
+        "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The local cell protects its cover according to its Faction plan, knowledge and available people.",
+      "status": "prepared",
+      "condition": "Baroque Works learns that a credible investigation is approaching one of its cells.",
+      "consequence": "Evidence may move, a witness may be warned, or a new plan may begin; no mandatory attack."
+    },
+    {
+      "actor": {
+        "slug": "alabasta-royal-family",
+        "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+        "fileTypeSlug": "faction"
+      },
+      "action": "The royal side evaluates what it can prove and what action its resources allow.",
+      "status": "prepared",
+      "condition": "Credible evidence reaches the crown.",
+      "consequence": "The political situation changes according to evidence rather than protagonist privilege."
+    },
+    {
+      "actor": {
+        "slug": "cobra",
+        "referenceId": "019f4742-fa6e-7724-b4c5-6ca5d4257c7f",
+        "fileTypeSlug": "character"
+      },
+      "action": "An adult who has never lied to Naja gives her a straight answer about her sister instead of the cover story.",
+      "status": "prepared",
+      "condition": "Naja earns Cobra's or Igaram's trust, or finds proof on her own that they can no longer deny.",
+      "consequence": "The palace's crack closes into an ally; Naja gains a real adult on her side and the truth becomes shareable."
+    }
+  ],
+  "canon_relation": "canon-adjacent",
+  "last_changed_day": 1,
+  "canon_events": [
+    {
+      "slug": "par-50-crocodile-revealed",
+      "referenceId": "019f8b7c-add9-7368-a3ad-e6211d03f615",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-50-the-battle-for-alubarna",
+      "referenceId": "019f8b7c-adfa-711c-a8bf-1b89cb0838c3",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "par-50-luffy-defeats-crocodile",
+      "referenceId": "019f8b7c-adee-7308-9ace-f6898a7c134f",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "description": "Alabasta’s drought, Vivi’s unexplained absence and inconsistencies inside the palace record create a real mystery around what is happening to the country."
+}

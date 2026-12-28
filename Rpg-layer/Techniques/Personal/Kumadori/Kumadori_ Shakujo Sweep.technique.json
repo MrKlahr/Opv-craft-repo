@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2b-75a4-833d-88b2edf3f3a6"
+  },
+  "key": "kumadori-shakujo-sweep",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Kumadori: Shakujo Sweep",
+  "owner": {
+    "slug": "kumadori",
+    "referenceId": "019f386b-a870-70b4-893c-dc581c745e1d",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nWhirlwind: attacks every enemy in the user's Zone of Control.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "rokushiki",
+      "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "whirlwind-attack",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 15,
+  "damage_type": "crush",
+  "description": "The great monk's staff spins in a full circle, bells ringing.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) Hits everyone around him and knocks them down.\n\n**How to use it:** Spend your Attack for the turn and 30 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 144 + your Strength attack score, minus each target's Defense.\n- Whirlwind: attacks every enemy in the user's Zone of Control.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 15.",
+  "source_page": 94,
+  "requirements": "Kumadori must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 10,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Core Power +3 keeps the same Technique level.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a77557d9-c582-4f5b-82c6-c0060e22235e"
+  }
+}

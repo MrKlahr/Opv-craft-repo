@@ -1,0 +1,154 @@
+{
+  "$craft": {
+    "referenceId": "01a23926-d3b7-737b-a986-8e1bb2b81ff4"
+  },
+  "name": "Calamity",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Revolver",
+      "awakened": true,
+      "appearance": "A sleek chrome revolver with a long fluted barrel, a cylinder that glows electric blue between its chambers and a blue core pulsing in the frame above the trigger.",
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-calamity",
+        "referenceId": "01a23942-2e1a-73a2-a5ee-c99e0f7b81c8",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "An automaton woman built like a showpiece: pale synthetic skin with fine panel seams, a chrome jaw and throat, and electric-blue circuit lines that pulse under her skin. Her hair is an asymmetric neon-blue bob, shaved on one side to show the chrome plating and a cylinder-shaped port behind her ear. Her eyes are glowing blue optics with a thin targeting ring. She wears a cropped black high-collar jacket with glowing blue trim, chrome fingertips on fingerless gloves and a holographic monocle over one eye. She checks her finish in every reflection, flicks dust off her chrome and stays at Rust's shoulder.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/720b2aab-89a8-4b03-b226-5fda15b2a003",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.1
+    }
+  },
+  "notes": "World hook: Calamity's core comes from Dr. Vegapunk's research line (related to the sentient automata traditions of Karakuri Island and the Special Science Group's later work). Cipher Pol and SSG agents looking for the missing Mock Town engineer's stolen prototype would treat her as high-priority Government property if they ever identify her.",
+  "value": 5000,
+  "origin": "Smuggled Vegapunk-lineage prototype core; found hidden in a runaway SSG engineer's back-alley workshop in Mock Town, Jaya.",
+  "rarity": "uncommon",
+  "weight": 3,
+  "category": "weapon",
+  "ego_goal": "Be carried by the best gun on the sea, be admired for it, and never be sold, pawned or left behind.",
+  "keywords": [
+    "finesse-weapon",
+    "ego",
+    "living-item",
+    "revolver",
+    "original"
+  ],
+  "seastone": false,
+  "valor_use": "A living revolver Ego. At synchronization 0-2 it grants no Skill: its 1-SP Minor package buys no gun Skill (Enhanced Range, the cheapest, costs 2). At 3-5 the Major profile gives Enhanced Range 1 (+1 range to Ranged Techniques). Its charged-shot Techniques unlock at synchronization 1, 2 and 4, and its Ultimate at 5. It fires only real rounds; the core charges them.",
+  "appearance": "A sleek, futuristic chrome revolver: long fluted barrel, smooth steel grip, and a cylinder and core that glow the same electric blue as the seams of her wielder's mechanical left arm. The glow brightens when she is pleased and flickers when she sulks.",
+  "armor_form": "none",
+  "armor_type": "none",
+  "base_level": 1,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 1,
+  "techniques": [
+    {
+      "slug": "calamity-spark-round",
+      "referenceId": "01a23926-d3b7-737b-a986-96c20d2ef29e",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "active_form": "item",
+  "blade_grade": "none",
+  "damage_type": "pierce",
+  "description": "A futuristic chrome revolver with a glowing blue cylinder and core, and the will of a sharp-tongued woman inside it. Built from a smuggled Vegapunk-lineage sentient core—the kind of prototype no gunsmith on Jaya could ever replicate—she lay hidden and silent in a runaway Special Science Group engineer's back-alley workshop in Mock Town until the night the engineer vanished. She woke in Rust Calloway's hand and decided he would do. She fires real rounds, driven by a charge from her core, and only her wielder hears her voice.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 117,
+  "weapon_form": "ranged-weapon",
+  "communicates": "whispers",
+  "skill_grants": [],
+  "is_consumable": false,
+  "speech_manner": "Whispers only her wielder hears, in his head: a quick, teasing woman's voice. Calls him 'cowboy' when pleased and 'Calloway' when cross. Fishes for compliments, sulks when ignored and goes cold and exact when he is in danger. Counts his shots out loud.",
+  "ego_techniques": [
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "calamity-spark-round",
+        "referenceId": "01a23926-d3b7-737b-a986-96c20d2ef29e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "synchronization": 1
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "calamity-ricochet-waltz",
+        "referenceId": "01a23926-d3b7-737b-a986-92f52187c1d1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "synchronization": 2
+    },
+    {
+      "ultimate": false,
+      "technique": {
+        "slug": "calamity-thunder-slug",
+        "referenceId": "01a23926-d3b7-737b-a986-9f8b28c450bf",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "synchronization": 4
+    },
+    {
+      "ultimate": true,
+      "technique": {
+        "slug": "calamity-sundown-six",
+        "referenceId": "01a23926-d3b7-737b-a986-98c7e3880f62",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "weapon",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ],
+  "ego_flaw_grants": [],
+  "ego_personality": "Sharp, teasing and a little vain: she wants to be polished, praised and shown off. Under the sass she is fiercely loyal, and she chose her wielder herself. She cannot stand being holstered for long or held by anyone else.",
+  "ego_major_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "enhanced-range",
+        "referenceId": "a97eafc1-e902-5a79-9556-d4223cafe18e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "living-weapon",
+    "revolver",
+    "charged-core",
+    "glowing-cylinder"
+  ],
+  "mechanical_notes": "Calamity's will WHISPERS: only her wielder hears her, as a voice in his head. She never takes her own turn: her shots are the wielder's actions and Stamina. She fires real rounds; the core charges them, it does not fire beams. She chose Rust and starts at synchronization 1 with him; anyone else starts at 0 and must win her over on screen."
+}

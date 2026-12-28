@@ -1,0 +1,215 @@
+{
+  "$craft": {
+    "referenceId": "019fb48a-73f1-72dc-a7de-880cc9415d68"
+  },
+  "boss": {
+    "slug": "zeff",
+    "referenceId": "019f1513-6415-7338-a301-d6ddc47020ac",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Keep the restaurant open, keep the sea from taking it, and feed anyone who is starving — in that order, except that the third one always wins.",
+  "name": "Baratie Cooks",
+  "seat": null,
+  "goals": [
+    {
+      "goal": "Keep the restaurant open, keep the sea from taking it, and feed anyone who is starving — in that order, except that the third one always wins.",
+      "status": "active",
+      "priority": "primary"
+    },
+    {
+      "goal": "Keep the restaurant standing through another season",
+      "status": "active",
+      "priority": "normal"
+    },
+    {
+      "goal": "Feed whoever arrives",
+      "status": "active",
+      "priority": "normal"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7a52121b-4a91-43c7-8c7d-c56ab886a195"
+  },
+  "notes": "SANJI IS ROSTERED HERE AND THIS IS HIS ONLY REAL AFFILIATION AT DAY 1. He is nineteen, he is the sous-chef, and he is not a Straw Hat yet — the Straw Hat roster correctly holds only Luffy. He also keeps his Germa tie, which he does not acknowledge and which Germa has not stopped counting.\n\nZEFF IS `logistics` BECAUSE HE OWNS AND PROVISIONS THE PLACE, which is what No One Goes Hungry is paid out of. The other three carry military for The Cooks Fight Back. Nobody here generates political or intelligence and nothing in the hand needs it.\n\nNO ONE GOES HUNGRY APPLIES TO ENEMIES and that is not a loophole, it is the point of the faction. Zeff gave away his own leg and his own food to keep a starving boy alive; the rule is not negotiable and it is the single best pressure point a GM has on this place.\n\nRELATIONS SEEDED 2026-07-30. Every row here is traceable to something already written in this project — this faction’s own goal, description, posture or notes — rather than invented for the occasion. Rows are DIRECTIONAL: this is how this faction sees the other one, and the other file may say something completely different on purpose. These can shift during play, so treat the seed as a starting position rather than a fixed map.\n\nSTANDARD FORCES ADDED 2026-07-30. This faction had none, so it could not hold ground at all — it could send officers and nothing else, and orders that assume otherwise are refused. It could not have garrisoned, blockaded or raided anything. Now it can, and combat knows what is standing there when the party arrives.",
+  "ships": [
+    {
+      "slug": "baratie",
+      "referenceId": "01a19be5-a8e5-7304-9e76-0a6232babd61",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "East Blue"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "zeff",
+        "referenceId": "019f1513-6415-7338-a301-d6ddc47020ac",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Owner — Head Chef"
+    },
+    {
+      "member": {
+        "slug": "patty",
+        "referenceId": "019f1513-6ecc-7aac-80a8-2b42a3548ba0",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Head Cook"
+    },
+    {
+      "member": {
+        "slug": "carne",
+        "referenceId": "019f1513-73d6-7eb4-a67a-a17504ee17c6",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Cook"
+    },
+    {
+      "member": {
+        "slug": "sanji",
+        "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Sous-Chef"
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "part_of": null,
+  "purpose": "Keep the restaurant open, keep the sea from taking it, and feed anyone who is starving — in that order, except that the third one always wins.",
+  "flagship": {
+    "slug": "baratie",
+    "referenceId": "01a19be5-a8e5-7304-9e76-0a6232babd61",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "baratie-cook",
+      "referenceId": "019fb4ec-3a68-718b-b25c-e91b0cad6969",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "Who has sailed through the East Blue and what they were like at a table, which is a surprising amount. Zeff also knows the Grand Line first-hand — he has been there and come back, which almost nobody in this sea has.",
+  "locations": [
+    {
+      "slug": "baratie",
+      "referenceId": "01a19be5-a8e5-7304-9e76-0a6232babd61",
+      "fileTypeSlug": "ship"
+    },
+    {
+      "slug": "baratie-upper-deck",
+      "referenceId": "01a183f6-a8b1-7d6c-b32b-52bc92345600",
+      "fileTypeSlug": "ship-compartment"
+    },
+    {
+      "slug": "baratie-middle-deck",
+      "referenceId": "01a183f6-a8a8-74d8-8924-b33cdb3b2dd5",
+      "fileTypeSlug": "ship-compartment"
+    },
+    {
+      "slug": "baratie-lower-deck",
+      "referenceId": "01a183f2-10cd-7a34-a968-e61ca9f213ed",
+      "fileTypeSlug": "ship-compartment"
+    }
+  ],
+  "prisoners": [],
+  "relations": [
+    {
+      "note": "The restaurant feeds anyone who is starving, which has included people the Marines were looking for.",
+      "stance": "neutral",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The largest armada in East Blue history has just pointed at the Grand Line; Zeff is quietly relieved — a starving Krieg at the door would be the worst customer this restaurant could ever serve.",
+      "stance": "wary",
+      "faction": {
+        "slug": "krieg-pirates",
+        "referenceId": "019f09fd-815d-7eb8-9393-b819b3702647",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Zeff knows there is a family and a nightmare behind Sanji's silence; if that house ever comes to collect the boy, every cook on this roster will fight it.",
+      "stance": "wary",
+      "faction": {
+        "slug": "germa-kingdom",
+        "referenceId": "019f9f64-e39f-7609-b7ae-1eea47b9359c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "No crew by that name has ever come to table; Zeff feeds whoever arrives, and as of Day 1 nobody in a straw hat has arrived.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Zeff owns it and the kitchen runs on his word. Patty and Carne run the floor and the fighting, and bicker constantly. Sanji is the sous-chef and the best cook aboard, which everyone knows and nobody says.",
+  "reputation": "Famous in the East Blue and slightly notorious — the food is genuinely excellent and the staff have thrown more pirates into the sea than the local Marine base has.",
+  "description": "The cooks of the Baratie, a ship restaurant floating in the East Blue near the Grand Line. It was founded by Red-Leg Zeff, a retired pirate captain who lost a leg at sea, and serves anyone who comes aboard. Its cooks fight as well as they cook. Patty and Carne run the floor and the fighting, and Sanji, whom Zeff saved as a boy, is the sous-chef and the best cook aboard. In canon, the Baratie is attacked by Don Krieg's fleet, and Sanji leaves to join Luffy.",
+  "threatLevel": "Dormant",
+  "currentGoals": [
+    "Keep the restaurant standing through another season",
+    "Feed whoever arrives"
+  ],
+  "threat_level": "Dormant",
+  "whatTheyKnow": "Who has sailed through the East Blue and what they were like at a table, which is a surprising amount. Zeff also knows the Grand Line first-hand — he has been there and come back, which almost nobody in this sea has.",
+  "resource_beri": 400000,
+  "resource_stash": [
+    {
+      "item": {
+        "slug": "chefs-cleaver",
+        "referenceId": "019f1774-7d00-76c4-b679-15741fb59ccc",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 3
+    },
+    {
+      "item": {
+        "slug": "sea-plums-provisions",
+        "referenceId": "019f1332-030f-7504-b856-589be7ab5720",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 8
+    },
+    {
+      "item": {
+        "slug": "starter-provisions",
+        "referenceId": "956ec84c-df75-5e32-9eb8-4e53cc727b2d",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 8
+    },
+    {
+      "item": {
+        "slug": "rum-bottles-6",
+        "referenceId": "019f0cd1-bd15-7584-8866-4a7d2d11b49f",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 4
+    }
+  ],
+  "authoring_notes": "",
+  "outsider_posture": "Hospitable and completely unimpressed. Nobody at the Baratie cares who an outside crew are or what their bounty is; they will be fed, charged full price, and thrown overboard if they break anything. Zeff sizes up every visitor and says nothing about what he concludes.",
+  "publicReputation": "Famous in the East Blue and slightly notorious — the food is genuinely excellent and the staff have thrown more pirates into the sea than the local Marine base has.",
+  "posture_to_player": "Hospitable and completely unimpressed. Nobody at the Baratie cares who the party are or what their bounty is; they will be fed, charged full price, and thrown overboard if they break anything. Zeff sizes up every visitor and says nothing about what he concludes.",
+  "formation_condition": "",
+  "leadershipStructure": "Zeff owns it and the kitchen runs on his word. Patty and Carne run the floor and the fighting, and bicker constantly. Sanji is the sous-chef and the best cook aboard, which everyone knows and nobody says."
+}

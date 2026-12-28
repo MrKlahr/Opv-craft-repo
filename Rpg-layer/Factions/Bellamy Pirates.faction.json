@@ -1,0 +1,193 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ad-e5c5f97f83f8"
+  },
+  "boss": {
+    "slug": "bellamy",
+    "referenceId": "019f4fce-26a3-76b0-b6e6-83083d623122",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Own Jaya outright, keep Mock Town laughing on cue, and get noticed by Donquixote Doflamingo enough to be promoted out of it.",
+  "name": "Bellamy Pirates",
+  "seat": {
+    "slug": "jaya",
+    "referenceId": "019ec254-ef6f-7d70-b11c-96ff91cd499d",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Own Jaya outright, keep Mock Town laughing on cue, and get noticed by Donquixote Doflamingo enough to be promoted out of it.",
+      "status": "active",
+      "priority": "primary"
+    },
+    {
+      "goal": "Rob the Saruyama Alliance's next salvage haul before Cricket can log it",
+      "status": "active",
+      "priority": "normal"
+    },
+    {
+      "goal": "Humiliate any dreamer who walks into Mock Town, publicly, in front of witnesses",
+      "status": "active",
+      "priority": "normal"
+    },
+    {
+      "goal": "Get a message to Doflamingo proving Jaya is under control",
+      "status": "active",
+      "priority": "normal"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e18f4723-0f0a-4176-bc90-ad9257b1343b"
+  },
+  "notes": "AUDIT 2026-07-30.\n\nBELLAMY IS `face` HERE, overriding the `muscle` on his file. Both members were muscle, so political income was zero — and this crew’s stated goal is \"get noticed by Donquixote Doflamingo enough to be promoted out of it\", with a hand holding Make An Example at 10 political and Joker’s Favour at 15 economic. A crew whose entire purpose is currying favour with a Warlord was modelled as two thugs with nobody who could talk.\n\nBellamy is the talker. The Hyena runs Mock Town on reputation and mockery, not on force — the beatings are advertising. Sarquiss keeps the military column, which covers Shake Down at 5.\n\nECONOMIC STAYS AT ZERO AND I DID NOT INVENT A QUARTERMASTER FOR IT. A two-man crew cannot fund four columns. Joker’s Favour runs on the seeded 40 — two plays, about ten turns at tempo 5 — which is roughly the length of a Mock Town arc and probably correct. If this crew survives Jaya, it needs a third body more than it needs a role change.\n\nRELATIONS SEEDED 2026-07-30. Every row here is traceable to something already written in this project — this faction’s own goal, description, posture or notes — rather than invented for the occasion. Rows are DIRECTIONAL: this is how this faction sees the other one, and the other file may say something completely different on purpose. These can shift during play, so treat the seed as a starting position rather than a fixed map.",
+  "ships": [
+    {
+      "slug": "new-witchs-tongue",
+      "referenceId": "01a19d31-1e54-7250-9416-a03f7b37d03a",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "Paradise"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "bellamy",
+        "referenceId": "019f4fce-26a3-76b0-b6e6-83083d623122",
+        "fileTypeSlug": "character"
+      },
+      "codename": "The Hyena"
+    },
+    {
+      "member": {
+        "slug": "sarquiss",
+        "referenceId": "019f4fce-269a-7dd0-aff2-2dbfbe60e082",
+        "fileTypeSlug": "character"
+      },
+      "codename": "First Mate"
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "part_of": null,
+  "purpose": "Own Jaya outright, keep Mock Town laughing on cue, and get noticed by Donquixote Doflamingo enough to be promoted out of it.",
+  "flagship": {
+    "slug": "new-witchs-tongue",
+    "referenceId": "01a19d31-1e54-7250-9416-a03f7b37d03a",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "bellamy-crewman",
+      "referenceId": "019fae9e-2dc2-7676-be7e-2828f9244887",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "That Jaya answers to Doflamingo and that saying so out loud is fatal. Which ships have come through Mock Town and what they were carrying. That Cricket is close to something on the seabed, which is why the robberies have become regular.",
+  "locations": [
+    {
+      "slug": "jaya",
+      "referenceId": "019ec254-ef6f-7d70-b11c-96ff91cd499d",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "bellamys-bar",
+      "referenceId": "019f4fd0-7848-772c-a57d-391b1c267115",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "mock-town",
+      "referenceId": "019f2346-fdfe-725c-b41d-f3d42f1ec943",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "prisoners": [],
+  "relations": [
+    {
+      "note": "Bellamy preaches Doflamingo's New Age and wants to be promoted into the Family. He has not been noticed.",
+      "stance": "vassal",
+      "faction": {
+        "slug": "donquixote-family",
+        "referenceId": "019f9f64-e39f-7609-b7ad-e9d76183339c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Cricket's salvage crews are the easiest marks on the island; the Hyena robs them on schedule and the ape-brothers are good for a laugh.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "saruyama-alliance",
+        "referenceId": "019f9f64-e39f-7609-b7ae-0f97fd33e4cf",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "No rookie worth humiliating has landed in Mock Town yet; when one does, Bellamy plans to make an example of him for the bar.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Bellamy rules by being the strongest man in the room and by repeating Doflamingo's doctrine as though it were his own. Sarquiss enforces. There is no succession plan because nobody has been permitted to imagine one.",
+  "reputation": "Mock Town's favourite and Mock Town's problem. The bars laugh with Bellamy because the alternative is being the next demonstration. Outside Jaya, nobody has heard of him at all, which he finds unbearable.",
+  "description": "A rookie crew that has made Mock Town its own by being loud, violent and correct about the times. Bellamy preaches the New Age: dreams are dead, the golden era of romantics is over, and the money is in taking things from people who still believe in something. He robs salvagers, beats drunks for sport, and enjoys the protection of a Warlord nobody in Jaya has met.",
+  "threatLevel": "Emerging",
+  "currentGoals": [
+    "Rob the Saruyama Alliance's next salvage haul before Cricket can log it",
+    "Humiliate any dreamer who walks into Mock Town, publicly, in front of witnesses",
+    "Get a message to Doflamingo proving Jaya is under control"
+  ],
+  "threat_level": "Emerging",
+  "whatTheyKnow": "That Jaya answers to Doflamingo and that saying so out loud is fatal. Which ships have come through Mock Town and what they were carrying. That Cricket is close to something on the seabed, which is why the robberies have become regular.",
+  "authoring_notes": "",
+  "outsider_posture": "Openly contemptuous and looking for an audience. He opens with mockery, escalates to violence within one scene, and cannot conceive of a crew that simply walks past him.",
+  "publicReputation": "Mock Town's favourite and Mock Town's problem. The bars laugh with Bellamy because the alternative is being the next demonstration. Outside Jaya, nobody has heard of him at all, which he finds unbearable.",
+  "posture_to_player": "Openly contemptuous and looking for an audience. He opens with mockery, escalates to violence within one scene, and cannot conceive of a crew that simply walks past him.",
+  "formation_condition": "",
+  "leadershipStructure": "Bellamy rules by being the strongest man in the room and by repeating Doflamingo's doctrine as though it were his own. Sarquiss enforces. There is no succession plan because nobody has been permitted to imagine one.",
+  "resource_beri": 400000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "019fb3a7-d575-77a2-a0f8-e4d51272824c",
+        "fileTypeSlug": "equipment",
+        "slug": "cutlass"
+      },
+      "quantity": 3
+    },
+    {
+      "item": {
+        "referenceId": "019f0e41-c305-7454-9e30-fd84789e545f",
+        "fileTypeSlug": "equipment",
+        "slug": "flintlock-pistol"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "referenceId": "019f0e41-cf89-7924-b123-3558aef0a489",
+        "fileTypeSlug": "equipment",
+        "slug": "lead-balls-pouch"
+      },
+      "quantity": 3
+    },
+    {
+      "item": {
+        "referenceId": "019f0cd1-bd15-7584-8866-4a7d2d11b49f",
+        "fileTypeSlug": "equipment",
+        "slug": "rum-bottles-6"
+      },
+      "quantity": 2
+    }
+  ]
+}

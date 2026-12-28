@@ -1,0 +1,201 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ae-2451ac89e067",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Gasu Gasu no Mi (Gas-Gas Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f230a10d-ff3e-4658-a427-a434933eb00a"
+  },
+  "notes": "The Logia intangibility is standard; the chemistry is not. Caesar can pull oxygen out of a sealed space, which defeats most opponents without a blow being struck. Counters: Armament Haki, Seastone, or fire, which ignites the gas.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "logia",
+    "gas-gas-no-mi"
+  ],
+  "fruit_type": "Logia",
+  "techniques": [
+    {
+      "slug": "gasu-gasu-gas-robe",
+      "referenceId": "019f9f64-e39f-7609-b7ab-5f263fce4dab",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "gasu-gasu-gastanet",
+      "referenceId": "019f9f64-e39f-7609-b7ab-61fc56676294",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "gasu-gasu-shinokuni",
+      "referenceId": "019f9f64-e39f-7609-b7ab-66c6f2871e49",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Gasu Gasu no Mi (Gas-Gas Fruit) — Logia. The user becomes gas: unhittable without Haki, able to drift through any gap, and able to change what the air in a room is made of. In the hands of a chemist this last part is the fruit's real power — he does not have to attack you, he only has to decide what you are breathing.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "damage_traits": [
+    {
+      "type": "all",
+      "level": "immune",
+      "haki_bypasses": true
+    },
+    {
+      "note": "it ignites the gas",
+      "type": "fire",
+      "level": "normal"
+    },
+    {
+      "note": "it ignites the gas",
+      "type": "fire",
+      "level": "weak"
+    }
+  ],
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers and the Logia intangibility while contact lasts. Fire ignites the gas: a fire strike gets through the Gas-Gas intangibility and leaves the body solid. Armament Haki and Seastone always strike the Logia body directly.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Win a fight without landing a blow — decide that a room stops being breathable.",
+      "unlocks": "Skill Lingering Harm (Lingering Cloud); Proficiency (Engineering) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Take a body that has no solid form — fight and survive as a drifting vapor.",
+      "unlocks": "Skill Phasing; Proficiency (Engineering) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Poison an environment whose chemistry a normal body never survives.",
+      "unlocks": "Skill Deeper Power (Corrosive Cloud); Proficiency (Engineering) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Gasu Gasu)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "logia-body",
+        "referenceId": "01a1a868-2871-7734-a7ee-901f15abfb51",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "gas"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Toxic Reach"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Lingering Cloud",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "phasing",
+        "referenceId": "2df2dc81-bf7e-5f19-8731-543b375ada38",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Corrosive Cloud",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Gasu Gasu",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_damage_types": [
+    "poison"
+  ],
+  "unlocks_modifiers": [
+    "phasing-attack",
+    "darkness-zone"
+  ],
+  "unlocks_cores": [
+    "weather"
+  ]
+}

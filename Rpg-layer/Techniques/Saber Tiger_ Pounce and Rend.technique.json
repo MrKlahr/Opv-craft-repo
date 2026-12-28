@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019fae87-6d3e-72af-a456-a600b7ab0a83"
+  },
+  "key": "saber-tiger-pounce-and-rend",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Saber Tiger: Pounce and Rend",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e91db5e0-5c89-4ade-9e18-be88023ba4a2"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nOn a successful hit, target is Prone.\n\nMove 1 extra spaces before or after the attack; this does not ignore Zones of Control.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "neko-neko-no-mi-model-saber-tiger",
+      "referenceId": "019fae87-6d3e-72af-a456-c9d2945d63e2",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "dash",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "slash",
+  "description": "He is not where he was, and then he is on top of you.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You vanish from where you were and reappear on top of your victim from up to 4 squares away, slashing and knocking them flat on the ground.\n\n**How to use it:** Costs your Attack for the turn and Stamina.\n\n**The details:**\n- Roll d10 + Muscle; the target rolls to defend.\n- Damage = 35 + your Strength attack score, minus the target's Defense.\n- On a hit the target lands **Prone** (knocked down: half move, −1 to defend).\n- Lets you reposition 1 extra square before or after the attack, but that movement still respects enemy Zones of Control.\n\n**Good to know:** Requires the Neko Neko no Mi, Model: Saber Tiger. Pay Stamina even on a miss.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Neko Neko no Mi, Model: Saber Tiger. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 4,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

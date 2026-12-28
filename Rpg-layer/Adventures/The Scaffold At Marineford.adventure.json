@@ -1,0 +1,469 @@
+{
+  "$craft": {
+    "referenceId": "01a2286b-e7b7-763d-85f7-aeb6bb7066c6"
+  },
+  "name": "The Scaffold At Marineford",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ae7a5267-5dd7-42e3-91dd-758cf8500783",
+    "generation": {
+      "status": "success",
+      "startedAt": "2026-11-29T17:57:53.682Z",
+      "finishedAt": "2026-11-29T17:58:01.030Z",
+      "prompt": "Marineford: the Marine Headquarters fortress on a crescent bay, the giant main building with the kanji for Justice, rows of warships and Marine soldiers in white coats. On the plaza before the building, a high empty execution scaffold stands ready under a grey sky. Seagulls circle; newspapers with the headline of war blow across the square."
+    }
+  },
+  "hooks": [
+    {
+      "hook": "Marine recruits at every port hear the same thing: Headquarters keeps three Admirals and the world stays quiet.",
+      "source": "Stage 1 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Marine recruits at every port hear the same thing: Headquarters keeps three Admirals and the world stays quiet."
+    },
+    {
+      "hook": "The newspaper prints a famous pirate's capture by a man nobody has heard of.",
+      "source": "Stage 2 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: The newspaper prints a famous pirate's capture by a man nobody has heard of."
+    },
+    {
+      "hook": "Headquarters announces a public execution at Marineford and summons every Warlord.",
+      "source": "Stage 3 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Headquarters announces a public execution at Marineford and summons every Warlord."
+    },
+    {
+      "hook": "The Moby Dick and forty-three allied ships rise from the sea inside Marineford's bay.",
+      "source": "Stage 4 visible sign",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: The Moby Dick and forty-three allied ships rise from the sea inside Marineford's bay."
+    }
+  ],
+  "scale": "saga-pressure",
+  "purpose": "conflict",
+  "truth": "GM-ONLY, START TO FINISH. The campaign starts at Day 1 in the East Blue. Canon puts the war at Marineford on Day 125. At Day 1 there is no scaffold, no prisoner and no war: only the balance Fleet Admiral Sengoku keeps, and a chain of acts that can break it.\n\n1 ORIGIN. Marineford is Marine Headquarters, on the Grand Line at the foot of the Red Line, linked to Impel Down and Enies Lobby by the Tarai Current. Sengoku keeps the world's order on three pillars: the Marines, the Seven Warlords of the Sea and the Four Emperors held in balance. Whitebeard is the strongest of the Emperors and calls every man of his crew his son.\n\n2 THE BLOOD SECRET (standing at Day 1). Portgas D. Ace, Whitebeard's Second Division commander, is the son of Gol D. Roger. The Government hunted for Roger's child for twenty years. Garp raised Ace and kept it from Headquarters. The Secret file \"Ace Is Gol D. Roger's Son\" holds the clues and keepers: use it, and reveal nothing it does not allow.\n\n3 THE TRIGGER (running from Day 1, see Teach Waits For The Fruit). Teach killed Thatch for the Yami Yami no Mi in 1521 and deserted. Ace hunts him across Paradise. Teach means to trade a high-value captive for a Warlord seat. If he delivers Ace (canon at Banaro, Day 74), the Government learns whose son Ace is and Sengoku announces a public execution at Marineford, knowing Whitebeard will come.\n\n4 THE WAR PLAN (prepared, not yet begun). Once an execution is set, Sengoku summons all Seven Warlords, draws the Marine fleets home, and places the three Admirals, Sakazuki, Borsalino and Kuzan, at the foot of the scaffold. Tsuru and the Vice Admirals hold the bay. The Pacifista units and a hidden siege wall stand ready. Sakazuki is willing to lie to Whitebeard's allied captains, such as Squard, to turn them on their father.\n\n5 WHERE IT STANDS NOW (Day 1). Sengoku runs Headquarters; Sakazuki, Borsalino, Tsuru and the Vice Admirals are at Marineford; Kuzan and Garp are away. Whitebeard sails the New World on the Moby Dick with Marco, Jozu and Vista. Ace is free. No scaffold exists.\n\n6 WHAT EACH SIDE WANTS AND IF NOBODY ACTS. Sengoku wants Roger's bloodline ended and Whitebeard's era closed at a price the world can bear. Sakazuki wants every pirate destroyed. Whitebeard wants his son back and his crew alive. Garp wants to neither betray the Marines nor watch his grandson die. If nobody acts and Ace is captured, the war comes, Ace dies on Day 125, Whitebeard falls, and Teach takes the Gura Gura no Mi.\n\n7 POSSIBLE ENDINGS (listed, not decided): — Ace is never captured and there is no war; — Ace is freed and escapes (canon Day 125, before Sakazuki kills him); — Ace dies and Whitebeard falls; — Whitebeard survives and the Emperors' balance holds a little longer; — the Marines win outright and the pirates are crushed. Only real captures, fights and choices decide which.",
+  "actors": [
+    {
+      "goal": "Keep the three-pillar balance and end Roger's bloodline at a price the world can bear.",
+      "actor": {
+        "slug": "sengoku",
+        "referenceId": "019f3871-778b-7798-b2da-21034486a422",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The Warlord politics, the Admirals' readiness and, once Ace is captured, whose son he is.",
+      "limit": "He needs the Warlords and cannot fight Whitebeard without the whole fleet.",
+      "assumes": "Whitebeard will come for his son, and a prepared Marineford can break him.",
+      "current_plan": "Run Headquarters, keep the Warlords in line, and wait for the Emperors to make a mistake."
+    },
+    {
+      "goal": "Destroy every pirate and every trace of Roger's line.",
+      "actor": {
+        "slug": "sakazuki",
+        "referenceId": "019f9f64-e39f-7609-b7ad-7ffa2121a26e",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Headquarters' orders and every operation he leads.",
+      "limit": "He answers to Sengoku in name.",
+      "assumes": "Absolute justice excuses any lie or loss.",
+      "current_plan": "Stand ready at Marineford for the order to burn."
+    },
+    {
+      "goal": "Keep his grandsons alive without betraying the Marines.",
+      "actor": {
+        "slug": "garp",
+        "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+        "fileTypeSlug": "character"
+      },
+      "knows": "That Ace is Roger's son and where Luffy sailed from.",
+      "limit": "He will not raise his fist against Ace, and he will not desert his post.",
+      "assumes": "He can keep both oaths.",
+      "current_plan": "Wander the East Blue and say nothing about either boy."
+    },
+    {
+      "goal": "Keep his sons alive and bring Ace home.",
+      "actor": {
+        "slug": "newgate",
+        "referenceId": "019f9f64-e39f-7609-b7ac-c68530f4c089",
+        "fileTypeSlug": "character"
+      },
+      "knows": "His crew, his allies and Ace's lineage.",
+      "limit": "He is old and sick; he can win any fight but not every hour of one.",
+      "assumes": "No son of his dies while he lives.",
+      "current_plan": "Sail the New World on the Moby Dick and answer any island that asks for his protection."
+    },
+    {
+      "goal": "Bring Teach to account for Thatch's death.",
+      "actor": {
+        "slug": "ace",
+        "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Teach's trail, his own parentage, and Whitebeard's warning not to go.",
+      "limit": "He will not turn back or let a crewmate's killer walk.",
+      "assumes": "He can beat Teach.",
+      "current_plan": "Hunt Teach across Paradise, island by island."
+    },
+    {
+      "goal": "Protect his own crew and honour Whitebeard.",
+      "actor": {
+        "slug": "squard",
+        "referenceId": "e305fd75-82a4-5af3-a141-47a6cb43c4c3",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Whitebeard's alliance and his own hatred of Roger's crew.",
+      "limit": "He can be turned by a lie about his captain.",
+      "assumes": "Whitebeard would never trade his allies for Ace.",
+      "current_plan": "Sail with the allied captains and answer Whitebeard's call."
+    },
+    {
+      "goal": "Hold Marineford and execute the prisoner on schedule.",
+      "actor": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "The war plan and the bay's defences.",
+      "limit": "The fleet must come home to hold the bay, leaving the seas open.",
+      "assumes": "The scaffold cannot be reached.",
+      "current_plan": "Drill, patrol and wait for the order."
+    },
+    {
+      "goal": "Bring Ace home.",
+      "actor": {
+        "slug": "whitebeard-pirates",
+        "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "Their father's word and the allied fleet's strength.",
+      "limit": "They will not leave anyone behind, which the Marines can use.",
+      "assumes": "Their father cannot fall.",
+      "current_plan": "Sail with the Moby Dick and keep the New World's islands safe."
+    }
+  ],
+  "places": [
+    {
+      "slug": "marineford",
+      "referenceId": "019ec255-d054-71c8-a3e3-c6f1f23c6a07",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "moby-dick",
+      "referenceId": "019fa38e-eb8c-77cf-b1e5-fef902236deb",
+      "fileTypeSlug": "ship"
+    },
+    {
+      "slug": "marine-headquarters-battleship",
+      "referenceId": "01a19d31-5b31-7a60-91c1-e4a371aa3132",
+      "fileTypeSlug": "ship"
+    },
+    {
+      "slug": "impel-down",
+      "referenceId": "019f2835-4bb3-75ac-a78e-4a78e44e1080",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "premise": "At Marineford, Fleet Admiral Sengoku holds the world in balance between the Marines, the Warlords and the Emperors. If Teach delivers Ace, the son of Gol D. Roger, a public execution is set there and Whitebeard comes to war.",
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "whitebeard-pirates",
+      "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "seven-warlords-of-the-sea",
+      "referenceId": "019f3877-9116-7768-9d26-4e3c2c5cb694",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "blackbeard-pirates",
+      "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "red-hair-pirates",
+      "referenceId": "019f86d1-b335-7014-ba2b-3ab1b284723f",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Headquarters, the Admirals and the three-pillar balance are standing facts at Day 1. No execution exists until a real captive is delivered. The Admirals, Sengoku, Garp and Whitebeard are level 29 to 30: a crew on Marineford pace (19) cannot beat them in a fight. In the war, a crew's goals are to reach someone, free someone and survive, never to defeat an Admiral. The war is a sequence of scenes; play one front at a time. Garp holds back from killing his grandson but does not betray his post.\n\nStages are conditional milestones: completed baseline rows are not reapplied. Check each pending row’s own causes even if an independent earlier branch was invalidated. `progress` counts completed rows; it is not permission to execute a consequence. Preserve actual owners, witnesses and one-time transfers.\n\nAdventure actor rows are bounded starting models. Re-read current Character, Relationship and Fact Sheet for relevant knowledge; goals/assumptions do not reveal GM truth. The player controls any canon actor selected as PC.\n\nCHAIN: Part of one chain with Teach Waits For The Fruit and Magellan Seals Impel Down — \"Ace's capture and the war\" — and with The Auction Block At Sabaody and Amazon Lily's Hidden Brand through the World Nobles, who are the order Sengoku defends. Backer = the World Government at Mary Geoise (offstage; Kong reads the reports). Middleman = Teach's captive-for-a-seat trade. Enforcers = Sengoku, the three Admirals and the Warlords. Victim = Ace. Keepers of the secret = Garp, Whitebeard, Ace. Monsters to use: Pacifista, Marine Sergeant, Marine Sentry. No new Character, Location or Faction file is needed.",
+  "characters": [
+    {
+      "slug": "sengoku",
+      "referenceId": "019f3871-778b-7798-b2da-21034486a422",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sakazuki",
+      "referenceId": "019f9f64-e39f-7609-b7ad-7ffa2121a26e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "borsalino",
+      "referenceId": "019f9f64-e39f-7609-b7ac-8730e633a762",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kuzan",
+      "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "garp",
+      "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "tsuru",
+      "referenceId": "019fae64-58f5-7079-8f89-708006993162",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "newgate",
+      "referenceId": "019f9f64-e39f-7609-b7ac-c68530f4c089",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "marco",
+      "referenceId": "019f9f64-e39f-7609-b7ad-409a02dfd0d3",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "jozu",
+      "referenceId": "019f9f64-e39f-7609-b7ac-f9f3fcec75b4",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "vista",
+      "referenceId": "019fad74-8c45-7244-8756-48338e5748e8",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "ace",
+      "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "squard",
+      "referenceId": "e305fd75-82a4-5af3-a141-47a6cb43c4c3",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "teach",
+      "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "burgess",
+      "referenceId": "019f9f64-e39f-7609-b7ad-01deeebed8bf",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "augur",
+      "referenceId": "019f4fcf-a9f0-77a8-bf6d-effd858309d4",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "laffitte",
+      "referenceId": "019f9f64-e39f-7609-b7ad-3be574e7dc2d",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "doc-q",
+      "referenceId": "019f4fcf-aa03-7194-a99a-d9f228a0a266",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "shiryu",
+      "referenceId": "019f9f64-e39f-7609-b7ad-9adac8c49788",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "devon",
+      "referenceId": "019f9f64-e39f-7609-b7ac-9cc1fcdf22ee",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "pizarro",
+      "referenceId": "019f9f64-e39f-7609-b7ac-7549ec5bef9f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "vasco",
+      "referenceId": "019f9f64-e39f-7609-b7ad-b718a65fd43e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "wolf",
+      "referenceId": "019f9f64-e39f-7609-b7ad-82e242329075",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "shanks",
+      "referenceId": "019f9f64-e39f-7609-b7ad-920002bd6e1b",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "beckman",
+      "referenceId": "019fae52-02c1-739a-a3cb-9172781b6885",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "yasopp",
+      "referenceId": "019fae52-02c1-739a-a3cb-9da97f0cd418",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "lucky-roux",
+      "referenceId": "019fae52-02c1-739a-a3cb-9949131d3731",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "koby",
+      "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      },
+      "action": "Deliver Ace to the World Government in exchange for a Warlord seat.",
+      "status": "prepared",
+      "condition": "Teach actually captures Ace (canon at Banaro, Day 74) and the Government accepts the handover.",
+      "consequence": "Record the captive and Teach's seat. Without a delivered captive, there is no execution and no war."
+    },
+    {
+      "actor": {
+        "slug": "sengoku",
+        "referenceId": "019f3871-778b-7798-b2da-21034486a422",
+        "fileTypeSlug": "character"
+      },
+      "action": "Announce Ace's public execution at Marineford and summon all Seven Warlords.",
+      "status": "prepared",
+      "condition": "Ace is actually held in Impel Down and the Government knows his parentage.",
+      "consequence": "Record the execution day and which Warlords answer. The fleets come home; the seas grow less patrolled."
+    },
+    {
+      "actor": {
+        "slug": "whitebeard-pirates",
+        "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Sail into Marineford's bay with every allied crew to take Ace back.",
+      "status": "prepared",
+      "condition": "An execution of one of Whitebeard's sons is actually announced.",
+      "consequence": "Record the forces that come and the fronts that open. The war is played front by front."
+    },
+    {
+      "actor": {
+        "slug": "sakazuki",
+        "referenceId": "019f9f64-e39f-7609-b7ad-7ffa2121a26e",
+        "fileTypeSlug": "character"
+      },
+      "action": "Lie to Squard that Whitebeard sold his allies for Ace.",
+      "status": "prepared",
+      "condition": "Whitebeard's allied captains are actually at Marineford and Sakazuki has reach to them.",
+      "consequence": "Record who believes the lie and what they do. Whitebeard forgives Squard if he lives to do it."
+    },
+    {
+      "actor": {
+        "slug": "sengoku",
+        "referenceId": "019f3871-778b-7798-b2da-21034486a422",
+        "fileTypeSlug": "character"
+      },
+      "action": "Execute Ace on the scaffold.",
+      "status": "prepared",
+      "condition": "Ace is still on the scaffold at the hour of execution and nobody has freed him.",
+      "consequence": "Record Ace's fate and who saw it. In canon, Ace is freed and then killed by Sakazuki while protecting Luffy; Whitebeard falls and Teach takes his fruit."
+    }
+  ],
+  "canon_events": [
+    {
+      "slug": "par-74-banaro-island-ace-finds-blackbeard",
+      "referenceId": "019fa38e-eb8d-761f-959d-77311c416ac9",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-the-execution-platform",
+      "referenceId": "019f8b7d-007b-7e48-a645-259335e967e7",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-whitebeard-enters-the-war",
+      "referenceId": "019f8b7c-fcc8-7f80-99bb-fdcd0d34f8f4",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-luffy-falls-from-the-sky",
+      "referenceId": "019f8b7c-fcae-71b4-b7a6-36882a182796",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-the-admirals-take-the-field",
+      "referenceId": "019f8b7c-fcbe-7e64-98c6-45c7399df7a7",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-ace-freed",
+      "referenceId": "019f8b7c-fcd5-785c-8686-db24b8c3b186",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-ace-falls",
+      "referenceId": "019f8b7c-fcdf-753c-b961-d1ec81b1406f",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-whitebeards-last-stand",
+      "referenceId": "019f8b7c-fcf6-7b94-a5ba-bfbf7ef42552",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-blackbeards-crew-joins-the-war",
+      "referenceId": "01a2bc12-a6f1-7167-84d0-2aa820bbe8a3",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-law-saves-luffy",
+      "referenceId": "019f8b7c-fcfb-71c0-bafc-b8fd5bc55fed",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-125-shanks-ends-the-war",
+      "referenceId": "01a2bc12-a6f2-71e5-bde5-3a7715cf3914",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-128-new-era-begins",
+      "referenceId": "019f8b7d-1b69-7424-910b-56ad2111358a",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "description": "Sengoku keeps the world's balance at Marineford, and a captured Ace would turn it into a war with Whitebeard.",
+  "campaign_connection": "Every pirate's bounty is set by Marineford, and the war there ends an era. A crew is drawn in by a friend on the scaffold, a Warlord summons, or the news that changes the world.",
+  "status": "developing",
+  "canon_relation": "canon",
+  "visibility": "open",
+  "opened_day": 1,
+  "last_changed_day": 1,
+  "source_kind": "authored",
+  "consequences": [
+    "Record the captive and Teach's seat. Without a delivered captive, there is no execution and no war.",
+    "Record the execution day and which Warlords answer. The fleets come home; the seas grow less patrolled.",
+    "Record the forces that come and the fronts that open. The war is played front by front.",
+    "Record who believes the lie and what they do. Whitebeard forgives Squard if he lives to do it.",
+    "Record Ace's fate and who saw it. In canon, Ace is freed and then killed by Sakazuki while protecting Luffy; Whitebeard falls and Teach takes his fruit."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4b-6d2b-75a4-833c-6b39e453051a"
+  },
+  "key": "enel-mamaragan",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Enel: Mamaragan",
+  "owner": {
+    "slug": "enel",
+    "referenceId": "019f4e09-d3b1-71f4-9fe0-6f601e00ffcb",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 12 spaces away; can reach Flying targets.\n\nMultiple Targets: up to 4 different targets; never the same target twice.\n\nDestruction: objects lose 2 extra durability.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "goro-goro-no-mi-rumble-rumble-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-2a94ee1238b6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 3
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 3
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 15,
+  "damage_type": "lightning",
+  "description": "He calls down bolts on every rebel across the island at once.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** His canon move: lightning bolts strike several targets far away at once.\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Aura (Spirit); each target rolls to defend. Match or beat them to hit.\n- Damage: 144 + your Spirit attack score, minus each target's Resistance.\n- Ranged: targets up to 12 spaces away; can reach Flying targets.\n- Multiple Targets: up to 4 different targets; never the same target twice.\n- Destruction: objects lose 2 extra durability.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 15.",
+  "source_page": 94,
+  "requirements": "Enel must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d3532b9e-e503-49bd-ba30-1cf49bce8e2b"
+  }
+}

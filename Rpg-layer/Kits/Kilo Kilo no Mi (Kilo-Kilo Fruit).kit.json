@@ -1,0 +1,124 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec3-2370-75c8-a4c4-4db8c5bacd89",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Kilo Kilo no Mi (Kilo-Kilo Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c82a45f6-f515-4253-a3e0-59ec4ac14f7d"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "1-kilo-float",
+      "referenceId": "019f33b3-245d-7a50-9288-d472edccc5a3",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Kilo Kilo no Mi (Kilo-Kilo Fruit) — Paramecia-type. User can change their body weight between 1 kilogram and 10,000 kilograms. At minimum weight, they float like a feather. At maximum weight, they can crush steel.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. At minimum weight the body is a feather and is blown about like one; caught between extremes it has no steady anchor, and a lightened or mid-shift body cannot hold its footing against anything that pushes.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Win a battle decided entirely by the weight on your own bones.",
+      "unlocks": "Skill Bursting Strikes (Anchor Drop)"
+    },
+    {
+      "tier": 3,
+      "earns": "Cross ground you could not cross before — the feather side of the scale.",
+      "unlocks": "Skill Fly"
+    },
+    {
+      "tier": 4,
+      "earns": "Crush something built to withstand a warship's guns.",
+      "unlocks": "Skill Deeper Power (Crushing Mass)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — make your weight the ground's problem too.",
+      "unlocks": "Skill Awakening (Kilo Kilo)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hindering-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d50ebe3d3369",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Ten-Ton Descend"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Ten-Ton Descend"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bursting-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-bc810d59e072",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Anchor Drop",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Crushing Mass",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Kilo Kilo",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

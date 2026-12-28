@@ -1,0 +1,79 @@
+{
+  "$craft": {
+    "referenceId": "01a275d5-90b2-7491-9e10-578cca9b5f57"
+  },
+  "haki": false,
+  "home": [],
+  "name": "Dockside Brute",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/c8284b8f-3c00-44a2-87ba-95e26af03641",
+    "generation": {
+      "prompt": "A towering dockside strongman barrels straight toward the viewer, a huge laborer turned hired muscle, mid-shoulder-charge with one massive shoulder lowered and fists clenched. Broad, battered frame, rope-thick arms, weathered face, bruised knuckles, salt-stained work clothes, a heavy canvas apron, rolled sleeves, and a thick mooring rope looped at his belt—generic portside gear, no faction insignia. His expression is grim and relentless, built to absorb punishment and keep coming. Frame him three-quarter in a dynamic low-angle action pose, with one or two rough port toughs charging behind through smoke and flying grit. Splintered dock planks, looming cargo crates, rigging and dark harbor water establish a gritty nighttime port. Premium modern pirate-adventure anime illustration: controlled bold black ink, rich cel-shading, restrained painted transitions, tactile matte materials, coherent directional lighting, warm sparks and lantern glow against deep blue-black shadows, subtle impact lines, dust, and dramatic highlights.",
+      "status": "success",
+      "finishedAt": "2026-12-16T22:27:18.962Z"
+    }
+  },
+  "level": 4,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Marine Sergeant.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Charges the nearest fighter and keeps hitting the same one. Works for whoever pays the day. Gives up when his boss falls or the pay stops.",
+  "keywords": [
+    "generic",
+    "brute",
+    "dock worker",
+    "strongman",
+    "bruiser",
+    "muscle"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 6,
+    "mind": 5,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "dockside-brute-shoulder-charge",
+        "referenceId": "01a2741a-c765-74a4-a58c-67fbee2780e9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A huge dock labourer turned muscle for hire in any port: the man a crew, a gang or a harbour boss sends in first. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Generic troop; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "crush"
+}

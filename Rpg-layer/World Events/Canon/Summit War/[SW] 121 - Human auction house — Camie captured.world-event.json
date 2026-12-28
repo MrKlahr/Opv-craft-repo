@@ -1,0 +1,80 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-9e88-798c-9e0b-fd21124a924a",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 121 - Human auction house — Camie captured",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/cf8bc1a6-d043-453c-8ef5-4a30ce5b02d1"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Camie is captured and placed on the Grove 1 auction block, exposing Sabaody's continuing slave trade."
+    }
+  ],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 121,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Mermaid Camie is captured by slave traders and put up for auction at Grove 1. The dark underbelly of Sabaody exposed: World Nobles buy and sell humans as property. Forces: world-nobles.",
+  "predecessor": {
+    "slug": "sw-121-encounter-with-the-eleven-supernovas",
+    "referenceId": "019f8b7c-9e64-7f60-92e5-aa835bcc72d3",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Mermaid Camie is captured by slave traders and put up for auction at Grove 1. The dark underbelly of Sabaody exposed: World Nobles buy and sell humans as property. Forces: world-nobles.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 121,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Camie is captured and placed on the Grove 1 auction block, exposing Sabaody's continuing slave trade.",
+  "headline": "A mermaid went on the auction block at Sabaody's Grove 1",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "camie",
+        "referenceId": "c8b9e3dd-7663-5a19-acf7-49dd5670b313",
+        "fileTypeSlug": "character"
+      },
+      "to": "Sabaody Archipelago"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "hatchan",
+        "referenceId": "019f09fb-dcb6-7830-be95-968bcfae76c2",
+        "fileTypeSlug": "character"
+      },
+      "to": "Sabaody Archipelago"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "camie",
+      "referenceId": "c8b9e3dd-7663-5a19-acf7-49dd5670b313",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "camie",
+      "referenceId": "c8b9e3dd-7663-5a19-acf7-49dd5670b313",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "world-nobles",
+      "referenceId": "019f386e-212d-75cc-aabf-9e2a0e4f9860",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

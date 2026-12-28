@@ -1,0 +1,592 @@
+{
+  "$craft": {
+    "referenceId": "019fa38e-eb8c-77cf-b1e6-09c3f30ff460",
+    "metadata": {
+      "map": {
+        "grid": {
+          "mode": "square",
+          "color": "#d1d5db",
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "opacity": 0.3,
+          "cellSize": {
+            "unit": "m",
+            "value": 2
+          },
+          "snapTokens": true
+        },
+        "areas": [
+          {
+            "id": "5951a59d-fe39-532f-a967-01e202df5908",
+            "label": "Main Deck",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.25,
+                "y": 0.31
+              },
+              {
+                "x": 0.69,
+                "y": 0.31
+              },
+              {
+                "x": 0.71,
+                "y": 0.33
+              },
+              {
+                "x": 0.69,
+                "y": 0.41
+              },
+              {
+                "x": 0.69,
+                "y": 0.56
+              },
+              {
+                "x": 0.74,
+                "y": 0.59
+              },
+              {
+                "x": 0.69,
+                "y": 0.67
+              },
+              {
+                "x": 0.68,
+                "y": 0.76
+              },
+              {
+                "x": 0.29,
+                "y": 0.76
+              },
+              {
+                "x": 0.22,
+                "y": 0.71
+              },
+              {
+                "x": 0.16,
+                "y": 0.62
+              },
+              {
+                "x": 0.14,
+                "y": 0.52
+              },
+              {
+                "x": 0.15,
+                "y": 0.42
+              },
+              {
+                "x": 0.2,
+                "y": 0.35
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "546b1797-2500-53d5-a9c5-d85ec8d6a366",
+            "label": "Cargo Hatch",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.35,
+                "y": 0.48
+              },
+              {
+                "x": 0.42,
+                "y": 0.48
+              },
+              {
+                "x": 0.42,
+                "y": 0.64
+              },
+              {
+                "x": 0.35,
+                "y": 0.64
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "46fc7751-c3e0-57c4-aa1e-44e78d08edd6",
+            "label": "Ship’s Wheel",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.82,
+                "y": 0.545
+              },
+              {
+                "x": 0.81847759,
+                "y": 0.56222075
+              },
+              {
+                "x": 0.81414214,
+                "y": 0.57681981
+              },
+              {
+                "x": 0.80765367,
+                "y": 0.58657458
+              },
+              {
+                "x": 0.8,
+                "y": 0.59
+              },
+              {
+                "x": 0.79234633,
+                "y": 0.58657458
+              },
+              {
+                "x": 0.78585786,
+                "y": 0.57681981
+              },
+              {
+                "x": 0.78152241,
+                "y": 0.56222075
+              },
+              {
+                "x": 0.78,
+                "y": 0.545
+              },
+              {
+                "x": 0.78152241,
+                "y": 0.52777925
+              },
+              {
+                "x": 0.78585786,
+                "y": 0.51318019
+              },
+              {
+                "x": 0.79234633,
+                "y": 0.50342542
+              },
+              {
+                "x": 0.8,
+                "y": 0.5
+              },
+              {
+                "x": 0.80765367,
+                "y": 0.50342542
+              },
+              {
+                "x": 0.81414214,
+                "y": 0.51318019
+              },
+              {
+                "x": 0.81847759,
+                "y": 0.52777925
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "a4c82387-5fbc-57be-8481-c0e45c9c5dd9",
+            "exit": {
+              "to": "019eb582-c4bb-78f4-bd9e-20cd7cff56b8",
+              "kind": "dock",
+              "main": true,
+              "when": "While the Red Force is in the New World and a boat is alongside for the transfer.",
+              "arriveAt": "7884b671-ed3b-4104-9955-513d98555a1c",
+              "direction": "out"
+            },
+            "label": "Boat transfer at the rail",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.4762,
+                "y": 0.755
+              },
+              {
+                "x": 0.5238,
+                "y": 0.755
+              },
+              {
+                "x": 0.5238,
+                "y": 0.784
+              },
+              {
+                "x": 0.4762,
+                "y": 0.784
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 30
+        },
+        "walls": [
+          {
+            "id": "1581cbc5-cf1f-40c7-af02-35ba32ae5d4b",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.465,
+                "y": 0.78
+              },
+              {
+                "x": 0.29,
+                "y": 0.78
+              },
+              {
+                "x": 0.21,
+                "y": 0.73
+              },
+              {
+                "x": 0.16,
+                "y": 0.65
+              },
+              {
+                "x": 0.13,
+                "y": 0.55
+              },
+              {
+                "x": 0.13,
+                "y": 0.42
+              },
+              {
+                "x": 0.15,
+                "y": 0.34
+              },
+              {
+                "x": 0.2,
+                "y": 0.29
+              },
+              {
+                "x": 0.27,
+                "y": 0.28
+              },
+              {
+                "x": 0.7,
+                "y": 0.28
+              },
+              {
+                "x": 0.75,
+                "y": 0.19
+              },
+              {
+                "x": 0.83,
+                "y": 0.14
+              },
+              {
+                "x": 0.91,
+                "y": 0.14
+              },
+              {
+                "x": 0.95,
+                "y": 0.21
+              },
+              {
+                "x": 0.97,
+                "y": 0.37
+              },
+              {
+                "x": 0.97,
+                "y": 0.53
+              },
+              {
+                "x": 0.93,
+                "y": 0.64
+              },
+              {
+                "x": 0.86,
+                "y": 0.72
+              },
+              {
+                "x": 0.75,
+                "y": 0.78
+              },
+              {
+                "x": 0.535,
+                "y": 0.78
+              }
+            ]
+          },
+          {
+            "id": "2ed41ed0-2ff6-4681-ad23-f60de30e6f5a",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.71,
+                "y": 0.45
+              },
+              {
+                "x": 0.74,
+                "y": 0.35
+              },
+              {
+                "x": 0.79,
+                "y": 0.31
+              }
+            ]
+          },
+          {
+            "id": "1d12f7f7-53f6-449a-8be0-b6cd35afd3d7",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.75,
+                "y": 0.64
+              },
+              {
+                "x": 0.83,
+                "y": 0.64
+              },
+              {
+                "x": 0.89,
+                "y": 0.6
+              }
+            ]
+          }
+        ],
+        "points": [
+          {
+            "id": "02bc7984-d6bb-5ad9-8df8-90a5bbf2f31d",
+            "kind": "token",
+            "style": {
+              "icon": null,
+              "color": "#8b5cf6"
+            },
+            "position": {
+              "x": 0.6,
+              "y": 0.6
+            },
+            "fileReferenceId": "019fae52-02c1-739a-a3cb-9172781b6885"
+          },
+          {
+            "id": "bc3e150f-b197-5c25-b4e3-3b653dd11456",
+            "kind": "token",
+            "style": {
+              "icon": null,
+              "color": "#8b5cf6"
+            },
+            "position": {
+              "x": 0.31,
+              "y": 0.38
+            },
+            "fileReferenceId": "019fae52-02c1-739a-a3cb-9da97f0cd418"
+          }
+        ],
+        "terrain": [
+          {
+            "id": "7f39bdde-07f1-57e9-93bf-e2ca38780baa",
+            "note": "Water: moving here costs double. Devil Fruit users sink. Run Fight with field {mover, effect:\"wet\", spaces} on entry.",
+            "type": "custom",
+            "color": "#387c94",
+            "label": "Water alongside the ship",
+            "shape": [
+              [
+                [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 1,
+                    "y": 0
+                  },
+                  {
+                    "x": 1,
+                    "y": 1
+                  },
+                  {
+                    "x": 0,
+                    "y": 1
+                  }
+                ],
+                [
+                  {
+                    "x": 0.01,
+                    "y": 0.38
+                  },
+                  {
+                    "x": 0.01,
+                    "y": 0.47
+                  },
+                  {
+                    "x": 0.04,
+                    "y": 0.51
+                  },
+                  {
+                    "x": 0.09,
+                    "y": 0.59
+                  },
+                  {
+                    "x": 0.11,
+                    "y": 0.69
+                  },
+                  {
+                    "x": 0.16,
+                    "y": 0.78
+                  },
+                  {
+                    "x": 0.21,
+                    "y": 0.85
+                  },
+                  {
+                    "x": 0.3,
+                    "y": 0.9
+                  },
+                  {
+                    "x": 0.77,
+                    "y": 0.89
+                  },
+                  {
+                    "x": 0.89,
+                    "y": 0.8
+                  },
+                  {
+                    "x": 0.96,
+                    "y": 0.71
+                  },
+                  {
+                    "x": 0.99,
+                    "y": 0.58
+                  },
+                  {
+                    "x": 0.99,
+                    "y": 0.34
+                  },
+                  {
+                    "x": 0.97,
+                    "y": 0.17
+                  },
+                  {
+                    "x": 0.93,
+                    "y": 0.1
+                  },
+                  {
+                    "x": 0.85,
+                    "y": 0.1
+                  },
+                  {
+                    "x": 0.75,
+                    "y": 0.15
+                  },
+                  {
+                    "x": 0.69,
+                    "y": 0.25
+                  },
+                  {
+                    "x": 0.24,
+                    "y": 0.25
+                  },
+                  {
+                    "x": 0.15,
+                    "y": 0.27
+                  },
+                  {
+                    "x": 0.16,
+                    "y": 0.22
+                  },
+                  {
+                    "x": 0.11,
+                    "y": 0.24
+                  },
+                  {
+                    "x": 0.07,
+                    "y": 0.29
+                  }
+                ]
+              ]
+            ],
+            "locked": true,
+            "movement": "normal"
+          }
+        ],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d677f575-61f8-4461-85db-0b3f2ff8a46c",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1672,
+          "height": 941
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "transport": {
+        "kind": "ship",
+        "speed": {
+          "unit": "km/h",
+          "value": 8
+        },
+        "travels": "water",
+        "capacity": 30
+      },
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hull": 100,
+  "name": "Red Force",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/150a9955-5e59-4ece-bee1-5fe356948688",
+    "focalPoint": {
+      "x": 0.8636363636363636,
+      "y": 0.31791972428266135
+    }
+  },
+  "notes": "Crew aboard on Day 1: Shanks.",
+  "captain": {
+    "slug": "shanks",
+    "referenceId": "019f9f64-e39f-7609-b7ad-920002bd6e1b",
+    "fileTypeSlug": "character"
+  },
+  "faction": {
+    "slug": "red-hair-pirates",
+    "referenceId": "019f86d1-b335-7014-ba2b-3ab1b284723f",
+    "fileTypeSlug": "faction"
+  },
+  "heading": "",
+  "capacity": 30,
+  "supplies": {
+    "ammo": 20,
+    "food": 30,
+    "water": 30
+  },
+  "condition": "Excellent",
+  "ship_type": "Galleon",
+  "base_speed": 8,
+  "description": "Shanks' flagship. It arrives, and whatever was about to happen stops happening.",
+  "destination": "",
+  "currentState": "Day 1. The New World.",
+  "hull_profile": {
+    "slug": "medium-hull",
+    "referenceId": "01a1a1bf-1bad-7dc8-b52c-99c9b5e99c2f",
+    "fileTypeSlug": "ship-hull-profile"
+  },
+  "ship_materials": 0,
+  "current_location": "The New World"
+}

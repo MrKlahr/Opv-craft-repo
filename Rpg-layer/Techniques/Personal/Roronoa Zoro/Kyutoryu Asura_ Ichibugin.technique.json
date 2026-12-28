@@ -1,0 +1,59 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-6f144b192f00"
+  },
+  "key": "kyutoryu-asura-ichibugin",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Kyutoryu Asura: Ichibugin",
+  "owner": {
+    "slug": "zoro",
+    "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nMultiple Targets: 2 more targets.\n\nDestruction: objects lose 4 extra durability.\n\nKnock Down: each target hit becomes Prone.\n\nNeeds a Weapon: three swords equipped.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1,
+      "condition": "three swords equipped",
+      "stamina_reduction": 3
+    }
+  ],
+  "sources": [
+    {
+      "slug": "santoryu-three-sword-style",
+      "referenceId": "019fbf28-3f2b-7353-9b44-9b5d9056a90b",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    },
+    {
+      "key": "destruction",
+      "rank": 2
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 14,
+  "damage_type": "slash",
+  "damage_type_2": "none",
+  "description": "Nine-Sword Style Asura: One Silver Coin. Zoro's fighting spirit shows him as a demon with three faces and six arms, nine swords in its hands, and all nine cut at once. The blow that beat Kaku at Enies Lobby.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Zoro's demon finisher: nine swords' worth of cuts on up to three targets at once.\n\n**How to use it:** Spend your Attack for the turn and 35 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 136 + your Strength attack score, minus each target's Defense.\n- Multiple Targets: 2 more targets.\n- Destruction: objects lose 4 extra durability.\n- Knock Down: each target hit becomes Prone.\n- Needs a Weapon: three swords equipped.\n\n**Good to know:** Needs all three swords. You pay the Stamina even on a miss. The Santoryu Kit's Spreading Strikes (Asura) Skill is the passive side of the same power; this is the named finisher.",
+  "requirements": "Requires actual access to Santoryu (Three-Sword Style), three swords and an earned Ultimate slot. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 17,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Enies Lobby, the final blow on Kaku), added 3 Dec 2026. Technique Level 17 (Core Power 14, Modifier levels 7), built for Zoro at level 17 ([W7] 72 - Departure from Water 7).",
+  "minimum_core_power": 1
+}

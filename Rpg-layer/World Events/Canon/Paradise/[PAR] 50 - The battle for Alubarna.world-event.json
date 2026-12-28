@@ -1,0 +1,175 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-adfa-711c-a8bf-1b89cb0838c3",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 50 - The battle for Alubarna",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/933452b8-6cd0-4c7d-aab7-7a9466c67a71"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve actual fighting, prevention, losses and bomb status separately. No automatic military collapse, named sacrifice, duel assignment or explosion."
+    }
+  ],
+  "subject": null,
+  "location": {
+    "slug": "alabasta",
+    "referenceId": "019f2315-9c8f-7f84-aedd-21a60fb34520",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 50,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Royal Army vs Rebel Army in the capital. The Straw Hats vs Baroque Works across the city. A bomb in the clock tower.",
+  "predecessor": {
+    "slug": "par-50-crocodile-revealed",
+    "referenceId": "019f8b7c-add9-7368-a3ad-e6211d03f615",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Royal Army vs Rebel Army in the capital. The Straw Hats vs Baroque Works across the city. A bomb in the clock tower.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 50,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve actual fighting, prevention, losses and bomb status separately. No automatic military collapse, named sacrifice, duel assignment or explosion. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. If locals witness what happens to the bomb, include what they saw in Meet's scene.place_saw. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "the-drought-crocodile-sells",
+      "referenceId": "01a01413-2919-74a0-bb50-48696523ec3b",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "causes": [
+    {
+      "condition": "Koza and the royal command have available forces, supply and orders that actually bring opposing units to Alubarna.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - The battle for Alubarna; re-read Crocodile, Nefertari Vivi, Nefertari Cobra, Koza, Pell, Chaka and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Attempts to expose manipulation, stop fighting, evacuate or change orders are resolved before assuming a civil battle.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - The battle for Alubarna; re-read Crocodile, Nefertari Vivi, Nefertari Cobra, Koza, Pell, Chaka and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Baroque Works attacks require available agents with received assignments and reachable targets; not every named duel must occur.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - The battle for Alubarna; re-read Crocodile, Nefertari Vivi, Nefertari Cobra, Koza, Pell, Chaka and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "A clock-tower bomb exists only if available agents place and arm a real device; detonation requires its mechanism/timing and failed or absent defusal/evacuation efforts.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - The battle for Alubarna; re-read Crocodile, Nefertari Vivi, Nefertari Cobra, Koza, Pell, Chaka and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "baroque-works",
+      "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "alabasta-royal-family",
+      "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "rebel-army",
+      "referenceId": "019f4744-83d8-70d4-8d42-05136316009c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Canon: Royal Army vs Rebel Army in the capital.",
+  "headline": "Rebel troops and the Royal Army clashed in the streets of Alubarna",
+  "world_changes": [
+    {
+      "change": "gains_item",
+      "character": {
+        "slug": "nami",
+        "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+        "fileTypeSlug": "character"
+      },
+      "item": {
+        "slug": "clima-tact",
+        "referenceId": "01a20af3-f795-74ad-93d9-3981c744b14e",
+        "fileTypeSlug": "equipment"
+      },
+      "equip": "weapon"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "par-50-arrival-at-alabasta",
+      "referenceId": "019f8b7c-adda-7188-90be-aacd7325be7b",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "crocodile",
+      "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "crocodile",
+      "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-wednesday",
+      "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "cobra",
+      "referenceId": "019f4742-fa6e-7724-b4c5-6ca5d4257c7f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "koza",
+      "referenceId": "019f4743-3e19-7ae0-998a-c912ad33ecfe",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "pell",
+      "referenceId": "019f4749-cebc-7c10-8b7e-1c42c37b61cd",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "chaka",
+      "referenceId": "019f474a-1592-70b8-8a9a-a3fec547549e",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-1",
+      "referenceId": "019f33b0-1593-7eb0-bf44-541948f2e306",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-doublefinger",
+      "referenceId": "019f33b0-a6a7-7da0-b80a-fff88f27194c",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "bon-clay",
+      "referenceId": "019f33b0-352e-7a20-86ce-453f2fab7943",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-4",
+      "referenceId": "019f33b1-31a1-755c-8a14-bf2a9b1e4fc0",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-merry-christmas",
+      "referenceId": "019f33b1-63c9-7b20-b333-484938e2cb19",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

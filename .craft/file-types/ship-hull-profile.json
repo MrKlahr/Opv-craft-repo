@@ -1,0 +1,439 @@
+{
+  "fileTypeId": "01a1a1bd-d26f-77f0-bb83-9d047d10a2b3",
+  "slug": "ship-hull-profile",
+  "name": "Ship Hull Profile",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "4e517f6e-3555-35f6-0508-fc27a5a1a507",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name",
+      "key",
+      "ship_types",
+      "base_hull_maximum",
+      "refit_capacity"
+    ],
+    "properties": {
+      "key": {
+        "enum": [
+          "small",
+          "medium",
+          "large"
+        ],
+        "type": "string",
+        "title": "Profile Key",
+        "description": "Stable hull profile identifier."
+      },
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "ship_types": {
+        "type": "array",
+        "items": {
+          "enum": [
+            "Dinghy",
+            "Rowboat",
+            "Raft",
+            "Cutter",
+            "Sloop",
+            "Caravel",
+            "Brigantine",
+            "Barque",
+            "Galleon",
+            "Frigate",
+            "Warship",
+            "Man O' War",
+            "Airship",
+            "Submarine",
+            "Ironclad",
+            "Snail Ship"
+          ],
+          "type": "string"
+        },
+        "title": "Ship Types",
+        "description": "Ship classes governed by this hull profile."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "refit_capacity": {
+        "type": "integer",
+        "title": "Refit Capacity",
+        "minimum": 0,
+        "description": "Maximum number of Tier II or Tier III shipboard facilities this hull can support."
+      },
+      "base_hull_maximum": {
+        "type": "integer",
+        "title": "Base Hull Maximum",
+        "maximum": 10,
+        "minimum": 2,
+        "description": "Baseline Hull & Rigging Meter maximum before hull reinforcement upgrades."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "sheet-frame"
+        ]
+      },
+      "sh-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "header-card",
+          "description-card",
+          "specs-card",
+          "ship-types-card"
+        ]
+      },
+      "sh-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "sh-top-img",
+          "sh-plate"
+        ]
+      },
+      "sh-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "sh-title"
+        ]
+      },
+      "sh-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Hull Profile",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "sh-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "header-key": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/key"
+          },
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[12px] font-bold"
+        },
+        "children": []
+      },
+      "sh-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "specs-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "specs-card-gl",
+          "specs-grid"
+        ]
+      },
+      "specs-grid": {
+        "type": "StatGrid",
+        "props": {
+          "cols": 2,
+          "items": [
+            [
+              "Base Hull Maximum",
+              {
+                "$state": "/base_hull_maximum"
+              }
+            ],
+            [
+              "Refit Capacity (Tier II/III)",
+              {
+                "$state": "/refit_capacity"
+              }
+            ]
+          ]
+        },
+        "children": []
+      },
+      "header-card": {
+        "type": "Card",
+        "props": {
+          "title": null,
+          "bgColor": "rgba(14,16,20,0.88)",
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "header-image",
+          "header-stack"
+        ]
+      },
+      "sheet-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "sh-top",
+          "sh-mid",
+          "sh-bottom"
+        ]
+      },
+      "header-image": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": {
+            "$state": "/image"
+          },
+          "size": "full",
+          "className": "rounded-lg overflow-hidden",
+          "aspectRatio": "video"
+        },
+        "visible": {
+          "$state": "/image"
+        },
+        "children": []
+      },
+      "header-stack": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "direction": "vertical"
+        },
+        "children": [
+          "header-title",
+          "header-key"
+        ]
+      },
+      "header-title": {
+        "type": "Heading",
+        "props": {
+          "text": {
+            "$state": "/name"
+          },
+          "color": "#f1e6cf",
+          "level": "h2"
+        },
+        "children": []
+      },
+      "specs-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "specs-card-gl-text"
+        ]
+      },
+      "ship-types-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "children": [
+          "ship-types-card-gl",
+          "ship-types-badges"
+        ]
+      },
+      "description-card": {
+        "type": "Card",
+        "props": {
+          "rounded": "lg",
+          "className": "rounded-xl border border-amber-400/25"
+        },
+        "visible": {
+          "$state": "/description"
+        },
+        "children": [
+          "description-card-gl",
+          "description-text"
+        ]
+      },
+      "description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "ship-types-badges": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/ship_types"
+          },
+          "variant": "secondary",
+          "showAddNew": false
+        },
+        "children": []
+      },
+      "ship-types-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "ship-types-card-gl-text"
+        ]
+      },
+      "specs-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Hull Specifications & Refit Budget",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "description-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "description-card-gl-text"
+        ]
+      },
+      "ship-types-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Compatible Ship Types",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "description-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Overview",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Premium modern One Piece pirate-adventure anime illustration with controlled bold black ink, rich cel-shading, restrained painted transitions, tactile matte materials and coherent directional lighting. Use a strong central silhouette, clear focal hierarchy and cinematic depth, readable in a square profile crop. Create a full-scale shipwright's hero study of the hull size, shape and construction described by the entry, supported in an appropriate drydock or shipyard. Use a clear three-quarter side view emphasizing the continuous keel, bow curve, proportions and characteristic planking, plates or structural ribs. Let a small unfinished section reveal construction only when useful and plausible. Use raking work light, tactile timber or the specified materials, restrained steel highlights and simplified workshop shadows. Keep the hull itself immediately readable, with minimal decorative distraction. This is an illustrative construction portrait, not a precise blueprint, labeled cutaway, numerical diagram, magical object or toy boat. Preserve the actual designs, colors and details described by the entry. No title, captions, UI frame, watermark, external branding or flat parchment-map background. Canonical in-world insignia may appear when relevant.",
+  "showCoverImage": true,
+  "creationFlow": null
+}

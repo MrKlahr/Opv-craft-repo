@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "01a1b5c2-ce00-79d0-a5ef-1a5f23546880"
+  },
+  "name": "Privateer Crewman",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "reckless-protector",
+        "referenceId": "01a1a1b7-2466-7520-826d-2e4ff185d486",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Covers mates under fire"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/image-bank/4bf241686e1dcf4a4b574bababf808f3.webp",
+    "generation": {
+      "prompt": "A rugged human privateer crewman lunges forward in a low-angle, three-quarter action pose, cutlass raised to strike while his hooked boat-pole braces across his body to shield a shipmate behind him. Weather-beaten face, salt-stiff hair, practical naval coat, worn leather belts, sea boots, and a battered tricorn; armed sailor, not a grand admiral. One or two fellow crewmen charge close behind through smoke and flying grit, keeping formation as they cover one another. Set the clash on a rain-darkened ship’s deck amid splintered planks, ropes, and shadowy rigging, with the open sea barely visible beyond. Bold black ink linework, high-end dark anime illustration, rich cel-shaded forms, expressive faces, controlled rough textures, deep navy and charcoal palette with muted brass and warm ember highlights. Dramatic rim light catches the cutlass and spray; sparks and subtle action streaks heighten the impact, moody dark edges.",
+      "status": "success",
+      "startedAt": "2026-11-07T11:26:45.251Z",
+      "finishedAt": "2026-11-07T11:26:54.813Z"
+    }
+  },
+  "level": 3,
+  "notes": "Privateer Crewman level 1 flunky monster template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Represents an armed sailor off a letter-of-marque ship with cutlass and boat-hook, drilling under a hard captain, who covers his mates, doesn't panic and doesn't chase into bad ground.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Covers his mates, stands his ground without panicking, and strictly refuses to chase targets into bad ground during engagements.",
+  "keywords": [
+    "privateer",
+    "sailor",
+    "human",
+    "crew"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 4,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 4,
+    "strength": 4
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "privateer-crewman-boat-hook-snag",
+        "referenceId": "01a1f047-6040-763c-9a16-afd8502d812b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Harmless",
+  "description": "An armed sailor off a letter-of-marque ship, equipped with a cutlass and boat-hook, shaped by relentless drilling under the watchful eye of a hard captain.",
+  "disposition": "hostile",
+  "default_count": 4,
+  "conversion_notes": "Level 1 flunky monster template derived from campaign threat role.",
+  "weapon_damage_type": "slash"
+}

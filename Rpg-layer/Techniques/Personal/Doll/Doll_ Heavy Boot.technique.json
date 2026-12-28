@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "313455f0-251d-5a53-8eed-d2f799a51683"
+  },
+  "key": "doll-heavy-boot",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Doll: Heavy Boot",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9e5660ed-9cee-4bec-a98d-ca1b8b0ca6a8"
+  },
+  "owner": {
+    "slug": "doll",
+    "referenceId": "6e8f8e79-a9e5-595d-81ff-826b638bebe0",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's matching Active Attribute or a legal defensive substitution. Attacker wins ties. On a hit, deal 15 + 5 × personal Core Power + the owner's Strength Attack, reduced by Defense, minimum 0. Pay the computed Stamina cost even on a miss. No separate weapon damage or extra attacks are added. Target one enemy in Zone of Control. A successful hit also knocks the target Prone.",
+  "limits": [],
+  "source": {
+    "slug": "universal-kit",
+    "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "modifiers": [
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 5,
+  "damage_type": "crush",
+  "description": "She plants one foot and kicks hard enough to fold an intruder's stance out from under them.",
+  "flaw_grants": [],
+  "plain_words": "She plants one foot and kicks hard enough to fold an intruder's stance out from under them. Use the printed action, opposed roll and cost; pay Stamina even if the attempt misses.",
+  "source_page": 80,
+  "requirements": "Doll must have the stated training, tools and access; the learned row supplies personal Core Power.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction.",
+  "minimum_core_power": 1
+}

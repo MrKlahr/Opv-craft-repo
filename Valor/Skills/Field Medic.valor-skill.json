@@ -1,0 +1,37 @@
+{
+  "$craft": {
+    "referenceId": "01a23352-256b-721a-a98b-18f126921305"
+  },
+  "key": "field-medic",
+  "name": "Field Medic",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8c0719d5-8618-43f0-83e4-8fa739484c7a",
+    "generation": {
+      "prompt": "A pirate's steady hands pulling a bandage tight over a crewmate's arm, an open medical kit beside them.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.911Z",
+      "finishedAt": "2026-12-11T10:42:06.020Z"
+    }
+  },
+  "action": "Passive",
+  "effect": "Passive: when the Party takes a breather or a meal rest (Rest and Recover) and you rest with them, everyone resting heals 1 more Health Increment. Rest and Recover does it by itself.",
+  "season": 1,
+  "in_play": "A breather or meal rest with you heals everyone 1 more Health Increment.",
+  "special": "Not on a night's rest (it heals to full anyway). Hungry or parched people get nothing extra.",
+  "category": "permanent",
+  "level_up": "",
+  "requires": {
+    "roles": [
+      "Doctor"
+    ]
+  },
+  "description": "You patch the crew up between fights.",
+  "plain_words": "**What it does:** You treat the crew's wounds whenever they stop to catch their breath.\n\n**How to use it:** Always on. When the Party rests and you are with them, Rest and Recover does it by itself.\n\n**The details:**\n- A breather or a meal rest heals everyone resting 1 more Health Increment.\n- Not on a night's rest.\n- Nobody hungry or parched gets the extra.\n\n**Good to know:** Costs 4 Skill Points. Chopper, Crocus and Marco have it.",
+  "progression": "Fixed",
+  "availability": "purchasable",
+  "initial_cost": 4,
+  "upgrade_cost": 0,
+  "prerequisites": "A doctor or trained healer",
+  "stat_adjustments": [],
+  "dual_damage_types": false
+}

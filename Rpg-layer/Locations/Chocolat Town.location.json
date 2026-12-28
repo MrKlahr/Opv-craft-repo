@@ -1,0 +1,92 @@
+{
+  "$craft": {
+    "referenceId": "01a2813f-ee3e-74af-af33-d4947b3666f0",
+    "metadata": {
+      "map": {
+        "grid": null,
+        "areas": [],
+        "scale": null,
+        "walls": [],
+        "points": [
+          {
+            "id": "ef5e6be8-2a7e-5115-86a0-e77bacddb57c",
+            "exit": {
+              "to": "019f9f64-e39f-7609-b7ae-a6cf1a616eb8",
+              "kind": "road",
+              "main": true,
+              "arriveAt": "4f81a8e1-9792-5afb-a6ff-19d099d88f90",
+              "direction": "out"
+            },
+            "kind": "pin",
+            "label": "East Shop Road",
+            "style": {
+              "icon": null,
+              "color": "#3b82f6"
+            },
+            "position": {
+              "x": 0.9867,
+              "y": 0.648
+            },
+            "fileReferenceId": null
+          }
+        ],
+        "terrain": [],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c5cc4a3e-581d-45d7-a673-66aa76ed284e",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "relations": [
+        {
+          "id": "dc2ace4f-8e62-405e-990c-967eb55d248d",
+          "to": "019f9f64-e39f-7609-b7ae-a6cf1a616eb8",
+          "type": "inside"
+        }
+      ],
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "name": "Chocolat Town",
+  "tags": [
+    "totto-land",
+    "cacao-island",
+    "new-world",
+    "town",
+    "chocolate"
+  ],
+  "type": "Town",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7f0c9e3d-844f-4e00-b629-b11e8f1ddade"
+  },
+  "notes": "Canon: Chapter 827, Episode 785 (One Piece Wiki, checked 16 Dec 2026). Parent: Cacao Island.",
+  "aliases": [],
+  "description": "Chocolat Town is the town of Cacao Island in Totto Land, built of chocolate. Charlotte Pudding keeps her café Caramel here, and the Choco Police watches over the town.",
+  "currentState": "Day 1. A working town of Totto Land. Charlotte Pudding lives here.",
+  "frequentNPCs": [
+    {
+      "slug": "charlotte-pudding",
+      "referenceId": "019f9f64-e39f-7609-b7ac-b2a041b96d08",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "choco-police",
+      "referenceId": "01a2367e-74fd-713d-9983-66a7ca21f777",
+      "fileTypeSlug": "npc"
+    }
+  ],
+  "pointsOfInterest": [
+    "Caramel — Charlotte Pudding's café",
+    "The town square — by the harbour",
+    "The sweets factory"
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7e-820c-7bb0-803a-91b135882c05",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[FIN] 971 - CP0 arrives",
+  "saga": "final",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e68b4ce3-29d6-4692-99ba-f29209b42c7f"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "CP0 agents infiltrate Egghead to eliminate Vegapunk before his knowledge can spread."
+    }
+  ],
+  "subject": null,
+  "location": {
+    "slug": "egghead",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-dabfd023deec",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 971,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Rob Lucci (rob-lucci), Kaku (kaku), and Stussy infiltrate Egghead. The World Government will not let Vegapunk's knowledge leave this island alive. Forces: rob-lucci, kaku, cp9, world-government.",
+  "predecessor": {
+    "slug": "fin-971-vegapunks-truth",
+    "referenceId": "019f8b7e-81f5-79c0-b6c9-c153fb3382fc",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Rob Lucci (rob-lucci), Kaku (kaku), and Stussy infiltrate Egghead. The World Government will not let Vegapunk's knowledge leave this island alive. Forces: rob-lucci, kaku, cp9, world-government.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 971,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: CP0 agents infiltrate Egghead to eliminate Vegapunk before his knowledge can spread.",
+  "world_changes": [
+    {
+      "change": "grows",
+      "character": {
+        "slug": "lucci",
+        "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+        "fileTypeSlug": "character"
+      },
+      "why": "Canon growth: as CP0 at Egghead Lucci uses Armament and Observation Haki.",
+      "moves": [
+        {
+          "technique": {
+            "slug": "armament-hardening",
+            "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+            "fileTypeSlug": "technique"
+          }
+        },
+        {
+          "technique": {
+            "slug": "observation-presence-sense",
+            "referenceId": "019f9f17-07af-757b-9436-61e9d429d185",
+            "fileTypeSlug": "technique"
+          }
+        }
+      ],
+      "level": 26
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "lucci",
+        "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+        "fileTypeSlug": "character"
+      },
+      "to": "Egghead"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "kaku",
+        "referenceId": "019f386a-2fbd-78dc-88f3-aad1a7b45e21",
+        "fileTypeSlug": "character"
+      },
+      "to": "Egghead"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "lucci",
+      "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "kaku",
+      "referenceId": "019f386a-2fbd-78dc-88f3-aad1a7b45e21",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "lucci",
+      "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "stussy",
+      "referenceId": "019f9f64-e39f-7609-b7ad-a2151a25155d",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "vegapunk",
+      "referenceId": "019f9f64-e39f-7609-b7ad-bbe58a27c2e0",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "cipher-pol",
+      "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

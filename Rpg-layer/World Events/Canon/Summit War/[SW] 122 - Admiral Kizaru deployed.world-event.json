@@ -1,0 +1,108 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-9e96-760c-8cb3-5c640bb4e0b6",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 122 - Admiral Kizaru deployed",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/84734180-332a-44da-aa08-ea6317c81ea1"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Admiral Kizaru is deployed to Sabaody to capture the crew responsible for assaulting a World Noble."
+    }
+  ],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 122,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Admiral Borsalino (Kizaru) arrives on Sabaody. The Pika Pika no Mi — light-speed movement and annihilation. The Marines mobilise to capture the pirate crew that struck a World Noble. Forces: marines, world-government.",
+  "predecessor": {
+    "slug": "sw-121-luffy-punches-a-celestial-dragon",
+    "referenceId": "019f8b7c-9e68-7924-91f2-601ef1e9d7fe",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Admiral Borsalino (Kizaru) arrives on Sabaody. The Pika Pika no Mi — light-speed movement and annihilation. The Marines mobilise to capture the pirate crew that struck a World Noble. Forces: marines, world-government.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 122,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Admiral Kizaru is deployed to Sabaody to capture the crew responsible for assaulting a World Noble.",
+  "headline": "Admiral Kizaru landed on Sabaody after the assault on a World Noble",
+  "danger": {
+    "id": "grove-sweep",
+    "scale": "island",
+    "where": "sabaody-archipelago",
+    "days": 2,
+    "chance": 0,
+    "threat": "Developing",
+    "starts": "happened",
+    "meet": "Kizaru's Marines seal the coating yards and arrest pirates trying to sail",
+    "faction": "Marines"
+  },
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "borsalino",
+        "referenceId": "019f9f64-e39f-7609-b7ac-8730e633a762",
+        "fileTypeSlug": "character"
+      },
+      "to": "Sabaody Archipelago"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "sentomaru",
+        "referenceId": "4cd8be9a-be5e-5a0b-930c-91220081114f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Sabaody Archipelago"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "sw-121-luffy-punches-a-celestial-dragon",
+      "referenceId": "019f8b7c-9e68-7924-91f2-601ef1e9d7fe",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "borsalino",
+      "referenceId": "019f9f64-e39f-7609-b7ac-8730e633a762",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "borsalino",
+      "referenceId": "019f9f64-e39f-7609-b7ac-8730e633a762",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

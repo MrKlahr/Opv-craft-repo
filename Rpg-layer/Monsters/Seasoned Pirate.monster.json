@@ -1,0 +1,105 @@
+{
+  "$craft": {
+    "referenceId": "01a20df0-512e-718b-bd38-febaeb5b1fd4"
+  },
+  "haki": false,
+  "name": "Seasoned Pirate",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/ef38be0c-d342-4b58-b07b-202997b907d3",
+    "generation": {
+      "prompt": "A trio of seasoned Grand Line pirates charges through a wreck-strewn harbor, the lead crewman lunging in a powerful low-angle three-quarter pose, cutlass sweeping toward the viewer. Weather-beaten and muscular, he wears a battered tricorn, patched dark coat, rope sash, and salt-stained boots; scars, stubble, and a fierce clenched grin speak of hard-won survival. Two shipmates hold formation behind him through smoke and flying grit, one raising a saber, the other guarding the flank—disciplined raiders rather than famous heroes. Broken pier timbers and a shadowy ship hull frame the clash beneath a storm-black sky. Premium modern pirate-adventure anime illustration: controlled bold black ink linework, expressive faces, rich cel-shading, restrained painted transitions, tactile matte cloth, worn leather, and tarnished steel. Dramatic directional firelight catches blade edges and coat folds against deep violet-blue shadows; subtle impact sparks and dust, moody dark edges, crisp foreground focus.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 10,
+  "notes": "Generic, faction-free encounter template: rename and dress it for the scene. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Bellamy Crewman.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Disciplined for pirates: holds a line, takes prisoners for ransom, and retreats to the ship as a body.",
+  "keywords": [
+    "generic",
+    "pirate",
+    "veteran",
+    "grand line pirate",
+    "crewman"
+  ],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 3,
+    "spirit": 4,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "seasoned-pirate-grand-line-cutdown",
+        "referenceId": "01a20ded-09e1-7302-932c-b92758c9f3c9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Crew of a pirate ship that has survived the first half of the Grand Line under no famous captain. Generic: tied to no faction.",
+  "disposition": "hostile",
+  "default_count": 3,
+  "conversion_notes": "Generic troop added 24 Nov 2026; level by tier, not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "members": [
+    {
+      "npc": {
+        "slug": "hiro-gomon",
+        "referenceId": "01a2367e-74fd-713d-9985-4fbb61769e9c",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Hiro Gomon",
+      "note": "Endurance Curry pirate in iron helmet, cape and shoes; loves torture and iron blows."
+    },
+    {
+      "npc": {
+        "slug": "scimitarta",
+        "referenceId": "01a2367e-7501-7123-a220-73bd3c958525",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Scimitarta",
+      "note": "Endurance Curry pirate in a turban; races across the sea on his flying flag, scimitar in hand."
+    },
+    {
+      "npc": {
+        "slug": "gambia",
+        "referenceId": "01a2367e-74fd-713d-9984-7d0de6c1fbe0",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Gambia",
+      "note": "The Missionary, Barto Club staff officer with goggles; laid-back fighter fond of his granny."
+    }
+  ],
+  "home": [
+    {
+      "slug": "dress-rosa",
+      "referenceId": "019f811a-e155-785c-bd27-0847858ecaf8",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

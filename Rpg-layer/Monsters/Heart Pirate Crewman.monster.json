@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-6550b70658c7"
+  },
+  "name": "Heart Pirate Crewman",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3cb12b9c-e3fa-4405-b9d6-db99a33e5414"
+  },
+  "level": 8,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Disciplined and quiet, fights to disengage rather than to win, and prioritises retrieving wounded.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "heart-pirate-crewman-anesthetic-takedown",
+        "referenceId": "01a1f047-603f-77a8-a5cf-075744fc4801",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Crew of the submarine Polar Tang, in the boiler suits Trafalgar Law insists on, most of them with more medical training than a Marine ship carries.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "polar-tang",
+      "referenceId": "019fa38e-eb8c-77cf-b1e6-0293e5517573",
+      "fileTypeSlug": "ship"
+    }
+  ]
+}

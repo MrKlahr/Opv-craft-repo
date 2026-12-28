@@ -1,0 +1,65 @@
+{
+  "$craft": {
+    "referenceId": "019f1535-a90c-7578-9f3c-2ea40c6e14be",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Kabuto Slingshot",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3a2e6ae1-fafe-45b7-81b7-0b36c8fd77c5"
+  },
+  "notes": "",
+  "value": 5000,
+  "origin": "",
+  "rarity": "common",
+  "weight": 2,
+  "category": "weapon",
+  "keywords": [
+    "finesse-weapon",
+    "unique"
+  ],
+  "valor_use": "Deploy and select Kabuto to gain Ranged Weapon Wielder 1. A learned shot that already has Ranged Technique reaches 2 additional spaces; choose and load the real compatible star, smoke payload or other available ammunition.",
+  "item_level": 4,
+  "techniques": [
+    {
+      "slug": "aimed-shot",
+      "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": true,
+  "damage_type": "crush",
+  "description": "Usopp's signature collapsible slingshot — the Kabuto. A custom-built weapon with a reinforced leather grip, a wide elastic band made from specially treated rubber, and a folding metal frame that collapses for storage and snaps open with a flick of the wrist. Modified constantly with Usopp's latest inventions and tweaks — no two weeks go by without some new attachment or improvement. Fires lead stars, flame stars, smoke bombs, and whatever else Usopp cooks up in his satchel. The weapon of a sniper who's still learning how to be brave — but who never misses when it counts.",
+  "is_template": false,
+  "power_class": "minor",
+  "source_page": 117,
+  "weapon_form": "ranged-weapon",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "collapsible-slingshot",
+    "custom-frame",
+    "payload-dependent"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Minor level 4: Ranged Weapon Wielder 1 [4 SP]; 4/4 SP used.\n\nThe prior legal +2 range profile fits the custom folding sniper slingshot and remains useful without importing Usopp's inventions.\n\nIts folding frame supplies portability, not a free attack. It neither creates ammunition recipes nor grants every special star effect; the actual shot design, payload, action and resource resolve each use. It does not make the linked Aimed Shot automatic or remove that move's stationary condition. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "reload-limit"
+  ],
+  "unlocks_modifiers": [
+    "indirect-attack"
+  ]
+}

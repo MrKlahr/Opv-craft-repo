@@ -1,0 +1,153 @@
+{
+  "$craft": {
+    "referenceId": "019f22e8-e97a-719c-9af4-43719e87a4c6",
+    "metadata": {
+      "map": {
+        "grid": null,
+        "areas": [
+          {
+            "id": "332f1e88-d07d-549b-b3b5-49146d5e3df8",
+            "label": "East Shell Houses",
+            "style": {
+              "fillColor": "#3f6d69",
+              "fillOpacity": 0.06,
+              "strokeColor": "#385e5c",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.526667,
+                "y": 0.372263
+              },
+              {
+                "x": 0.586667,
+                "y": 0.350365
+              },
+              {
+                "x": 0.655556,
+                "y": 0.357664
+              },
+              {
+                "x": 0.713333,
+                "y": 0.416058
+              },
+              {
+                "x": 0.722222,
+                "y": 0.525547
+              },
+              {
+                "x": 0.671111,
+                "y": 0.605839
+              },
+              {
+                "x": 0.584444,
+                "y": 0.613139
+              },
+              {
+                "x": 0.537778,
+                "y": 0.554745
+              },
+              {
+                "x": 0.517778,
+                "y": 0.445255
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 500
+        },
+        "walls": [],
+        "points": [
+          {
+            "id": "66a980ed-b473-565e-ba09-6e0f2911ff25",
+            "kind": "pin",
+            "label": "Western Shell Hall",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.3,
+              "y": 0.4
+            },
+            "fileReferenceId": null
+          },
+          {
+            "id": "a5e4127d-67a2-5400-9753-0d0a10ac9cd9",
+            "exit": {
+              "to": "019f22e6-f27f-7a4c-83c6-04e7fbeadc71",
+              "kind": "path",
+              "main": true,
+              "arriveAt": "9f8eeb16-eaaf-471b-b0ca-6c7e6ab35f60",
+              "requires": "Safe passage at seafloor depth for everyone returning to the empire.",
+              "direction": "out"
+            },
+            "kind": "pin",
+            "label": "Trade shelf",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.794,
+              "y": 0.166
+            },
+            "fileReferenceId": null
+          }
+        ],
+        "terrain": [],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/62163459-bd62-4f9d-ab6a-f7b26f625163",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "relations": [
+        {
+          "id": "41124e37-5d24-413f-afcc-dbeeda2f7b76",
+          "to": "019f22e6-f27f-7a4c-83c6-04e7fbeadc71",
+          "type": "inside"
+        }
+      ],
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "name": "Hachimakinamazu Village",
+  "tags": [
+    "underwater-settlement"
+  ],
+  "type": "Village",
+  "hooks": [
+    "They will trade with you and will not invite you in",
+    "Their wariness of surface people is entirely earned",
+    "They know something about the route to Fish-Man Island and will not say it to a stranger"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f0219972-4a38-40e3-a28b-878818371326"
+  },
+  "notes": "GM TRUTH: an underwater settlement of Headbandcatfish fish-men, largely untouched by surface politics and quietly wary of surface people, with good historical reason. They trade, they do not evangelise, and they will not discuss Fish-Man Island with a stranger.",
+  "description": "an underwater settlement inhabited by Headbandcatfishes, a race of fishes that live in underwater houses and dress with headbands and happi coats.\n\nThe village was wrecked a couple years ago when a sinking ship crashed into it, but was saved thanks to the relief efforts of Hatchan. Due to its proximity, it's possible it could be part of the Goldfish Empire.",
+  "image_brief": "Hand-drawn top-down fantasy map on aged parchment, inked linework, muted watercolour wash, no text labels, no people. A small underwater village built for water and not for visitors. Layout: a cluster of round shell-and-stone houses with low doorways at the CENTRE, set with no streets between them and no surface access at all; a shallow trade shelf at the UPPER RIGHT where the sea floor rises, with a marked exchange stone and a rope line running up out of frame; an elders’ hall standing slightly apart at the CENTRE LEFT, larger, with one wide entrance; kelp beds and a sunken hull long since absorbed into the settlement at the LOWER LEFT; open water on every side; sea green, shell cream, and happi-coat indigo.",
+  "currentState": "Day 1. Submerged and self-contained. A fish-man village going about its business. Visitors from the Goldfish Empire meet traders at the northeastern shelf.",
+  "combat_scale_m": 333,
+  "placeMemoryState": "",
+  "pointsOfInterest": [
+    "The village proper — built for water and not for visitors",
+    "The trade shallows — where surface dealings happen, at arm’s length",
+    "The elders’ hall — where surface visitors are discussed afterwards"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-9dc0b43f7dd9"
+  },
+  "name": "Saruyama Salvager",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/691e2bd2-bf0b-4074-8974-fa816309b156"
+  },
+  "level": 5,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Not built for fighting. Brawls with salvage tools and gives up quickly unless Cricket is threatened.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "saruyama-salvager-divers-anchor-swing",
+        "referenceId": "01a1f047-6040-763c-9a17-07d5732e7cec",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A diver of the Saruyama Alliance, working the Jaya seabed for a city everyone else says does not exist.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "jaya",
+      "referenceId": "019ec254-ef6f-7d70-b11c-96ff91cd499d",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

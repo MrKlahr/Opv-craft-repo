@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "019fae87-6d3e-72af-a456-99eb3aad94fc"
+  },
+  "key": "rosamygale-web-room",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Rosamygale: Web Room",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/96235699-a2e8-4724-a0f7-6817bd30d2ba"
+  },
+  "effect": "Support Action. Oppose d10 + Aura against a legal defense; attacker wins ties. On success grant Slow rank 1, totaling 2 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 2. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nOn a successful hit, Immobilize the target; use Valor’s normal status-removal actions.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "kumo-kumo-no-mi-model-rosamygale-grauvogeli",
+      "referenceId": "019fae87-6d3e-72af-a456-c68770415ba0",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "description": "She does not fight in a room. She fights in a web that a room happens to be inside.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** You flood the area with webbing so fast the room feels like it's inside your web — slowing and pinning everyone caught in the spray.\n\n**How to use it:** Costs your Support action and Stamina.\n\n**The details:**\n- Roll d10 + Aura against an allowed defense; successes slow targets (Slow rank 1) until two turns after yours.\n- Also hits everyone in a 1-square blast radius; a hit immobilizes the target (the target can't move until it spends a Move action).\n\n**Good to know:** Slow and immobilize overlap existing effects rather than stacking higher. Web fiction can't just instantly defeat someone — a full domination/captivity result only happens if you already won the objective or the target is willing. Pay Stamina even on a miss.",
+  "source_page": 81,
+  "requirements": "Requires actual access to Kumo Kumo no Mi, Model: Rosamygale Grauvogeli. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 4,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

@@ -1,0 +1,51 @@
+{
+  "$craft": {
+    "referenceId": "01a1eb5b-aaf0-73cf-87ed-98b95f9021d3"
+  },
+  "key": "jinbe-vagabond-drill",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Jinbe: Vagabond Drill",
+  "owner": {
+    "slug": "jinbe",
+    "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 4 spaces away; can reach Flying targets.\n\nDestruction: objects lose 4 extra durability.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "fish-man-karate",
+      "referenceId": "01a1b668-6bf4-7338-a9a7-ede544fd3ded",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "destruction",
+      "rank": 2
+    }
+  ],
+  "core_power": 17,
+  "damage_type": "water",
+  "description": "Jinbe spins a drill of water from his fist that bores through walls to reach a foe far away.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A drilling water shot that hits one foe at range and tears through cover.\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 160 + your Strength attack score, minus each target's Defense.\n- Ranged: targets up to 4 spaces away; can reach Flying targets.\n- Destruction: objects lose 4 extra durability.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 17.",
+  "source_page": 94,
+  "requirements": "Jinbe must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3ae1bc2b-2188-46b5-ac97-0289a61589f7"
+  }
+}

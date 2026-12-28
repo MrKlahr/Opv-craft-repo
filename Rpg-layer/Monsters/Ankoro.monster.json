@@ -1,0 +1,113 @@
+{
+  "$craft": {
+    "referenceId": "019fd1fc-c51d-7128-88ee-ab7666e31663"
+  },
+  "name": "Ankoro",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cafeebe0-b35d-4cff-a756-3d9c2a6fdf29"
+  },
+  "level": 15,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Ankoro does not manoeuvre. It arrives, it swallows what is in front of it, and it is too large to be flanked in any way that matters. Play it as terrain with a mouth: the question a crew faces is not how to beat it but what is behind it while everyone is looking at it — which is exactly the use Decken has for it.",
+  "keywords": [],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 13,
+    "mind": 2,
+    "spirit": 8,
+    "agility": 4,
+    "strength": 13
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "ankoro-lantern-lure-engulf",
+        "referenceId": "01a1f047-603f-77a8-a5cd-27cad74fec8f",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "crushing-bite",
+        "referenceId": "019f34ed-893d-7ba4-9931-44489f00a3c5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Major",
+  "description": "The Flying Pirates' anglerfish — a deep-water monster the size of a warship, kept rather than tamed. It comes up out of the dark with the lure first and the mouth a moment later, which is the whole of its hunting method and has never needed a second one.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "fish-man-district",
+      "referenceId": "019f9f64-e39f-7609-b7ae-aee1fabcff7e",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

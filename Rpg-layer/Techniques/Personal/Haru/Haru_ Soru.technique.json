@@ -1,0 +1,66 @@
+{
+  "$craft": {
+    "referenceId": "01a1b661-c281-7a94-8c42-4ad3bdf7ff2c"
+  },
+  "key": "haru-soru",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Haru: Soru",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2eb9d27a-3ba4-4838-8af8-6ff20c2a4031"
+  },
+  "owner": {
+    "slug": "haru",
+    "referenceId": "019f9bc5-1e20-781c-a45f-e1328e8488ce",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Support Action. Grant Swift Step rank 1 for three rounds including activation. The purchased grants cost 4 SP, so personal Core Power must be at least 2. A new Boost replaces the previous Boost; it does not stack with it.\n\nAfter activation, Swift Step still requires a separate Support or Move Action and 1–4 additional Stamina at rank 1 to move that many spaces; normal Zones of Control apply. No teleportation, automatic surprise or opportunity-attack immunity is granted.\n\nLimit: Only the user can be targeted by this Boost.\n\nSource: Rokushiki. Six Powers (Tier 1) reduces its Stamina cost by 1.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "source": {
+    "slug": "rokushiki",
+    "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "rokushiki",
+      "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "based_on": {
+    "slug": "soru-recruit",
+    "referenceId": "01a1751e-7434-74e0-8496-b653d26dcb61",
+    "fileTypeSlug": "technique"
+  },
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 2,
+  "description": "The recruit's Soru his Cipher Pol trainers drilled into him: ten kicks off the ground in an instant, short and sharp, gone before the eye catches up. Haru's version has never been taught past the first step or two, but it is clean.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Haru's Soru — the recruit's version his Cipher Pol trainers drilled into him: ten kicks off the ground in an instant, gone before the eye catches up. A burst of super speed.\n\n**How to use it:** Spend a Support action and 3 Stamina. It affects only Haru.\n\n**The details:**\n- Grants **Swift Step** for 3 rounds.\n- Even after activating it, actually moving fast still costs a separate Support or Move action and 1–4 Stamina to move 1–4 squares. Normal Zones of Control still apply.\n\n**Good to know:** No teleporting, no free surprise, no free dodging — it just lets you cover extra ground when you take that extra action. Needs Rokushiki. With Rokushiki (Tier 1), the activation cost drops by 1 Stamina.",
+  "source_page": 79,
+  "requirements": "Haru's personal Technique. Requires the Rokushiki Source.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "swift-step",
+        "referenceId": "6318c2b0-addb-5612-a2bc-9c5bf37b14d4",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Personal rebuild of Soru Recruit for Haru (Phase 7). Carries source: rokushiki so the Six Powers Trait (Boost Cores −1 Stamina) applies. Build unchanged: Swift Step 1 = 4 SP = Core Power 2.",
+  "minimum_core_power": 2
+}

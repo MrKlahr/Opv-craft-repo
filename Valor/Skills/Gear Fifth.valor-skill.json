@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "01a230cf-1480-7204-a1c9-5f64ff0a7ae2"
+  },
+  "key": "gear-fifth",
+  "name": "Gear Fifth",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b5b9c30c-6c2c-4a36-b0bc-b280ccda25db",
+    "generation": {
+      "prompt": "A rubber pirate laughing wide, arms stretched into looping cartoon loops, the whole frame bending with him.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.923Z",
+      "finishedAt": "2026-12-11T10:42:09.421Z"
+    }
+  },
+  "action": "Passive",
+  "effect": "Grants the Technique Gear Fifth for free: no Technique Points, no Ultimate slot. Its Core Power is your level (at least 20, at most 23). Run Transform with technique Gear Fifth and form Gear Fifth. While in it the fruit is awake: the ground, objects and air near you turn to rubber as you will. The GM rules each use; overuse brings fatigue.",
+  "season": 1,
+  "special": "",
+  "category": "Devil Fruit (Paramecia)",
+  "description": "The awakened Rubber-Rubber Fruit.",
+  "plain_words": "**What it does:** The fruit's awakening: you laugh, and the whole fight bends like a cartoon.\n\n**How to use it:** Use the Gear Fifth Technique (Support action, once a scene). It is yours for free.",
+  "progression": "Fixed",
+  "availability": "gm-approval",
+  "initial_cost": 0,
+  "upgrade_cost": 0,
+  "prerequisites": "Gomu Gomu no Mi (Rubber-Rubber Fruit), from its mastery milestone",
+  "unlocks_limits": [
+    "health-limit"
+  ],
+  "stat_adjustments": [],
+  "technique_grants": [
+    {
+      "technique": {
+        "slug": "gear-fifth",
+        "referenceId": "01a230cf-147f-7162-b58d-531ec5714419",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "scales_with_level": true
+    }
+  ],
+  "dual_damage_types": false
+}

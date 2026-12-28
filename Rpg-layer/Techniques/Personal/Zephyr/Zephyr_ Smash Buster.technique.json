@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4f-408f-778e-a489-4a8dbf6aeb77"
+  },
+  "key": "zephyr-smash-buster",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Zephyr: Smash Buster",
+  "owner": {
+    "slug": "zephyr",
+    "referenceId": "019fb900-4958-722c-abfb-0715efdd093e",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 12 spaces away; can reach Flying targets.\n\nBlast: radius 3 around the target point; allies in the area are hit too, the user is not.\n\nDestruction: objects lose 4 extra durability.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 3
+    },
+    {
+      "key": "blast-radius",
+      "rank": 3
+    },
+    {
+      "key": "destruction",
+      "rank": 2
+    }
+  ],
+  "core_power": 13,
+  "damage_type": "fire",
+  "description": "The arm cannon fires and the explosion wipes out a whole stretch of ground.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A ranged explosion over a wide area that wrecks cover.\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Aura (Spirit); each target rolls to defend. Match or beat them to hit.\n- Damage: 128 + your Spirit attack score, minus each target's Resistance.\n- Ranged: targets up to 12 spaces away; can reach Flying targets.\n- Blast: radius 3 around the target point; allies in the area are hit too, the user is not.\n- Destruction: objects lose 4 extra durability.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 13.",
+  "source_page": 94,
+  "requirements": "Zephyr must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1
+}

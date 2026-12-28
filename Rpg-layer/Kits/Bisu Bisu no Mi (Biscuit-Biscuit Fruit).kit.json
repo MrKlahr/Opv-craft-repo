@@ -1,0 +1,137 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ae-220ca9889b70",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Bisu Bisu no Mi (Biscuit-Biscuit Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5ae19732-3d81-4541-99bf-9be02a841f97"
+  },
+  "notes": "Limited by the user's stamina rather than by materials. An opponent who can consume the biscuit faster than it is made defeats it outright.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia",
+    "bisu-bisu-no-mi"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "bisu-bisu-biscuit-soldier",
+      "referenceId": "019f9f64-e39f-7609-b7ab-49b682db9244",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "bisu-bisu-pretzel-legion",
+      "referenceId": "019f9f64-e39f-7609-b7ab-4d9c6084657a",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Bisu Bisu no Mi — the user produces and shapes hardened biscuit without limit. Its real application is armour: a four-metre biscuit soldier with the user hidden inside, and a thousand more behind it. Cracker has fought entire crews without once being touched.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The army is stamina-fed rather than fed with materials — an opponent who can consume the biscuit faster than it is made defeats the whole strategy.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Turn a battlefield into a bakery and a bakery into a field of soldiers.",
+      "unlocks": "Skill Practiced Flow (Ration Economy)"
+    },
+    {
+      "tier": 3,
+      "earns": "Fight a whole crew without once being touched — your soldiers did the fighting.",
+      "unlocks": "Skill Surrogate Body (Biscuit Armour)"
+    },
+    {
+      "tier": 4,
+      "earns": "Put a four-metre-hard biscuit fist through something that never expected to be broken.",
+      "unlocks": "Skill Deeper Power (Hard Bake)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Bisu Bisu)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Crunchy Constructs"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Crunchy Constructs"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Ration Economy",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "surrogate-body",
+        "referenceId": "01a1a868-28e3-7ee8-860b-9318de4f144d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Biscuit Armour",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Hard Bake",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Bisu Bisu",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "terrain-repair"
+  ],
+  "unlocks_cores": [
+    "summoning",
+    "transformation"
+  ]
+}

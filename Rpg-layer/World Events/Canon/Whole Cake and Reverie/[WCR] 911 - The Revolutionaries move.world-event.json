@@ -1,0 +1,83 @@
+{
+  "$craft": {
+    "referenceId": "019f8b80-a3ae-787c-b136-1fde7945a793",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[WCR] 911 - The Revolutionaries move",
+  "saga": "whole-cake-and-reverie",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/71200ce5-3ba7-4805-9e18-0c03b72b4b5d"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "location": {
+    "slug": "mary-geoise",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-eb409e62b24c",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 911,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Monkey D. Dragon's army infiltrates Mary Geoise. Sabo, the Revolutionary Army's Chief of Staff, recovers the secret of the World Nobles: Im (nerona-imu) sits on the Empty Throne. Forces: world-government, five-elders, nerona-imu, world-nobles.",
+  "predecessor": {
+    "slug": "wcr-911-the-reverie-convenes",
+    "referenceId": "019f8b80-a3a9-71a0-8ef5-8487353168b3",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Monkey D. Dragon's army infiltrates Mary Geoise. Sabo, the Revolutionary Army's Chief of Staff, recovers the secret of the World Nobles: Im (nerona-imu) sits on the Empty Throne. Forces: world-government, five-elders, nerona-imu, world-nobles.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 911,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Monkey D. Dragon's army infiltrates Mary Geoise.",
+  "danger": {
+    "id": "reverie-escape",
+    "scale": "island",
+    "where": "mary-geoise",
+    "days": 2,
+    "chance": 0,
+    "threat": "Escalating",
+    "starts": "happened",
+    "meet": "Revolutionaries bar slave catchers from the routes used by escaping captives",
+    "faction": "Revolutionary Army"
+  },
+  "cast": [
+    {
+      "slug": "imu",
+      "referenceId": "019f385e-5733-7f58-9971-2f4758fcdb07",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sabo",
+      "referenceId": "019f9f64-e39f-7609-b7ad-784b527093b9",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "world-government",
+      "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "world-nobles",
+      "referenceId": "019f386e-212d-75cc-aabf-9e2a0e4f9860",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "revolutionary-army",
+      "referenceId": "019f9f64-e39f-7609-b7ae-019f10b397cd",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "sabo",
+      "referenceId": "019f9f64-e39f-7609-b7ad-784b527093b9",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "01a1f3d8-7ffa-717f-bcde-c721d2c81f2c"
+  },
+  "key": "nero-twin-pistol-pin",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Nero: Twin Pistol Pin",
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nHits up to 3 different targets.\n\nA hit leaves the target Immobilized unless it is immune to the hit.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 1
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 8,
+  "damage_type": "pierce",
+  "description": "Nero draws both pistols and pins his opponents’ boots to the floor like nails.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Nero draws both pistols and pins his opponents’ boots to the floor like nails.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Point-blank shots that hit up to 3 different targets and leave them Immobilized.\n- Hits up to 3 different targets.\n- A hit leaves the target Immobilized unless it is immune to the hit.\n",
+  "source_page": 80,
+  "requirements": "Nero's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "owner": {
+    "slug": "nero",
+    "referenceId": "019f75e1-9401-700c-aad3-7ae5843ef7a4",
+    "fileTypeSlug": "character"
+  },
+  "adaptation_notes": "New personal Technique (19 Nov 2026 review): spends Nero's unspent Technique Points, level 12.",
+  "minimum_core_power": 1
+}

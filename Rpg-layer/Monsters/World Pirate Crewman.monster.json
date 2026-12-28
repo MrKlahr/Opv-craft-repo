@@ -1,0 +1,65 @@
+{
+  "$craft": {
+    "referenceId": "019fce38-6a07-71b4-b500-16b98ee2acbe"
+  },
+  "name": "World Pirate Crewman",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6d4923a4-a855-4933-87de-7cad36be2ece"
+  },
+  "level": 12,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "They fight to hold ground, not to win glory — the ship and the plan matter more than any single exchange. Expect disciplined lines, covering fire, and a refusal to break formation even when breaking it would save them. Insulting the captain is the one thing that makes them careless.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 5,
+    "mind": 5,
+    "spirit": 10,
+    "agility": 5,
+    "strength": 6
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Harmless",
+  "description": "Thirty years at sea with the same crew and no captain at the end of it. These are not recruits — every one of them chose to keep the ship together while Byrnndi World sat in Level 6, and that choice is the whole of their character.",
+  "disposition": "Patient to the point of grim. Loyal past the point of sense.",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush"
+}

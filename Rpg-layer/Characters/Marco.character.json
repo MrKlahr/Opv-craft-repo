@@ -1,0 +1,687 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ad-409a02dfd0d3",
+    "metadata": {
+      "playable": true,
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hp": 770,
+  "name": "Marco",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To keep Whitebeard's family whole — every son alive, fed, and home when the voyage ends.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "honor-code",
+        "referenceId": "01a1a1b7-243d-73d8-9176-3d4f7076464f",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Doctor's oath — must treat the injured before finishing the fight"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid phoenix",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-phoenix-marco",
+        "referenceId": "01a1e485-a557-7000-8ec3-c6200d991fed",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full phoenix",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-phoenix-marco",
+        "referenceId": "01a1e485-a5a2-707c-b0f7-f25cd787ff1f",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/2ae8e1c8-ddcc-4848-b46f-f8e95e380bd1",
+    "focalPoint": {
+      "x": 0.4294117647058823,
+      "y": 0.17058823529411765
+    },
+    "variations": [
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f3ae8b86-4975-4872-95d3-d2b5830c894b"
+      },
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c078593d-75cd-4f56-854f-11598b9760b8"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c07c36ad-e092-4d1a-9945-a37339e75a5a"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/aaee96e9-f958-497f-a596-432a7697aed5"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/41c6938d-179d-4b57-9cc4-49c6c0f81397"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d341a0e4-1621-4b82-a018-2daae57fc07b"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2cba3ee0-1b4c-4ea3-a515-ca99c7df7991"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7979dcc4-82a5-42aa-8688-570168e7a9c6"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6fe0d60c-5130-4a4a-b392-e0f2bac74936"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f0a7beb7-a8fe-4d1f-8ad8-a7ad55c4ad05"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/963f64f0-7051-4aea-a6a6-e3eae6dfddd9"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/73691832-05c6-4132-a935-93440cd4e20a"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4ec09659-ffd4-4787-82e9-8484df68b6f1"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e614946e-48c1-46ee-9ac2-3f18169d6c9e"
+  },
+  "level": 28,
+  "notes": "",
+  "valor": 0,
+  "voice": "78a495fdbb39",
+  "bounty": 1374000000,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spirit-sight",
+        "referenceId": "347de87b-b51a-5397-b4fb-cdf803151c3c",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Healing"
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "energy-attacker",
+        "referenceId": "a9e0b842-ab36-551d-9030-87b868aa2494",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 10,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 10,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "surrogate-body",
+        "referenceId": "01a1a868-28e3-7ee8-860b-9318de4f144d",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Blue Flames of Resurrection (Tori Tori no Mi, Model: Phoenix — mythical phoenix body regenerates through attacks like a Logia, healing 1 Health Increment at the end of any round he took damage while he has Stamina, unless bound by Seastone)"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "field-medic",
+        "referenceId": "01a23352-256b-721a-a98b-18f126921305",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "traits": [
+    "Blue flames that heal instead of burning",
+    "Ends most sentences with \"yoi\"",
+    "The one who talks hot-headed brothers down"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 3000000,
+    "currency": "Beri"
+  },
+  "epithet": "Marco the Phoenix",
+  "profile": {
+    "origin": "Grand Line — the Sphinx orphanage",
+    "aliases": [
+      "Polo Marco"
+    ],
+    "heightCm": 203,
+    "weightKg": 95,
+    "birth_year": 1477
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "tori-tori-no-mi-model-phoenix",
+      "referenceId": "019f9f64-e39f-7609-b7ae-7d09d763d850",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "observation-haki",
+      "referenceId": "019f9f17-07b0-7756-b6b9-652047864ca8",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 286,
+  "equipped": {
+    "worn": {
+      "slug": "crew-officers-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5ddb258c496c",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null
+  },
+  "keywords": [
+    "whitebeard-pirates",
+    "tori-tori-no-mi-phoenix",
+    "mythical-zoan",
+    "doctor",
+    "regeneration"
+  ],
+  "npc_type": "normal",
+  "crew_role": [
+    "First Mate",
+    "Doctor"
+  ],
+  "inventory": [
+    {
+      "item": {
+        "slug": "crew-officers-coat",
+        "referenceId": "019fb390-3eea-7614-a509-5ddb258c496c",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Aboard the Moby Dick in the New World, settling disputes between divisions and keeping the sick bay stocked while the fleet rides out the season.",
+  "appearance": "Sleepy-eyed, blond, with a pineapple crest of hair and the Whitebeard mark on his chest. In hybrid form, blue-and-gold flame wings and talons. The flames give off no heat, which is the first thing that goes wrong for whoever is fighting him.",
+  "attributes": {
+    "guts": 19,
+    "mind": 17,
+    "spirit": 35,
+    "agility": 18,
+    "strength": 17
+  },
+  "background": "Raised out of the Sphinx orphanage into Whitebeard's earliest days, Marco grew into the fleet's doctor and its First Division Commander. He keeps the sixteen divisions running, the ledgers straight, and his brothers' tempers from costing the crew a war, and he has held the post longer than most of the newer sons have been alive.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "phoenix-blue-flame-regeneration",
+        "referenceId": "019f9f64-e39f-7609-b7ab-f3d4f9215a0c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "phoenix-flight-of-the-blue-flame",
+        "referenceId": "019f9f64-e39f-7609-b7ab-f7163c2df257",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "phoenix-hybrid-form",
+        "referenceId": "d5cfe792-7762-53ec-b49e-442610d9ac2b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "phoenix-beast-form",
+        "referenceId": "17a57fa1-d30e-5445-9fcd-f16ef99bfbfa",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "marco-phoenix-brand",
+        "referenceId": "01a1ea4b-6d2b-75a4-833d-c7f4985a4edf",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 4
+    },
+    {
+      "technique": {
+        "slug": "marco-talon-strafe-dive",
+        "referenceId": "01a1f3f1-f03a-7339-a32a-2b678d3c69b1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 1
+    }
+  ],
+  "active_form": "base",
+  "description": "First Division Commander of the Whitebeard Pirates, the crew's doctor, and a Mythical Zoan phoenix whose blue flames restore rather than destroy. Marco is the closest thing the strongest crew in the world has to a second-in-command, and his real job is being the reasonable one in a fleet of sixteen division commanders who mostly are not.",
+  "factionTies": [
+    {
+      "slug": "whitebeard-pirates",
+      "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Level, dry, and endlessly patient with people who do not deserve it. He does the paperwork. He talks Ace out of things. When something has actually gone wrong, he is the one still thinking.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "legend",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "The first commander and the second, who is younger than the job",
+      "fear": 0,
+      "trust": 4,
+      "person": {
+        "slug": "ace",
+        "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Marco treats him as a younger brother with a dangerous surname.",
+      "history": [
+        "Marco watched him try to kill their captain a hundred times and then hand him the second division; he has been keeping half an eye on him ever since."
+      ],
+      "respect": 3,
+      "affection": 4,
+      "obligation": 3,
+      "name": "Ace"
+    },
+    {
+      "bond": "Two commanders of the same crew",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "thatch",
+        "referenceId": "01a236bf-f44b-7084-a877-c61e6d2b2f86",
+        "fileTypeSlug": "npc"
+      },
+      "status": "ended",
+      "current": "Marco relied on him to know what the crew's mood was before it happened.",
+      "history": [
+        "Years side by side at the top of the same family, first and fourth divisions."
+      ],
+      "respect": 3,
+      "affection": 4,
+      "obligation": 2,
+      "name": "Thatch"
+    },
+    {
+      "bond": "A father and the first division commander who runs the family",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "newgate",
+        "referenceId": "019f9f64-e39f-7609-b7ac-c68530f4c089",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Marco does the worrying for a man who refuses to, and manages the medical side without ever calling it that.",
+      "history": [
+        "Longest-serving of the commanders; he keeps the crew functioning around a captain whose health is failing faster than anyone will say aloud."
+      ],
+      "respect": 5,
+      "affection": 5,
+      "obligation": 5,
+      "name": "Newgate"
+    },
+    {
+      "bond": "The first commander and the man who murdered a brother and ran",
+      "fear": 0,
+      "trust": -5,
+      "person": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      },
+      "status": "hostile",
+      "current": "Marco spent years not quite trusting him and never acted on it, which he considers his own failure.",
+      "history": [
+        "Teach served under him in the second division for decades before killing Thatch and deserting."
+      ],
+      "respect": 1,
+      "affection": -4,
+      "obligation": 0,
+      "name": "Teach"
+    }
+  ],
+  "speech_manner": "Level, dry and patient, with a lazy drawl that ends lines in '-yoi'. Talks hotheads down without raising his voice. The calmest person present when things go wrong. He calls Whitebeard “Pops” and his fellow commanders by name.",
+  "condition_note": "In peak form; sleeps through anything that is not an emergency.",
+  "primaryFaction": {
+    "slug": "whitebeard-pirates",
+    "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eea-7614-a509-5ddb258c496c",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "crew-officers-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5ddb258c496c",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "proficiency",
+          "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": "Negotiation"
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "tori-tori-no-mi-model-phoenix",
+        "referenceId": "019f9f64-e39f-7609-b7ae-7d09d763d850",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 28: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 28: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "observation-haki",
+        "referenceId": "019f9f17-07b0-7756-b6b9-652047864ca8",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 28: tier 3), 3 Dec 2026."
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "battle-analysis",
+        "referenceId": "f1b9875c-0385-552f-aa40-e19b173db750",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "quick-to-act",
+        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1tgbh96.34"
+  }
+}

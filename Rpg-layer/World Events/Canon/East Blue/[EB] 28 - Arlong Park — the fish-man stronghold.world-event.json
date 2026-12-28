@@ -1,0 +1,116 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-bbb7-7ad4-bb3d-fb903447e84a",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 28 - Arlong Park — the fish-man stronghold",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c4a96ea7-ad3e-4407-be57-fd548f87cf59"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Acknowledge current occupation or liberation. No new garrison, reimposed deal, revived victim or fresh tax arises from this date."
+    }
+  ],
+  "subject": {
+    "slug": "arlong",
+    "referenceId": "019f09fb-6154-7918-8653-986fd28273a5",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "arlong-park",
+    "referenceId": "019ef5e4-36b6-76dc-ba8e-30cb6a047bf5",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 28,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Arlong, a sawshark fish-man, rules the Conomi Islands from Arlong Park. His crew includes Hatchan (octopus), Kuroobi (ray), and Chew (smelt). Nami's sister Nojiko and the villagers of Cocoyasi live under his heel. Belle-mère, Nami's adoptive mother, was executed by Arlong when Nami was a child.",
+  "predecessor": {
+    "slug": "eb-24-namis-betrayal",
+    "referenceId": "019f8b77-bb8e-7460-8809-50bfb4b10b1d",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Arlong, a sawshark fish-man, rules the Conomi Islands from Arlong Park. His crew includes Hatchan (octopus), Kuroobi (ray), and Chew (smelt). Nami's sister Nojiko and the villagers of Cocoyasi live under his heel. Belle-mère, Nami's adoptive mother, was executed by Arlong when Nami was a child.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 28,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Acknowledge current occupation or liberation. No new garrison, reimposed deal, revived victim or fresh tax arises from this date. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "arlongs-tribute-on-the-conomi-islands",
+      "referenceId": "01a01413-0374-7f70-b43e-b6e8d6bf8683",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "causes": [
+    {
+      "condition": "Arlong’s stronghold and eight-year tribute/buy-back system predate Day 1 and remain only to the extent the live records support.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 28 - Arlong Park — the fish-man stronghold; re-read Arlong, Nami, Nojiko, Genzo, Nezumi and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Nami’s current whereabouts are independent of the Park’s existence; chartmaking does not teleport her home.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 28 - Arlong Park — the fish-man stronghold; re-read Arlong, Nami, Nojiko, Genzo, Nezumi and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Bell-mère’s death remains historical and cannot be reenacted by the scheduled row.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 28 - Arlong Park — the fish-man stronghold; re-read Arlong, Nami, Nojiko, Genzo, Nezumi and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "arlong-pirates",
+      "referenceId": "019f09fd-4003-7514-8fbb-ca75ffd34b16",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Canon: Arlong, a sawshark fish-man, rules the Conomi Islands from Arlong Park.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Conomi Islands"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "arlong",
+      "referenceId": "019f09fb-6154-7918-8653-986fd28273a5",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "nami",
+      "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "nojiko",
+      "referenceId": "019f1367-7e8d-7af8-9b42-a04139ba3d0d",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "genzo",
+      "referenceId": "019f1367-92bf-7b7c-937d-cb3a774c09f2",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "nezumi",
+      "referenceId": "019f09fc-06cc-7e60-a900-19c0b56b3d6a",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

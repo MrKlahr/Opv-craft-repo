@@ -1,0 +1,597 @@
+{
+  "$craft": {
+    "referenceId": "019fb334-7423-753b-8678-1848472425dd"
+  },
+  "hp": 610,
+  "name": "Shishilian",
+  "race": {
+    "slug": "mink",
+    "referenceId": "01a18c2b-387b-721c-9fb1-9ce6ae62d882",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To hand the Duke a country that never needed defending.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Never yields ground — cannot retreat or reposition voluntarily"
+    },
+    {
+      "flaw": {
+        "slug": "non-proficient",
+        "referenceId": "b4ba769e-b1dc-5136-bff1-b8e4ba90dbf5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Negotiation"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "sulong",
+      "kind": "power",
+      "name": "Sulong",
+      "awakened": true,
+      "form_file": {
+        "slug": "sulong-shishilian",
+        "referenceId": "01a20ad1-5a12-760e-9ed7-d205204fd8ab",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/ed4b9e5e-a50c-431b-814f-66c02f1a8df1",
+    "focalPoint": {
+      "x": 0.5030793951465342,
+      "y": 0.15808042609122724
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b5cea0f9-b1ab-4131-a49f-e250a6354849"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f7f2e49f-5cf8-4fa6-ba6a-aac748ad8293"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4a7d6b74-7025-4837-b734-fff6c94788ca"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/92c890b5-b638-4d5f-8d97-415437d6c734"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/42aad26e-22dd-45dd-a3c2-54b0bdb9764f"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6b1e7f99-e1ad-4b04-af26-98532ae98171"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a6b4f34e-c499-4544-8341-31a2e1c6010a"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/61776026-8287-41da-b0f8-ea460f4be11e"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b455dea3-3877-4fcf-ac63-67535cd26872"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4c58f0aa-978f-4b64-9deb-192409418d16"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ba158a3f-8818-4018-95aa-14b13d9e8288"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b4a2612a-a596-4f75-bf26-ebaffdbc57bb"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/38ffaa4a-5769-4a0c-acd8-1477f10a8531"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/dea92f37-73b3-407a-868b-f11f892397f2"
+  },
+  "level": 18,
+  "notes": "",
+  "valor": 0,
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "darksight",
+        "referenceId": "c094d7e7-2309-50e5-931c-7e0a80c8eea1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Leadership"
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Electro",
+    "Commanding a line",
+    "Formal courtesy in all weather",
+    "Refusing to yield ground"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 0,
+    "currency": "Beri"
+  },
+  "epithet": "Captain of the Musketeers",
+  "profile": {
+    "origin": "Mokomo Dukedom, Zou",
+    "heightCm": 190,
+    "weightKg": 95,
+    "birth_year": 1487
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "mink-tribe-electro-sulong",
+      "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "swordsman",
+      "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 168,
+  "equipped": {
+    "worn": {
+      "slug": "musketeers-coat",
+      "referenceId": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "marine-rifle",
+      "referenceId": "019f0aef-2d78-7a98-9eed-6cbad702cb57",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "keywords": [
+    "mink",
+    "zou",
+    "musketeers",
+    "lion-mink"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "marine-rifle",
+        "referenceId": "019f0aef-2d78-7a98-9eed-6cbad702cb57",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "musketeers-coat",
+        "referenceId": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Drills and inspects the Musketeer lines on Zou, holding the Whale Forest approach and awaiting the Duke's word for anything more.",
+  "appearance": "A lion mink with a curly red mane that falls to his chest and a swirling black handlebar moustache, in a purple cape and a large black hat with a pink plume, all kept immaculate. Enormous through the chest. Bows properly, every time, including in the middle of a fight.",
+  "attributes": {
+    "guts": 15,
+    "mind": 9,
+    "spirit": 16,
+    "agility": 11,
+    "strength": 25
+  },
+  "background": "Inuarashi commands the Musketeers; Shishilian is the one who actually stands in front of them. He has held the Whale Forest approach through three assaults nobody expected Zou to survive, and he did it by not moving.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "electro-strike",
+        "referenceId": "019fb334-7423-753b-8677-d91cb5ca99f7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 21,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "electro-surge",
+        "referenceId": "019fb334-7422-74ac-9b12-c1994f6f7f84",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "aimed-shot",
+        "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "shishilian-standing-ground",
+        "referenceId": "01a1f420-bf4e-7076-8e3a-c306130eeaf7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 20,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "shishilian-formal-farewell",
+        "referenceId": "01a1f420-bf4e-7076-8e3a-bd6cd67afbd1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 17,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "cleave",
+        "referenceId": "019f9e10-2b02-7609-850f-be38afe20a97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "Field captain of the Musketeers of the Day — the mink who holds the line while the Duke decides what the line is for.",
+  "factionTies": [],
+  "personality": "Formal, courteous and immovable. Treats every enemy as a guest who has behaved badly. Will not retreat unless ordered and considers being ordered to retreat a personal failure.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "soldier",
+  "canon_status": "canon",
+  "relationships": [
+    {
+      "bond": "A captain and the fastest thing on his roster",
+      "fear": 0,
+      "trust": 3,
+      "person": {
+        "slug": "carrot",
+        "referenceId": "019f9f64-e39f-7609-b7ac-9a96eea46fe0",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Shishilian spends most of his effort on her aiming her rather than moving her.",
+      "history": [
+        "He has been catching her by the scruff since she was small enough to be caught by it."
+      ],
+      "respect": 2,
+      "affection": 3,
+      "obligation": 3,
+      "name": "Carrot"
+    },
+    {
+      "bond": "A duke and the captain he does not have to brief",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "inuarashi",
+        "referenceId": "019f9f64-e39f-7609-b7ac-f3ffb6e2f4c8",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Shishilian would hold the gate alone for as long as it took and has never mentioned this to anyone.",
+      "history": [
+        "Raised into the day watch under Inuarashi and given the captaincy the season it fell vacant, with no other name seriously considered."
+      ],
+      "respect": 5,
+      "affection": 4,
+      "obligation": 5,
+      "name": "Inuarashi"
+    },
+    {
+      "bond": "Two of the strongest minks in Mokomo, on opposite sides of a line neither drew",
+      "fear": 0,
+      "trust": 2,
+      "person": {
+        "slug": "nekomamushi",
+        "referenceId": "019f9f64-e39f-7609-b7ad-5330c9f484f1",
+        "fileTypeSlug": "character"
+      },
+      "status": "strained",
+      "current": "Shishilian gives him the full respect of the office and stays out of the forest.",
+      "history": [
+        "A correct, cold, entirely unbroken protocol maintained across the whole length of the feud."
+      ],
+      "respect": 4,
+      "affection": 1,
+      "obligation": 1,
+      "name": "Nekomamushi"
+    },
+    {
+      "bond": "The captain of the day watch and its sharpest set of eyes",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "wanda",
+        "referenceId": "019fb334-7423-753b-8678-2aca38d88c89",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Shishilian sends her ahead because she comes back with the thing he did not think to ask about.",
+      "history": [
+        "Years at the front of the same formation, close enough that neither bothers with rank when it is only the two of them."
+      ],
+      "respect": 4,
+      "affection": 3,
+      "obligation": 2,
+      "name": "Wanda"
+    }
+  ],
+  "speech_manner": "Formal, courteous and immovable. Addresses even enemies as guests who have behaved badly. Opens with 'Garchu'. Takes an order to retreat as a personal failure and says so.",
+  "condition_note": "Broad, immaculate, and battle-ready; not a hair of the mane out of place.",
+  "primaryFaction": {
+    "slug": "mokomo-mink-musketeers",
+    "referenceId": "019f9f64-e39f-7609-b7ad-fb6f12e2e0e4",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "musketeers-coat",
+      "referenceId": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "mink-tribe-electro-sulong",
+        "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 18: tier 2), 3 Dec 2026."
+    },
+    {
+      "tier": 2,
+      "source": {
+        "slug": "swordsman",
+        "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 18: tier 2), 3 Dec 2026."
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sulong",
+        "referenceId": "019fb334-7423-753b-8677-e34e3935f44e",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "discriminated",
+        "referenceId": "01a22944-0e0b-7337-b1fa-62df600a9d26",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "electro",
+        "referenceId": "01a18c67-df99-7ed0-aa5e-5a3f6a04011c",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sulong",
+        "referenceId": "01a18c67-b9a7-77c4-959d-0963e3789cdb",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1wcvu9w.30"
+  }
+}

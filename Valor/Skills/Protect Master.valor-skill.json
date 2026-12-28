@@ -1,0 +1,35 @@
+{
+  "$craft": {
+    "referenceId": "9fed236e-3048-5fe0-99c0-56d47d13c467"
+  },
+  "key": "protect-master",
+  "name": "Protect Master",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/846c3280-b0bf-4749-81a0-03920d40d1f6"
+  },
+  "action": "",
+  "effect": "Once per round, if your Companion is adjacent to you, it may take damage in your place. Protect Master is used after dice have been rolled and the attack is determined to have hit. The Companion is automatically hit by the Technique (and immediately disabled).",
+  "season": 2,
+  "special": "Protect Master can be used to defend against Techniques with an area of effect. If you and a Companion you wish to have protect you are both caught in an area of effect, roll Defense for the Companion first. If the Companion is not disabled by the attack, it may protect you as normal. You must have the Companion Skill to take this Skill. Even if you have more than one Companion, only one Companion may take a hit in such a fashion this turn. If Protect Ally was used this turn, this Skill cannot be used.",
+  "category": "companion",
+  "level_up": "",
+  "description": "Your companion will take hits intended for its master.",
+  "plain_words": "**What it does:** Your Companion throws itself in front of you, taking a blow intended for you.\n\n**How to use it:** A reaction triggered once per round when an attack is confirmed to hit you while your Companion is adjacent.\n\n**The details:**\n- The Companion takes the damage in your place, is automatically hit, and is immediately disabled.\n- If you're both caught in an area-effect attack, roll the Companion's Defense first to see if it survives to shield you.\n\n**Good to know:** Requires the Companion Skill. Only one Companion can take a hit per turn, and it conflicts with Protect Ally the same turn. Also works against area attacks. Costs 4 Skill Points, one rank.",
+  "in_play": "GM's call: once a round, your Companion takes a hit meant for you.",
+  "progression": "Fixed",
+  "source_page": 64,
+  "availability": "purchasable",
+  "initial_cost": 4,
+  "upgrade_cost": 0,
+  "prerequisites": "Protect Master can be used to defend against Techniques with an area of effect. If you and a Companion you wish to have protect you are both caught in an area of effect, roll Defense for the Companion first. If the Companion is not disabled by the attack, it may protect you as normal. You must have the Companion Skill to take this Skill. Even if you have more than one Companion, only one Companion may take a hit in such a fashion this turn. If Protect Ally was used this turn, this Skill cannot be used.",
+  "requires": {
+    "skills": [
+      {
+        "slug": "companion",
+        "referenceId": "2d0488a7-3199-5838-ad69-c4b06cac0aca",
+        "fileTypeSlug": "valor-skill"
+      }
+    ]
+  },
+  "stat_adjustments": []
+}

@@ -1,0 +1,101 @@
+{
+  "$craft": {
+    "referenceId": "019f9e10-2b02-7609-850f-b3a8023adb6b"
+  },
+  "key": "aimed-shot",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Aimed Shot",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/fc4580b8-86cf-47fc-9d06-5ec59d22cae1"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nGain +2 to this attack roll; this bonus was paid for in modifier levels.\n\nLimit: Cannot move before using this Technique during the turn; incompatible with Slow, Rush or Ramming.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "immobile-limit",
+      "rank": 1,
+      "condition": "Cannot move before using this Technique during the turn; incompatible with Slow, Rush or Ramming.",
+      "stamina_reduction": 3
+    }
+  ],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [
+    {
+      "slug": "satoris-surprise-ball-launcher",
+      "referenceId": "019f6628-50ba-7724-a88d-de0021e8dc64",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "lassoo",
+      "referenceId": "10d6200a-6bd1-5839-8315-1b82c92593a9",
+      "fileTypeSlug": "ego"
+    },
+    {
+      "slug": "kabuto-slingshot",
+      "referenceId": "019f1535-a90c-7578-9f3c-2ea40c6e14be",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "marine-rifle",
+      "referenceId": "019f0aef-2d78-7a98-9eed-6cbad702cb57",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "flame-dial",
+      "referenceId": "019f6628-50b8-7864-a478-d3bf9c300012",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "brahams-twin-flintlock-pistols",
+      "referenceId": "019f6628-2cf6-74b8-a494-b82c8e0655ff",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "flintlock-pistol-second",
+      "referenceId": "019f0e41-ee04-7780-9281-d4d7cc922c68",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "chesss-longbow",
+      "referenceId": "019f38fa-9499-78c8-bb46-26284b1fedf4",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "splinter-rifle",
+      "referenceId": "019f9092-1ac0-71cc-9c35-87b730216f92",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "mr-5s-explosive-revolver",
+      "referenceId": "019f33b2-7a4b-707c-aa99-fa7d0e0e3856",
+      "fileTypeSlug": "equipment"
+    },
+    {
+      "slug": "flintlock-pistol",
+      "referenceId": "019f0e41-c305-7454-9e30-fd84789e545f",
+      "fileTypeSlug": "equipment"
+    }
+  ],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "pierce",
+  "description": "You stop moving, settle the weapon, and place the shot where it matters. Standing still is the price. Damage comes from the weapon.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You stop moving, settle your weapon, and take the extra half-second to put a shot exactly where it counts. Standing still is the price you pay for real accuracy.\n\n**How to use it:** Spend your Attack and 6 Stamina.\n\n**The details:**\n- Range: 4 spaces.\n- This technique gives you a +2 bonus to your attack roll — a nice edge to make sure it lands.\n- Roll a d10 and add your Dexterity, plus the +2. The target rolls to defend; match or beat them and you hit.\n- Damage: 30 + your Agility attack score, minus the target's Defense.\n\n**Good to know:** You can't move before using this the same turn, and it doesn't work with Slow, Rush or Ramming moves. You still pay the Stamina on a miss. Requires an owned, usable weapon.",
+  "source_page": 80,
+  "requirements": "Requires the stated equipment to be positively owned, accessible and usable.",
+  "skill_grants": [],
+  "minimum_level": 2,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

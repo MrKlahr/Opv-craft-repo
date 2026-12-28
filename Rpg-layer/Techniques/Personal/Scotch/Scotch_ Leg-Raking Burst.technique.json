@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "01a1f413-193c-775b-8f06-7ebd1b060592"
+  },
+  "key": "scotch-leg-raking-burst",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Scotch: Leg-Raking Burst",
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nHits everyone in a line of 6 spaces, starting up to 4 spaces away; allies in the line are hit too.\n\nA hit leaves the target Immobilized unless it is immune to the hit.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "line-attack",
+      "rank": 3
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 12,
+  "damage_type": "pierce",
+  "description": "He drops the Gatling barrels low and rakes a long stream of fire along the ground, chewing up the legs of everyone in its path.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** He drops the Gatling barrels low and rakes a long stream of fire along the ground, chewing up the legs of everyone in its path.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Hits everyone in a line of 6 spaces starting up to 4 spaces away and leaves each one hit Immobilized; allies in the line are hit too.\n- Hits everyone in a line of 6 spaces, starting up to 4 spaces away; allies in the line are hit too.\n- A hit leaves the target Immobilized unless it is immune to the hit.\n",
+  "source_page": 80,
+  "requirements": "Scotch's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "owner": {
+    "slug": "scotch",
+    "referenceId": "01a1ab2d-e6d5-79a4-b20f-bc297a113c50",
+    "fileTypeSlug": "character"
+  },
+  "adaptation_notes": "New personal Technique (19 Nov 2026 review): spends Scotch's unspent Technique Points, level 19.",
+  "minimum_core_power": 1
+}

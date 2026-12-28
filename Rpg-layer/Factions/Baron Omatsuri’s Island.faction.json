@@ -1,0 +1,149 @@
+{
+  "$craft": {
+    "referenceId": "019fb909-2d6d-7308-b89c-7aa67e457953"
+  },
+  "log": [],
+  "boss": {
+    "slug": "baron-omatsuri",
+    "referenceId": "019fb909-2d6c-7529-a740-c5ef1c6b140f",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Keep the island supplied. The supply is crews.",
+  "name": "Baron Omatsuri’s Island",
+  "seat": {
+    "slug": "omatsuri-island",
+    "referenceId": "019fb909-2d6e-71dd-aa3b-0e9d6175c39a",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Keep the island supplied. The supply is crews.",
+      "status": "active",
+      "priority": "primary"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/22a9f4b9-da22-4e46-9eb0-a3de8a8f5005"
+  },
+  "notes": "`status: active`, NOT `not_formed` — and that is the difference between these films and the modern ones. Film Z, Gold, Stampede and Red are post-timeskip and wait on a formation event; movies 1 through 7 sit in the same era the campaign is playing, so this crew is on the board now and may be resolved during play.\n\nCANON IS THIN. These films are lightly documented and only what the source actually establishes is written here. Crew names, numbers and history are deliberately left blank rather than invented — fill them from play.\n\nGM TRUTH — THE CREW IS DEAD, AND THIS IS THE ONE FACT EVERYTHING ELSE ON THIS ISLAND HANGS OFF.\nThe Red Arrows Pirates — the Baron's crew, and the name this faction carried for a while — died in a storm long ago. Baron Omatsuri survived them, and what walks around the island wearing their names are COPIES, made and animated by the Lily Carnation out of the life it takes from visiting crews. They shrivel when it is hungry, which is why it must keep being fed, which is why the island invites pirates and sets them games. The hospitality is a supply chain and the Baron is not its operator so much as its customer. Every inhabitant of this island is one of those copies EXCEPT three: the Baron himself, Brief, and the Teacup Pirates.\n\nSO `status: active` IS LITERALLY TRUE AND SHOULD BE READ CAREFULLY. The faction can act, but its workforce is a PRODUCT rather than a membership: the roster holds Baron Omatsuri and no one else on purpose, because he is the only living member. Do not add the copies to the roster and do not let them contribute to `roster_strength` — a headcount that counts them is counting the same stolen lives twice, once as crew and once as the meal that made them.\n\nTHE LILY CARNATION IS NOT A MEMBER AND IS NOT AN ARMY ENTRY EITHER. The relationship runs the other way: the crew is its output. `standard_forces` holds `Animated Red Arrow` — the copies, which is what a party actually meets — and the flower is a boss the island is built around, not a unit this faction fields.",
+  "ships": [
+    {
+      "slug": "omatsuri-resort-ferry",
+      "referenceId": "01a19d31-7201-7be4-8099-e47706fde004",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "Paradise"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "baron-omatsuri",
+        "referenceId": "019fb909-2d6c-7529-a740-c5ef1c6b140f",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Captain"
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "purpose": "Keep the island supplied. The supply is crews.",
+  "flagship": {
+    "slug": "omatsuri-resort-ferry",
+    "referenceId": "01a19d31-7201-7be4-8099-e47706fde004",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "animated-red-arrow",
+      "referenceId": "019fbd7f-4395-73b1-8592-dc221d673279",
+      "fileTypeSlug": "monster"
+    },
+    {
+      "slug": "lily-carnation",
+      "referenceId": "019fbd74-41c7-715d-acde-ff898f1d1ab4",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "",
+  "locations": [
+    {
+      "slug": "omatsuri-island",
+      "referenceId": "019fb909-2d6e-71dd-aa3b-0e9d6175c39a",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "relations": [
+    {
+      "note": "No straw-hatted crew has answered his hospitality yet — the invitations go out to whoever sails near the island, and the boy from Foosha Village has not left port.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Crews stop reporting around his waters, and the vanishings are logged as storms and sea-kings. No Marine has connected the island's famous hospitality to its empty guest lists.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "Baron Omatsuri alone, and the thing he keeps.",
+  "reputation": "A name known locally and nowhere else.",
+  "description": "In the film Baron Omatsuri and the Secret Island, a resort island in the Grand Line run by Baron Omatsuri. He invites passing pirates to his trials, which slowly turn crews against each other. Omatsuri once lost his whole crew and now serves the Lily Carnation, a flower that feeds on grief and keeps the dead alive in its power.",
+  "threatLevel": "Escalating",
+  "currentGoals": [],
+  "threat_level": "Escalating",
+  "whatTheyKnow": "",
+  "authoring_notes": "",
+  "outsider_posture": "Unaware. An outside crew has not crossed them.",
+  "publicReputation": "A name known locally and nowhere else.",
+  "posture_to_player": "Unaware. The party has not crossed them.",
+  "formation_condition": "",
+  "leadershipStructure": "Baron Omatsuri alone, and the thing he keeps.",
+  "resource_beri": 400000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "019fb3a7-d575-77a2-a0f8-e4d51272824c",
+        "fileTypeSlug": "equipment",
+        "slug": "cutlass"
+      },
+      "quantity": 3
+    },
+    {
+      "item": {
+        "referenceId": "019f0e41-c305-7454-9e30-fd84789e545f",
+        "fileTypeSlug": "equipment",
+        "slug": "flintlock-pistol"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "referenceId": "019f0e41-cf89-7924-b123-3558aef0a489",
+        "fileTypeSlug": "equipment",
+        "slug": "lead-balls-pouch"
+      },
+      "quantity": 3
+    },
+    {
+      "item": {
+        "referenceId": "019f0cd1-bd15-7584-8866-4a7d2d11b49f",
+        "fileTypeSlug": "equipment",
+        "slug": "rum-bottles-6"
+      },
+      "quantity": 2
+    }
+  ]
+}

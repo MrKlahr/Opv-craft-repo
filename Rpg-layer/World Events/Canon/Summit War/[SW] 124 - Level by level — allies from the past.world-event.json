@@ -1,0 +1,93 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-d390-7578-9c08-161a5f260ee3",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 124 - Level by level — allies from the past",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b4f08210-2751-451d-beb7-0b0fce5bf012"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": null,
+  "authority": "canon",
+  "start_day": 124,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Luffy descends through Crimson Hell, Wild Beast Hell, Starvation Hell, Blazing Hell, and Frozen Hell. Old enemies become allies: Buggy (buggy), Mr. 3 / Galdino (galdino), Mr. 2 Bon Clay (bon-clay). Forces: monkey-d-luffy, buggy, galdino, bon-clay.",
+  "predecessor": {
+    "slug": "sw-124-infiltration-of-impel-down",
+    "referenceId": "019f8b7c-d388-7a9c-aeda-e54fb9161d5b",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Luffy descends through Crimson Hell, Wild Beast Hell, Starvation Hell, Blazing Hell, and Frozen Hell. Old enemies become allies: Buggy (buggy), Mr. 3 / Galdino (galdino), Mr. 2 Bon Clay (bon-clay). Forces: monkey-d-luffy, buggy, galdino, bon-clay.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 124,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Luffy descends through Crimson Hell, Wild Beast Hell, Starvation Hell, Blazing Hell, and Frozen Hell.",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "buggy",
+        "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+        "fileTypeSlug": "character"
+      },
+      "to": "Impel Down"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "bon-clay",
+        "referenceId": "019f33b0-352e-7a20-86ce-453f2fab7943",
+        "fileTypeSlug": "character"
+      },
+      "to": "Impel Down"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "sw-124-infiltration-of-impel-down",
+      "referenceId": "019f8b7c-d388-7a9c-aeda-e54fb9161d5b",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "bon-clay",
+      "referenceId": "019f33b0-352e-7a20-86ce-453f2fab7943",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "buggy",
+      "referenceId": "019efb5f-bd43-71dc-bf7b-51275a2a0779",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "mr-3",
+      "referenceId": "019f33b0-5143-7910-a49a-9b3bfd730873",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "impel-down-jailers",
+      "referenceId": "59a38b35-a532-5973-8605-02291ab3c211",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

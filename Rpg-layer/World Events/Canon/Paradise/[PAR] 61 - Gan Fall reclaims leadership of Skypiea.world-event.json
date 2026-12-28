@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-f48b-77ac-90eb-59917c11666a",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 61 - Gan Fall reclaims leadership of Skypiea",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a536eb0d-128b-4190-9ea6-7204f8a38678"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": {
+    "slug": "angel-island",
+    "referenceId": "019f4e07-d0de-78ac-8f6b-7d660a008e6b",
+    "fileTypeSlug": "location"
+  },
+  "requires": [
+    {
+      "slug": "par-61-enel-defeated",
+      "referenceId": "019f8b7c-f494-78f4-8a0f-3066c45a1e77",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "authority": "canon",
+  "start_day": 61,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): After years of exile, the former God resumed leadership. Enel's reign of terror ended. Skypieans lit drift-lanterns without fear for the first time in anyone's memory.",
+  "description": "Canon: After years of exile, the former God resumed leadership.",
+  "predecessor": {
+    "slug": "par-61-enel-defeated",
+    "referenceId": "019f8b7c-f494-78f4-8a0f-3066c45a1e77",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): After years of exile, the former God resumed leadership. Enel's reign of terror ended. Skypieans lit drift-lanterns without fear for the first time in anyone's memory.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 61,
+  "requires_people": [
+    {
+      "slug": "gan-fall",
+      "referenceId": "019f4e0a-0125-7880-9006-2473cbe6013c",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "cast": [
+    {
+      "slug": "gan-fall",
+      "referenceId": "019f4e0a-0125-7880-9006-2473cbe6013c",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "skypiea-citizens",
+      "referenceId": "019f4e09-4a9c-7988-b2d4-8fe8fa7dec1e",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "gods-army",
+      "referenceId": "019f4e08-da7d-7b28-80d1-741de68f4b3f",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

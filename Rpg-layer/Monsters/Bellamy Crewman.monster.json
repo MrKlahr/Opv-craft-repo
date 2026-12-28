@@ -1,0 +1,98 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-2828f9244887"
+  },
+  "name": "Bellamy Crewman",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1b1be7e7-c5a9-4eb3-8863-1661f51ecf32"
+  },
+  "level": 5,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Bullies the outnumbered and scatters the moment the fight is even. Fights dirty and without discipline.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 5,
+    "mind": 3,
+    "spirit": 4,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "bellamy-crewman-bar-brawl-bottle-smash",
+        "referenceId": "01a1f047-603f-77a8-a5cd-71401b80609e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A Mock Town thug who thinks dreamers are the joke and says so loudly, usually in a bar, usually before a fight he starts.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "members": [
+    {
+      "npc": {
+        "slug": "mani",
+        "referenceId": "01a2367e-74fe-77fb-91ad-7f7d613e9cba",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Mani",
+      "note": "Bellamy Pirates combatant in a feathered shirt; mocks believers in sky islands and fights dirty."
+    },
+    {
+      "npc": {
+        "slug": "ross",
+        "referenceId": "01a2367e-7500-71a8-9cf6-9e5849a09715",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Ross",
+      "note": "Silent Bellamy Pirates swordsman under an ALLR cap; obeys Bellamy without question."
+    },
+    {
+      "npc": {
+        "slug": "rivers",
+        "referenceId": "01a2367e-7500-71a8-9cf6-7b1e521a45d6",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Rivers",
+      "note": "Bellamy Pirates gunner in a flap-eared hat; shoots rookies from range and runs when it turns hard."
+    }
+  ],
+  "home": [
+    {
+      "slug": "jaya",
+      "referenceId": "019ec254-ef6f-7d70-b11c-96ff91cd499d",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "mock-town",
+      "referenceId": "019f2346-fdfe-725c-b41d-f3d42f1ec943",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

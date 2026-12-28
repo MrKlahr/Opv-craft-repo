@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "01a1f047-6040-763c-9a16-2520c3cd11eb"
+  },
+  "key": "moyle-divine-squad-lance",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Moyle: Divine Squad Lance",
+  "owner": {
+    "slug": "moyle",
+    "referenceId": "01a1a89b-e14a-7ad0-b609-f19e61c79f10",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nA hit knocks the target Prone.\n\nHits everyone in a line of 3 spaces.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "knock-down",
+      "rank": 1
+    },
+    {
+      "key": "line-attack",
+      "rank": 1
+    }
+  ],
+  "core_power": 12,
+  "damage_type": "pierce",
+  "description": "Moyle lunges with his spear in the old Divine Squad style, years of chains not taking the drill out of him.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Moyle lunges with his spear in the old Divine Squad style, years of chains not taking the drill out of him.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- Hits everything in a 3-space line and knocks the target Prone.\n- A hit knocks the target Prone.\n- Hits everyone in a line of 3 spaces.\n",
+  "source_page": 80,
+  "requirements": "Moyle's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Personal Technique replacing Valor Melee Strike (18 Nov 2026). Same Technique level (16); Core Power paid for the effects.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/022c3f6d-da06-45ee-89a5-f0d965aa5da0"
+  }
+}

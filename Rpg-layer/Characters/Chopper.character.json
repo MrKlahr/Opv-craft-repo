@@ -1,0 +1,736 @@
+{
+  "$craft": {
+    "referenceId": "019f38f8-6e51-714c-b784-e4143a90a60c",
+    "metadata": {
+      "playable": true,
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hp": 355,
+  "name": "Chopper",
+  "race": {
+    "slug": "animal",
+    "referenceId": "01a18c2f-b21a-73e4-9b4d-0cf6e24c3979",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To become a doctor who can cure any disease — and to sail the seas with true friends who accept him.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "reckless-protector",
+        "referenceId": "01a1a1b7-2466-7520-826d-2e4ff185d486",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "His crewmates and patients — will push his body past its limits to save them"
+    },
+    {
+      "flaw": {
+        "slug": "feeble",
+        "referenceId": "a273c03f-1272-5390-b8f5-e865056db311",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "unthreatening",
+        "referenceId": "71d119db-4b10-53fb-ae2d-10a846b0be33",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Cannot accept a compliment — insists he isn't happy and does the idiot dance"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Brain Point (usual self)",
+      "trigger": "His everyday shape",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "walk-point",
+      "kind": "beast",
+      "name": "Walk Point",
+      "awakened": true,
+      "form_file": {
+        "slug": "walk-point-chopper",
+        "referenceId": "01a1e485-95d0-73fa-ba13-3426a8970ca6",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "heavy-point",
+      "kind": "hybrid",
+      "name": "Heavy Point",
+      "awakened": true,
+      "form_file": {
+        "slug": "heavy-point-chopper",
+        "referenceId": "01a1e485-9623-70f6-aab6-7758dde88bc2",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "guard-point",
+      "kind": "power",
+      "name": "Guard Point",
+      "awakened": true,
+      "form_file": {
+        "slug": "guard-point-chopper",
+        "referenceId": "01a1e485-9669-7283-bd5d-bbcf37a8f4d2",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "horn-point",
+      "kind": "power",
+      "name": "Horn Point",
+      "awakened": true,
+      "form_file": {
+        "slug": "horn-point-chopper",
+        "referenceId": "01a1f4c8-c4d7-7255-bbd1-c27937cdb67f",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "arm-point",
+      "kind": "power",
+      "name": "Arm Point",
+      "awakened": true,
+      "form_file": {
+        "slug": "arm-point-chopper",
+        "referenceId": "01a1f56e-0b25-77ab-bb39-53c262f71414",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "jumping-point",
+      "kind": "power",
+      "name": "Jumping Point",
+      "awakened": true,
+      "form_file": {
+        "slug": "jumping-point-chopper",
+        "referenceId": "01a1f56e-0b25-77ab-bb39-54ca99f56337",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "kung-fu-point",
+      "kind": "power",
+      "name": "Kung Fu Point",
+      "awakened": false,
+      "form_file": {
+        "slug": "kung-fu-point-chopper",
+        "referenceId": "01a1f4c8-c4d8-705d-9dc9-616e7e64e8a6",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "monster-point",
+      "kind": "power",
+      "name": "Monster Point",
+      "awakened": false,
+      "form_file": {
+        "slug": "monster-point-chopper",
+        "referenceId": "01a1e485-96a6-761c-9713-7cf560af1731",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "After the two years",
+      "awakened": false,
+      "form_file": {
+        "slug": "after-the-two-years-chopper",
+        "referenceId": "01a1e485-96f1-715a-b293-575c94a17000",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/50438f67-ec73-46ca-b3c5-7cfe204fb479",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.1
+    },
+    "variations": [
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/38cbbace-e37a-4ef3-a0ac-cf9dd3d2bf92"
+      },
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e1300124-c98c-445d-82ee-93ef696d0cdd"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5ec8de24-2020-410e-93e6-2839c8af04ee"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/339bef1f-7bda-4755-92da-519250a37f78"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/09bcedda-bc20-43d3-9622-2dd6d3775757"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/292088f5-2450-4432-8c7c-c2c8b16ec7c9"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d3740ff8-f8e0-4b47-a6e2-79a814058e6d"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/26668da6-764d-4f33-b95e-e851c4ce7b25"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c44c3df0-bfac-4ce4-8b84-5e8f01291178"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/50874a1b-a0bc-4e1b-8c8f-cfefedc6beb9"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0df41929-185e-41d2-bab9-0d9943d539f9"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d32108eb-b6dc-446d-8219-1ad3adb425b9"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/66fd1589-2e5d-4121-bbe0-45b62f34c8a4"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1de1d315-d8ce-460c-9860-9dceeea3097e"
+  },
+  "level": 11,
+  "notes": "",
+  "valor": 0,
+  "voice": "78a495fdbb39",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Healing"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "passive-healing",
+        "referenceId": "335899e2-72d7-5621-b957-7c94135cc9c5",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "stamina-recovery",
+        "referenceId": "8bf93c60-6c33-5bcd-af32-6b1815a14208",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fast-healing",
+        "referenceId": "8dd6bbc3-740f-51ee-85a2-ca85e92fe4b0",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "recovery",
+        "referenceId": "4ce35cc5-9fbc-5c71-ac8f-cdca4d66a02c",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "jump",
+        "referenceId": "d8aa47fb-b909-569a-a097-5d6175789d15",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "protect-ally",
+        "referenceId": "54fd9ad7-2455-5097-87ef-d2114ddd449c",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "field-medic",
+        "referenceId": "01a23352-256b-721a-a98b-18f126921305",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nullify",
+        "referenceId": "6919da97-1d78-54c8-9bef-4e5468081a59",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Advanced medicine",
+    "Herbal remedies",
+    "Surgery",
+    "Walk, Brain and Heavy Point transformations",
+    "Experiments with a self-made Rumble Ball"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 3000,
+    "currency": "Beri"
+  },
+  "epithet": "Cotton Candy Lover",
+  "profile": {
+    "origin": "Drum Island",
+    "aliases": [
+      "Tony Tony Chopper"
+    ],
+    "age_note": "15 (reindeer years)",
+    "heightCm": 90,
+    "weightKg": 30,
+    "birth_year": 1510
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "hito-hito-no-mi-human-human-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-36492e7cf772",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 140,
+  "equipped": {
+    "worn": {
+      "slug": "physicians-apron",
+      "referenceId": "019fb390-3eeb-77dc-a9af-ee7dac2b8036",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": null
+  },
+  "keywords": [
+    "doctor",
+    "reindeer",
+    "devil-fruit-user",
+    "zoan",
+    "drum-island",
+    "reindeer (hito hito no mi — human-human fruit)"
+  ],
+  "npc_type": "normal",
+  "crew_role": [
+    "Doctor"
+  ],
+  "inventory": [
+    {
+      "item": {
+        "slug": "rumble-ball",
+        "referenceId": "019f38fb-68c2-7ed4-becf-cf742eb04b67",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 3
+    },
+    {
+      "key": "019f38fb-70cb-7d0c-8e2b-b61c9785889a-copy-1",
+      "item": {
+        "slug": "choppers-medical-satchel",
+        "referenceId": "019f38fb-70cb-7d0c-8e2b-b61c9785889a",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "key": "019f38fb-70cb-7d0c-8e2b-b61c9785889a-copy-2",
+      "item": {
+        "slug": "choppers-medical-satchel",
+        "referenceId": "019f38fb-70cb-7d0c-8e2b-b61c9785889a",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "physicians-apron",
+        "referenceId": "019fb390-3eeb-77dc-a9af-ee7dac2b8036",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Assists Dr. Kureha in the castle on Drum Island, grinding powders and memorizing her pharmacology while pretending he is not lonely.",
+  "appearance": "Small and fuzzy with a blue nose in his natural hybrid form. Has large, expressive eyes, tiny antlers, and wears a pink top hat. Can transform into Walk Point (a full reindeer), Brain Point (small hybrid), Heavy Point (human-like giant form), and — with a Rumble Ball — several other specialized forms. Carries a medical bag at all times.",
+  "attributes": {
+    "guts": 9,
+    "mind": 18,
+    "spirit": 13,
+    "agility": 6,
+    "strength": 9
+  },
+  "background": "Born a reindeer with a blue nose, Chopper was rejected by his herd. He ate the Hito Hito no Mi and gained human intelligence — but when he tried to join human society, they saw him as a monster and shot at him. Dr. Hiluluk, a quack doctor, was the first person to show him kindness. Hiluluk taught Chopper his dream — that a doctor can cure any disease, and that the sakura cherry blossoms would one day bloom on Drum Island as proof. When Hiluluk died, Chopper begged Dr. Kureha to train him. She did, and he's been her assistant ever since — a reindeer who became a doctor, waiting for someone to see him as neither monster nor animal, but friend.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "walk-point-cloven-rush",
+        "referenceId": "019f38fb-5d99-7940-9c6d-6af6b18576a7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "heavy-point-kokutei-roseo",
+        "referenceId": "019f38fb-43d1-7614-84b4-a046852c18a5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "rumble-ball-guard-point",
+        "referenceId": "019f548b-a556-7d54-b49f-02721f87ced9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "doctors-treatment",
+        "referenceId": "019f38fb-5481-7838-bd8d-39b34c17ec46",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "chopper-heavy-gong",
+        "fileTypeSlug": "technique",
+        "referenceId": "01a25aa8-1133-737a-ae04-5007ad9896f4"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "horn-point-antler-rush",
+        "referenceId": "019f3eb6-cdc7-7f1c-b9c5-f70d73d71be1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brain-point-scope",
+        "referenceId": "019f38fb-48f6-7a90-9306-ca817d71a566",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "chopper-arm-point-kokutei-cross",
+        "referenceId": "01a1eb5b-aaf0-73cf-87ed-84e566b4513d",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "chopper-kokutei-roseo-metel",
+        "fileTypeSlug": "technique",
+        "referenceId": "01a25aa8-1133-737a-ae04-579665202fe5"
+      },
+      "core_power": 12,
+      "ultimate_slot": 2
+    }
+  ],
+  "active_form": "base",
+  "description": "A blue-nosed reindeer who ate the Human-Human Fruit and became something unique — not fully reindeer, not fully human, but a monster in the eyes of both. Trained as a doctor by Dr. Kureha and carrying the dream of Dr. Hiluluk, Chopper is compassionate, brilliant, and desperately lonely. He dreams of becoming a doctor who can cure any disease and sail the seas with friends who accept him for who he is.",
+  "factionTies": [],
+  "image_brief": {
+    "portrait_prompt": "Tony Tony Chopper from One Piece: small fuzzy reindeer-human hybrid with a blue nose, large expressive eyes, tiny antlers, and a pink top hat. Carries a medical bag. Cute, earnest expression. Anime style."
+  },
+  "personality": "Shy, earnest, and easily flattered. Chopper hides behind obstacles with his body fully visible when meeting new people. He can't take compliments without doing an awkward dance while insisting it doesn't make him happy. Beneath the childish exterior, he's a brilliant doctor with deep emotional wounds from being rejected by both reindeer and humans. He's fiercely loyal to anyone who treats him as a friend and will literally break his own body to protect them.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "crew",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "A quack doctor and the reindeer nobody else would touch",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "hiluluk",
+        "referenceId": "01a236bf-f44a-715a-8ba4-c2c315ccffd8",
+        "fileTypeSlug": "npc"
+      },
+      "status": "ended",
+      "current": "Chopper learned medicine because that man was a doctor, and has never questioned whether it was a good reason.",
+      "history": [
+        "He took in a blue-nosed reindeer that had been driven out by its herd and shot at by humans, called him a patient, and gave him a name."
+      ],
+      "respect": 5,
+      "affection": 5,
+      "obligation": 5,
+      "name": "Hiluluk"
+    },
+    {
+      "bond": "The doctor who finished what the quack started",
+      "fear": 3,
+      "trust": 4,
+      "person": {
+        "slug": "kureha",
+        "referenceId": "019f38f8-3873-7818-a6f8-16f1967fd279",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Chopper is frightened of her and would not be anywhere else.",
+      "history": [
+        "She took the reindeer on after Hiluluk and taught him actual medicine, on the theory that somebody had to."
+      ],
+      "respect": 5,
+      "affection": 4,
+      "obligation": 4,
+      "name": "Kureha"
+    }
+  ],
+  "speech_manner": "High-pitched, earnest and easily flustered. Terrible at hiding his feelings — he does an awkward flailing dance when complimented while insisting he is not happy. He calls Kureha “Doctorine” and Hiluluk “Doctor.”",
+  "condition_note": "Healthy, well-fed, and desperately lonely.",
+  "conversion_notes": "",
+  "dream_milestones": [
+    {
+      "key": "learn-from-a-master-doctor",
+      "done": false,
+      "step": "Learn medicine from a master doctor"
+    },
+    {
+      "key": "cure-the-incurable",
+      "done": false,
+      "step": "Cure an illness others called hopeless"
+    },
+    {
+      "key": "become-a-cure-for-anything",
+      "done": false,
+      "step": "Become a doctor who can cure any disease"
+    }
+  ],
+  "equipment_effect": {
+    "source_key": "019fb390-3eeb-77dc-a9af-ee7dac2b8036",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "physicians-apron",
+      "referenceId": "019fb390-3eeb-77dc-a9af-ee7dac2b8036",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "proficiency",
+          "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": "Healing"
+      }
+    ],
+    "technique_grants": []
+  },
+  "secondaryFaction": {
+    "slug": "straw-hat-pirates",
+    "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+    "fileTypeSlug": "faction"
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "hito-hito-no-mi-human-human-fruit",
+        "referenceId": "019f9ec3-2370-75c8-a4c4-36492e7cf772",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 11: tier 2), 3 Dec 2026. Raised to 3: own form opens there."
+    }
+  ],
+  "own_kit": [
+    {
+      "kind": "skill",
+      "key": "passive-healing",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "taken-for-a-pet",
+        "referenceId": "01a2b82a-5bcf-7641-b628-f7ad5ae45166",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "size-up",
+        "referenceId": "438f280c-e835-5ca4-ba7c-713b765b5902",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "veelia.38"
+  }
+}

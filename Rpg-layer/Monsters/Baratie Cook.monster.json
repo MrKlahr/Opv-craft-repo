@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019fb4ec-3a68-718b-b25c-e91b0cad6969"
+  },
+  "name": "Baratie Cook",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/64fdb1bd-bc1c-49f0-8976-efecf05682a2"
+  },
+  "level": 4,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights in the doorway and never leaves the boat. Defends the kitchen and the dining room; will not pursue onto open water. Coordinates without being told — these men have repelled boarders together for years.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 4,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 4,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "baratie-cook-clean-sweep-cleaver",
+        "referenceId": "01a1f047-603f-77a8-a5cd-3fb36de83908",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A cook of the Baratie, in apron and whites, holding a cleaver the way somebody holds a cleaver when they have done this before.",
+  "disposition": "neutral",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "home": [
+    {
+      "slug": "baratie",
+      "referenceId": "01a19be5-a8e5-7304-9e76-0a6232babd61",
+      "fileTypeSlug": "ship"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "b981555a-4ecc-59e9-8f70-a14b267c49b1"
+  },
+  "key": "lily-carnation-root-snare",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Lily Carnation - Root Snare",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/34fb97ef-fa7a-458d-b186-6dec2a294893"
+  },
+  "effect": "Support Action. Weaken Core Power 4 + Ranged Technique 2 (+2) + Immobilizing Strike (+3) gives Technique level 9 and a cost of 1 + 9 = 10 Stamina, with no Limits. Target one visible enemy within 4 spaces of an occupied square. Roll d10 + Muscle against the target's matching or permitted substituted Active Attribute, including the printed substitution penalties. On success, grant Impaired Evasion 1, a 4-SP Flaw package within the 4-Core-Power budget, and apply Immobilized. Impaired Evasion gives -1 to Defense rolls until the end of Lily's turn two own turns after activation; it obeys normal Weaken replacement and mutual-overwrite rules. Immobilized is a separate printed condition that the target can end with a Move Action. Neither effect creates a free extra vine attack, relationship-tier bonus, action denial beyond the stated condition, or automatic capture.\n\nUse the acting participant's learned Core Power and current purchased effects. Spend the activation cost once, including a miss; keep all ongoing effects and expenditures on that participant, not the shared definition. Ordinary opposed ties favor the aggressor.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "description": "Fine roots rise behind the target's heels while a thicker vine closes across their path. A captive can tear free, but doing so gives the plant a moment to arrange its next attack.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "impaired-evasion",
+        "referenceId": "562456e0-4aa0-554d-82b0-7338f6fbf290",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** Roots rise behind a single enemy and a thicker vine slams across their path, tangling them in place.\n\n**How to use it:** Spend a Support action and 10 Stamina.\n\n**The details:**\n- Target one visible enemy within 4 squares.\n- Roll d10 + Muscle vs. their defense. On success the target gets Impaired Evasion 1 (−1 to their Defense rolls) until the end of your turn two turns from now, plus the Immobilized condition.\n- The target can end Immobilized by spending a Move action.\n\n**Good to know:** A captive can tear free with a Move action — but that gives the plant a moment to set up its next attack. Effects obey the normal Weaken rules and don't stack with similar ones. Boss move, named body required.",
+  "source_page": 81,
+  "requirements": "Requires the specific named boss body and this personally learned Technique. A Source, narrative description or visible appendage does not grant an extra activation.",
+  "skill_grants": [],
+  "minimum_level": 13,
+  "adaptation_notes": "Authored One Piece boss adaptation using printed Valor V4.2 Cores, Modifiers and Limits, not an official named-monster statistic. Apply the complete Master NPC package and the project's declared interpretation of Master Attack.",
+  "minimum_core_power": 4
+}

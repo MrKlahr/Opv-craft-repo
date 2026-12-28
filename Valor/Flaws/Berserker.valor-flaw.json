@@ -1,0 +1,57 @@
+{
+  "$craft": {
+    "referenceId": "18dad377-5b39-58ab-a117-278099d35d70"
+  },
+  "key": "berserker",
+  "name": "Berserker",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/cb1d8c4c-db91-4b65-b6eb-a016ee715b0a"
+  },
+  "action": "",
+  "effect": "Whenever you drop into Critical Health, you enter a rage. During the rage, if you move, every space of movement must take you closer to at least one enemy if possible. If at all possible, you must use a Damage Core Technique every turn while raging, even if this means attacking an ally. If you are healed to the point that you are no longer in Critical Health, the effect ends.",
+  "season": 1,
+  "special": "While Berserk, rolls to attack are made at +1, rolls to defend are made at -2, all Attack scores are increased by 10, and Defense and Resistance are reduced by 10.",
+  "category": "flaw",
+  "level_up": "",
+  "description": "As your Health decreases, you throw yourself into battle with reckless abandon, attacking your foes with all your might.",
+  "plain_words": "**What it means:** When you're badly hurt, you lose your temper and stop fighting smart.\n\n**When it kicks in:** As soon as your Health drops into the danger zone (\"Critical Health\" — roughly the last 40% of your Health bar).\n\n**While you're raging:**\n- If you move, you have to move *toward* an enemy.\n- Every turn you must use a damaging attack if you can — even if the only one in reach is a friend.\n- You hit harder (+10 damage on your attacks) and roll +1 to hit.\n- But you're easier to hurt: you take 10 more damage from hits, and you roll −2 when trying to dodge or block.\n\n**How it ends:** Someone heals you back above the danger zone.\n\n**Why take it:** Flaws give you extra points to spend on your character. This one is worth 5 bonus points.",
+  "in_play": "At Critical Health you rage: your turns play themselves against the closest foe.",
+  "progression": "Fixed",
+  "source_page": 35,
+  "availability": "purchasable",
+  "initial_cost": 5,
+  "upgrade_cost": 0,
+  "prerequisites": "",
+  "stat_adjustments": [],
+  "triggers": [
+    {
+      "when": "critical",
+      "does": "attack_roll",
+      "amount": 1
+    },
+    {
+      "when": "critical",
+      "does": "attack_score",
+      "amount": 10
+    },
+    {
+      "when": "critical",
+      "does": "defense_roll",
+      "amount": -2
+    },
+    {
+      "when": "critical",
+      "does": "defense_score",
+      "amount": -10
+    },
+    {
+      "when": "critical",
+      "does": "resistance_score",
+      "amount": -10
+    },
+    {
+      "when": "critical",
+      "does": "berserk"
+    }
+  ]
+}

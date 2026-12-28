@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-2d2e-7490-8239-db0a06176639"
+  },
+  "key": "streusen-founders-full-course-feast",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Streusen: Founder's Full-Course Feast",
+  "owner": {
+    "slug": "streusen",
+    "referenceId": "019fae94-624e-70ef-89e8-02c9290eca65",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Intellect against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Mind + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nWhirlwind: attacks every enemy in the user's Zone of Control.\n\nBlast: radius 3 around the target point; allies in the area are hit too, the user is not.\n\nDestruction: objects lose 6 extra durability.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "kuku-kuku-no-mi-cook-cook-fruit",
+      "referenceId": "019fae94-624e-70ef-89e8-18666921b17f",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "whirlwind-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 3
+    },
+    {
+      "key": "destruction",
+      "rank": 3
+    }
+  ],
+  "core_power": 18,
+  "damage_type": "slash",
+  "description": "Everything around him is diced, baked and served in one breath.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) Huge slashing attack all around him that wrecks terrain.\n\n**How to use it:** Spend your Attack for the turn and 50 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Intellect (Mind); each target rolls to defend. Match or beat them to hit.\n- Damage: 168 + your Mind attack score, minus each target's Resistance.\n- Whirlwind: attacks every enemy in the user's Zone of Control.\n- Blast: radius 3 around the target point; allies in the area are hit too, the user is not.\n- Destruction: objects lose 6 extra durability.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 18.",
+  "source_page": 94,
+  "requirements": "Streusen must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/bdc6e786-3a88-4ab7-afd3-657ed160f179"
+  }
+}

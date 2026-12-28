@@ -1,0 +1,166 @@
+{
+  "$craft": {
+    "referenceId": "01a236bf-f44a-715a-8ba4-619891292e73"
+  },
+  "haki": false,
+  "home": [
+    {
+      "slug": "gran-tesoro",
+      "referenceId": "01a19c70-12c2-7920-9f78-a96f0fe28b0b",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "name": "Long Long Pirates",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "goes after whoever carries the loot"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/71b8744c-5d68-4b92-bdaf-88fa441f93df",
+    "generation": {
+      "prompt": "A long-armed pirate mid-swing with an absurdly long polearm, a greedy giant behind him hefting a club longer than a ship, plundered treasure scattered underfoot.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.783Z",
+      "finishedAt": "2026-12-11T10:42:05.378Z"
+    }
+  },
+  "level": 6,
+  "notes": "Named group of 4: Baron, Narcy, Morkin and Nypers. Each has a row in Members with a note and their NPC file. The GM picks which member it is; use one or a few, and promote one to a Character only if the story needs them alone.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    }
+  ],
+  "members": [
+    {
+      "npc": {
+        "slug": "baron",
+        "referenceId": "01a2367e-74fc-7509-bb12-d331f9e3e286",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Baron",
+      "note": "Huge debt collector in X-shaped armour; spiked brass knuckles."
+    },
+    {
+      "npc": {
+        "slug": "narcy",
+        "referenceId": "01a2367e-7500-71a8-9cf5-64de573ffc96",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Narcy",
+      "note": "Long-handled sword; flying cuts."
+    },
+    {
+      "npc": {
+        "slug": "morkin",
+        "referenceId": "01a2367e-7500-71a8-9cf5-110ded88048f",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Morkin",
+      "note": "White monkey with huge claw weapons."
+    },
+    {
+      "npc": {
+        "slug": "nypers",
+        "referenceId": "01a2367e-7500-71a8-9cf5-a1bd7c21d7e8",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Nypers",
+      "note": "Sniper with a very long rifle, standing on a partner under a cloak."
+    }
+  ],
+  "behavior": "Greedy. They fight for loot, gang up on whoever carries it and back off from a fighter who out-skills them.",
+  "keywords": [
+    "long-long-pirates",
+    "pirate",
+    "film"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 9,
+    "mind": 2,
+    "spirit": 5,
+    "agility": 12,
+    "strength": 12
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "long-long-pirates-long-reach",
+        "referenceId": "01a236bf-f44b-7084-a878-81b06470145e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "long-long-pirates-flying-cut",
+        "referenceId": "01a236bf-f44b-7084-a878-79320e487a80",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "long-long-pirates-greedy-grab",
+        "referenceId": "01a236bf-f44b-7084-a878-7c9b6d88ff20",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Captain Long Long's crew of greedy giants and long-armed oddities, each with a weapon longer than it should be.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Fighting-NPC block made on 2 Dec 2026 (briefs/fighting-npcs-plan.md). Shared soldier stat block at level 6: attributes 40/40, Skill Points 29/29, Technique Points 17/17.",
+  "weapon_damage_type": "slash"
+}

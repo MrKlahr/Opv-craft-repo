@@ -1,0 +1,64 @@
+{
+  "$craft": {
+    "referenceId": "019fbd8f-ec40-77c2-86e0-5d2ef24290fd"
+  },
+  "name": "Trump Pirate",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f57c7217-dc2d-400e-a2c8-0c85c5f9bf31"
+  },
+  "level": 4,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "THEY FIGHT AS A COMMANDED UNIT, WHICH IS THE WHOLE DIFFERENCE. While a Trump Sibling is on the field, they hold formation, focus one target and do not rout. With no Sibling present they are ordinary mooks. So the fight is really about reaching the lieutenant, and a party that works that out has beaten the encounter rather than merely survived it.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 6,
+    "mind": 3,
+    "spirit": 3,
+    "agility": 5,
+    "strength": 8
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "trump-pirate-full-house-rush",
+        "referenceId": "01a1f047-6040-763c-9a17-78642ad1349e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "Rank-and-file of an East Blue crew organised under the Trump Siblings — themed lieutenants who each command a piece of it, all of them under Bear King. The theming goes all the way down: even the men holding the rope have a suit and a number.",
+  "disposition": "Disciplined by movie-pirate standards, because there is a command structure above them and it is enforced. They take orders from whichever Sibling is present and get noticeably worse when none is. They will take prisoners, which makes them more dangerous to a party than a crew that simply kills.",
+  "default_count": 6,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "clockwork-island",
+      "referenceId": "019fb909-2d6e-71dd-aa3b-002090ec06bc",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

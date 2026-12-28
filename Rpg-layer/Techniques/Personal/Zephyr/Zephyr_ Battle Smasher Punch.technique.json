@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4f-408f-778e-a489-437c9b7ef0fe"
+  },
+  "key": "zephyr-battle-smasher-punch",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Zephyr: Battle Smasher Punch",
+  "owner": {
+    "slug": "zephyr",
+    "referenceId": "019fb900-4958-722c-abfb-0715efdd093e",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nAccurate: +2 to attack rolls.\n\nKnock Down: each target hit becomes Prone.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    },
+    {
+      "key": "knock-down",
+      "rank": 1
+    }
+  ],
+  "core_power": 13,
+  "damage_type": "crush",
+  "description": "The Seastone arm comes down on the target with a former admiral's full weight.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A sure punch that knocks the target down.\n\n**How to use it:** Spend your Attack for the turn and 30 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Aura (Spirit); each target rolls to defend. Match or beat them to hit.\n- Damage: 128 + your Spirit attack score, minus each target's Resistance.\n- Accurate: +2 to attack rolls.\n- Knock Down: each target hit becomes Prone.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 13.",
+  "source_page": 94,
+  "requirements": "Zephyr must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 10,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers. 18 Nov 2026 review: Knock Down set to rank 1 (it gives one Prone); Core Power +3 keeps the same Technique level.",
+  "minimum_core_power": 1
+}

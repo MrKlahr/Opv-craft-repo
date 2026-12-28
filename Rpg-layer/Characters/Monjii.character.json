@@ -1,0 +1,588 @@
+{
+  "$craft": {
+    "referenceId": "019fb334-7423-753b-8678-0df3fe366867"
+  },
+  "hp": 350,
+  "name": "Monjii",
+  "race": {
+    "slug": "mink",
+    "referenceId": "01a18c2b-387b-721c-9fb1-9ce6ae62d882",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To die with the stores full.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Secret hoarding — conceals the true state of the stores and will not reveal reserves even under pressure"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "sulong",
+      "kind": "power",
+      "name": "Sulong",
+      "awakened": true,
+      "form_file": {
+        "slug": "sulong-monjii",
+        "referenceId": "01a20ad1-5a12-760e-9ed7-be1e706246dd",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/86cb938e-bb56-45b5-ad69-e018fd8638ba",
+    "focalPoint": {
+      "x": 0.4630460365204404,
+      "y": 0.15808042609122724
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/df6b9ed3-9369-4531-a6d7-0b2c283a1510"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/259a8cb6-782b-4828-a5c9-f890350a0bbe"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b530b39c-b9e7-4a5c-b92d-d79fd7872830"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9dde1680-e159-4805-8504-0ea349177c13"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f3dbd55e-0731-4262-96e9-47d0d8edef63"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b0a11f69-da30-4191-92f2-795ac20a6ed7"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f5c20519-7e23-4895-ba2b-7b8bbb692fb7"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4308e550-a2c6-4518-bb5b-00525eae469b"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e660ca02-9aab-405b-a97e-ea1b10ec656a"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1782aebb-11cd-4ce9-b356-b5cfab0caabe"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/387dd5d4-0098-4277-bbde-05ccaa3b85ee"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/898d7875-5e3c-4c32-ba44-628c6fccfa53"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/5664020c-8528-4977-b395-58f3965e973c"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/abbae644-c927-4b09-adee-67c0a43d5334"
+  },
+  "level": 12,
+  "notes": "",
+  "valor": 0,
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "darksight",
+        "referenceId": "c094d7e7-2309-50e5-931c-7e0a80c8eea1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Natural-born warrior who can use Electro",
+    "Keeps his strength and speed despite his age",
+    "Remembers what everyone owes"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 0,
+    "currency": "Beri"
+  },
+  "epithet": "The Old Warrior",
+  "profile": {
+    "origin": "Mokomo Dukedom, Zou",
+    "heightCm": 190,
+    "weightKg": 85,
+    "birth_year": 1451
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "mink-tribe-electro-sulong",
+      "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 152,
+  "equipped": {
+    "worn": {
+      "slug": "guardians-coat",
+      "referenceId": "019fc4b7-2d51-7e88-b3a4-6f019cd47a35",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "quarterstaff",
+      "referenceId": "019fb3a7-d575-77a2-a0f8-fc1b04104a84",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "keywords": [
+    "mink",
+    "zou",
+    "mokomo-dukedom",
+    "monkey-mink",
+    "elder"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "quarterstaff",
+        "referenceId": "019fb3a7-d575-77a2-a0f8-fc1b04104a84",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "guardians-coat",
+        "referenceId": "019fc4b7-2d51-7e88-b3a4-6f019cd47a35",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "slug": "dukedom-coat",
+        "referenceId": "019fc4c9-a71e-7f36-8b52-4d80e1a6b997",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 2
+    },
+    {
+      "item": {
+        "slug": "musketeers-coat",
+        "referenceId": "019fb390-3eeb-77dc-a9af-eaebf5475a1a",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "nyaban-claw-gloves",
+        "referenceId": "019f1420-1ae1-770c-9142-e3d4e0a30918",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "cat-claws",
+        "referenceId": "019fb21f-83cf-721e-844d-79403f8097a3",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Tallying the shell's stores on his board and arguing with the kitchen about next month's rations.",
+  "appearance": "A small, wizened monkey mink with white fur around the face, always carrying a tally board he does not actually need to consult.",
+  "attributes": {
+    "guts": 8,
+    "mind": 19,
+    "spirit": 16,
+    "agility": 10,
+    "strength": 5
+  },
+  "background": "Zou is a country on the back of an animal, and everything it has must come up the leg or be grown on the shell. Monjii has counted all of it for fifty years. If Mokomo eats through a siege, it is because he started saving three months before anyone told him there would be one. He has quietly under-reported the stores to both Dukes for years, in the belief that a ruler who knows the true number will spend it.",
+  "conditions": [],
+  "experience": 600,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "electro-strike",
+        "referenceId": "019fb334-7423-753b-8677-d91cb5ca99f7",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 14,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "electro-surge",
+        "referenceId": "019fb334-7422-74ac-9b12-c1994f6f7f84",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "monjii-long-count-sweep",
+        "referenceId": "01a1f420-bf4e-7076-8e3a-9589b909ad95",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 13,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "monjii-pinned-to-the-ledger",
+        "referenceId": "01a1f420-bf4e-7076-8e3a-9ba1b3581eea",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 12,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "monjii-rationing-raps",
+        "referenceId": "01a1f420-bf4e-7076-8e3a-9c4cbcad0cbb",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "monjii-short-measure",
+        "referenceId": "01a1f420-bf4e-7076-8e3a-a006db1341f8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    }
+  ],
+  "description": "An aged monkey mink who has lost none of his speed — quick with Electro, quicker with an opinion, and the one voice on Zou that knows exactly what the country has.",
+  "factionTies": [
+    {
+      "slug": "mokomo-dukedom",
+      "referenceId": "019f8687-e4ed-7430-867c-087d02301718",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Sharp, gossipy, and completely unimpressed by rank. Remembers what everyone owes. Complains constantly and has never once let anyone go short.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "soldier",
+  "canon_status": "canon",
+  "relationships": [
+    {
+      "bond": "Two Guardians who between them use about forty words a night",
+      "fear": 0,
+      "trust": 4,
+      "person": {
+        "slug": "bariete",
+        "referenceId": "019fb334-7423-753b-8677-e7489638e668",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Monjii considers him the best result he ever got.",
+      "history": [
+        "A long apprenticeship conducted almost entirely without conversation."
+      ],
+      "respect": 4,
+      "affection": 3,
+      "obligation": 2,
+      "name": "Bariete"
+    },
+    {
+      "bond": "A master and the mink who was standing the watch before he was",
+      "fear": 0,
+      "trust": 4,
+      "person": {
+        "slug": "nekomamushi",
+        "referenceId": "019f9f64-e39f-7609-b7ad-5330c9f484f1",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Monjii has served the Whale Forest longer than its current master and has no interest in commanding it.",
+      "history": [
+        "Monjii held the night watch under the last arrangement and simply kept holding it under this one."
+      ],
+      "respect": 4,
+      "affection": 3,
+      "obligation": 5,
+      "name": "Nekomamushi"
+    },
+    {
+      "bond": "A captain and the old mink who trained half his watch",
+      "fear": 0,
+      "trust": 4,
+      "person": {
+        "slug": "pedro",
+        "referenceId": "019fb334-7423-753b-8678-1355b185994b",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Monjii thinks he carries too much of it alone and has said so twice.",
+      "history": [
+        "Monjii was on the watch when Pedro was given it and chose to make that easy rather than hard."
+      ],
+      "respect": 4,
+      "affection": 4,
+      "obligation": 2,
+      "name": "Pedro"
+    },
+    {
+      "bond": "An old Guardian and the young one who will not slow down",
+      "fear": 0,
+      "trust": 3,
+      "person": {
+        "slug": "roddy",
+        "referenceId": "019fb334-7423-753b-8678-15e46b1ce613",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Monjii has decided the boy will survive it and mostly stopped correcting.",
+      "history": [
+        "Monjii trained him and has spent the years since watching the training not entirely take."
+      ],
+      "respect": 2,
+      "affection": 3,
+      "obligation": 2,
+      "name": "Roddy"
+    }
+  ],
+  "speech_manner": "Sharp, gossipy and unimpressed by rank. Complains without pause and remembers aloud what everyone owes. Scolds like an elder who has seen it all.",
+  "condition_note": "Small, wizened and still fast; the tally board is more habit than need.",
+  "primaryFaction": {
+    "slug": "mokomo-dukedom",
+    "referenceId": "019f8687-e4ed-7430-867c-087d02301718",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fc4b7-2d51-7e88-b3a4-6f019cd47a35",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "guardians-coat",
+      "referenceId": "019fc4b7-2d51-7e88-b3a4-6f019cd47a35",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "proficiency",
+          "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": "Stealth"
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "mink-tribe-electro-sulong",
+        "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 12: tier 2), 3 Dec 2026."
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sulong",
+        "referenceId": "019fb334-7423-753b-8677-e34e3935f44e",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "discriminated",
+        "referenceId": "01a22944-0e0b-7337-b1fa-62df600a9d26",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "electro",
+        "referenceId": "01a18c67-df99-7ed0-aa5e-5a3f6a04011c",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "long-reach",
+        "referenceId": "41dc8cac-7b10-5b1e-82e2-ec9d874324d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sulong",
+        "referenceId": "01a18c67-b9a7-77c4-959d-0963e3789cdb",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "8nf830.27"
+  }
+}

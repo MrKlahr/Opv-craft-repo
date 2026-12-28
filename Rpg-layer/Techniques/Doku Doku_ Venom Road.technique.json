@@ -1,0 +1,40 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fc-6d79f8fe499f"
+  },
+  "key": "doku-doku-venom-road",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Doku Doku: Venom Road",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7a5acce3-efe3-46b0-98e1-7a29760ca5a3"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "doku-doku-no-mi-venom-venom-fruit",
+      "referenceId": "019fa4e3-a7a3-74b1-88fd-2447d0c2e078",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "poison",
+  "description": "A river of poison poured down a hallway, and the hallway stops being a way out.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You pour a river of poison down a corridor ahead of you, and suddenly that hallway stops being an escape route.\n\n**How to use it:** Spend your **Attack action** and 7 Stamina.\n\n**The details:**\n- Hits everything in a **line 4 squares** long from you. Friends in the line get hit too.\n- Roll d10 + Spirit; each target rolls to defend. Beat them and they're hit.\n- Damage: **35 + your Spirit attack score** (Core Power 4), minus their Resistance.\n\n**Good to know:** It covers a straight area, so position carefully. You pay Stamina even on a miss. Needs the Doku Doku no Mi (Venom-Venom Fruit).",
+  "source_page": 80,
+  "requirements": "Requires actual access to Doku Doku no Mi (Venom-Venom Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

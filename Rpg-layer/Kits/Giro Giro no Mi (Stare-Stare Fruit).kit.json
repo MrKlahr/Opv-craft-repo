@@ -1,0 +1,134 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fd-2b64c6c20f90",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Giro Giro no Mi (Stare-Stare Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/fde44818-a219-4e3d-bd38-a399b1b45e86"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "giro-giro-seeing-eye",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-75b4b9ae248f",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "giro-giro-mind-read",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-7258bfda9276",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "giro-giro-tear-blade",
+      "referenceId": "019fa4e3-a7a3-74b1-88fc-79ac9bbc3215",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Giro Giro no Mi (Stare-Stare Fruit) — Paramecia-type. The user sees through anything — walls, distance, and the inside of a person’s head. It reads thoughts and memories as easily as it reads a map, and it can weep blades.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The gaze is the sense the fruit runs on — darkness, dazzling light or a blindfold silences it.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Read the truth from a body that meant to lie — and act on it.",
+      "unlocks": "Skill Sure Strikes (Unblinking Eye)"
+    },
+    {
+      "tier": 3,
+      "earns": "See through an opponent's every move before they make it.",
+      "unlocks": "Skill X-Ray Vision"
+    },
+    {
+      "tier": 4,
+      "earns": "Cut down a fighter who thought distance and steel were enough.",
+      "unlocks": "Skill Deeper Power (Blades Cry True)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Giro Giro)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "piercing-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-de729e44d673",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Tear Blade"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Tear Blade"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sure-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e876efffe5a5",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Unblinking Eye",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "x-ray-vision",
+        "referenceId": "c58a2556-83c5-59e3-a494-749426159713",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Blades Cry True",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Giro Giro",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

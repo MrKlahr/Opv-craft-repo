@@ -1,0 +1,95 @@
+{
+  "$craft": {
+    "referenceId": "01a217e9-a5cb-7333-b2cd-b1b357652790"
+  },
+  "haki": false,
+  "home": [
+    {
+      "slug": "foosha-village",
+      "referenceId": "019ec2b2-bed6-7810-8ec2-b8ff1e9c99a0",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "name": "Lord of the Coast",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c09010f0-2cf4-4959-b00e-774174e4130c",
+    "generation": {
+      "prompt": "A colossal eel-like sea king rearing out of black water, jaws wide mid-lunge at the viewer, the small harbour lights of Foosha Village behind.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.790Z",
+      "finishedAt": "2026-12-11T10:41:59.895Z"
+    }
+  },
+  "level": 9,
+  "notes": "Canon beast added 26 Nov 2026. Create separate participant state per individual; never write encounter damage into this definition. Build copied from Cliff Crab.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "It takes swimmers and small boats near Foosha's shore. It backs off from a stare with real will behind it. It attacks one target and swallows what it catches.",
+  "keywords": [
+    "east-blue",
+    "dawn-island",
+    "foosha-village",
+    "sea-monster",
+    "sea-beast",
+    "unique"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 9,
+    "mind": 2,
+    "spirit": 3,
+    "agility": 4,
+    "strength": 9
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "savage-maul",
+        "referenceId": "019efb90-611d-73d4-8e9a-0245ea3b5413",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pounce-attack",
+        "referenceId": "019f141f-fc6c-7774-ac83-ffe9712fd2c8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "The great eel-like sea beast that rules the waters off Foosha Village. Ten years ago it took Shanks's left arm when he saved the boy Luffy.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Level by the pace table (island pace and rank), not an official One Piece ranking.",
+  "weapon_damage_type": "pierce"
+}

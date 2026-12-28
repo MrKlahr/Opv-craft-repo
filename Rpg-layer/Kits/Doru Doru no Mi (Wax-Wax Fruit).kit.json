@@ -1,0 +1,135 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec3-2370-75c8-a4c4-2256ad540f91",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Doru Doru no Mi (Wax-Wax Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/24670a47-2425-4da8-b51f-60700b515095"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "candle-wall",
+      "referenceId": "019f33b2-f990-70f0-a9f1-b3fe3faa0672",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "candle-lock",
+      "referenceId": "019f33b3-017b-7a4c-9e20-a2155d839f0c",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Doru Doru no Mi (Wax-Wax Fruit) — Paramecia-type. User can produce and control wax from their body. Wax is as hard as steel when hardened and can be shaped into any form — weapons, barriers, keys, decoys. Melts under extreme heat.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. Wax as hard as steel is only that hard while the user keeps it — and intense heat melts the mightiest fortress back to a puddle.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Lock a fighter's weapon to a wall with a key you shaped in the same breath.",
+      "unlocks": "Skill Practiced Flow (Waxy Reserves)"
+    },
+    {
+      "tier": 3,
+      "earns": "Raise a wax fortress, key or decoy that carries a whole plan to its end.",
+      "unlocks": "Skill Iron Defense"
+    },
+    {
+      "tier": 4,
+      "earns": "Set a wall of steel-hard wax between you and an army — and let it hold.",
+      "unlocks": "Skill Deeper Power (Steel Wax)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Doru Doru)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "hindering-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d50ebe3d3369",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Candle-Lock"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Candle-Lock"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Waxy Reserves",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Steel Wax",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Doru Doru",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "terrain-repair"
+  ],
+  "unlocks_cores": [
+    "barrier"
+  ]
+}

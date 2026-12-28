@@ -1,0 +1,2243 @@
+{
+  "fileTypeId": "01a18653-746f-7f08-bc47-d0e1f5ec1252",
+  "slug": "adventure",
+  "name": "Adventure",
+  "contentType": "json",
+  "designation": null,
+  "schemaHash": "0dca7aab-c767-9a88-62d3-5cb551e190ce",
+  "schema": {
+    "type": "object",
+    "required": [
+      "name",
+      "status",
+      "scale",
+      "canon_relation",
+      "premise"
+    ],
+    "properties": {
+      "name": {
+        "type": "string",
+        "title": "Name",
+        "minLength": 1
+      },
+      "tags": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Tags",
+        "default": [],
+        "description": "Lower-case search words for the index (build-index.py): phenomenon, filler, movie, the island. A thread is an Adventure with scale incident."
+      },
+      "hooks": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "hook": {
+              "type": "string",
+              "title": "Hook"
+            },
+            "source": {
+              "type": "string",
+              "title": "Source"
+            },
+            "available": {
+              "type": "boolean",
+              "title": "Available",
+              "description": "Whether the authored sign is currently available in live state. An available hook still needs a causal route to the PC; it never forces an encounter."
+            },
+            "availability_condition": {
+              "type": "string",
+              "description": "Concrete current cause and perception/access conditions required for this hook to be observable. available is true only when those conditions are established now, not merely because the hook is authored."
+            }
+          }
+        },
+        "title": "Hooks"
+      },
+      "image": {
+        "type": "object",
+        "title": "Image",
+        "format": "image",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "focalPoint": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              },
+              "y": {
+                "type": "number",
+                "maximum": 1,
+                "minimum": 0
+              }
+            }
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "error": {
+                "type": "string"
+              },
+              "prompt": {
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "generating",
+                  "success",
+                  "error"
+                ],
+                "type": "string"
+              },
+              "startedAt": {
+                "type": "string"
+              },
+              "finishedAt": {
+                "type": "string"
+              }
+            }
+          },
+          "overlayUrl": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "scale": {
+        "enum": [
+          "incident",
+          "adventure",
+          "major-adventure",
+          "saga-pressure"
+        ],
+        "type": "string",
+        "title": "Scale"
+      },
+      "truth": {
+        "type": "string",
+        "title": "Hidden truth",
+        "format": "textarea",
+        "description": "What is actually happening. This is GM truth, not player-facing exposition."
+      },
+      "actors": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "goal": {
+              "type": "string",
+              "title": "Goal"
+            },
+            "actor": {
+              "type": "string",
+              "reference": {
+                "targets": [
+                  {
+                    "fileTypeSlug": "character"
+                  },
+                  {
+                    "fileTypeSlug": "faction"
+                  },
+                  {
+                    "fileTypeSlug": "npc"
+                  }
+                ]
+              }
+            },
+            "knows": {
+              "type": "string",
+              "title": "What they know"
+            },
+            "limit": {
+              "type": "string",
+              "title": "Fear / limit"
+            },
+            "assumes": {
+              "type": "string",
+              "title": "What they assume"
+            },
+            "current_plan": {
+              "type": "string",
+              "title": "Current plan"
+            }
+          }
+        },
+        "title": "Actors"
+      },
+      "places": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "reference": {
+            "targets": [
+              {
+                "fileTypeSlug": "location"
+              },
+              {
+                "fileTypeSlug": "ship-compartment"
+              },
+              {
+                "fileTypeSlug": "ship"
+              }
+            ]
+          }
+        },
+        "title": "Places"
+      },
+      "status": {
+        "enum": [
+          "dormant",
+          "developing",
+          "exposed",
+          "engaged",
+          "changed",
+          "resolved",
+          "transformed",
+          "ignored"
+        ],
+        "type": "string",
+        "title": "Status",
+        "keyField": true
+      },
+      "premise": {
+        "type": "string",
+        "title": "Premise",
+        "format": "textarea",
+        "keyField": true
+      },
+      "purpose": {
+        "enum": [
+          "conflict",
+          "bond",
+          "discovery",
+          "respite",
+          "rivalry",
+          "mixed"
+        ],
+        "type": "string",
+        "title": "Adventure purpose"
+      },
+      "factions": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "faction"
+        },
+        "title": "Factions"
+      },
+      "gm_notes": {
+        "type": "string",
+        "title": "GM notes",
+        "format": "textarea"
+      },
+      "characters": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "reference": {
+            "targets": [
+              {
+                "fileTypeSlug": "character"
+              },
+              {
+                "fileTypeSlug": "npc"
+              }
+            ]
+          }
+        },
+        "title": "Characters"
+      },
+      "open_hooks": {
+        "type": "array",
+        "items": {
+          "type": "object"
+        },
+        "title": "Open leads",
+        "expression": "($self.hooks ?? []).filter(h => h.available == true)",
+        "description": "The hooks marked available, for the sheet's first screen."
+      },
+      "opened_day": {
+        "type": "integer",
+        "title": "Opened day",
+        "minimum": 1
+      },
+      "visibility": {
+        "enum": [
+          "hidden",
+          "rumoured",
+          "open"
+        ],
+        "type": "string",
+        "title": "Visibility",
+        "default": "hidden",
+        "description": "What the player can currently know about this situation; not whether it exists."
+      },
+      "description": {
+        "type": "string",
+        "title": "Description",
+        "format": "textarea"
+      },
+      "related_arc": {
+        "type": "string",
+        "title": "Related Arc",
+        "referencedFileTypeSlug": "arc"
+      },
+      "source_kind": {
+        "enum": [
+          "authored",
+          "migrated-redthread",
+          "migrated-arc",
+          "world-generated"
+        ],
+        "type": "string",
+        "title": "Source",
+        "default": "authored"
+      },
+      "canon_events": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "referencedFileTypeSlug": "world-event"
+        },
+        "title": "Canon events"
+      },
+      "consequences": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "title": "Consequences"
+      },
+      "developments": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "actor": {
+              "type": "string",
+              "reference": {
+                "targets": [
+                  {
+                    "fileTypeSlug": "character"
+                  },
+                  {
+                    "fileTypeSlug": "faction"
+                  },
+                  {
+                    "fileTypeSlug": "npc"
+                  }
+                ]
+              }
+            },
+            "action": {
+              "type": "string",
+              "title": "Then actor/world does"
+            },
+            "status": {
+              "enum": [
+                "prepared",
+                "occurred",
+                "invalidated"
+              ],
+              "type": "string"
+            },
+            "condition": {
+              "type": "string",
+              "title": "If"
+            },
+            "consequence": {
+              "type": "string",
+              "title": "Likely consequence"
+            }
+          }
+        },
+        "title": "Conditional developments"
+      },
+      "canon_relation": {
+        "enum": [
+          "original",
+          "canon",
+          "canon-adjacent",
+          "divergence-born"
+        ],
+        "type": "string",
+        "title": "Canon relation"
+      },
+      "last_changed_day": {
+        "type": "integer",
+        "title": "Last changed day",
+        "minimum": 1
+      },
+      "campaign_connection": {
+        "type": "string",
+        "title": "Connection to the campaign",
+        "format": "textarea",
+        "description": "The established goal, relationship, question or opportunity this Adventure serves. Independent exploration and respite need not hide a villain plot."
+      }
+    }
+  },
+  "layout": {
+    "root": "page",
+    "elements": {
+      "hero": {
+        "type": "ImageHeader",
+        "props": {
+          "src": {
+            "$state": "/image"
+          },
+          "title": {
+            "$state": "/name"
+          },
+          "aspectRatio": "square"
+        },
+        "children": []
+      },
+      "page": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "className": "w-full min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-frame",
+          "pk-frame",
+          "state",
+          "dateline"
+        ]
+      },
+      "tabs": {
+        "type": "Tabs",
+        "props": {
+          "tabs": [
+            {
+              "label": "Overview",
+              "value": "overview"
+            },
+            {
+              "label": "Hooks",
+              "value": "hooks"
+            },
+            {
+              "label": "Actors",
+              "value": "actors"
+            },
+            {
+              "label": "Developments",
+              "value": "developments"
+            },
+            {
+              "label": "Connections",
+              "value": "connections"
+            }
+          ],
+          "bgColor": "transparent",
+          "className": "w-full relative z-10 pt-7 pb-3 px-7",
+          "defaultValue": "overview"
+        },
+        "children": [
+          "overview-panel",
+          "hooks-panel",
+          "actors-panel",
+          "developments-panel",
+          "connections-panel"
+        ]
+      },
+      "scale": {
+        "type": "Select",
+        "props": {
+          "label": "Scale",
+          "value": {
+            "$state": "/scale"
+          },
+          "options": [
+            {
+              "label": "Incident",
+              "value": "incident"
+            },
+            {
+              "label": "Adventure",
+              "value": "adventure"
+            },
+            {
+              "label": "Major adventure",
+              "value": "major-adventure"
+            },
+            {
+              "label": "Saga pressure",
+              "value": "saga-pressure"
+            }
+          ]
+        },
+        "children": []
+      },
+      "state": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "stf-top",
+          "stf-mid",
+          "stf-bottom"
+        ]
+      },
+      "truth": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "truth-gl",
+          "truth-text"
+        ]
+      },
+      "hd-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "hero"
+        ]
+      },
+      "hd-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top-img",
+          "hd-plate"
+        ]
+      },
+      "places": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/places"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "None",
+          "fileTypeSlugs": [
+            "location",
+            "ship-compartment",
+            "ship"
+          ],
+          "titlePosition": "bottom",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "status": {
+        "type": "Select",
+        "props": {
+          "label": "Status",
+          "value": {
+            "$state": "/status"
+          },
+          "options": [
+            {
+              "label": "Dormant",
+              "value": "dormant"
+            },
+            {
+              "label": "Developing",
+              "value": "developing"
+            },
+            {
+              "label": "Exposed",
+              "value": "exposed"
+            },
+            {
+              "label": "Engaged",
+              "value": "engaged"
+            },
+            {
+              "label": "Changed",
+              "value": "changed"
+            },
+            {
+              "label": "Resolved",
+              "value": "resolved"
+            },
+            {
+              "label": "Transformed",
+              "value": "transformed"
+            },
+            {
+              "label": "Ignored",
+              "value": "ignored"
+            }
+          ]
+        },
+        "children": []
+      },
+      "pk-wrap": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/1f920daf-1de8-4f87-972b-0029b60b8461",
+          "className": "relative",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "pk-tabbar",
+          "tabs"
+        ]
+      },
+      "premise": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-4 border-sky-400/30"
+        },
+        "children": [
+          "premise-gl",
+          "premise-text"
+        ]
+      },
+      "stf-mid": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d5d14ba2-66b7-491a-aae5-ea331079f6f0",
+          "className": "px-8 pt-3 pb-2",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": [
+          "state-selects",
+          "state-tags"
+        ]
+      },
+      "stf-top": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "stf-top-img",
+          "stf-plate"
+        ]
+      },
+      "dateline": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$or": [
+            {
+              "$state": "/opened_day"
+            },
+            {
+              "$state": "/last_changed_day"
+            }
+          ]
+        },
+        "children": [
+          "dateline-gl",
+          "dateline-opened",
+          "dateline-changed"
+        ]
+      },
+      "factions": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/factions"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "None",
+          "fileTypeSlug": "faction",
+          "titlePosition": "bottom",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "gm_notes": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "gm_notes-gl",
+          "gm_notes-text"
+        ]
+      },
+      "hd-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-top",
+          "hd-mid",
+          "hd-bottom"
+        ]
+      },
+      "hd-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "hd-title"
+        ]
+      },
+      "hd-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Adventure",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "pk-frame": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "relative z-10 w-full",
+          "direction": "vertical"
+        },
+        "children": [
+          "pk-wrap",
+          "pk-bottom"
+        ]
+      },
+      "truth-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "truth-gl-text"
+        ]
+      },
+      "hd-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hooks-row": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "hooks-row-top",
+          "hooks-row-body"
+        ]
+      },
+      "pk-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "pk-tabbar": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8e5dbb2f-f5f8-43e3-be4f-f0e00aa5ea48",
+          "className": "absolute inset-x-0 top-0 h-16 pointer-events-none",
+          "direction": "vertical",
+          "bgImageFit": "cover"
+        },
+        "children": []
+      },
+      "stf-plate": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "align": "center",
+          "justify": "center",
+          "className": "absolute inset-0 pointer-events-none",
+          "direction": "vertical"
+        },
+        "children": [
+          "stf-title"
+        ]
+      },
+      "stf-title": {
+        "type": "Heading",
+        "props": {
+          "text": "Settings",
+          "color": "#3b2410",
+          "level": "h4",
+          "className": "uppercase tracking-[0.2em] leading-none"
+        },
+        "children": []
+      },
+      "actors-row": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "actors-row-top",
+          "actors-row-body"
+        ]
+      },
+      "characters": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/characters"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "None",
+          "fileTypeSlugs": [
+            "character",
+            "npc"
+          ],
+          "titlePosition": "bottom",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "hd-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "hooks-rows": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/hooks"
+        },
+        "children": [
+          "hooks-row"
+        ]
+      },
+      "open-hooks": {
+        "type": "Card",
+        "props": {
+          "className": "rounded-xl border-l-4 border-l-amber-500/50"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/open_hooks"
+            },
+            {
+              "$state": "/open_hooks/0"
+            }
+          ]
+        },
+        "children": [
+          "open-hooks-gl",
+          "open-hook-rows"
+        ]
+      },
+      "opened_day": {
+        "type": "FormattedNumber",
+        "props": {
+          "value": {
+            "$state": "/opened_day"
+          },
+          "className": "shrink-0 tabular-nums"
+        },
+        "children": []
+      },
+      "premise-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "premise-gl-text"
+        ]
+      },
+      "state-tags": {
+        "type": "BadgeList",
+        "props": {
+          "items": {
+            "$state": "/tags"
+          },
+          "variant": "secondary"
+        },
+        "visible": {
+          "$state": "/tags"
+        },
+        "children": []
+      },
+      "stf-bottom": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/92bb161f-a962-453e-98e2-724303b7a154",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "truth-fold": {
+        "type": "Collapsible",
+        "props": {
+          "title": "GM truth and notes",
+          "defaultOpen": false
+        },
+        "children": [
+          "truth",
+          "gm_notes"
+        ]
+      },
+      "truth-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/truth"
+          }
+        },
+        "children": []
+      },
+      "visibility": {
+        "type": "Select",
+        "props": {
+          "label": "Visibility",
+          "value": {
+            "$state": "/visibility"
+          },
+          "options": [
+            {
+              "label": "Hidden",
+              "value": "hidden"
+            },
+            {
+              "label": "Rumoured",
+              "value": "rumoured"
+            },
+            {
+              "label": "Open",
+              "value": "open"
+            }
+          ]
+        },
+        "children": []
+      },
+      "actors-rows": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/actors"
+        },
+        "children": [
+          "actors-row"
+        ]
+      },
+      "dateline-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "dateline-gl-text"
+        ]
+      },
+      "gm_notes-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "gm_notes-gl-text"
+        ]
+      },
+      "hooks-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "hooks-rows"
+        ]
+      },
+      "places-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "places-card-gl",
+          "places"
+        ]
+      },
+      "related_arc": {
+        "type": "Select",
+        "props": {
+          "label": "Related Arc",
+          "value": {
+            "$state": "/related_arc"
+          },
+          "placeholder": "Choose related arc",
+          "fileTypeSlug": "arc"
+        },
+        "children": []
+      },
+      "source_kind": {
+        "type": "Select",
+        "props": {
+          "label": "Source",
+          "value": {
+            "$state": "/source_kind"
+          },
+          "options": [
+            {
+              "label": "Authored",
+              "value": "authored"
+            },
+            {
+              "label": "Migrated redthread",
+              "value": "migrated-redthread"
+            },
+            {
+              "label": "Migrated arc",
+              "value": "migrated-arc"
+            },
+            {
+              "label": "World generated",
+              "value": "world-generated"
+            }
+          ]
+        },
+        "children": []
+      },
+      "stf-top-img": {
+        "type": "Image",
+        "props": {
+          "alt": "",
+          "src": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2bb4c9c0-2c38-4f19-8afe-261b126db870",
+          "size": "full",
+          "className": "rounded-none"
+        },
+        "children": []
+      },
+      "actors-actor": {
+        "type": "Select",
+        "props": {
+          "label": "Actor",
+          "value": {
+            "$item": "actor"
+          },
+          "placeholder": "Choose actor",
+          "fileTypeSlugs": [
+            "character",
+            "faction",
+            "npc"
+          ]
+        },
+        "children": []
+      },
+      "actors-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "actors-rows"
+        ]
+      },
+      "canon_events": {
+        "type": "FileReferenceGrid",
+        "props": {
+          "size": "sm",
+          "items": {
+            "$state": "/canon_events"
+          },
+          "label": null,
+          "columns": 3,
+          "emptyState": "None",
+          "fileTypeSlug": "world-event",
+          "titlePosition": "bottom",
+          "metadataPosition": "hidden",
+          "showAddNewOnHover": false
+        },
+        "children": []
+      },
+      "consequences": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "consequences-gl",
+          "consequences-items"
+        ]
+      },
+      "premise-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/premise"
+          }
+        },
+        "children": []
+      },
+      "factions-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "factions-card-gl",
+          "factions"
+        ]
+      },
+      "gm_notes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/gm_notes"
+          }
+        },
+        "children": []
+      },
+      "hooks-row-top": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-3",
+          "direction": "horizontal"
+        },
+        "children": [
+          "hooks-available"
+        ]
+      },
+      "open-hook-row": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "py-2 border-b border-white/[0.06]",
+          "direction": "vertical"
+        },
+        "children": [
+          "open-hook-text"
+        ]
+      },
+      "open-hooks-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "open-hooks-gl-text"
+        ]
+      },
+      "state-selects": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-3",
+          "direction": "horizontal"
+        },
+        "children": [
+          "state-cell-status",
+          "state-cell-scale",
+          "state-cell-visibility",
+          "state-cell-purpose",
+          "state-cell-canon-relation"
+        ]
+      },
+      "truth-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Hidden truth",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "actors-row-top": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-3",
+          "direction": "horizontal"
+        },
+        "children": [
+          "actors-actor-cell"
+        ]
+      },
+      "authoring-body": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "source_kind"
+        ]
+      },
+      "authoring-fold": {
+        "type": "Collapsible",
+        "props": {
+          "title": "Authoring and source",
+          "defaultOpen": false
+        },
+        "children": [
+          "authoring-body"
+        ]
+      },
+      "canon_relation": {
+        "type": "Select",
+        "props": {
+          "label": "Canon relation",
+          "value": {
+            "$state": "/canon_relation"
+          },
+          "options": [
+            {
+              "label": "Original",
+              "value": "original"
+            },
+            {
+              "label": "Canon",
+              "value": "canon"
+            },
+            {
+              "label": "Canon adjacent",
+              "value": "canon-adjacent"
+            },
+            {
+              "label": "Divergence born",
+              "value": "divergence-born"
+            }
+          ]
+        },
+        "children": []
+      },
+      "hooks-row-body": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-3",
+          "direction": "vertical"
+        },
+        "children": [
+          "hooks-hook-pair",
+          "hooks-source-pair",
+          "hooks-availability-condition-pair"
+        ]
+      },
+      "open-hook-rows": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/open_hooks"
+        },
+        "children": [
+          "open-hook-row"
+        ]
+      },
+      "open-hook-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "hook"
+          }
+        },
+        "children": []
+      },
+      "overview-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "premise",
+          "open-hooks",
+          "native-description-card",
+          "campaign-connection",
+          "consequences",
+          "truth-fold"
+        ]
+      },
+      "places-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "places-card-gl-text"
+        ]
+      },
+      "actors-row-body": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-3",
+          "direction": "vertical"
+        },
+        "children": [
+          "actors-goal-pair",
+          "actors-knows-pair",
+          "actors-limit-pair",
+          "actors-assumes-pair",
+          "actors-current-plan-pair"
+        ]
+      },
+      "characters-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "characters-card-gl",
+          "characters"
+        ]
+      },
+      "consequences-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "consequences-gl-text"
+        ]
+      },
+      "dateline-opened": {
+        "type": "Stack",
+        "props": {
+          "align": "end",
+          "justify": "between",
+          "className": "w-full items-baseline border-b border-white/[0.06] pb-1",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/opened_day"
+            }
+          ]
+        },
+        "children": [
+          "dateline-opened-label",
+          "opened_day"
+        ]
+      },
+      "hooks-available": {
+        "type": "Toggle",
+        "props": {
+          "label": "Available",
+          "value": {
+            "$item": "available"
+          },
+          "variant": "switch"
+        },
+        "children": []
+      },
+      "hooks-hook-pair": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "hooks-hook-caption",
+          "hooks-hook-text"
+        ]
+      },
+      "hooks-hook-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "hook"
+          }
+        },
+        "children": []
+      },
+      "premise-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Premise",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "actors-goal-pair": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "actors-goal-caption",
+          "actors-goal-text"
+        ]
+      },
+      "actors-goal-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "goal"
+          }
+        },
+        "children": []
+      },
+      "campaign-purpose": {
+        "type": "Select",
+        "props": {
+          "label": "Adventure purpose",
+          "value": {
+            "$state": "/purpose"
+          },
+          "options": [
+            {
+              "label": "Conflict",
+              "value": "conflict"
+            },
+            {
+              "label": "Bond",
+              "value": "bond"
+            },
+            {
+              "label": "Discovery",
+              "value": "discovery"
+            },
+            {
+              "label": "Respite",
+              "value": "respite"
+            },
+            {
+              "label": "Rivalry",
+              "value": "rivalry"
+            },
+            {
+              "label": "Mixed",
+              "value": "mixed"
+            }
+          ]
+        },
+        "children": []
+      },
+      "dateline-changed": {
+        "type": "Stack",
+        "props": {
+          "align": "end",
+          "justify": "between",
+          "className": "w-full items-baseline border-b border-white/[0.06] pb-1",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/last_changed_day"
+            }
+          ]
+        },
+        "children": [
+          "dateline-changed-label",
+          "last_changed_day"
+        ]
+      },
+      "dateline-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Dateline",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "developments-row": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "developments-row-top",
+          "developments-row-body"
+        ]
+      },
+      "factions-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "factions-card-gl-text"
+        ]
+      },
+      "gm_notes-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "GM notes",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "last_changed_day": {
+        "type": "FormattedNumber",
+        "props": {
+          "value": {
+            "$state": "/last_changed_day"
+          },
+          "className": "shrink-0 tabular-nums"
+        },
+        "children": []
+      },
+      "state-cell-scale": {
+        "type": "Stack",
+        "props": {
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "scale"
+        ]
+      },
+      "actors-actor-cell": {
+        "type": "Stack",
+        "props": {
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "actors-actor"
+        ]
+      },
+      "actors-knows-pair": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "actors-knows-caption",
+          "actors-knows-text"
+        ]
+      },
+      "actors-knows-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "knows"
+          }
+        },
+        "children": []
+      },
+      "actors-limit-pair": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "actors-limit-caption",
+          "actors-limit-text"
+        ]
+      },
+      "actors-limit-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "limit"
+          }
+        },
+        "children": []
+      },
+      "canon_events-card": {
+        "type": "Card",
+        "props": {},
+        "visible": {
+          "$and": [
+            {
+              "$state": "/canon_events/0"
+            }
+          ]
+        },
+        "children": [
+          "canon_events-card-gl",
+          "canon_events"
+        ]
+      },
+      "connections-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "related_arc",
+          "places-card",
+          "characters-card",
+          "factions-card",
+          "canon_events-card",
+          "authoring-fold"
+        ]
+      },
+      "developments-rows": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "repeat": {
+          "statePath": "/developments"
+        },
+        "children": [
+          "developments-row"
+        ]
+      },
+      "hooks-source-pair": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "hooks-source-caption",
+          "hooks-source-text"
+        ]
+      },
+      "hooks-source-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "source"
+          }
+        },
+        "children": []
+      },
+      "state-cell-status": {
+        "type": "Stack",
+        "props": {
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "status"
+        ]
+      },
+      "characters-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "characters-card-gl-text"
+        ]
+      },
+      "consequences-items": {
+        "type": "List",
+        "props": {
+          "items": {
+            "$state": "/consequences"
+          },
+          "variant": "bullet"
+        },
+        "children": []
+      },
+      "developments-actor": {
+        "type": "Select",
+        "props": {
+          "label": "Actor",
+          "value": {
+            "$item": "actor"
+          },
+          "placeholder": "Choose actor",
+          "fileTypeSlugs": [
+            "character",
+            "faction",
+            "npc"
+          ]
+        },
+        "children": []
+      },
+      "developments-panel": {
+        "type": "Stack",
+        "props": {
+          "gap": "md",
+          "direction": "vertical"
+        },
+        "children": [
+          "developments-rows"
+        ]
+      },
+      "hooks-hook-caption": {
+        "type": "Text",
+        "props": {
+          "text": "Hook",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "open-hooks-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Leads you can follow",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "state-cell-purpose": {
+        "type": "Stack",
+        "props": {
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "campaign-purpose"
+        ]
+      },
+      "actors-assumes-pair": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "actors-assumes-caption",
+          "actors-assumes-text"
+        ]
+      },
+      "actors-assumes-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "assumes"
+          }
+        },
+        "children": []
+      },
+      "actors-goal-caption": {
+        "type": "Text",
+        "props": {
+          "text": "Goal",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "campaign-connection": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "campaign-connection-gl",
+          "campaign-connection-text"
+        ]
+      },
+      "developments-status": {
+        "type": "Select",
+        "props": {
+          "label": "Status",
+          "value": {
+            "$item": "status"
+          },
+          "options": [
+            {
+              "label": "Prepared",
+              "value": "prepared"
+            },
+            {
+              "label": "Occurred",
+              "value": "occurred"
+            },
+            {
+              "label": "Invalidated",
+              "value": "invalidated"
+            }
+          ]
+        },
+        "children": []
+      },
+      "places-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Places",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "actors-knows-caption": {
+        "type": "Text",
+        "props": {
+          "text": "What they know",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "actors-limit-caption": {
+        "type": "Text",
+        "props": {
+          "text": "Fear or limit",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "canon_events-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "canon_events-card-gl-text"
+        ]
+      },
+      "consequences-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Consequences",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "developments-row-top": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-3",
+          "direction": "horizontal"
+        },
+        "children": [
+          "developments-actor-cell",
+          "developments-status-cell"
+        ]
+      },
+      "hooks-source-caption": {
+        "type": "Text",
+        "props": {
+          "text": "Source",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "dateline-opened-label": {
+        "type": "Text",
+        "props": {
+          "text": "Opened day",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "developments-row-body": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-3",
+          "direction": "vertical"
+        },
+        "children": [
+          "developments-condition-pair",
+          "developments-action-pair",
+          "developments-consequence-pair"
+        ]
+      },
+      "factions-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Factions",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "state-cell-visibility": {
+        "type": "Stack",
+        "props": {
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "visibility"
+        ]
+      },
+      "actors-assumes-caption": {
+        "type": "Text",
+        "props": {
+          "text": "What they assume",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "campaign-connection-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "campaign-connection-gl-text"
+        ]
+      },
+      "dateline-changed-label": {
+        "type": "Text",
+        "props": {
+          "text": "Last changed day",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "characters-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Characters",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "developments-actor-cell": {
+        "type": "Stack",
+        "props": {
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "developments-actor"
+        ]
+      },
+      "native-description-card": {
+        "type": "Card",
+        "props": {},
+        "children": [
+          "native-description-card-gl",
+          "native-description-text"
+        ]
+      },
+      "native-description-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/description"
+          }
+        },
+        "children": []
+      },
+      "actors-current-plan-pair": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "actors-current-plan-caption",
+          "actors-current_plan-text"
+        ]
+      },
+      "actors-current_plan-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "current_plan"
+          }
+        },
+        "children": []
+      },
+      "campaign-connection-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$state": "/campaign_connection"
+          }
+        },
+        "children": []
+      },
+      "developments-action-pair": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "developments-action-caption",
+          "developments-action-text"
+        ]
+      },
+      "developments-action-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "action"
+          }
+        },
+        "children": []
+      },
+      "developments-status-cell": {
+        "type": "Stack",
+        "props": {
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "developments-status"
+        ]
+      },
+      "canon_events-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Canon events",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "state-cell-canon-relation": {
+        "type": "Stack",
+        "props": {
+          "className": "w-1/2 grow min-w-0",
+          "direction": "vertical"
+        },
+        "children": [
+          "canon_relation"
+        ]
+      },
+      "native-description-card-gl": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "className": "w-full min-w-0 pb-2 border-b border-amber-400/30",
+          "direction": "vertical"
+        },
+        "children": [
+          "native-description-card-gl-text"
+        ]
+      },
+      "actors-current-plan-caption": {
+        "type": "Text",
+        "props": {
+          "text": "Current plan",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "campaign-connection-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Connection to the campaign",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "developments-action-caption": {
+        "type": "Text",
+        "props": {
+          "text": "Then the actor or world does",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "developments-condition-pair": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "developments-condition-caption",
+          "developments-condition-text"
+        ]
+      },
+      "developments-condition-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "condition"
+          }
+        },
+        "children": []
+      },
+      "developments-consequence-pair": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "developments-consequence-caption",
+          "developments-consequence-text"
+        ]
+      },
+      "developments-consequence-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "consequence"
+          }
+        },
+        "children": []
+      },
+      "developments-condition-caption": {
+        "type": "Text",
+        "props": {
+          "text": "If",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "native-description-card-gl-text": {
+        "type": "Text",
+        "props": {
+          "text": "Description",
+          "color": "#d9b86a",
+          "variant": "caption",
+          "className": "uppercase tracking-[0.15em] text-[13px] font-bold leading-none"
+        },
+        "children": []
+      },
+      "developments-consequence-caption": {
+        "type": "Text",
+        "props": {
+          "text": "Likely consequence",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      },
+      "hooks-availability-condition-pair": {
+        "type": "Stack",
+        "props": {
+          "className": "gap-1",
+          "direction": "vertical"
+        },
+        "children": [
+          "hooks-availability-condition-caption",
+          "hooks-availability_condition-text"
+        ]
+      },
+      "hooks-availability_condition-text": {
+        "type": "Markdown",
+        "props": {
+          "content": {
+            "$item": "availability_condition"
+          }
+        },
+        "children": []
+      },
+      "hooks-availability-condition-caption": {
+        "type": "Text",
+        "props": {
+          "text": "Available when",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[10px] text-foreground/50"
+        },
+        "children": []
+      }
+    }
+  },
+  "imageStyleInstructions": "Premium modern One Piece pirate-adventure anime illustration with controlled bold black ink, rich cel-shading, restrained painted transitions, tactile matte materials and coherent directional lighting. Use a strong central silhouette, clear focal hierarchy and cinematic depth, readable in a square profile crop. Create a cinematic episode-cover scene for the adventure's public premise: a place, visible pressure, opportunity or immediate dilemma that invites the party to enter. Build a clear foreground focal point, a readable middle-distance situation and an atmospheric background. Use warm-versus-cool light, expressive environmental detail and a color palette appropriate to the actual setting. Keep the central mystery open and avoid showing the hidden solution or mastermind. Include named characters only when the visible premise calls for them; otherwise use anonymous background figures or environmental storytelling. Do not impose an established hero, player identity, famous crew, journal or map as a default. Preserve the actual designs, colors and details described by the entry. No title, captions, UI frame, watermark, external branding or flat parchment-map background. Canonical in-world insignia may appear when relevant.",
+  "showCoverImage": true,
+  "creationFlow": {
+    "id": "create-adventure",
+    "edges": [
+      {
+        "id": "e1",
+        "source": "concept",
+        "target": "actors"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "concept",
+        "data": {
+          "prompt": "Where does this Adventure happen, and what is the trouble the crew can see?",
+          "placeholder": "The island, town or sea, and the visible trouble: a tyrant's tax, a missing ship, a festival with a secret, a feud between two crews.",
+          "ai_instruction": "Establish the place (an existing Location file), the premise the party can see, and the purpose (conflict, bond, discovery, respite, rivalry or mixed). Check existing Adventures, Factions, canon World Events first and extend one instead of duplicating it."
+        },
+        "type": "longText",
+        "field": "premise"
+      },
+      {
+        "id": "actors",
+        "data": {
+          "prompt": "Who is behind it, and what do they want?",
+          "optional": true,
+          "placeholder": "The people and factions involved, what each wants, what each knows, and what is really going on underneath.",
+          "ai_instruction": "Use existing Characters and Factions first. Write the GM-only truth, the actors with goals, knowledge and limits, 3 to 5 conditional developments (concrete causes, never dates), and 2 to 4 hooks the crew can perceive."
+        },
+        "type": "longText",
+        "field": "truth"
+      }
+    ],
+    "start": "concept",
+    "title": "Plan an Adventure",
+    "version": 1,
+    "settings": {
+      "generationInstructions": "Generate a One Piece Adventure (.adventure.json) that feels like a natural arc of Oda's story: an island or sea event the Straw Hat-style crew stumbles into, not a generic fantasy quest. Build it from the place's own trouble and a canon World Event where one exists, tied to an existing Location, Faction and Characters. Every Adventure needs: a strong, easily read premise with a visible hook (a strange custom, a tyrant, a rumor, a festival, a feud) and a central dream, wound or injustice that gives it emotional weight; a hidden truth that reframes it; a colorful cast with bold silhouettes, voices and dreams (villains are theatrical, self-important and sincerely dangerous, never plain); comedy beside real stakes; and a rhythm like a manga saga: arrival and a hook, a local trouble that escalates, a reveal, a showdown that tests the crew's dreams, then a feast, a farewell and a ripple outward. Use only One Piece technology, food, currency (Beri) and power sources (Devil Fruits, fighting styles, Haki, Dials). Connect, don't invent: run the casting ladder (role, then existing Faction or canon crew, then existing Character, then plausibility on the current campaign day, then adapt, and invent last). Search existing Adventures, Factions, Characters and World Events first. The Adventure must name its existing faction and characters; a new person needs a story reason, an existing parent faction and place, and a note of the rejected candidates. Write 3 to 5 conditional developments (concrete causes, never dates, one able to fire within two to three days of play) and 2 to 4 hooks the crew can actually perceive; keep the truth GM-only. Never create Pressure files."
+    }
+  }
+}

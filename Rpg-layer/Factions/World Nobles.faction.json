@@ -1,0 +1,256 @@
+{
+  "$craft": {
+    "referenceId": "019f386e-212d-75cc-aabf-9e2a0e4f9860"
+  },
+  "boss": {
+    "slug": "garling",
+    "referenceId": "019f3865-845c-783c-b4e9-3cb55c75815b",
+    "fileTypeSlug": "character"
+  },
+  "goal": "Preserve the Celestial Dragons' status as the absolute elite of the world — immune to all laws, protected by all forces, answerable to no one except the Five Elders and Imu. Ensure that the 'gods' of this world remain gods, and that no commoner, pirate, or revolutionary ever threatens the natural order established at the end of the Void Century.",
+  "name": "World Nobles",
+  "seat": {
+    "slug": "mary-geoise",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-eb409e62b24c",
+    "fileTypeSlug": "location"
+  },
+  "goals": [
+    {
+      "goal": "Preserve the Celestial Dragons' status as the absolute elite of the world — immune to all laws, protected by all forces, answerable to no one except the Five Elders and Imu. Ensure that the 'gods' of this world remain gods, and that no commoner, pirate, or revolutionary ever threatens the natural order established at the end of the Void Century.",
+      "status": "active",
+      "priority": "primary"
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a4415f55-dd4e-4975-a8e8-a9b217fb844d"
+  },
+  "notes": "AUDIT 2026-07-30.\n\nBOSS SET — THIS WAS A HARD BREAK. The faction had no `boss` at all, and orders follow the rule that their `by` field is \"never null; a faction with no obvious issuer uses its `boss`\". A faction with neither an obvious issuer nor a boss cannot issue an order, so the World Nobles were a Dormant faction that could never have acted even once. Saturn is the Elder who speaks — the one who gives the instruction out loud while the others agree in silence — and improvised orders now run in his voice.\n\nGARLING IS `muscle` HERE, overriding the `face` on his file. Military income was ZERO while Godly Retribution costs 15 military and 20 political — a class whose defining card is a punitive expedition had nobody who could mount one. Garling commands the God’s Knights; he is the arm this faction reaches for. The five Elders stay `face`, which is what they actually are: they do not go anywhere, they decide.\n\nWHAT DID NOT NEED FIXING: intelligence is still zero, and Divine Privilege costs 10 of it against 100 seeded — ten plays at tempo 30 is three hundred turns. That reserve is real and the campaign will not outlive it.\n\nSHANKS IS ON THIS ROSTER AT `defected`, DELIBERATELY (2026-07-31). The `world-nobles` factionTie on his file encodes the Figarland reveal — he is Garling's blood and Figarland Shamrock's separated brother. It is a BLOODLINE, not a membership: he has never served this faction and never will. `defected` is what makes that true mechanically — he sits in the record, contributes nothing to income, and cannot be deployed by them. An inherited `available` would have handed the World Nobles a Yonko's level as political income and let them play him as an asset, which inverts the meaning of the reveal.\n\nAND IT IS A LATE-CANON SPOILER. Nobody in a Day 1 campaign knows this, INCLUDING SHANKS AS THE TABLE MEETS HIM. It belongs in GM TRUTH and in faction bookkeeping; it does not belong in narration until the story earns it.\n\nSPLIT BY FUNCTION, NOT BY BLOOD (2026-07-31). The five Gorosei moved to the World Government, which is what they actually DO. They were on both rosters, so their levels were paying into both factions’ political column at once. What remains here is the aristocracy as a SOCIAL CLASS — the Celestial Dragons who hold rank and privilege without governing. That is a genuinely different actor from the body that issues orders, and it can now be played as one: the World Nobles are a thing that happens TO people, not a thing that decides policy.\n\nThe Gorosei are still Celestial Dragons in the fiction. This is about which faction resolves them, and only one should.",
+  "ships": [
+    {
+      "slug": "celestial-dragon-state-galleon",
+      "referenceId": "01a19d31-578a-78c8-99f0-a1b3a1d865f5",
+      "fileTypeSlug": "ship"
+    }
+  ],
+  "region": [
+    "Global"
+  ],
+  "roster": [
+    {
+      "member": {
+        "slug": "garling",
+        "referenceId": "019f3865-845c-783c-b4e9-3cb55c75815b",
+        "fileTypeSlug": "character"
+      }
+    },
+    {
+      "member": {
+        "slug": "shamrock",
+        "referenceId": "019fa86b-f40c-7bc4-b3d9-216554248c8b",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Celestial Dragon"
+    },
+    {
+      "member": {
+        "slug": "gurou",
+        "referenceId": "019fa871-bcda-79b8-9302-b350c53286cf",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Celestial Dragon"
+    },
+    {
+      "member": {
+        "slug": "killingham",
+        "referenceId": "019fa872-3a0f-7e24-9022-0d34c8eda350",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Celestial Dragon"
+    },
+    {
+      "member": {
+        "slug": "sommers",
+        "referenceId": "019fa870-e5a2-74b4-9296-40bc8a9667eb",
+        "fileTypeSlug": "character"
+      },
+      "codename": "Celestial Dragon"
+    },
+    {
+      "member": {
+        "slug": "shanks",
+        "referenceId": "019f9f64-e39f-7609-b7ad-920002bd6e1b",
+        "fileTypeSlug": "character"
+      },
+      "status": "defected",
+      "codename": "Figarland blood — left, and never served"
+    }
+  ],
+  "status": "active",
+  "history": [],
+  "part_of": {
+    "slug": "world-government",
+    "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+    "fileTypeSlug": "faction"
+  },
+  "purpose": "Preserve the Celestial Dragons' status as the absolute elite of the world — immune to all laws, protected by all forces, answerable to no one except the Five Elders and Imu. Ensure that the 'gods' of this world remain gods, and that no commoner, pirate, or revolutionary ever threatens the natural order established at the end of the Void Century.",
+  "flagship": {
+    "slug": "celestial-dragon-state-galleon",
+    "referenceId": "01a19d31-578a-78c8-99f0-a1b3a1d865f5",
+    "fileTypeSlug": "ship"
+  },
+  "monsters": [
+    {
+      "slug": "celestial-dragon-bodyguard",
+      "referenceId": "019fae9e-2dc2-7676-be7e-30f27fe6f368",
+      "fileTypeSlug": "monster"
+    }
+  ],
+  "knowledge": "",
+  "locations": [
+    {
+      "slug": "mary-geoise",
+      "referenceId": "019f9f33-74bd-72f8-a9e7-eb409e62b24c",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "the-red-line",
+      "referenceId": "019eac8a-9daf-7db0-bf52-c909a43e9ed5",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "sabaody-archipelago",
+      "referenceId": "019ec255-4d55-7c50-9363-0ca522550dd4",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "god-valley",
+      "referenceId": "019f872b-81ad-7abc-b38f-25f77e30c3aa",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "tequila-wolf",
+      "referenceId": "019ef5d8-3d3d-7e44-9465-0139d699f1c0",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "relations": [
+    {
+      "note": "The Government exists to serve us — its Marines, its agencies, its laws. All of it is our household and our shield.",
+      "stance": "patron",
+      "faction": {
+        "slug": "world-government",
+        "referenceId": "019f385d-dfaa-7894-b706-a38b8b9e93cd",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "An Admiral answers any Dragon's summons, and a crime against one of us is buried by Marineford itself. It is their purpose.",
+      "stance": "patron",
+      "faction": {
+        "slug": "marines",
+        "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Garling's order is sworn to the Dragons above all other authority — our final word, and the sanction that answers to no one below us.",
+      "stance": "patron",
+      "faction": {
+        "slug": "knights-of-god",
+        "referenceId": "019f3862-b5ee-7194-b54c-f27bea740466",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "The silent arm sweeps up what must never be mentioned. Their work is done for our protection and paid for with our silence.",
+      "stance": "patron",
+      "faction": {
+        "slug": "cipher-pol",
+        "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Dragon's army preaches the destruction of everything we are. They are the one enemy worth fearing.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "revolutionary-army",
+        "referenceId": "019f9f64-e39f-7609-b7ae-019f10b397cd",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "Shiki once swore to burn Mary Geoise down around us. Twenty years in hiding have not cleared that debt.",
+      "stance": "hostile",
+      "faction": {
+        "slug": "golden-lion-pirates",
+        "referenceId": "019fb4a1-1a9e-75fb-8a6a-7f706c84fb93",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    },
+    {
+      "note": "A boy in a straw hat in the East Blue — beneath notice, as all of them are, until one strikes a god.",
+      "stance": "unaware",
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "since_turn": 0,
+      "last_shift_turn": null
+    }
+  ],
+  "leadership": "The Celestial Dragons have no formal hierarchy — they are all 'gods' in their own minds. However, there are tiers within the Holy Land:\n\n• The Five Elders sit at the top as the highest-ranking Celestial Dragons (though most Dragons don't know they serve Imu).\n• The Figarland family holds special prestige as the lineage of the God's Knights' Supreme Commander.\n• The Donquixote family were once among them before Doflamingo's father chose to live among commoners — a 'betrayal' the other Dragons have never forgotten.\n• The Saint families (Charlos, Shalria, Mjosgard, etc.) represent the rank-and-file Celestial Dragons — idle, cruel, and protected.\n\nBelow the Dragons themselves: the Knights of God (their personal guard), the Marines (their military enforcers), Cipher Pol (their secret police), and the slaves (their property).",
+  "reputation": "To the common people, Celestial Dragons are terrifying figures of myth — untouchable gods who descend from the Holy Land to claim whatever they desire. Slaves, treasure, lives — all are theirs by right. To see a Celestial Dragon is considered bad luck. To be noticed by one is a death sentence. The bubble helmets they wear are both physical protection and a symbol: the air of commoners is beneath them.",
+  "description": "The descendants of the original 20 kings who founded the World Government 800 years ago — and the most privileged, protected, and despised class of people on the planet. The World Nobles, more commonly called Celestial Dragons, live in the Holy Land of Mary Geoise in obscene luxury, waited on by slaves and protected by the full might of the World Government.\n\nA Celestial Dragon is above all law. They may kill, enslave, or destroy with absolute impunity — the Marines will cover it up, an Admiral will answer their summons, and the world will pretend it never happened. They wear bubble helmets in public to avoid breathing the 'filthy air' of commoners, and they brand their slaves with the Hoof of the Celestial Dragon — a mark that means the branded person is no longer human.\n\nThe Celestial Dragons are not warriors (with rare exceptions like the Figarland and Donquixote families). Their power is institutional: the system exists to serve them, and anyone who threatens that system faces annihilation.",
+  "threatLevel": "Dormant",
+  "currentGoals": [],
+  "threat_level": "Dormant",
+  "whatTheyKnow": "",
+  "authoring_notes": "",
+  "outsider_posture": "Most outsiders are socially beneath notice until they obstruct, insult, refuse, or harm a Celestial Dragon. Resistance can trigger disproportionate legal and military retaliation through the World Government, including Admiral-level escalation for serious offenses.",
+  "publicReputation": "To the common people, Celestial Dragons are terrifying figures of myth — untouchable gods who descend from the Holy Land to claim whatever they desire. Slaves, treasure, lives — all are theirs by right. To see a Celestial Dragon is considered bad luck. To be noticed by one is a death sentence. The bubble helmets they wear are both physical protection and a symbol: the air of commoners is beneath them.",
+  "posture_to_player": "The Celestial Dragons do not know the Straw Hats exist — they are beneath notice. However, if the Straw Hats ever encounter a Celestial Dragon (particularly on Sabaody), the party will face a defining moral choice: bow to a 'god' or strike one. Striking a Celestial Dragon is the single most dangerous thing a pirate can do — it summons an Admiral and marks the crew as World Government priority targets forever.",
+  "formation_condition": "",
+  "leadershipStructure": "The Celestial Dragons have no formal hierarchy — they are all 'gods' in their own minds. However, there are tiers within the Holy Land:\n\n• The Five Elders sit at the top as the highest-ranking Celestial Dragons (though most Dragons don't know they serve Imu).\n• The Figarland family holds special prestige as the lineage of the God's Knights' Supreme Commander.\n• The Donquixote family were once among them before Doflamingo's father chose to live among commoners — a 'betrayal' the other Dragons have never forgotten.\n• The Saint families (Charlos, Shalria, Mjosgard, etc.) represent the rank-and-file Celestial Dragons — idle, cruel, and protected.\n\nBelow the Dragons themselves: the Knights of God (their personal guard), the Marines (their military enforcers), Cipher Pol (their secret police), and the slaves (their property).",
+  "resource_beri": 4000000000,
+  "resource_stash": [
+    {
+      "item": {
+        "referenceId": "019fb390-3eea-7614-a509-56ef319102e3",
+        "fileTypeSlug": "equipment",
+        "slug": "celestial-finery"
+      },
+      "quantity": 6
+    },
+    {
+      "item": {
+        "referenceId": "01a19e29-7fbf-7148-9efc-0678ab8a235c",
+        "fileTypeSlug": "equipment",
+        "slug": "seastone-handcuffs"
+      },
+      "quantity": 6
+    },
+    {
+      "item": {
+        "referenceId": "01a19e29-7f62-7314-bc36-2c8c839477e2",
+        "fileTypeSlug": "equipment",
+        "slug": "golden-den-den-mushi"
+      },
+      "quantity": 1
+    }
+  ],
+  "treasury_closed": true
+}

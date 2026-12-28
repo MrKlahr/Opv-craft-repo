@@ -1,0 +1,631 @@
+{
+  "$craft": {
+    "referenceId": "019f1d20-75a3-7088-9d3d-06cf43a28ad5",
+    "metadata": {
+      "map": {
+        "grid": {
+          "mode": "square",
+          "color": "#d1d5db",
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "opacity": 0.3,
+          "cellSize": {
+            "unit": "m",
+            "value": 2
+          },
+          "snapTokens": true
+        },
+        "areas": [
+          {
+            "id": "48fcb7e1-edfa-5548-861c-45d1b33d0ca3",
+            "label": "Main Deck",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.32,
+                "y": 0.2
+              },
+              {
+                "x": 0.71,
+                "y": 0.2
+              },
+              {
+                "x": 0.73,
+                "y": 0.24
+              },
+              {
+                "x": 0.73,
+                "y": 0.34
+              },
+              {
+                "x": 0.76,
+                "y": 0.34
+              },
+              {
+                "x": 0.76,
+                "y": 0.51
+              },
+              {
+                "x": 0.73,
+                "y": 0.52
+              },
+              {
+                "x": 0.73,
+                "y": 0.66
+              },
+              {
+                "x": 0.55,
+                "y": 0.67
+              },
+              {
+                "x": 0.53,
+                "y": 0.72
+              },
+              {
+                "x": 0.47,
+                "y": 0.72
+              },
+              {
+                "x": 0.45,
+                "y": 0.66
+              },
+              {
+                "x": 0.32,
+                "y": 0.65
+              },
+              {
+                "x": 0.28,
+                "y": 0.59
+              },
+              {
+                "x": 0.34,
+                "y": 0.52
+              },
+              {
+                "x": 0.34,
+                "y": 0.4
+              },
+              {
+                "x": 0.28,
+                "y": 0.35
+              },
+              {
+                "x": 0.28,
+                "y": 0.25
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "5db4293a-5a27-531c-9c55-cf8fb371d153",
+            "label": "Center Hatch",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.46,
+                "y": 0.35
+              },
+              {
+                "x": 0.55,
+                "y": 0.35
+              },
+              {
+                "x": 0.55,
+                "y": 0.54
+              },
+              {
+                "x": 0.46,
+                "y": 0.54
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "ad951549-c8cd-5a18-9dfb-b75a8d96d8ce",
+            "label": "Ship’s Wheel",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.84,
+                "y": 0.42
+              },
+              {
+                "x": 0.83847759,
+                "y": 0.43913417
+              },
+              {
+                "x": 0.83414214,
+                "y": 0.45535534
+              },
+              {
+                "x": 0.82765367,
+                "y": 0.46619398
+              },
+              {
+                "x": 0.82,
+                "y": 0.47
+              },
+              {
+                "x": 0.81234633,
+                "y": 0.46619398
+              },
+              {
+                "x": 0.80585786,
+                "y": 0.45535534
+              },
+              {
+                "x": 0.80152241,
+                "y": 0.43913417
+              },
+              {
+                "x": 0.8,
+                "y": 0.42
+              },
+              {
+                "x": 0.80152241,
+                "y": 0.40086583
+              },
+              {
+                "x": 0.80585786,
+                "y": 0.38464466
+              },
+              {
+                "x": 0.81234633,
+                "y": 0.37380602
+              },
+              {
+                "x": 0.82,
+                "y": 0.37
+              },
+              {
+                "x": 0.82765367,
+                "y": 0.37380602
+              },
+              {
+                "x": 0.83414214,
+                "y": 0.38464466
+              },
+              {
+                "x": 0.83847759,
+                "y": 0.40086583
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "c3ef96bb-1e46-5d26-95ec-4bbd9bb08928",
+            "exit": {
+              "to": "019eac98-a7c6-7c54-b2b0-548b8024c119",
+              "kind": "dock",
+              "main": true,
+              "when": "While the Shark Superb is in the East Blue and a boat is alongside the boarding apron.",
+              "arriveAt": "cd53cffc-602b-4946-ae07-662dbfd4fc40",
+              "direction": "out"
+            },
+            "label": "Boat transfer from the boarding apron",
+            "style": {
+              "fillColor": "#796a52",
+              "fillOpacity": 0,
+              "strokeColor": "#796a52",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.4743,
+                "y": 0.755
+              },
+              {
+                "x": 0.5457,
+                "y": 0.755
+              },
+              {
+                "x": 0.5457,
+                "y": 0.784
+              },
+              {
+                "x": 0.4743,
+                "y": 0.784
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 20
+        },
+        "walls": [
+          {
+            "id": "0d7eba3e-5173-44d3-84b5-07c92fd82844",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.4575,
+                "y": 0.78
+              },
+              {
+                "x": 0.44,
+                "y": 0.78
+              },
+              {
+                "x": 0.38,
+                "y": 0.72
+              },
+              {
+                "x": 0.34,
+                "y": 0.67
+              },
+              {
+                "x": 0.23,
+                "y": 0.64
+              },
+              {
+                "x": 0.15,
+                "y": 0.59
+              },
+              {
+                "x": 0.08,
+                "y": 0.48
+              },
+              {
+                "x": 0.13,
+                "y": 0.34
+              },
+              {
+                "x": 0.22,
+                "y": 0.2
+              },
+              {
+                "x": 0.28,
+                "y": 0.17
+              },
+              {
+                "x": 0.72,
+                "y": 0.17
+              },
+              {
+                "x": 0.76,
+                "y": 0.13
+              },
+              {
+                "x": 0.86,
+                "y": 0.13
+              },
+              {
+                "x": 0.91,
+                "y": 0.25
+              },
+              {
+                "x": 0.93,
+                "y": 0.43
+              },
+              {
+                "x": 0.92,
+                "y": 0.57
+              },
+              {
+                "x": 0.88,
+                "y": 0.64
+              },
+              {
+                "x": 0.78,
+                "y": 0.66
+              },
+              {
+                "x": 0.7,
+                "y": 0.66
+              },
+              {
+                "x": 0.62,
+                "y": 0.78
+              },
+              {
+                "x": 0.5625,
+                "y": 0.78
+              }
+            ]
+          },
+          {
+            "id": "bfccc257-3f97-4897-990a-ea376867b6be",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.19,
+                "y": 0.45
+              },
+              {
+                "x": 0.19,
+                "y": 0.33
+              },
+              {
+                "x": 0.21,
+                "y": 0.29
+              },
+              {
+                "x": 0.28,
+                "y": 0.29
+              },
+              {
+                "x": 0.31,
+                "y": 0.34
+              },
+              {
+                "x": 0.31,
+                "y": 0.39
+              }
+            ]
+          },
+          {
+            "id": "02121a99-9797-40b7-b60c-9746f356cd9f",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.31,
+                "y": 0.5
+              },
+              {
+                "x": 0.31,
+                "y": 0.55
+              },
+              {
+                "x": 0.28,
+                "y": 0.58
+              },
+              {
+                "x": 0.21,
+                "y": 0.58
+              },
+              {
+                "x": 0.19,
+                "y": 0.54
+              },
+              {
+                "x": 0.19,
+                "y": 0.51
+              }
+            ]
+          },
+          {
+            "id": "b8b2de9e-cd66-4ef1-ac64-3685ef911295",
+            "locked": true,
+            "points": [
+              {
+                "x": 0.78,
+                "y": 0.38
+              },
+              {
+                "x": 0.78,
+                "y": 0.34
+              },
+              {
+                "x": 0.81,
+                "y": 0.31
+              },
+              {
+                "x": 0.84,
+                "y": 0.31
+              },
+              {
+                "x": 0.86,
+                "y": 0.35
+              },
+              {
+                "x": 0.86,
+                "y": 0.47
+              },
+              {
+                "x": 0.84,
+                "y": 0.52
+              },
+              {
+                "x": 0.8,
+                "y": 0.54
+              },
+              {
+                "x": 0.78,
+                "y": 0.52
+              }
+            ]
+          }
+        ],
+        "points": [],
+        "terrain": [
+          {
+            "id": "afbfaeed-acbe-52ca-8c24-451ecd942b93",
+            "note": "Water: moving here costs double. Devil Fruit users sink. Run Fight with field {mover, effect:\"wet\", spaces} on entry.",
+            "type": "custom",
+            "color": "#387c94",
+            "label": "Water alongside the ship",
+            "shape": [
+              [
+                [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 1,
+                    "y": 0
+                  },
+                  {
+                    "x": 1,
+                    "y": 1
+                  },
+                  {
+                    "x": 0,
+                    "y": 1
+                  }
+                ],
+                [
+                  {
+                    "x": 0.03,
+                    "y": 0.43
+                  },
+                  {
+                    "x": 0.05,
+                    "y": 0.57
+                  },
+                  {
+                    "x": 0.1,
+                    "y": 0.67
+                  },
+                  {
+                    "x": 0.19,
+                    "y": 0.74
+                  },
+                  {
+                    "x": 0.33,
+                    "y": 0.79
+                  },
+                  {
+                    "x": 0.43,
+                    "y": 0.86
+                  },
+                  {
+                    "x": 0.64,
+                    "y": 0.85
+                  },
+                  {
+                    "x": 0.73,
+                    "y": 0.75
+                  },
+                  {
+                    "x": 0.89,
+                    "y": 0.72
+                  },
+                  {
+                    "x": 0.95,
+                    "y": 0.63
+                  },
+                  {
+                    "x": 0.96,
+                    "y": 0.43
+                  },
+                  {
+                    "x": 0.94,
+                    "y": 0.24
+                  },
+                  {
+                    "x": 0.88,
+                    "y": 0.1
+                  },
+                  {
+                    "x": 0.76,
+                    "y": 0.09
+                  },
+                  {
+                    "x": 0.74,
+                    "y": 0.12
+                  },
+                  {
+                    "x": 0.28,
+                    "y": 0.12
+                  },
+                  {
+                    "x": 0.19,
+                    "y": 0.14
+                  },
+                  {
+                    "x": 0.07,
+                    "y": 0.28
+                  }
+                ]
+              ]
+            ],
+            "locked": true,
+            "movement": "normal"
+          }
+        ],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/52284e0f-82d4-4ddd-a56d-21f3867c55ae",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1672,
+          "height": 941
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "transport": {
+        "kind": "ship",
+        "speed": {
+          "unit": "km/h",
+          "value": 14
+        },
+        "travels": "water",
+        "capacity": 50
+      },
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "hull": 80,
+  "name": "Shark Superb",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7e505ca9-cfc1-4435-b775-73f3ff0866c1",
+    "focalPoint": {
+      "x": 0.07954545454545454,
+      "y": 0.40512057510834576
+    }
+  },
+  "notes": "The Shark Superb serves as Arlong's mobile throne. It's crewed by fish-men who can fight as easily from the water as from the deck, making any naval engagement a death sentence.",
+  "captain": {
+    "slug": "arlong",
+    "referenceId": "019f09fb-6154-7918-8653-986fd28273a5",
+    "fileTypeSlug": "character"
+  },
+  "faction": {
+    "slug": "arlong-pirates",
+    "referenceId": "019f09fd-4003-7514-8fbb-ca75ffd34b16",
+    "fileTypeSlug": "faction"
+  },
+  "heading": "",
+  "capacity": 50,
+  "supplies": {
+    "ammo": 20,
+    "food": 30,
+    "water": 30
+  },
+  "condition": "Good",
+  "ship_type": "Galleon",
+  "base_speed": 14,
+  "description": "Arlong's personal warship — a massive galleon with a saw-toothed shark figurehead jutting from the prow. The hull is reinforced with iron plating, scarred from a dozen naval engagements. Unlike a Marine vessel, the Shark Superb is built for intimidation: the figurehead's jaws are large enough to crush a dinghy, and Arlong's throne sits directly behind it on the upper deck — a seat from which he can watch his enemies squirm before he decides their fate.",
+  "destination": "",
+  "currentState": "Day 1. Moored at Arlong Park in Conomi. Arlong rules the islands from shore; Kuroobi, Chew and Hatchan stay close.",
+  "hull_profile": {
+    "slug": "medium-hull",
+    "referenceId": "01a1a1bf-1bad-7dc8-b52c-99c9b5e99c2f",
+    "fileTypeSlug": "ship-hull-profile"
+  },
+  "ship_materials": 0,
+  "current_location": "Arlong Park, Conomi Islands, East Blue"
+}

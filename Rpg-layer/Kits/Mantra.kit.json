@@ -1,0 +1,167 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec7-927a-74fc-937b-3c45d7f52885",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Mantra",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/58a19766-08d9-42b8-9144-f3da6d5cf810"
+  },
+  "notes": "Range is the differentiator: Enel covers Skypiea entire, the priests their own domains, Aisa hears further than she can control. Refinements belong on the individual. Carries the observation-haki tag: mechanically this IS Observation Haki, under the sky islands' name. A character has one or the other, never both.",
+  "access": "trained",
+  "traits": [],
+  "keywords": [
+    "mantra",
+    "haki",
+    "observation-haki"
+  ],
+  "fruit_type": "",
+  "techniques": [
+    {
+      "slug": "mantra-hear-voices",
+      "referenceId": "019f4e0c-c680-7378-b11a-e221df0ac0ca",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "What the sky islands call Mantra and the Blue Sea calls Observation Haki — the trained ability to hear the voice of everything nearby. A user perceives intent before movement: where a fist will be, not where it is. On Skypiea it is the priests' art and the mark of divinity; Enel hears the whole island.",
+  "source_type": "fighting-style",
+  "requirements": "Represents learned training that may solve appropriate non-combat problems when the method fits the style.",
+  "weakness_text": "Observation drains the mind, not the muscle: reading intent off a noisy battlefield takes real focus, and an undisciplined listener is swept up in every voice near them. Prolonged Mantra use exhausts, and the −8 maximum Stamina from the granted Flaw reflects the cost of keeping everything heard.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "unlocks_modifiers": [
+    "indirect-attack"
+  ],
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Move past an attack you never saw — react to the intent before the fist forms.",
+      "unlocks": "Skill Great Evasion (Danger Answered); Proficiency (Observation) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Read an opponent so clearly you end a fight before it starts.",
+      "unlocks": "Skill Danger Sense (Domain of the Voice); Proficiency (Observation) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Win a fight through what you heard, not what you did — out-think, not out-fight.",
+      "unlocks": "Skill Deeper Power (Foreseen Edge); Proficiency (Observation) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Hear further than you can defend — a reach of the voice others would call godlike.",
+      "unlocks": "Skill Style Mastery (Mantra)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "quick-to-act",
+        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Clear Mind"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Foreseen Edge",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Mantra",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "lack-of-control",
+        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ]
+}

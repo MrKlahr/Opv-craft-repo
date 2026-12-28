@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019efb90-2d74-7904-9eea-ae00cd199758"
+  },
+  "key": "buggy-ball",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Buggy Ball",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ce129672-f161-4b3e-923e-20f011ba5155"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nRange: 4 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "fire",
+  "description": "Buggy fires a cannonball from a small handheld cannon he keeps hidden in his sleeve. The ball explodes on impact, dealing heavy damage in a small area. Buggy's signature finishing move — theatrical, overkill, and exactly his style.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Buggy reveals the tiny cannon hidden in his sleeve and fires a ball that explodes on impact — theatrical, over the top, and exactly his style.\n\n**How to use it:** Spend your Attack for the turn and 9 Stamina. It bursts in a radius 1 square around a point up to 4 squares away.\n\n**The details:**\n- Roll d10 + Dexterity vs each target's defense. Damage: 35 + your Agility attack score, minus Defense. Min 0.\n- Allies in the blast are caught too.\n\n**Good to know:** Stamina is paid even if it misses. Needs a plausible way to be carrying that hidden cannon.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

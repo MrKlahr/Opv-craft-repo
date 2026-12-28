@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-4197df38bfeb"
+  },
+  "key": "toshi-toshi-regression",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Toshi Toshi: Regression",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/49c217c8-4a22-43cc-a800-0c99cd621a6b"
+  },
+  "effect": "Support Action. Oppose d10 + Aura against a legal defense; attacker wins ties. On success grant Weak Physical Attacker rank 1, totaling 3 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 3. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nRange: 4 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "toshi-toshi-no-mi-age-age-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-811014a86718",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "description": "She touches a Marine sergeant and a very confused six-year-old picks up a rifle he can no longer lift.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "weak-physical-attacker",
+        "referenceId": "e385be28-d449-552c-aa4e-0c291201f5cf",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** A touch makes a full-grown opponent age backward into a feeble kid, hurting their attack power for a while.\n\n**How to use it:** Spend your Support action and Stamina (paid even on a miss). Range is 4 squares.\n\n**The details:**\n- Roll d10 + Aura against the target's defense; you win ties.\n- On success, they get **Weak Physical Attacker rank 1** until the end of your turn two turns from now — their physical damage is less during that time.\n- Using it again overlaps the existing effect rather than making it stronger.\n\n**Good to know:** Requires the Toshi Toshi no Mi (Age-Age Fruit); Devil Fruit swimming weakness applies. The visuals may suggest sleep or binding, but only the listed penalties apply in combat — turning someone into a permanent prisoner needs you to actually win the scene goal.",
+  "source_page": 81,
+  "requirements": "Requires actual access to Toshi Toshi no Mi (Age-Age Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 3
+}

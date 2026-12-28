@@ -1,0 +1,514 @@
+{
+  "$craft": {
+    "referenceId": "019f4749-cebc-7c10-8b7e-1c42c37b61cd"
+  },
+  "hp": 375,
+  "name": "Pell",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "To see Alabasta at peace under the Nefertari dynasty. To protect Vivi long enough that she becomes queen. To one day see a generation of children who don't know what war looks like.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "reckless-protector",
+        "referenceId": "01a1a1b7-2466-7520-826d-2e4ff185d486",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Protects the Nefertari royals (Cobra and Vivi) with his own body"
+    },
+    {
+      "flaw": {
+        "slug": "despair",
+        "referenceId": "ccab68af-7441-5661-8633-7610bfed55d0",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid Falcon form",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-falcon-form-pell",
+        "referenceId": "01a1e485-ac2b-7794-bbad-4cdea76de47a",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full Giant falcon",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-giant-falcon-pell",
+        "referenceId": "01a1e485-ac6f-746a-9d3e-bb0c11d56609",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0bfb093c-df50-4933-9e25-5f371aa04650",
+    "focalPoint": {
+      "x": 0.5189693451317268,
+      "y": 0
+    },
+    "variations": [
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f699feab-a7e9-40bb-95cc-3c6cc1b3e65a"
+      },
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c704b11b-d0e3-41d4-8a5d-0c8bfa1d45a3"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/822b94cb-3e90-4336-9603-3ceef3bd60e6"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/83e6537f-97d0-4cb5-9fda-56f056c12959"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/082a1d08-0d64-48a1-97e9-bad28471b7d4"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5d41f0ce-e57c-48ff-ad21-987e6b65aa9d"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/302f2279-86d6-42d1-ba97-d47863034172"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a595342a-e414-472e-997f-610e427b9526"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/689fd763-ab44-42f3-bd5c-1c00a57e2c40"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7c1be36f-2cbd-426d-97ee-f218c288617e"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8b321475-aca1-43a3-89f5-637f9fbf67e8"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/433e1fbe-f11b-49e8-af2b-fc0c779a504e"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8c930433-ffae-4a2f-bf37-813a1d62fe94"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9ea119f0-62b1-4533-9f5c-f23ab6dcd10c"
+  },
+  "level": 11,
+  "notes": "",
+  "valor": 0,
+  "voice": "78a495fdbb39",
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Observation"
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Aerial combat",
+    "Swooping strikes",
+    "Reconnaissance",
+    "Shockwave attacks (falcon form)",
+    "Loyalty",
+    "Patience",
+    "Strategic observation"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 30000,
+    "currency": "Beri"
+  },
+  "epithet": "The Falcon of Alabasta",
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 114,
+  "keywords": [
+    "alabasta",
+    "royal-guard",
+    "zoan",
+    "falcon",
+    "devil-fruit",
+    "commander",
+    "tori tori no mi — falcon"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "sea-plums-provisions",
+        "referenceId": "019f1332-030f-7504-b856-589be7ab5720",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "halberd",
+        "referenceId": "019fb3a7-d575-77a2-a0f8-eb2879ada556",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "alabastan-guard-cuirass",
+        "referenceId": "019fb390-3ee9-760f-9dd3-000457c5d6a2",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Circles Alubarna and its approaches from above, standing watch over Cobra and Vivi while whispers of trouble gather in the desert cities.",
+  "appearance": "A tall man in his thirties, muscular under his robes, with a purple line running down from each eye that gives him a falcon's face. His eyes are golden and piercing — unsettlingly intense, like a bird of prey sizing up its target. His dark hair is cropped close and practical. He wears a long white robe patterned with brown star shapes, a matching hat and a big orange necklace, with a sword on his right hip. In his falcon form, he is a magnificent peregrine with wings spanning over four meters, his plumage dark brown and gold. In hybrid form, he is a terrifying fusion — humanoid body, massive feathered wings, and taloned hands.",
+  "attributes": {
+    "guts": 9,
+    "mind": 8,
+    "spirit": 10,
+    "agility": 18,
+    "strength": 10
+  },
+  "background": "Born into a family that has served the Nefertari dynasty for generations. Pell was chosen at a young age to inherit the Tori Tori no Mi, Model: Falcon, a Devil Fruit passed down through the Royal Guard for centuries. He consumed it willingly, accepting that his life would forever belong to the crown. He trained alongside Chaka, his counterpart and closest friend, and together they became the twin pillars of Alabasta's defense — 'The Falcon and the Jackal,' guardians of the throne. He has never questioned his purpose. He has never considered a life outside the palace walls. He would die for Cobra and Vivi without hesitation.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "dive-bomb",
+        "referenceId": "019f9f64-e39f-7609-b7ab-5835cda8d17f",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pell-wings-of-alabasta",
+        "referenceId": "01a1ea47-cb94-7535-9556-e9832d53d6b8",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 12,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "pell-falcon-guardian-dive",
+        "referenceId": "01a1f3b4-1785-7079-b650-cea6b1fcc3a9",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "pell-wing-gale",
+        "referenceId": "01a1f3b4-1785-7079-b650-d4c2f2745c6e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "pell-talon-snatch",
+        "referenceId": "01a1f3b4-1785-7079-b650-d175b41e7c22",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "Pell is the Falcon — one of the Alabasta Royal Guard's two commanders, alongside Chaka the Jackal. He ate the Tori Tori no Mi, Model: Falcon, and can take the shape of a peregrine or a winged hybrid. He is the kingdom's eye in the sky and its deadliest weapon — able to fly faster than any ship can sail and strike with talons that rend steel. His loyalty to the Nefertari family is absolute; he was raised for no other purpose.",
+  "factionTies": [
+    {
+      "slug": "alabasta-royal-family",
+      "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Stoic, observant, and fiercely protective. Pell speaks rarely but meaningfully — when he gives an opinion, the king listens. He treats combat like a science, not a passion, and is known for his patience: he will circle an enemy from the air for hours, waiting for the perfect moment to strike. Despite his warrior's exterior, he has a gentle side that emerges around Vivi (whom he's guarded since she was born) and Karoo (whom he treats like a junior recruit). He respects Chaka deeply — they communicate in glances and nods, their partnership built on decades of trust.\n\nPell has no personal wealth — the Royal Guard provides everything. He doesn't think about money.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "officer",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "The two guardians",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "chaka",
+        "referenceId": "019f474a-1592-70b8-8a9a-a3fec547549e",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Pell holds the sky, and each assumes the other has it.",
+      "history": [
+        "Years side by side as Alabasta's two protectors, with a division of labour neither has ever needed to discuss."
+      ],
+      "respect": 4,
+      "affection": 4,
+      "obligation": 4,
+      "name": "Chaka"
+    },
+    {
+      "bond": "A king and the other guardian",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "cobra",
+        "referenceId": "019f4742-fa6e-7724-b4c5-6ca5d4257c7f",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Pell would spend himself entirely for the country and has never framed it as a sacrifice.",
+      "history": [
+        "Long service as the second guardian of Alabasta, and the one who flies."
+      ],
+      "respect": 5,
+      "affection": 3,
+      "obligation": 5,
+      "name": "Cobra"
+    },
+    {
+      "bond": "The guardian who carried her as a child",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "miss-wednesday",
+        "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Pell would find her anywhere the sky reaches.",
+      "history": [
+        "He has flown her over Alabasta since she was small enough to hold."
+      ],
+      "respect": 4,
+      "affection": 5,
+      "obligation": 5,
+      "name": "Miss Wednesday"
+    }
+  ],
+  "speech_manner": "Low and deliberate, with a measured calm that borders on unnerving. His voice never rises — he doesn't need volume to command attention, and when he speaks, others stop to listen. There is a slight avian quality to his pauses, as though he were scanning the conversation the way he scans the desert from a thousand feet up. He calls his brother-in-arms “Chaka” and the girl he carried as a child “Princess Vivi” when it is safe to use her title.",
+  "primaryFaction": {
+    "slug": "alabasta-royal-family",
+    "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+    "fileTypeSlug": "faction"
+  },
+  "equipment_effect": {
+    "source_key": "019fb390-3ee9-760f-9dd3-000457c5d6a2",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "alabastan-guard-cuirass",
+      "referenceId": "019fb390-3ee9-760f-9dd3-000457c5d6a2",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 2,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "conversion_notes": "",
+  "condition_note": "Hale, watchful, and forever restless with his feet on the ground.",
+  "profile": {
+    "origin": "Alabasta — Alubarna",
+    "heightCm": 188,
+    "weightKg": 82,
+    "birth_year": 1497
+  },
+  "equipped": {
+    "weapon": {
+      "slug": "halberd",
+      "referenceId": "019fb3a7-d575-77a2-a0f8-eb2879ada556",
+      "fileTypeSlug": "equipment"
+    },
+    "worn": {
+      "slug": "alabastan-guard-cuirass",
+      "referenceId": "019fb390-3ee9-760f-9dd3-000457c5d6a2",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "own_kit": [
+    {
+      "kind": "element",
+      "key": "wind",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "polearm-wielder",
+        "referenceId": "df35ca3a-de7b-5ef2-8b83-c94b22679d16",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "9b79q5.25"
+  }
+}

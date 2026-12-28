@@ -1,0 +1,43 @@
+{
+  "$craft": {
+    "referenceId": "01a28639-5edb-727b-bd40-0bcaf82ebc92"
+  },
+  "key": "iku-iku-giant-tome-drop",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Iku Iku: Giant Tome Drop",
+  "effect": "Attack Action. Oppose d10 + Intuition against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Mind + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 3 spaces.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "iku-iku-no-mi-grow-grow-fruit",
+      "referenceId": "c6804e02-ad91-53b8-b2cd-5eca5f929c93",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "crush",
+  "description": "The user touches a book, a crate or a shelf and lets it swell to giant size above the enemy, then lets it fall.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Something ordinary, a book, a crate, a shelf, grows to giant size above the enemy and drops on them. Everyone under it is hit.\n\n**How to use it:** Spend your Attack action. Costs Stamina (paid even on a miss).\n\n**The details:**\n- Target a point up to 3 squares away; everyone within 1 square of it is a target, allies too.\n- Roll d10 + Intuition vs. each target; damage 30 + your Mind attack score, minus their Resistance.\n\n**Good to know:** Requires the Grow-Grow Fruit. Keep your friends out from under it.",
+  "requirements": "Requires actual access to Iku Iku no Mi (Grow-Grow Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 3,
+  "catalogue_role": "template",
+  "adaptation_notes": "Catalogue design for the Grow-Grow Fruit: Ranged Technique 1 (3 spaces for a Mind move) and Blast Radius 1. The fruit enlarges objects, never the foe, so the damage is an object grown and dropped. No canon move name is known; the name says what it does.",
+  "minimum_core_power": 1
+}

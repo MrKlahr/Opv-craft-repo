@@ -1,0 +1,126 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-f849-7e28-813b-a6509d2da083",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 2 - Luffy meets Koby",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e2d66351-a163-48c4-9e6c-ed317cadab1e"
+  },
+  "causes": [
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 2 - Luffy meets Koby; re-read Monkey D. Luffy, Koby, Alvida and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "Luffy actually reaches Alvida’s vessel while Koby and Alvida are there and available."
+    },
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 2 - Luffy meets Koby; re-read Monkey D. Luffy, Koby, Alvida and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "Koby can meet him; any escape, declaration or alliance is chosen through the actual interaction."
+    },
+    {
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 2 - Luffy meets Koby; re-read Monkey D. Luffy, Koby, Alvida and the connected live Adventure/Pressure before resolving. This condition is not certified by the date.",
+      "condition": "Alvida’s defeat and Koby’s freedom require a resolved confrontation, surrender or successful escape; arrival alone does not secure them."
+    }
+  ],
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve the real meeting and opposition. If Koby was freed another way, preserve it and diverge the meeting; never recreate captivity to make canon happen."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "factions": [
+    {
+      "slug": "alvida-pirates",
+      "referenceId": "019f09fe-9d14-7730-a457-0f60b4ba5870",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "location": {
+    "slug": "goat-island",
+    "referenceId": "019ef5f5-7943-78d0-ab9f-26734049a28f",
+    "fileTypeSlug": "location"
+  },
+  "requires": [
+    {
+      "slug": "eb-1-monkey-d-luffy-sets-sail-from-foosha-village",
+      "referenceId": "019f8b77-f833-70d8-a859-5dbd24154d3c",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "authority": "canon",
+  "start_day": 2,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Luffy lands on Alvida's ship, meets the frightened chore boy, and defeats Alvida. Koby declares his dream: to join the Marines.",
+  "description": "Luffy meets Koby aboard Alvida's ship, defeats Alvida, and frees Koby.",
+  "predecessor": {
+    "slug": "eb-1-shell-town-captain-morgans-rule",
+    "referenceId": "019f8b77-f851-759c-9ece-dbbcc84c6b13",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Luffy lands on Alvida's ship, meets the frightened chore boy, and defeats Alvida. Koby declares his dream: to join the Marines.",
+  "schedule_type": "one_time",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Goat Island"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "koby",
+        "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+        "fileTypeSlug": "character"
+      },
+      "to": "with Luffy"
+    }
+  ],
+  "authoring_notes": "",
+  "next_occurrence": 2,
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "koby",
+      "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "alvida",
+      "referenceId": "019f09fe-e64a-7bc8-9f77-3de3c26ac876",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve the real meeting and opposition. If Koby was freed another way, preserve it and diverge the meeting; never recreate captivity to make canon happen. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [],
+  "cast": [
+    {
+      "slug": "koby",
+      "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "alvida",
+      "referenceId": "019f09fe-e64a-7bc8-9f77-3de3c26ac876",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

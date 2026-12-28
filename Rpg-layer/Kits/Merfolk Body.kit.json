@@ -1,0 +1,154 @@
+{
+  "$craft": {
+    "referenceId": "01a1b667-8d05-70c0-a1df-5977f1a329cb"
+  },
+  "name": "Merfolk Body",
+  "notes": "Held by any character with a merfolk physiology, never earned by training. Innate split with the Merfolk race file (2026 rebuild, agreed with the player): the race grants Song of the Deep, so this kit's Innate is Water-Born plus Improved Swimming — nothing granted twice. The Tier 1–3 Traits stay permission and flavor, so pace them as the player grows into the body. Merfolk signature moves are rare — the catalogue has few verified entries, so build outward from this kit rather than expecting a full native list.",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "merfolk",
+    "aquatic"
+  ],
+  "fruit_type": "",
+  "techniques": [],
+  "description": "Merfolk are the sea's graceful nobility: human bodies whose lower half becomes a long, powerful tail, carrying both grace and endurance, with a song that projects across open water where a human voice is swallowed by the waves. Their world is the ocean, which they own in a way no land-born creature ever will.",
+  "source_type": "body-source",
+  "requirements": "Represents the body itself, not learned technique: a character either has a merfolk physiology or does not. It cannot be bought or trained into, only born to or — at the GM's sole discretion — transformed into it.",
+  "weakness_text": "A merfolk body lives and breathes the sea and runs dry without it. Away from the water for too long they stiffen and wither, stamina draining as the sea is lost: the granted Flaw models that dependence on the ocean as fuel, forcing them to keep water close.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Carry a single note, call, or song across water in a way that changes what follows.",
+      "unlocks": "Skill Song of the Deep (Voice That Carries); Proficiency (Athletic) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Rule the water's motion — outmaneuver, turn, and flow through a space no land-born creature could.",
+      "unlocks": "Skill Mobile Dodge; Proficiency (Athletic) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Range the open sea for a sustained stretch — a long swim, a long siege — without flagging.",
+      "unlocks": "Skill Practiced Flow (Undersea Endurance); Proficiency (Athletic) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Be recognized across the sea as a peerless swimmer and the voice of your bloodline.",
+      "unlocks": "Skill Style Mastery (Merfolk Body)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "water-born",
+        "referenceId": "01a18c67-b9be-7b4c-85b3-3e8a19c0ac12",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "improved-swimming",
+        "referenceId": "b90acdff-890d-5ee5-926b-e34597eedd87",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "song-of-the-deep",
+        "referenceId": "01a18c67-b9af-7a74-b4cc-aaf09a1920c5",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Voice That Carries",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "mobile-dodge",
+        "referenceId": "309576f2-b558-535d-ada7-81c4ba4d7db4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Undersea Endurance",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Merfolk Body",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "fuel-dependency",
+        "referenceId": "01a1a1b7-246e-777c-8d8f-02fe1338bc0f",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/ce9b1770-4f7f-4a6d-8f68-df1e97afbf06"
+  }
+}

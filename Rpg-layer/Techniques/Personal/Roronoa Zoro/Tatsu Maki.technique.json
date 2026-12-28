@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "019f0018-8cb2-7178-9cb5-c11ce33a7c20"
+  },
+  "key": "tatsu-maki",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Tatsu Maki",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3aba431b-b875-45ce-a75a-6fa80bd990fb"
+  },
+  "owner": {
+    "slug": "zoro",
+    "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1,
+      "condition": "three swords equipped"
+    }
+  ],
+  "source": null,
+  "sources": [],
+  "based_on": {
+    "slug": "santoryu-tatsu-maki",
+    "referenceId": "019f0019-18fd-7f24-ab96-26b2d9746c11",
+    "fileTypeSlug": "technique"
+  },
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "slash",
+  "description": "Zoro spins his entire body with all three swords extended, generating a vortex of cutting force. The tornado slashes everything caught in its radius — a wide-area technique that punishes anyone trying to crowd him.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Zoro spins his whole body with all three swords out, whipping up a vortex of cutting force that slashes everything around the impact point — a whirlwind that punishes anyone trying to crowd him.\n\n**How to use it:** Spend your Attack for the turn and 8 Stamina.\n\n**The details:**\n- A **blast** with 1-square radius around the target point; everyone in that area is struck (allies included).\n- Roll d10 + Dexterity against each; ties go to you.\n- Damage = 35 + your [Agility] attack score, minus each target's Defense.\n\n**Good to know:** You pay the Stamina even if you miss. Requires all three swords equipped. The area is small but unforgiving — don't hit your friends with the vortex.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Santoryu (Three-Sword Style). Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

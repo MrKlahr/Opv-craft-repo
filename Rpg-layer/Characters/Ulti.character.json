@@ -1,0 +1,597 @@
+{
+  "$craft": {
+    "referenceId": "019faa6c-81b1-7530-88a8-39b4e20a6261"
+  },
+  "hp": 780,
+  "name": "Ulti",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "Hear Kaido say her name.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "violent",
+        "referenceId": "f7eb6c30-dfb4-54fb-9efd-bac7a37fdf2a",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "hot-blooded",
+        "referenceId": "01a1a1b7-2485-74ec-a769-cb683574b950",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Insulting Kaido or Page One"
+    },
+    {
+      "flaw": {
+        "slug": "non-proficient",
+        "referenceId": "b4ba769e-b1dc-5136-bff1-b8e4ba90dbf5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Empathy"
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid pachycephalosaurus",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-pachycephalosaurus-ulti",
+        "referenceId": "01a1e485-b129-77dc-ad12-71efc6c75564",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full pachycephalosaurus",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-pachycephalosaurus-ulti",
+        "referenceId": "01a1e485-b14e-73e9-bba5-08ac45f406ee",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d1695944-d986-48a0-bfd1-32d2d7491de5",
+    "focalPoint": {
+      "x": 0.5558823529411765,
+      "y": 0.15294117647058825
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/951f6cdc-946c-4061-9a93-5201731f0747"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2deac69f-99a0-4601-b975-49a3a6abde37"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a47fc15d-6a48-4b74-b433-ec86b85073da"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/32747645-f894-48b0-8aa0-b2636f6dcee8"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/456c7894-9372-4264-b722-878f4afb8817"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/308fe530-5b44-401c-b6ef-1a58a6950361"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c1ed9b6b-b3c4-4549-a6a5-e4c34687dd27"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cdf4179d-cb0e-4ed2-8b63-c0de19f75006"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0279734d-187d-4d4e-aebd-0c7b5a595424"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/19960430-d983-42fc-9410-89a7cd07765a"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a28e6194-810c-49ce-9205-dd858813d24f"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2e88189e-bbab-4212-9839-8b002df8bf4f"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7d4d5b32-b92c-44f3-8209-0c9ba6af70ac"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6af1963b-1577-422b-874a-ab1df4e9ca06"
+  },
+  "level": 24,
+  "notes": "",
+  "valor": 0,
+  "voice": "f8cf5c2c78d4",
+  "bounty": 400000000,
+  "gender": "Female",
+  "skills": [
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 8,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 8,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "wallcrasher",
+        "referenceId": "01a1ca74-0042-73bc-830e-3da26e4d54e4",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "A skull built for exactly one motion, and she uses it constantly",
+    "Cheerful and homicidal with no transition between",
+    "Bullies her brother and will kill anyone else who does",
+    "Always closes — her charge drives a target through whatever stands behind them"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 20000000,
+    "currency": "Beri"
+  },
+  "epithet": "Tobiroppo",
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "ryu-ryu-no-mi-model-pachycephalosaurus",
+      "referenceId": "019fae87-6d3e-72af-a456-cf1f3237a2e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 204,
+  "keywords": [
+    "beast-pirates",
+    "tobiroppo",
+    "ancient-zoan",
+    "ryu-ryu-no-mi-pachycephalosaurus",
+    "wano",
+    "onigashima"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "beast-pirates-hide-coat",
+        "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Onigashima, drilling her headbutts into whatever the crew points her at and waiting for someone to give her a reason.",
+  "appearance": "A fairly tall young woman with rounded locks of blue hair, streaked with pink, down to the middle of her back, and a pair of sharp white horns curving up like a bull's. A pink mask with a scalloped edge covers her face below the eyes, which are large and round. She lowers her head a moment before anything bad happens.",
+  "attributes": {
+    "guts": 20,
+    "mind": 9,
+    "spirit": 16,
+    "agility": 18,
+    "strength": 31
+  },
+  "background": "Promoted alongside her younger brother Page One, whom she bullies constantly and would kill for without hesitation. She has never lost a fight she was allowed to finish and treats that record as proof of something.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "pachycephalosaurus-hybrid-form",
+        "referenceId": "73f8c274-7b9c-5233-900d-36041c7d38ef",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "pachycephalosaurus-ultimate-ram",
+        "referenceId": "019fae87-6d3e-72af-a456-9088f0521f2e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 21,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "ulti-ulti-mortar",
+        "referenceId": "01a1ea50-2d2e-7490-823a-31d3e2371f77",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "ulti-onigashima-skull-meteor",
+        "referenceId": "01a1ea50-2d2e-7490-823a-2d8519fd7028",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 19,
+      "ultimate_slot": 4
+    },
+    {
+      "technique": {
+        "slug": "ulti-headbutt-bounce",
+        "referenceId": "01a1f413-193c-775b-8f06-cc02ccc8297e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "ulti-big-sis-bonk",
+        "referenceId": "01a1f413-193c-775b-8f06-c902fc5f8c67",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 21,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "One of the Tobiroppo, and the one who hits things with her head. Ulti's Ancient Zoan gives her a skull of solid bone and a temper with no floor: she is cheerful, childish and instantly homicidal, and the transition between those states takes no time at all.",
+  "factionTies": [],
+  "personality": "Bubbly and vicious in the same breath. Baby-talks, taunts, screams, and headbutts, often in that order. Cannot tolerate anyone speaking badly of Kaido or of her brother.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "officer",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "speech_manner": "High, bright and sing-song, dropping into a guttural shriek without warning and going straight back up again. Baby-talks when pleased, taunts when bored. She calls her little brother “Pay-Pay” and the captain who took them in “Kaido-sama.”",
+  "primaryFaction": {
+    "slug": "beast-pirates",
+    "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+    "fileTypeSlug": "faction"
+  },
+  "equipment_effect": {
+    "source_key": "019fb390-3eea-7614-a509-5007dc38506b",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "beast-pirates-hide-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "relationships": [
+    {
+      "bond": "Elder sister and little brother",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "page-one",
+        "referenceId": "019faa6b-42a7-7a10-b8d4-e63309157fde",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Ulti smothers Page One, bullies him and would kill anyone who hurt him.",
+      "history": [
+        "The siblings joined the Beast Pirates together and both sit among the Tobi Roppo."
+      ],
+      "respect": 3,
+      "affection": 5,
+      "obligation": 4,
+      "name": "Page One"
+    },
+    {
+      "bond": "Captain she treats like family",
+      "fear": 1,
+      "trust": 4,
+      "person": {
+        "slug": "kaido",
+        "referenceId": "019f9f64-e39f-7609-b7ad-086fbdd2a36d",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Ulti talks to Kaido more boldly than anyone else dares and still does as he says.",
+      "history": [
+        "Kaido took the siblings in after their father died."
+      ],
+      "respect": 5,
+      "affection": 3,
+      "obligation": 3,
+      "name": "Kaido"
+    }
+  ],
+  "conversion_notes": "",
+  "condition_note": "Hale, loud, and one insult away from a fight.",
+  "profile": {
+    "origin": "Wano Country / the New World",
+    "heightCm": 178,
+    "weightKg": 62,
+    "birth_year": 1499
+  },
+  "equipped": {
+    "offhand": null,
+    "worn": {
+      "slug": "beast-pirates-hide-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "ryu-ryu-no-mi-model-pachycephalosaurus",
+        "referenceId": "019fae87-6d3e-72af-a456-cf1f3237a2e6",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 24: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 24: tier 3), 3 Dec 2026."
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "729aua.34"
+  }
+}

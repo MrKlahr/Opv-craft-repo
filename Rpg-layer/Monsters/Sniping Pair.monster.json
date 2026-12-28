@@ -1,0 +1,211 @@
+{
+  "$craft": {
+    "referenceId": "01a232b0-c399-717d-b021-b4f1320cfcdf"
+  },
+  "haki": false,
+  "home": [
+    {
+      "slug": "whisky-peak",
+      "referenceId": "019ec254-afe1-7e80-bdf8-c61d7f92a489",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "alabasta",
+      "referenceId": "019f2315-9c8f-7f84-aedd-21a60fb34520",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "name": "Sniping Pair",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "feeble",
+        "referenceId": "a273c03f-1272-5390-b8f5-e865056db311",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "despair",
+        "referenceId": "ccab68af-7441-5661-8633-7610bfed55d0",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6a9566cd-90d9-4374-97d2-d5d772474c45",
+    "generation": {
+      "prompt": "A sniper pair mid-attack: a masked agent firing a rifle from the shoulder while a frog-masked agent behind him lines up her own shot, a desert road at dusk.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.820Z",
+      "finishedAt": "2026-12-11T10:42:11.628Z"
+    }
+  },
+  "level": 7,
+  "notes": "Named group of 2: Miss Father's Day and Mr. 7. Each has a row in Members with a picture and a note. Use the whole group or fewer; promote one to a Character only if the story needs them alone.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "members": [
+    {
+      "npc": {
+        "slug": "miss-fathers-day",
+        "referenceId": "01a232b0-c399-717d-b022-085242b7d067",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Miss Father's Day",
+      "note": "A frontier agent who works at range and lets her partner do the talking. Called \"The Sniping Pair\".",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/c62fdd19-9e62-4ad5-93c9-f7374a8c8176",
+        "focalPoint": {
+          "x": 0.5163211559406646,
+          "y": 0.21971833529292706
+        },
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/78b9edc3-ff65-4cdc-859c-bfc0048b9b7e"
+      }
+    },
+    {
+      "npc": {
+        "slug": "mr-7",
+        "referenceId": "01a232b0-c399-717d-b022-18501d815ef5",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Mr. 7",
+      "note": "A lanky, knock-kneed sniper with grotesque-comic proportions and an all-consuming fixation on the number 7. Called \"The Sniping Pair\". Long-range sniping.",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a29d4a08-bf3b-4fdb-a67d-6082735c1587",
+        "focalPoint": {
+          "x": 0.5363128491620112,
+          "y": 0.18688896648044692
+        },
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/48676440-648a-41c3-bb73-91daa5524afc"
+      }
+    }
+  ],
+  "behavior": "They shoot from cover at long range and keep the target pinned. They follow Baroque Works orders and flee when found.",
+  "keywords": [
+    "sniper",
+    "baroque-works",
+    "frontier-agent",
+    "sniping-pair"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 10,
+    "mind": 6,
+    "spirit": 5,
+    "agility": 8,
+    "strength": 14
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "miss-fathers-day-leap-frog-kick",
+        "referenceId": "01a1f047-6040-763c-9a16-08c2f64902c0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "miss-fathers-day-great-frog-leap-stomp",
+        "referenceId": "01a1f3d1-7099-7615-a282-421b31701e92",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "miss-fathers-day-tadpole-rush",
+        "referenceId": "01a1f3d1-7099-7615-a282-46eb11eab2dc",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "miss-fathers-day-frog-gun-volley",
+        "referenceId": "01a1f3d1-7099-7615-a282-3fb1053f7138",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "Mr. 7 and Miss Father's Day, Baroque Works Frontier Agents who work as a sniping pair.",
+  "disposition": "hostile",
+  "default_count": 2,
+  "conversion_notes": "Turned from Character into a Monster on 1 Dec 2026. Group of 2 former Character sheets. Build copied from Miss Father's Day (the median level, 7).",
+  "weapon_damage_type": "crush",
+  "links": {
+    "files": [
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    ],
+    "key": "y0cqkd.12"
+  }
+}

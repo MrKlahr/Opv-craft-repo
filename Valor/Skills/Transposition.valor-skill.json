@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "e6be3d7a-3342-5575-87ce-954fbad68d95"
+  },
+  "key": "transposition",
+  "name": "Transposition",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2055e262-95fa-4679-a6ca-b3e5fb531f32"
+  },
+  "action": "",
+  "effect": "When you Swift Step, you may choose a space occupied by an enemy or ally as your destination. As you move to their space, they are moved to the space you moved from. If the target is an enemy, make an Intuition or Aura roll that can be opposed by Intuition or Aura; if you fail, the Stamina and Support Action are wasted, and you do not move.",
+  "season": 2,
+  "special": "This may be used on a Clone you created. You must have the Swift Step Skill to take this Skill.",
+  "category": "situational",
+  "level_up": "",
+  "description": "You can quickly swap places with an ally or enemy as you teleport.",
+  "plain_words": "**What it does:** You swap places with someone when you use Swift Step.\n\n**How to use it:** Uses your Swift Step (a Support action) and its Stamina cost.\n\n**The details:**\n- When you Swift Step, pick a space occupied by an enemy or ally. You and they swap positions.\n- Swapping with an enemy: roll d10 + Intuition (Mind) or Aura (Spirit), and that enemy rolls its own Intuition or Aura to oppose. Win the roll and the swap happens.\n- If you fail, you waste the Stamina and the Support action, and you don't move at all.\n\n**Good to know:** Costs 4 Skill Points, one rank. Requires the Swift Step skill. You can even swap with a Clone you created. Great for trading places with an enemy to escape or reposition them.",
+  "in_play": "On your Move card: Swift Step into someone's space and trade places; a foe resists.",
+  "progression": "Fixed",
+  "source_page": 46,
+  "availability": "purchasable",
+  "initial_cost": 4,
+  "upgrade_cost": 0,
+  "prerequisites": "This may be used on a Clone you created. You must have the Swift Step Skill to take this Skill.",
+  "requires": {
+    "skills": [
+      {
+        "slug": "swift-step",
+        "referenceId": "6318c2b0-addb-5612-a2bc-9c5bf37b14d4",
+        "fileTypeSlug": "valor-skill"
+      }
+    ],
+    "kits": [
+      {
+        "slug": "wapu-wapu-no-mi-warp-warp-fruit",
+        "referenceId": "01a2330e-1a94-7189-bf7f-2d7290b43cf0",
+        "fileTypeSlug": "kit"
+      }
+    ]
+  },
+  "stat_adjustments": [],
+  "triggers": [
+    {
+      "when": "move",
+      "does": "swap"
+    }
+  ]
+}

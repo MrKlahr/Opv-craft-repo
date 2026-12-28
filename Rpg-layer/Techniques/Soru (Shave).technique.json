@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "019f3868-358f-7df4-add6-fee6d5a0b0e2"
+  },
+  "key": "soru-shave",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Soru (Shave)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f6271827-5925-434a-b024-f526a263d621"
+  },
+  "effect": "Support Action. Grant Swift Step rank 1 for three rounds including activation. The purchased grants cost 4 SP, so personal Core Power must be at least 2. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nAfter activation, Swift Step still requires a separate Support or Move Action and 1–4 additional Stamina at rank 1 to move that many spaces; normal Zones of Control apply. No teleportation, automatic surprise or opportunity-attack immunity is granted.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "rokushiki",
+      "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 2,
+  "description": "The user kicks the ground 10+ times in an instant, vanishing from sight and reappearing at a target location within range. Cannot pass through solid barriers.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You kick the ground so fast you blur and vanish, then reappear somewhere else nearby — the Rokushiki (world-government martial art) Shave technique.\n\n**How to use it:** Spend your Support action to turn on the Swift Step buff for the next 3 rounds (needs Stamina). You can only cast this on yourself.\n\n**The details:**\n- While the buff is on, each round it still costs a separate Support or Move action plus 1–4 Stamina to actually dart those squares.\n- Normal zone-of-control rules still apply — enemies next to you still slow your exit.\n- It's not teleporting and gives no surprise bonus, and leaving an enemy's reach never grants a free attack. You can't pass through solid walls.\n\n**Good to know:** Needs actual access to Rokushiki training. A new Boost replaces an old one rather than stacking.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Rokushiki. Source ownership alone does not purchase this entry.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "swift-step",
+        "referenceId": "6318c2b0-addb-5612-a2bc-9c5bf37b14d4",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

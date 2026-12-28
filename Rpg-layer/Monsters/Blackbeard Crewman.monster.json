@@ -1,0 +1,110 @@
+{
+  "$craft": {
+    "referenceId": "019fae9e-2dc2-7676-be7e-2f03cbc1f13f"
+  },
+  "name": "Blackbeard Crewman",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/fd6ed915-666a-4fb6-857c-d574c950d3ec"
+  },
+  "level": 10,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Fights independently rather than as a unit. No formation, no support, and no interest in a comrade going down.",
+  "keywords": [],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 7,
+    "mind": 4,
+    "spirit": 5,
+    "agility": 5,
+    "strength": 10
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "blackbeard-crewman-deserters-brutal-hook",
+        "referenceId": "01a1f047-603f-77a8-a5cd-91e770c34b5a",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "blackbeard-crewman-cutthroat-pistol-volley",
+        "referenceId": "01a1f047-603f-77a8-a5cd-8dbf0c2d4a53",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 9,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "One of the men Marshall D. Teach gathered after deserting Whitebeard — dangerous, unstructured, and picked for capability rather than loyalty.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "members": [
+    {
+      "npc": {
+        "slug": "kikipatsu",
+        "referenceId": "01a2367e-74fd-713d-9986-7060543c89e8",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Kikipatsu",
+      "note": "Jolly Blackbeard Pirate with a cotton-candy beard; brawls happily, nose red with plum beer."
+    },
+    {
+      "npc": {
+        "slug": "maki",
+        "referenceId": "01a2367e-74fe-77fb-91ad-7bf97e1a7e55",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Maki",
+      "note": "Blackbeard Pirate in a cowboy hat; cozies up to Teach and enjoys a good fight."
+    },
+    {
+      "npc": {
+        "slug": "tori",
+        "referenceId": "01a2367e-7501-7123-a221-a818591c605b",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Tori",
+      "note": "Blackbeard Pirate in a red knit cap; drinks without showing it and fights just as steadily."
+    }
+  ],
+  "home": [
+    {
+      "slug": "pirate-island-hachinosu",
+      "referenceId": "019f86cf-8995-7d50-b6ff-06873582cfb3",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

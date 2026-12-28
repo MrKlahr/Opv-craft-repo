@@ -1,0 +1,112 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7e-81f7-7060-b018-3b00a11c515a",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[FIN] 971 - Arrival at Egghead",
+  "saga": "final",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b9439a22-9e55-4118-83cd-5167e2f855e8"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "The Straw Hats arrive at Egghead and meet Vegapunk, beginning the Final Saga's first major arc."
+    },
+    {
+      "kind": "world_condition",
+      "text": "Egghead is established as a futuristic island of domes and floating laboratories with advanced machinery and seastone-powered technology."
+    }
+  ],
+  "subject": null,
+  "location": {
+    "slug": "egghead",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-dabfd023deec",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 971,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The Straw Hats reach Vegapunk's laboratory island — technology 500 years ahead of the world. The crew steps into the future. Forces: straw-hat-pirates.",
+  "predecessor": null,
+  "source_notes": "Original story (canon, not this game): The Straw Hats reach Vegapunk's laboratory island — technology 500 years ahead of the world. The crew steps into the future. Forces: straw-hat-pirates.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 971,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: The Straw Hats arrive at Egghead and meet Vegapunk, beginning the Final Saga's first major arc.",
+  "world_changes": [
+    {
+      "change": "eats_fruit",
+      "fruit": "Shima Shima no Mi (Isle-Isle Fruit)",
+      "character": {
+        "slug": "pizarro",
+        "referenceId": "019f9f64-e39f-7609-b7ac-7549ec5bef9f",
+        "fileTypeSlug": "character"
+      },
+      "person": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      }
+    },
+    {
+      "change": "eats_fruit",
+      "fruit": "Uma Uma no Mi, Model: Pegasus",
+      "person": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      },
+      "why": "Stronger, Doc Q's horse,"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "Egghead"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "aramaki",
+        "referenceId": "019f9f64-e39f-7609-b7ac-6d38dd72bb0b",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: New World"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "vegapunk",
+      "referenceId": "019f9f64-e39f-7609-b7ad-bbe58a27c2e0",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

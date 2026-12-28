@@ -1,0 +1,59 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-69fa7c1c62c1"
+  },
+  "key": "ittoryu-iai-shishi-sonson",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Ittoryu Iai: Shishi Sonson",
+  "owner": {
+    "slug": "zoro",
+    "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nDash: step 1 space before or after the strike.\n\nAccurate: +2 to attack rolls.\n\nDestruction: objects lose 2 extra durability.\n\nNeeds a Weapon: one sword drawn.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1,
+      "condition": "one sword drawn",
+      "stamina_reduction": 3
+    }
+  ],
+  "sources": [
+    {
+      "slug": "santoryu-three-sword-style",
+      "referenceId": "019fbf28-3f2b-7353-9b44-9b5d9056a90b",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "dash",
+      "rank": 1
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 12,
+  "damage_type": "slash",
+  "damage_type_2": "none",
+  "description": "One-Sword Style Draw: Lion's Song. One draw, one step, and the sword is back in its sheath before the cut is seen. Zoro found it against Mr. 1 in Alabasta, the first time he cut steel.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Zoro's one-sword finisher: a drawing cut too fast to see that cuts through steel.\n\n**How to use it:** Spend your Attack for the turn and 29 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 120 + your Agility attack score, minus each target's Defense.\n- Dash: step 1 space before or after the strike.\n- Accurate: +2 to attack rolls.\n- Destruction: objects lose 2 extra durability.\n- Needs a Weapon: one sword drawn.\n\n**Good to know:** Needs one sword. You pay the Stamina even on a miss.",
+  "requirements": "Requires actual access to Santoryu (Three-Sword Style), a sword and an earned Ultimate slot. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 14,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Alabasta, the final blow on Mr. 1), added 3 Dec 2026. Technique Level 14 (Core Power 12, Modifier levels 6), built for Zoro at level 14 ([PAR] 50 - Luffy defeats Crocodile).",
+  "minimum_core_power": 1
+}

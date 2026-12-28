@@ -1,0 +1,132 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec3-2370-75c8-a4c4-79fa9dedc799",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Toge Toge no Mi (Spike-Spike Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/68c7ea5a-fed6-46ac-b432-d578e0507183"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "stinger-finger",
+      "referenceId": "019f33b3-08f8-7ad0-b7fa-026d49999839",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "toge-toge-no-dango",
+      "referenceId": "019f33b3-1c45-7b08-8ab3-e949c705ac13",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Toge Toge no Mi (Spike-Spike Fruit) — Paramecia-type. User can grow sharp spikes from any part of their body. Spikes can pierce stone and metal. Can also grow spikes through surfaces — floor, walls, even the ground beneath an opponent.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The spikes are grown, not summoned — fighting happens at the point of growth, so a fluid, airborne opponent answers the fruit with movement rather than armour.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Grow a wall of spikes through the ground and end a charge before it starts.",
+      "unlocks": "Skill Practiced Flow (Everywhere at Once)"
+    },
+    {
+      "tier": 3,
+      "earns": "Turn a whole battlefield into a field of erupting thorns and rule the space between them.",
+      "unlocks": "Skill Violent Aura"
+    },
+    {
+      "tier": 4,
+      "earns": "Pierce an opponent who had protected themselves against everything else.",
+      "unlocks": "Skill Deeper Power (Deep Spines)"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — push the fruit past the limits of your own body.",
+      "unlocks": "Skill Awakening (Toge Toge)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Spikes Erupt"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Spikes Erupt"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Everywhere at Once",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "violent-aura",
+        "referenceId": "078c6a0f-1002-5aa2-9ed1-1d3bf43e99d6",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Deep Spines",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Toge Toge",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "violent-barrier"
+  ]
+}

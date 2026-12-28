@@ -1,0 +1,658 @@
+{
+  "$craft": {
+    "referenceId": "019fafaa-4f11-72fc-9ed5-857a683236f4"
+  },
+  "hp": 145,
+  "name": "Tenguyama Hitetsu",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "See the country he walled up finally open to the world.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "feeble",
+        "referenceId": "a273c03f-1272-5390-b8f5-e865056db311",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "slow-healing",
+        "referenceId": "393a501a-4019-5df6-a48a-a280c0650ad4",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "notes": "",
+      "trigger": "",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "tenguyama-hitetsu",
+      "kind": "identity",
+      "name": "Tenguyama Hitetsu",
+      "notes": "",
+      "trigger": "The masked swordsmith of Amigasa, hiding the old shogun",
+      "awakened": true,
+      "real_name": "Sukiyaki",
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "sukiyaki",
+      "kind": "era",
+      "name": "Sukiyaki",
+      "awakened": false,
+      "form_file": {
+        "slug": "sukiyaki-tenguyama-hitetsu",
+        "fileTypeSlug": "form",
+        "referenceId": "01a25afd-8340-7064-8eab-c4495943cbf2"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/8214da7f-b51f-4abe-9e02-660ce7bafd2a",
+    "focalPoint": {
+      "x": 0.45811881202355165,
+      "y": 0.20308909417375193
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2b3e4ff7-da4e-46e8-abd3-7b0aaa3c32bb"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/24d3c7f0-4a33-45b0-9149-602df328e4cd"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2efc36df-e966-4229-a6ca-be51c6e5e12c"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/04ddba7e-549f-49cc-bb09-3d0dcc506816"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/aa7443e4-1c29-4cc6-b986-e56cdf2b40c2"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a83f18fd-ea7c-47b1-ae17-6a80b6c9b111"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/58aa4c61-da5f-452e-a49e-9c3d50e3f1e7"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cb973f77-a3d7-4a4c-b2ef-4b3e4984ad18"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/bec62860-ba0d-4d50-94e0-455284457840"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0e03da46-a8b4-4699-91c9-58c6e1a9ad85"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/790cd564-27ac-4a5d-b4a1-a7ec6e65c0f3"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e7ad7768-90b6-4d6c-aef3-149918fbf50f"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d23e90ad-d95e-4f4f-97ca-2f03c25e5458"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1d077ec1-1271-4ca6-9ff3-54012d803b74"
+  },
+  "level": 3,
+  "notes": "",
+  "valor": 0,
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Engineering"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Shogun of Wano before Orochi",
+    "Closed the borders tighter than any lord before him",
+    "Father of Oden",
+    "Hides his face behind a tengu mask"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 30000,
+    "currency": "Beri"
+  },
+  "epithet": "The Old Shogun of Wano",
+  "profile": {
+    "origin": "Wano Country — the Flower Capital",
+    "aliases": [
+      "Kouzuki Sukiyaki"
+    ],
+    "heightCm": 158,
+    "weightKg": 55,
+    "birth_year": 1454
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 58,
+  "equipped": {
+    "worn": {
+      "slug": "lacquered-samurai-armour",
+      "referenceId": "019fb390-3eeb-77dc-a9af-df44f79bb628",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "katana",
+      "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null,
+    "accessories": [
+      {
+        "slug": "bunbuku",
+        "referenceId": "01a1d4fb-2529-7358-bceb-b159f5a67f6b",
+        "fileTypeSlug": "ego"
+      }
+    ]
+  },
+  "keywords": [
+    "wano",
+    "kouzuki-clan",
+    "former-shogun",
+    "swordsmith",
+    "ringo"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "katana",
+        "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 3
+    },
+    {
+      "item": {
+        "slug": "lacquered-samurai-armour",
+        "referenceId": "019fb390-3eeb-77dc-a9af-df44f79bb628",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 2
+    },
+    {
+      "key": "bunbuku",
+      "item": {
+        "slug": "bunbuku",
+        "referenceId": "01a1d4fb-2529-7358-bceb-b159f5a67f6b",
+        "fileTypeSlug": "ego"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "nodachi",
+        "referenceId": "019fb3a7-d575-77a2-a0f8-f8cd6e763c08",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "naginata",
+        "referenceId": "019fb3a7-d575-77a2-a0f8-f61b2d19bb08",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "kanabo",
+        "referenceId": "019fb3a7-d575-77a2-a0f8-f2ade5ea36fa",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "wano-kimono",
+        "referenceId": "019fb390-3eeb-77dc-a9b0-0852ed12c843",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 2
+    },
+    {
+      "key": "nidai-kitetsu",
+      "item": {
+        "slug": "nidai-kitetsu",
+        "referenceId": "01a21298-0455-76d4-9d30-5f9ec7cdc87e",
+        "fileTypeSlug": "ego"
+      },
+      "quantity": 1
+    },
+    {
+      "key": "enma",
+      "item": {
+        "slug": "enma",
+        "referenceId": "a42f7822-dd8e-5829-bbab-c605a59e150b",
+        "fileTypeSlug": "ego"
+      },
+      "quantity": 1
+    },
+    {
+      "key": "ame-no-habakiri",
+      "item": {
+        "slug": "ame-no-habakiri",
+        "referenceId": "01a21298-0454-75fa-ad7f-3b7e4490c379",
+        "fileTypeSlug": "ego"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Forging and mending blades in the cold of Ringo under the name Tenguyama Hitetsu. He keeps the tengu mask on and his past to himself, and waits for a sign that the Kouzuki line is not finished.",
+  "appearance": "A large old man of slightly above average height, with long white hair down his back, who hides his wrinkled face behind a red tengu mask with a very long nose. He wears a black jacket trimmed with green pom-poms over a light grey kimono. He plays the harmless village eccentric well enough that nobody in Amigasa has ever questioned it.",
+  "attributes": {
+    "guts": 3,
+    "mind": 9,
+    "spirit": 8,
+    "agility": 5,
+    "strength": 3
+  },
+  "background": "Sukiyaki ruled a closed country and closed it further, believing that was the promise his family had kept for eight hundred years. Orochi moved against him while Oden was away at sea with Whitebeard and then Roger. The country was told its Shogun had sickened and died, and the seat passed to the Kurozumi. Sukiyaki did not die. He went to Ringo, put on a long-nosed tengu mask, and became Tenguyama Hitetsu, a swordsmith who lets people believe he is no one.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "tenguyama-hitetsu",
+  "description": "Former Shogun of Wano and Oden's father. Wano believes he died long ago. He lives behind a tengu mask in Ringo as the swordsmith Tenguyama Hitetsu, and almost nobody knows.",
+  "factionTies": [
+    {
+      "slug": "kouzuki-family",
+      "referenceId": "019fafa8-dc8b-77d8-a4d6-5f7426505376",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gear_status": {
+    "bunbuku": {
+      "item": "ego/bunbuku",
+      "attunement": "accepted",
+      "functional": true,
+      "nullified_turns": 0,
+      "synchronization": 5
+    }
+  },
+  "personality": "Cheerful in public and unreadable underneath. Talks constantly about nothing to avoid talking about anything. He is kind to children, generous with his work, and utterly immovable about his own name — the one subject on which the friendly old smith simply stops speaking.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "civilian",
+  "canon_status": "canon",
+  "lasting_form": "tenguyama-hitetsu",
+  "noncombatant": true,
+  "relationships": [
+    {
+      "bond": "Father and son, a secret he keeps behind his mask",
+      "fear": 0,
+      "trust": 4,
+      "person": {
+        "slug": "oden",
+        "referenceId": "01a236bf-f44a-715a-8ba4-d9be754e40d0",
+        "fileTypeSlug": "npc"
+      },
+      "status": "ended",
+      "current": "Hitetsu grieves for Oden and guards what he left.",
+      "history": [
+        "He is Kozuki Sukiyaki, the old Shogun, and has kept Oden's swords for his children."
+      ],
+      "respect": 5,
+      "affection": 5,
+      "obligation": 4,
+      "name": "Oden"
+    },
+    {
+      "bond": "Guardian and ward",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "tama",
+        "referenceId": "019fb30e-4a48-78ec-bd18-083679e561f1",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Hitetsu looks after Tama as his own and frets over what she eats.",
+      "history": [
+        "He took the orphan girl in at Amigasa Village."
+      ],
+      "respect": 3,
+      "affection": 5,
+      "obligation": 4,
+      "name": "Tama"
+    },
+    {
+      "bond": "The heir he keeps a sword for",
+      "fear": 0,
+      "trust": 4,
+      "person": {
+        "slug": "momonosuke",
+        "referenceId": "019f9f64-e39f-7609-b7ad-2a1526ab6d6f",
+        "fileTypeSlug": "character"
+      },
+      "status": "distant",
+      "current": "Hitetsu holds Ame no Habakiri for the day Momonosuke returns.",
+      "history": [
+        "The boy vanished with the Scabbards on the night the castle burned."
+      ],
+      "respect": 3,
+      "affection": 4,
+      "obligation": 5,
+      "name": "Momonosuke"
+    },
+    {
+      "bond": "The usurper who took his country",
+      "fear": 2,
+      "trust": -4,
+      "person": {
+        "slug": "orochi",
+        "referenceId": "019f9f64-e39f-7609-b7ad-33702a41e462",
+        "fileTypeSlug": "character"
+      },
+      "status": "hostile",
+      "current": "Hitetsu hides from Orochi behind a mask and a craftsman's name.",
+      "history": [
+        "Orochi's grandmother tricked him out of the shogunate while he lay ill."
+      ],
+      "respect": -4,
+      "affection": -5,
+      "obligation": 0,
+      "name": "Orochi"
+    }
+  ],
+  "speech_manner": "Cheerful, chatty old craftsman. Talks at length about nothing, laughs at his own remarks and praises his swords. Turns aside any question about his name; that subject closes him completely.",
+  "condition_note": "Old but sound; his hands are still steady at the forge.",
+  "primaryFaction": {
+    "slug": "kouzuki-family",
+    "referenceId": "019fafa8-dc8b-77d8-a4d6-5f7426505376",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eeb-77dc-a9af-df44f79bb628",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "lacquered-samurai-armour",
+      "referenceId": "019fb390-3eeb-77dc-a9af-df44f79bb628",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 2,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "links": {
+    "files": [
+      {
+        "slug": "ame-no-habakiri-heaven-cleaving-cut",
+        "referenceId": "01a21295-38e0-70d9-85a5-a9d787b2d61c",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "enma-devouring-flame-cut",
+        "referenceId": "01a1f04f-761a-740c-8f30-8248993a9578",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "giant-sword-slash",
+        "referenceId": "019f34ed-65f2-7b3c-800f-8801f81e4c01",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "mane-mane-copy-face",
+        "referenceId": "019fa4ed-346d-75fa-9527-d2aeb33bc2fd",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "nagi-nagi-soundless-approach",
+        "referenceId": "019fa4e3-a7a3-74b1-88fc-ca8cae48f096",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "nidai-kitetsu-calamity-wave-cut",
+        "referenceId": "01a21295-38e1-7369-bd3f-b3da35b765a1",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "quick-stab",
+        "referenceId": "019f9e10-2b02-7609-850f-d94ace9f42c2",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "smoke-screen",
+        "referenceId": "019efb90-7ffd-7c5c-8a21-7c7833e15bb6",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "target-mark",
+        "referenceId": "019fd1fc-c51d-7128-88ee-a2255aa8349b",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "thrust",
+        "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "discretion",
+        "referenceId": "495eb163-8955-5c5b-b050-5f1f23716882",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "favorable-insight",
+        "referenceId": "aac7b64c-03df-5fd3-84f6-f5dbe26859e0",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "long-reach",
+        "referenceId": "41dc8cac-7b10-5b1e-82e2-ec9d874324d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "polearm-wielder",
+        "referenceId": "df35ca3a-de7b-5ef2-8b83-c94b22679d16",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "powerful-blow",
+        "referenceId": "9b3047ef-34be-5dbe-893c-f73f2b32f450",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "quick-to-act",
+        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sense-malice",
+        "referenceId": "798dab8d-3388-5355-afb6-d2244d5b3b15",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "size-up",
+        "referenceId": "438f280c-e835-5ca4-ba7c-713b765b5902",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "violent-aura",
+        "referenceId": "078c6a0f-1002-5aa2-9ed1-1d3bf43e99d6",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "1w6fbfs.23"
+  }
+}

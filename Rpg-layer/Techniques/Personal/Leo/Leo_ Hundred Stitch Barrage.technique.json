@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-2d2e-7490-8238-62fef0afabfb"
+  },
+  "key": "leo-hundred-stitch-barrage",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Leo: Hundred Stitch Barrage",
+  "owner": {
+    "slug": "leo",
+    "referenceId": "5bc69e71-9bd3-50c0-8b88-c5668ea655fb",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nLine: 6 spaces in a straight line; allies in the line are hit too.\n\nMultiple Targets: up to 4 different targets; never the same target twice.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    }
+  ],
+  "core_power": 17,
+  "damage_type": "pierce",
+  "description": "A blur of tiny needles and thread rips through the line of enemies.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) Rapid stabs along a line that hit several foes.\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 160 + your Agility attack score, minus each target's Defense.\n- Line: 6 spaces in a straight line; allies in the line are hit too.\n- Multiple Targets: up to 4 different targets; never the same target twice.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 17.",
+  "source_page": 94,
+  "requirements": "Leo must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/583a0602-dca0-4584-9d33-8704791be5b8"
+  }
+}

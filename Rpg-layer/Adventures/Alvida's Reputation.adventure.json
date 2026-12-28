@@ -1,0 +1,154 @@
+{
+  "$craft": {
+    "referenceId": "01a01413-037b-7d30-801f-d6d7b68ef414"
+  },
+  "name": "Alvida's Reputation",
+  "hooks": [
+    {
+      "hook": "The Alvida Pirates are operating openly near Goat Island; a merchant raises a white flag before the ship can be identified.",
+      "source": "Canon event and Pressure stage 1",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: The Alvida Pirates are operating openly near Goat Island; a merchant raises a white flag before the ship can be identified."
+    },
+    {
+      "hook": "Someone is asking in three ports about a boy in a straw hat and paying for the answer.",
+      "source": "Pressure stage 2",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: Someone is asking in three ports about a boy in a straw hat and paying for the answer."
+    },
+    {
+      "hook": "The Alvida Pirates put in at a port they have no business in and are not taking anything.",
+      "source": "Pressure stage 3",
+      "available": false,
+      "availability_condition": "The specific sign described in this hook has actually occurred, still exists, and is perceptible from the current scene or communicated by an established witness. The linked Pressure stage is only a candidate cause; check its actual result before exposing the sign. Neither a date nor this prepared hook creates evidence. Required sign: The Alvida Pirates put in at a port they have no business in and are not taking anything."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/fea7d834-dd88-4616-b197-5248f9400a1f",
+    "focalPoint": {
+      "x": 0.5626422337073916,
+      "y": 0.11013986013986014
+    }
+  },
+  "scale": "adventure",
+  "truth": "GM-ONLY. This is a personal-vanity pressure built around Alvida, not a conspiracy: no backer, no middleman. No one is orchestrating her; the reward she wants is public fear, and the threat is public shame.\n\n1. ORIGIN — THE SHIP (about two years before Day 1): Koby, then a boy of about thirteen, went out in a fishing boat and boarded the wrong vessel — Alvida's. The choice was chore boy or overboard; he chose chore boy. Two years aboard followed: scrubbing decks, taking beatings, apologizing for existing, and believing Alvida's lie that the sea was full of monsters so he would never try to leave.\n2. KOBY'S HIDDEN DREAM (held throughout, hidden from Alvida): Through all of it Koby filed away one thing she could not take — the Marines not as an institution but as an idea of justice. Alvida does not know this; she treats his obedience as something she owns. His escape is a private pressure and does NOT belong to this revenge chain, though it can be the spark that humiliates her.\n3. ALVIDA'S STANDING (established before Day 1): Iron Mace Alvida rules her single ship and the Goat Island lanes by terror and vanity. Her crew is lazy, disposable and folds under real resistance; her real weapon is the reputation that makes merchants raise a white flag before her ship is even identified.\n4. THE HIDDEN FLAW (present from the start): Alvida is terrified of being seen as weak or ugly, and that insecurity is the entire engine of the hunt this Adventure describes. A genuine public humiliation of her name — a real escape, a challenge, a defeat — is the one thing that turns vanity into a grudge worth chasing. Nothing yet has done that.\n5. ESCALATION (conditional, no fixed day): the revenge pressure stays dormant until an actual humiliation occurs and Alvida actually learns enough to act. Stage 2 — someone asks in three ports about a boy in a straw hat, paying for the answer. Stage 3 — the Alvida Pirates put in at a port they have no business in and take nothing. Each fires only on its own reported sign.\n6. COVER-UP / PRESSURE: Alvida's intimidation keeps the story hers, and any witness who would laugh is silenced or told a worse version of the tale. The pressure is reputation itself: every story that reaches her either protects the name or breaks it, and she responds only to the one that breaks it.\n7. WHERE IT STANDS NOW (Day 1): the ship still works the Goat Island lanes; Koby is still aboard; Alvida continues her usual piracy and has no confirmed humiliation to answer (see [EB] 1 - Alvida Pirates active near Goat Island). No escape target, no informant and no fixed revenge plan exist yet.\n8. WHAT EACH SIDE WANTS: Alvida wants the name feared, and — only once it is actually damaged — to catch whoever injured it and overpower them before witnesses. Koby wants a credible way off the ship and toward the Marine ideal he keeps. If nobody acts, Alvida keeps her lanes until a humiliation lands; then she will hunt it. The revenge may concern any responsible actor, not automatically Luffy — the boy in a straw hat is one candidate, never a certainty.\n9. POSSIBLE ENDINGS (never decided, never promised): the humiliation never lands and her dread visits nothing; it lands and the chase ends in her defeat, capture, a negotiated surrender, or a drawn-out failed pursuit; or someone else humbles her instead of the straw-hat crew. Whether Koby leaves with Luffy or finds another door is settled by actual interaction (see [EB] 2 - Luffy meets Koby), not by this chain.",
+  "actors": [
+    {
+      "goal": "Maintain fear on the shipping lanes; respond to an actual humiliation if one occurs.",
+      "actor": {
+        "slug": "alvida",
+        "referenceId": "019f09fe-e64a-7bc8-9f77-3de3c26ac876",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Koby is aboard. Reliable reports of any later escape, challenge and target must be acquired before a pursuit.",
+      "limit": "The crew is beatable; the interest is the reputation, not an unstoppable fight.",
+      "assumes": "A public ending can repair the story where it was damaged.",
+      "current_plan": "Continue the existing piracy. If a real humiliation occurs, investigate and choose a reachable response."
+    },
+    {
+      "goal": "Maintain fear on the shipping lanes; respond to an actual humiliation if one occurs.",
+      "actor": {
+        "slug": "alvida-pirates",
+        "referenceId": "019f09fe-9d14-7730-a457-0f60b4ba5870",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "Koby is aboard. Reliable reports of any later escape, challenge and target must be acquired before a pursuit.",
+      "limit": "The crew surrenders when Alvida does.",
+      "assumes": "Fear and witnesses will keep the name intact.",
+      "current_plan": "Continue the existing piracy. If a real humiliation occurs, investigate and choose a reachable response."
+    },
+    {
+      "goal": "Survive aboard Alvida’s ship and find a chance to pursue his dream of joining the Marines.",
+      "actor": {
+        "slug": "koby",
+        "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+        "fileTypeSlug": "character"
+      },
+      "knows": "He knows Alvida’s daily cruelty and the ship’s routines from two years aboard. He has not yet met Luffy or enlisted.",
+      "limit": "Fear, captivity and lack of training constrain him; an offered chance still requires his own response.",
+      "assumes": "The Marines represent a better life, though he has little direct experience.",
+      "current_plan": "Do his assigned work while watching for a credible way to escape; no fixed rescuer or escape date."
+    }
+  ],
+  "places": [
+    {
+      "slug": "goat-island",
+      "referenceId": "019ef5f5-7943-78d0-ab9f-26734049a28f",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "dormant",
+  "premise": "Alvida already rules her ship through fear. A future public escape or humiliation could turn that vanity into a hunt for whoever actually damaged her reputation.",
+  "factions": [
+    {
+      "slug": "alvida-pirates",
+      "referenceId": "019f09fe-9d14-7730-a457-0f60b4ba5870",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Alvida already terrorizes the Goat Island lanes; Koby remains aboard at Day 1. This revenge pressure stays dormant until an actual escape or public humiliation reaches Alvida. It may concern any responsible actor, not automatically Luffy. A sighting is a lead, not a victory. Resolve pursuit and resistance from actual competence, including an NPC target who can fight back.\n\nStages are conditional milestones: completed baseline rows are not reapplied. Check each pending row’s own causes even if an independent earlier branch was invalidated. `progress` counts completed rows; it is not permission to execute a consequence. Preserve actual owners, witnesses and one-time transfers. Source label preserves migration provenance only.\n\nAdventure actor rows are bounded starting models. Re-read current Character, Relationship and Fact Sheet for relevant knowledge; goals/assumptions do not reveal GM truth. The player controls any canon actor selected as PC.\n\nCHAIN: none. Alvida acts on her own vanity; there is no backer, middleman or enforcer beyond her and her own crew. They are NOT one chain with Buggy's Claim On Orange Town — a separate East Blue pirate crew in the same Koby/Zoro/Luffy era that shares no cause, backer or enforcer. No new Character, Location or Faction file is needed for this Adventure. Secret: Koby's Dream of the Marines.",
+  "characters": [
+    {
+      "slug": "alvida",
+      "referenceId": "019f09fe-e64a-7bc8-9f77-3de3c26ac876",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "koby",
+      "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "rumoured",
+  "description": "Alvida already rules her ship through fear.",
+  "source_kind": "migrated-redthread",
+  "canon_events": [
+    {
+      "slug": "eb-1-alvida-pirates-active-near-goat-island",
+      "referenceId": "019f8b77-f838-7230-a043-7a26ef409652",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "Record only information actually learned. Intimidation, assault or retaliation against an informant is a separate attempted act requiring opportunity and opposition; no automatic victim or military gain.",
+    "Record the actual surrender, injury, captivity or death only if resolved. Failed pursuit, escape, resistance or negotiation changes the outcome. Reevaluate affected canon consequences if the target is pivotal; importance neither grants immunity nor makes Alvida win."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "alvida-pirates",
+        "referenceId": "019f09fe-9d14-7730-a457-0f60b4ba5870",
+        "fileTypeSlug": "faction"
+      },
+      "action": "Maintain intimidation on the Goat Island shipping lanes.",
+      "status": "occurred",
+      "condition": "Alvida and her functioning crew have an established intimidation operation near Goat Island.",
+      "consequence": "Already established before Day 1; acknowledgment only. Baseline context already established. Do not replay attacks or award resources for marking it complete."
+    },
+    {
+      "actor": {
+        "slug": "alvida",
+        "referenceId": "019f09fe-e64a-7bc8-9f77-3de3c26ac876",
+        "fileTypeSlug": "character"
+      },
+      "action": "Trace an actual public humiliation through witnesses, informants and reachable ports.",
+      "status": "prepared",
+      "condition": "A real escape or humiliation has occurred; a reliable report identifies a target and a lead Alvida has actually obtained.",
+      "consequence": "Record only information actually learned. Intimidation, assault or retaliation against an informant is a separate attempted act requiring opportunity and opposition; no automatic victim or military gain."
+    },
+    {
+      "actor": {
+        "slug": "alvida",
+        "referenceId": "019f09fe-e64a-7bc8-9f77-3de3c26ac876",
+        "fileTypeSlug": "character"
+      },
+      "action": "Catch and publicly overpower the identified target to restore her reputation.",
+      "status": "prepared",
+      "condition": "Alvida has reached the actual target and won a resolved confrontation, or secured a negotiated surrender before witnesses.",
+      "consequence": "Record the actual surrender, injury, captivity or death only if resolved. Failed pursuit, escape, resistance or negotiation changes the outcome. Reevaluate affected canon consequences if the target is pivotal; importance neither grants immunity nor makes Alvida win."
+    }
+  ],
+  "canon_relation": "canon-adjacent",
+  "last_changed_day": 1
+}

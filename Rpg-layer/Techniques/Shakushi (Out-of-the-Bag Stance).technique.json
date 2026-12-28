@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f1364-f180-7d2c-b754-6e161110392a"
+  },
+  "key": "shakushi-out-of-the-bag-stance",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Shakushi (Out-of-the-Bag Stance)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/0891dcc4-3ade-4ada-9e20-b0f95ca6df2d"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 2 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nMove 2 extra spaces before or after the attack; this does not ignore Zones of Control.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "dash",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "weapon",
+  "description": "Kuro vanishes into a frenzied, untargeted blade flurry — a storm of slashes in every direction at once. The attack is so fast and indiscriminate that it strikes everyone in reach, friend and foe alike. After the flurry, Kuro reappears somewhere nearby, often in a more advantageous position.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Kuro vanishes into a wild, untargeted flurry of slashes that hits everything around him and everyone nearby, then repositions a few steps.\n\n**How to use it:** Spend your Attack action and 13 Stamina.\n\n**The details:**\n- The blast covers radius 2 around a target point — friends caught in it take damage too.\n- Roll d10 + Agility; each target rolls to defend. Ties go to you.\n- Damage: 45 + your Agility attack score, minus each target's Defense.\n- You also move 2 extra squares before or after the attack.\n\n**Good to know:** The extra move does NOT dodge Zones of Control — leaving an enemy's reach still costs movement. Reckless but very powerful; keep allies clear of the blast.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 3,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea50-2d2e-7490-8236-e553a3643d86"
+  },
+  "key": "black-maria-burning-web-trap",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Black Maria: Burning Web Trap",
+  "owner": {
+    "slug": "black-maria",
+    "referenceId": "019faa62-9a5e-761c-9449-5171c2f19297",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nRanged: targets up to 4 spaces away; can reach Flying targets.\n\nBlast: radius 2 around the target point; allies in the area are hit too, the user is not.\n\nMultiple Targets: up to 3 different targets; never the same target twice.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "kumo-kumo-no-mi-model-rosamygale-grauvogeli",
+      "referenceId": "019fae87-6d3e-72af-a456-c68770415ba0",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 2
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    }
+  ],
+  "core_power": 15,
+  "damage_type": "fire",
+  "description": "She sets her web alight and the flames run along every strand toward the trapped.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A ranged fire web that hits several targets in an area.\n\n**How to use it:** Spend your Attack for the turn and 40 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Muscle (Strength); each target rolls to defend. Match or beat them to hit.\n- Damage: 144 + your Strength attack score, minus each target's Defense.\n- Ranged: targets up to 4 spaces away; can reach Flying targets.\n- Blast: radius 2 around the target point; allies in the area are hit too, the user is not.\n- Multiple Targets: up to 3 different targets; never the same target twice.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 15.",
+  "source_page": 94,
+  "requirements": "Black Maria must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a680f079-0db7-43f1-8483-e329d0b39b70"
+  }
+}

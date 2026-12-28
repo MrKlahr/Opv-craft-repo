@@ -1,0 +1,126 @@
+{
+  "$craft": {
+    "referenceId": "c551a1c3-8468-560b-97a2-c479304098a9"
+  },
+  "haki": false,
+  "name": "Blugori",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/eebcfbcb-55ed-4e60-8f63-90231f5e3b6b",
+    "generation": {
+      "prompt": "A towering Blugori jailer—blue-furred, gorilla-built, nearly twice a man’s height—charges straight toward the viewer, silently swinging an enormous double-headed axe in a brutal, sweeping attack. A rough skull-marked hood shadows its bestial face; matted cobalt fur, massive shoulders, scarred knuckles, and iron restraints give it a fearsome, battle-worn silhouette. One or two fellow Blugori thunder behind it through dust and smoke, reinforcing the relentless pack hunt. Set the encounter in a grim stone prison corridor, with broken chains, barred cells, and scattered debris fading into shadow. Dynamic low-angle three-quarter composition, the axe head sweeping across the foreground; emphasize crushing weight, speed, and savage determination. Premium modern pirate-adventure anime illustration: controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte fur and metal, coherent directional lighting, deep moody shadows, warm sparks and cold blue highlights, subtle action streaks and impact grit.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 9,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Apply the complete NPC category package from the GM Guide. Guards of Impel Down, mostly on Level 1 and 2 and wherever a prisoner has slipped loose. Saldeath directs them with his trident-flute.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Hunts in a pack. When the alarm or Saldeath's flute sounds, every Blugori in earshot runs at the escaped prisoner and swings. They never speak, never negotiate and do not stop chasing while the target is in sight. They drag whoever they bring down back to a cell. Without orders they stand their post.",
+  "keywords": [
+    "impel-down",
+    "jailer",
+    "world-government",
+    "beast"
+  ],
+  "npc_type": "soldier",
+  "attributes": {
+    "guts": 12,
+    "mind": 3,
+    "spirit": 5,
+    "agility": 9,
+    "strength": 14
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "blugori-twin-head-axe-whirl",
+        "referenceId": "01a1f047-603f-77a8-a5cd-973749109467",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A hulking blue-furred gorilla from the sea, as tall as two men, with a skull-marked hood over its head and a huge double-headed axe. Impel Down keeps them by the dozen as silent guards.",
+  "disposition": "Hostile to any prisoner out of a cell and to intruders. Ignores staff.",
+  "default_count": 4,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "slash",
+  "home": [
+    {
+      "slug": "impel-down",
+      "referenceId": "019f2835-4bb3-75ac-a78e-4a78e44e1080",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    ],
+    "key": "1qi2kkl.8"
+  }
+}

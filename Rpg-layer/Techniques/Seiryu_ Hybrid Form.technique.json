@@ -1,0 +1,70 @@
+{
+  "$craft": {
+    "referenceId": "96ba8268-a055-5f13-aa04-e25c57be4d30"
+  },
+  "key": "seiryu-hybrid-form",
+  "core": "transformation",
+  "haki": false,
+  "mode": "technique",
+  "name": "Seiryu: Hybrid Form",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/0579c61c-b59c-4154-ac63-f7d2cf80f531"
+  },
+  "effect": "Ultimate Transformation, Support Action, once per scene using an earned Ultimate slot. Restore 10 × character Level Health up to maximum; while transformed gain +1 to every Active Attribute and Physical Attacker rank 2, Tough rank 2, Increased Size rank 1, Fly rank 1. Grants cost 26 SP; personal Core Power must be at least 13. Duration is the scene unless ended early. It cannot be Nullified. Other Transformations do not stack Active Attribute or Skill bonuses without Consecutive Transformation.\n\nThis is the hybrid form, part human and part beast, the fruit's strongest fighting shape. Shifting into the same shape without this Technique changes only the look: these combat benefits require the paid Ultimate. It never copies an ally’s whole sheet or grants every Source catalogue Technique.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "uo-uo-no-mi-model-seiryu",
+      "referenceId": "019f9f64-e39f-7609-b7ae-87aa1deabf36",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 13,
+  "damage_type": "none",
+  "description": "Scales, horns and a dragon's tail on a giant who has kept his arms, his club and his temper.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** An Ultimate move. The user takes the hybrid form, part human and part beast, the fruit's strongest fighting shape, and is healed as they change.\n\n**How to use it:** Spend your Support action and its Stamina (3 × your Core Power for this Technique). Once per scene, using an earned Ultimate slot.\n\n**The details:**\n- Restore 10 × your level in Health (up to your maximum).\n- While transformed you get +1 to every Active Attribute, plus Physical Attacker rank 2 (stronger physical attacks), Tough rank 2 (tougher against damage), Increased Size rank 1 (a much bigger body), Fly rank 1 (you can fly).\n- Lasts for the whole scene unless you end it early.\n\n**Good to know:** This can't be Nullified, and Transformations don't stack. Requires the Uo Uo no Mi, Model: Seiryu and mastery Tier 3 in it. It is stronger than the Beast Form and comes later.",
+  "source_page": 94,
+  "requirements": "Requires actual access to Uo Uo no Mi, Model: Seiryu and mastery Tier 3 in it. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 10,
+  "catalogue_role": "template",
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 13
+}

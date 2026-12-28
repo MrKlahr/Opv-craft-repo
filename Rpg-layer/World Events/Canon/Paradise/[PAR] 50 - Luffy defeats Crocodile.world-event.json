@@ -1,0 +1,278 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-adee-7308-9ace-f6898a7c134f",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 50 - Luffy defeats Crocodile",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/86a43f7c-7242-4e5e-b096-a229cd4fa290"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Record the actual conflict outcome. Another liberator, negotiated end or Luffy’s defeat diverges the named victory; do not grant Gum-Gum Storm, Pluton knowledge or nationwide rain from the event name."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "alabasta",
+    "referenceId": "019f2315-9c8f-7f84-aedd-21a60fb34520",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 50,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Gum-Gum Storm through the bedrock. The Warlord falls. Rain returns to Alabasta.",
+  "predecessor": {
+    "slug": "par-50-the-battle-for-alubarna",
+    "referenceId": "019f8b7c-adfa-711c-a8bf-1b89cb0838c3",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Gum-Gum Storm through the bedrock. The Warlord falls. Rain returns to Alabasta.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 50,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Record the actual conflict outcome. Another liberator, negotiated end or Luffy’s defeat diverges the named victory; do not grant Gum-Gum Storm, Pluton knowledge or nationwide rain from the event name. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "the-drought-crocodile-sells",
+      "referenceId": "01a01413-2919-74a0-bb50-48696523ec3b",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "causes": [
+    {
+      "condition": "Luffy and Crocodile are alive, available and actually converge in an unresolved conflict; prior removal of either breaks this particular duel.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - Luffy defeats Crocodile; re-read Monkey D. Luffy, Crocodile, Nico Robin, Nefertari Vivi, Nefertari Cobra and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Luffy has an actual means to strike Crocodile’s Logia state, or obtains one through resolved experimentation or aid; arrival alone is not a counter.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - Luffy defeats Crocodile; re-read Monkey D. Luffy, Crocodile, Nico Robin, Nefertari Vivi, Nefertari Cobra and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Crocodile retains his real abilities/resources and can act; Luffy’s win and technique use require actual conflict resolution and learned capability.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - Luffy defeats Crocodile; re-read Monkey D. Luffy, Crocodile, Nico Robin, Nefertari Vivi, Nefertari Cobra and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Ending drought, securing the kingdom, Robin’s translation and informing the population are separate consequences with their own causes.",
+      "status": "intact",
+      "evidence": "Authored dependency from [PAR] 50 - Luffy defeats Crocodile; re-read Monkey D. Luffy, Crocodile, Nico Robin, Nefertari Vivi, Nefertari Cobra and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "baroque-works",
+      "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "alabasta-royal-family",
+      "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Canon: Gum-Gum Storm through the bedrock.",
+  "headline": "Warlord Crocodile fell in Alabasta",
+  "ends_danger": [
+    "mr-zero"
+  ],
+  "world_changes": [
+    {
+      "change": "grows",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "level": 15,
+      "why": "Canon crew growth (Luffy defeats Crocodile).",
+      "moves": [
+        {
+          "technique": {
+            "slug": "gum-gum-storm",
+            "referenceId": "01a23950-246b-774b-a1a6-564caca7819e",
+            "fileTypeSlug": "technique"
+          },
+          "ultimate_slot": 1,
+          "replaces": {
+            "slug": "gum-gum-whip",
+            "referenceId": "01a1b65b-397d-7a28-a9b5-a735e0bb103f",
+            "fileTypeSlug": "technique"
+          }
+        }
+      ]
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "zoro",
+        "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+        "fileTypeSlug": "character"
+      },
+      "level": 14,
+      "why": "Canon crew growth (Luffy defeats Crocodile).",
+      "moves": [
+        {
+          "technique": {
+            "slug": "ittoryu-nigiri",
+            "referenceId": "019f0019-5380-7cfc-9e27-2ba5f078d10f",
+            "fileTypeSlug": "technique"
+          }
+        },
+        {
+          "technique": {
+            "slug": "ittoryu-iai-shishi-sonson",
+            "referenceId": "01a23950-246b-774b-a1a6-69fa7c1c62c1",
+            "fileTypeSlug": "technique"
+          },
+          "ultimate_slot": 1,
+          "replaces": {
+            "slug": "tatsu-maki",
+            "referenceId": "019f0018-8cb2-7178-9cb5-c11ce33a7c20",
+            "fileTypeSlug": "technique"
+          }
+        }
+      ]
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "nami",
+        "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+        "fileTypeSlug": "character"
+      },
+      "level": 11,
+      "why": "Canon crew growth (Luffy defeats Crocodile).",
+      "moves": [
+        {
+          "technique": {
+            "slug": "nami-cyclone-tempo",
+            "referenceId": "01a20af3-f795-74ad-93d9-3d8a09685d4f",
+            "fileTypeSlug": "technique"
+          }
+        },
+        {
+          "technique": {
+            "slug": "nami-thunderbolt-tempo",
+            "referenceId": "01a20af3-f795-74ad-93d9-45a4eee9c8a2",
+            "fileTypeSlug": "technique"
+          }
+        }
+      ]
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "usopp",
+        "referenceId": "019f139f-b33f-7bfc-aa8b-684d47d1f581",
+        "fileTypeSlug": "character"
+      },
+      "level": 9,
+      "why": "Canon crew growth (Luffy defeats Crocodile)."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "sanji",
+        "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+        "fileTypeSlug": "character"
+      },
+      "level": 13,
+      "why": "Canon crew growth (Luffy defeats Crocodile).",
+      "moves": [
+        {
+          "technique": {
+            "slug": "mouton-shot",
+            "referenceId": "01a23950-246b-774b-a1a6-19ef4ae3a711",
+            "fileTypeSlug": "technique"
+          },
+          "replaces": {
+            "slug": "collier-shoot",
+            "referenceId": "019f1512-e4cd-7f3c-ae72-191a4a7627c8",
+            "fileTypeSlug": "technique"
+          }
+        }
+      ]
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "chopper",
+        "referenceId": "019f38f8-6e51-714c-b784-e4143a90a60c",
+        "fileTypeSlug": "character"
+      },
+      "level": 12,
+      "why": "Canon crew growth (Luffy defeats Crocodile)."
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "crocodile",
+        "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+        "fileTypeSlug": "character"
+      },
+      "to": "Impel Down"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "mr-3",
+        "referenceId": "019f33b0-5143-7910-a49a-9b3bfd730873",
+        "fileTypeSlug": "character"
+      },
+      "to": "Impel Down"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "par-50-arrival-at-alabasta",
+      "referenceId": "019f8b7c-adda-7188-90be-aacd7325be7b",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "crocodile",
+      "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "crocodile",
+      "referenceId": "019f33af-d6dc-7308-8ce0-fa17d95d72fb",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "robin",
+      "referenceId": "019f33af-f53e-7868-bf13-a54cdf54d0b5",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "miss-wednesday",
+      "referenceId": "019f3169-a951-7a98-8466-965251df63db",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "cobra",
+      "referenceId": "019f4742-fa6e-7724-b4c5-6ca5d4257c7f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

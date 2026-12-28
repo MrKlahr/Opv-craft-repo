@@ -1,0 +1,46 @@
+{
+  "$craft": {
+    "referenceId": "019f1ce1-366e-7af8-a263-818916891f9f",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Healing Potion",
+  "slot": "misc",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2eb90889-3829-4498-aeb7-48f8233e897d"
+  },
+  "notes": "",
+  "value": 2000,
+  "origin": "",
+  "rarity": "common",
+  "weight": 0.5,
+  "category": "consumable",
+  "keywords": [
+    "medicine",
+    "healing",
+    "doctor"
+  ],
+  "valor_use": "Consume one accessible vial with a Support Action and 3 Stamina. Using the Potion Heal construction at fixed Core Power 2, restore 15+ceil(user Guts/2) Health to the willing drinker or willing recipient, capped at that target’s maximum Health.",
+  "item_level": 1,
+  "techniques": [
+    {
+      "slug": "potion-heal",
+      "referenceId": "019f1ce1-31bb-7c08-8c62-3745234c3ebc",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "description": "A small glass vial of Baratie's own restorative tonic. Restores HP when drunk.",
+  "is_template": false,
+  "power_class": "ordinary",
+  "skill_grants": [],
+  "is_consumable": true,
+  "equipment_role": "other",
+  "equipment_traits": [
+    "medicine",
+    "single-use",
+    "fixed-dose"
+  ],
+  "mechanical_notes": "Explicit campaign consumable adaptation of the existing Potion Heal numerical reference, not a printed special-equipment Skill package. One physical vial grants one activation and is then expended. The user does not purchase or learn a reusable Technique from drinking it, and personal Core Power does not increase this fixed-dose effect. It restores no Stamina, cures no condition, cannot raise the dead and never exceeds maximum Health. Record the inventory and resource changes once; no persistent equipment-effect lease remains after consumption."
+}

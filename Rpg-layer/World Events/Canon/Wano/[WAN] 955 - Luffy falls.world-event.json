@@ -1,0 +1,146 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7d-13f6-7d0c-86d7-1d9383b0a6ac",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[WAN] 955 - Luffy falls",
+  "saga": "wano",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/24588840-133d-4158-84f7-e6b980dcd58c"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Kaido defeats Luffy and knocks him into the sea, leaving the alliance believing him dead."
+    }
+  ],
+  "subject": {
+    "slug": "luffy",
+    "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "onigashima",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-eea0dfaa79f1",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 955,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Kaido's club crushes Luffy. He sinks into the sea. The Voice of All Things goes silent. The alliance despairs — their captain is gone. Forces: monkey-d-luffy, four-emperors.",
+  "predecessor": {
+    "slug": "wan-952-zoro-cuts-kaido",
+    "referenceId": "019f8b7d-13e9-7914-8d55-b881a429365d",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Kaido's club crushes Luffy. He sinks into the sea. The Voice of All Things goes silent. The alliance despairs — their captain is gone. Forces: monkey-d-luffy, four-emperors.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 955,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Kaido defeats Luffy and knocks him into the sea, leaving the alliance believing him dead.",
+  "requires": [
+    {
+      "slug": "wan-952-the-roof-piece",
+      "referenceId": "019f8b7d-13d2-7864-82d5-148852261bdb",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "kaido",
+      "referenceId": "019f9f64-e39f-7609-b7ad-086fbdd2a36d",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "four-emperors",
+      "referenceId": "019f3878-ff08-71c8-8e99-bc3bac11fd5d",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "beast-pirates",
+      "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "world_changes": [
+    {
+      "change": "grows",
+      "character": {
+        "slug": "law",
+        "referenceId": "019f9f64-e39f-7609-b7ad-aa29c00c09b0",
+        "fileTypeSlug": "character"
+      },
+      "level": 27,
+      "why": "Canon growth (Luffy falls)."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "kid",
+        "referenceId": "019f9f64-e39f-7609-b7ac-cefcb2ef19ca",
+        "fileTypeSlug": "character"
+      },
+      "level": 27,
+      "why": "Canon growth (Luffy falls)."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "killer",
+        "referenceId": "019f9f64-e39f-7609-b7ad-159637cc9dea",
+        "fileTypeSlug": "character"
+      },
+      "level": 25,
+      "why": "Canon growth (Luffy falls)."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "drake",
+        "referenceId": "019f9f64-e39f-7609-b7ad-d6afef269e84",
+        "fileTypeSlug": "character"
+      },
+      "level": 24,
+      "why": "Canon growth (Luffy falls)."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "hawkins",
+        "referenceId": "019f9f64-e39f-7609-b7ac-791ea42e2587",
+        "fileTypeSlug": "character"
+      },
+      "level": 22,
+      "why": "Canon growth (Luffy falls)."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "apoo",
+        "referenceId": "019f9f64-e39f-7609-b7ad-85c9be606adf",
+        "fileTypeSlug": "character"
+      },
+      "level": 22,
+      "why": "Canon growth (Luffy falls)."
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "kaido",
+      "referenceId": "019f9f64-e39f-7609-b7ad-086fbdd2a36d",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

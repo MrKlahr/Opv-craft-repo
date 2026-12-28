@@ -1,0 +1,42 @@
+{
+  "$craft": {
+    "referenceId": "01a1f3e6-9785-7134-a57f-128bd1526efb"
+  },
+  "key": "sentomaru-double-belt-grip",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Sentomaru: Double Belt Grip",
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nHits up to 2 different targets.\n\nA hit leaves the target Immobilized unless it is immune to the hit.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "multiple-targets",
+      "rank": 1
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 10,
+  "damage_type": "crush",
+  "description": "One huge hand grabs each of two fighters by the belt and pins them in a sumo hold.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** One huge hand grabs each of two fighters by the belt and pins them in a sumo hold.\n\n**How to use it:** Spend your Attack action and pay Stamina.\n\n**The details:**\n- A sumo grip that hits up to 2 different targets and leaves them Immobilized.\n- Hits up to 2 different targets.\n- A hit leaves the target Immobilized unless it is immune to the hit.\n",
+  "source_page": 80,
+  "requirements": "Sentomaru's personal Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "owner": {
+    "slug": "sentomaru",
+    "referenceId": "4cd8be9a-be5e-5a0b-930c-91220081114f",
+    "fileTypeSlug": "character"
+  },
+  "adaptation_notes": "New personal Technique (19 Nov 2026 review): spends Sentomaru's unspent Technique Points, level 14.",
+  "minimum_core_power": 1
+}

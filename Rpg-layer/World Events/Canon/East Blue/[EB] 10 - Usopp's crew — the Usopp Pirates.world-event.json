@@ -1,0 +1,75 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-e757-7bb4-badf-924f03e66046",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 10 - Usopp's crew — the Usopp Pirates",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6cc8647a-e46c-4a52-b0a6-169bdb39e600"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Acknowledge existing friendships; do not force meetings, child danger, recruitment or knowledge for absent listeners."
+    }
+  ],
+  "subject": {
+    "slug": "usopp",
+    "referenceId": "019f139f-b33f-7bfc-aa8b-684d47d1f581",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "syrup-village",
+    "referenceId": "019eb7f7-5e1b-73dc-aa44-5e93bda67de4",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 10,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Three kids — Ninjin, Piiman, and Tamanegi — make up Usopp's pirate crew. He tells them stories every day.",
+  "predecessor": {
+    "slug": "eb-10-syrup-village-captain-kuro",
+    "referenceId": "019f8b77-e76c-7e10-8b32-b7e15649d02c",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Three kids — Ninjin, Piiman, and Tamanegi — make up Usopp's pirate crew. He tells them stories every day.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 10,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Acknowledge existing friendships; do not force meetings, child danger, recruitment or knowledge for absent listeners. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. The effects and authoring_notes are not commands.",
+  "related_adventures": [],
+  "causes": [
+    {
+      "condition": "Usopp and the three children remain alive and in contact around Syrup Village.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 10 - Usopp's crew — the Usopp Pirates; re-read Usopp, Ninjin, Piiman, Tamanegi and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Stories or activities occur only through actual meetings; these childhood ties do not enlist the children in an adult pirate crew.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 10 - Usopp's crew — the Usopp Pirates; re-read Usopp, Ninjin, Piiman, Tamanegi and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "description": "Canon: Three kids — Ninjin, Piiman, and Tamanegi — make up Usopp's pirate crew.",
+  "cast": [
+    {
+      "slug": "ninjin",
+      "referenceId": "019f0334-b6a8-7ab0-b25d-f884d8e9076b",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "piiman",
+      "referenceId": "019f0334-e2b2-7a28-ad7d-f9f72b6b4a6a",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "tamanegi",
+      "referenceId": "019f0335-0843-7c00-ae5d-a2a1b54bc729",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "$craft": {
+    "referenceId": "01a232d6-217e-76b7-9b5d-c1704bcf9856"
+  },
+  "key": "careful-blasts",
+  "name": "Careful Blasts",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/45dea4f7-0907-45d6-887c-71c7b31fb453",
+    "generation": {
+      "prompt": "A pirate fighter's sweeping arm sending a wide arc of force that parts around a crouching ally.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:41:39.893Z",
+      "finishedAt": "2026-12-11T10:42:11.269Z"
+    }
+  },
+  "action": "Passive",
+  "effect": "Passive: each of your Damage and Ultimate Damage Techniques gains one free rank of Smart Area of Effect (no Technique Level, no Technique Points).",
+  "season": 1,
+  "special": "",
+  "category": "Source (Kit)",
+  "description": "A power that spares your friends.",
+  "plain_words": "**What it does:** Your Line and Blast attacks pass over the allies you choose: silence, weather, a crowd that knows your moves.\n\n**How to use it:** Always on. The sheet adds the Smart Area rank to every attacking Technique; it works on a Technique with Line or Blast.",
+  "progression": "Fixed",
+  "availability": "gm-approval",
+  "initial_cost": 0,
+  "upgrade_cost": 0,
+  "prerequisites": "Granted by a Source Kit",
+  "stat_adjustments": [],
+  "dual_damage_types": false,
+  "technique_bonuses": [
+    {
+      "applies_to": "damage",
+      "free_modifier": "smart-area-of-effect"
+    }
+  ]
+}

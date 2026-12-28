@@ -1,0 +1,63 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ab-8bc6af3fbed1"
+  },
+  "key": "jiki-jiki-repel",
+  "core": "weaken",
+  "mode": "technique",
+  "name": "Jiki Jiki: Repel",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/86cd06cd-7264-4e54-a9c0-c7bb914401af"
+  },
+  "effect": "Support Action. Oppose d10 + Aura against a legal defense; attacker wins ties. On success grant Slow rank 1, totaling 2 Flaw SP, until the end of the user's turn two turns after activation. Personal Core Power must be at least 2. A new Weaken overlaps the existing Weaken rather than stacking.\n\nThe visual may suggest sleep, petrification or binding; only the listed Flaws and paid state modifiers apply to an active opponent. Permanent conversion, domination or captivity requires the scene objective to have been won or the target to be willing/incapacitated; it is not a free one-touch defeat.\n\nLine: 3 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nOn a hit, move the target up to 2 spaces. Collisions apply the printed Reposition Damage Increment rules; ordinary damage is not rolled again.\n\nLimit: Every space of forced movement must take the target farther from the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "push-limit",
+      "rank": 1,
+      "condition": "Every space of forced movement must take the target farther from the user.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "jiki-jiki-no-mi-magnet-magnet-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-395c96b846c4",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "reposition",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "description": "He opens his hand and everything made of iron in front of him decides very suddenly to be somewhere else.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** You open your hand and everything made of iron in front of you suddenly decides to be somewhere else — a blast wave of magnetism that shoves foes away.\n\n**How to use it:** Spend a Support action and 6 Stamina. It covers a line 3 squares long, plus 1 square around it (blast radius).\n\n**The details:**\n- Roll d10 + Spirit against each target's defense; ties go to you.\n- On a hit, creatures in the area are slowed and shoved up to 2 spaces — and the push always moves them **away from you**.\n- Slamming someone into a wall or hazard does extra knockback damage.\n\n**Good to know:** Allies in the blast are affected too, so aim carefully. You pay the Stamina even if you miss. Needs the Magnet-Magnet Fruit — and it only shoves iron things.",
+  "source_page": 81,
+  "requirements": "Requires actual access to Jiki Jiki no Mi (Magnet-Magnet Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 3,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 2
+}

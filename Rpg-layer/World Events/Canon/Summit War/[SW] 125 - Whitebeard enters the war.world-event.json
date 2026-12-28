@@ -1,0 +1,115 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-fcc8-7f80-99bb-fdcd0d34f8f4",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 125 - Whitebeard enters the war",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9312e67c-0686-461c-ac0c-c01395a4b7ca"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Whitebeard enters Marineford; his Gura Gura no Mi threatens the island and escalates the war."
+    }
+  ],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 125,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Edward Newgate (Whitebeard), captain of the Whitebeard Pirates and the strongest man in the world. His Gura Gura no Mi can crack the air and tilt the sea. Forces: four-emperors, marines.",
+  "predecessor": {
+    "slug": "sw-125-the-execution-platform",
+    "referenceId": "019f8b7d-007b-7e48-a645-259335e967e7",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Edward Newgate (Whitebeard), captain of the Whitebeard Pirates and the strongest man in the world. His Gura Gura no Mi can crack the air and tilt the sea. Forces: four-emperors, marines.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 125,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Whitebeard enters Marineford; his Gura Gura no Mi threatens the island and escalates the war.",
+  "headline": "Whitebeard shook the sea at Marineford",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "newgate",
+        "referenceId": "019f9f64-e39f-7609-b7ac-c68530f4c089",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "marco",
+        "referenceId": "019f9f64-e39f-7609-b7ad-409a02dfd0d3",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "jozu",
+        "referenceId": "019f9f64-e39f-7609-b7ac-f9f3fcec75b4",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "vista",
+        "referenceId": "019fad74-8c45-7244-8756-48338e5748e8",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "sw-125-the-execution-platform",
+      "referenceId": "019f8b7d-007b-7e48-a645-259335e967e7",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "newgate",
+      "referenceId": "019f9f64-e39f-7609-b7ac-c68530f4c089",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "newgate",
+      "referenceId": "019f9f64-e39f-7609-b7ac-c68530f4c089",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "four-emperors",
+      "referenceId": "019f3878-ff08-71c8-8e99-bc3bac11fd5d",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "whitebeard-pirates",
+      "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

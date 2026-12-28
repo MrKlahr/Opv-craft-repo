@@ -1,0 +1,73 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-1f259828857c"
+  },
+  "key": "brook-nemuri-uta-flanchet",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Brook: Nemuri Uta Flanchet",
+  "owner": {
+    "slug": "brook",
+    "referenceId": "019f9f64-e39f-7609-b7ac-8919cccc24e0",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 12 + 4 × personal Core Power + half of Attack (a Special Attack); Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added. Flaws on a hit: Impaired Evasion rank 1, Slow rank 1, Impaired Accuracy rank 1.\n\nDebilitating (Special Attack): a hit also hangs the listed Flaws on the target for 3 rounds, before the damage.\n\nMultiple Targets: 2 more targets.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "yomi-yomi-no-mi-revive-revive-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-8de005a052a4",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "debilitating-strike",
+      "rank": 1
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    }
+  ],
+  "core_power": 18,
+  "damage_type": "slash",
+  "damage_type_2": "none",
+  "description": "Sleep Song: Flank Cut. Brook plays a lullaby on his violin until his enemies' eyes close, then walks between them with his cane sword. Shown on Thriller Bark.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "impaired-evasion",
+        "referenceId": "562456e0-4aa0-554d-82b0-7338f6fbf290",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    },
+    {
+      "flaw": {
+        "slug": "slow",
+        "referenceId": "590765c9-bef5-56fc-9a6c-d4f65b658162",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    },
+    {
+      "flaw": {
+        "slug": "impaired-accuracy",
+        "referenceId": "dca442fb-7eb8-5ad6-8627-da1c22640fbd",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "plain_words": "**What it does:** A lullaby that makes foes drowsy and slow, then a cut while they nod off.\n\n**How to use it:** Spend your Attack for the turn and 22 Stamina.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 84 + your Agility attack score halved, minus each target's Defense.\n- Debilitating (Special Attack): a hit also hangs the listed Flaws on the target for 3 rounds, before the damage.\n- Multiple Targets: 2 more targets.\n\n**Good to know:** A Special Attack: it hits softer but leaves its Flaws for 3 rounds. You pay the Stamina even on a miss.",
+  "requirements": "Brook's violin and cane sword; the learned row supplies personal Core Power.",
+  "skill_grants": [],
+  "minimum_level": 15,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Thriller Bark), added 3 Dec 2026. Debilitating Special Attack: Flaws worth 10 SP (up to Core Power). Technique Level 20 (Core Power 18, Modifier levels 2), built for Brook at level 20 ([FI] 851 - The crew reunites at Sabaody).",
+  "minimum_core_power": 1
+}

@@ -1,0 +1,59 @@
+{
+  "$craft": {
+    "referenceId": "01a23950-246b-774b-a1a6-64c98d890ca8"
+  },
+  "key": "ittoryu-iai-shi-shishi-sonson",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Ittoryu Iai: Shi Shishi Sonson",
+  "owner": {
+    "slug": "zoro",
+    "referenceId": "019eea2a-6d6e-7ed4-89cf-4011af367f13",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nDash: step 2 spaces before or after the strike.\n\nAccurate: +2 to attack rolls.\n\nDestruction: objects lose 2 extra durability.\n\nNeeds a Weapon: one sword drawn.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1,
+      "condition": "one sword drawn",
+      "stamina_reduction": 3
+    }
+  ],
+  "sources": [
+    {
+      "slug": "santoryu-three-sword-style",
+      "referenceId": "019fbf28-3f2b-7353-9b44-9b5d9056a90b",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "dash",
+      "rank": 2
+    },
+    {
+      "key": "accurate-strike",
+      "rank": 1
+    },
+    {
+      "key": "destruction",
+      "rank": 1
+    }
+  ],
+  "core_power": 23,
+  "damage_type": "slash",
+  "damage_type_2": "none",
+  "description": "One-Sword Style Draw: Death Lion Song. Lion's Song drawn with Enma and Haki, a single cut that reaches what it should not. In Wano it cut through Kaido's dragon scales.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Zoro's grown-up Lion's Song: a drawing cut too fast to see, with Haki behind it.\n\n**How to use it:** Spend your Attack for the turn and 28 Stamina.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 130 + your Agility attack score, minus each target's Defense.\n- Dash: step 2 spaces before or after the strike.\n- Accurate: +2 to attack rolls.\n- Destruction: objects lose 2 extra durability.\n- Needs a Weapon: one sword drawn.\n\n**Good to know:** Needs one sword. You pay the Stamina even on a miss.",
+  "requirements": "Requires actual access to Santoryu (Three-Sword Style) and a sword. Source ownership alone does not purchase this entry.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon move (Wano), added 3 Dec 2026. A normal Technique: the Wano version of Shishi Sonson. Technique Level 29 (Core Power 23, Modifier levels 6), built for Zoro at level 29 ([WAN] 955 - Bajrang Gun).",
+  "minimum_core_power": 1
+}

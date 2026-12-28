@@ -1,0 +1,67 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-0ec7c1996ece"
+  },
+  "key": "seiryu-dragon-form",
+  "core": "transformation",
+  "mode": "technique",
+  "name": "Seiryu: Dragon Form",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/44abc086-d348-4fbb-84fb-4524ce7cdd16"
+  },
+  "effect": "Ultimate Transformation, Support Action, once per scene using an earned Ultimate slot. Restore 10 × character Level Health up to maximum; while transformed gain +1 to every Active Attribute and Physical Attacker rank 1, Tough rank 1, Increased Size rank 1, Fly rank 1. Grants cost 20 SP; personal Core Power must be at least 10. Duration is the scene unless ended early. It cannot be Nullified. Other Transformations do not stack Active Attribute or Skill bonuses without Consecutive Transformation.\n\nThe ordinary cosmetic/species form can exist outside combat, but these combat benefits require the paid Ultimate. It never copies an ally’s whole sheet or grants every Source catalogue Technique.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "uo-uo-no-mi-model-seiryu",
+      "referenceId": "019f9f64-e39f-7609-b7ae-87aa1deabf36",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 10,
+  "description": "A hundred metres of blue serpent uncoils where a man was standing, and the weather stops being local business.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Seiryu unfurls into a massive blue dragon for the whole scene, healing himself and becoming enormously tougher, bigger, and able to fly.\n\n**How to use it:** Spend your Support action and 30 Stamina. This is an Ultimate Transformation — once per scene, using an earned Ultimate slot. Heals you for 10 × character Level Health (up to your max).\n\n**The details:**\n- For the rest of the scene (or until you end it early) you gain +1 to every attribute plus Physical Attacker rank 1, Tough rank 1, Increased Size, and Fly rank 1.\n- These bonuses come from granted Skills, and you can't stack extra Transformations on top without a special perk.\n\n**Good to know:** The form can't be Nullified by enemy effects. It grants these combat boosts, but doesn't copy another character's whole sheet. Requires the Seiryu Devil Fruit.",
+  "source_page": 94,
+  "requirements": "Requires actual access to Uo Uo no Mi, Model: Seiryu. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 7,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 10
+}

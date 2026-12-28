@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "019f3868-b10b-7d40-8cfc-546352bdf29f"
+  },
+  "key": "rankyaku-amane-dachi-rainy-day-slash",
+  "core": "ultimate-damage",
+  "mode": "technique",
+  "name": "Rankyaku: Amane Dachi (Rainy Day Slash)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/cd25ffed-e83f-4855-9641-d2089e95fb76"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nLine: 4 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.\n\nUse this Technique only in Kaku's hybrid giraffe form.",
+  "limits": [
+    {
+      "key": "form-limit",
+      "rank": 1,
+      "target": "hybrid",
+      "stamina_reduction": 2
+    }
+  ],
+  "sources": [],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "slash",
+  "description": "Hybrid giraffe form only. Kaku's ultimate Rankyaku. Leveraging his Giraffe Zoan's immense leg strength, Kaku delivers a Tempest Kick of such magnitude that the air blade expands into a massive, devastating cone — a storm of cutting wind that shreds everything in its path. The sheer scale of this technique allows it to cut through buildings.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You deliver your ultimate Tempest Kick — the air blade swells into a massive cone of cutting wind that shreds a whole line and everything around it, big enough to cut through buildings.\n\n**How to use it:** Costs your Attack and Stamina. Ultimate: uses your one Ultimate slot per scene.\n\n**The details:**\n- Roll d10 + Muscle; each target rolls to defend.\n- Hits a line 4 squares long plus a 1-square blast radius around it — friends in there get hit too. Reaches Flying enemies.\n- Damage = 24 + 8 × Core Power (6) = 72 + your Strength attack score, minus each target's Defense.\n\n**Good to know:** Needs Kaku's giraffe-leg power (a Shushi... a Zoan body) in practice. Pay Stamina even on a miss.\n\n**Requirement:** Kaku must be in hybrid giraffe form.",
+  "source_page": 94,
+  "requirements": "Kaku needs the Giraffe Fruit and must be in hybrid giraffe form.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

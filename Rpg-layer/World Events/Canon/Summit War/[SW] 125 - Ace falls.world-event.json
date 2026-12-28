@@ -1,0 +1,117 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-fcdf-753c-b961-d1ec81b1406f",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[SW] 125 - Ace falls",
+  "saga": "summit-war",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8d076da4-3b6e-4b8f-a51e-c6b68dedc743"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Ace dies at Marineford after Akainu's magma fist pierces his chest, leaving Luffy grieving."
+    }
+  ],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 125,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Akainu taunts Ace about Whitebeard. Ace turns to fight. Akainu's magma fist punches through Ace's chest. Ace dies in Luffy's arms, smiling, thanking him for loving him. Forces: monkey-d-luffy, marines.",
+  "predecessor": {
+    "slug": "sw-125-ace-freed",
+    "referenceId": "019f8b7c-fcd5-785c-8686-db24b8c3b186",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Akainu taunts Ace about Whitebeard. Ace turns to fight. Akainu's magma fist punches through Ace's chest. Ace dies in Luffy's arms, smiling, thanking him for loving him. Forces: monkey-d-luffy, marines.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 125,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Ace dies at Marineford after Akainu's magma fist pierces his chest, leaving Luffy grieving.",
+  "headline": "Fire Fist Ace died at Marineford",
+  "world_changes": [
+    {
+      "change": "dead",
+      "character": {
+        "slug": "ace",
+        "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+        "fileTypeSlug": "character"
+      },
+      "whereabouts": "Buried beside Whitebeard on an island in the New World."
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "ace",
+        "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+        "fileTypeSlug": "character"
+      },
+      "to": "gone"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "sw-125-ace-freed",
+      "referenceId": "019f8b7c-fcd5-785c-8686-db24b8c3b186",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "ace",
+      "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sakazuki",
+      "referenceId": "019f9f64-e39f-7609-b7ad-7ffa2121a26e",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "ace",
+      "referenceId": "019f9f64-e39f-7609-b7ad-67a2fc029507",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "newgate",
+      "referenceId": "019f9f64-e39f-7609-b7ac-c68530f4c089",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "sakazuki",
+      "referenceId": "019f9f64-e39f-7609-b7ad-7ffa2121a26e",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "whitebeard-pirates",
+      "referenceId": "019f86d1-4725-7334-a274-1680f7e376a2",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ]
+}

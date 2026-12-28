@@ -1,0 +1,86 @@
+{
+  "$craft": {
+    "referenceId": "01a1f12a-3f4c-7404-b6e0-61bc3ff1fd5f"
+  },
+  "haki": false,
+  "name": "Reef Sea King",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/65bd7819-ea6b-4bb7-92d7-420c2055ff49",
+    "generation": {
+      "prompt": "A young Reef Sea King, immense and serpentine—long as a sloop—erupts from the dark water between a ring of shattered shipwrecks, jaws gaping in a crushing bite. Its armored, reef-encrusted scales glisten in deep teal, charcoal, and muted sea-green; jagged coral ridges, scarred plating, and pale luminous eyes define a predatory silhouette. Coils churn beneath the surface, its powerful tail sweeping wreckage aside as foaming water and splintered timbers explode outward. Frame the beast in a dramatic low-angle three-quarter view, head thrust toward the viewer, with broken masts and tilted hulls emphasizing its scale. Night-dark reef waters, drifting smoke and sea spray, scattered ember-like lantern glows. Premium adventure-anime illustration, controlled bold black ink linework, rich cel-shading, restrained painted transitions, tactile matte textures, coherent directional moonlit key light with warm highlights, deep moody shadows, crisp action detail.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 9,
+  "notes": "Reusable Valor encounter template for the Uncharted Isles. Built at the lowest level of its sea. Create separate participant state per individual; never write encounter damage into this definition.",
+  "skills": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Strikes from the water at anyone near the edge, then sinks and circles. It drags prey under rather than fighting on the reef. A wound to the eye or gills drives it off to sulk in deep water.",
+  "keywords": [
+    "paradise",
+    "sea-king",
+    "sea-beast",
+    "beast",
+    "uncharted-isles"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 12,
+    "mind": 3,
+    "spirit": 5,
+    "agility": 7,
+    "strength": 13
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "crushing-bite",
+        "referenceId": "019f34ed-893d-7ba4-9931-44489f00a3c5",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "tail-sweep",
+        "referenceId": "019f34ed-97d3-7c84-9135-cb17f3a671c1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 8,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Major",
+  "description": "A young Sea King, long as a sloop, that has made a ring of wrecks its hunting ground. It lies coiled under the reef and rises to bite at anything that wades or rows between the hulls. For a Devil Fruit user, the water around it is a second enemy.",
+  "disposition": "neutral",
+  "default_count": 1,
+  "conversion_notes": "Original beast for the Uncharted Isles (19 Nov 2026).",
+  "weapon_damage_type": "pierce"
+}

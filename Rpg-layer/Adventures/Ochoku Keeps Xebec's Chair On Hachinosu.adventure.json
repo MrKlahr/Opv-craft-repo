@@ -1,0 +1,350 @@
+{
+  "$craft": {
+    "referenceId": "01a22cf2-85ca-7310-ad79-aa3645b6cf0d"
+  },
+  "name": "Ochoku Keeps Xebec's Chair On Hachinosu",
+  "hooks": [
+    {
+      "hook": "The island's mountain is carved into a giant pirate skull, and torches burn in its jaw.",
+      "source": "The island",
+      "available": false,
+      "availability_condition": "The ship comes within sight of Hachinosu."
+    },
+    {
+      "hook": "In a brawl on the docks, two crews draw blades on each other, but both step around the woman selling rum.",
+      "source": "Island rule",
+      "available": false,
+      "availability_condition": "The crew walks the town or the docks."
+    },
+    {
+      "hook": "In the Great Hall a crew is betting its navigator on a Davy Back Fight before the Commodore's throne.",
+      "source": "Development 1",
+      "available": false,
+      "availability_condition": "Two crews in port have a quarrel and the crew goes into the skull."
+    },
+    {
+      "hook": "An old drinker will not say the name of the man who held this island before Ochoku; he says only 'the one God Valley ended'.",
+      "source": "Rocks history",
+      "available": false,
+      "availability_condition": "Someone asks about the island's past in a tavern."
+    },
+    {
+      "hook": "Guards with orders from the throne stand at a stair behind the dais. Pirates whisper that a Poneglyph is kept below.",
+      "source": "Sealed Chambers",
+      "available": false,
+      "availability_condition": "The crew enters the throne room or asks about the stair."
+    },
+    {
+      "hook": "A newspaper in a Hachinosu bar names a new Emperor with a black beard, and nobody laughs at it.",
+      "source": "Development 4",
+      "available": false,
+      "availability_condition": "[SW] 128 has fired and the news has reached the New World."
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a5e79f86-ae56-47e8-9be9-1a7a97ec9ca4"
+  },
+  "scale": "saga-pressure",
+  "truth": "GM-ONLY. Day 1 state first; later canon is a clock with causes.\n\n1. ORIGIN: Hachinosu began as an exile island where the worst criminals of many countries were left to starve. A gold deposit was found. The surviving pirates worked it with an underworld organisation, grew rich, and built a lawless pirate country ruled by a Commodore, sometimes called King. The Davy Back Fight was invented here. Long ago Shakky ran a bar here and was called the island's treasure; on Day 1 she is on Sabaody.\n2. ROCKS: about four decades ago Rocks D. Xebec took the island and made it the home of his crew: Newgate, Linlin, Kaido, Shiki, Wang Zhi, Ochoku and others; Kyo joined after the island was taken. Thirty-eight years ago at God Valley, Garp and Roger together destroyed the crew. The World Government erased the incident, the island and Xebec's name from every record. Old pirates still lower their voices here.\n3. OCHOKU'S CHAIR (Day 1): after God Valley, Ochoku went back to Hachinosu and took the throne in the skull. He has held it through the whole Great Pirate Era by keeping the island's few rules: pirates may brawl and kill each other, but nobody touches the people who run the bars, docks and forges, because everyone needs them; disputes between crews are settled in the Great Hall, by a Davy Back Fight if the crews agree. He is old, very strong (level 24), and has no heir.\n4. THE SEALED CHAMBERS: a guarded stair behind the throne leads to rooms where the Commodore keeps the island's most sensitive dealings. A Poneglyph is kept below. Nobody above ground knows which kind it is; do not decide it.\n5. WHO COMES: New World crews come for supplies, recruits, fences for stolen goods and Devil Fruits, and news. Old Rocks names still drift in: Wang Zhi calls it his old harbour. Kyo keeps away from charts and comes rarely. The Marines do not raid Hachinosu; the Government prefers the island, and the name tied to it, to stay quiet.\n6. THE MAN WHO WANTS IT: Marshall D. Teach deserted the Whitebeard Pirates after killing Thatch for the Dark-Dark Fruit. On Day 1 he is loose in Paradise, staying an island ahead of Ace. His four men (Burgess, Doc Q, Van Augur, Laffitte) are still scattered and gather to him before Jaya (canon Day 56). His plan in order: a Warlord seat (bought with a prize the Government wants), the Level 6 prisoners of Impel Down, Whitebeard's fruit, and then a throne. He has always pointed at Hachinosu. His crew's Day-1 places are in their files.\n7. LATER CANON (only with its causes): after [SW] 118 (Level 6 breaks open: Pizarro, Shiryu, Devon, Wolf, Vasco join him) and [SW] 128 (Teach takes the Tremor-Tremor Fruit and becomes an Emperor), Blackbeard dethrones Ochoku in the two years that follow and makes Hachinosu his base; Kuzan joins him. Pizarro's island power can make the skull itself move. After the Warlord system ends, Koby is captured and held here; SWORD (Garp, Prince Grus, Helmeppo, Hibari) raids the island to free him; Garp stays behind against Kuzan and Pizarro, and his fate is not written. [WAN] 970 names Blackbeard an Emperor.\n8. NEVER DECIDED: whether Ochoku keeps the chair; whether Teach ever gets strong enough to take it; who reads the Poneglyph; whether a player's crew sits on the throne first.",
+  "actors": [
+    {
+      "goal": "Keep Hachinosu, as he has for thirty-eight years.",
+      "actor": {
+        "slug": "ochoku",
+        "referenceId": "019fb4a1-1a9e-75fb-8a6a-6d394bbfb5f8",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Every crew in port, the island's rules, the Sealed Chambers and what Xebec built here.",
+      "limit": "He is old and has no heir; a crew that breaks the island's rules all at once is more than his guards can hold.",
+      "assumes": "Nobody alive who could take the chair wants it.",
+      "current_plan": "Settle quarrels in the Great Hall, keep the workers safe, and keep the stair behind the throne guarded."
+    },
+    {
+      "goal": "Outlive every other name from the Rocks crew.",
+      "actor": {
+        "slug": "wang-zhi",
+        "referenceId": "01a217e9-a5cb-7333-b2cd-97f751c2ec93",
+        "fileTypeSlug": "character"
+      },
+      "knows": "The island from the Rocks days and who still remembers them.",
+      "limit": "He will not fight Ochoku for an island he can visit freely.",
+      "assumes": "Old names keep their place by being feared, not by ruling.",
+      "current_plan": "Use Hachinosu as his harbour and watch who rises."
+    },
+    {
+      "goal": "Be left alone and remembered as more than a footnote.",
+      "actor": {
+        "slug": "kyo",
+        "referenceId": "019fb4a1-1a9e-75fb-8a6a-68a3fecfe3ff",
+        "fileTypeSlug": "character"
+      },
+      "knows": "Rocks history, and that the Marines still list him.",
+      "limit": "He avoids crowds and charts; he comes to Hachinosu rarely.",
+      "assumes": "The island belongs to the past.",
+      "current_plan": "Keep away unless someone uses his old name."
+    },
+    {
+      "goal": "Take the throne of the island Xebec ruled, as the first step to ruling the sea.",
+      "actor": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      },
+      "knows": "(Offstage on Day 1, Paradise.) Where Hachinosu is, what it was, and that Ochoku is old.",
+      "limit": "On Day 1 he has four scattered men and one Devil Fruit; he will not move on the island before he has more.",
+      "assumes": "History is on his side and the island will open for whoever is strong enough.",
+      "current_plan": "Win a Warlord seat, take the Level 6 prisoners, then come for Hachinosu."
+    },
+    {
+      "goal": "Become a fleet worthy of a pirate country.",
+      "actor": {
+        "slug": "blackbeard-pirates",
+        "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+        "fileTypeSlug": "faction"
+      },
+      "knows": "(Day 1: Teach and four men, not yet gathered.) Teach's plan, not all of it.",
+      "limit": "Too few to hold an island until after Impel Down.",
+      "assumes": "Their captain's luck will hold.",
+      "current_plan": "Follow Teach's errands across Paradise."
+    },
+    {
+      "goal": "Get out and rule something again.",
+      "actor": {
+        "slug": "pizarro",
+        "referenceId": "019f9f64-e39f-7609-b7ac-7549ec5bef9f",
+        "fileTypeSlug": "character"
+      },
+      "knows": "(Captured, Impel Down Level 6.) Nothing of Hachinosu now.",
+      "limit": "He cannot leave his cell before [SW] 118.",
+      "assumes": "Someone will come down for the worst of them.",
+      "current_plan": "Wait."
+    },
+    {
+      "goal": "Serve justice his own lazy way.",
+      "actor": {
+        "slug": "kuzan",
+        "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+        "fileTypeSlug": "character"
+      },
+      "knows": "(Day 1: a Marine Admiral.) Hachinosu's reputation only.",
+      "limit": "He serves the Marines until long after Marineford.",
+      "assumes": "The pirate island is a problem for another day.",
+      "current_plan": "None here on Day 1; after his break with the Marines he may join Blackbeard."
+    },
+    {
+      "goal": "Become a Marine.",
+      "actor": {
+        "slug": "koby",
+        "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+        "fileTypeSlug": "character"
+      },
+      "knows": "(Day 1: Alvida's cabin boy, East Blue.) Nothing of Hachinosu.",
+      "limit": "Years away from here.",
+      "assumes": "-",
+      "current_plan": "None here on Day 1. Later canon makes him a prisoner on this island."
+    },
+    {
+      "goal": "Protect his people his own way.",
+      "actor": {
+        "slug": "garp",
+        "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+        "fileTypeSlug": "character"
+      },
+      "knows": "That God Valley happened here in spirit: he and Roger ended the crew that ruled this island.",
+      "limit": "He will not come to Hachinosu without a person to save.",
+      "assumes": "The past is buried and should stay so.",
+      "current_plan": "None here on Day 1; later canon brings him with SWORD for Koby."
+    }
+  ],
+  "places": [
+    {
+      "slug": "pirate-island-hachinosu",
+      "referenceId": "019f86cf-8995-7d50-b6ff-06873582cfb3",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "hachinosu-skull-fortress",
+      "referenceId": "01a18c38-fccc-7a7c-b1fa-7c18d86dfffc",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "hachinosu-cave-warren",
+      "referenceId": "01a2041c-4d3c-76c2-988c-a0dd558853bd",
+      "fileTypeSlug": "location"
+    },
+    {
+      "slug": "hachinosu-sealed-chambers",
+      "referenceId": "01a2041c-4d3c-76c2-988c-a7fb6f8367d4",
+      "fileTypeSlug": "location"
+    }
+  ],
+  "status": "developing",
+  "premise": "Pirate Island Hachinosu, the skull-carved rock where Rocks D. Xebec once gathered the monsters who became Emperors, is a lawless pirate country with one throne. Ochoku, the last Rocks man still sitting on it, has held that chair for thirty-eight years. Every crew that docks wants a drink, a recruit, a fight or the chair itself, and a deserter loose in Paradise has already decided this island will be his.",
+  "purpose": "mixed",
+  "factions": [
+    {
+      "slug": "rocks-pirates",
+      "referenceId": "019fb496-39df-730e-b705-906a786c5e51",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "blackbeard-pirates",
+      "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "sword",
+      "referenceId": "019f9f64-e39f-7609-b7ae-16518ace207f",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "gm_notes": "Canon place in the story: Hachinosu is off the Straw Hats' route (pace 24). On Day 1 it is Ochoku's island, not Blackbeard's. Canon is a clock, not a script: every step needs its own cause.\n\nDAY-1 STATE: Teach is in Paradise; his four men gather to him before Jaya. Pizarro, Shiryu, Devon, Wolf and Vasco are in Impel Down Level 6. Kuzan is a serving Admiral. Koby is Alvida's cabin boy. The Saber of Xebec does not exist yet. Shakky is on Sabaody.\n\nPURPOSE: the pirate country. Play noise, rum, brawls, old men who lower their voices, and the island's few rules. A crew can drink, recruit, trade, bet in a Davy Back Fight, or try for the chair.\n\nSTATS: Ochoku is level 24 and Wang Zhi 25: far above a new crew. Use New World Pirate (Monster) for brawlers and the Commodore's guards. A crew 4 or more levels below Ochoku should win by the island's rules, not by fighting him.\n\nROCKS: the Rocks Pirates file is history and cannot act. Xebec is dead; name him only in the story. Never reveal more of God Valley than the Rocks Pirates file holds.\n\nSISTER ADVENTURES: Teach Waits For The Fruit (where Teach is now), The Scaffold At Marineford, Magellan Seals Impel Down, Vegapunk's Secret On Egghead (Egghead is less than a day away).",
+  "characters": [
+    {
+      "slug": "ochoku",
+      "referenceId": "019fb4a1-1a9e-75fb-8a6a-6d394bbfb5f8",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "wang-zhi",
+      "referenceId": "01a217e9-a5cb-7333-b2cd-97f751c2ec93",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kyo",
+      "referenceId": "019fb4a1-1a9e-75fb-8a6a-68a3fecfe3ff",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "teach",
+      "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "pizarro",
+      "referenceId": "019f9f64-e39f-7609-b7ac-7549ec5bef9f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kuzan",
+      "referenceId": "019f75e2-c561-7a18-85a8-7b51ec7d0028",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "koby",
+      "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "garp",
+      "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "shakuyaku",
+      "referenceId": "019f9f64-e39f-7609-b7ad-8d8c1c2398b6",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "xebec",
+      "referenceId": "01a236bf-f44b-7084-a877-dcf52c5369d4",
+      "fileTypeSlug": "npc"
+    }
+  ],
+  "opened_day": 1,
+  "visibility": "open",
+  "description": "The New World's pirate country on Day 1: an old Rocks survivor's throne, the island's few rules, a Poneglyph under the skull, and the man who will take it.",
+  "source_kind": "authored",
+  "canon_events": [
+    {
+      "slug": "par-74-banaro-island-ace-finds-blackbeard",
+      "referenceId": "019fa38e-eb8d-761f-959d-77311c416ac9",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-118-impel-down-level-6-breaks-open",
+      "referenceId": "019fa38e-eb8d-761f-959d-78d522277328",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "sw-128-new-era-begins",
+      "referenceId": "019f8b7d-1b69-7424-910b-56ad2111358a",
+      "fileTypeSlug": "world-event"
+    },
+    {
+      "slug": "wan-970-the-new-emperors",
+      "referenceId": "019f8b7d-1044-7114-b2e0-37b2f58c8c9b",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "consequences": [
+    "The island's rules hold for every crew: a crew that breaks them is remembered by every bar and dock.",
+    "A Davy Back Fight's stakes are real: a member who is lost goes to the other crew and stays until won back.",
+    "What someone learns from the Poneglyph is known only to those who read it or were told.",
+    "Ochoku stays on his throne until someone actually takes it; Teach's arrival needs his canon strength first."
+  ],
+  "developments": [
+    {
+      "actor": {
+        "slug": "ochoku",
+        "referenceId": "019fb4a1-1a9e-75fb-8a6a-6d394bbfb5f8",
+        "fileTypeSlug": "character"
+      },
+      "action": "Ochoku settles a quarrel between crews in the Great Hall, by a Davy Back Fight if both agree, or by his own fists.",
+      "status": "prepared",
+      "condition": "Two crews in port, the player's among them, fall out over goods, crew or insult.",
+      "consequence": "The loser gives up what was staked: a member, a flag or a ship. Refusing the Commodore's ruling makes the whole island hostile."
+    },
+    {
+      "actor": {
+        "slug": "ochoku",
+        "referenceId": "019fb4a1-1a9e-75fb-8a6a-6d394bbfb5f8",
+        "fileTypeSlug": "character"
+      },
+      "action": "The island's people turn on a crew that robbed or hurt its workers.",
+      "status": "prepared",
+      "condition": "A crew harms the people who run the island's bars, docks or forges.",
+      "consequence": "Every pirate in port and Ochoku's guards hunt that crew until it pays or leaves; ships in harbour will not trade with it."
+    },
+    {
+      "actor": {
+        "slug": "ochoku",
+        "referenceId": "019fb4a1-1a9e-75fb-8a6a-6d394bbfb5f8",
+        "fileTypeSlug": "character"
+      },
+      "action": "Ochoku's guards close the stair to the Sealed Chambers and he comes down himself.",
+      "status": "prepared",
+      "condition": "Someone tries to reach the Poneglyph without the Commodore's leave.",
+      "consequence": "A fight with a level 24 Rocks survivor. A crew that wins the stair still owes the island an answer."
+    },
+    {
+      "actor": {
+        "slug": "teach",
+        "referenceId": "019f4fcf-a9f6-7254-8833-bc698d5cc910",
+        "fileTypeSlug": "character"
+      },
+      "action": "Blackbeard comes to Hachinosu with his fleet and takes the throne from Ochoku.",
+      "status": "prepared",
+      "condition": "Teach holds two Devil Fruits and the Level 6 captains after [SW] 118 and [SW] 128, and nobody stronger holds the island for Ochoku.",
+      "consequence": "Ochoku is dethroned or dead, decided in play. The island becomes Blackbeard's base, Kuzan may join, and Pizarro's power can wake the skull."
+    },
+    {
+      "actor": {
+        "slug": "sword",
+        "referenceId": "019f9f64-e39f-7609-b7ae-16518ace207f",
+        "fileTypeSlug": "faction"
+      },
+      "action": "SWORD raids Hachinosu to free Koby, and Garp stays behind to hold the shore.",
+      "status": "prepared",
+      "condition": "Blackbeard rules Hachinosu, the Warlord system has ended, and Koby is his prisoner there.",
+      "consequence": "Koby goes home a hero if the raid works. Garp's fate is not written: play it, never assume it."
+    }
+  ],
+  "canon_relation": "canon",
+  "last_changed_day": 1
+}

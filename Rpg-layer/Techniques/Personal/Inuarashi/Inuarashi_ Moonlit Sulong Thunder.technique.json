@@ -1,0 +1,55 @@
+{
+  "$craft": {
+    "referenceId": "01a1ea4f-408f-778e-a488-862a51819865"
+  },
+  "key": "inuarashi-moonlit-sulong-thunder",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Inuarashi: Moonlit Sulong Thunder",
+  "owner": {
+    "slug": "inuarashi",
+    "referenceId": "019f9f64-e39f-7609-b7ac-f3ffb6e2f4c8",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 24 + 8 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nUltimate: one use per scene, consumes an earned Ultimate slot; ordinary TP cannot substitute for the initial Ultimate award.\n\nBlast: radius 3 around the target point; allies in the area are hit too, the user is not.\n\nDestruction: objects lose 4 extra durability.\n\nMultiple Targets: up to 4 different targets; never the same target twice.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "mink-tribe-electro-sulong",
+      "referenceId": "019fb334-7423-753b-8678-32ef4b68bd2a",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 3
+    },
+    {
+      "key": "destruction",
+      "rank": 2
+    },
+    {
+      "key": "multiple-targets",
+      "rank": 2
+    }
+  ],
+  "core_power": 19,
+  "damage_type": "lightning",
+  "description": "Under the full moon his white fur glows and lightning floods the whole field.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** (invented) A huge electric burst over an area that wrecks cover.\n\n**How to use it:** Spend your Attack for the turn and 50 Stamina. As an Ultimate, only once per scene, and only in an earned Ultimate slot.\n\n**The details:**\n- Roll d10 + Dexterity (Agility); each target rolls to defend. Match or beat them to hit.\n- Damage: 176 + your Agility attack score, minus each target's Defense.\n- Blast: radius 3 around the target point; allies in the area are hit too, the user is not.\n- Destruction: objects lose 4 extra durability.\n- Multiple Targets: up to 4 different targets; never the same target twice.\n\n**Good to know:** You pay the Stamina even on a miss. Uses your learned Core Power of 19.",
+  "source_page": 94,
+  "requirements": "Inuarashi must have the stated training, weapon or power; the learned row supplies personal Core Power. An Ultimate additionally requires its earned Ultimate slot.",
+  "skill_grants": [],
+  "minimum_level": 20,
+  "catalogue_role": "npc-signature",
+  "adaptation_notes": "Campaign adaptation using the purchased Valor construction. Ultimate Damage Core: 2 free Modifier levels, each non-Core level counts double for Modifiers.",
+  "minimum_core_power": 1,
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/fa43b6e1-f683-4814-a39e-a63e59ff0e5b"
+  }
+}

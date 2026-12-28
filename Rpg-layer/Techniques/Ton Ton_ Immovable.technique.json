@@ -1,0 +1,50 @@
+{
+  "$craft": {
+    "referenceId": "019fa4e3-a7a3-74b1-88fd-02cee3bc49f0"
+  },
+  "key": "ton-ton-immovable",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Ton Ton: Immovable",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/e840c591-7a9d-4717-9bd1-889213c7c380"
+  },
+  "effect": "Support Action. Grant Unmovable rank 1 for three rounds including activation. The purchased grants cost 4 SP, so personal Core Power must be at least 2. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "ton-ton-no-mi-ton-ton-fruit",
+      "referenceId": "019fa4e3-a7a3-74b1-88fd-5a4b79706b03",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 2,
+  "description": "He sets his weight, and the world can push as long as it likes.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You set your weight and become almost impossible to push or knock around for a few rounds.\n\n**How to use it:** Spend your Support action and Stamina (paid even on a miss). The effect is on you only.\n\n**The details:**\n- You gain **Unmovable rank 1** for three rounds (including the round you use it in), which stops you being shoved or repositioned easily.\n\n**Good to know:** Requires the Ton Ton no Mi (Ton-Ton Fruit); Devil Fruit swimming weakness applies. Because it only targets yourself, Stamina cost is reduced, but you can't share it with allies. A newer Boost replaces it rather than stacking.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Ton Ton no Mi (Ton-Ton Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 2
+}

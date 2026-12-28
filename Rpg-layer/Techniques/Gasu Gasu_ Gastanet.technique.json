@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ab-61fc56676294"
+  },
+  "key": "gasu-gasu-gastanet",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Gasu Gasu: Gastanet",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/9c9ce5b4-7746-4517-b2e6-68d5f8f4e203"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nRange: 4 spaces.\n\nThe affected spaces become dark terrain for the battle; use normal visibility penalties, not disadvantage.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "gasu-gasu-no-mi-gas-gas-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-2451ac89e067",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "darkness-zone",
+      "rank": 1
+    }
+  ],
+  "core_power": 4,
+  "damage_type": "poison",
+  "description": "He fills the space with something flammable, waits for the arithmetic to finish, and snaps his fingers.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** You flood a small area with flammable gas, wait for the count, and snap your fingers — a fiery blast that also leaves the area dark.\n\n**How to use it:** Spend your Attack for the turn and 11 Stamina.\n\n**The details:**\n- Range 4 squares; hits a circle 1 square wide around your target.\n- Roll d10 + Aura; each target rolls to defend. Beat them to hit.\n- Damage: 35 + your Spirit attack score, minus their Resistance.\n- The affected squares become dark terrain for the whole fight (normal visibility rules apply).\n\n**Good to know:** You pay the Stamina even if you miss. Allies in the blast area get hit too.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Gasu Gasu no Mi (Gas-Gas Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 3,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

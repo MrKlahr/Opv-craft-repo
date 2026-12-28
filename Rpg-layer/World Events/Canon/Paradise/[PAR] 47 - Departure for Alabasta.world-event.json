@@ -1,0 +1,106 @@
+{
+  "$craft": {
+    "referenceId": "019f8b7c-8cf5-7788-9f8e-c0402106b701",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[PAR] 47 - Departure for Alabasta",
+  "saga": "paradise",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/6af6a6a0-e66e-49d8-8d61-846b746c75ce"
+  },
+  "status": "scheduled",
+  "effects": [],
+  "subject": null,
+  "location": {
+    "slug": "drum-island",
+    "referenceId": "019ec250-45d7-7700-916c-1bdc8233d55c",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 47,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The crew departed Drum Island for the desert kingdom, racing against the civil war.",
+  "predecessor": {
+    "slug": "par-47-chopper-joins-the-crew",
+    "referenceId": "019f8b7c-8cdd-7264-8880-2662985f5a67",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The crew departed Drum Island for the desert kingdom, racing against the civil war.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 47,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: The crew departed Drum Island for the desert kingdom, racing against the civil war.",
+  "world_changes": [
+    {
+      "change": "grows",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "level": 11,
+      "why": "Canon crew growth (Departure for Alabasta)."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "nami",
+        "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+        "fileTypeSlug": "character"
+      },
+      "level": 7,
+      "why": "Canon crew growth (Departure for Alabasta)."
+    },
+    {
+      "change": "grows",
+      "character": {
+        "slug": "sanji",
+        "referenceId": "019f1513-6a8b-7e14-b62e-e355ff2578cc",
+        "fileTypeSlug": "character"
+      },
+      "level": 11,
+      "why": "Canon crew growth (Departure for Alabasta)."
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "luffy",
+        "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: Paradise"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "par-47-arrival-at-drum-island",
+      "referenceId": "019f8b7c-8cbe-7830-96be-345585255827",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

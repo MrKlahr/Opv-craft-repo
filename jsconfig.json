@@ -1,0 +1,22 @@
+// Written by craft so editors type scripts against .craft/types/world.d.ts
+// (the game API for this world, refreshed on every pull). Add // @ts-check
+// to the top of a script to see its type errors. Yours to edit or delete.
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "ES2023"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "types": [],
+    "strict": true,
+    "allowJs": true,
+    "noEmit": true,
+    "checkJs": false
+  },
+  "include": [
+    ".craft/types/world.d.ts",
+    "**/*.script.js"
+  ]
+}

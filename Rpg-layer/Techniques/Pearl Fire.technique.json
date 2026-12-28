@@ -1,0 +1,38 @@
+{
+  "$craft": {
+    "referenceId": "019f1513-0487-7e98-84a4-59f4dda0b7c7"
+  },
+  "key": "pearl-fire",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Pearl Fire",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/2274dce1-03fa-414d-99ec-77c71bb10795"
+  },
+  "effect": "Attack Action. Oppose d10 + Intuition against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Mind + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 3 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "damage_type": "fire",
+  "description": "Pearl sprays flame from vents built into his iron shields. He only unleashes this when panicked — usually the moment he sees his own blood.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Pearl sprays flame from vents in his iron shields in a short blast down a lane and around it — usually when he panics or sees blood.\n\n**How to use it:** Spend your Attack that turn and the Stamina cost.\n\n**The details:**\n- Hits everything in a line 3 squares long, plus 1 square around it. Friends there get hit too.\n- Roll d10 + Intuition; each target rolls to defend. Match or beat them and they're hit.\n- Damage is 30 + your Mind attack score, minus their Resistance.\n\n**Good to know:** You pay the Stamina even if you miss.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

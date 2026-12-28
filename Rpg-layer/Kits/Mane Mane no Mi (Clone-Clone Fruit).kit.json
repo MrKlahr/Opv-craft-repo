@@ -1,0 +1,162 @@
+{
+  "$craft": {
+    "referenceId": "019f9ec3-2370-75c8-a4c4-52350e5cf1fc",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Mane Mane no Mi (Clone-Clone Fruit)",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/a5235e64-7234-4c41-90dd-682a18a020bb"
+  },
+  "notes": "",
+  "access": "innate-on-acquire",
+  "traits": [],
+  "keywords": [
+    "devil-fruit",
+    "paramecia"
+  ],
+  "fruit_type": "Paramecia",
+  "techniques": [
+    {
+      "slug": "mane-mane-copy-face",
+      "referenceId": "019fa4ed-346d-75fa-9527-d2aeb33bc2fd",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "mane-mane-face-archive",
+      "referenceId": "019fa4ed-346d-75fa-9527-d6d61f988874",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "mane-mane-borrowed-authority",
+      "referenceId": "019fa4ed-346d-75fa-9527-ce2f0a83c790",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "description": "Mane Mane no Mi (Clone-Clone Fruit) — Paramecia-type. User can perfectly copy anyone whose face they've touched. Copies include face, body, voice, and mannerisms. Can store unlimited faces. Reverts when the user loses consciousness.",
+  "source_type": "devil-fruit",
+  "requirements": "The holder may improvise plausible applications of this exact Devil Fruit beyond named techniques. The source description and established fiction define the boundaries; named Abilities are reliable practiced applications, not the only possible uses.",
+  "weakness_text": "Sea-Cursed: cannot swim; -2 to all rolls in knee-deep standing water or touching Seastone, which also disables this fruit's powers while contact lasts. The copy is only as good as the face studied and the will holding it: the form reverts the moment the user loses consciousness, and a man who spends too long as other people can lose the habit of being himself.",
+  "valor_guidance": "Holding this Source grants its Skills (the tier column: from that mastery tier) and its Weakness Flaw free on the sheet. The Skills' bonuses reach every matching Technique by themselves: link no source for them. Its elements open in Build Technique. The catalogue lists designs, not a repertoire.",
+  "mastery_milestones": [
+    {
+      "tier": 2,
+      "earns": "Own a crowd as someone you were not an hour ago — move a fight with a borrowed face.",
+      "unlocks": "Skill Practiced Flow (Endless Archive); Proficiency (Stealth) +3"
+    },
+    {
+      "tier": 3,
+      "earns": "Keep a single flawless identity through an entire scene — live a whole lie.",
+      "unlocks": "Skill Change Attributes; Proficiency (Stealth) +4"
+    },
+    {
+      "tier": 4,
+      "earns": "Step through a crowd as several people at once and leave none of them you.",
+      "unlocks": "Skill Clone; Proficiency (Stealth) +5"
+    },
+    {
+      "tier": 5,
+      "earns": "Awaken — let the masks outnumber the man.",
+      "unlocks": "Skill Awakening (Mane Mane)"
+    }
+  ],
+  "innate_skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Stealth"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Endless Archive",
+      "tier": 2
+    },
+    {
+      "rank": 1,
+      "tier": 2,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Stealth"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "change-attributes",
+        "referenceId": "282e110a-d708-50d0-8705-f48bbe5dbd1f",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 3
+    },
+    {
+      "rank": 1,
+      "tier": 3,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Stealth"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "clone",
+        "referenceId": "f5f7a91e-07f4-554d-afa0-e2b3cc512cbf",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "",
+      "tier": 4
+    },
+    {
+      "rank": 1,
+      "tier": 4,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Stealth"
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Mane Mane",
+      "tier": 5
+    }
+  ],
+  "weakness_flaw_grants": [
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1
+    }
+  ],
+  "unlocks_modifiers": [
+    "quick-summon"
+  ],
+  "unlocks_cores": [
+    "summoning",
+    "mimic"
+  ]
+}

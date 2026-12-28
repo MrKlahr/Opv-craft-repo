@@ -1,0 +1,44 @@
+{
+  "$craft": {
+    "referenceId": "019fa4ed-346c-743c-981c-00197c785dad"
+  },
+  "key": "fengxi-crushing-jaws",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Fengxi: Crushing Jaws",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/dcb38ef9-b3fc-4d59-817a-f8d1cabf6153"
+  },
+  "effect": "Attack Action. Oppose d10 + Muscle against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 12 + 4 × personal Core Power + ceil(Attack / 2); Attack is twice (Strength + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 2 spaces.\n\nResolve again at the start of each of the user’s next two turns against everyone in the affected area; use the printed reduced damage formula. Three activations total, not an indefinite hazard.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "inu-inu-no-mi-model-fengxi",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-3ce0ef18a9d5",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    },
+    {
+      "key": "persistent-effect",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "pierce",
+  "description": "It bites down and keeps walking.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A beast-bear's jaws close on you and don't let go — one bite that keeps grinding at whoever it caught over the next couple of turns.\n\n**How to use it:** Spend your **Attack action** and 9 Stamina.\n\n**The details:**\n- Range: 2 squares.\n- Roll d10 + Strength; the target rolls to defend. Beat them to bite.\n- Damage: **12 + 4 × your Core Power + half your Strength attack score**, minus their Defense.\n- The bite **re-rolls a reduced hit at the start of your next two turns** against everyone still in the area — three activations total.\n\n**Good to know:** It's a persistent hazard, not an endless grapple. You pay Stamina for each activation. Needs the Inu Inu no Mi, Model: Fengxi.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Inu Inu no Mi, Model: Fengxi. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

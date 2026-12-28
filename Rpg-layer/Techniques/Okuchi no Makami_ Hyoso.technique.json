@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ab-cc349c6e3551"
+  },
+  "key": "okuchi-no-makami-hyoso",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Okuchi no Makami: Hyoso",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5622c3d0-9775-4fc1-94ae-25bc9d0f82da"
+  },
+  "effect": "Attack Action. Oppose d10 + Aura against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Spirit + character Level), including purchased Skill/Flaw effects. Subtract Resistance, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nLine: 7 spaces, originating at the user unless Ranged Technique relocates it. Allies in the line are targeted too; Flying targets can be reached.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nOn a successful hit, Immobilize the target; use Valor’s normal status-removal actions.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "inu-inu-no-mi-model-okuchi-no-makami",
+      "referenceId": "019f9f64-e39f-7609-b7ae-37efd485ca67",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 2
+    },
+    {
+      "key": "blast-radius",
+      "rank": 1
+    },
+    {
+      "key": "immobilizing-strike",
+      "rank": 1
+    }
+  ],
+  "core_power": 6,
+  "damage_type": "ice",
+  "description": "The wolf breathes and the air stops being survivable. Whatever it reaches is inside the ice rather than under it.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** The wolf's freezing breath shoots straight ahead, catching everything it touches in ice — a long-range line attack that also pins enemies.\n\n**How to use it:** Spend your Attack that turn and the Stamina cost.\n\n**The details:**\n- Hits everything in a line 7 squares long from you, plus 1 square around that line. Friends in there get hit too.\n- Roll d10 + Aura; each target rolls to defend. Match or beat them and they're hit.\n- Damage is 45 + your Spirit attack score, minus their Resistance.\n- A hit also Immobilizes targets (they can't move until they spend a Move to break free).\n\n**Good to know:** You pay the Stamina even if you miss. Requires the Inu Inu no Mi, Model: Okuchi no Makami.",
+  "source_page": 80,
+  "requirements": "Requires actual access to Inu Inu no Mi, Model: Okuchi no Makami. Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [],
+  "minimum_level": 5,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. Valor has no cone Target Modifier: this forward sweep uses a Line thickened by Blast Radius, not a free cone template.",
+  "minimum_core_power": 1
+}

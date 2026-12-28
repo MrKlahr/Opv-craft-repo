@@ -1,0 +1,34 @@
+{
+  "$craft": {
+    "referenceId": "019f1429-27b9-746c-a4d9-8983dd51a99e"
+  },
+  "key": "short-bow-shot",
+  "core": "damage",
+  "mode": "technique",
+  "name": "Short Bow Shot",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4c280fbe-99fc-4e32-a806-40e0c4e4f28e"
+  },
+  "effect": "Attack Action. Oppose d10 + Dexterity against the defender's permitted matching or substituted Active Attribute. Attacker wins ties. On a hit, damage is 15 + 5 × personal Core Power + Attack; Attack is twice (Agility + character Level), including purchased Skill/Flaw effects. Subtract Defense, minimum 0; round fractions up. No damage dice or extra weapon damage are added.\n\nRange: 4 spaces.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [],
+  "attribute": "agility",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "ranged-technique",
+      "rank": 1
+    }
+  ],
+  "core_power": 2,
+  "damage_type": "pierce",
+  "description": "A quick, practiced shot from a short bow. Standard Black Cat scout drill — fire and reposition before the target can close the distance.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** A quick, practiced shot from a short bow — fire from range, then reposition before the enemy closes in.\n\n**How to use it:** Spend your Attack action and 5 Stamina.\n\n**The details:**\n- Range 4 squares from you (a ranged attack).\n- Roll d10 + Agility; the target rolls to defend. Ties go to you.\n- Damage: 25 + your Agility attack score, minus their Defense.\n\n**Good to know:** Cheap and lets you shoot from a safe distance. Standard Black Cat scout drill. You pay the Stamina even on a miss.",
+  "source_page": 80,
+  "requirements": "Requires a plausible body, training or tool for the described method. A reusable catalogue entry is not automatically learned.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 1
+}

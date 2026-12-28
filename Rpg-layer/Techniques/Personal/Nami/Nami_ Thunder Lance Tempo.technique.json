@@ -1,0 +1,61 @@
+{
+  "$craft": {
+    "referenceId": "01a20af3-f795-74ad-93d9-42af7c7947a9"
+  },
+  "key": "nami-thunder-lance-tempo",
+  "core": "ultimate-damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Nami: Thunder Lance Tempo",
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/1a65091c-8ab3-4600-a540-1d56703820b9",
+    "generation": {
+      "prompt": "Dynamic close-cropped manga finisher: Nami braces in a low, focused stance, orange hair whipping through rain, and presses the tip of her Clima-Tact to the first of several small thundercloud spheres strung in a precise line across the frame. In an instant, the entire line erupts into one blinding lance of jagged golden lightning, spearing through the storm toward a distant enemy silhouette; the glowing spheres visibly chain the discharge together. Strong foreshortening, staff and lightning lead the eye across the composition, with Nami’s determined face framed by the electric flare. Pitch-black and charcoal void, explosive sumi-e ink splatter and sharp kinetic shockwave arcs, vivid gold-white lightning with restrained amber sparks. Premium anime illustration, bold controlled black ink, rich cel shading, dramatic chiaroscuro, tactile matte textures, crisp silhouette, intense directional light, widescreen ability-banner composition. no text, no labels, no watermarks",
+      "status": "success",
+      "finishedAt": "2026-11-24T22:08:38.041Z"
+    }
+  },
+  "owner": {
+    "slug": "nami",
+    "referenceId": "019ef65b-c032-7ec4-963a-a6d465d7fe86",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Ultimate. Use one Attack Action. Oppose d10 + Intuition with the defender's matching Active Attribute or a legal defensive substitution. On a hit deal Ultimate Damage with Mind Attack as lightning damage, reduced by Resistance, to everyone on a line from Nami.\n\nThe Core Power comes from the Clima-Tact. Pay the Stamina once per use, including misses. Once per fight.",
+  "limits": [
+    {
+      "key": "weapon-requirement-limit",
+      "rank": 1
+    }
+  ],
+  "source": {
+    "slug": "nami-clima-tact",
+    "referenceId": "019fbf28-3f2b-7353-9b44-8ed77f189a70",
+    "fileTypeSlug": "kit"
+  },
+  "sources": [
+    {
+      "slug": "nami-clima-tact",
+      "referenceId": "019fbf28-3f2b-7353-9b44-8ed77f189a70",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "mind",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "line-attack",
+      "rank": 1
+    }
+  ],
+  "core_power": 5,
+  "damage_type": "lightning",
+  "description": "Nami strings thunder balls in a line through the wet air between her and her enemy, then touches the Clima-Tact to the first one. The whole line goes off at once: a lance of lightning from her hand through everything standing on it.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Nami's finisher: a lance of lightning through everyone in a line.\n\n**How to use it:** Spend your Attack action and pay Stamina. Once per fight.\n\n**The details:**\n- Lightning damage, reduced by Resistance.\n- Hits everyone on the line, allies too.\n- Only while she wields the Clima-Tact.\n",
+  "requirements": "Only while Nami wields the Clima-Tact: the staff gives her this Technique.",
+  "skill_grants": [],
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "adaptation_notes": "Canon Clima-Tact Tempo (24 Nov 2026). Granted by the Clima-Tact item through wielder_techniques: never on Nami's own techniques list, no Technique Points.",
+  "minimum_core_power": 1
+}

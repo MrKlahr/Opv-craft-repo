@@ -1,0 +1,48 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ac-5684cea8432c"
+  },
+  "key": "yomi-yomi-soul-parade",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Yomi Yomi: Soul Parade",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/de5dde07-f6f6-472a-8d03-2d4f2a1ffc96"
+  },
+  "effect": "Support Action. Grant Unshakeable rank 1 for three rounds including activation. The purchased grants cost 6 SP, so personal Core Power must be at least 3. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nBlast: radius 1 spaces around the target point or line; allies in the area are affected. Damage/Weaken excludes the user; Boost/Healing can include the user.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [],
+  "sources": [
+    {
+      "slug": "yomi-yomi-no-mi-revive-revive-fruit",
+      "referenceId": "019f9f64-e39f-7609-b7ae-8de005a052a4",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "spirit",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 3,
+  "description": "He plays. It is a violin, or a guitar, or nothing at all — the melody comes from a soul that has already been dead once and finds the whole business less frightening than everyone else does.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Brook plays a song from a soul that has already been dead once, steadying his allies so they're harder to shake.\n\n**How to use it:** A Support action, costing 10 Stamina.\n\n**The details:**\n- Blast: helps all allies within 1 square of the point you choose — and can include yourself.\n- Grants **Unshakeable** rank 1 for 3 rounds, counting the turn you play it.\n\n**Good to know:** A group buff, but the radius is small, so allies need to be bunched up. If another Boost is already active it replaces the old one rather than stacking. Pay Stamina even on a miss.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Yomi Yomi no Mi (Revive-Revive Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "unshakeable",
+        "referenceId": "4f3440c4-a581-575e-a1a1-8a0e0e7fb364",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 6,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics. The battlefield build uses its stated Valor area. Island-scale reshaping is a separate established scene objective, never unlimited automatic combat damage.",
+  "minimum_core_power": 3
+}

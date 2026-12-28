@@ -1,0 +1,109 @@
+{
+  "$craft": {
+    "referenceId": "01a1fdf6-fb47-7792-abfe-0e810ab6d4b0"
+  },
+  "name": "[WAN] 970 - Greenbull enters Wano",
+  "saga": "wano",
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/a5c2d4a5-dfb3-4ee6-812c-aaa140f9d231",
+    "generation": {
+      "prompt": "An admiral in a Marine coat walking alone down a Wano road, roots and vines erupting through the paving around his feet and coiling up toward the rooftops, the Flower Capital ahead in the distance.",
+      "status": "success",
+      "startedAt": "2026-12-11T10:47:25.383Z",
+      "finishedAt": "2026-12-11T10:47:47.522Z"
+    }
+  },
+  "causes": [
+    {
+      "status": "intact",
+      "evidence": "Check [WAN] 955 - Bajrang Gun, Wano's current ruler and Luffy's whereabouts.",
+      "condition": "Kaido has lost control of Wano and Luffy is still within Aramaki's reach there."
+    },
+    {
+      "status": "intact",
+      "evidence": "Check Aramaki's live posting, availability and route from the sea.",
+      "condition": "Aramaki is a serving admiral, free to enter Wano and pursue Luffy on his own initiative."
+    }
+  ],
+  "danger": {
+    "id": "greenbull",
+    "days": 1,
+    "meet": "Greenbull's roots seize anyone who bars his way to Luffy",
+    "scale": "island",
+    "where": "wano-country",
+    "chance": 0,
+    "starts": "due",
+    "threat": "Developing",
+    "faction": "Marines"
+  },
+  "status": "scheduled",
+  "subject": {
+    "slug": "aramaki",
+    "referenceId": "019f9f64-e39f-7609-b7ac-6d38dd72bb0b",
+    "fileTypeSlug": "character"
+  },
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "headline": "Admiral Greenbull was sighted in Wano after Kaido's fall",
+  "location": {
+    "slug": "wano-country",
+    "referenceId": "019ec255-c367-7920-92eb-0a74958bed64",
+    "fileTypeSlug": "location"
+  },
+  "requires": [
+    {
+      "slug": "wan-960-dawn-in-wano",
+      "referenceId": "019f8b7d-102e-7820-9a7a-b3cb407c7300",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "authority": "canon",
+  "start_day": 970,
+  "event_role": "canon-timeline",
+  "canon_notes": "Aramaki, also called Ryokugyu or Greenbull, holds admiral rank after the World Military Draft. Kaido's fall makes his incursion possible. The Scabbards, Yamato and Momonosuke confront him outside the capital. In canon he withdraws when he feels Shanks's Haki from offshore.",
+  "description": "Admiral Greenbull crosses Udon on his own and heads for the Flower Capital. He wants to bring Luffy's head to Sakazuki. Roots break through the road and coil around anyone defending the way into town.",
+  "predecessor": {
+    "slug": "wan-970-the-new-emperors",
+    "referenceId": "019f8b7d-1044-7114-b2e0-37b2f58c8c9b",
+    "fileTypeSlug": "world-event"
+  },
+  "schedule_type": "one_time",
+  "world_changes": [
+    {
+      "to": "Wano Country",
+      "change": "goes_to",
+      "character": {
+        "slug": "aramaki",
+        "referenceId": "019f9f64-e39f-7609-b7ac-6d38dd72bb0b",
+        "fileTypeSlug": "character"
+      }
+    }
+  ],
+  "authoring_notes": "",
+  "next_occurrence": 970,
+  "requires_people": [
+    {
+      "slug": "aramaki",
+      "referenceId": "019f9f64-e39f-7609-b7ac-6d38dd72bb0b",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "resolution_notes": "Play his advance. The crew can evacuate the road, confront him or let him pass. Use Shanks's warning only if the Red Hair Pirates are actually offshore.",
+  "cast": [
+    {
+      "slug": "momonosuke",
+      "referenceId": "019f9f64-e39f-7609-b7ad-2a1526ab6d6f",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "yamato",
+      "referenceId": "019f9f64-e39f-7609-b7ad-d8df26c6f2a1",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

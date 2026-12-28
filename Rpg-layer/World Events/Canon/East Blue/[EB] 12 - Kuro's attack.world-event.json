@@ -1,0 +1,161 @@
+{
+  "$craft": {
+    "referenceId": "019f8b77-e760-7bd4-9961-3646cb65a781",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "[EB] 12 - Kuro's attack",
+  "saga": "east-blue",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4cdade3d-ea96-4bc4-b3b2-28c3b4ed2149"
+  },
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Conditional consequence reference only: Resolve the attempted raid, not a scripted fatality or victory. Track actual injuries, any hypnosis and any will separately. Escaped witnesses and an invalid will can defeat inheritance even after a raid."
+    }
+  ],
+  "subject": {
+    "slug": "klahadore",
+    "referenceId": "019eeba8-6fb8-78ec-bfb7-20d5e1011079",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "syrup-village",
+    "referenceId": "019eb7f7-5e1b-73dc-aa44-5e93bda67de4",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 12,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): The Black Cat Pirates land on the Syrup Village shore. Jango the Hypnotist leads the assault. The Straw Hats defend Kaya's mansion through the night.",
+  "predecessor": {
+    "slug": "eb-10-usopps-crew-the-usopp-pirates",
+    "referenceId": "019f8b77-e757-7bb4-badf-924f03e66046",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): The Black Cat Pirates land on the Syrup Village shore. Jango the Hypnotist leads the assault. The Straw Hats defend Kaya's mansion through the night.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 12,
+  "resolution_notes": "Read this event's causes and all indispensable actors first. Resolve the attempted raid, not a scripted fatality or victory. Track actual injuries, any hypnosis and any will separately. Escaped witnesses and an invalid will can defeat inheritance even after a raid. If interrupted, inspect already-committed owner state and the outcome receipt before continuing; apply only missing consequences. Acknowledge pre-campaign facts without replaying them. If villagers witness the signing of a will, include what they saw in Meet's scene.place_saw. The effects and authoring_notes are not commands.",
+  "related_adventures": [
+    {
+      "slug": "kuros-retirement",
+      "referenceId": "01a01412-ef41-7200-a82e-ea7dbd3dac0d",
+      "fileTypeSlug": "adventure"
+    }
+  ],
+  "causes": [
+    {
+      "condition": "Kuro issues an actionable raid plan while retaining motive and means; if he is the PC the order must be chosen.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 12 - Kuro's attack; re-read Kuro, Jango, Kaya, Usopp, Merry and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Jango and an available Black Cat crew receive the order, travel to the shore and can reach the estate.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 12 - Kuro's attack; re-read Kuro, Jango, Kaya, Usopp, Merry and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    },
+    {
+      "condition": "Kaya’s actual defenders, warning, escape routes and attempts to disrupt the landing are resolved; Straw Hat presence is not required for opposition.",
+      "status": "intact",
+      "evidence": "Authored dependency from [EB] 12 - Kuro's attack; re-read Kuro, Jango, Kaya, Usopp, Merry and the connected live Adventure/Pressure before resolving. This condition is not certified by the date."
+    }
+  ],
+  "factions": [
+    {
+      "slug": "black-cat-pirates",
+      "referenceId": "019ef116-a9c6-7338-96ea-0dd27e904dc8",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "description": "Canon: The Black Cat Pirates land on the Syrup Village shore.",
+  "danger": {
+    "id": "kuro-landing",
+    "scale": "island",
+    "where": "syrup-village",
+    "days": 1,
+    "chance": 0,
+    "threat": "Developing",
+    "starts": "due",
+    "meet": "Jango's pirates cut off anyone trying to reach Kaya's mansion",
+    "faction": "Black Cat Pirates"
+  },
+  "world_changes": [
+    {
+      "change": "defeated",
+      "character": {
+        "slug": "klahadore",
+        "referenceId": "019eeba8-6fb8-78ec-bfb7-20d5e1011079",
+        "fileTypeSlug": "character"
+      },
+      "whereabouts": "Unconscious, carried away from Syrup Village by Jango and the Black Cat Pirates."
+    },
+    {
+      "change": "faction_falls",
+      "faction": {
+        "slug": "black-cat-pirates",
+        "referenceId": "019ef116-a9c6-7338-96ea-0dd27e904dc8",
+        "fileTypeSlug": "faction"
+      },
+      "faction_status": "remnant"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "klahadore",
+        "referenceId": "019eeba8-6fb8-78ec-bfb7-20d5e1011079",
+        "fileTypeSlug": "character"
+      },
+      "to": "gone"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "jango",
+        "referenceId": "019f13c4-a8d2-71f0-9b73-41c4b7b616ff",
+        "fileTypeSlug": "character"
+      },
+      "to": "At sea: East Blue"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "eb-10-syrup-village-captain-kuro",
+      "referenceId": "019f8b77-e76c-7e10-8b32-b7e15649d02c",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "klahadore",
+      "referenceId": "019eeba8-6fb8-78ec-bfb7-20d5e1011079",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "jango",
+      "referenceId": "019f13c4-a8d2-71f0-9b73-41c4b7b616ff",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "kaya",
+      "referenceId": "019f0334-5bfe-72bc-824d-6f9e41c5eb91",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "usopp",
+      "referenceId": "019f139f-b33f-7bfc-aa8b-684d47d1f581",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "merry",
+      "referenceId": "019f0334-8f19-7d90-b5c1-e7a2c82b4145",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "$craft": {
+    "referenceId": "019fb4ec-3a68-718b-b25c-efcb578f3309"
+  },
+  "name": "Bonney Pirate",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c4c255e6-c775-424f-9afd-fb046a726dc6"
+  },
+  "level": 7,
+  "notes": "Reusable Valor encounter template. Create separate participant state per individual; never write encounter damage into this definition. Flunkies fall on a successful hit, track no Health, have only Move and Attack and gain no Valor.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Hit-and-run. Follows Bonney’s lead and disengages fast; this crew is built for getting away rather than holding.",
+  "keywords": [],
+  "npc_type": "flunky",
+  "attributes": {
+    "guts": 4,
+    "mind": 4,
+    "spirit": 4,
+    "agility": 8,
+    "strength": 5
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "bonney-pirate-well-fed-body-slam",
+        "referenceId": "01a1f047-603f-77a8-a5cd-9f73d62c5a65",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 6,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Minor",
+  "description": "A crewman of the Bonney Pirates — young, fast, and noticeably well fed.",
+  "disposition": "hostile",
+  "default_count": 1,
+  "conversion_notes": "Campaign-selected Level and NPC type derived from the prior threat role; not an official One Piece ranking.",
+  "weapon_damage_type": "crush",
+  "members": [
+    {
+      "npc": {
+        "slug": "gyogyo",
+        "referenceId": "01a2367e-74fd-713d-9984-e672919231b1",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Gyogyo",
+      "note": "Big ex-fishmonger of the Bonney Pirates in a GREAT MAN tank top; brawls for Kuma."
+    },
+    {
+      "npc": {
+        "slug": "part",
+        "referenceId": "01a2367e-7500-71a8-9cf5-e002f92529e7",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Part",
+      "note": "Tall, tiny-afro'd Bonney Pirate; old Sorbet fishmonger who fights for Kuma's daughter."
+    },
+    {
+      "npc": {
+        "slug": "potato",
+        "referenceId": "01a2367e-7500-71a8-9cf6-21b5a4d4b712",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Potato",
+      "note": "Plump Bonney Pirates swordsman with a rabbit tattoo; aggressive, leads raids."
+    },
+    {
+      "npc": {
+        "slug": "totts",
+        "referenceId": "01a2367e-7501-7123-a221-ad15f3eee49e",
+        "fileTypeSlug": "npc"
+      },
+      "name": "Totts",
+      "note": "Mohawked Bonney Pirate on lanky legs; Kuma's childhood friend, fiercely loyal."
+    }
+  ],
+  "home": [
+    {
+      "slug": "jewelry-margherita",
+      "referenceId": "01a19d31-1e52-74d0-aadb-d9f8953b5d33",
+      "fileTypeSlug": "ship"
+    }
+  ]
+}

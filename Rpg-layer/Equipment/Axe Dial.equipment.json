@@ -1,0 +1,73 @@
+{
+  "$craft": {
+    "referenceId": "019f6628-2d0a-7730-90d2-0a8178026bbc",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Axe Dial",
+  "slot": "weapon",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/15b863ed-6423-4d36-bc0b-b56623205c45"
+  },
+  "notes": "",
+  "value": 25000,
+  "origin": "",
+  "rarity": "uncommon",
+  "weight": 0.5,
+  "category": "weapon",
+  "keywords": [
+    "dial",
+    "skypiea",
+    "slashing"
+  ],
+  "valor_use": "A charged Axe Dial can release its stored cutting force through a paid compatible Damage Technique. Its selected package grants Physical Attacker 1 and Ranged Weapon Wielder 1: +6 physical Attack before merged-rank adjustments, and +2 spaces only to Techniques already built with Ranged Technique.",
+  "item_level": 5,
+  "techniques": [
+    {
+      "slug": "cleave",
+      "referenceId": "019f9e10-2b02-7609-850f-be38afe20a97",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "damage_type": "slash",
+  "description": "A palm-sized shell that stores and releases cutting force. Axe Dials absorb kinetic energy from slashing attacks, then release it as a concentrated blade of compressed air. The air blade is invisible and sharp enough to cut through wood and flesh. Common among Shandian warriors as a close-range surprise weapon.",
+  "is_template": false,
+  "power_class": "major",
+  "source_page": 117,
+  "weapon_form": "wounding-weapon",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "weapon",
+  "equipment_traits": [
+    "dial",
+    "power-weapon",
+    "stored-cutting-force",
+    "charge-dependent",
+    "directed-vent"
+  ],
+  "mechanical_notes": "Authored Valor equipment adaptation, not official One Piece numerical statistics. Major level 5: Physical Attacker 1 [6 SP], Ranged Weapon Wielder 1 [4 SP]; 10/10 SP used.\n\nThe shell is an actual stored-force device, not an ordinary axe; its cutting release and directed vent justify a modest special package.\n\nRecord the captured charge on the actual instance and expend the relevant stored force when it fires; an empty shell is not ready to supply this package. Its storage is not Effect Capture and cannot steal Boosts, Portals or every incoming attack. The linked Cleave is a paid method; it does not become ranged merely because the dial can vent air. Select only this item package or a Boost as the Skill enhancement source. Grants combine with existing ranks under Boost rules; any existing rank changes the incremental benefit. The package requires the owned ready functional instance and ends or is suppressed under the existing equipment rules.",
+  "unlocks_limits": [
+    "ammunition-limit"
+  ]
+}

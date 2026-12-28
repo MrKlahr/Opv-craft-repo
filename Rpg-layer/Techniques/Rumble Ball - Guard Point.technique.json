@@ -1,0 +1,58 @@
+{
+  "$craft": {
+    "referenceId": "019f548b-a556-7d54-b49f-02721f87ced9"
+  },
+  "key": "rumble-ball-guard-point",
+  "core": "boost",
+  "mode": "technique",
+  "name": "Rumble Ball - Guard Point",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/4654bc70-62bd-4abf-8642-ad83ee356e3a"
+  },
+  "effect": "Support Action. Grant Iron Defense rank 1, Resistant rank 1 for three rounds including activation. The purchased grants cost 8 SP, so personal Core Power must be at least 4. A new Boost replaces the previous Boost; it does not stack with it. Existing owned ranks combine only as allowed by the Boost Core.\n\nLimit: Only the user can be targeted by this Boost.\n\nUse the learned personal Core Power from the character, not the catalogue suggestion. Pay the computed Stamina cost once for each activation, including misses; track uses and effects on the owner.",
+  "limits": [
+    {
+      "key": "self-limit",
+      "rank": 1,
+      "condition": "Only the user can be targeted by this Boost.",
+      "stamina_reduction": 1
+    }
+  ],
+  "sources": [
+    {
+      "slug": "hito-hito-no-mi-human-human-fruit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-36492e7cf772",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [],
+  "core_power": 4,
+  "description": "Chopper transforms into Guard Point — a massive, fluffy ball of fur that absorbs incoming attacks.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Chopper balloons into Guard Point — a huge, fluffy ball of fur that soaks up incoming attacks and shrugs them off.\n\n**How to use it:** Costs your Support action and Stamina. Only affects you.\n\n**The details:**\n- Grants **Iron Defense** rank 1 and **Resistant** rank 1 for 3 rounds, counting the turn you activate it — you defend better against both physical and energy attacks.\n- A new boost replaces the old one rather than stacking.\n\n**Good to know:** Requires the Hito Hito no Mi (Human-Human Fruit). Pay Stamina even if the fight's already over.",
+  "source_page": 79,
+  "requirements": "Requires actual access to Hito Hito no Mi (Human-Human Fruit). Source ownership alone does not purchase this entry. Devil Fruit ownership and established material counters remain part of the fiction; swimming weakness still applies.",
+  "skill_grants": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "minimum_level": 1,
+  "adaptation_notes": "Valor rebuild. The visual identity is retained; the active Valor build and campaign rulings define its mechanics.",
+  "minimum_core_power": 4
+}

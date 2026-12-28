@@ -1,0 +1,45 @@
+{
+  "$craft": {
+    "referenceId": "cad6410a-3d81-512e-855f-37c4f7944887"
+  },
+  "key": "richie-paw-shove",
+  "core": "damage",
+  "haki": false,
+  "mode": "technique",
+  "name": "Richie: Paw Shove",
+  "owner": {
+    "slug": "richie",
+    "referenceId": "01a1ad97-df25-74ac-9211-99becb410fdd",
+    "fileTypeSlug": "character"
+  },
+  "effect": "Attack action. Roll d10 + Muscle against one adjacent foe. Match or beat their defense roll. A hit deals 15 + five times personal Core Power + Strength Attack, minus Defense, and pushes the foe up to three spaces directly away.",
+  "limits": [
+    {
+      "key": "push-limit",
+      "rank": 1,
+      "stamina_reduction": 1
+    }
+  ],
+  "attribute": "strength",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "reposition",
+      "rank": 1
+    }
+  ],
+  "core_power": 1,
+  "damage_type": "crush",
+  "description": "Richie plants his back paws and bats the foe away with one heavy forepaw.",
+  "flaw_grants": [],
+  "plain_words": "**What it does:** Richie bats one nearby foe away with a heavy forepaw.\n\n**How to use it:** Spend your Attack and pay Stamina. Roll with Muscle. A hit pushes the foe up to three spaces away.",
+  "requirements": "Richie's personal Technique.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "variant_limits": [],
+  "adaptation_notes": "Built on the Build Technique card.",
+  "variant_modifiers": [],
+  "minimum_core_power": 1
+}

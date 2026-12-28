@@ -1,0 +1,794 @@
+{
+  "$craft": {
+    "referenceId": "019f9f64-e39f-7609-b7ad-086fbdd2a36d"
+  },
+  "hp": 1860,
+  "name": "Kaido",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "dream": "Start a war big enough to end the world — and lose it.",
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Always fights drunk — drinks mid-battle and grants any challenger a free opening"
+    },
+    {
+      "flaw": {
+        "slug": "violent",
+        "referenceId": "f7eb6c30-dfb4-54fb-9efd-bac7a37fdf2a",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    },
+    {
+      "flaw": {
+        "slug": "hubris",
+        "referenceId": "01a1a1b7-247e-72ec-8855-6313ac292487",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid Dragon form",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-dragon-form-kaido",
+        "referenceId": "01a1e485-9f3a-7356-8a22-1a9872d0450e",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full azure dragon",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-azure-dragon-kaido",
+        "referenceId": "01a1e485-9f8d-76ef-b2b9-f007ac600dc0",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/9311e48b-9360-4111-be7a-807ffadeb7be",
+    "focalPoint": {
+      "x": 0.4852941176470588,
+      "y": 0.023529411764705882
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d7f29921-152d-4a82-a2d1-a4ccc6d9a79a"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9d3a1fe1-73b1-4ee3-8387-cd56702e98ee"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7b9d4137-7847-4ba1-81fc-41b65033626e"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/798df8cd-c2fe-4e0f-8eba-f1ab0503791e"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/911b76f0-1892-404e-bac7-64369c57b1bb"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8de10d0b-f9b6-4612-9d8d-ed2304e28064"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/891812e7-b0df-40eb-91b0-1c6b31089137"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/494ccfa7-0f43-47c7-ab3e-ea4bb586d6e5"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/fbe5bfd4-9bd2-4856-96c9-b7290c31e8e3"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9a8d0bb4-16ea-4be0-a5e0-964ab95e46e6"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1b5fc83c-1ad5-4adb-9755-c809e12f05ef"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b56e1b85-8e09-44ce-8475-ff19df2c6a01"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/604d7012-13a7-4f45-8ddc-b85a3e1122ac"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/12d337b0-e038-4b80-badc-71af650a151f"
+  },
+  "level": 30,
+  "notes": "Possible outcome when this character is available and has the means to act. Resolve opposition and timing in play. World power, Beast Pirates — Raid Party: The Beast Pirates can send an available Tobiroppo or raiding force toward a named reachable objective. The force travels and, if it arrives, attempts the assault using normal world or combat resolution. Defenders may repel, delay, escape, or change the objective; ownership changes only if the raid earns it.",
+  "valor": 0,
+  "voice": "96819d0bd28d",
+  "bounty": 4611100000,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "spirit-sight",
+        "referenceId": "347de87b-b51a-5397-b4fb-cdf803151c3c",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "intimidate",
+        "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Athletic"
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": "Negotiation"
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "energy-attacker",
+        "referenceId": "a9e0b842-ab36-551d-9030-87b868aa2494",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 10,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 10,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "unstoppable",
+        "referenceId": "e64cd24f-e078-50d5-a7d2-4f1b29cd2162",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 6,
+      "skill": {
+        "slug": "regeneration",
+        "referenceId": "10d9d10c-0629-5972-909f-9bc4fe33f2b7",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "traits": [
+    "Has been captured 18 times and executed 40 times; nothing took",
+    "Fights hardest when drunk, which is always",
+    "Turns into a dragon and makes an island fly"
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 400000000,
+    "currency": "Beri"
+  },
+  "epithet": "King of the Beasts / The Strongest Creature Alive",
+  "profile": {
+    "origin": "Unknown — surfaced in the Rocks Pirates",
+    "heightCm": 710,
+    "weightKg": 730,
+    "birth_year": 1463
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "uo-uo-no-mi-model-seiryu",
+      "referenceId": "019f9f64-e39f-7609-b7ae-87aa1deabf36",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "observation-haki",
+      "referenceId": "019f9f17-07b0-7756-b6b9-652047864ca8",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "conquerors-haki",
+      "referenceId": "019f9f17-07af-757b-9436-6ba6e28eb35b",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 528,
+  "equipped": {
+    "worn": {
+      "slug": "kaidos-dragon-scarf",
+      "referenceId": "019fb405-6c97-773c-9853-506aa5653f41",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "hassaikai",
+      "referenceId": "019fb3ad-ad24-76e1-9713-75f4821c61f4",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null
+  },
+  "keywords": [
+    "emperor",
+    "beast-pirates",
+    "wano",
+    "onigashima",
+    "uo-uo-no-mi-azure-dragon",
+    "mythical-zoan",
+    "rocks-survivor",
+    "giant lineage"
+  ],
+  "npc_type": "master",
+  "crew_role": [
+    "Captain"
+  ],
+  "inventory": [
+    {
+      "item": {
+        "slug": "hassaikai",
+        "referenceId": "019fb3ad-ad24-76e1-9713-75f4821c61f4",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    },
+    {
+      "item": {
+        "slug": "kaidos-dragon-scarf",
+        "referenceId": "019fb405-6c97-773c-9853-506aa5653f41",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Drunk on Onigashima, ruling Wano through Orochi and waiting for someone strong enough to be worth killing him.",
+  "appearance": "Over seven metres tall and top-heavy with muscle, dwarfing ordinary people, with a pair of huge grey-white horns curving up from the sides of his head, a long black mane and drooping moustache, and a spiked kanabo he swings one-handed. In hybrid form blue scales cover him and the sky changes colour. Full dragon form is a hundred metres of blue serpent that pulls clouds behind it.",
+  "attributes": {
+    "guts": 23,
+    "mind": 15,
+    "spirit": 22,
+    "agility": 15,
+    "strength": 37
+  },
+  "background": "A Rocks Pirate at God Valley, a Beast Pirate captain after, and now an Emperor with a country as a factory floor. Every scheme he has run since — the SMILE trade, the weapons plants, old dealings with Big Mom — has been in service of one plan he calls the greatest war in the world, which is his word for a death worth having. He believes the Ancient Weapons are real and that Wano holds the key to them.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "seiryu-dragon-form",
+        "referenceId": "019f9f64-e39f-7609-b7ac-0ec7c1996ece",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "seiryu-bolo-breath",
+        "referenceId": "019f9f64-e39f-7609-b7ac-0be73b622e18",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "armament-hardening",
+        "referenceId": "019f9f17-07af-757b-9436-53af514c7e72",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-black-fist",
+        "referenceId": "019f09f5-013a-7cd8-8968-5ab3e02e7f05",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 5,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "armament-emission",
+        "referenceId": "019f9f17-07af-757b-9436-4c6b71bd9b8b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "seiryu-hybrid-form",
+        "referenceId": "96ba8268-a055-5f13-aa04-e25c57be4d30",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "kaido-thunder-bagua",
+        "referenceId": "01a1ea4f-408f-778e-a488-bdd7544a83d2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 4
+    },
+    {
+      "technique": {
+        "slug": "kaido-ragnaraku",
+        "referenceId": "01a1f413-193c-775b-8f06-2ffebedfb025",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "kaido-hassaikai-full-swing",
+        "referenceId": "01a1f413-193c-775b-8f06-2afa4da45248",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "The Strongest Creature in the World, and the one who has spent his whole life failing to prove it by dying. Kaido holds Wano through the Shogun, manufactures artificial Devil Fruits with stolen science, and drinks because the only thing he has never been able to arrange is a defeat that sticks.",
+  "factionTies": [
+    {
+      "slug": "four-emperors",
+      "referenceId": "019f3878-ff08-71c8-8e99-bc3bac11fd5d",
+      "fileTypeSlug": "faction"
+    },
+    {
+      "slug": "rocks-pirates",
+      "referenceId": "019fb496-39df-730e-b705-906a786c5e51",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "personality": "Bored, brutal, and suicidal in a way nobody around him is allowed to name. He respects only strength, tests it constantly — he gives any challenger one free hit first — and is genuinely disappointed every time someone fails to kill him. Sentimental about the old crew and vicious about everything else.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "legend",
+  "canon_status": "canon",
+  "lasting_form": "base",
+  "relationships": [
+    {
+      "bond": "An Emperor and the man he boiled",
+      "fear": 0,
+      "trust": 0,
+      "person": {
+        "slug": "oden",
+        "referenceId": "01a236bf-f44a-715a-8ba4-d9be754e40d0",
+        "fileTypeSlug": "npc"
+      },
+      "status": "ended",
+      "current": "Kaido has never been able to say the man was weak, which is why the country still has a problem.",
+      "history": [
+        "Oden fought him and lost by a trick, and Kaido executed him in oil in front of the country twenty years ago."
+      ],
+      "respect": 4,
+      "affection": 0,
+      "obligation": 0,
+      "name": "Oden"
+    },
+    {
+      "bond": "An Emperor and the shogun he props up",
+      "fear": 0,
+      "trust": 1,
+      "person": {
+        "slug": "orochi",
+        "referenceId": "019f9f64-e39f-7609-b7ad-33702a41e462",
+        "fileTypeSlug": "character"
+      },
+      "status": "strained",
+      "current": "Kaido finds him contemptible and useful, in that order.",
+      "history": [
+        "An alliance of convenience twenty years old — Orochi delivered the country and Kaido delivered the force, and neither has liked the other for a day of it."
+      ],
+      "respect": -4,
+      "affection": -2,
+      "obligation": 0,
+      "name": "Orochi"
+    },
+    {
+      "bond": "Two Emperors with an old score and a shared supply line",
+      "fear": 0,
+      "trust": 1,
+      "person": {
+        "slug": "charlotte-linlin",
+        "referenceId": "019f9f64-e39f-7609-b7ac-aaba4b8a1091",
+        "fileTypeSlug": "character"
+      },
+      "status": "strained",
+      "current": "Kaido regards her as the one who talks too much.",
+      "history": [
+        "Former Rocks Pirates crewmates who came out of God Valley on opposite paths; they trade in SMILEs and have threatened each other for years without either committing."
+      ],
+      "respect": 3,
+      "affection": -1,
+      "obligation": 1,
+      "name": "Charlotte Linlin"
+    },
+    {
+      "bond": "An Emperor and the Warlord whose entire crew he killed",
+      "fear": 0,
+      "trust": 0,
+      "person": {
+        "slug": "moria",
+        "referenceId": "019f387c-e651-78a8-b611-54bc9be2495e",
+        "fileTypeSlug": "character"
+      },
+      "status": "hostile",
+      "current": "Kaido does not remember it clearly, which is the worst part.",
+      "history": [
+        "Moria brought a real crew to the New World and Kaido destroyed all of it; the man who came back builds his crews out of corpses now and does not explain why."
+      ],
+      "respect": 1,
+      "affection": 0,
+      "obligation": 0,
+      "name": "Moria"
+    }
+  ],
+  "speech_manner": "Deep, slow and bored when sober; laughs 'Worororo!'. Drunk, he swings between weeping, rage and maudlin talk. Respects only strength and says so. Wistful when he speaks of a good death.",
+  "condition_note": "Enormous, usually drunk, and indestructible to his own considerable annoyance.",
+  "primaryFaction": {
+    "slug": "beast-pirates",
+    "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
+    "fileTypeSlug": "faction"
+  },
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb3ad-ad24-76e1-9713-75f4821c61f4",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "hassaikai",
+      "referenceId": "019fb3ad-ad24-76e1-9713-75f4821c61f4",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 4,
+        "skill": {
+          "slug": "physical-attacker",
+          "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "powerful-blow",
+          "referenceId": "9b3047ef-34be-5dbe-893c-f73f2b32f450",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "long-reach",
+          "referenceId": "41dc8cac-7b10-5b1e-82e2-ec9d874324d8",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 3,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "uo-uo-no-mi-model-seiryu",
+        "referenceId": "019f9f64-e39f-7609-b7ae-87aa1deabf36",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 30: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 30: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "observation-haki",
+        "referenceId": "019f9f17-07b0-7756-b6b9-652047864ca8",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 30: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "conquerors-haki",
+        "referenceId": "019f9f17-07af-757b-9436-6ba6e28eb35b",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 30: tier 3), 3 Dec 2026."
+    }
+  ],
+  "own_kit": [
+    {
+      "kind": "skill",
+      "key": "regeneration",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "battle-analysis",
+        "referenceId": "f1b9875c-0385-552f-aa40-e19b173db750",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "conquerors-pressure",
+        "referenceId": "01a2323e-aa89-71e8-8e76-1aef13d0fe6b",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "flunky-domination",
+        "referenceId": "b89cf7e6-3581-59c6-bf15-2ca0eb736030",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "line-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-d8ace3075496",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "long-reach",
+        "referenceId": "41dc8cac-7b10-5b1e-82e2-ec9d874324d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "powerful-blow",
+        "referenceId": "9b3047ef-34be-5dbe-893c-f73f2b32f450",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "quick-to-act",
+        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "4l7da7.41"
+  }
+}

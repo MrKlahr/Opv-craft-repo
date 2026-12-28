@@ -1,0 +1,595 @@
+{
+  "$craft": {
+    "referenceId": "019fb841-1a19-7389-90b7-eb73b8377288"
+  },
+  "hp": 720,
+  "name": "Dalmatian",
+  "race": {
+    "slug": "human",
+    "referenceId": "01a18c2b-3867-7d5c-b1c7-2d39096a515e",
+    "fileTypeSlug": "race"
+  },
+  "flaws": [
+    {
+      "flaw": {
+        "slug": "compulsion",
+        "referenceId": "3d47d134-1e89-524f-b7c5-d82c6cc625e5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Must close to melee — charges the nearest enemy and never waits to see what happens"
+    },
+    {
+      "flaw": {
+        "slug": "non-proficient",
+        "referenceId": "b4ba769e-b1dc-5136-bff1-b8e4ba90dbf5",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": "Negotiation"
+    },
+    {
+      "flaw": {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 1,
+      "specialization": ""
+    }
+  ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid Dalmatian form",
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-dalmatian-form-dalmatian",
+        "referenceId": "01a1e485-97bb-7703-8ef8-6f4f082b576f",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full dalmatian",
+      "awakened": true,
+      "form_file": {
+        "slug": "full-dalmatian-dalmatian",
+        "referenceId": "01a1e485-97fb-7381-86e6-09eb7eb31573",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/4202f2e3-ed76-4646-94d7-ff390a7dc751",
+    "focalPoint": {
+      "x": 0.6448863636363636,
+      "y": 0.012716746392766012
+    },
+    "variations": [
+      {
+        "name": "neutral",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3f101ecc-5c93-493a-ad18-21082027119a"
+      },
+      {
+        "name": "happy",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/470cbfda-9cad-4150-98e5-cb3f3e5d5475"
+      },
+      {
+        "name": "sad",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1c07d94b-660e-41ae-b5bf-5ab98bfdf79c"
+      },
+      {
+        "name": "angry",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/0a423110-6521-4aa4-b28d-16750e9650f2"
+      },
+      {
+        "name": "surprised",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d03a817d-08b8-41c1-9af8-edfef1257f4a"
+      },
+      {
+        "name": "afraid",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e96797ea-0861-4e66-a5ef-a44846b80581"
+      },
+      {
+        "name": "thoughtful",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/02af48c4-4d69-4ff2-ab5d-f7759ba12b65"
+      },
+      {
+        "name": "amused",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1ba7a2a1-d276-483f-a480-a89ca9de5d73"
+      },
+      {
+        "name": "determined",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/554bcac6-fc7a-4ee2-baf2-497673f28756"
+      },
+      {
+        "name": "embarrassed",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cdd911cc-0329-4d9b-a5c1-fc98666fbe91"
+      },
+      {
+        "name": "wary",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1ecdcffa-10d6-4001-82e4-797cea6dab4e"
+      },
+      {
+        "name": "smug",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/8b3fe343-8166-4992-8f05-c303d63f8350"
+      },
+      {
+        "name": "Attack",
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d4710473-81c6-412e-8311-72c42eb78d9c"
+      }
+    ],
+    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/cb915bab-b73e-4be6-8e6a-1d4ec3eca632"
+  },
+  "level": 22,
+  "notes": "",
+  "valor": 0,
+  "bounty": 0,
+  "gender": "Male",
+  "skills": [
+    {
+      "rank": 4,
+      "skill": {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "nimble-movement",
+        "referenceId": "a38080a9-5070-5868-980d-e7e46caba53f",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "inspire",
+        "referenceId": "83b65025-7d00-5f7b-874d-4baecd43bdab",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 8,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 8,
+      "skill": {
+        "slug": "tireless",
+        "referenceId": "ef1518ca-d3b1-5e76-b885-19f01c17739d",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "bravado",
+        "referenceId": "f7c6bec6-9bb5-54de-9d48-762686ca3539",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 5,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "wealth": {
+    "debt": 0,
+    "amount": 0,
+    "currency": "Beri"
+  },
+  "sources": [
+    {
+      "slug": "universal-kit",
+      "referenceId": "019f9ec3-2370-75c8-a4c4-8a400dc806e6",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "rokushiki",
+      "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "swordsman",
+      "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+      "fileTypeSlug": "kit"
+    },
+    {
+      "slug": "armament-haki",
+      "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+      "fileTypeSlug": "kit"
+    }
+  ],
+  "stamina": 190,
+  "keywords": [
+    "marines",
+    "vice-admiral",
+    "zoan",
+    "rokushiki",
+    "marineford"
+  ],
+  "npc_type": "normal",
+  "inventory": [
+    {
+      "item": {
+        "slug": "marine-vice-admirals-coat",
+        "referenceId": "019fbec1-3b4b-7628-98a7-b21cc10d1d18",
+        "fileTypeSlug": "equipment"
+      },
+      "quantity": 1
+    }
+  ],
+  "situation": "Stationed at Marineford, drilling with the Vice Admirals' ships and taking his watch rotations out of Headquarters.",
+  "appearance": "A Marine officer whose Zoan form gives him the head and spotted coat of a dalmatian.",
+  "attributes": {
+    "guts": 17,
+    "mind": 12,
+    "spirit": 14,
+    "agility": 16,
+    "strength": 29
+  },
+  "background": "A Vice Admiral of Marine Headquarters and a Zoan Devil Fruit user of the dog-dalmatian model, which puts a predator's build and reflexes under a flag officer's training.\n\nHe is also a Rokushiki practitioner, which is unusual outside Cipher Pol — Soru and Geppo folded into sword work, more movement art than most of his rank carry.\n\nLittle else is on file: no home, no family, no history before the uniform.",
+  "conditions": [],
+  "experience": 0,
+  "techniques": [
+    {
+      "technique": {
+        "slug": "shigan-finger-pistol",
+        "referenceId": "019f3868-42fc-7dc8-9d6b-1e7ee0fe556b",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "soru-shave",
+        "referenceId": "019f3868-358f-7df4-add6-fee6d5a0b0e2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 2,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "rankyaku-tempest-kick",
+        "referenceId": "019f3868-5489-7db8-ba95-82f64f361f28",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "kami-e-paper-art",
+        "referenceId": "019f3868-5f90-7994-ac22-27d2c11145d1",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "tekkai-iron-body",
+        "referenceId": "019f3868-6dd8-7460-b14b-ae324df5885e",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "brace",
+        "referenceId": "019f9e10-2b02-7609-850f-bb1585724d97",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "dalmatian-hound-fang",
+        "referenceId": "01a1ea4b-6d2b-75a4-833c-431270284f13",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 2
+    },
+    {
+      "technique": {
+        "slug": "dalmatian-spotted-hound-charge",
+        "referenceId": "01a1ea4b-6d2b-75a4-833c-47b15e46369c",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 23,
+      "ultimate_slot": 3
+    },
+    {
+      "technique": {
+        "slug": "dalmatian-spotted-jaws",
+        "referenceId": "01a1f3f1-f03a-7339-a329-9f08885176eb",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 22,
+      "ultimate_slot": 1
+    },
+    {
+      "technique": {
+        "slug": "dalmatian-geppo-pinwheel",
+        "referenceId": "01a1f3f1-f03a-7339-a329-9aa73af32d27",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 18,
+      "ultimate_slot": 0
+    }
+  ],
+  "active_form": "base",
+  "description": "A Vice Admiral of Marine Headquarters and a Zoan Devil Fruit user of the dog-dalmatian model. A Rokushiki practitioner outside Cipher Pol — he moves with Soru and Geppo woven into his swordsmanship.",
+  "factionTies": [],
+  "personality": "Direct, fast, and physically relentless. Dalmatian closes distance and does not stop closing it — the fighting style is the man, and there is no phase of it where he waits to see what happens.\n\nHe is not a talker. What is recorded of him is entirely action.",
+  "scene_state": {
+    "round": 0,
+    "scene_id": "",
+    "technique_uses": {},
+    "overdrives_used": [],
+    "last_valor_round": 0,
+    "temporary_stamina": 0,
+    "last_recovery_scene": ""
+  },
+  "threat_rank": "legend",
+  "lasting_form": "base",
+  "speech_manner": "Not a talker. Gives a short order or a single growled warning and closes the distance. Brisk, direct and impatient with speeches.",
+  "primaryFaction": {
+    "slug": "marines",
+    "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+    "fileTypeSlug": "faction"
+  },
+  "equipment_effect": {
+    "source_key": "019fbec1-3b4b-7628-98a7-b21cc10d1d18",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "marine-vice-admirals-coat",
+      "referenceId": "019fbec1-3b4b-7628-98a7-b21cc10d1d18",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
+      {
+        "rank": 2,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      },
+      {
+        "rank": 1,
+        "skill": {
+          "slug": "intimidate",
+          "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
+      }
+    ],
+    "technique_grants": []
+  },
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available",
+  "relationships": [
+    {
+      "bond": "Fleet Admiral and Vice Admiral",
+      "fear": 0,
+      "trust": 5,
+      "person": {
+        "slug": "sengoku",
+        "referenceId": "019f3871-778b-7798-b2da-21034486a422",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Dalmatian serves Sengoku and holds his men to the rules.",
+      "history": [
+        "He serves at Marine Headquarters."
+      ],
+      "respect": 5,
+      "affection": 2,
+      "obligation": 3,
+      "name": "Sengoku"
+    }
+  ],
+  "conversion_notes": "",
+  "condition_note": "In fighting trim; the dog in him hates a sedentary posting.",
+  "profile": {
+    "origin": "Unrecorded",
+    "heightCm": 230,
+    "weightKg": 125,
+    "birth_year": 1477
+  },
+  "equipped": {
+    "worn": {
+      "slug": "marine-vice-admirals-coat",
+      "referenceId": "019fbec1-3b4b-7628-98a7-b21cc10d1d18",
+      "fileTypeSlug": "equipment"
+    }
+  },
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "rokushiki",
+        "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+        "fileTypeSlug": "kit"
+      },
+      "unlocked_day": "1",
+      "milestone_note": "Day 1: full Six Powers user, Geppou included; no Rokuogan in canon."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "swordsman",
+        "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 22: tier 3), 3 Dec 2026."
+    },
+    {
+      "tier": 3,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 22: tier 3)."
+    }
+  ],
+  "canon_status": "canon",
+  "own_kit": [
+    {
+      "kind": "element",
+      "key": "wind",
+      "why": "Held before Day 1.",
+      "day": ""
+    }
+  ],
+  "links": {
+    "files": [
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "lack-of-control",
+        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "intimidate",
+        "referenceId": "a0ac1ef2-8f98-54ad-b5b4-975f8a05da4b",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "resistant",
+        "referenceId": "f0849300-8271-5814-b2c4-3c9f04657675",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "swift-step",
+        "referenceId": "6318c2b0-addb-5612-a2bc-9c5bf37b14d4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ],
+    "key": "m75ke6.33"
+  },
+  "rank_held": "Vice Admiral"
+}

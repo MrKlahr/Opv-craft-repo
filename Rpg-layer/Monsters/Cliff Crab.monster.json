@@ -1,0 +1,93 @@
+{
+  "$craft": {
+    "referenceId": "01a1f12a-3f4c-7404-b6e0-59aced755c19"
+  },
+  "haki": false,
+  "name": "Cliff Crab",
+  "flaws": [],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/62027f36-a0d7-42e7-b931-3ee1c0522b56",
+    "generation": {
+      "prompt": "A colossal rock-grey cliff crab, as large as a rowing boat, lunges from a narrow crevice in a towering East Blue sea-stack, its armor-plated shell scarred with pale mineral streaks and speckled with gull droppings. One massive claw snaps shut around a splintering mast fragment while the other braces against the cliff, jagged legs gripping wet stone among a gull colony and scattered shells. Low-angle three-quarter action view: the crab dominates the frame, looming forward with alert black eyes and bristling mouthparts, spray and pebbles bursting from the impact. Dark ocean, sheer sea-stacks, circling gulls, wind-torn mist. Premium pirate-adventure anime illustration, controlled bold black ink lineart, rich cel-shading with restrained painted transitions, tactile matte shell and slick wet rock, coherent dramatic directional lighting, warm sparks of reflected sunset against deep blue-grey shadows, subtle action streaks, moody dark edges.",
+      "status": "success",
+      "finishedAt": "2026-11-24T15:21:29.601Z"
+    }
+  },
+  "level": 3,
+  "notes": "Reusable Valor encounter template for the Uncharted Isles. Built at the lowest level of its sea. Create separate participant state per individual; never write encounter damage into this definition.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "tough",
+        "referenceId": "89ea63c4-fb87-590b-8ac3-acccc891dbc1",
+        "fileTypeSlug": "valor-skill"
+      }
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      }
+    }
+  ],
+  "behavior": "Stays wedged in its crevice and grabs anything that climbs near. It fights only when its nest rock is touched; out of reach, it waits. A blow to the soft joint under the claw makes it let go.",
+  "keywords": [
+    "east-blue",
+    "beast",
+    "animal",
+    "crab",
+    "uncharted-isles"
+  ],
+  "npc_type": "normal",
+  "attributes": {
+    "guts": 9,
+    "mind": 2,
+    "spirit": 3,
+    "agility": 4,
+    "strength": 9
+  },
+  "techniques": [
+    {
+      "technique": {
+        "slug": "crushing-grip",
+        "referenceId": "019f33b3-846b-7114-b577-9c5e8cdc6711",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 4,
+      "ultimate_slot": 0
+    },
+    {
+      "technique": {
+        "slug": "bash",
+        "referenceId": "019f9e10-2b02-7609-850f-b568201f8ea2",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 3,
+      "ultimate_slot": 0
+    }
+  ],
+  "threatRank": "Moderate",
+  "description": "A rock-grey crab as big as a rowing boat that lives in the sea-stacks of the East Blue, wedged in the gull colonies and feeding on whatever the tide or the birds drop. Its shell turns cutlasses, and one claw can snap a mast.",
+  "disposition": "neutral",
+  "default_count": 1,
+  "conversion_notes": "Original beast for the Uncharted Isles (19 Nov 2026).",
+  "weapon_damage_type": "crush",
+  "home": [
+    {
+      "slug": "east-blue",
+      "referenceId": "019eac98-a7c6-7c54-b2b0-548b8024c119",
+      "fileTypeSlug": "location"
+    }
+  ]
+}

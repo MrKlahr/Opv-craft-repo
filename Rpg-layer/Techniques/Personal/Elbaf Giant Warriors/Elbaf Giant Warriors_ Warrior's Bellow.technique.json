@@ -1,0 +1,52 @@
+{
+  "$craft": {
+    "referenceId": "01a236bf-f44b-7084-a878-231fe9e6c01c"
+  },
+  "key": "elbaf-giant-warriors-warriors-bellow",
+  "core": "weaken",
+  "haki": false,
+  "mode": "technique",
+  "name": "Elbaf Giant Warriors: Warrior's Bellow",
+  "effect": "Use one Support action. Oppose d10 + resolve with the defender's matching Active Attribute or a legal defensive substitution. \n\nFlaws worth up to Core Power in Skill Points.\n\nOn a hit, for 3 rounds: Weak Physical Attacker 3, Weak Defender 2.\n\nBlast: Hits everyone within 1 space of the target, allies too. Each rank adds 1.\n\nUse the learned personal Core Power from the character. Pay the Stamina once per use, including misses.",
+  "limits": [],
+  "sources": [],
+  "attribute": "guts",
+  "equipment": [],
+  "modifiers": [
+    {
+      "key": "blast-radius",
+      "rank": 1
+    }
+  ],
+  "core_power": 10,
+  "damage_type": "none",
+  "description": "An Elbaf war cry: everyone near the target is shaken, hitting softer and guarding worse for 3 rounds.",
+  "flaw_grants": [
+    {
+      "flaw": {
+        "slug": "weak-physical-attacker",
+        "referenceId": "e385be28-d449-552c-aa4e-0c291201f5cf",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 3
+    },
+    {
+      "flaw": {
+        "slug": "weak-defender",
+        "referenceId": "1a4510df-cf65-53ec-ad56-8fdef6c77393",
+        "fileTypeSlug": "valor-flaw"
+      },
+      "rank": 2
+    }
+  ],
+  "plain_words": "**What it does:** An Elbaf war cry: everyone near the target is shaken, hitting softer and guarding worse for 3 rounds.\n\n**How to use it:** Spend your Support action and pay Stamina.\n\n**The details:**\n- Flaws worth up to Core Power in Skill Points\n- Weak Physical Attacker 3, Weak Defender 2 for 3 rounds\n- Blast: Hits everyone within 1 space of the target, allies too. Each rank adds 1.\n",
+  "requirements": "Elbaf Giant Warriors' personal Technique.",
+  "skill_grants": [],
+  "damage_type_2": "none",
+  "minimum_level": 1,
+  "catalogue_role": "personal",
+  "variant_limits": [],
+  "adaptation_notes": "Fighting-NPC block Technique (2 Dec 2026, briefs/fighting-npcs-plan.md), built with Build Technique's rules.",
+  "variant_modifiers": [],
+  "minimum_core_power": 1
+}

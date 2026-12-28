@@ -1,0 +1,86 @@
+{
+  "$craft": {
+    "referenceId": "019fd403-8574-77b0-9cb7-4e8372ebc9d5",
+    "settings": {
+      "contextVisibility": "searchable"
+    }
+  },
+  "name": "Toge Toge Armor",
+  "slot": "worn",
+  "image": {
+    "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/360690c8-5a93-411a-9676-bb0d501c596f"
+  },
+  "notes": "",
+  "value": 120000,
+  "origin": "",
+  "rarity": "rare",
+  "weight": 14,
+  "category": "armor",
+  "keywords": [
+    "trump-pirates",
+    "armour",
+    "spikes",
+    "signature"
+  ],
+  "valor_use": "Select the fitted spiked rig for Iron Defense 2, Damage Feedback and Sprinter 1. Damage Feedback hurts a melee attacker for your Damage Increment when you successfully defend with Muscle; Sprinter adds 1 Move for normal movement through the rolling mechanism.",
+  "armor_form": "barricade",
+  "armor_type": "solid",
+  "item_level": 8,
+  "techniques": [
+    {
+      "slug": "toge-toge-armor-spiked-sphere-roll",
+      "referenceId": "01a1f04f-761b-735e-849b-6a6f1ba3911e",
+      "fileTypeSlug": "technique"
+    },
+    {
+      "slug": "toge-toge-armor-needle-spray",
+      "referenceId": "01a1f04f-761b-735e-849b-65e26f88cbc2",
+      "fileTypeSlug": "technique"
+    }
+  ],
+  "two_handed": false,
+  "description": "White furred plate over a pig-motif rig, and it does three things: it throws spikes out of its surface, it folds its wearer into a rolling spiked sphere, and it launches orbs that scatter more spikes where they land. Boo Jack has never once fought without it and does not intend to learn how.",
+  "is_template": false,
+  "power_class": "major",
+  "source_page": 117,
+  "skill_grants": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "damage-feedback",
+        "referenceId": "785d2a9c-ce75-55c5-a185-adefb957d2ff",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "sprinter",
+        "referenceId": "458e2f42-7a4b-5c39-a0e6-efd46400cbde",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "equipment_role": "armor",
+  "equipment_traits": [
+    "spiked-plate",
+    "folding-roll-rig",
+    "spike-orb-launcher"
+  ],
+  "mechanical_notes": "Major level 8, 15/16 SP: Iron Defense 2 (6), Damage Feedback (5), Sprinter 1 (4). Initial Defense gain is +6 before rank merging. Feedback ignores Defense/Resistance but triggers only on a successful Muscle defense against melee, not every touch or hit. Rolling uses a real Move Action. The linked melee/ranged designs are paid-build examples for collision and launched spike orbs; armour possession does not purchase area attacks, poison or a Devil Fruit. Authored Valor equipment adaptation. The selected, functional and unsuppressed item grants this package instead of a Boost; it does not stack with other item packages.",
+  "unlocks_modifiers": [
+    "violent-barrier"
+  ]
+}

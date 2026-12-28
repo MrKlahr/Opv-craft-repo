@@ -1,0 +1,305 @@
+{
+  "$craft": {
+    "referenceId": "3d3b2db5-b082-55ba-af62-974974363c01"
+  },
+  "name": "Alpacacino",
+  "slot": "weapon",
+  "forms": [
+    {
+      "key": "item",
+      "kind": "item",
+      "name": "Bazooka",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/416183b1-8cb2-4280-bf2a-e959d8cb02d6"
+      },
+      "awakened": true,
+      "appearance": "A bazooka with a woolly alpaca head at the muzzle.",
+      "unlock_level": 1
+    },
+    {
+      "key": "hybrid",
+      "kind": "hybrid",
+      "name": "Hybrid form",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/e4c6bdeb-9972-45fb-a1c4-55a6889622cb",
+        "focalPoint": {
+          "x": 0.4838932754955076,
+          "y": 0.12309990575766926
+        }
+      },
+      "awakened": true,
+      "form_file": {
+        "slug": "hybrid-form-alpacacino",
+        "referenceId": "01a1e485-bd05-752a-af87-e713dcb372d5",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A bazooka-alpaca hybrid that walks on hooves and still fires from its mouth.",
+      "communicates": "speaks",
+      "unlock_level": 1
+    },
+    {
+      "key": "beast",
+      "kind": "beast",
+      "name": "Full alpaca",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/7920349e-b888-4bda-b5b9-f1768d4d697e",
+        "focalPoint": {
+          "x": 0.40658043161776325,
+          "y": 0.007130639941052732
+        }
+      },
+      "awakened": true,
+      "form_file": {
+        "slug": "full-alpaca-alpacacino",
+        "referenceId": "01a1e485-bd21-7723-92d6-114061cfc62f",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A full, fluffy cream-white alpaca in a purple coat with a ring on its high collar, with leather straps carrying a spyglass, a compass and rolled maps.",
+      "communicates": "speaks",
+      "unlock_level": 1
+    },
+    {
+      "key": "human",
+      "kind": "human",
+      "name": "Human form",
+      "image": {
+        "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/dbaa8ec2-182e-4db9-bc14-3733ad96142e",
+        "focalPoint": {
+          "x": 0.42462009518923693,
+          "y": 0.030324493104376037
+        }
+      },
+      "notes": "Campaign original: Alpacacino comes from One Piece Film: Z and has no human form in any source.",
+      "awakened": false,
+      "form_file": {
+        "slug": "human-form-alpacacino",
+        "referenceId": "01a1e485-bd3e-765a-8fae-180bc0a2b56f",
+        "fileTypeSlug": "form"
+      },
+      "appearance": "A tall, lanky young man with curly cream-white wool for hair, a high purple collar fastened with a steel ring, a purple coat with pale spots and thick cream wool trim, and a pink leather satchel at his hip. He chews constantly and spits when annoyed.",
+      "communicates": "speaks",
+      "unlock_level": 10
+    }
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/05eebcdb-6395-457d-921d-9907d799488f"
+  },
+  "notes": "",
+  "value": 0,
+  "origin": "",
+  "rarity": "rare",
+  "weight": 0,
+  "category": "weapon",
+  "ego_goal": "Stay at Shuzo's side and fight for the Neo Marines.",
+  "keywords": [
+    "ego",
+    "living-item",
+    "neo-marines",
+    "film-z",
+    "bazooka",
+    "zoan-object"
+  ],
+  "valor_use": "A living bazooka Ego. At synchronization 0-2 it grants Ranged Weapon Wielder 2 and Iron Defense 1. At 3-5 the Major profile replaces it (adds Physical Attacker 2). Its cannon Techniques unlock at synchronization 1, 2 and 4 (Haki-coated at 4), and its Ultimate at 5.",
+  "appearance": "A bazooka that is also an alpaca: a fluffy woolly head at the muzzle end, long neck and soft fleece over the barrel. It can also take a full alpaca form or a hybrid of both.",
+  "base_level": 10,
+  "ego_growth": "milestones",
+  "growth_log": [],
+  "item_level": 10,
+  "techniques": [],
+  "two_handed": true,
+  "active_form": "hybrid",
+  "damage_type": "crush",
+  "description": "Shuzo's personal bazooka, a weapon that ate a Zoan fruit and became an alpaca. It fires cannonballs from its mouth, can take a full alpaca or hybrid form, and is the first object ever shown using Haki.",
+  "is_template": false,
+  "power_class": "ego",
+  "source_page": 118,
+  "weapon_form": "impact-weapon",
+  "communicates": "sounds",
+  "skill_grants": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "is_consumable": false,
+  "speech_manner": "Never speaks. Bleats, snorts and spits, and coughs cannonballs out of its mouth. Affectionate and protective with Shuzo; it plants its hooves and refuses to move for anyone else.",
+  "ego_techniques": [
+    {
+      "key": "alpacacino-woolly-cannon-spit",
+      "core": "damage",
+      "name": "Alpacacino: Woolly Cannon Spit",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "agility",
+      "modifiers": [
+        {
+          "key": "ranged-technique",
+          "rank": 1
+        },
+        {
+          "key": "knock-down",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "alpacacino-woolly-cannon-spit",
+        "referenceId": "01a1f04f-761a-740c-8f30-75dff2dbe2ed",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 7,
+      "description": "Alpacacino rears its fleecy neck and spits a woolly cannonball that bowls the target over.",
+      "level_offset": 4,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 1
+    },
+    {
+      "key": "concussive-blast",
+      "core": "damage",
+      "name": "Concussive Blast",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "spirit",
+      "modifiers": [
+        {
+          "key": "blast-radius",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "concussive-blast",
+        "referenceId": "019f64ad-1c3b-7878-af09-1e300e1cafe6",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "description": "The Surprise Ball ruptures in a violent burst of concussive force. Shrapnel and pressure slam outward in a small radius — the payload everyone fears.",
+      "level_offset": 2,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 2
+    },
+    {
+      "key": "armament-imbue",
+      "core": "damage",
+      "name": "Armament: Imbue",
+      "limits": [],
+      "ultimate": false,
+      "attribute": "spirit",
+      "modifiers": [
+        {
+          "key": "piercing-strike",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "armament-imbue",
+        "referenceId": "019f9f17-07af-757b-9436-57582c431fc0",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 11,
+      "description": "The black tide runs down the blade instead of the arm. The weapon carries the will, and a weapon carrying will does not care what a body is made of. Damage comes from the weapon.",
+      "level_offset": 0,
+      "stamina_base": 2,
+      "stamina_rate": 1,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 4
+    },
+    {
+      "key": "alpacacino-alpaca-stampede-barrage",
+      "core": "ultimate-damage",
+      "name": "Alpacacino: Alpaca Stampede Barrage",
+      "limits": [],
+      "ultimate": true,
+      "attribute": "spirit",
+      "modifiers": [
+        {
+          "key": "blast-radius",
+          "rank": 1
+        },
+        {
+          "key": "knock-down",
+          "rank": 1
+        }
+      ],
+      "technique": {
+        "slug": "alpacacino-alpaca-stampede-barrage",
+        "referenceId": "01a1f04f-761a-740c-8f30-7267e768e641",
+        "fileTypeSlug": "technique"
+      },
+      "core_power": 10,
+      "description": "The bazooka turns full alpaca and fires a storm of fluffy shells that burst and flatten everyone near the target.",
+      "level_offset": 2,
+      "stamina_base": 4,
+      "stamina_rate": 2,
+      "limit_reduction": 0,
+      "stamina_cp_rate": 0,
+      "synchronization": 5
+    }
+  ],
+  "equipment_role": "weapon",
+  "ego_flaw_grants": [],
+  "ego_personality": "A stubborn, affectionate alpaca with a cannon for a mouth. Devoted to Shuzo; suspicious of everyone else.",
+  "ego_major_grants": [
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 2,
+      "skill": {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    },
+    {
+      "rank": 1,
+      "skill": {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      "specialization": ""
+    }
+  ],
+  "equipment_traits": [
+    "living-weapon",
+    "zoan-object"
+  ],
+  "mechanical_notes": "FILM MATERIAL: One Piece Film: Z and the anime's Z's Ambition arc. Not manga canon; use it, and drop it if a manga fact contradicts it.\n\nCampaign Valor Ego adaptation. Ego level 10: Minor 10/10 SP, Major 19/20 SP. Its will is FEELINGS and alpaca sounds, never words, and it never takes its own turn: its shots are Shuzo's actions and Stamina. Its Haki-coated shot unlocks at synchronization 4.",
+  "unlocks_limits": [
+    "ammunition-limit",
+    "valor-consumption-limit",
+    "reload-limit",
+    "health-limit",
+    "sequence-limit",
+    "airborne-limit",
+    "drop-limit",
+    "team-limit"
+  ]
+}

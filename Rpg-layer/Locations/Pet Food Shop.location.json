@@ -1,0 +1,204 @@
+{
+  "$craft": {
+    "referenceId": "019efb4a-d1dd-7394-96af-1cef2970fd94",
+    "metadata": {
+      "map": {
+        "grid": {
+          "mode": "square",
+          "color": "#83725e",
+          "origin": {
+            "x": 0,
+            "y": 0
+          },
+          "opacity": 0.14,
+          "cellSize": {
+            "unit": "m",
+            "value": 1.5
+          },
+          "snapTokens": true
+        },
+        "areas": [
+          {
+            "id": "d433680e-5555-5b40-9250-100cd6b20dff",
+            "label": "Shop Floor",
+            "style": {
+              "fillColor": "#3f6d69",
+              "fillOpacity": 0.06,
+              "strokeColor": "#385e5c",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.348307,
+                "y": 0.30957
+              },
+              {
+                "x": 0.647786,
+                "y": 0.308594
+              },
+              {
+                "x": 0.651693,
+                "y": 0.610352
+              },
+              {
+                "x": 0.348307,
+                "y": 0.611328
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          },
+          {
+            "id": "acb9f6c3-aa6c-53de-812f-b83b2dac282a",
+            "label": "Owner’s Quarters",
+            "style": {
+              "fillColor": "#3f6d69",
+              "fillOpacity": 0.06,
+              "strokeColor": "#385e5c",
+              "strokeWidth": 0
+            },
+            "locked": true,
+            "vertices": [
+              {
+                "x": 0.347656,
+                "y": 0.088867
+              },
+              {
+                "x": 0.645182,
+                "y": 0.084961
+              },
+              {
+                "x": 0.645182,
+                "y": 0.279297
+              },
+              {
+                "x": 0.350911,
+                "y": 0.27832
+              }
+            ],
+            "fillImage": null,
+            "fileReferenceId": null
+          }
+        ],
+        "scale": {
+          "unit": "m",
+          "widthMeasurement": 28
+        },
+        "walls": [],
+        "points": [
+          {
+            "id": "3d7f278d-cc43-4920-8835-72ae52b14130",
+            "kind": "token",
+            "style": {
+              "icon": null,
+              "color": "#eab308"
+            },
+            "position": {
+              "x": 0.4935897488872343,
+              "y": 0.7527042989647991
+            },
+            "fileReferenceId": "019efb5f-5b60-725c-b1c7-196fc177423e"
+          },
+          {
+            "id": "64baff9c-0154-5d3b-873d-23381125d41a",
+            "exit": {
+              "to": "019ec250-2b79-7cdc-adc9-8c9867247eac",
+              "kind": "door",
+              "arriveAt": "cfac0f27-2cbf-5e4e-afbc-9cc4990c19bb",
+              "direction": "out"
+            },
+            "kind": "pin",
+            "label": "Front Doorway",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.496745,
+              "y": 0.699219
+            },
+            "fileReferenceId": null
+          },
+          {
+            "id": "8289da7a-6c46-5373-bc93-edea7535bac9",
+            "kind": "pin",
+            "label": "Food Shelves",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.43099,
+              "y": 0.496094
+            },
+            "fileReferenceId": null
+          },
+          {
+            "id": "dfa23cbb-5dde-5d44-b5f6-3fede338b0b9",
+            "kind": "pin",
+            "label": "Shop Counter",
+            "style": {
+              "icon": null,
+              "color": "#266178"
+            },
+            "position": {
+              "x": 0.597656,
+              "y": 0.401367
+            },
+            "fileReferenceId": null
+          }
+        ],
+        "terrain": [],
+        "background": {
+          "url": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3c9cdc14-22ea-4f12-8518-fc8ce98ab20c",
+          "scale": 1,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "aspectRatio": {
+          "width": 1536,
+          "height": 1024
+        },
+        "overlayImages": [],
+        "clusteringEnabled": true
+      },
+      "relations": [
+        {
+          "id": "29c1f73d-983a-4d01-821e-74ea2d48f1b5",
+          "to": "019ec250-2b79-7cdc-adc9-8c9867247eac",
+          "type": "inside"
+        }
+      ],
+      "schemaVersionId": "file-designation-metadata:v14"
+    }
+  },
+  "name": "Pet Food Shop",
+  "type": "Landmark",
+  "hooks": [
+    "A dog is defending a shop against a pirate crew and winning on stubbornness",
+    "Buggy’s crew is searching the town. Someone who wins Chouchou’s trust could help him protect the shop.",
+    "The shop is the last thing its owner made and the dog knows it"
+  ],
+  "image": {
+    "url": "https://media.craftrpgs.com/studio/9c2f65d0-9cdd-4811-af35-a8d5680195ac/images/4f4dea7b-58ad-4558-9a00-3de93daa24a0",
+    "generation": {
+      "prompt": "A cinematic establishing shot of a quaint, small pet food shop in Orange Town, rendered in a bold grand-adventure anime style. The storefront is made of weathered green wood and old timber, with a cozy, nostalgic atmosphere. In the center of the frame, a small, stubborn white dog sits resolutely in the worn doorway, guarding the entrance with unwavering loyalty. \n\nThe scene features bold, confident black anime lineart with thick outlines and vibrant cel-shaded colors. The lighting is warm and sunny, with a soft glowing rim light highlighting the dog and the shop's eaves. The background consists of a quaint town street under a bright blue sky. The overall aesthetic is that of a high-detail, polished anime production, blending a sense of heartwarming melancholy with the vivid, expressive energy of a pirate adventure manga. High contrast, saturated nautical tones, and professional digital painting finish.",
+      "status": "success",
+      "finishedAt": "2026-08-05T13:36:15.570Z"
+    }
+  },
+  "notes": "Hocker’s sea chest is hidden beneath the floorboards. On Day 1 the shop is intact and Chouchou guards it. Record a fire, damage or the discovery of the chest only if it happens in play.",
+  "atmosphere": "a small establishment dedicated to selling food for pets",
+  "description": "Chouchou sits in the doorway of Hocker’s pet food shop. His owner has died, but the dog still minds the shelves and the little room at the back.",
+  "image_brief": "Hand-drawn top-down fantasy map on aged parchment, inked linework, muted watercolour wash, no text labels, no people. A small shuttered town shop, drawn as a floor plan. Layout: a shop doorway onto the street at the LOWER CENTRE, its step worn, with a small dog drawn sitting squarely in it; a narrow retail room at the CENTRE with shelves down both walls, fully stocked and undisturbed, one crate still unopened beside the counter; a counter with a ledger left open on it at the CENTRE RIGHT; a back room at the UPPER CENTRE — a bed, a chair, a cold stove — exactly as it was left; loose floorboards drawn beneath that room at the UPPER LEFT; the street outside empty; shop-front green, dust, and old timber.",
+  "currentState": "Day 1. Intact and guarded. A small white dog has not left the doorway in days.",
+  "placeMemoryState": "",
+  "pointsOfInterest": [
+    "The doorway — where the dog sits",
+    "The shelves — untouched stock, the owner’s last order",
+    "The back room — the owner’s living quarters, exactly as left"
+  ]
+}

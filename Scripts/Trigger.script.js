@@ -3,7 +3,7 @@
 // For the player's character a Flaw with a choice gets buttons, and the card writes the Valor itself.
 
 const lc = (s) => String(s == null ? "" : s).toLowerCase().trim();
-const slug = (s) => lc(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const slug = (s) => lc(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{M}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
 // SHARED:AI_TRIM:BEGIN (edit opv-tests/shared-ai.js) trimText: one line, cut to n characters with "…".
 const trimText = (x, n) => { const t = String(x == null ? "" : x).replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n - 1).trimEnd() + "…" : t; };
 // SHARED:AI_TRIM:END
@@ -11,7 +11,7 @@ const trimText = (x, n) => { const t = String(x == null ? "" : x).replace(/\s+/g
 async function need(game, type, name, script, input, fallback) {
   const f = name ? await game.files(type).get(name) : null;
   if (f) return f;
-  const slug = type.toLowerCase().replace(/ /g, "-"), words = (s) => String(s || "").toLowerCase().split(/[^a-z0-9À-ɏ]+/).filter((x) => x.length > 2);
+  const slug = type.toLowerCase().replace(/ /g, "-"), words = (s) => String(s || "").toLowerCase().split(/[^\p{L}\p{M}\p{N}]+/u).filter((x) => x.length > 2);
   const fits = (n) => { const a = words(name), b = words(n), [s, l] = a.length < b.length ? [a, b] : [b, a]; return s.length > 0 && s.every((x) => l.includes(x)); };
   const here = ((await game.currentState.get()).people || []).filter((p) => p.file && p.file.fileTypeSlug === slug).map((p) => p.name);
   const npc = name && type === "Character" ? await game.files("NPC").get(name) : null;

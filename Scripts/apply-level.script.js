@@ -7,7 +7,7 @@ function ptsOf(c) { const p = (c && c.points) || {}; return { attribute: p.attri
 async function need(game, type, name, script, input, fallback) {
   const f = name ? await game.files(type).get(name) : null;
   if (f) return f;
-  const slug = type.toLowerCase().replace(/ /g, "-"), words = (s) => String(s || "").toLowerCase().split(/[^a-z0-9À-ɏ]+/).filter((x) => x.length > 2);
+  const slug = type.toLowerCase().replace(/ /g, "-"), words = (s) => String(s || "").toLowerCase().split(/[^\p{L}\p{M}\p{N}]+/u).filter((x) => x.length > 2);
   const fits = (n) => { const a = words(name), b = words(n), [s, l] = a.length < b.length ? [a, b] : [b, a]; return s.length > 0 && s.every((x) => l.includes(x)); };
   const here = ((await game.currentState.get()).people || []).filter((p) => p.file && p.file.fileTypeSlug === slug).map((p) => p.name);
   const npc = name && type === "Character" ? await game.files("NPC").get(name) : null;

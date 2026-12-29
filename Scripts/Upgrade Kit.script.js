@@ -11,7 +11,7 @@ if(1===a[G])return a[0]
 throw new Error(a[G]?e+" fits "+a.map(e=>e.id).join(" and ")+". Run Upgrade Kit again with one of these ids.":"An own Kit cannot open "+e+af+x)}async function T(game,e){const t=String(e||"").trim()
 if(t)return await game.files("Character").get(t)||async function(game,e,t){const i=t?await game.files(e).get(t):null
 if(i)return i
-const a=e[H]()[U](/ /g,"-"),n=e=>String(e||"")[H]().split(/[^a-z0-9À-ɏ]+/)[I](e=>e[G]>2),r=((await game.currentState.get()).people||[])[I](e=>e.file&&e.file.fileTypeSlug===a).map(e=>e[N]),o=t?await game.files("NPC").get(t):null,s=o?[]:t?r[I](e=>{const i=n(t),a=n(e),[r,o]=i[G]<a[G]?[i,a]:[a,i]
+const a=e[H]()[U](/ /g,"-"),n=e=>String(e||"")[H]().split(/[^\p{L}\p{M}\p{N}]+/u)[I](e=>e[G]>2),r=((await game.currentState.get()).people||[])[I](e=>e.file&&e.file.fileTypeSlug===a).map(e=>e[N]),o=t?await game.files("NPC").get(t):null,s=o?[]:t?r[I](e=>{const i=n(t),a=n(e),[r,o]=i[G]<a[G]?[i,a]:[a,i]
 return r[G]>0&&r.every(e=>o[P](e))}):r,l=1===s[G]?s[0]:null
 throw new Error("No "+e+" called "+(t||"(none given)")+af+(o?" "+o.$name+" has an NPC file and no Character sheet: Upgrade Kit needs a Character sheet. Leave "+o.$name+" out.":l?" Run Upgrade Kit again with who: "+l+af:"")+(!o&&r[G]>(l?1:0)?" Here with a sheet: "+r.join(", ")+af:"")+(o||l?"":" Give who the exact name of a "+e+" sheet, or leave it out."))}(game,"Character",(e=>{const t=String(e||"").trim(),i=/#[0-9a-f]{6,}$/i.test(t)
 return/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(t)?e:i||/^[a-z0-9À-ɏ]+(-[a-z0-9À-ɏ]+)+$/.test(t)?t[U](/#[0-9a-f]+$/i,"").split("-")[I](Boolean).map(e=>e[0].toUpperCase()+e.slice(1)).join(" "):e})(t))

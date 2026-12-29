@@ -1,6 +1,6 @@
 // $craft {"referenceId":"01a25133-9e86-74b7-be6b-445ee2f27431","metadata":{"script":{"version":2},"schemaVersionId":"file-designation-metadata:v14"}}
 const aa="$referenceId",ab="length",ac="referenceId",ad="includes",af="toLowerCase",ag="Sail voyage",ah="filter",ai="destination",aj="ship",ak="$name",al="startsWith",am="Sailing card",an="landfall",ao="push",ap="vesselId",aq="fileTypeSlug",ar="Crew & Stations",au="place",av="chart",aw="start",ax="name",ay="slice",az="East Blue",aA="goa-kingdom",aB="manual",aC="Log Pose",aD="Out to sea",aE="split",aF="string",aG="find",aH="label",aI="some",aJ="operationAvailability",aK="ship-compartment",aL="location",aM="source",aN="World departures",aO="eligible",aP="entries",aQ="replace",aR="records",aS="LIMIT_EXCEEDED",aT=" · ",aU="[aboard manifest reconciled]",aV="floor",aW="aboard",aX="Ship pins",aY="links",aZ="danger",a$="fields",a_="Set place to ",a0="Season finale",a1="stopped",a2="points",a3="clock",a4="travel",a5="reopen",a6="character",a7="water",a8="dawn-island",a9="trackers",ba="join",bb="Down at sea",bc="counted",bd="trainee",bf="back",bg="updateMap",bh="rationStart",bi="dangerKey",bj="tell_them",bk="Course & Destination",bl="ahead",bm="scene_state",bn="file",bo=" ",bp="|",bq="dead",br="mentor",bs=" with ",bt=".",bu="origin",bv="rationDays",bw="written",bx="along",bz=", ",bA="Prisoner",bB="card",bC=" | ",bD="started",bE="from",bF="count",bG="update",bH=". Set place to ",bI="The crew is at ",bJ="anchor",bK="turn",bL="Voyage underway",bM="Challenge Meter",bN="destinations",bO=" (under 2 days)",bP="text",bQ="Not set",bR="Role & Station",bS="marks",bT="port",bU="card_marks",bV="Player faction",bW="size",bX="no water day ",bY="advance",bZ="updateAsked",b$="Land in sight",b_="number",b0="Voyage & ETA",b1="sailed",b2="todo",b3="concat",b4="no food day ",b5="Valor combat",b6="values",b7="World update",b8="Landfall due",b9="parents",ca="exec",cb="Known place",cc="width",cd="charCodeAt",cf="Current Sea",cg="food",ch="Cannon Ammo",ci="round",cj="every",ck="World offer",cl="compartment",cm="landfallId",cn="time",co="press",cp="enemy",cq=". Play on.",cr="height",cs="people",cu="reduce",cv="Condition",cw="relations",cx="stringify",cy="forEach",cz=":",cA="transaction_key",cB="done",cC="hours",cD="unseen",cE="departure",cF="Sea offer",cG="Scene end",cH=" Then run",cI="Restocked",cJ="needle",cK="nearest",cL="pins",cM="trim",cN="$slug",cO="Day ",cP="starving",cQ="test",cR=" Run",cS="east",cT=" min",cU="helm",cV="continue",cW="Paradise",cX=", Water ",cY="isPlayer",cZ="Unknown",c$="short",c_="no food",c0="stop",c1="isFinite",c2="guide",c3="yari_approach"
-const e={km:1,m:.001,ft:3048e-7,mi:1.609344},t={"east-blue":"East Blue","north-blue":"North Blue","south-blue":"South Blue","west-blue":"West Blue",paradise:"Grand Line Paradise","grand-line-paradise":"Grand Line Paradise","new-world":"Grand Line New World","grand-line-new-world":"Grand Line New World"},n=game=>game.currentState.get(),a=(game,e)=>game.files("Location").get(e),r=" Sail with progress true",i=" Sail with plan true",o=Number.isInteger,s="Boarding at sea keeps the crew at the encounter. Ignore the boarded ship's home dock.",l=e=>String(e||"")[af]().normalize("NFD")[aQ](/[\u0300-\u036f'’"]/g,"")[aQ](/[^a-z0-9]+/g,"-")[aQ](/^-+|-+$/g,"")
+const e={km:1,m:.001,ft:3048e-7,mi:1.609344},t={"east-blue":"East Blue","north-blue":"North Blue","south-blue":"South Blue","west-blue":"West Blue",paradise:"Grand Line Paradise","grand-line-paradise":"Grand Line Paradise","new-world":"Grand Line New World","grand-line-new-world":"Grand Line New World"},n=game=>game.currentState.get(),a=(game,e)=>game.files("Location").get(e),r=" Sail with progress true",i=" Sail with plan true",o=Number.isInteger,s="Boarding at sea keeps the crew at the encounter. Ignore the boarded ship's home dock.",l=e=>String(e||"")[af]().normalize("NFD")[aQ](/[\u0300-\u036f'’"]/g,"")[aQ](/[^\p{L}\p{M}\p{N}]+/gu,"-")[aQ](/^-|-$/g,"")
 const c=e=>a8===e?aA:e,d=e=>[e.key,...e[b9][ay]().reverse()]
 function u(e,t,n){const a=d(t)
 aA===c(t.key)&&a[ao](a8===t.key?aA:a8)
@@ -71,8 +71,8 @@ for(const n of e[b2])t[ao](T(n))
 const r=a[b3](n)
 for(const n of e[bw][ah](e=>{const t=e[aE](bC)[0]
 return r[aI](e=>t.endsWith(bo+e))}))t[ao]("[sheet written: "+n+"]")
-return t[ba]("\n")}function j(e){const t=String(e||"")[aE](/\s[—–-]\s/)[0][cM]()[af]()
-return t&&(I[aG](e=>e[af]()===t)||I[aG](e=>e[af]()[aE](" / ")[ad](t)))||null}function L(e){return String(e||"")[af]()[aQ](/['’"]/g,"")[aQ](/[^\p{L}\p{N}]+/gu,"-")[aQ](/^-+|-+$/g,"")}const P=/^\[nameless aboard: (\d+)\]$/,D=" in Day N, HH:MM format. ",E="The course does not match the saved voyage. ",W={food:"Food",water:"Water",ammo:"Cannon Ammo"},O=e=>{const t=e?.supplies||{},n={}
+return t[ba]("\n")}function L(e){const t=String(e||"")[aE](/\s[—–-]\s/)[0][cM]()[af]()
+return t&&(I[aG](e=>e[af]()===t)||I[aG](e=>e[af]()[aE](" / ")[ad](t)))||null}const j=e=>String(e||"")[af]()[aQ](/['’"]/g,"")[aQ](/[^\p{L}\p{M}\p{N}]+/gu,"-")[aQ](/^-|-$/g,""),P=/^\[nameless aboard: (\d+)\]$/,D=" in Day N, HH:MM format. ",E="The course does not match the saved voyage. ",W={food:"Food",water:"Water",ammo:"Cannon Ammo"},O=e=>{const t=e?.supplies||{},n={}
 for(const e in W)n[e]=Math.max(0,Math[aV](t[e]||0))
 return n}
 async function R(game,e,t,n,a){const r=O(e),i={},o={}
@@ -105,12 +105,12 @@ l[ao]("the Doctor: +"+(t-r)+" HP"),r=t,c.hp=r}if(t.lift&&!t[bq]){const t=b_==typ
 async function se(game,e){const t=await Y(game,bb)||[],n=e(t)
 return n[ba]()!==t[ba]()&&await Q(game,bb,n[ab]?n:null),n}function le(e,t,n,a,r,i){const o=t[ab]+n,s=Math.min(a[cg],o),l=Math.min(a[a7],o)
 a[cg]-=s,a[a7]-=l
-const c=e[c$].map(L),d=[],u=[]
+const c=e[c$].map(j),d=[],u=[]
 return t[cy]((t,n)=>{const a=n<s,o=n<l
-a&&o||(d[ao](String(t)),u[ao](String(t)+(a?"":" (no food)")+(o?"":" (no water)"))),a&&o&&!c[ad](L(t))||e[b2][ao]({name:String(t),key:i+bo+r,days:1,no_food:a?0:1,no_water:o?0:1})}),n&&(s<o||l<o)&&u[ao]("Unlisted aboard: "+Math.min(n,o-s)+" without Food, "+Math.min(n,o-l)+" without Water"),e[bc][ao](r),e[c$]=d,u}const ce=e=>Number(e.other.map(e=>P[ca](e[cM]()))[aG](Boolean)?.[1]||0)
-async function de(game,e,t){const{sea:n,labels:a}=e,r=(t[aW]||[]).map(({character:e,role:t})=>({key:e,slug:e?.[cN]||e?.slug||L(ne(e)),label:ne(e),role:t}))
+a&&o||(d[ao](String(t)),u[ao](String(t)+(a?"":" (no food)")+(o?"":" (no water)"))),a&&o&&!c[ad](j(t))||e[b2][ao]({name:String(t),key:i+bo+r,days:1,no_food:a?0:1,no_water:o?0:1})}),n&&(s<o||l<o)&&u[ao]("Unlisted aboard: "+Math.min(n,o-s)+" without Food, "+Math.min(n,o-l)+" without Water"),e[bc][ao](r),e[c$]=d,u}const ce=e=>Number(e.other.map(e=>P[ca](e[cM]()))[aG](Boolean)?.[1]||0)
+async function de(game,e,t){const{sea:n,labels:a}=e,r=(t[aW]||[]).map(({character:e,role:t})=>({key:e,slug:e?.[cN]||e?.slug||j(ne(e)),label:ne(e),role:t}))
 let i
-const s=l(e[bd]),c=l(e[br]),d=l(e[aM]),u=e=>r[aG](t=>bA!==t.role&&(L(t.slug)===L(e)||L(t[aH])===L(e))),h=u(e[bd]),f=u(e[br])
+const s=l(e[bd]),c=l(e[br]),d=l(e[aM]),u=e=>r[aG](t=>bA!==t.role&&(j(t.slug)===j(e)||j(t[aH])===j(e))),h=u(e[bd]),f=u(e[br])
 if(s!==c&&h&&f){const[t,r]=await game.files("Character").getMany([h.key,f.key]),s=e=>{const t=(e&&e.source_mastery||[])[aG](e=>e[aM]&&[e[aM].slug,e[aM][ax],e[aM]][aI](e=>aF==typeof e&&l(e)===d))
 return t&&t.tier||0},u=t&&t.advancement_history||[],p="trained:"+c+cz+n,m=e=>"train:"+c+cz+d+cz+n+cz+e
 if(t&&r)if(u[aI](e=>e[cA]===p))i={done:!1,note:e[bd]+" has already trained with "+e[br]+" in this sea."}
@@ -138,8 +138,8 @@ const[i,o]=e[r],[s,l]=e[r+1],c=a/n[r]
 return{x:i+(s-i)*c,y:o+(l-o)*c}}const $e=e=>[e.id,e.watch,e[a3]][ba](bp),_e=e=>e[cB]||e[c0]?[]:e.lost?["drift"]:[bl,...e[bx]||e.out?[bf]:[],...e.out<e.limit?[cS]:[]]
 async function Ce(game,e){if(e[a9][aI](e=>b5===e[ax]))return"Finish the fight first."
 const t=await ee(game,"Fight return"),n=e[au]?.[bn]?.[ac]
-return t?.c&&n&&(game.currentTurn||0)-(t.n||0)<=2&&(n===t.at||n===t[bf])?"Run Fight to return to the ship.":""}const Te=[["North Pole",1288,225],["Baratie",4522,9005],["Big Top",5518,6611],["Miss Love Duck",7707,5424],["Dreadnought Sabre",4200,9500],["Shark Superb",5725,3306],["Briking",3695,8324],["World Economic Newspaper headquarters",5160,1350],["16th Branch",6271,3499],["Foosha Village",7852,3389],["Goat Island",7907,5092],["Tequila Wolf",7459,7800],["Conomi Archipelago",5706,2885],["Gecko Archipelago",4731,6428],["Pole Star Archipelago",1389,8145],["Clockwork Island",3363,7809],["Porco Kingdom",1879,4963],["Bulgemore Futuredom",3135,2143],["Frauce Kingdom",4185,3600],["Shimotsuki Village",8443,1541],["Shell Town",7900,4300],["Goa Kingdom",8038,3055],["Rare Animal Island",5629,4892],["Oykot Kingdom",5444,5344],["Kumate Island",7052,5975],["Mirrorball Island",5480,5779],["Organ Archipelago",5458,6334],["Woonan's Island",4158,7909],["Shipbuilding Island",2671,7639],["Warship Island",2028,5588],["Cozia",2287,5367],["Sixis",8739,2441]],Ne=[[1290,328],[4522,9005],[5543,6643],[7707,5424],[4200,9500,1],[5725,3306],[3695,8324,4,1],[5160,1350],[6218,3373,5],[7818,3489],[7869,4976],[7529,7707],[5740,3137,5],[5078,6300],[1501,8508],[3532,8038,6],[1807,4760],[3213,1910],[3955,3580],[8323,1533],[7600,4190],[7700,3500,9],[5527,4831],[5371,5329],[6913,5817],[5380,5778],[5262,6306],[4221,7846],[2650,7692],[1976,5650],[2312,5439],[8744,2502],[1400,800,0],[2200,4533],[2200,6667,29],[2200,8800],[2600,1333,32],[2600,4533,23],[2600,7200,30],[3e3,4e3,33],[3e3,4533,37],[3e3,6667,23],[3e3,8800,4,28],[3e3,9333,28,35],[3400,3467,32,30,39,18],[3400,5600,23,30],[3400,8800,43,42],[3400,9333,35,4],[3800,1333,7],[3800,1867,7,44],[3800,5600,25,30],[3800,7200,30,27],[4200,1867,22,49],[4200,4533,27,30,5,22,23],[4200,6667,27],[4200,7733,15,27],[4600,2400,7,49],[4600,4533,54],[4600,5600,54,23],[5e3,3467,56],[5e3,4e3,41,40,5,22,59],[5e3,4533,25],[5e3,5600,37,41,53,26],[5400,1867,57,7],[5400,3467,61,5],[5400,5067,22,23],[5400,7200,1,27],[5400,7733,1,27],[5800,1333,19,7],[5800,4533,20,12],[5800,7200,66],[6200,1867,7],[6200,4e3,49,10],[6200,5067,5],[6200,5600,3,70,65,24,73],[6200,6667,70],[6600,2400,71],[6600,2933,7],[6600,3467,69,77],[6600,5067,24],[6600,5600,70,3,24],[6600,6133,70],[7e3,2933],[7e3,4533,5,10,78,79],[7e3,6667,65,11,81],[7400,1867,82],[7400,3467,7,82],[7400,4533,3],[7400,5067,10],[7400,7200,3],[7800,1333,78,76,85,19],[8600,800,90],[9e3,1333,91],[9e3,1867,92],[9e3,4e3,10,31],[5640,6713,67,70,2],[3640,8453,46,6],[6220,3227,76,8],[6275,3247,78,8],[6315,3300,82,98],[7775,5047,3,10],[7475,7580,89,11],[5135,6173,13],[1555,8633,35,14],[1860,4633,37,33,16],[3160,1780,36,17],[3215,1760,49,17],[3270,1780,48,17],[3900,3707,53,18],[7490,4187,88,83,87,20],[7545,4060,83],[7700,3647,20,110,86,21],[5470,4707,69,22],[5275,5400,23],[5315,5200,22],[6820,5893,75,81,24],[5285,5853,114,13,26,25],[5325,5653,113,25],[5165,6380,66,102],[5205,6180,13,26],[4275,7973,1,27],[4125,7773,15,51],[4165,7720,6,27],[2555,7620,41,34,38,28],[2070,5720,30,29],[2365,5313,33,30],[8840,2573,93],[8800,2627,31,126]],je=(e,t=Ne)=>[t[e][0]/1e4,t[e][1]/1e4]
-function Le(e,t,n){if(!t)return-1
+return t?.c&&n&&(game.currentTurn||0)-(t.n||0)<=2&&(n===t.at||n===t[bf])?"Run Fight to return to the ship.":""}const Te=[["North Pole",1288,225],["Baratie",4522,9005],["Big Top",5518,6611],["Miss Love Duck",7707,5424],["Dreadnought Sabre",4200,9500],["Shark Superb",5725,3306],["Briking",3695,8324],["World Economic Newspaper headquarters",5160,1350],["16th Branch",6271,3499],["Foosha Village",7852,3389],["Goat Island",7907,5092],["Tequila Wolf",7459,7800],["Conomi Archipelago",5706,2885],["Gecko Archipelago",4731,6428],["Pole Star Archipelago",1389,8145],["Clockwork Island",3363,7809],["Porco Kingdom",1879,4963],["Bulgemore Futuredom",3135,2143],["Frauce Kingdom",4185,3600],["Shimotsuki Village",8443,1541],["Shell Town",7900,4300],["Goa Kingdom",8038,3055],["Rare Animal Island",5629,4892],["Oykot Kingdom",5444,5344],["Kumate Island",7052,5975],["Mirrorball Island",5480,5779],["Organ Archipelago",5458,6334],["Woonan's Island",4158,7909],["Shipbuilding Island",2671,7639],["Warship Island",2028,5588],["Cozia",2287,5367],["Sixis",8739,2441]],Ne=[[1290,328],[4522,9005],[5543,6643],[7707,5424],[4200,9500,1],[5725,3306],[3695,8324,4,1],[5160,1350],[6218,3373,5],[7818,3489],[7869,4976],[7529,7707],[5740,3137,5],[5078,6300],[1501,8508],[3532,8038,6],[1807,4760],[3213,1910],[3955,3580],[8323,1533],[7600,4190],[7700,3500,9],[5527,4831],[5371,5329],[6913,5817],[5380,5778],[5262,6306],[4221,7846],[2650,7692],[1976,5650],[2312,5439],[8744,2502],[1400,800,0],[2200,4533],[2200,6667,29],[2200,8800],[2600,1333,32],[2600,4533,23],[2600,7200,30],[3e3,4e3,33],[3e3,4533,37],[3e3,6667,23],[3e3,8800,4,28],[3e3,9333,28,35],[3400,3467,32,30,39,18],[3400,5600,23,30],[3400,8800,43,42],[3400,9333,35,4],[3800,1333,7],[3800,1867,7,44],[3800,5600,25,30],[3800,7200,30,27],[4200,1867,22,49],[4200,4533,27,30,5,22,23],[4200,6667,27],[4200,7733,15,27],[4600,2400,7,49],[4600,4533,54],[4600,5600,54,23],[5e3,3467,56],[5e3,4e3,41,40,5,22,59],[5e3,4533,25],[5e3,5600,37,41,53,26],[5400,1867,57,7],[5400,3467,61,5],[5400,5067,22,23],[5400,7200,1,27],[5400,7733,1,27],[5800,1333,19,7],[5800,4533,20,12],[5800,7200,66],[6200,1867,7],[6200,4e3,49,10],[6200,5067,5],[6200,5600,3,70,65,24,73],[6200,6667,70],[6600,2400,71],[6600,2933,7],[6600,3467,69,77],[6600,5067,24],[6600,5600,70,3,24],[6600,6133,70],[7e3,2933],[7e3,4533,5,10,78,79],[7e3,6667,65,11,81],[7400,1867,82],[7400,3467,7,82],[7400,4533,3],[7400,5067,10],[7400,7200,3],[7800,1333,78,76,85,19],[8600,800,90],[9e3,1333,91],[9e3,1867,92],[9e3,4e3,10,31],[5640,6713,67,70,2],[3640,8453,46,6],[6220,3227,76,8],[6275,3247,78,8],[6315,3300,82,98],[7775,5047,3,10],[7475,7580,89,11],[5135,6173,13],[1555,8633,35,14],[1860,4633,37,33,16],[3160,1780,36,17],[3215,1760,49,17],[3270,1780,48,17],[3900,3707,53,18],[7490,4187,88,83,87,20],[7545,4060,83],[7700,3647,20,110,86,21],[5470,4707,69,22],[5275,5400,23],[5315,5200,22],[6820,5893,75,81,24],[5285,5853,114,13,26,25],[5325,5653,113,25],[5165,6380,66,102],[5205,6180,13,26],[4275,7973,1,27],[4125,7773,15,51],[4165,7720,6,27],[2555,7620,41,34,38,28],[2070,5720,30,29],[2365,5313,33,30],[8840,2573,93],[8800,2627,31,126]],Le=(e,t=Ne)=>[t[e][0]/1e4,t[e][1]/1e4]
+function je(e,t,n){if(!t)return-1
 for(const a of d(t)){const t=n.findIndex(([e])=>l(e)===c(a))
 if(t<0)continue
 const[r,i,o]=n[t],s=e=>l(e[bn]?.[ax])===l(r),d=e[cL]?.[aG](s)?.at||e.areas?.[aG](s)?.center
@@ -148,7 +148,7 @@ if(a[cy]((e,t)=>e[ay](2)[cy](e=>{o[t][ao](e),o[e][ao](t)})),n&&(t=o[e][aG](e=>e>
 const s=new Set([e]),l=[],c=[]
 for(l[e]=0;s[bW];){const e=[...s][cu]((e,t)=>l[e]<l[t]?e:t)
 if(e===t){const t=[]
-for(let n=e;null!=n;n=c[n])t.unshift(je(n,a))
+for(let n=e;null!=n;n=c[n])t.unshift(Le(n,a))
 return t}s.delete(e)
 for(const t of o[e]){const n=l[e]+Math.hypot(a[e][0]-a[t][0],(a[e][1]-a[t][1])*i);(null==l[t]||n<l[t])&&(l[t]=n,c[t]=e,s.add(t))}}return null}async function De(game,e,n,r,i,s){const c=await h(game),d=c(e),u=c(n),f=az,p=(e,t)=>e[aI](([e])=>l(e)===l(t)),m=az===d?.sea||p(Te,e)?{}:await async function(game){const e=await game.files("Lore").get("Script Data - Sea Lanes")
 try{const n=JSON.parse(/```json\s*([\s\S]*?)```/[ca](e?.content)[1]),a=(e,t)=>[e,t][cj](e=>o(e)&&e>=0&&e<=1e4)
@@ -158,17 +158,17 @@ const M=g[S[ak]]
 if(!M)return I
 const{ports:x,lanes:$,width:_,height:C}=M,T=await S.map()
 if(!(T?.ownMap&&"km"===T[bW]?.unit&&T[bW][cc]===_&&Math.abs(T[bW][cr]-C)<1))return I
-const N=(e,n)=>p(x,e)?{key:l(e),parents:[]}:n?.sea===t[l(k)]?n:null,j=i&&await w(game,i),L=j&&(await Y(game,aX))?.[j[aa]],P=Le(T,N(e,d),x),D=Le(T,N(n,u),x)
-if(I[av].ratio=C/_,s&&(I[av][cc]=_),L?.sea&&null==L.seen&&L.map===S[ak]&&T[cL][aI](e=>e.id===L.id&&e[bn]?.[ac]===j[aa])&&(await Y(game,Oe))?.[ap]!==j[aa])return{...I,pin:L.id,start:L.at,points:We(L,$,x,D,aD===n,I[av].ratio)}
+const N=(e,n)=>p(x,e)?{key:l(e),parents:[]}:n?.sea===t[l(k)]?n:null,L=i&&await w(game,i),j=L&&(await Y(game,aX))?.[L[aa]],P=je(T,N(e,d),x),D=je(T,N(n,u),x)
+if(I[av].ratio=C/_,s&&(I[av][cc]=_),j?.sea&&null==j.seen&&j.map===S[ak]&&T[cL][aI](e=>e.id===j.id&&e[bn]?.[ac]===L[aa])&&(await Y(game,Oe))?.[ap]!==L[aa])return{...I,pin:j.id,start:j.at,points:We(j,$,x,D,aD===n,I[av].ratio)}
 if(P<0)return I
-const[E,W]=je(P,$)
+const[E,W]=Le(P,$)
 return{...I,start:{x:E,y:W},points:Pe(P,D,aD===n,$,x,I[av].ratio)}}function Ee(e,t){if(e[aB]?.at||e[bJ])return e[aB]?.at||e[bJ]
 const n=(e[av]?.ratio||.75)/.75,a=function(e,t){const n=(t||.75)/.75
 return 1===n?e:e.map(([e,t])=>[e,t*n])}(e[a2],e[av]?.ratio),r=xe(a,Math.min(1,(t||0)/e[cC]))
-return r.y/=n,r}function We(e,t,n,a,r,i){const o=[e.at.x,e.at.y],s=[],l=(e,t)=>Math.hypot(e[0]-t[0],(e[1]-t[1])*i),c=e=>{const c=e!==a||r?Pe(e,a,r,t,n,i):[je(e,t)]
+return r.y/=n,r}function We(e,t,n,a,r,i){const o=[e.at.x,e.at.y],s=[],l=(e,t)=>Math.hypot(e[0]-t[0],(e[1]-t[1])*i),c=e=>{const c=e!==a||r?Pe(e,a,r,t,n,i):[Le(e,t)]
 c&&(l(o,c[0])>1e-8&&c.unshift(o),c[ab]>1&&s[ao]({path:c,length:c[ay](1)[cu]((e,t,n)=>e+l(c[n],t),0)}))}
-for(let e=0;e<t[ab];e++){const n=je(e,t)
-for(const a of t[e][ay](2)){const r=je(a,t)
+for(let e=0;e<t[ab];e++){const n=Le(e,t)
+for(const a of t[e][ay](2)){const r=Le(a,t)
 l(n,o)+l(o,r)-l(n,r)<1e-10&&(c(e),c(a))}}return s.sort((e,t)=>e[ab]-t[ab])[0]?.path||null}const Oe="Pending berth",Re=" The offshore marker could not be updated. Check the ship pin and map locks.",Be=Re+" Once unlocked, run"+r+" in this port.",Fe=e=>e&&[e.x,e.y][cj](e=>Number[c1](e)&&e>=0&&e<=1)?{x:e.x,y:e.y}:null
 function Ae(e){const t=[...e[cL],...e.areas||[]],n=t[aG](e=>"dock"===e.exit?.kind&&!e.exit.hidden)
 if(n)return Fe(n.at||n.center)
@@ -196,18 +196,18 @@ const T=!o&&_?.map[cL][aG](t=>e.pin&&t.id===e.pin&&!t[bn]&&!t.exit&&(t[ax]===e[a
 T&&_[aY][ao](T)
 const N=await w(u?.map)
 if(s&&u&&(!N||u.ref&&N.f[aa]!==u.ref||!N[aY][aI](e=>e.id===u.id&&["x","y"][cj](t=>Math.abs(e.at[t]-u.at?.[t])<=5001e-8))))return x()
-const j=N===_&&u?.sea&&N?.[aY][aI](e=>e.id===u.id)
-let L
-const P=async()=>L||=await h(game)
+const L=N===_&&u?.sea&&N?.[aY][aI](e=>e.id===u.id)
+let j
+const P=async()=>j||=await h(game)
 async function $(e){const t=(await P())(e)
-return[...new Set([e,...(t?.[b9]||[])[ay]().reverse().map(e=>L(e)?.[ax])][ah](Boolean))][ay](0,4)}if(!o&&j&&u.home?.map&&await w(u.home.map),!o&&!j){const K=(await P())(t[cN]),V=new Set([...await $(e[bT]||e[bE]),...K?.[b9]||[]])
+return[...new Set([e,...(t?.[b9]||[])[ay]().reverse().map(e=>j(e)?.[ax])][ah](Boolean))][ay](0,4)}if(!o&&L&&u.home?.map&&await w(u.home.map),!o&&!L){const K=(await P())(t[cN]),V=new Set([...await $(e[bT]||e[bE]),...K?.[b9]||[]])
 K?.tags[ad](aj)&&V.add(K.sea),K?.sea||V.add(az)
-for(const Z of V)await w(L(Z)?.[ax]||Z)}if(r)for(const G of await $(r)){const U=await w(G)
+for(const Z of V)await w(j(Z)?.[ax]||Z)}if(r)for(const G of await $(r)){const U=await w(G)
 if(!U||U===_)continue
 const q=Fe(U[aY][0]?.at)||u?.home?.map===U.f[ak]&&Fe(u.home.at)||Ae(U.map)
 if(q){y=U,k=q
 break}}if(o&&(y?.f[aa]!==o.target||k.x!==o.spot.x||k.y!==o.spot.y))return{}
-if(!o&&!s&&r&&i&&y&&C&&Fe(C.at)&&1===_[aY][ab]&&(!u||j&&u.id===C.id)&&[...g[b6]()][cj](e=>e===_||!e[aY][ab])&&(I={ship:e[aj],vesselId:c,pin:C.id,at:Fe(C.at),chart:{name:_.f[ak],ref:_.f[aa]},land:r,port:i,target:y.f[aa],spot:k,time:e[aw]+n}),!y&&_){if(y=_,r&&(e.goal||e[cD]||l(r)!==l(e[ai]))){const J=await De(game,r,aD)
+if(!o&&!s&&r&&i&&y&&C&&Fe(C.at)&&1===_[aY][ab]&&(!u||L&&u.id===C.id)&&[...g[b6]()][cj](e=>e===_||!e[aY][ab])&&(I={ship:e[aj],vesselId:c,pin:C.id,at:Fe(C.at),chart:{name:_.f[ak],ref:_.f[aa]},land:r,port:i,target:y.f[aa],spot:k,time:e[aw]+n}),!y&&_){if(y=_,r&&(e.goal||e[cD]||l(r)!==l(e[ai]))){const J=await De(game,r,aD)
 J[av]?.ref===_.f[aa]&&(k=Fe(J[aw]))}!k&&(e[bJ]||e[a2]?.[ab]>1)&&(k=Fe(Ee(e,r?e[cC]:n/60))),k||(k=Fe(_[aY][0]?.at))}const D=!k
 if(D&&(s||o||!_))return x()
 const E=[...g[b6]()]
@@ -254,13 +254,13 @@ const $=await game.playerCharacter(),_=await w(game,c[aj])
 if(!$||$[aa]!==M[bn][ac]||!_||c[ap]&&c[ap]!==_[aa])return{}
 const T=await g(game,S,_[aa])
 if(!Ge(c,S,_,T))return{}
-const N=F(S),j=e=>e?.[ac]?e[ac]===$[aa]:Ve(e?.[ax]||e?.slug||e)===l($[ak])
-if(!(_[aW]?.[ab]?_[aW][aI](e=>bA!==e.role&&j(e[a6])):N?.[a$][aG](e=>ar===e[aH])?.[aP]?.[aI](e=>j(e.ref))))return{}
+const N=F(S),L=e=>e?.[ac]?e[ac]===$[aa]:Ve(e?.[ax]||e?.slug||e)===l($[ak])
+if(!(_[aW]?.[ab]?_[aW][aI](e=>bA!==e.role&&L(e[a6])):N?.[a$][aG](e=>ar===e[aH])?.[aP]?.[aI](e=>L(e.ref))))return{}
 if(u&&(u.player!==$[aa]||u[a3]!==v&&!f&&aO!==e.by))return{}
-const L=!h&&(await game.messages()).at(-1),P=$[bm]?.[bU]?.[aI](e=>/^(sail|watch|act|pol):/[cQ](e))
-if(P||L&&("player"!==L.role||![$[ak],M[ax]][ad](L[a6])||![t,t-1][ad](L[bK])||L[bK]<=c[bK]||/^\s*wait\b/i[cQ](L[bP])))return{}
-const D=/^\s*continue\.?\s*$/i[cQ](L?.[bP]||""),E=(c[bh]??c[aw])+60*(12+24*c[bv]),W=c[bY]
-if(!h&&W&&(W.reply===t||L&&L[bK]<=W.speech)){if(!D||W.reply!==t||L[bK]!==W.speech||v!==W.at)return{}
+const j=!h&&(await game.messages()).at(-1),P=$[bm]?.[bU]?.[aI](e=>/^(sail|watch|act|pol):/[cQ](e))
+if(P||j&&("player"!==j.role||![$[ak],M[ax]][ad](j[a6])||![t,t-1][ad](j[bK])||j[bK]<=c[bK]||/^\s*wait\b/i[cQ](j[bP])))return{}
+const D=/^\s*continue\.?\s*$/i[cQ](j?.[bP]||""),E=(c[bh]??c[aw])+60*(12+24*c[bv]),W=c[bY]
+if(!h&&W&&(W.reply===t||j&&j[bK]<=W.speech)){if(!D||W.reply!==t||j[bK]!==W.speech||v!==W.at)return{}
 const e=!c[a2]&&!c[bJ]||c.pin&&c.day===(v-c[aw])/60/24
 return c[av]&&e&&v<E&&v<I&&null==c[a1]?qe(c,v,v):qe(c,v,W.before,c[a1]===t)}const R=Math.min(I,E,1440*(Math[aV](v/1440)+1))
 if(h&&(!T||S[a4]||c.resume))return{}
@@ -281,10 +281,10 @@ const n=f?K:t+bp+H
 if(n!==K&&await Q(game,am,n),u)return f||cU===e.by?{passage:{key:$e(u),update_key:G,turn:Z}}:ct(game,G)
 const a=et(c,v,I,R,n,G)
 return a.passage[bK]=Z,a5===e.by&&(a[bj]="End the reply at the sailing card."),a}if(!D){const e=qe(c,v,v)
-return L&&T&&!S[a4]&&!s[am]?.[al](t+bp)&&(e.progress=!0,e[bj]+=cR+r+" for its card."),z(e)}const U=c[aZ]&&"on the island"!==c[aZ].how?Math.max(v,c[aw]+Math.ceil(30*c[cC])):1/0,J=!c[bi]||ot(S,c[bi],U)?U:1/0,Y=Math.min(R,J)
+return j&&T&&!S[a4]&&!s[am]?.[al](t+bp)&&(e.progress=!0,e[bj]+=cR+r+" for its card."),z(e)}const U=c[aZ]&&"on the island"!==c[aZ].how?Math.max(v,c[aw]+Math.ceil(30*c[cC])):1/0,J=!c[bi]||ot(S,c[bi],U)?U:1/0,Y=Math.min(R,J)
 Y===J&&(c[a1]=t)
 const ee=qe(c,Y,v,Y===J),te=(_[aW]?.[ab]||0)+ce(B)
-return T&&!S[a4]&&c[ap]&&c[bT]&&c[ai]&&Ve(c[bT])!==Ve(c[ai])&&null==c[bh]&&!c[bZ]&&Math[aV](Y/1440)===Math[aV](c[aw]/1440)&&Y<I&&Y<J&&!B[c$][ab]&&te&&O(_)[cg]>=te&&O(_)[a7]>=te&&!s[a0]&&!Object[b6](s[aN]||{})[aI](e=>e?.[bK]>=c[bK])&&(c[bZ]=t,ee[bj]+=" Then run World Update with no input for its card."),c[bY]={speech:L[bK],reply:t,before:v,at:Y},await((game,e,t)=>X(game,"jobs",ag,t))(game,0,c),Y>v&&await game.currentState.update({time:ve(Y)}),z(ee)}const nt=[.785,.38],at=(e,t)=>{const{x:n,y:a}=xe(e,t)
+return T&&!S[a4]&&c[ap]&&c[bT]&&c[ai]&&Ve(c[bT])!==Ve(c[ai])&&null==c[bh]&&!c[bZ]&&Math[aV](Y/1440)===Math[aV](c[aw]/1440)&&Y<I&&Y<J&&!B[c$][ab]&&te&&O(_)[cg]>=te&&O(_)[a7]>=te&&!s[a0]&&!Object[b6](s[aN]||{})[aI](e=>e?.[bK]>=c[bK])&&(c[bZ]=t,ee[bj]+=" Then run World Update with no input for its card."),c[bY]={speech:j[bK],reply:t,before:v,at:Y},await((game,e,t)=>X(game,"jobs",ag,t))(game,0,c),Y>v&&await game.currentState.update({time:ve(Y)}),z(ee)}const nt=[.785,.38],at=(e,t)=>{const{x:n,y:a}=xe(e,t)
 return[n,a]},rt=(e,t)=>cS===t?e.limit-e.out:e.out+(bf===t?e[bx]:e.span-e[bx])
 async function it(game,e){const t=await h(game),n=e.map(t)[ah](e=>az===e?.sea&&![e.key,...e[b9]][aI](e=>[aA,"shell-town"][ad](c(e)))&&!e.tags[aI](e=>aj===e||cl===e))
 return(n[ab]?await game.files("Location").getMany(n.map(e=>e[ax])):[])[ah](e=>b(e)&&["Town","Kingdom","Village","Port","Island","City"][ad](e.type))}const ot=(e,t,n)=>{const a=e[a9][aG](e=>"Next canon event"===e[ax])?.[a$][aG](e=>"Dangers"===e[aH])?.items
@@ -386,7 +386,7 @@ for(const e of n){const t=e.ref&&e.ref[ax]
 if(!t||a.has(t[af]()))continue
 a.add(t[af]())
 const n=(e[a$]||[])[aG](e=>bP===e.kind&&bR===e[aH])
-r[ao]({name:t,role:j(n&&n[bP])})}return r}(t)
+r[ao]({name:t,role:L(n&&n[bP])})}return r}(t)
 if(!e[ab])return{names:a,changes:r,note:i}
 const n=await game.files("Character").getMany(e.map(e=>e[ax])),o=[]
 r[aW]=[],e[cy]((e,t)=>{a[ao](e[ax]),n[t]?r[aW][ao]({character:n[t],role:e.role||"Deckhand"}):o[ao](e[ax])}),o[ab]&&(i=" Count "+o[ba](bz)+" in extra_mouths on later days while aboard (no Character file).")}return n.other[ao](aU),r.notes=N(n),{names:a,changes:r,note:i}}(g,k,y,game),S=e=>/^Day \d+$/[cQ](String(e||""))?Number(String(e)[ay](4)):null,I=_(a||h[cn]&&(h[cn][aH]||h[cn])||""),M=S(I),T=f[0]&&f[0][af]()===g[ak][af]()&&/^\d+$/[cQ](f[2]||"")?Number(f[2]):null,P=[]
@@ -397,7 +397,7 @@ for(let t=e+1;t<=M&&P[ab]<7;t++)P[ao](cO+t)}const D=a?null:P[ab]?S(P[P[ab]-1]):M
 if(E&&await Q(game,b8,((e,t,n)=>e+bp+(t||"")+bp+(n??""))(f[0],f[1],D)),!P[ab]&&!y[b2][ab]&&E)return{run_again:null,next_call:null,ship:g[ak],days:null,crew:null,tell_them:g[ak]+"'s days at sea are played up to Day "+D+". Nothing else was changed."}
 if(!P[ab]&&!y[b2][ab]){if(p&&await $(game,null),o)return{}
 te(v+g[ak]+" has no day at sea due and no sheet to write. To sail, run"+i+bt)}const W=new Set,B=[]
-for(const e of b.names){const t=L(e)
+for(const e of b.names){const t=j(e)
 t&&!W.has(t)&&(W.add(t),B[ao](e))}const A=t??ce(y),z=B[ab]+A
 P[ab]&&!z&&te("Nobody is aboard "+g[ak]+". Run Sail with destination and aboard: [<everyone aboard>].")
 const K=O(g),V=K[cg],G=K[a7],U=[],q=[]
@@ -416,12 +416,12 @@ if(null==n||!t[bc][ad](n)&&!t[b1][ad](n)){r[ao](h+": "+a.key+" is not a day or l
 continue}}const f=a.key?a.key+bC+h:null
 if(f&&t[bw][ad](f)){r[ao](h+": already written for "+a.key+", skipped"),t[b2][aI](e=>!c(e))&&await d(c)
 continue}const p=await ie(u,a,i.rolls)
-p&&r[ao](p),i.up[ao](h),i.down=i.down[ah](e=>e!==h),a.down&&i.down[ao](h),a[bq]&&i[bq][ao](L(h)),f&&t[bw][ao](f),t[b2]=t[b2][ah](c),await e[bG]({notes:N(t),...a[bq]&&{aboard:(e[aW]||[])[ah](e=>L(ne(e[a6]))!==L(h))}}),s=Math.max(s,Date.now()-n)}return t[b2][ab]}(game,g,y,d,u,ee,ae):0,oe=ae.up[ab]?await se(game,e=>e[ah](e=>!ae.up[ad](e))[b3](ae.down)):[];(re||p||ee[ab])&&await $(game,re?g[ak]:null)
+p&&r[ao](p),i.up[ao](h),i.down=i.down[ah](e=>e!==h),a.down&&i.down[ao](h),a[bq]&&i[bq][ao](j(h)),f&&t[bw][ao](f),t[b2]=t[b2][ah](c),await e[bG]({notes:N(t),...a[bq]&&{aboard:(e[aW]||[])[ah](e=>j(ne(e[a6]))!==j(h))}}),s=Math.max(s,Date.now()-n)}return t[b2][ab]}(game,g,y,d,u,ee,ae):0,oe=ae.up[ab]?await se(game,e=>e[ah](e=>!ae.up[ad](e))[b3](ae.down)):[];(re||p||ee[ab])&&await $(game,re?g[ak]:null)
 const de=[]
 J&&K[cg]<2*z&&de[ao]("Food "+K[cg]+bO),J&&K[a7]<2*z&&de[ao]("Water "+K[a7]+bO)
 const fe=[]
 J&&fe[ao](g[ak]+bz+P[ba](bz)+" at sea: "+z+" aboard"+(U[ab]?"":" ate and drank")+"; Food "+K[cg]+cX+K[a7]+" left."+(U[ab]?" Went without: "+U[ba](bz)+bt:"")+(de[ab]?" Low: "+de[ba](bz)+bt:"")),ee[ab]&&fe[ao]("Sheets: "+ee[ba]("; ")+bt),fe[ao](...ae.rolls)
-const pe=B[ah](e=>!ae[bq][ad](L(e)))[ab],me=ae[bq][ab]>0&&!pe&&!A,ge=!re&&!me&&oe[ab]>0&&oe[ab]>=pe
+const pe=B[ah](e=>!ae[bq][ad](j(e)))[ab],me=ae[bq][ab]>0&&!pe&&!A,ge=!re&&!me&&oe[ab]>0&&oe[ab]>=pe
 ge&&fe[ao]("Everyone aboard has collapsed: the ship drifts.")
 const we=me?"Nobody aboard is left alive: the voyage ends. Play the scene.":U[ab]?ge?"Play what finds the ship. If it brings food or water, run Sail with restock.":ue:null
 return re&&fe[ao](re+" sheet"+(re>1?"s":"")+" still to write."),{run_again:re?"Run Sail again with no input ("+re+" sheet"+(re>1?"s":"")+" left). If this turn has no script runs left, run it next turn.":null,next_call:null,ship:g[ak],days:J?P:null,day:J?P[J-1]:null,aboard:J?z:null,food:J?V+" -> "+K[cg]:null,water:J?G+" -> "+K[a7]:null,went_without:U[ab]?U:null,low_stock:de[ab]?de:null,crew:ee[ab]?ee:null,step:we,...me&&{lost:me},tell_them:fe[ba](bo)+b.note}}({...e.at_sea,ship:e[aj]},game)
@@ -446,9 +446,9 @@ if(e.on_ship)return await m(game,M,I),d()
 const{stop:T}=await scripts.shop({crew_ship:!0,ship:I[ak]})
 T&&te(T)
 const P=await g(game,M,I[aa]),W=e[cK]?[]:await async function(game,e,t){const n=e=>e?.[ac]||e?.[bn]?.[ac]||(aF==typeof e?.[bn]?e[bn]:""),a=y(e,"Party",bV),r=[]
-for(const{ref:i,fields:o}of y(e,"Split Party")){const e=n(i)||(i?.[ax]?L(i[ax]):""),s=o?.[aG](e=>"Whereabouts & Task"===e[aH])?.[bP]||""
+for(const{ref:i,fields:o}of y(e,"Split Party")){const e=n(i)||(i?.[ax]?j(i[ax]):""),s=o?.[aG](e=>"Whereabouts & Task"===e[aH])?.[bP]||""
 !e||/^with the party/i[cQ](s)||a[aI](e=>{return t=e.ref,a=i,n(t)&&n(a)?n(t)===n(a):!!t?.[ax]&&l(t[ax])===l(a?.[ax])
-var t,a})||await k(game,t,s[aE](aT)[0][aE](bz)[0][cM]())||r[ao]({who:e,name:i[ax]||e})}return r}(game,M,I),B=W.map(e=>e.who),A=(e,t)=>B[ad](e)||B[ad](L(t)),z=function(e,t,n,a){const r=F(e),i=H(r,t)?(r[a$][aG](e=>ar===e[aH])?.[aP]||[])[ah](e=>!a(e.ref?.[ac],e.ref?.[ax])):[],o=new Set(i.map(e=>l(e.ref?.[ax]))),s=e[cs][ah](e=>a6===e[bn]?.[aq]&&!e.out&&cp!==e.side&&cD!==e.hidden?.how&&!a(e[bn][ac],e[ax])),c=new Set(y(e,"Party",bV)[b3](y(e,"Guests aboard")).flatMap(e=>[l(e.ref?.[ax]),e.ref?.[ac]])),d=e=>e[cY]||c.has(l(e[ax]))||c.has(e[bn][ac]),u=s[ah](e=>d(e)&&(n||o.has(l(e[ax]))))
+var t,a})||await k(game,t,s[aE](aT)[0][aE](bz)[0][cM]())||r[ao]({who:e,name:i[ax]||e})}return r}(game,M,I),B=W.map(e=>e.who),A=(e,t)=>B[ad](e)||B[ad](j(t)),z=function(e,t,n,a){const r=F(e),i=H(r,t)?(r[a$][aG](e=>ar===e[aH])?.[aP]||[])[ah](e=>!a(e.ref?.[ac],e.ref?.[ax])):[],o=new Set(i.map(e=>l(e.ref?.[ax]))),s=e[cs][ah](e=>a6===e[bn]?.[aq]&&!e.out&&cp!==e.side&&cD!==e.hidden?.how&&!a(e[bn][ac],e[ax])),c=new Set(y(e,"Party",bV)[b3](y(e,"Guests aboard")).flatMap(e=>[l(e.ref?.[ax]),e.ref?.[ac]])),d=e=>e[cY]||c.has(l(e[ax]))||c.has(e[bn][ac]),u=s[ah](e=>d(e)&&(n||o.has(l(e[ax]))))
 return(u[ab]||i[ab]?u:s[ah](d)).map(e=>({file:e[bn],name:e[ax]}))}(M,I,P,A),K=(I[aW]||[]).flatMap(({character:e,role:t})=>{const n=aF==typeof e?e[aE]("#")[0]:e?.[ac]||e?.slug
 return n&&!A(n,ne(e))?[(bA===t?"!":"")+n]:[]}),V=[...new Set(K[b3](z.map(e=>e[bn][ac]||e[ax]),B.map(e=>"~"+e)))].sort()[ba](bp),G=await async function(game,e,t){if(!t[ab])return{}
 const n=await f(game,e),a={}

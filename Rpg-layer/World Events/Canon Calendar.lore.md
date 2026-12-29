@@ -315,7 +315,7 @@ For Next Canon Event. Starting facts and outcomes for confirmed events only.
   ["[WCR] 917 - Snakeman",917,["Gear Fourth: Snakeman (Luffy)"],false],
   ["[WAN] 955 - Luffy falls",955,["Full-grown (Momonosuke)"],false],
   ["[WAN] 955 - Gear Fifth",955,["Gear Fifth (Luffy)"],false],
-  ["[FI] 851 - The Marines after two years",851,["After the two years (Koby)","After the two years (Helmeppo)","After the two years (Smoker)","After the two years (Lucci)","After the two years (Kaku)"],false],
+  ["[FI] 851 - The Marines after two years",851,["After the two years (Koby)","After the two years (Helmeppo)","After the two years (Smoker)","CP0 agent (Lucci)","CP0 agent (Kaku)","CP0 agent (Fukurou)","CP0 agent (Blueno)","CP0 agent (Kalifa)","CP0 agent (Jabra)","CP0 agent (Kumadori)","CP0 agent (Spandam)"],false],
   ["[FI] 851 - The pirates after two years",851,["Post-Timeskip (Carina)","After the two years (Kuzan)","After the two years (Law)","After the two years (Kid)","After the two years (Drake)"],false],
   ["[FI] 851 - The crew reunites at Sabaody",851,["After the two years (Luffy)","After the two years (Zoro)","After the two years (Nami)","After the two years (Usopp)","After the two years (Sanji)","After the two years (Chopper)","After the two years (Robin)","After the two years (Franky)","After the two years (Brook)","Kung Fu Point (Chopper)"],false]
 ],

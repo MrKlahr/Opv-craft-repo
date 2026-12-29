@@ -68,7 +68,7 @@
     }
   ],
   "image": {
-    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/7710765f-9a4c-4d36-a14d-db2c63a8f4ab",
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/349fc323-0b49-4599-a2d7-dc2940d06150",
     "focalPoint": {
       "x": 0.5,
       "y": 0.058823529411764705
@@ -126,10 +126,74 @@
         "name": "Attack",
         "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/c7425901-8a25-458d-ba9c-36d076e5b118"
       }
-    ],
-    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/80c190e3-648c-492b-9ffb-7b1fefea86d9"
+    ]
   },
   "level": 19,
+  "links": {
+    "key": "mb2ckx.30",
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "charging-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-strikes",
+        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
   "notes": "",
   "valor": 0,
   "voice": "78a495fdbb39",
@@ -238,6 +302,15 @@
     "currency": "Beri"
   },
   "epithet": "Red Flag",
+  "profile": {
+    "origin": "North Blue",
+    "aliases": [
+      "X Drake"
+    ],
+    "heightCm": 233,
+    "weightKg": 120,
+    "birth_year": 1489
+  },
   "sources": [
     {
       "slug": "universal-kit",
@@ -256,6 +329,19 @@
     }
   ],
   "stamina": 182,
+  "equipped": {
+    "worn": {
+      "slug": "beast-pirates-hide-coat",
+      "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "katana",
+      "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null
+  },
   "keywords": [
     "supernova",
     "north-blue",
@@ -264,6 +350,12 @@
     "marines"
   ],
   "npc_type": "normal",
+  "crew_role": [
+    "Captain"
+  ],
+  "info_open": {
+    "forms": true
+  },
   "inventory": [
     {
       "item": {
@@ -282,6 +374,7 @@
       "quantity": 1
     }
   ],
+  "rank_held": "Rear Admiral",
   "situation": "Works up the Grand Line under his own flag, hunting weaker crews for their bounties and supplies, and running his ship in shifts because he still thinks like a naval officer.",
   "appearance": "A tall, lean, muscular man with reddish-brown hair under a plumed hat and a black mask over his eyes, dressed in black leather with armoured gloves that pass his elbows and knee-high boots. Long jaw, hard eyes, an X scar. Hybrid form is a dinosaur's head and jaws on a soldier's frame.",
   "attributes": {
@@ -399,12 +492,14 @@
     "temporary_stamina": 0,
     "last_recovery_scene": ""
   },
+  "threat_rank": "boss",
   "canon_status": "canon",
   "lasting_form": "base",
   "relationships": [
     {
       "bond": "Two of the same generation, not yet in the same room",
       "fear": 0,
+      "name": "Hawkins",
       "trust": 1,
       "person": {
         "slug": "hawkins",
@@ -418,12 +513,12 @@
       ],
       "respect": 2,
       "affection": 0,
-      "obligation": 0,
-      "name": "Hawkins"
+      "obligation": 0
     },
     {
       "bond": "His father",
       "fear": 3,
+      "name": "Diez Barrels",
       "trust": -3,
       "person": {
         "slug": "diez-barrels",
@@ -437,16 +532,37 @@
       ],
       "respect": -3,
       "affection": 1,
-      "obligation": 0,
-      "name": "Diez Barrels"
+      "obligation": 0
     }
   ],
   "speech_manner": "Grim, formal and braced. Speaks like an officer giving a report, weighing each word for what it will cost. No jokes, no small talk; long pauses before he commits. In memories aboard his father’s ship he calls Diez Barrels “Dad.”",
+  "condition_note": "Hard, fit and permanently braced.",
   "primaryFaction": {
     "slug": "sword",
     "referenceId": "019f9f64-e39f-7609-b7ae-16518ace207f",
     "fileTypeSlug": "faction"
   },
+  "source_mastery": [
+    {
+      "tier": 3,
+      "source": {
+        "slug": "ryu-ryu-no-mi-model-allosaurus",
+        "referenceId": "019f9f64-e39f-7609-b7ae-61dc92f8294d",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 19: tier 2), 3 Dec 2026. Raised to 3: own form opens there."
+    },
+    {
+      "tier": 2,
+      "source": {
+        "slug": "armament-haki",
+        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 19: tier 2), 3 Dec 2026."
+    }
+  ],
+  "conversion_notes": "",
   "equipment_effect": {
     "source_key": "019fb390-3eea-7614-a509-5007dc38506b",
     "flaw_grants": [],
@@ -469,127 +585,13 @@
     ],
     "technique_grants": []
   },
-  "temporary_effects": [],
-  "enhancement_source": "equipment",
-  "advancement_history": [],
-  "operationAvailability": "available",
-  "threat_rank": "boss",
   "secondaryFaction": {
     "slug": "beast-pirates",
     "referenceId": "019f9f64-e39f-7609-b7ad-e080455010d6",
     "fileTypeSlug": "faction"
   },
-  "conversion_notes": "",
-  "condition_note": "Hard, fit and permanently braced.",
-  "profile": {
-    "origin": "North Blue",
-    "heightCm": 233,
-    "weightKg": 120,
-    "birth_year": 1489,
-    "aliases": [
-      "X Drake"
-    ]
-  },
-  "equipped": {
-    "weapon": {
-      "slug": "katana",
-      "referenceId": "019f0aef-28cd-793c-b2e9-6c084a97a513",
-      "fileTypeSlug": "equipment"
-    },
-    "offhand": null,
-    "worn": {
-      "slug": "beast-pirates-hide-coat",
-      "referenceId": "019fb390-3eea-7614-a509-5007dc38506b",
-      "fileTypeSlug": "equipment"
-    }
-  },
-  "crew_role": [
-    "Captain"
-  ],
-  "source_mastery": [
-    {
-      "tier": 3,
-      "source": {
-        "slug": "ryu-ryu-no-mi-model-allosaurus",
-        "referenceId": "019f9f64-e39f-7609-b7ae-61dc92f8294d",
-        "fileTypeSlug": "kit"
-      },
-      "milestone_note": "Set by level (level 19: tier 2), 3 Dec 2026. Raised to 3: own form opens there."
-    },
-    {
-      "tier": 2,
-      "source": {
-        "slug": "armament-haki",
-        "referenceId": "019f9f17-07af-757b-9436-659889a23bce",
-        "fileTypeSlug": "kit"
-      },
-      "milestone_note": "Set by level (level 19: tier 2), 3 Dec 2026."
-    }
-  ],
-  "links": {
-    "files": [
-      {
-        "slug": "sea-cursed",
-        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
-        "fileTypeSlug": "valor-flaw"
-      },
-      {
-        "slug": "awakening",
-        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "charging-strikes",
-        "referenceId": "01a232d6-217e-76b7-9b5d-c93bc153d123",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "deeper-power",
-        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "increased-size",
-        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "inner-force",
-        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "practiced-flow",
-        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "practiced-strikes",
-        "referenceId": "01a232d6-217e-76b7-9b5d-e388ac0448b4",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "reaching-strikes",
-        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "style-mastery",
-        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "unmovable",
-        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "world-clock",
-        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
-        "fileTypeSlug": "world-clock"
-      }
-    ],
-    "key": "mb2ckx.30"
-  },
-  "rank_held": "Rear Admiral"
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available"
 }

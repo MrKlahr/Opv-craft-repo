@@ -34,8 +34,32 @@
       "specialization": "Negotiation"
     }
   ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "After the two years",
+      "awakened": false,
+      "form_file": {
+        "slug": "after-the-two-years-smoker",
+        "referenceId": "01a2c102-c533-7087-87ce-9df2b5cdf8c8",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ],
   "image": {
-    "url": "https://media.craftrpgs.com/containers/019f08ef-9232-70ec-a63f-5162580bb444/images/caa27d3d-ac18-475c-a782-8b6764aaa6de",
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/68695822-b10b-47de-ba49-8c56c4a55da5",
     "focalPoint": {
       "x": 0.4852941176470588,
       "y": 0.047058823529411764
@@ -93,10 +117,64 @@
         "name": "Attack",
         "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/bc0816b5-4116-478e-8ef4-f59dbde51cfe"
       }
-    ],
-    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/b00bc9dc-a16a-4bd1-8e20-4f9a6254eb91"
+    ]
   },
   "level": 12,
+  "links": {
+    "key": "16vki7x.26",
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "polearm-wielder",
+        "referenceId": "df35ca3a-de7b-5ef2-8b83-c94b22679d16",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
   "notes": "",
   "valor": 0,
   "voice": "96819d0bd28d",
@@ -207,6 +285,12 @@
     "currency": "Beri"
   },
   "epithet": "White Hunter",
+  "profile": {
+    "origin": "Loguetown — East Blue",
+    "heightCm": 209,
+    "weightKg": 108,
+    "birth_year": 1488
+  },
   "sources": [
     {
       "slug": "universal-kit",
@@ -220,6 +304,18 @@
     }
   ],
   "stamina": 120,
+  "equipped": {
+    "worn": {
+      "slug": "marine-sentry-uniform",
+      "referenceId": "019f0aef-41fb-72b0-bb3d-40870e4b4f6f",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "nanashaku-jitte",
+      "referenceId": "019fb3ad-ad24-76e1-9713-9136b9ff0405",
+      "fileTypeSlug": "equipment"
+    }
+  },
   "keywords": [
     "marine-captain",
     "loguetown",
@@ -228,6 +324,9 @@
     "seastone-wielder"
   ],
   "npc_type": "normal",
+  "info_open": {
+    "forms": true
+  },
   "inventory": [
     {
       "item": {
@@ -246,6 +345,7 @@
       "quantity": 1
     }
   ],
+  "rank_held": "Captain",
   "situation": "Commands the Marine garrison at Loguetown, smoking through paperwork and watching the harbor for sails bound for Reverse Mountain.",
   "appearance": "A tall, powerfully built man with short silver-white hair, a perpetual scowl, and two thick cigars clamped between his teeth at all times. He wears a thick white jacket left open, lined with greenish fur at the neck, wrists and hem and with spare cigars strapped to it, over blue jeans, brown leather gloves and heavy brown boots. His eyes are hard and unblinking, scanning crowds the way a predator scans prey. His lower body can dissolve into white smoke at will. He carries a jutte tipped with Seastone — a Logia user's worst nightmare — on his back.",
   "attributes": {
@@ -323,6 +423,7 @@
       "ultimate_slot": 0
     }
   ],
+  "active_form": "base",
   "description": "The White Hunter. Stationed at Loguetown, Captain Smoker is the last line of defense before the Grand Line — a Marine who hunts pirates not for glory but because it's who he is. His Moku Moku no Mi lets him transform into smoke, making him nearly untouchable against conventional weapons.",
   "factionTies": [
     {
@@ -341,11 +442,14 @@
     "temporary_stamina": 0,
     "last_recovery_scene": ""
   },
+  "threat_rank": "legend",
   "canon_status": "canon",
+  "lasting_form": "base",
   "relationships": [
     {
       "bond": "Academy classmates who took opposite lessons from the Marines — she works the system from the inside, he breaks the furniture, and she has quietly kept him from being court-martialed more than once",
       "fear": 0,
+      "name": "Hina",
       "trust": 4,
       "person": {
         "slug": "hina",
@@ -359,12 +463,12 @@
       ],
       "respect": 4,
       "affection": 3,
-      "obligation": 2,
-      "name": "Hina"
+      "obligation": 2
     },
     {
       "bond": "A captain and the officer who follows him because of what he is, not his rank",
       "fear": 0,
+      "name": "Tashigi",
       "trust": 4,
       "person": {
         "slug": "tashigi",
@@ -378,16 +482,28 @@
       ],
       "respect": 3,
       "affection": 4,
-      "obligation": 4,
-      "name": "Tashigi"
+      "obligation": 4
     }
   ],
   "speech_manner": "Low, gravelly, and perpetually irritated. Speaks in short, clipped sentences — the minimum words required to convey intent. Everything sounds like a threat even when it isn't. Calls people by their epithets with a curled lip. Grinds his cigar between his teeth when angry, which is often. When truly furious, he goes dead silent — the cigar drops, and the smoke rises.",
+  "condition_note": "Cigars, scowl, and a jutte that never leaves his back.",
   "primaryFaction": {
     "slug": "marines",
     "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
     "fileTypeSlug": "faction"
   },
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "moku-moku-no-mi-plume-plume-fruit",
+        "referenceId": "019f9ec3-2370-75c8-a4c4-5fa06f970126",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 12: tier 2), 3 Dec 2026."
+    }
+  ],
+  "conversion_notes": "",
   "equipment_effect": {
     "source_key": "019fb3ad-ad24-76e1-9713-9136b9ff0405",
     "flaw_grants": [],
@@ -428,125 +544,13 @@
     ],
     "technique_grants": []
   },
-  "temporary_effects": [],
-  "enhancement_source": "equipment",
-  "advancement_history": [],
-  "operationAvailability": "available",
-  "threat_rank": "legend",
   "secondaryFaction": {
     "slug": "smokers-pursuit",
     "referenceId": "019f2857-0768-7aa0-b307-b7276a973d75",
     "fileTypeSlug": "faction"
   },
-  "conversion_notes": "",
-  "condition_note": "Cigars, scowl, and a jutte that never leaves his back.",
-  "profile": {
-    "origin": "Loguetown — East Blue",
-    "heightCm": 209,
-    "weightKg": 108,
-    "birth_year": 1488
-  },
-  "equipped": {
-    "weapon": {
-      "slug": "nanashaku-jitte",
-      "referenceId": "019fb3ad-ad24-76e1-9713-9136b9ff0405",
-      "fileTypeSlug": "equipment"
-    },
-    "worn": {
-      "slug": "marine-sentry-uniform",
-      "referenceId": "019f0aef-41fb-72b0-bb3d-40870e4b4f6f",
-      "fileTypeSlug": "equipment"
-    }
-  },
-  "source_mastery": [
-    {
-      "tier": 2,
-      "source": {
-        "slug": "moku-moku-no-mi-plume-plume-fruit",
-        "referenceId": "019f9ec3-2370-75c8-a4c4-5fa06f970126",
-        "fileTypeSlug": "kit"
-      },
-      "milestone_note": "Set by level (level 12: tier 2), 3 Dec 2026."
-    }
-  ],
-  "links": {
-    "files": [
-      {
-        "slug": "sea-cursed",
-        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
-        "fileTypeSlug": "valor-flaw"
-      },
-      {
-        "slug": "awakening",
-        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "deeper-power",
-        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "fly",
-        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "lingering-harm",
-        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "polearm-wielder",
-        "referenceId": "df35ca3a-de7b-5ef2-8b83-c94b22679d16",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "proficiency",
-        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "reaching-strikes",
-        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "unmovable",
-        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "world-clock",
-        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
-        "fileTypeSlug": "world-clock"
-      }
-    ],
-    "key": "16vki7x.26"
-  },
-  "rank_held": "Captain",
-  "forms": [
-    {
-      "key": "base",
-      "kind": "base",
-      "name": "Base form",
-      "trigger": "Their normal self",
-      "awakened": true,
-      "unlock_tier": 1,
-      "unlock_level": 1
-    },
-    {
-      "key": "timeskip",
-      "kind": "era",
-      "name": "After the two years",
-      "awakened": false,
-      "form_file": {
-        "slug": "after-the-two-years-smoker",
-        "referenceId": "01a2c102-c533-7087-87ce-9df2b5cdf8c8",
-        "fileTypeSlug": "form"
-      },
-      "unlock_tier": 1,
-      "unlock_level": 1
-    }
-  ]
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available"
 }

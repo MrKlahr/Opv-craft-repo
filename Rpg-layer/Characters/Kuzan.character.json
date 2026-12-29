@@ -30,8 +30,32 @@
       "specialization": "Naps anywhere — dozes off mid-standoff and has to be woken"
     }
   ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "After the two years",
+      "awakened": false,
+      "form_file": {
+        "slug": "after-the-two-years-kuzan",
+        "referenceId": "01a2c102-c533-7087-87ce-91f982ecf59c",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ],
   "image": {
-    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/9f70d678-1f2a-44fc-af2a-d792088f3a32",
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1ce7a0a1-0f6d-45d2-ba33-780fe7c5a1c6",
     "focalPoint": {
       "x": 0.5,
       "y": 0.1
@@ -89,10 +113,94 @@
         "name": "Attack",
         "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/3bbf96dc-6ca8-4d1a-800a-98b2a8c2ed1e"
       }
-    ],
-    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9fa06f1e-2ad7-44cb-b9b9-09cc69588e36"
+    ]
   },
   "level": 29,
+  "links": {
+    "key": "hbqexv.36",
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "battle-analysis",
+        "referenceId": "f1b9875c-0385-552f-aa40-e19b173db750",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "lingering-harm",
+        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "quick-to-act",
+        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "violent-aura",
+        "referenceId": "078c6a0f-1002-5aa2-9ed1-1d3bf43e99d6",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
   "notes": "",
   "valor": 0,
   "bounty": 0,
@@ -220,6 +328,12 @@
     "currency": "Beri"
   },
   "epithet": "Aokiji (Blue Pheasant)",
+  "profile": {
+    "origin": "South Blue",
+    "heightCm": 298,
+    "weightKg": 110,
+    "birth_year": 1473
+  },
   "sources": [
     {
       "slug": "universal-kit",
@@ -243,6 +357,18 @@
     }
   ],
   "stamina": 298,
+  "equipped": {
+    "worn": {
+      "slug": "scholars-robes",
+      "referenceId": "019fb390-3eeb-77dc-a9af-fa25495be061",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "spear",
+      "referenceId": "019fb3a7-d575-77a2-a0f9-051825ff647d",
+      "fileTypeSlug": "equipment"
+    }
+  },
   "keywords": [
     "marine",
     "admiral",
@@ -273,6 +399,7 @@
       "quantity": 1
     }
   ],
+  "rank_held": "Admiral",
   "situation": "At Marineford between assignments, at his own pace — napping at his desk, riding off on his bicycle when it suits him, and filing reports that say exactly as little as required.",
   "appearance": "An extraordinarily tall, lean man — nearly three meters — with a relaxed, almost sleepy expression that never quite reaches his eyes. Kuzan has black, curly hair cut to chin length that fans out at the tips, tanned skin, and the loose-limbed posture of someone who just woke up from a nap he'd rather resume. He wears a white buttoned vest with a standing collar over a navy-blue shirt, white trousers and a yellow tie; the white Admiral's coat comes out only for formal occasions and war. A sleep mask sits pushed up on his forehead — a joke, or maybe not. His most distinctive feature is the way cold air radiates from him in visible waves, frost forming on surfaces he stands near, his breath misting in even the warmest weather.",
   "attributes": {
@@ -404,11 +531,13 @@
     "temporary_stamina": 0,
     "last_recovery_scene": ""
   },
+  "threat_rank": "legend",
   "canon_status": "canon",
   "relationships": [
     {
       "bond": "Two admirals, entirely comfortable and not close",
       "fear": 0,
+      "name": "Borsalino",
       "trust": 2,
       "person": {
         "slug": "borsalino",
@@ -422,12 +551,12 @@
       ],
       "respect": 2,
       "affection": 1,
-      "obligation": 0,
-      "name": "Borsalino"
+      "obligation": 0
     },
     {
       "bond": "Two admirals whose disagreement is not really about policy",
       "fear": 1,
+      "name": "Sakazuki",
       "trust": 1,
       "person": {
         "slug": "sakazuki",
@@ -441,12 +570,12 @@
       ],
       "respect": 2,
       "affection": -3,
-      "obligation": 0,
-      "name": "Sakazuki"
+      "obligation": 0
     },
     {
       "bond": "A Fleet Admiral and the admiral who does the least possible",
       "fear": 0,
+      "name": "Sengoku",
       "trust": 3,
       "person": {
         "slug": "sengoku",
@@ -460,44 +589,15 @@
       ],
       "respect": 3,
       "affection": 2,
-      "obligation": 2,
-      "name": "Sengoku"
+      "obligation": 2
     }
   ],
   "speech_manner": "Slow, sleepy drawl with long pauses and 'Arara...' when mildly surprised. Rambles, loses his own point and shrugs. Offhand remarks that turn out to be philosophy. Cold and brief only when it is serious.",
+  "condition_note": "Sleepy, loose-limbed, and cold to the touch.",
   "primaryFaction": {
     "slug": "marines",
     "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
     "fileTypeSlug": "faction"
-  },
-  "temporary_effects": [],
-  "advancement_history": [],
-  "operationAvailability": "available",
-  "threat_rank": "legend",
-  "secondaryFaction": {
-    "slug": "blackbeard-pirates",
-    "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
-    "fileTypeSlug": "faction"
-  },
-  "conversion_notes": "",
-  "condition_note": "Sleepy, loose-limbed, and cold to the touch.",
-  "profile": {
-    "origin": "South Blue",
-    "heightCm": 298,
-    "weightKg": 110,
-    "birth_year": 1473
-  },
-  "equipped": {
-    "weapon": {
-      "slug": "spear",
-      "referenceId": "019fb3a7-d575-77a2-a0f9-051825ff647d",
-      "fileTypeSlug": "equipment"
-    },
-    "worn": {
-      "slug": "scholars-robes",
-      "referenceId": "019fb390-3eeb-77dc-a9af-fa25495be061",
-      "fileTypeSlug": "equipment"
-    }
   },
   "source_mastery": [
     {
@@ -528,114 +628,13 @@
       "milestone_note": "Set by level (level 29: tier 3), 3 Dec 2026."
     }
   ],
-  "links": {
-    "files": [
-      {
-        "slug": "sea-cursed",
-        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
-        "fileTypeSlug": "valor-flaw"
-      },
-      {
-        "slug": "awakening",
-        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "battle-analysis",
-        "referenceId": "f1b9875c-0385-552f-aa40-e19b173db750",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "danger-sense",
-        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "deeper-power",
-        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "great-evasion",
-        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "inner-force",
-        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "iron-defense",
-        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "lingering-harm",
-        "referenceId": "01a230cf-1480-7204-a1c9-6d0eb7be4a59",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "physical-attacker",
-        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "quick-to-act",
-        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "reaching-strikes",
-        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "style-mastery",
-        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "unmovable",
-        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "violent-aura",
-        "referenceId": "078c6a0f-1002-5aa2-9ed1-1d3bf43e99d6",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "world-clock",
-        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
-        "fileTypeSlug": "world-clock"
-      }
-    ],
-    "key": "hbqexv.36"
+  "conversion_notes": "",
+  "secondaryFaction": {
+    "slug": "blackbeard-pirates",
+    "referenceId": "019f86d0-c423-7b58-be08-072d1e9fcfe9",
+    "fileTypeSlug": "faction"
   },
-  "rank_held": "Admiral",
-  "forms": [
-    {
-      "key": "base",
-      "kind": "base",
-      "name": "Base form",
-      "trigger": "Their normal self",
-      "awakened": true,
-      "unlock_tier": 1,
-      "unlock_level": 1
-    },
-    {
-      "key": "timeskip",
-      "kind": "era",
-      "name": "After the two years",
-      "awakened": false,
-      "form_file": {
-        "slug": "after-the-two-years-kuzan",
-        "referenceId": "01a2c102-c533-7087-87ce-91f982ecf59c",
-        "fileTypeSlug": "form"
-      },
-      "unlock_tier": 1,
-      "unlock_level": 1
-    }
-  ]
+  "temporary_effects": [],
+  "advancement_history": [],
+  "operationAvailability": "available"
 }

@@ -498,5 +498,29 @@
     ],
     "key": "trfo2o.29"
   },
-  "rank_held": "CP9 Agent"
+  "rank_held": "CP9 Agent",
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "CP0 agent",
+      "awakened": false,
+      "form_file": {
+        "slug": "cp0-agent-kumadori",
+        "referenceId": "01a2c22b-6781-7407-a7df-38b9d70bc9ee",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ]
 }

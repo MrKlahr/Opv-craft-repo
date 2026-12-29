@@ -30,8 +30,45 @@
       "specialization": ""
     }
   ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "cp9",
+      "kind": "era",
+      "name": "CP9 agent",
+      "awakened": false,
+      "form_file": {
+        "slug": "cp9-agent-kalifa",
+        "referenceId": "01a2c11c-dfe7-7661-ac71-2e622e21c52b",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "CP0 agent",
+      "awakened": false,
+      "form_file": {
+        "slug": "cp0-agent-kalifa",
+        "referenceId": "01a2c22b-6781-7407-a7df-35d3f9feb752",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ],
   "image": {
-    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/dc014967-417d-4958-b220-b1a228bb9e9e",
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/f511c58d-8d0a-4a13-b317-fd78c89c0b9c",
     "focalPoint": {
       "x": 0.5,
       "y": 0.1
@@ -89,10 +126,54 @@
         "name": "Attack",
         "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/db388a4f-3cfc-467a-83fe-efbd0ba59bf8"
       }
-    ],
-    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/bb33e5a1-c7a9-446c-90a5-39ad565ec055"
+    ]
   },
   "level": 15,
+  "links": {
+    "key": "zj0xtg.25",
+    "files": [
+      {
+        "slug": "lack-of-control",
+        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
   "notes": "",
   "valor": 0,
   "voice": "f8cf5c2c78d4",
@@ -221,6 +302,12 @@
     "currency": "Beri"
   },
   "epithet": "The Secretary of Death",
+  "profile": {
+    "origin": "Mary Geoise (World Government official's daughter)",
+    "heightCm": 178,
+    "weightKg": 58,
+    "birth_year": 1495
+  },
   "sources": [
     {
       "slug": "universal-kit",
@@ -234,6 +321,18 @@
     }
   ],
   "stamina": 164,
+  "equipped": {
+    "worn": {
+      "slug": "cipher-pol-black-suit",
+      "referenceId": "019fb390-3eea-7614-a509-5b8463337bad",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "small-utility-knife",
+      "referenceId": "019f0850-6f80-7570-8b4f-e5dfe3ca20ce",
+      "fileTypeSlug": "equipment"
+    }
+  },
   "keywords": [
     "cp9",
     "cipher-pol",
@@ -245,6 +344,9 @@
     "galley-la"
   ],
   "npc_type": "normal",
+  "info_open": {
+    "forms": true
+  },
   "inventory": [
     {
       "item": {
@@ -271,6 +373,7 @@
       "quantity": 1
     }
   ],
+  "rank_held": "Iceburg's Secretary",
   "situation": "Undercover in Water 7 as President Iceburg's personal secretary, running the flow of Galley-La's papers and keeping the cell's doorstep swept of anything worth reading.",
   "appearance": "A tall, elegant woman with long, straight blonde hair and striking features. She wears the Galley-La secretary uniform with an air of professional detachment — glasses perched precisely on her nose, posture impeccable, every movement economical and controlled. Her beauty is the first thing people notice and the thing that makes them underestimate her. In combat, she wields soap bubbles with the same precision a surgeon wields a scalpel.",
   "attributes": {
@@ -335,13 +438,68 @@
     "temporary_stamina": 0,
     "last_recovery_scene": ""
   },
+  "threat_rank": "officer",
   "canon_status": "canon",
+  "relationships": [
+    {
+      "bond": "Secretary and the mayor she spies on",
+      "fear": 0,
+      "name": "Iceburg",
+      "trust": 0,
+      "person": {
+        "slug": "iceburg",
+        "referenceId": "019f75dd-c54d-707c-bf51-9ce9d28f885a",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Kalifa runs Iceburg's day perfectly and reads everything on his desk.",
+      "history": [
+        "She has been his secretary for five years on Cipher Pol's orders."
+      ],
+      "respect": 3,
+      "affection": 1,
+      "obligation": 1
+    },
+    {
+      "bond": "Fellow agent and leader of the mission",
+      "fear": 2,
+      "name": "Lucci",
+      "trust": 4,
+      "person": {
+        "slug": "lucci",
+        "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Kalifa takes her lead from Lucci.",
+      "history": [
+        "They have been under cover in Water 7 for five years."
+      ],
+      "respect": 5,
+      "affection": 2,
+      "obligation": 3
+    }
+  ],
   "speech_manner": "Cool, clipped and precise; complete, grammatically impeccable sentences. Never raises her voice, uses no contractions in professional settings, and lets no emotion colour her words. When she says 'I'm going to kill you now,' it sounds like she's scheduling a meeting. Delivers her flat 'That's sexual harassment.' with a disdainful glare. In a family conversation she addresses her father as “Father.”",
+  "condition_note": "Composed and healthy; keeps a secretary's hours and a killer's conditioning.",
   "primaryFaction": {
     "slug": "cipher-pol",
     "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
     "fileTypeSlug": "faction"
   },
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "rokushiki",
+        "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+        "fileTypeSlug": "kit"
+      },
+      "unlocked_day": "1",
+      "milestone_note": "Day 1: full Six Powers user, Geppou included; no Rokuogan in canon."
+    }
+  ],
+  "conversion_notes": "",
   "equipment_effect": {
     "source_key": "019fb390-3eea-7614-a509-5b8463337bad",
     "flaw_grants": [],
@@ -376,148 +534,5 @@
   "temporary_effects": [],
   "enhancement_source": "equipment",
   "advancement_history": [],
-  "operationAvailability": "available",
-  "threat_rank": "officer",
-  "relationships": [
-    {
-      "bond": "Secretary and the mayor she spies on",
-      "fear": 0,
-      "trust": 0,
-      "person": {
-        "slug": "iceburg",
-        "referenceId": "019f75dd-c54d-707c-bf51-9ce9d28f885a",
-        "fileTypeSlug": "character"
-      },
-      "status": "active",
-      "current": "Kalifa runs Iceburg's day perfectly and reads everything on his desk.",
-      "history": [
-        "She has been his secretary for five years on Cipher Pol's orders."
-      ],
-      "respect": 3,
-      "affection": 1,
-      "obligation": 1,
-      "name": "Iceburg"
-    },
-    {
-      "bond": "Fellow agent and leader of the mission",
-      "fear": 2,
-      "trust": 4,
-      "person": {
-        "slug": "lucci",
-        "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
-        "fileTypeSlug": "character"
-      },
-      "status": "active",
-      "current": "Kalifa takes her lead from Lucci.",
-      "history": [
-        "They have been under cover in Water 7 for five years."
-      ],
-      "respect": 5,
-      "affection": 2,
-      "obligation": 3,
-      "name": "Lucci"
-    }
-  ],
-  "conversion_notes": "",
-  "condition_note": "Composed and healthy; keeps a secretary's hours and a killer's conditioning.",
-  "profile": {
-    "origin": "Mary Geoise (World Government official's daughter)",
-    "heightCm": 178,
-    "weightKg": 58,
-    "birth_year": 1495
-  },
-  "equipped": {
-    "weapon": {
-      "slug": "small-utility-knife",
-      "referenceId": "019f0850-6f80-7570-8b4f-e5dfe3ca20ce",
-      "fileTypeSlug": "equipment"
-    },
-    "worn": {
-      "slug": "cipher-pol-black-suit",
-      "referenceId": "019fb390-3eea-7614-a509-5b8463337bad",
-      "fileTypeSlug": "equipment"
-    }
-  },
-  "source_mastery": [
-    {
-      "tier": 2,
-      "source": {
-        "slug": "rokushiki",
-        "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
-        "fileTypeSlug": "kit"
-      },
-      "unlocked_day": "1",
-      "milestone_note": "Day 1: full Six Powers user, Geppou included; no Rokuogan in canon."
-    }
-  ],
-  "links": {
-    "files": [
-      {
-        "slug": "lack-of-control",
-        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
-        "fileTypeSlug": "valor-flaw"
-      },
-      {
-        "slug": "fly",
-        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "inner-force",
-        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "practiced-boosts",
-        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "practiced-flow",
-        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "style-mastery",
-        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "unmovable",
-        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "world-clock",
-        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
-        "fileTypeSlug": "world-clock"
-      }
-    ],
-    "key": "zj0xtg.25"
-  },
-  "rank_held": "Iceburg's Secretary",
-  "forms": [
-    {
-      "key": "base",
-      "kind": "base",
-      "name": "Base form",
-      "trigger": "Their normal self",
-      "awakened": true,
-      "unlock_tier": 1,
-      "unlock_level": 1
-    },
-    {
-      "key": "cp9",
-      "kind": "era",
-      "name": "CP9 agent",
-      "awakened": false,
-      "form_file": {
-        "slug": "cp9-agent-kalifa",
-        "referenceId": "01a2c11c-dfe7-7661-ac71-2e622e21c52b",
-        "fileTypeSlug": "form"
-      },
-      "unlock_tier": 1,
-      "unlock_level": 1
-    }
-  ]
+  "operationAvailability": "available"
 }

@@ -102,6 +102,46 @@
     "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/2608da54-4525-4062-ab21-378539f7a818"
   },
   "level": 2,
+  "links": {
+    "key": "1ei1xo9.17",
+    "files": [
+      {
+        "slug": "crushing-sweep",
+        "referenceId": "019f2704-9c71-7610-8991-86924da5f045",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "funkfreed-elephant-stampede",
+        "referenceId": "01a1f04f-761a-740c-8f30-85629f252ac5",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "power-slam",
+        "referenceId": "019efb90-d912-7c34-997a-fd75c4eac426",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
   "notes": "",
   "valor": 0,
   "voice": "96819d0bd28d",
@@ -174,6 +214,12 @@
     "currency": "Beri"
   },
   "epithet": "The Golden Snail",
+  "profile": {
+    "origin": "World Government (son of Spandine, former Cipher Pol chief)",
+    "heightCm": 182,
+    "weightKg": 80,
+    "birth_year": 1481
+  },
   "sources": [
     {
       "slug": "universal-kit",
@@ -182,6 +228,19 @@
     }
   ],
   "stamina": 48,
+  "equipped": {
+    "worn": {
+      "slug": "cipher-pol-black-suit",
+      "referenceId": "019fb390-3eea-7614-a509-5b8463337bad",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "funkfreed",
+      "referenceId": "54cc3a33-c4ee-5efa-ac8a-45d0ff96535e",
+      "fileTypeSlug": "ego"
+    },
+    "accessories": []
+  },
   "keywords": [
     "cp9",
     "cipher-pol",
@@ -191,6 +250,10 @@
     "coward"
   ],
   "npc_type": "normal",
+  "info_open": {
+    "forms": true,
+    "factions": false
+  },
   "inventory": [
     {
       "item": {
@@ -226,6 +289,7 @@
       "quantity": 1
     }
   ],
+  "rank_held": "CP9 Chief",
   "situation": "Runs CP9 from Enies Lobby, holding the Golden Den Den Mushi and pressing the Five Elders' hunt for the Pluton blueprints.",
   "appearance": "A pale, slim man with a smug, very expressive face and wild, wavy lavender hair to his shoulders, parted in the middle. A brown studded leather mask is strapped across his face, covering the bridge of his nose and the scars on his forehead. He dresses in leather: a black high-collared vest and matching trousers with a studded belt, long brown gloves, and a light gray patterned shirt underneath.",
   "attributes": {
@@ -279,13 +343,75 @@
     "temporary_stamina": 0,
     "last_recovery_scene": ""
   },
+  "threat_rank": "civilian",
   "canon_status": "canon",
+  "relationships": [
+    {
+      "bond": "Chief and the weapon he cannot do without",
+      "fear": 3,
+      "name": "Lucci",
+      "trust": 3,
+      "person": {
+        "slug": "lucci",
+        "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Spandam hides behind Lucci's strength and takes the credit.",
+      "history": [
+        "Lucci leads the Water 7 mission on his orders."
+      ],
+      "respect": 4,
+      "affection": 0,
+      "obligation": 1
+    },
+    {
+      "bond": "The man who scarred his face",
+      "fear": 2,
+      "name": "Franky",
+      "trust": -3,
+      "person": {
+        "slug": "franky",
+        "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
+        "fileTypeSlug": "character"
+      },
+      "status": "hostile",
+      "current": "Spandam believes Cutty Flam died under the sea train and is glad of it.",
+      "history": [
+        "He framed Tom's Workers, and Franky smashed his face in."
+      ],
+      "respect": 1,
+      "affection": -4,
+      "obligation": 0
+    },
+    {
+      "bond": "His father",
+      "fear": 1,
+      "name": "Spandine",
+      "trust": 4,
+      "person": {
+        "slug": "spandine",
+        "referenceId": "01a217e9-a5cb-7333-b2cd-73d9acd49662",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Spandam follows his father's advice and wants his approval.",
+      "history": [
+        "Spandine was chief of CP9 before him."
+      ],
+      "respect": 4,
+      "affection": 3,
+      "obligation": 3
+    }
+  ],
   "speech_manner": "Nasal, smug, and perpetually aggrieved. Speaks as if the world owes him an apology for not recognizing his genius. His voice rises to a petulant whine under stress and drops to a conspiratorial whisper when he thinks he's being clever. He laughs at his own jokes — a sharp, barking 'NYAHAHA!' — and is always the last one to realize he's in over his head. On a private call to Spandine he addresses his father as “Dad.”",
+  "condition_note": "Soft, unscarred, and healthy — he lets others do the bleeding.",
   "primaryFaction": {
     "slug": "cipher-pol",
     "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
     "fileTypeSlug": "faction"
   },
+  "conversion_notes": "",
   "equipment_effect": {
     "source_key": "019fb390-3eea-7614-a509-5b8463337bad",
     "flaw_grants": [],
@@ -321,126 +447,28 @@
   "enhancement_source": "equipment",
   "advancement_history": [],
   "operationAvailability": "available",
-  "threat_rank": "civilian",
-  "relationships": [
+  "forms": [
     {
-      "bond": "Chief and the weapon he cannot do without",
-      "fear": 3,
-      "trust": 3,
-      "person": {
-        "slug": "lucci",
-        "referenceId": "019f3869-df42-7bf0-8f63-8d249f39ba5a",
-        "fileTypeSlug": "character"
-      },
-      "status": "active",
-      "current": "Spandam hides behind Lucci's strength and takes the credit.",
-      "history": [
-        "Lucci leads the Water 7 mission on his orders."
-      ],
-      "respect": 4,
-      "affection": 0,
-      "obligation": 1,
-      "name": "Lucci"
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
     },
     {
-      "bond": "The man who scarred his face",
-      "fear": 2,
-      "trust": -3,
-      "person": {
-        "slug": "franky",
-        "referenceId": "019f75dc-19ce-7c74-ac96-644d5bdc2688",
-        "fileTypeSlug": "character"
+      "key": "timeskip",
+      "kind": "era",
+      "name": "CP0 agent",
+      "awakened": false,
+      "form_file": {
+        "slug": "cp0-agent-spandam",
+        "referenceId": "01a2c21a-fb60-709d-8de6-ba7671b224cc",
+        "fileTypeSlug": "form"
       },
-      "status": "hostile",
-      "current": "Spandam believes Cutty Flam died under the sea train and is glad of it.",
-      "history": [
-        "He framed Tom's Workers, and Franky smashed his face in."
-      ],
-      "respect": 1,
-      "affection": -4,
-      "obligation": 0,
-      "name": "Franky"
-    },
-    {
-      "bond": "His father",
-      "fear": 1,
-      "trust": 4,
-      "person": {
-        "slug": "spandine",
-        "referenceId": "01a217e9-a5cb-7333-b2cd-73d9acd49662",
-        "fileTypeSlug": "character"
-      },
-      "status": "active",
-      "current": "Spandam follows his father's advice and wants his approval.",
-      "history": [
-        "Spandine was chief of CP9 before him."
-      ],
-      "respect": 4,
-      "affection": 3,
-      "obligation": 3,
-      "name": "Spandine"
+      "unlock_tier": 1,
+      "unlock_level": 1
     }
-  ],
-  "conversion_notes": "",
-  "condition_note": "Soft, unscarred, and healthy — he lets others do the bleeding.",
-  "profile": {
-    "origin": "World Government (son of Spandine, former Cipher Pol chief)",
-    "heightCm": 182,
-    "weightKg": 80,
-    "birth_year": 1481
-  },
-  "equipped": {
-    "weapon": {
-      "slug": "funkfreed",
-      "referenceId": "54cc3a33-c4ee-5efa-ac8a-45d0ff96535e",
-      "fileTypeSlug": "ego"
-    },
-    "worn": {
-      "slug": "cipher-pol-black-suit",
-      "referenceId": "019fb390-3eea-7614-a509-5b8463337bad",
-      "fileTypeSlug": "equipment"
-    },
-    "accessories": []
-  },
-  "links": {
-    "files": [
-      {
-        "slug": "crushing-sweep",
-        "referenceId": "019f2704-9c71-7610-8991-86924da5f045",
-        "fileTypeSlug": "technique"
-      },
-      {
-        "slug": "funkfreed-elephant-stampede",
-        "referenceId": "01a1f04f-761a-740c-8f30-85629f252ac5",
-        "fileTypeSlug": "technique"
-      },
-      {
-        "slug": "power-slam",
-        "referenceId": "019efb90-d912-7c34-997a-fd75c4eac426",
-        "fileTypeSlug": "technique"
-      },
-      {
-        "slug": "slash",
-        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
-        "fileTypeSlug": "technique"
-      },
-      {
-        "slug": "iron-defense",
-        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "unmovable",
-        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "world-clock",
-        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
-        "fileTypeSlug": "world-clock"
-      }
-    ],
-    "key": "1ei1xo9.17"
-  },
-  "rank_held": "CP9 Chief"
+  ]
 }

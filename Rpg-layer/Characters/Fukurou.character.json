@@ -522,5 +522,29 @@
     ],
     "key": "1w7llku.32"
   },
-  "rank_held": "CP9 Agent"
+  "rank_held": "CP9 Agent",
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "CP0 agent",
+      "awakened": false,
+      "form_file": {
+        "slug": "cp0-agent-fukurou",
+        "referenceId": "01a2c266-7a51-75da-985b-a449045eaba1",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ]
 }

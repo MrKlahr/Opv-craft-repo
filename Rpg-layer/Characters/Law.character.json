@@ -34,8 +34,32 @@
       "specialization": ""
     }
   ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "After the two years",
+      "awakened": false,
+      "form_file": {
+        "slug": "after-the-two-years-law",
+        "referenceId": "01a2c102-c533-7087-87ce-96184357214f",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ],
   "image": {
-    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/d042304b-eae7-4d34-90f9-566c96615b0e",
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d2504a03-8fbd-41e4-8098-691103456692",
     "focalPoint": {
       "x": 0.5163211559406646,
       "y": 0.26683451846392325
@@ -93,10 +117,139 @@
         "name": "Attack",
         "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/3a263899-a908-443f-ae3e-b3f88b63c4d3"
       }
-    ],
-    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/6ee7456a-d5bf-4b7c-85e5-f9e919c70cde"
+    ]
   },
   "level": 19,
+  "links": {
+    "key": "bel99x.41",
+    "files": [
+      {
+        "slug": "quick-stab",
+        "referenceId": "019f9e10-2b02-7609-850f-d94ace9f42c2",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "slash",
+        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "thrust",
+        "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
+        "fileTypeSlug": "technique"
+      },
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "battle-analysis",
+        "referenceId": "f1b9875c-0385-552f-aa40-e19b173db750",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "danger-sense",
+        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "extended-range",
+        "referenceId": "6e1d7da3-4258-5bf4-aed9-5c19ad02f361",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "final-attack",
+        "referenceId": "79339fb4-39ac-53c1-806f-d46ebed9d8a2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-evasion",
+        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "quick-to-act",
+        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
   "notes": "Possible outcome when this character is available and has the means to act. Resolve opposition and timing in play. World power, Room: One named character is extracted, incapacitated or moved without an alarm being raised. Nobody can explain afterwards how it was done.",
   "valor": 0,
   "voice": "78a495fdbb39",
@@ -229,6 +382,20 @@
     "currency": "Beri"
   },
   "epithet": "The Surgeon of Death",
+  "own_kit": [
+    {
+      "day": "",
+      "key": "clone",
+      "why": "Held before Day 1.",
+      "kind": "skill"
+    },
+    {
+      "day": "",
+      "key": "transposition",
+      "why": "Held before Day 1.",
+      "kind": "skill"
+    }
+  ],
   "profile": {
     "origin": "North Blue — Flevance",
     "aliases": [
@@ -448,6 +615,7 @@
     {
       "bond": "A Warlord and the boy who got out",
       "fear": 2,
+      "name": "Doflamingo",
       "trust": -4,
       "person": {
         "slug": "doflamingo",
@@ -461,12 +629,12 @@
       ],
       "respect": 2,
       "affection": -5,
-      "obligation": 0,
-      "name": "Doflamingo"
+      "obligation": 0
     },
     {
       "bond": "Two rookies of the same generation who have heard of each other",
       "fear": 0,
+      "name": "Kid",
       "trust": 0,
       "person": {
         "slug": "kid",
@@ -480,12 +648,12 @@
       ],
       "respect": 1,
       "affection": 0,
-      "obligation": 0,
-      "name": "Kid"
+      "obligation": 0
     },
     {
       "bond": "Two men who were in the same family and know it",
       "fear": 2,
+      "name": "Vergo",
       "trust": -4,
       "person": {
         "slug": "vergo",
@@ -499,12 +667,12 @@
       ],
       "respect": 2,
       "affection": -4,
-      "obligation": 0,
-      "name": "Vergo"
+      "obligation": 0
     },
     {
       "bond": "The undercover Marine and the dying boy he stole",
       "fear": 0,
+      "name": "Corazon",
       "trust": 5,
       "person": {
         "slug": "corazon",
@@ -518,8 +686,7 @@
       ],
       "respect": 5,
       "affection": 5,
-      "obligation": 5,
-      "name": "Corazon"
+      "obligation": 5
     }
   ],
   "speech_manner": "Flat, dry and sardonic. Explains nothing he does not have to and states alliances as cold arrangements. Adds '-ya' to people's names ('Straw Hat-ya'). Irritation shows first; care shows only in what he does. He calls Rosinante “Cora-san,” his sister “Lami,” his parents “Mom” and “Dad,” and the inventor who sheltered him “Wolf.”",
@@ -529,33 +696,6 @@
     "referenceId": "019f9f64-e39f-7609-b7ad-ecdd8f620bb6",
     "fileTypeSlug": "faction"
   },
-  "conversion_notes": "",
-  "equipment_effect": {
-    "source_key": "019fb390-3eeb-77dc-a9af-ee7dac2b8036",
-    "flaw_grants": [],
-    "source_item": {
-      "slug": "physicians-apron",
-      "referenceId": "019fb390-3eeb-77dc-a9af-ee7dac2b8036",
-      "fileTypeSlug": "equipment"
-    },
-    "minimum_sync": 0,
-    "skill_grants": [
-      {
-        "rank": 1,
-        "skill": {
-          "slug": "proficiency",
-          "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
-          "fileTypeSlug": "valor-skill"
-        },
-        "specialization": "Healing"
-      }
-    ],
-    "technique_grants": []
-  },
-  "temporary_effects": [],
-  "enhancement_source": "equipment",
-  "advancement_history": [],
-  "operationAvailability": "available",
   "source_mastery": [
     {
       "tier": 2,
@@ -594,172 +734,31 @@
       "milestone_note": "Set by level (level 19: tier 2), 3 Dec 2026."
     }
   ],
-  "own_kit": [
-    {
-      "kind": "skill",
-      "key": "clone",
-      "why": "Held before Day 1.",
-      "day": ""
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eeb-77dc-a9af-ee7dac2b8036",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "physicians-apron",
+      "referenceId": "019fb390-3eeb-77dc-a9af-ee7dac2b8036",
+      "fileTypeSlug": "equipment"
     },
-    {
-      "kind": "skill",
-      "key": "transposition",
-      "why": "Held before Day 1.",
-      "day": ""
-    }
-  ],
-  "links": {
-    "files": [
+    "minimum_sync": 0,
+    "skill_grants": [
       {
-        "slug": "quick-stab",
-        "referenceId": "019f9e10-2b02-7609-850f-d94ace9f42c2",
-        "fileTypeSlug": "technique"
-      },
-      {
-        "slug": "slash",
-        "referenceId": "019f9e10-2b02-7609-850f-e41419ead348",
-        "fileTypeSlug": "technique"
-      },
-      {
-        "slug": "thrust",
-        "referenceId": "019f9e10-2b02-7609-850f-f71e02a6162e",
-        "fileTypeSlug": "technique"
-      },
-      {
-        "slug": "form-restriction",
-        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
-        "fileTypeSlug": "valor-flaw"
-      },
-      {
-        "slug": "sea-cursed",
-        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
-        "fileTypeSlug": "valor-flaw"
-      },
-      {
-        "slug": "awakening",
-        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "battle-analysis",
-        "referenceId": "f1b9875c-0385-552f-aa40-e19b173db750",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "counterattack",
-        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "danger-sense",
-        "referenceId": "fb4b5f03-49f5-5e4c-a46a-feaaaa539906",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "deeper-power",
-        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "extended-range",
-        "referenceId": "6e1d7da3-4258-5bf4-aed9-5c19ad02f361",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "final-attack",
-        "referenceId": "79339fb4-39ac-53c1-806f-d46ebed9d8a2",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "great-accuracy",
-        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "great-evasion",
-        "referenceId": "32eeed3e-bbb5-54e5-bcd4-8c11a6d106ec",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "inner-force",
-        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "iron-defense",
-        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "physical-attacker",
-        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "practiced-flow",
-        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "quick-to-act",
-        "referenceId": "a554c3a2-6433-54db-8d1f-9eeef9266df3",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "reaching-strikes",
-        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "spreading-strikes",
-        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "style-mastery",
-        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "sweeping-strikes",
-        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "unmovable",
-        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "world-clock",
-        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
-        "fileTypeSlug": "world-clock"
+        "rank": 1,
+        "skill": {
+          "slug": "proficiency",
+          "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": "Healing"
       }
     ],
-    "key": "bel99x.41"
+    "technique_grants": []
   },
-  "forms": [
-    {
-      "key": "base",
-      "kind": "base",
-      "name": "Base form",
-      "trigger": "Their normal self",
-      "awakened": true,
-      "unlock_tier": 1,
-      "unlock_level": 1
-    },
-    {
-      "key": "timeskip",
-      "kind": "era",
-      "name": "After the two years",
-      "awakened": false,
-      "form_file": {
-        "slug": "after-the-two-years-law",
-        "referenceId": "01a2c102-c533-7087-87ce-96184357214f",
-        "fileTypeSlug": "form"
-      },
-      "unlock_tier": 1,
-      "unlock_level": 1
-    }
-  ]
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available"
 }

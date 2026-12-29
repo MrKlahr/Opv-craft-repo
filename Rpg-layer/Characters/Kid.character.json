@@ -43,8 +43,32 @@
       "specialization": ""
     }
   ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "After the two years",
+      "awakened": false,
+      "form_file": {
+        "slug": "after-the-two-years-kid",
+        "referenceId": "01a2c102-c533-7087-87ce-8dc2975d1541",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ],
   "image": {
-    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/47be51bc-c884-4837-b6c2-7921c6e421bb",
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c588e2d2-4e91-4283-ba2f-5ff6251d26d4",
     "focalPoint": {
       "x": 0.36665798586808845,
       "y": 0.16705907174887247
@@ -102,10 +126,89 @@
         "name": "Attack",
         "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/97e863a8-78a9-430c-bde3-843d4fe5e09c"
       }
-    ],
-    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d9a209da-d2ff-4fea-b483-7438f229f94a"
+    ]
   },
   "level": 19,
+  "links": {
+    "key": "1riy8lq.36",
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "conquerors-pressure",
+        "referenceId": "01a2323e-aa89-71e8-8e76-1aef13d0fe6b",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "flunky-domination",
+        "referenceId": "b89cf7e6-3581-59c6-bf15-2ca0eb736030",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "increased-size",
+        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "physical-attacker",
+        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "surrogate-body",
+        "referenceId": "01a1a868-28e3-7ee8-860b-9318de4f144d",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
   "notes": "",
   "valor": 0,
   "voice": "78a495fdbb39",
@@ -231,6 +334,23 @@
     "currency": "Beri"
   },
   "epithet": "Captain Kid",
+  "own_kit": [
+    {
+      "day": "",
+      "key": "lightning",
+      "why": "Held before Day 1.",
+      "kind": "element"
+    }
+  ],
+  "profile": {
+    "origin": "South Blue",
+    "aliases": [
+      "Eustass Kid"
+    ],
+    "heightCm": 205,
+    "weightKg": 105,
+    "birth_year": 1499
+  },
   "sources": [
     {
       "slug": "universal-kit",
@@ -254,6 +374,14 @@
     }
   ],
   "stamina": 182,
+  "equipped": {
+    "worn": {
+      "slug": "pirate-captains-coat",
+      "referenceId": "019fb390-3eeb-77dc-a9af-f1877568e91b",
+      "fileTypeSlug": "equipment"
+    },
+    "offhand": null
+  },
   "keywords": [
     "pirate",
     "south-blue",
@@ -262,6 +390,9 @@
     "kid-pirates"
   ],
   "npc_type": "normal",
+  "crew_role": [
+    "Captain"
+  ],
   "inventory": [
     {
       "item": {
@@ -394,11 +525,13 @@
     "temporary_stamina": 0,
     "last_recovery_scene": ""
   },
+  "threat_rank": "boss",
   "canon_status": "canon",
   "relationships": [
     {
       "bond": "A captain and the friend who was there before the crew",
       "fear": 0,
+      "name": "Killer",
       "trust": 5,
       "person": {
         "slug": "killer",
@@ -412,12 +545,12 @@
       ],
       "respect": 4,
       "affection": 4,
-      "obligation": 3,
-      "name": "Killer"
+      "obligation": 3
     },
     {
       "bond": "Two rookies of the same generation who have heard of each other",
       "fear": 0,
+      "name": "Law",
       "trust": -1,
       "person": {
         "slug": "law",
@@ -431,65 +564,16 @@
       ],
       "respect": 1,
       "affection": -2,
-      "obligation": 0,
-      "name": "Law"
+      "obligation": 0
     }
   ],
   "speech_manner": "Roars more than speaks. Insults first, greets never, and laughs hardest when he is furious.",
+  "condition_note": "Healthy, loud, both arms intact and aching for the sea.",
   "primaryFaction": {
     "slug": "kid-pirates",
     "referenceId": "019f9f64-e39f-7609-b7ad-f1fee7d251f7",
     "fileTypeSlug": "faction"
   },
-  "equipment_effect": {
-    "source_key": "019fb390-3eeb-77dc-a9af-f1877568e91b",
-    "flaw_grants": [],
-    "source_item": {
-      "slug": "pirate-captains-coat",
-      "referenceId": "019fb390-3eeb-77dc-a9af-f1877568e91b",
-      "fileTypeSlug": "equipment"
-    },
-    "minimum_sync": 0,
-    "skill_grants": [
-      {
-        "rank": 1,
-        "skill": {
-          "slug": "iron-defense",
-          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
-          "fileTypeSlug": "valor-skill"
-        },
-        "specialization": ""
-      }
-    ],
-    "technique_grants": []
-  },
-  "temporary_effects": [],
-  "enhancement_source": "equipment",
-  "advancement_history": [],
-  "operationAvailability": "available",
-  "threat_rank": "boss",
-  "conversion_notes": "",
-  "condition_note": "Healthy, loud, both arms intact and aching for the sea.",
-  "profile": {
-    "origin": "South Blue",
-    "heightCm": 205,
-    "weightKg": 105,
-    "birth_year": 1499,
-    "aliases": [
-      "Eustass Kid"
-    ]
-  },
-  "equipped": {
-    "offhand": null,
-    "worn": {
-      "slug": "pirate-captains-coat",
-      "referenceId": "019fb390-3eeb-77dc-a9af-f1877568e91b",
-      "fileTypeSlug": "equipment"
-    }
-  },
-  "crew_role": [
-    "Captain"
-  ],
   "source_mastery": [
     {
       "tier": 2,
@@ -519,116 +603,31 @@
       "milestone_note": "Set by level (level 19: tier 2), 3 Dec 2026."
     }
   ],
-  "own_kit": [
-    {
-      "kind": "element",
-      "key": "lightning",
-      "why": "Held before Day 1.",
-      "day": ""
-    }
-  ],
-  "links": {
-    "files": [
+  "conversion_notes": "",
+  "equipment_effect": {
+    "source_key": "019fb390-3eeb-77dc-a9af-f1877568e91b",
+    "flaw_grants": [],
+    "source_item": {
+      "slug": "pirate-captains-coat",
+      "referenceId": "019fb390-3eeb-77dc-a9af-f1877568e91b",
+      "fileTypeSlug": "equipment"
+    },
+    "minimum_sync": 0,
+    "skill_grants": [
       {
-        "slug": "sea-cursed",
-        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
-        "fileTypeSlug": "valor-flaw"
-      },
-      {
-        "slug": "awakening",
-        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "conquerors-pressure",
-        "referenceId": "01a2323e-aa89-71e8-8e76-1aef13d0fe6b",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "deeper-power",
-        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "flunky-domination",
-        "referenceId": "b89cf7e6-3581-59c6-bf15-2ca0eb736030",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "increased-size",
-        "referenceId": "90782baa-6544-5a36-9bfd-d0d40a0abcdf",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "inner-force",
-        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "iron-defense",
-        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "physical-attacker",
-        "referenceId": "243e35ed-9172-500d-9c8f-a6aed72a68ea",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "reaching-strikes",
-        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "spreading-strikes",
-        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "style-mastery",
-        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "surrogate-body",
-        "referenceId": "01a1a868-28e3-7ee8-860b-9318de4f144d",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "unmovable",
-        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "world-clock",
-        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
-        "fileTypeSlug": "world-clock"
+        "rank": 1,
+        "skill": {
+          "slug": "iron-defense",
+          "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+          "fileTypeSlug": "valor-skill"
+        },
+        "specialization": ""
       }
     ],
-    "key": "1riy8lq.36"
+    "technique_grants": []
   },
-  "forms": [
-    {
-      "key": "base",
-      "kind": "base",
-      "name": "Base form",
-      "trigger": "Their normal self",
-      "awakened": true,
-      "unlock_tier": 1,
-      "unlock_level": 1
-    },
-    {
-      "key": "timeskip",
-      "kind": "era",
-      "name": "After the two years",
-      "awakened": false,
-      "form_file": {
-        "slug": "after-the-two-years-kid",
-        "referenceId": "01a2c102-c533-7087-87ce-8dc2975d1541",
-        "fileTypeSlug": "form"
-      },
-      "unlock_tier": 1,
-      "unlock_level": 1
-    }
-  ]
+  "temporary_effects": [],
+  "enhancement_source": "equipment",
+  "advancement_history": [],
+  "operationAvailability": "available"
 }

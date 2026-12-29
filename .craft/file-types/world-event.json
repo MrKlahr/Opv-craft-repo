@@ -4,7 +4,7 @@
   "name": "World Event",
   "contentType": "json",
   "designation": null,
-  "schemaHash": "bdd0ee6e-8239-1f8c-637f-62435e742d2f",
+  "schemaHash": "cea37406-456b-8b0a-b141-08fa550d2429",
   "schema": {
     "type": "object",
     "required": [
@@ -358,7 +358,7 @@
       "predecessor": {
         "type": "string",
         "title": "Predecessor",
-        "description": "Canon: the previous event in this saga. Eligibility requires predecessor status in resolved | diverged | cancelled. Null = saga opener.",
+        "description": "Canon: the event before this one, to show the order. No rule reads it: Next Canon Event goes by canon day. Empty: nothing in canon leads up to it.",
         "referencedFileTypeSlug": "world-event"
       },
       "recur_month": {

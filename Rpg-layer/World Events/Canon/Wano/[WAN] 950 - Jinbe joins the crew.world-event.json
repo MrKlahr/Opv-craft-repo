@@ -1,0 +1,98 @@
+{
+  "$craft": {
+    "referenceId": "01a2c0a2-806c-74c0-a7f3-e5d25b237569"
+  },
+  "name": "[WAN] 950 - Jinbe joins the crew",
+  "saga": "wano",
+  "status": "scheduled",
+  "effects": [],
+  "subject": {
+    "slug": "jinbe",
+    "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+    "fileTypeSlug": "character"
+  },
+  "location": {
+    "slug": "onigashima",
+    "referenceId": "019f9f33-74bd-72f8-a9e7-eea0dfaa79f1",
+    "fileTypeSlug": "location"
+  },
+  "authority": "canon",
+  "start_day": 950,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Jinbe, the Knight of the Sea, arrives during the raid on Onigashima and takes his place as the Straw Hats' helmsman.",
+  "predecessor": {
+    "slug": "wan-950-the-raid-on-onigashima",
+    "referenceId": "019f8b7d-13c7-72a0-b8f5-363591a22396",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Jinbe, the Knight of the Sea, arrives during the raid on Onigashima and takes his place as the Straw Hats' helmsman.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 950,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Jinbe, the Knight of the Sea, arrives during the raid on Onigashima and takes his place as the Straw Hats' helmsman.",
+  "world_changes": [
+    {
+      "change": "joins_faction",
+      "character": {
+        "slug": "jinbe",
+        "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+        "fileTypeSlug": "character"
+      },
+      "faction": {
+        "slug": "straw-hat-pirates",
+        "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+        "fileTypeSlug": "faction"
+      },
+      "primary": true
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "jinbe",
+        "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+        "fileTypeSlug": "character"
+      },
+      "to": "crew"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "wan-950-the-raid-on-onigashima",
+      "referenceId": "019f8b7d-13c7-72a0-b8f5-363591a22396",
+      "fileTypeSlug": "world-event"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "jinbe",
+      "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "straw-hat-pirates",
+      "referenceId": "019f1534-0bd1-75e0-acef-dfdf49687b0c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "jinbe",
+      "referenceId": "019f387c-6ca2-70d4-862f-071aa2250c43",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "luffy",
+      "referenceId": "019ef3d8-4ee8-714c-b989-cd501bd6e40f",
+      "fileTypeSlug": "character"
+    }
+  ]
+}

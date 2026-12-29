@@ -21,6 +21,30 @@
       "specialization": "Must blurt out secrets and gossip (Chapapa)"
     }
   ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "CP0 agent",
+      "awakened": false,
+      "form_file": {
+        "slug": "cp0-agent-fukurou",
+        "referenceId": "01a2c266-7a51-75da-985b-a449045eaba1",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ],
   "image": {
     "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/1a04fe18-dcd0-42d1-a0cf-64ed3c4a22fb",
     "focalPoint": {
@@ -84,6 +108,51 @@
     "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/db3c4665-83bf-491d-9123-b47faf2aa917"
   },
   "level": 15,
+  "links": {
+    "key": "1w7llku.32",
+    "files": [
+      {
+        "slug": "lack-of-control",
+        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
   "notes": "",
   "valor": 0,
   "voice": "96819d0bd28d",
@@ -212,6 +281,26 @@
     "currency": "Beri"
   },
   "epithet": "The Silent Shriek",
+  "own_kit": [
+    {
+      "day": "",
+      "key": "wind",
+      "why": "Held before Day 1.",
+      "kind": "element"
+    },
+    {
+      "day": "",
+      "key": "shadow-meld",
+      "why": "Held before Day 1.",
+      "kind": "skill"
+    }
+  ],
+  "profile": {
+    "origin": "Unknown (Cipher Pol recruit)",
+    "heightCm": 210,
+    "weightKg": 140,
+    "birth_year": 1491
+  },
   "sources": [
     {
       "slug": "universal-kit",
@@ -225,6 +314,18 @@
     }
   ],
   "stamina": 120,
+  "equipped": {
+    "worn": {
+      "slug": "cipher-pol-black-suit",
+      "referenceId": "019fb390-3eea-7614-a509-5b8463337bad",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "small-utility-knife",
+      "referenceId": "019f0850-6f80-7570-8b4f-e5dfe3ca20ce",
+      "fileTypeSlug": "equipment"
+    }
+  },
   "keywords": [
     "cp9",
     "cipher-pol",
@@ -234,6 +335,9 @@
     "owl"
   ],
   "npc_type": "normal",
+  "info_open": {
+    "forms": false
+  },
   "inventory": [
     {
       "item": {
@@ -260,6 +364,7 @@
       "quantity": 1
     }
   ],
+  "rank_held": "CP9 Agent",
   "situation": "Runs cover assignments out of the CP9 quarters on Enies Lobby, chattering through briefings that are half noise and half trap.",
   "appearance": "A big, round, oddly shaped man with a yellow zipper across his mouth, which he must unzip to speak. He has neatly groomed green hair, purple dimples on his cheeks and a few strands of hair on his chin, and wears black formal wear with red wristbands.",
   "attributes": {
@@ -367,13 +472,49 @@
     "temporary_stamina": 0,
     "last_recovery_scene": ""
   },
+  "threat_rank": "officer",
   "canon_status": "canon",
+  "relationships": [
+    {
+      "bond": "Agent and chief",
+      "fear": 0,
+      "name": "Spandam",
+      "trust": 3,
+      "person": {
+        "slug": "spandam",
+        "referenceId": "019f386c-245b-7f48-89a5-557fa8a83f8d",
+        "fileTypeSlug": "character"
+      },
+      "status": "active",
+      "current": "Fukurou serves Spandam and cannot keep his secrets.",
+      "history": [
+        "He is stationed at Enies Lobby."
+      ],
+      "respect": 2,
+      "affection": 1,
+      "obligation": 2
+    }
+  ],
   "speech_manner": "Loud, fast, and perpetually chatty. His mouth never closes, so his words tumble out in a constant stream — gossip, observations, secrets, nonsense. His voice is surprisingly high for a man his size, and he punctuates sentences with \"chapapa!\" — a verbal tic that makes him seem even more foolish. He is not.",
+  "condition_note": "Round, sturdy and endlessly talkative.",
   "primaryFaction": {
     "slug": "cipher-pol",
     "referenceId": "019f3857-5859-7624-baf7-e05a7dfd5725",
     "fileTypeSlug": "faction"
   },
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "rokushiki",
+        "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
+        "fileTypeSlug": "kit"
+      },
+      "unlocked_day": "1",
+      "milestone_note": "Day 1: full Six Powers user, Geppou included; no Rokuogan in canon."
+    }
+  ],
+  "conversion_notes": "",
   "equipment_effect": {
     "source_key": "019fb390-3eea-7614-a509-5b8463337bad",
     "flaw_grants": [],
@@ -408,143 +549,5 @@
   "temporary_effects": [],
   "enhancement_source": "equipment",
   "advancement_history": [],
-  "operationAvailability": "available",
-  "threat_rank": "officer",
-  "relationships": [
-    {
-      "bond": "Agent and chief",
-      "fear": 0,
-      "trust": 3,
-      "person": {
-        "slug": "spandam",
-        "referenceId": "019f386c-245b-7f48-89a5-557fa8a83f8d",
-        "fileTypeSlug": "character"
-      },
-      "status": "active",
-      "current": "Fukurou serves Spandam and cannot keep his secrets.",
-      "history": [
-        "He is stationed at Enies Lobby."
-      ],
-      "respect": 2,
-      "affection": 1,
-      "obligation": 2,
-      "name": "Spandam"
-    }
-  ],
-  "conversion_notes": "",
-  "condition_note": "Round, sturdy and endlessly talkative.",
-  "profile": {
-    "origin": "Unknown (Cipher Pol recruit)",
-    "heightCm": 210,
-    "weightKg": 140,
-    "birth_year": 1491
-  },
-  "equipped": {
-    "weapon": {
-      "slug": "small-utility-knife",
-      "referenceId": "019f0850-6f80-7570-8b4f-e5dfe3ca20ce",
-      "fileTypeSlug": "equipment"
-    },
-    "worn": {
-      "slug": "cipher-pol-black-suit",
-      "referenceId": "019fb390-3eea-7614-a509-5b8463337bad",
-      "fileTypeSlug": "equipment"
-    }
-  },
-  "source_mastery": [
-    {
-      "tier": 2,
-      "source": {
-        "slug": "rokushiki",
-        "referenceId": "019f9ec7-927a-74fc-937b-4516417cb9ec",
-        "fileTypeSlug": "kit"
-      },
-      "unlocked_day": "1",
-      "milestone_note": "Day 1: full Six Powers user, Geppou included; no Rokuogan in canon."
-    }
-  ],
-  "own_kit": [
-    {
-      "kind": "element",
-      "key": "wind",
-      "why": "Held before Day 1.",
-      "day": ""
-    },
-    {
-      "kind": "skill",
-      "key": "shadow-meld",
-      "why": "Held before Day 1.",
-      "day": ""
-    }
-  ],
-  "links": {
-    "files": [
-      {
-        "slug": "lack-of-control",
-        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
-        "fileTypeSlug": "valor-flaw"
-      },
-      {
-        "slug": "fly",
-        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "inner-force",
-        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "practiced-boosts",
-        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "practiced-flow",
-        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "style-mastery",
-        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "unmovable",
-        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "world-clock",
-        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
-        "fileTypeSlug": "world-clock"
-      }
-    ],
-    "key": "1w7llku.32"
-  },
-  "rank_held": "CP9 Agent",
-  "forms": [
-    {
-      "key": "base",
-      "kind": "base",
-      "name": "Base form",
-      "trigger": "Their normal self",
-      "awakened": true,
-      "unlock_tier": 1,
-      "unlock_level": 1
-    },
-    {
-      "key": "timeskip",
-      "kind": "era",
-      "name": "CP0 agent",
-      "awakened": false,
-      "form_file": {
-        "slug": "cp0-agent-fukurou",
-        "referenceId": "01a2c266-7a51-75da-985b-a449045eaba1",
-        "fileTypeSlug": "form"
-      },
-      "unlock_tier": 1,
-      "unlock_level": 1
-    }
-  ]
+  "operationAvailability": "available"
 }

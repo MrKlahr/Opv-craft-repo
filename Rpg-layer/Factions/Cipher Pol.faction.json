@@ -172,6 +172,24 @@
         "referenceId": "01a22d42-e47a-764c-a877-33c679dd5217",
         "fileTypeSlug": "character"
       }
+    },
+    {
+      "member": {
+        "slug": "gismonda",
+        "referenceId": "01a232b0-c399-717d-b021-e890fed75eb2",
+        "fileTypeSlug": "npc"
+      },
+      "status": "",
+      "codename": ""
+    },
+    {
+      "member": {
+        "slug": "jabari",
+        "referenceId": "01a232b0-c399-717d-b021-f38a9f7fa4ba",
+        "fileTypeSlug": "npc"
+      },
+      "status": "",
+      "codename": ""
     }
   ],
   "status": "active",
@@ -202,16 +220,6 @@
     {
       "slug": "cipher-pol-informant",
       "referenceId": "019fae9e-2dc2-7676-be7e-3e5310c0fd63",
-      "fileTypeSlug": "monster"
-    },
-    {
-      "slug": "gismonda",
-      "referenceId": "01a232b0-c399-717d-b021-94321025e46c",
-      "fileTypeSlug": "monster"
-    },
-    {
-      "slug": "jabari",
-      "referenceId": "01a232b0-c399-717d-b021-a3fd8ddcdd35",
       "fileTypeSlug": "monster"
     }
   ],
@@ -357,70 +365,70 @@
   "currentGoals": [],
   "threat_level": "Critical",
   "whatTheyKnow": "",
-  "authoring_notes": "",
-  "outsider_posture": "Unknown outsiders are ignored, observed, recruited, manipulated, or removed according to the mission. Cipher Pol awareness is compartmentalised; one unit's knowledge does not automatically become organisation-wide knowledge unless it is reported through the chain.",
-  "publicReputation": "Cipher Pol does not officially exist. Among the highest echelons of the World Government, they are whispered about — the hands that do what the Marines cannot. To the world at large, they are invisible. Those rare individuals who have encountered them and survived describe quiet, well-dressed people who move like they already know how the conversation ends.",
-  "posture_to_player": "Hostile — but Cipher Pol proper does not yet know the Straw Hats exist as a threat. CP5's interest is specific to the Oni bloodline. CP0 may become involved if the Straw Hats' actions escalate beyond what CP5 can contain.",
-  "formation_condition": "",
-  "leadershipStructure": "The Chief of Cipher Pol oversees all operations from beneath Enies Lobby, reporting directly to the Five Elders. Each numbered unit has its own Director. CP0 operates outside the numbered hierarchy entirely — its agents take orders only from the Elders and the Celestial Dragons themselves.",
   "resource_beri": 400000000,
   "resource_stash": [
     {
       "item": {
+        "slug": "cipher-pol-black-suit",
         "referenceId": "019fb390-3eea-7614-a509-5b8463337bad",
-        "fileTypeSlug": "equipment",
-        "slug": "cipher-pol-black-suit"
+        "fileTypeSlug": "equipment"
       },
       "quantity": 10
     },
     {
       "item": {
+        "slug": "black-den-den-mushi",
         "referenceId": "01a19e28-b333-72cc-9954-a3ce02283054",
-        "fileTypeSlug": "equipment",
-        "slug": "black-den-den-mushi"
+        "fileTypeSlug": "equipment"
       },
       "quantity": 3
     },
     {
       "item": {
+        "slug": "white-den-den-mushi",
         "referenceId": "01a19e28-b2f8-74c0-8430-f34beb5f4b2e",
-        "fileTypeSlug": "equipment",
-        "slug": "white-den-den-mushi"
+        "fileTypeSlug": "equipment"
       },
       "quantity": 2
     },
     {
       "item": {
+        "slug": "seastone-handcuffs",
         "referenceId": "01a19e29-7fbf-7148-9efc-0678ab8a235c",
-        "fileTypeSlug": "equipment",
-        "slug": "seastone-handcuffs"
+        "fileTypeSlug": "equipment"
       },
       "quantity": 4
     },
     {
       "item": {
+        "slug": "flintlock-pistol",
         "referenceId": "019f0e41-c305-7454-9e30-fd84789e545f",
-        "fileTypeSlug": "equipment",
-        "slug": "flintlock-pistol"
+        "fileTypeSlug": "equipment"
       },
       "quantity": 6
     }
   ],
+  "authoring_notes": "",
+  "treasury_closed": true,
+  "outsider_posture": "Unknown outsiders are ignored, observed, recruited, manipulated, or removed according to the mission. Cipher Pol awareness is compartmentalised; one unit's knowledge does not automatically become organisation-wide knowledge unless it is reported through the chain.",
+  "publicReputation": "Cipher Pol does not officially exist. Among the highest echelons of the World Government, they are whispered about — the hands that do what the Marines cannot. To the world at large, they are invisible. Those rare individuals who have encountered them and survived describe quiet, well-dressed people who move like they already know how the conversation ends.",
+  "posture_to_player": "Hostile — but Cipher Pol proper does not yet know the Straw Hats exist as a threat. CP5's interest is specific to the Oni bloodline. CP0 may become involved if the Straw Hats' actions escalate beyond what CP5 can contain.",
+  "formation_condition": "",
+  "leadershipStructure": "The Chief of Cipher Pol oversees all operations from beneath Enies Lobby, reporting directly to the Five Elders. Each numbered unit has its own Director. CP0 operates outside the numbered hierarchy entirely — its agents take orders only from the Elders and the Celestial Dragons themselves.",
   "resource_devil_fruits": [
     {
       "id": "DF-1",
       "name": "A banana-shaped swirled fruit (DF-1)",
-      "fruit_type": "zoan",
       "found_at": "Enies Lobby, Spandam's office",
-      "found_day": null
+      "found_day": null,
+      "fruit_type": "zoan"
     },
     {
       "id": "DF-2",
       "name": "A round swirled fruit, pale as soap (DF-2)",
-      "fruit_type": "paramecia",
       "found_at": "Enies Lobby, Spandam's office",
-      "found_day": null
+      "found_day": null,
+      "fruit_type": "paramecia"
     }
-  ],
-  "treasury_closed": true
+  ]
 }

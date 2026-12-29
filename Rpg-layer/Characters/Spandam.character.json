@@ -39,6 +39,30 @@
       "specialization": ""
     }
   ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "CP0 agent",
+      "awakened": false,
+      "form_file": {
+        "slug": "cp0-agent-spandam",
+        "referenceId": "01a2c21a-fb60-709d-8de6-ba7671b224cc",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ],
   "image": {
     "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/01239594-d21d-4644-b9be-2fc346241d33",
     "focalPoint": {
@@ -251,7 +275,7 @@
   ],
   "npc_type": "normal",
   "info_open": {
-    "forms": true,
+    "forms": false,
     "factions": false
   },
   "inventory": [
@@ -446,29 +470,5 @@
   "temporary_effects": [],
   "enhancement_source": "equipment",
   "advancement_history": [],
-  "operationAvailability": "available",
-  "forms": [
-    {
-      "key": "base",
-      "kind": "base",
-      "name": "Base form",
-      "trigger": "Their normal self",
-      "awakened": true,
-      "unlock_tier": 1,
-      "unlock_level": 1
-    },
-    {
-      "key": "timeskip",
-      "kind": "era",
-      "name": "CP0 agent",
-      "awakened": false,
-      "form_file": {
-        "slug": "cp0-agent-spandam",
-        "referenceId": "01a2c21a-fb60-709d-8de6-ba7671b224cc",
-        "fileTypeSlug": "form"
-      },
-      "unlock_tier": 1,
-      "unlock_level": 1
-    }
-  ]
+  "operationAvailability": "available"
 }

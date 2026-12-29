@@ -30,6 +30,30 @@
       "specialization": "Stealth"
     }
   ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "CP0 agent",
+      "awakened": false,
+      "form_file": {
+        "slug": "cp0-agent-kumadori",
+        "referenceId": "01a2c22b-6781-7407-a7df-38b9d70bc9ee",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ],
   "image": {
     "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/5aabbdbb-5567-401b-8af1-2d30e93e3e6e",
     "focalPoint": {
@@ -93,6 +117,51 @@
     "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/08de42e1-8efc-4ddf-ac21-1d804282b3b9"
   },
   "level": 16,
+  "links": {
+    "key": "trfo2o.29",
+    "files": [
+      {
+        "slug": "lack-of-control",
+        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "inner-force",
+        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-boosts",
+        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
   "notes": "",
   "valor": 0,
   "voice": "96819d0bd28d",
@@ -197,6 +266,20 @@
     "currency": "Beri"
   },
   "epithet": "The Kabuki Killer",
+  "own_kit": [
+    {
+      "day": "",
+      "key": "healing",
+      "why": "Held before Day 1.",
+      "kind": "core"
+    },
+    {
+      "day": "",
+      "key": "regeneration",
+      "why": "Held before Day 1.",
+      "kind": "skill"
+    }
+  ],
   "profile": {
     "origin": "Unknown (raised in isolation by Life Return practitioners)",
     "heightCm": 210,
@@ -237,6 +320,9 @@
     "kabuki"
   ],
   "npc_type": "normal",
+  "info_open": {
+    "forms": true
+  },
   "inventory": [
     {
       "item": {
@@ -263,6 +349,7 @@
       "quantity": 1
     }
   ],
+  "rank_held": "CP9 Agent",
   "situation": "Garrisoned at Enies Lobby with CP9, drilling his Life Return between assignments and composing verse about his own glory.",
   "appearance": "A very tall, theatrical man with a Kabuki actor's presence: a huge mane of pink hair, massive hands and one eye usually shut. He wears the black suit of a CP9 agent with a green tie, and flip-flops over green socks. He carries a staff and moves with the exaggerated grace of a Noh theater performer. His most disturbing feature: he can control every part of his body independently through Life Return, including his hair, which writhes and moves like a nest of serpents when he activates the technique.",
   "attributes": {
@@ -438,89 +525,5 @@
   "temporary_effects": [],
   "enhancement_source": "equipment",
   "advancement_history": [],
-  "operationAvailability": "available",
-  "own_kit": [
-    {
-      "kind": "core",
-      "key": "healing",
-      "why": "Held before Day 1.",
-      "day": ""
-    },
-    {
-      "kind": "skill",
-      "key": "regeneration",
-      "why": "Held before Day 1.",
-      "day": ""
-    }
-  ],
-  "links": {
-    "files": [
-      {
-        "slug": "lack-of-control",
-        "referenceId": "2f919c6b-8209-5251-8ed8-13984552cbba",
-        "fileTypeSlug": "valor-flaw"
-      },
-      {
-        "slug": "fly",
-        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "inner-force",
-        "referenceId": "01a230cf-1480-7204-a1c9-69ff40602616",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "practiced-boosts",
-        "referenceId": "01a230cf-1480-7204-a1c9-73457da8ff33",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "practiced-flow",
-        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "style-mastery",
-        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "unmovable",
-        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "world-clock",
-        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
-        "fileTypeSlug": "world-clock"
-      }
-    ],
-    "key": "trfo2o.29"
-  },
-  "rank_held": "CP9 Agent",
-  "forms": [
-    {
-      "key": "base",
-      "kind": "base",
-      "name": "Base form",
-      "trigger": "Their normal self",
-      "awakened": true,
-      "unlock_tier": 1,
-      "unlock_level": 1
-    },
-    {
-      "key": "timeskip",
-      "kind": "era",
-      "name": "CP0 agent",
-      "awakened": false,
-      "form_file": {
-        "slug": "cp0-agent-kumadori",
-        "referenceId": "01a2c22b-6781-7407-a7df-38b9d70bc9ee",
-        "fileTypeSlug": "form"
-      },
-      "unlock_tier": 1,
-      "unlock_level": 1
-    }
-  ]
+  "operationAvailability": "available"
 }

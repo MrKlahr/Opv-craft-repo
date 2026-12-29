@@ -495,5 +495,29 @@
     ],
     "key": "zj0xtg.25"
   },
-  "rank_held": "CP9 Agent"
+  "rank_held": "Iceburg's Secretary",
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "cp9",
+      "kind": "era",
+      "name": "CP9 agent",
+      "awakened": false,
+      "form_file": {
+        "slug": "cp9-agent-kalifa",
+        "referenceId": "01a2c11c-dfe7-7661-ac71-2e622e21c52b",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ]
 }

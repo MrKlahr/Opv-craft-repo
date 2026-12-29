@@ -613,5 +613,29 @@
     ],
     "key": "hbqexv.36"
   },
-  "rank_held": "Admiral"
+  "rank_held": "Admiral",
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "After the two years",
+      "awakened": false,
+      "form_file": {
+        "slug": "after-the-two-years-kuzan",
+        "referenceId": "01a2c102-c533-7087-87ce-91f982ecf59c",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ]
 }

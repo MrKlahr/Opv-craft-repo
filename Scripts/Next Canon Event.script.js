@@ -133,49 +133,49 @@ const l=[...a[cv](),...s[cv]()]
 if(!he(t+l[ad](e=>!Qt.has(e))[ab])||ce())return null
 for(const[e,t]of[[cS,a],[c4,s]]){const n=[...t[by]()][ad](e=>!Qt.has(M(e)))
 n[ab]&&(await game.files(e).getMany(n)).forEach((e,t)=>Qt.set(M(n[t]),e))}return l.map(e=>[Qt.get(e),s.has(e),e,(a.get(e)||s.get(e))[bj]])},dn=e=>/ - (Departure|Straw Hats depart) /[bh](e),un=(e,t)=>{const n=ke[br](e=>"Split Party"===e[aT])?.[bQ][aX](e=>e[aM]||[])[ad](e=>!e[bQ]?.[aE](e=>"Whereabouts & Task"===e[b7]&&/^with the party/i[bh](e[a1]))),a=ln(e)[ad](e=>x[bh](e?.[bj])),s=e=>ht[aE](t=>mt(t,e)),i=t&&a[aE](s)
-return a.map(e=>[M(e),s(e)||!!i&&fe[aI][aE](t=>"ally"===t.side&&mt(t,e)),!!n?.[aE](t=>mt(t.ref,e))])},hn=e=>e[aE](e=>e[2])||e[aE](e=>e[1])&&!e.every(e=>e[1]),fn=async(e,t,n,a,s,r,c=0)=>{const d=e[ai],u=Ze(d),h=Bt(d),f=n&&!t&&!r&&!Wt[d],p=f?[]:h[ad](e=>Vt.has(e)||Ut.has(e))
-if(p[ab])return n&&St[al](d+" waits. Rule first on "+p[a0](" and ")+b0),!1
-if(c&&e[aF]>D)return St[al]("Leave the later event open until "+d+" happens. If both happened in play, send both names in happened."),!1
+return a.map(e=>[M(e),s(e)||!!i&&fe[aI][aE](t=>"ally"===t.side&&mt(t,e)),!!n?.[aE](t=>mt(t.ref,e))])},hn=e=>e[aE](e=>e[2])||e[aE](e=>e[1])&&!e.every(e=>e[1]),fn=async(e,t,n,a,s,r,c=0)=>{const d=e[ai],u=Ze(d),h=Bt(d),f=n&&!t&&!r&&!Wt[d],p=f?[]:h[ad](e=>Vt.has(e)||Ut.has(e)),g=e=>(n&&St[al](d+" waits. Rule first on "+e[a0](" and ")+b0),!1)
+if(p[ab])return g(p)
+if(c&&e[aF]>D)return St[al]("Leave the later event open until "+d+" happens. If both happened, send both in happened."),!1
 if(!f&&h[aE](e=>en.has(e)))return en.add(d),!1
 if((n&&t||c)&&h[ab]){if(!he(a+h[ad](e=>!Xe.has(e))[ab]))return en.add(d),!1
 for(const[e,t]of(await nt(h))[aM]()){if(!t)return Zt(h[e]),!1
-if(!Ke.has(t[ai])&&[aY,aZ][ac](t[az])&&!await fn(t,null,!1,a,!1,null,c+1))return en.has(t[ai])&&en.add(d),!1}}if(c>1&&e[aF]<Ot&&!at(e)&&!h[aE](e=>zt[e]))return!0
-const g=dn(d)
-let w
-if(g&&(w=un(e,n),t&&(n||s||e[aF]>=Ot)&&hn(w)))return St[al](d+". Travelers apart. Use instead for the actual voyage or diverged if impossible."),s||Jt(d),!!s
-const y=Le[bE]?.[ac](d)?h[ad](e=>!Xe.has(e)):[]
-if(!he(a+y[ab]))return s||en.add(d),!1
-await nt(y)
-const v=await cn(e,a)
-if(!v)return s||en.add(d),!1
-const b=h[ad](e=>zt[e]||aq===(Ke.get(e)||Xe.get(e)?.[az])).map(e=>e+cC+(zt[e]||"did not happen"))
-g&&(n&&t||Wt[d])&&(e[aF]>D||Tt(At(e)))&&b[al]((e[aF]>D?"Early departure. ":"")+"Confirm the named travelers sailed together and every cause held.")
-const _=[],$=[],S={people:[],places:[],names:{}},j=Fe(e),q=fe[bM]?.[aT],C={people:[],places:[],names:{}},N=o[u]?.[2],O=q&&N&&!Se(xe(q),xe(N))
-for(const[a,c,h,f]of v){const p=i.base[h],m=ln(e)[aE](e=>M(e)===h)
-if(!a||!p){!a&&m||b[al](f+" needs a live record check")
-continue}const g=c?cJ:cw,w=a[g]||"",y=l(w),v=Ft[h],A=[],E=y!==(v?v[0]:p[0]),F=!c&&$t(a[ai],a,a),W=!c&&xt(e,a),z=E&&!c&&!s&&(Le.noted?.[h]?.[0]!==y||Le.noted[h][1]===u)&&!x[bh](a[bP]);(z||W&&j[aE](e=>aJ===e[ao]&&M(e[ah])===h))&&(S[aI][al](h),S.names[h]=a[ai],z&&((Le.noted||={})[h]=[y,u]))
-const R=s||c||m&&F!==k&&(F||O&&Pt(a))
-!c&&O&&Pt(a)&&(n||e[aF]>=D||!ft[ac](a[ai]))&&A[al]("Here in "+q+", away from "+I(N)),E&&A[al](w||g+" cleared"),s&&Le.at[h]?.[1]>u&&A[al]("Later confirmed stop at "+Le.at[h][0]),(a[af]||aP)!==(v?.[2]||p[2])&&A[al](a[af]||aP),R&&A[ab]&&!s&&(c?C.places[al](f):(C[aI][al](h),C.names[h]=a[ai])),l(a.notes)!==p[1]&&A[al](a.notes||"Notes cleared"),(a[ak]?.[bj]||"")!==(v?.[3]??p[3])&&A[al](a[ak]?.[bj]||"faction changed")
+if(!Ke.has(t[ai])&&[aY,aZ][ac](t[az])&&!await fn(t,null,!1,a,!1,null,c+1))return en.has(t[ai])?(en.add(d),!1):g([t[ai]])}}if(c>1&&e[aF]<Ot&&!at(e)&&!h[aE](e=>zt[e]))return!0
+const w=dn(d)
+let y
+if(w&&(y=un(e,n),t&&(n||s||e[aF]>=Ot)&&hn(y)))return St[al](d+". Travelers apart. Use instead for the actual voyage or diverged if impossible."),s||Jt(d),!!s
+const v=Le[bE]?.[ac](d)?h[ad](e=>!Xe.has(e)):[]
+if(!he(a+v[ab]))return s||en.add(d),!1
+await nt(v)
+const b=await cn(e,a)
+if(!b)return s||en.add(d),!1
+const _=h[ad](e=>zt[e]||aq===(Ke.get(e)||Xe.get(e)?.[az])).map(e=>e+cC+(zt[e]||"did not happen"))
+w&&(n&&t||Wt[d])&&(e[aF]>D||Tt(At(e)))&&_[al]((e[aF]>D?"Early departure. ":"")+"Confirm the named travelers sailed together and every cause held.")
+const $=[],S=[],j={people:[],places:[],names:{}},q=Fe(e),C=fe[bM]?.[aT],N={people:[],places:[],names:{}},O=o[u]?.[2],A=C&&O&&!Se(xe(C),xe(O))
+for(const[a,c,h,f]of b){const p=i.base[h],m=ln(e)[aE](e=>M(e)===h)
+if(!a||!p){!a&&m||_[al](f+" needs a live record check")
+continue}const g=c?cJ:cw,w=a[g]||"",y=l(w),v=Ft[h],b=[],E=y!==(v?v[0]:p[0]),F=!c&&$t(a[ai],a,a),W=!c&&xt(e,a),z=E&&!c&&!s&&(Le.noted?.[h]?.[0]!==y||Le.noted[h][1]===u)&&!x[bh](a[bP]);(z||W&&q[aE](e=>aJ===e[ao]&&M(e[ah])===h))&&(j[aI][al](h),j.names[h]=a[ai],z&&((Le.noted||={})[h]=[y,u]))
+const R=s||c||m&&F!==k&&(F||A&&Pt(a))
+!c&&A&&Pt(a)&&(n||e[aF]>=D||!ft[ac](a[ai]))&&b[al]("Here in "+C+", away from "+I(O)),E&&b[al](w||g+" cleared"),s&&Le.at[h]?.[1]>u&&b[al]("Later confirmed stop at "+Le.at[h][0]),(a[af]||aP)!==(v?.[2]||p[2])&&b[al](a[af]||aP),R&&b[ab]&&!s&&(c?N.places[al](f):(N[aI][al](h),N.names[h]=a[ai])),l(a.notes)!==p[1]&&b[al](a.notes||"Notes cleared"),(a[ak]?.[bj]||"")!==(v?.[3]??p[3])&&b[al](a[ak]?.[bj]||"faction changed")
 const P=c?[...a[cz]||[],...a[bO]||[],a.placeMemoryState]:(a[bW]||[])[aX](e=>[e[cT],...e[cU]||[],...e.told||[]])
-for(const e of P.reverse())!e||p[ac](l(e))||Le.printed?.[ac](l(e))||A[al](e)
-R&&A[ab]&&b[al](a[ai]+" — "+A[a0](" / "))
-const B=j[br](e=>M(e[ah])===h&&aJ===e[ao]&&/^with /[bh](e.to))
-if(B&&n&&t&&q&&N&&!O&&!A[ab]&&Pt(a)&&!ft[ac](a[ai])&&$[al]([h,[B.to,u]]),!t&&!r||E||W||!c&&(Pt(a)||Je[a[ai]])||v&&v[1]>=u||(t||D)<=Le.joinDay?.[h]||s&&(v||A[ab]))continue
-const L=j[ad](e=>M(e[ah])===h),J=L[br](e=>[bD,c9,a7][ac](e[ao])),Z=L[br](e=>aJ===e[ao])?.to,G=L[br](e=>aB===e[ao])
+for(const e of P.reverse())!e||p[ac](l(e))||Le.printed?.[ac](l(e))||b[al](e)
+R&&b[ab]&&_[al](a[ai]+" — "+b[a0](" / "))
+const B=q[br](e=>M(e[ah])===h&&aJ===e[ao]&&/^with /[bh](e.to))
+if(B&&n&&t&&C&&O&&!A&&!b[ab]&&Pt(a)&&!ft[ac](a[ai])&&S[al]([h,[B.to,u]]),!t&&!r||E||W||!c&&(Pt(a)||Je[a[ai]])||v&&v[1]>=u||(t||D)<=Le.joinDay?.[h]||s&&(v||b[ab]))continue
+const L=q[ad](e=>M(e[ah])===h),J=L[br](e=>[bD,c9,a7][ac](e[ao])),Z=L[br](e=>aJ===e[ao])?.to,G=L[br](e=>aB===e[ao])
 let V=i.outcomes[d]?.[f]
-J&&(V=J[ao]+(J.whereabouts?". "+J.whereabouts:b0)),V||!c||!e[bm]||h!==M(e[av])&&f!==o[u]?.[2]||(V=e[bm]),!V&&Z&&(V="crew"===Z?"Travels with the Straw Hats.":"gone"===Z?"Out of reach.":/^with |^At sea:/[bh](Z)?"Travels "+Z[aD](/^At sea: /,"at sea in ")+b0:"At "+Z+b0),!V&&G&&(V="Now with the "+I(G[ap][bj])+b0),r&&(V=r[br](e=>e[aT]===a[ai])?.[a1]),V&&_[al]({f:a,id:h,field:g,i:u,alternate:!!r,text:T((ck+(t||D)+(J&&!r?bI:". ")+V)[b_](/\s+/)[ar](0,50)[a0](b$),480)})}if(s&&b[ab])return St[al](d+". Check the live records before changing any old description. "+T(b[a0](" / "),340)),!0
-const A=Gt(e),E=ln(e),F=[],W=E.map(t=>{const n=Qt.get(M(t)),a=n?.[ai]||t[bj],s=n&&e[aF]>=Ot?$t(a,n,t):""
-return!s||A&&s==k||F[al](a+b$+s),a+cl+(n?s||"free":"broken link")+"): "+T(n?.[cw],140)}),z=A&&E[aE](wt),R=F[a0](bp)
-if(!s&&(b[ab]||R||Wt[d])){if(C[aI][ab]||C.places[ab]?Lt[d]=C:delete Lt[d],f)return!0
-const t=[...h,...(e[cr]||[]).map(e=>e.condition+cl+e[az]+cd)],a=l(JSON[aC]([d,b,t,e.description,j,R,...w||[]]))
+J&&(V=J[ao]+(J.whereabouts?". "+J.whereabouts:b0)),V||!c||!e[bm]||h!==M(e[av])&&f!==o[u]?.[2]||(V=e[bm]),!V&&Z&&(V="crew"===Z?"Travels with the Straw Hats.":"gone"===Z?"Out of reach.":/^with |^At sea:/[bh](Z)?"Travels "+Z[aD](/^At sea: /,"at sea in ")+b0:"At "+Z+b0),!V&&G&&(V="Now with the "+I(G[ap][bj])+b0),r&&(V=r[br](e=>e[aT]===a[ai])?.[a1]),V&&$[al]({f:a,id:h,field:g,i:u,alternate:!!r,text:T((ck+(t||D)+(J&&!r?bI:". ")+V)[b_](/\s+/)[ar](0,50)[a0](b$),480)})}if(s&&_[ab])return St[al](d+". Check the live records before changing any old description. "+T(_[a0](" / "),340)),!0
+const E=Gt(e),F=ln(e),W=[],z=F.map(t=>{const n=Qt.get(M(t)),a=n?.[ai]||t[bj],s=n&&e[aF]>=Ot?$t(a,n,t):""
+return!s||E&&s==k||W[al](a+b$+s),a+cl+(n?s||"free":"broken link")+"): "+T(n?.[cw],140)}),R=E&&F[aE](wt),P=W[a0](bp)
+if(!s&&(_[ab]||P||Wt[d])){if(N[aI][ab]||N.places[ab]?Lt[d]=N:delete Lt[d],f)return!0
+const t=[...h,...(e[cr]||[]).map(e=>e.condition+cl+e[az]+cd)],a=l(JSON[aC]([d,_,t,e.description,q,P,...y||[]]))
 if(!n||Wt[d]!==a||!te?.[ac](a)){if(n||Wt[d]!==a||(an||Pe.has(d))&&!Xt[aE](e=>e[bV]===d)){if(Xt[ab]>=3)return n&&en.add(d),!1
-delete Wt[d],Xt[al]({event:d,reviewed:a,proposed:T(e.description,320),people:W[ar](0,6),...R&&{cannot_be_there:R},requires:t[ar](0,6).map(e=>T(e,220)),changed:b[ar](0,6).map(e=>T(e,380))}),Wt[d]=a,Kt(),A&&nn.set(d,z)}return!1}}if(c&&(at(e)||e[aF]>=Ot&&Gt(e)))return Jt(d),!1
-if(rt+_[ad](e=>!Yt.has(e.id))[ab]>20)return en.add(d),!1
+delete Wt[d],Xt[al]({event:d,reviewed:a,proposed:T(e.description,320),people:z[ar](0,6),...P&&{cannot_be_there:P},requires:t[ar](0,6).map(e=>T(e,220)),changed:_[ar](0,6).map(e=>T(e,380))}),Wt[d]=a,Kt(),E&&nn.set(d,R)}return!1}}if(c&&(at(e)||e[aF]>=Ot&&Gt(e)))return Jt(d),!1
+if(rt+$[ad](e=>!Yt.has(e.id))[ab]>20)return en.add(d),!1
 if((t||r)&&!s&&!(e=>!((e=>!!e&&We(e)[ab]>0&&!e[b2])(e)&&!De.has(e[ai])&&(m(bu,[...De,e[ai]])[ab]>2||(De.add(e[ai]),0))))(e))return en.add(d),!1
-if((n&&Vt[a$](d)||Wt[d])&&(delete Wt[d],Kt()),f&&S[aI][ab]&&(Lt[d]=S),t&&!s){S[aI][ab]?Lt[d]=S:delete Lt[d]
-for(const[e,t]of Object[aM](Lt))Ze(e)<u&&(t[aI]=t[aI][ad](e=>!j[aE](t=>M(t[ah])===e&&[aJ,aB][ac](t[ao]))||(delete t.names[e],!1)),t[aI][ab]||t.places[ab]||delete Lt[e])}if(!b[ab])for(const[e,t]of $)Ht[e]=t
+if((n&&Vt[a$](d)||Wt[d])&&(delete Wt[d],Kt()),f&&j[aI][ab]&&(Lt[d]=j),t&&!s){j[aI][ab]?Lt[d]=j:delete Lt[d]
+for(const[e,t]of Object[aM](Lt))Ze(e)<u&&(t[aI]=t[aI][ad](e=>!q[aE](t=>M(t[ah])===e&&[aJ,aB][ac](t[ao]))||(delete t.names[e],!1)),t[aI][ab]||t.places[ab]||delete Lt[e])}if(!_[ab])for(const[e,t]of S)Ht[e]=t
 tn.add(d)
-for(const e of _)(!Yt.has(e.id)||Yt.get(e.id).i<u)&&(Yt.has(e.id)||rt++,Yt.set(e.id,e))
+for(const e of $)(!Yt.has(e.id)||Yt.get(e.id).i<u)&&(Yt.has(e.id)||rt++,Yt.set(e.id,e))
 return!0},pn=s([...Pe,...Be[ad](e=>ag!==e.to).map(e=>e[aT]),...Object[cv](Wt)]),mn=s(Be[ad](e=>ag===e.to).map(e=>e[aT])),gn=async e=>e&&e[aF]<=D&&!at(e)&&!(dn(e[ai])&&hn(un(e,!0)))&&!!await cn(e,57)&&!ln(e)[aE](t=>{const n=Qt.get(M(t)),a=n&&$t(n[ai],n,t)
 return a&&!(a==k&&Gt(e))})
 for(const e of[...mn]){const t=[e]

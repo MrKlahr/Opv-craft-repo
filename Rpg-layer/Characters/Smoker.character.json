@@ -524,5 +524,29 @@
     ],
     "key": "16vki7x.26"
   },
-  "rank_held": "Captain"
+  "rank_held": "Captain",
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "trigger": "Their normal self",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "timeskip",
+      "kind": "era",
+      "name": "After the two years",
+      "awakened": false,
+      "form_file": {
+        "slug": "after-the-two-years-smoker",
+        "referenceId": "01a2c102-c533-7087-87ce-9df2b5cdf8c8",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ]
 }

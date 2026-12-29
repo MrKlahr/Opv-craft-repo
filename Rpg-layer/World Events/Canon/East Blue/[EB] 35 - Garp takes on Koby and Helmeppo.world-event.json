@@ -1,0 +1,110 @@
+{
+  "$craft": {
+    "referenceId": "01a2c104-7eda-73e6-a980-3b4e46d3d177"
+  },
+  "name": "[EB] 35 - Garp takes on Koby and Helmeppo",
+  "saga": "east-blue",
+  "status": "scheduled",
+  "effects": [
+    {
+      "kind": "world_condition",
+      "text": "Koby and Helmeppo train under Garp at Marineford."
+    }
+  ],
+  "subject": null,
+  "location": null,
+  "authority": "canon",
+  "start_day": 35,
+  "event_role": "canon-timeline",
+  "canon_notes": "Original story (canon, not this game): Vice Admiral Garp comes through Shell Town, takes the chore boys Koby and Helmeppo under his wing and brings them to Marineford to train.",
+  "predecessor": {
+    "slug": "eb-3-morgan-arc-luffy-and-zoro-vs-morgan",
+    "referenceId": "019f8b77-f872-7110-96b2-20af7b528745",
+    "fileTypeSlug": "world-event"
+  },
+  "source_notes": "Original story (canon, not this game): Vice Admiral Garp comes through Shell Town, takes the chore boys Koby and Helmeppo under his wing and brings them to Marineford to train.",
+  "schedule_type": "one_time",
+  "authoring_notes": "",
+  "next_occurrence": 35,
+  "resolution_notes": "Resolve only event facts that remain causally possible in live state. Do not force a current PC action, teleport actors, overwrite authoritative Character/Location/Faction truth, or auto-create Thread records. Apply only consequences supported by actual causes.",
+  "related_adventures": [],
+  "description": "Canon: Vice Admiral Garp comes through Shell Town, takes the chore boys Koby and Helmeppo under his wing and brings them to Marineford to train.",
+  "headline": "",
+  "world_changes": [
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "garp",
+        "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "koby",
+        "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    },
+    {
+      "change": "goes_to",
+      "character": {
+        "slug": "helmeppo",
+        "referenceId": "019f058d-16f0-7154-a117-c4b755882530",
+        "fileTypeSlug": "character"
+      },
+      "to": "Marineford"
+    }
+  ],
+  "cast": [
+    {
+      "slug": "garp",
+      "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "koby",
+      "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "helmeppo",
+      "referenceId": "019f058d-16f0-7154-a117-c4b755882530",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "factions": [
+    {
+      "slug": "marines",
+      "referenceId": "019f09f6-286c-7824-85ad-88075c53c49c",
+      "fileTypeSlug": "faction"
+    }
+  ],
+  "requires_people": [
+    {
+      "slug": "garp",
+      "referenceId": "019f09f6-88df-7f98-8089-a89f7d8ccff1",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "koby",
+      "referenceId": "019eeb82-45ea-7abc-a6be-f84fe285db20",
+      "fileTypeSlug": "character"
+    },
+    {
+      "slug": "helmeppo",
+      "referenceId": "019f058d-16f0-7154-a117-c4b755882530",
+      "fileTypeSlug": "character"
+    }
+  ],
+  "requires": [
+    {
+      "slug": "eb-3-morgan-arc-luffy-and-zoro-vs-morgan",
+      "referenceId": "019f8b77-f872-7110-96b2-20af7b528745",
+      "fileTypeSlug": "world-event"
+    }
+  ]
+}

@@ -23,7 +23,7 @@ async function need(game, type, name, script, input, fallback) {
 // Flaws whose rule is a choice or a Valor loss: what each button says and does. {t} is the target named in the run.
 const CHOICES = {
   "hot-blooded": [{ label: "Go after {t}", note: "Your next Attack action must target {t}." }, { label: "Hold back: lose 2 Valor", valor: -2 }],
-  "honor-code": [{ label: "Keep the code", note: "No Damage or Weaken Technique that breaks it." }, { label: "Defended without striking back: lose 1 Valor", valor: -1 }],
+  "honor-code": [{ label: "Keep the code", note: "No Damage or Weaken Technique that breaks it." }, { label: "Defended without striking back", note: "In a fight the 1 Valor is taken by itself." }],
   "reckless-protector": [{ label: "Shield {t}", note: "Use your Move action to stand beside {t}." }, { label: "Stay put: lose 2 Valor", valor: -2 }],
   "hubris": [{ label: "Gloat", note: "Your next Support action is spent posturing." }, { label: "Stay focused: lose 1 Valor", valor: -1 }],
   "compulsion": [{ label: "Give in", note: "No Support action this round." }, { label: "Resist: lose 1 Valor", valor: -1 }],

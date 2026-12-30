@@ -1,394 +1,397 @@
 // $craft {"referenceId":"01a214f9-c119-733c-a9bf-b361aa7abe29","metadata":{"script":{"version":2},"schemaVersionId":"file-designation-metadata:v14"}}
-const aa="length",ab="filter",ac="includes",ad="number",af="$referenceId",ag="Episode review",ah="played",ai="Run World Update with season true.",aj="status",ak="referenceId",al="canon_storyline",am="episodes",ao="concat",ap="Episode settlement",aq="slice",ar="Run Plan Season with episodes holding only episode_to_rewrite, changed as tell_them says.",au="startsWith",av="written",aw="Episode ",ax="currentSituation",ay="unplaced",az="people",aA="operationAvailability",aB="opponents",aC="replace",aD="Season finale",aE="place",aF="$name",aG=" and ",aH="what_happens",aI="Season replan",aJ="faction",aK="question",aL="unknown",aM="playing",aN="Valor combat",aO="Episode pace",aP="This scene's episode check is already answered.",aQ="push",aR="trails",aS="could_arrive_from_the_sea",aT="update",aU="Current season",aV=" cannot be read. Tell the world's author.",aW="with ",aX=" (level ",aY="flatMap",aZ="fileTypeSlug",a$="join",a_=". Run Do First for the exact update().",a0="dead",a1="episode",a2="name",a3=" After Award XP: ",a4="the_strong_here",a5="title",a6="situation",a7="some",a8="far_above_the_party",a9="season_power",ba="split",bb=", ",bc="No planned season is running: ",bd="pending_review",bf="primaryFaction",bg="toLowerCase",bh=".",bi="Character",bj="findIndex",bk="place_changes",bl="Quest log",bm="replan",bo="tell_them",bp="continues",bq=". Play the current scene.",br="find",bs="troops_this_party_can_fight",bu="This episode",bv="At sea: ",bw="story_actors",bx="review",by="indexOf",bz="power",bA="if_ignored",bB="season",bC=" ",bD=" of ",bE=": ",bF=" is travelling with ",bG=" is ",bH="offstage",bI="level",bJ="away or out of reach",bK="text",bL="test",bM="bring_on_stage",bN="character",bO="from Day ",bP="label",bQ="trackers",bR="abandon",bS="handled",bT="marks",bU="cliffhanger",bV="Question",bW="fields",bX="ship-compartment",bY="minor-adventure",bZ=" in one call. ",b$="planSeason",b_="finale:",b0="there",b1="rewrite",b2="outcome",b3="cast",b4="Last outcome",b5=", and ",b6="left",b7="scheme",b8="content",b9="passengers",ca="entries",cb="fight",cc="missing",cd=" continues.",cf="opened_day",cg=". ",ch="no faction",ci="trim",cj="stringify",ck="places",cl="uncertain",cm="size",co="The page ",cp="Next beat",cq="here",cr="Skeleton:",cs="from",cu=", not at ",cv=" without ",cw="run_again",cx="next_call",cy="abandoned",cz="reroll",cA="new_arc",cB="card_marks",cC="regions",cD="next_fits",cE="finale",cF="gone",cG="crew",cH="sort",cI="game",cJ="episode ",cK="twist",cL=" or ",cM="escort",cN=" at ",cO="Deckhand",cP="resolved",cQ="incident",cR="civilian",cS="records",cT=" first.",cU="notToday",cV=". Take "
+const aa="length",ab="filter",ac="number",ad="includes",af="$referenceId",ag="Episode review",ah="played",ai="Run World Update with season true.",aj="episodes",ak="Episode settlement",al="status",am="referenceId",ao="canon_storyline",ap="concat",aq="startsWith",ar="slice",au="Run Plan Season with episodes holding only episode_to_rewrite, changed as tell_them says.",av="Episode ",aw="currentSituation",ax="written",ay="Episode asked",az="place",aA="unplaced",aB="people",aC="operationAvailability",aD="opponents",aE="replace",aF="$name",aG=" and ",aH="Season finale",aI="question",aJ="playing",aK="what_happens",aL="Season replan",aM="faction",aN="unknown",aO="Valor combat",aP="Episode pace",aQ="This scene's episode check is already answered.",aR="update",aS="push",aT="trails",aU="could_arrive_from_the_sea",aV="Current season",aW=" cannot be read. Tell the world's author.",aX="with ",aY=" (level ",aZ="flatMap",a$="join",a_="fileTypeSlug",a0=". Run Do First for the exact update().",a1="dead",a2="episode",a3="some",a4="name",a5=" After Award XP: ",a6="the_strong_here",a7="title",a8="situation",a9="tell_them",ba="far_above_the_party",bb="season_power",bc="split",bd=", ",bf="No planned season is running: ",bg="pending_review",bh="primaryFaction",bi="toLowerCase",bj="bring_on_stage",bk=".",bl="Character",bm="findIndex",bo="place_changes",bp="Quest log",bq="replan",br="continues",bs=". Play the current scene.",bu="find",bv="troops_this_party_can_fight",bw="This episode",bx="At sea: ",by="story_actors",bz=" ",bA="review",bB="indexOf",bC="power",bD="if_ignored",bE="season",bF=" of ",bG=": ",bH=" is travelling with ",bI=" is ",bJ="offstage",bK="level",bL="away or out of reach",bM="test",bN="text",bO="character",bP="Skeleton:",bQ="from Day ",bR="label",bS="trackers",bT="abandon",bU="handled",bV="marks",bW="cliffhanger",bX="Question",bY="fields",bZ="ship-compartment",b$="fight",b_="minor-adventure",b0=" in one call. ",b1="planSeason",b2="finale:",b3="there",b4="rewrite",b5="outcome",b6="cast",b7="Last outcome",b8=", and ",b9="left",ca="scheme",cb="content",cc="passengers",cd="entries",cf="what_it_is",cg="missing",ch=" continues.",ci="trim",cj="opened_day",ck=". ",cl="no faction",cm="stringify",co="places",cp="uncertain",cq="size",cr="The page ",cs="Next beat",cu="here",cv="from",cw=", not at ",cx=" without ",cy="run_again",cz="next_call",cA="abandoned",cB="reroll",cC="new_arc",cD="card_marks",cE="regions",cF="next_fits",cG="finale",cH="gone",cI="crew",cJ="sort",cK="game",cL="episode ",cM="twist",cN=" or ",cO="escort",cP=" at ",cQ="Deckhand",cR="resolved",cS="incident",cT="civilian",cU="records",cV=")",cW=" first.",cX="notToday",cY=". Take ",cZ="season_finale"
 const e=Object.fromEntries,t=Object.entries,n=Object.values,a=Object.keys,s=Array.isArray,o=JSON.stringify,i=JSON.parse,r=Math.max,l=Math.floor,c=String,p=Boolean,d=e=>new Set(e),u=e=>{throw new Error(e)}
-let f,h,m,w,g
-const y=e=>i(/```json\s*([\s\S]*?)```/.exec(e?.[b8])?.[1]||"null"),_={what_happens:90,if_ignored:40,choice:40,cliffhanger:30},b=e=>c(e||"")[ci]()[bg](),v="Run Plan Season with new_arc true",S="Run Plan Season with no input",k=e=>e.files("Lore"),x=(e,t)=>e.currentState[aT](t),T=e=>{const t=String(e||"")[ci](),n=/#[0-9a-f]{6,}$/i[bL](t)
-return/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i[bL](t)?e:n||/^[a-z0-9À-ɏ]+(-[a-z0-9À-ɏ]+)+$/[bL](t)?t[aC](/#[0-9a-f]+$/i,"")[ba]("-")[ab](Boolean).map(e=>e[0].toUpperCase()+e[aq](1))[a$](bC):e},P=(e,t)=>{const n=String(e??"")[aC](/\s+/g,bC)[ci]()
-return n[aa]>t?n[aq](0,t-1).trimEnd()+"…":n},C="Script Memory",$=async(game,e)=>await game.files(C).get(C)||(e?await game.files(C).create({name:C,description:"Scripts' own bookkeeping. Leave it as it is.",marks:{},jobs:{},fight:{}}):null),E=(game,e)=>(async(game,e,t)=>{const n=await $(game,!1),a=n&&n[bT]&&n[bT][t]
-return null==a?null:JSON.parse(JSON[cj](a))})(game,0,e),A=e=>cS===e.kind&&"Vessel"===e[bP]
-async function I(game){const e=e=>new Set(e),t=Object.keys,n=await game.files("Lore").get("Script Data - Canon Whereabouts"),a=n&&/```json\s*([\s\S]*?)```/.exec(String(n[b8]||"")),s=a&&JSON.parse(a[1])
-if(!s?.[aR]||!s[az])throw new Error("Canon Whereabouts is unavailable. Retry this call when the calendar is readable.")
-const o=await E(game,"Where now")||{},i=e(o.wait||[])
+let h,f,m,w,g
+const y=e=>i(/```json\s*([\s\S]*?)```/.exec(e?.[cb])?.[1]||"null"),_={what_happens:90,if_ignored:40,choice:40,cliffhanger:30},b=e=>c(e||"")[ci]()[bi](),v="Run Plan Season with new_arc true",S="Run Plan Season with no input",k=e=>e.files("Lore"),x=(e,t)=>e.currentState[aR](t),T=e=>{const t=String(e||"")[ci](),n=/#[0-9a-f]{6,}$/i[bM](t)
+return/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i[bM](t)?e:n||/^[a-z0-9À-ɏ]+(-[a-z0-9À-ɏ]+)+$/[bM](t)?t[aE](/#[0-9a-f]+$/i,"")[bc]("-")[ab](Boolean).map(e=>e[0].toUpperCase()+e[ar](1))[a$](bz):e},E=(e,t)=>{const n=String(e??"")[aE](/\s+/g,bz)[ci]()
+return n[aa]>t?n[ar](0,t-1).trimEnd()+"…":n},P="Script Memory",$=async(game,e)=>await game.files(P).get(P)||(e?await game.files(P).create({name:P,description:"Scripts' own bookkeeping. Leave it as it is.",marks:{},jobs:{},fight:{}}):null),C=(game,e)=>(async(game,e,t)=>{const n=await $(game,!1),a=n&&n[bV]&&n[bV][t]
+return null==a?null:JSON.parse(JSON[cm](a))})(game,0,e),A=e=>cU===e.kind&&"Vessel"===e[bR]
+async function I(game){const e=e=>new Set(e),t=Object.keys,n=await game.files("Lore").get("Script Data - Canon Whereabouts"),a=n&&/```json\s*([\s\S]*?)```/.exec(String(n[cb]||"")),s=a&&JSON.parse(a[1])
+if(!s?.[aT]||!s[aB])throw new Error("Canon Whereabouts is unavailable. Retry this call when the calendar is readable.")
+const o=await C(game,"Where now")||{},i=e(o.wait||[])
 for(const e of i)for(const t of s.needed_by?.[e]||[])i.add(t)
 const r=e(),l=e()
-for(const e of Object.values(o.conflicts||{})){for(const n of e[az]||[]){const a=e.names?.[n]||t(s[az])[br](e=>s[az][e][7]===n)
-a&&(r.add(a),s[aR][a]||=[])}for(const t of e[ck]||[])l.add(t)}return{unplaced:r,places:l,wait:i,review:t(o[bx]||{}),local:o.local||[],uncertain:o[cl]||[],passengers:o[b9]||{},instead:e(t(o.instead||{})),trails:s[aR],people:s[az],at:o.at||{},off:e(o.off||[]),dead:o[a0]||{}}}function j(e,t,n){if(e[ay]?.has(t))return aL
-const a=e[az][t]?.[7],s=e[aR][t]||[],o=e.at[a]
-if(e[b9]?.[a]?.[1]>(o?.[1]??-1))return aL
+for(const e of Object.values(o.conflicts||{})){for(const n of e[aB]||[]){const a=e.names?.[n]||t(s[aB])[bu](e=>s[aB][e][7]===n)
+a&&(r.add(a),s[aT][a]||=[])}for(const t of e[co]||[])l.add(t)}return{unplaced:r,places:l,wait:i,review:t(o[bA]||{}),local:o.local||[],uncertain:o[cp]||[],passengers:o[cc]||{},instead:e(t(o.instead||{})),trails:s[aT],people:s[aB],at:o.at||{},off:e(o.off||[]),dead:o[a1]||{}}}function j(e,t,n){if(e[aA]?.has(t))return aN
+const a=e[aB][t]?.[7],s=e[aT][t]||[],o=e.at[a]
+if(e[cc]?.[a]?.[1]>(o?.[1]??-1))return aN
 let i=o?.[0]||null
-if(i?.[au](aW)){const t=s[br](e=>e[0]===o[1]&&e[2]===i);(!t||e.off.has(t[3])||e.wait?.has(t[3]))&&(i=null)}for(const[t,a,r,l]of s)t>(o?.[1]??-1)&&a<=n&&(e.instead?.has(l)?i=aL:e.off.has(l)||e.wait?.has(l)?i?.[au](aW)&&(i=aL):r[au](aW)||(i=r))
-return i}function N(e,t,n,a){if(!a&&e[a0]?.[t])return cF
+if(i?.[aq](aX)){const t=s[bu](e=>e[0]===o[1]&&e[2]===i);(!t||e.off.has(t[3])||e.wait?.has(t[3]))&&(i=null)}for(const[t,a,r,l]of s)t>(o?.[1]??-1)&&a<=n&&(e.instead?.has(l)?i=aN:e.off.has(l)||e.wait?.has(l)?i?.[aq](aX)&&(i=aN):r[aq](aX)||(i=r))
+return i}function N(e,t,n,a){if(!a&&e[a1]?.[t])return cH
 const s=j(e,t,n)
-if(s?.[au](aW)){const t=s[aq](5)
-return!a&&!e[a0]?.[t]&&N(e,t,n,1)||aL}return cG===s?(a||0)<2&&N(e,"Luffy",n,(a||0)+1)||null:s}function O(e,t,n,a){const s=[N(e,t,n)]
+if(s?.[aq](aX)){const t=s[ar](5)
+return!a&&!e[a1]?.[t]&&N(e,t,n,1)||aN}return cI===s?(a||0)<2&&N(e,"Luffy",n,(a||0)+1)||null:s}function O(e,t,n,a){const s=[N(e,t,n)]
 if(a<=n)return s
-const o=e[aR][t]||[],i=cG===e.at[e[az][t]?.[7]]?.[0]||o[a7](e=>cG===e[2]),r=j(e,t,n),l=r?.[au](aW)?r[aq](5):null,c=i||l?o[ao](i&&e[aR].Luffy||[],e[aR][l]||[])[cH]((e,t)=>e[1]-t[1]):o
+const o=e[aT][t]||[],i=cI===e.at[e[aB][t]?.[7]]?.[0]||o[a3](e=>cI===e[2]),r=j(e,t,n),l=r?.[aq](aX)?r[ar](5):null,c=i||l?o[ap](i&&e[aT].Luffy||[],e[aT][l]||[])[cJ]((e,t)=>e[1]-t[1]):o
 for(const[,o]of c)if(o>n&&o<=a){const n=N(e,t,o)
-s[ac](n)||s[aQ](n)}return s}function R(e,t,n){if(e[ck]?.[cm])for(const[a,s]of Object[ca](t))if(e[ck].has(q(a)))for(const[t]of s)N(e,t,n)||(e[ay].add(t),e[aR][t]||=[])}const W=P
-function D(e){for(const t of e.map(b)[ab](p)){const e=f.map(e=>({p:e,at:Math.min(...[b(e[0])][ao](e[2]).map(e=>{const n=t[by](e)
-return n<0?1e9:n}))}))[ab](e=>e.at<1e9)[cH]((e,t)=>e.at-t.at)[0]
+s[ad](n)||s[aS](n)}return s}function R(e,t,n){if(e[co]?.[cq])for(const[a,s]of Object[cd](t))if(e[co].has(F(a)))for(const[t]of s)N(e,t,n)||(e[aA].add(t),e[aT][t]||=[])}const W=E
+function D(e){for(const t of e.map(b)[ab](p)){const e=h.map(e=>({p:e,at:Math.min(...[b(e[0])][ap](e[2]).map(e=>{const n=t[bB](e)
+return n<0?1e9:n}))}))[ab](e=>e.at<1e9)[cJ]((e,t)=>e.at-t.at)[0]
 if(e)return e.p}return null}const L=e=>"Script Data - People of "+e
 async function M(game,e){const t=y(await k(game).get(L(e)))
-return t||u(co+L(e)+aV),t}const F=e=>({name:e[0],level:e[1],rank:e[2]||"",faction:e[3]||"",doing:e[4]||"",ties:e[5]||[],state:e[6]||"",id:e[7]||null}),q=e=>c(e||"")[bg]()[aC](/['’]/g,"")[aC](/[^\p{L}\p{M}\p{N}]+/gu,"-")[aC](/^-+|-+$/g,""),z=(e,t,n)=>n?{slug:q(t),referenceId:n,fileTypeSlug:e}:null,U=/^(marines|world government|cipher pol|sword|world nobles|knights of god|impel down jailers|smoker's pursuit|special science group)$|\bmarine (\d+\w* )?branch$/i,X=(e,t,n)=>"The player's character is a "+e+": the opponents are "+t+"; the people in your_side_here are "+(n||"allies and superiors")+bh,B={marine:[U,X("Marine","pirates and criminals")],"cipher-pol":[U,X("Cipher Pol agent","pirates, criminals and Revolutionaries")],revolutionary:[/^revolutionary army$/i,X("Revolutionary","the World Government, Marines, corrupt rulers and slavers","comrades"),!0]},K=e=>new Error("This Arc has no saved season plan to "+e+". Play the current episode from the Episode tracker."),Q=(e,t)=>e+3+l((t-1)/2),J=(e,t)=>c(e||"")[ci]()[aa]<t,V=e=>[...d((e.actors||[]).map(e=>q(e.actor?.slug||e.actor?.[a2]||e.actor))[ab](p))]
+return t||u(cr+L(e)+aW),t}const q=e=>({name:e[0],level:e[1],rank:e[2]||"",faction:e[3]||"",doing:e[4]||"",ties:e[5]||[],state:e[6]||"",id:e[7]||null}),F=e=>c(e||"")[bi]()[aE](/['’]/g,"")[aE](/[^\p{L}\p{M}\p{N}]+/gu,"-")[aE](/^-+|-+$/g,""),z=(e,t,n)=>n?{slug:F(t),referenceId:n,fileTypeSlug:e}:null,U=/^(marines|world government|cipher pol|sword|world nobles|knights of god|impel down jailers|smoker's pursuit|special science group)$|\bmarine (\d+\w* )?branch$/i,X=(e,t,n)=>"The player's character is a "+e+": the opponents are "+t+"; the people in your_side_here are "+(n||"allies and superiors")+bk,B={marine:[U,X("Marine","pirates and criminals")],"cipher-pol":[U,X("Cipher Pol agent","pirates, criminals and Revolutionaries")],revolutionary:[/^revolutionary army$/i,X("Revolutionary","the World Government, Marines, corrupt rulers and slavers","comrades"),!0]},K=e=>new Error("This Arc has no saved season plan to "+e+". Play the current episode from the Episode tracker."),Q=(e,t)=>e+3+l((t-1)/2),J=(e,t)=>c(e||"")[ci]()[aa]<t,V=e=>[...d((e.actors||[]).map(e=>F(e.actor?.slug||e.actor?.[a4]||e.actor))[ab](p))]
 function G(e){const t=i(o(e)),n=()=>o(t)[aa]<=9e3
-!n()&&t[al]&&(t[al].truth=W(t[al].truth,400))
-for(const e of[a8,aS,"opponents_late_in_the_season",bs])n()||(t[e]=[])
-return!n()&&t[al]&&(t[al]={name:t[al][a2],premise:t[al].premise}),n()||(t[a4]=(t[a4]||[])[aq](0,4)),n()||(t.faces=(t.faces||[])[aq](0,4)),o(t)}function H(e,t,n){const a=e[am][br](e=>e[ad]>t&&e[av])
-return{...a&&{next_draft:[a[aE],a[aH],a.choice,a[bU]][ab](Boolean)[a$](" | ")},guidance:"Run Plan Season with check. Copy arc, episode and scene_turn. Give only the witnessed outcome. Use played once the episode's choice is made, by words or by force. Use continues only while that choice still waits. Use left on moving on. Set next_fits true only if the next draft still follows."+(cb===n?.source&&a?" After a fight, answer next_fits even on continues. Check who is free to act and where they ended up before keeping a draft.":"")+(n?.[b2]?" Keep this witnessed outcome: "+n[b2]:"")+" Follow next_call."}}const Z=(e,t)=>{const n=Q(e,t),a=h[ab](e=>e[0]<=n-(t<6?1:0))[cH]((e,t)=>t[0]-e[0])[0]
-return[1,2,5][ac](t)?"No fight needed.":"A fight this party can win or lose: level "+n+" or lower"+(a?", for example "+a[1]+aX+a[0]+") under a local name":"")+bh}
+!n()&&t[ao]&&(t[ao].truth=W(t[ao].truth,400))
+for(const e of[ba,aU,"opponents_late_in_the_season",bv])n()||(t[e]=[])
+return!n()&&t[ao]&&(t[ao]={name:t[ao][a4],premise:t[ao].premise}),n()||(t[a6]=(t[a6]||[])[ar](0,4)),n()||(t.faces=(t.faces||[])[ar](0,4)),o(t)}function H(e,t,n){const a=e[aj][bu](e=>e[ac]>t&&e[ax])
+return{...a&&{next_draft:[a[az],a[aK],a.choice,a[bW]][ab](Boolean)[a$](" | ")},guidance:"Run Plan Season with check. Copy arc, episode and scene_turn. Give only the witnessed outcome. Use played once the episode's choice is made, by words or by force. Use continues only while that choice still waits. Use left on moving on. Set next_fits true only if the next draft still follows."+(b$===n?.source&&a?" After a fight, answer next_fits even on continues. Check who is free to act and where they ended up before keeping a draft.":"")+(n?.[b5]?" Keep this witnessed outcome: "+n[b5]:"")+" Follow next_call."}}const Z=(e,t)=>{const n=Q(e,t),a=f[ab](e=>e[0]<=n-(t<6?1:0))[cJ]((e,t)=>t[0]-e[0])[0]
+return[1,2,5][ad](t)?"No fight needed.":"A fight this party can win or lose: level "+n+" or lower"+(a?", for example "+a[1]+aY+a[0]+") under a local name":"")+bk}
 function Y(e,t,n,a){t||u("Cannot revise the plan without its season notes. Check the Arc before settling.")
-const s=e.map(e=>ah===e[aj]?e:{number:e[ad],status:e[aj],written:!1,title:"Not written yet",place:"",cast:[],opponents:[],what_happens:"",if_ignored:"",choice:"",cliffhanger:""}),o=s.map(e=>{if(ah===e[aj])return{episode:e[ad],beat:e[a5]}
-const o=e[ad]===s[aa]?g.at(-1):g[e[ad]-1]||g.at(-2),i=t.beats?.[e[ad]-1]?.[bM]||[]
-return{episode:e[ad],beat:o[0],what_it_is:o[1],bring_on_stage:n?i[ab](t=>n(e,t)):[],fight:Z(a||t.party_level||1,e[ad])}}),{region:i,sea:r,party_level:l,side:c,shape:p,twist:d}=t
+const s=e.map(e=>ah===e[al]?e:{number:e[ac],status:e[al],written:!1,title:"Not written yet",place:"",cast:[],opponents:[],what_happens:"",if_ignored:"",choice:"",cliffhanger:""}),o=s.map(e=>{if(ah===e[al])return{episode:e[ac],beat:e[a7]}
+const o=e[ac]===s[aa]?g.at(-1):g[e[ac]-1]||g.at(-2),i=t.beats?.[e[ac]-1]?.[bj]||[]
+return{episode:e[ac],beat:o[0],what_it_is:o[1],bring_on_stage:n?i[ab](t=>n(e,t)):[],fight:Z(a||t.party_level||1,e[ac])}}),{region:i,sea:r,party_level:l,side:c,shape:p,twist:d}=t
 return{episodes:s,notes:G({region:i,sea:r,party_level:l,side:c,shape:p,twist:d,beats:o})}}const ee="Run Plan Season with replan true and a situation that says what happened."
-async function te(game,e,t,a,o){const i=c(e[a9]||"")[ci](),r=b(T(i))
-if(!i||!o&&a[aI]?.arc===e[af]&&b(T(a[aI][bz]||""))===r)return""
-const l=e=>f(e[aF])||[a0,"captured","neutralized"][ac](e[aA]),p=(e,t)=>o?b(e):(t?e+", leader of the "+i+",":i)+" is out of the story. "+ee,d=a.Takedowns||{},u=e[cf]||0,f=e=>{const a=b(T(e))
-return(t&&t.advancement_history||[])[a7](e=>e&&"xp"===e.kind&&(e.day||0)>=u&&/^Defeated /[bL](e[bP]||"")&&e[bP][aq](9)[ba](bb)[ao](n(d[e.transaction_key]||{}).flat())[a7](e=>b(T(e))===a))}
-for(const e of[bi,"NPC"])try{const t=await game.files(e).get(i)
-if(t&&b(t[aF])===r)return l(t)?p(t[aF]):""}catch(e){}let h=!1
+async function te(game,e,t,a,o){const i=c(e[bb]||"")[ci](),r=b(T(i))
+if(!i||!o&&a[aL]?.arc===e[af]&&b(T(a[aL][bC]||""))===r)return""
+const l=e=>h(e[aF])||[a1,"captured","neutralized"][ad](e[aC]),p=(e,t)=>o?b(e):(t?e+", leader of the "+i+",":i)+" is out of the story. "+ee,d=a.Takedowns||{},u=e[cj]||0,h=e=>{const a=b(T(e))
+return(t&&t.advancement_history||[])[a3](e=>e&&"xp"===e.kind&&(e.day||0)>=u&&/^Defeated /[bM](e[bR]||"")&&e[bR][ar](9)[bc](bd)[ap](n(d[e.transaction_key]||{}).flat())[a3](e=>b(T(e))===a))}
+for(const e of[bl,"NPC"])try{const t=await game.files(e).get(i)
+if(t&&b(t[aF])===r)return l(t)?p(t[aF]):""}catch(e){}let f=!1
 try{const t=await game.files("Faction").get(i)
-h=!!t
+f=!!t
 const n=t?.boss
-if(n?.[ak]&&[bN,"npc"][ac](n[aZ])){const t="npc"===n[aZ]?"NPC":bi,a=await game.files(t).get(n)
+if(n?.[am]&&[bO,"npc"][ad](n[a_])){const t="npc"===n[a_]?"NPC":bl,a=await game.files(t).get(n)
 if(!a?.[aF])return""
-const o=a[aF],i=b(T(a.$slug||"")),r=b(o),d=e=>{if(e?.[ak])return e[ak]===a[af]
-const t="string"==typeof e?e:e&&(e.slug||e[a2])||"",n=c(t)[ci]()[ba]("/").pop()[ba]("#")[0]
+const o=a[aF],i=b(T(a.$slug||"")),r=b(o),d=e=>{if(e?.[am])return e[am]===a[af]
+const t="string"==typeof e?e:e&&(e.slug||e[a4])||"",n=c(t)[ci]()[bc]("/").pop()[bc]("#")[0]
 return!!n&&(b(T(n))===r||!!i&&b(T(n))===i)}
-if(!(e.characters||[])[a7](d)&&!(e[am]||[])[a7](e=>[e[b3],e[aB]][a7](e=>s(e)&&e[a7](d))))return""
-if(l(a))return p(o,!0)}}catch(e){}return!h&&f(i)?p(i,!1):""}const ne=(e,t)=>{const n=e[bj](e=>ah!==e[aj])
+if(!(e.characters||[])[a3](d)&&!(e[aj]||[])[a3](e=>[e[b6],e[aD]][a3](e=>s(e)&&e[a3](d))))return""
+if(l(a))return p(o,!0)}}catch(e){}return!f&&h(i)?p(i,!1):""}const ne=(e,t)=>{const n=e[bm](e=>ah!==e[al])
 return n>=0&&(n<e[aa]-1||!t)}
-async function ae(game,e,t,n,a,s){const o=function(e,t,n,a){const s=aw+t[ad]+bD+n
-return t[av]?[[bV,W(e,158)],[bu,W(s+bb+t[a5]+" ("+t[aE]+"), draft: "+t[aH],158)],["Cast",W((t[b3]||[])[a$](bb),158)],["Opponents",W((t[aB]||[])[a$](bb)||"Nobody to fight in this episode.",158)],["If the player does nothing",W(t[bA],158)],[cp,W("The choice: "+String(t.choice||"")[aC](/^The choice:\s*/i,""),158)],["A sign to show",W("Possible ending: "+t[bU],158)],...a?[[b4,W(a,158)]]:[]]:[[bV,W(e,158)],[bu,s+", Not written yet."],[cp,"Not written yet. Run Plan Season with no input before play."],...a?[[b4,W(a,158)]]:[]]}(e,t,n,a?"":s)[ao](a?[["Rewrite first",aw+t[ad]+" needs a change before play. "+S+cT]]:[])
-await x(game,{trackers:{Episode:{hidden:!0,lasts:cI,fields:o.map(([e,t])=>({kind:bK,label:e,text:t}))}}})}const se=e=>e[ab](e=>e[av]).map(e=>e[aE])[ab]((e,t,n)=>e&&n[bj](t=>b(t)===b(e))===t),oe=e=>1===e[aa]?cJ+e[0]:"episodes "+(e.at(-1)-e[0]===e[aa]-1?e[0]+" to ":e[aq](0,-1)[a$](bb)+aG)+e.at(-1),ie="episodes: list with number, title, place (existing), cast (2-6 exact names), opponents (within reach or []), what_happens (who does what/why, naming cast, built on a One Piece feat, gag, vow, reveal or wonder), if_ignored, choice, cliffhanger. write_these gives beat, cast and fight."
-function re(e,t,n){const{homeOf:a,partyNow:s,regions:o,presence:i}=n,r=e=>e?.[aY](e=>{const[a,s]=c(e)[ba](aX)
-return n[a0].has(b(a))||s&&(!i[b0](a,n[cq]||t.region)||!n.verified(a))?[]:[s&&(n.refresh(a)||i.today>1)?n[bP](a,parseInt(s,10),e):e]}),l={...n.live,...e[ax]&&{last_outcome:e[ax]}},u=e[am],f=u[ab](e=>!e[av]&&ah!==e[aj]),h=u[aa]-f[aa],m=e[aK]?.[au](cr)
-if(!m&&!f[aa])return{...l,done:!0,tell_them:"The season is fully written: "+u[aa]+" episodes. If the current draft no longer fits the last outcome and scene, run Plan Season with replan true.",next_call:null}
-const w=f[aq](0,4),g=w.map(e=>e[ad]),y=u[ab](e=>e[av])[aY](e=>e[b3]||[]),_=e=>t=>(e=>!n[a0].has(b(e))&&b(e)!==b(n.pc?.[aF]))(t)&&n.verified(t)&&!i[ay](t)&&!le(t,e,a,s,n.movedTo),v=u[br](e=>ah!==e[aj])?.[ad]||1,S=(e,t)=>n=>_(e)(n)&&(t===v?i[b0](n,e):i.stays(n,e)),k=e=>(o[e]||[]).map(e=>e[0])[ab](_(e)),x=(t.faces||[])[ao](t.opponents_within_reach||[],t[a4]||[]).map(e=>c(e)[ba](aX)[0])[ao](n[cq]?k(n[cq]):[])[ab]((e,t,a)=>e&&!/^Nobody named/[bL](e)&&a[by](e)===t&&!y[ac](e)&&_(n[cq])(e)&&i[b0](e,n[cq]))[aq](0,6),P=w.map(e=>{const a=t.beats?.[e[ad]-1]||{},r=n[cq]||D([T(e[aE])])?.[0],l=(a[bM]||e[b3]||[])[ab](S(r,e[ad])),c=k(r)[ab](S(r,e[ad])),d=c[ab](e=>!y[ac](e))[ao](c,s.map(e=>n.known[e]?.[a2])[ab](p)[ao]((o[bv+t.sea]||[]).map(e=>e[0]))[ab](S(r,e[ad])))
+async function ae(game,e,t,n,a,s){const o=function(e,t,n,a){const s=av+t[ac]+bF+n
+return t[ax]?[[bX,W(e,158)],[bw,W(s+bd+t[a7]+(t[az]?" ("+t[az]+cV:"")+", draft: "+t[aK],158)],["Cast",W((t[b6]||[])[a$](bd),158)],["Opponents",W((t[aD]||[])[a$](bd)||"Nobody to fight in this episode.",158)],["If the player does nothing",W(t[bD],158)],[cs,W("The choice: "+String(t.choice||"")[aE](/^The choice:\s*/i,""),158)],["A sign to show",W("Possible ending: "+t[bW],158)],...a?[[b7,W(a,158)]]:[]]:[[bX,W(e,158)],[bw,s+", Not written yet."],[cs,"Not written yet. Run Plan Season with no input before play."],...a?[[b7,W(a,158)]]:[]]}(e,t,n,a?"":s)[ap](a?[["Rewrite first",av+t[ac]+" needs a change before play. "+S+cW]]:[])
+await x(game,{trackers:{Episode:{hidden:!0,lasts:cK,fields:o.map(([e,t])=>({kind:bN,label:e,text:t}))}}})}const se=e=>e[ab](e=>e[ax]).map(e=>e[az])[ab]((e,t,n)=>e&&n[bm](t=>b(t)===b(e))===t),oe=e=>1===e[aa]?cL+e[0]:"episodes "+(e.at(-1)-e[0]===e[aa]-1?e[0]+" to ":e[ar](0,-1)[a$](bd)+aG)+e.at(-1),ie="episodes: list with number, title, place (existing), cast (2-6 exact names), opponents (within reach or []), what_happens (who does what/why, naming cast, built on a One Piece feat, gag, vow, reveal or wonder), if_ignored, choice, cliffhanger. write_these gives beat, cast and fight."
+function re(e,t,n){const{homeOf:a,partyNow:s,regions:o,presence:i}=n,r=e=>e?.[aZ](e=>{const[a,s]=c(e)[bc](aY)
+return n[a1].has(b(a))||s&&(!i[b3](a,n[cu]||t.region)||!n.verified(a))?[]:[s&&(n.refresh(a)||i.today>1)?n[bR](a,parseInt(s,10),e):e]}),l={...n.live,...e[aw]&&{last_outcome:e[aw]}},u=e[aj],h=u[ab](e=>!e[ax]&&ah!==e[al]),f=u[aa]-h[aa],m=e[aI]?.[aq](bP)
+if(!m&&!h[aa])return{...l,done:!0,tell_them:"The season is fully written: "+u[aa]+" episodes. If the current draft no longer fits the last outcome and scene, run Plan Season with replan true.",next_call:null}
+const w=h[ar](0,4),g=w.map(e=>e[ac]),y=u[ab](e=>e[ax])[aZ](e=>e[b6]||[]),_=e=>t=>(e=>!n[a1].has(b(e))&&b(e)!==b(n.pc?.[aF]))(t)&&n.verified(t)&&!i[aA](t)&&!le(t,e,a,s,n.movedTo),v=u[bu](e=>ah!==e[al])?.[ac]||1,S=(e,t)=>n=>_(e)(n)&&(t===v?i[b3](n,e):i.stays(n,e)),k=e=>(o[e]||[]).map(e=>e[0])[ab](_(e)),x=(t.faces||[])[ap](t.opponents_within_reach||[],t[a6]||[]).map(e=>c(e)[bc](aY)[0])[ap](n[cu]?k(n[cu]):[])[ab]((e,t,a)=>e&&!/^Nobody named/[bM](e)&&a[bB](e)===t&&!y[ad](e)&&_(n[cu])(e)&&i[b3](e,n[cu]))[ar](0,6),E=w.map(e=>{const a=t.beats?.[e[ac]-1]||{},r=n[cu]||D([T(e[az])])?.[0],l=(a[bj]||e[b6]||[])[ab](S(r,e[ac])),c=k(r)[ab](S(r,e[ac])),d=c[ab](e=>!y[ad](e))[ap](c,s.map(e=>n.known[e]?.[a4])[ab](p)[ap]((o[bx+t.sea]||[]).map(e=>e[0]))[ab](S(r,e[ac])))
 for(const e of d){if(l[aa]>=2)break
-l[ac](e)||l[aQ](e)}return{number:e[ad],beat:a.beat||e[a5],what_it_is:a.what_it_is||"",...r&&{place:r},bring_on_stage:i.paired(l),fight:a[cb]||""}}),C=!n.live[bk]&&n[cq]?k(n[cq]).map(e=>i.daysLine(e,n[cq]))[ab](p):[],$={...l,...n[aE]&&{current_place:n[aE]},present:r(n.present),...t.side&&{side:t.side,your_side_here:r(t.your_side_here)},...t[a8]&&{far_above_the_party:r(t[a8])},write_these:P,not_seen_yet:x,...C[aa]&&{comes_and_goes:C[aq](0,6)}},E=se(u),A=d(y.map(b))[cm],I=E[aa]&&E[aa]<3,j=" The season needs 3 or more places and 6 or more existing people across its episodes"+(I?": use a place other than "+E[a$](aG)+" in these":"")+(A&&A<6?(I?b5:bE)+"bring on "+(6-A)+" more people":"")+bh
-if(m){const e=t[al],a=d([...n[a0]].map(q)),s=n.live[bk]||t[bw]?.[a7](e=>a.has(e)||n.changed.has(e))||e?.who_wants_what?.[a7](e=>n[a0].has(b(e[ba](":")[0])))?null:e
-return{...$,canon_storyline:s||null,the_strong_here:r(t[a4]),faces:r(t.faces),shape:t.shape,twist_rolled:t[cK],tell_them:"Write the season and "+oe(g)+bZ+(t.side?t.side+bC:"")+(s?"This place has a canon storyline, "+s[a2]+" (canon_storyline): build the season on it. ":"")+"Shape: "+t.shape+" season: title, question, power ("+(n.live[bk]?"confirmed person/faction":"from the_strong_here")+", exact name), scheme (step by step if unstopped), twist (named people: "+t[cK]+"), finale (climax and two endings). "+ie+j+" Use research() on the power first. The plan stays with you: your reply to the player is the story alone.",next_call:"Run Plan Season once with "+oe(g)+". Nest title, question, power, scheme, twist and finale inside season."}}return((e,t)=>{const n=e[ab](e=>!1===e?.[av]&&ah!==e[aj])
-return n[0]?.[ad]<=t+2?n:[]})(u,v)[0]?{...$,tell_them:h+bD+u[aa]+" episodes are written. Write "+oe(g)+bZ+ie+j+" Start from last_outcome and current scene; keep choices open, revise season if needed."+(x[aa]?" Not seen yet this season: "+x[a$](bb)+bh:""),next_call:"Run Plan Season with episodes ("+oe(g)+")."}:{...l,tell_them:"Enough episodes are written. Go on with the story.",next_call:null}}const le=(e,t,n,a,s)=>{if(a[ac](b(e)))return!1
+l[ad](e)||l[aS](e)}return{number:e[ac],beat:a.beat||e[a7],what_it_is:a[cf]||"",...r&&{place:r},bring_on_stage:i.paired(l),fight:a[b$]||""}}),P=!n.live[bo]&&n[cu]?k(n[cu]).map(e=>i.daysLine(e,n[cu]))[ab](p):[],$={...l,...n[az]&&{current_place:n[az]},present:r(n.present),...t.side&&{side:t.side,your_side_here:r(t.your_side_here)},...t[ba]&&{far_above_the_party:r(t[ba])},write_these:E,not_seen_yet:x,...P[aa]&&{comes_and_goes:P[ar](0,6)}},C=se(u),A=d(y.map(b))[cq],I=C[aa]&&C[aa]<3,j=" The season needs 3 or more places and 6 or more existing people across its episodes"+(I?": use a place other than "+C[a$](aG)+" in these":"")+(A&&A<6?(I?b8:bG)+"bring on "+(6-A)+" more people":"")+bk
+if(m){const e=t[ao],a=d([...n[a1]].map(F)),s=n.live[bo]||t[by]?.[a3](e=>a.has(e)||n.changed.has(e))||e?.who_wants_what?.[a3](e=>n[a1].has(b(e[bc](":")[0])))?null:e
+return{...$,canon_storyline:s||null,the_strong_here:r(t[a6]),faces:r(t.faces),shape:t.shape,twist_rolled:t[cM],tell_them:"Write the season and "+oe(g)+b0+(t.side?t.side+bz:"")+(s?"This place has a canon storyline, "+s[a4]+" (canon_storyline): build the season on it. ":"")+"Shape: "+t.shape+" season: title, question, power ("+(n.live[bo]?"confirmed person/faction":"from the_strong_here")+", exact name), scheme (step by step if unstopped), twist (named people: "+t[cM]+"), finale (climax and two endings). "+ie+j+" Use research() on the power first. The plan stays with you: your reply to the player is the story alone.",next_call:"Run Plan Season once with "+oe(g)+". Nest title, question, power, scheme, twist and finale inside season."}}return((e,t)=>{const n=e[ab](e=>!1===e?.[ax]&&ah!==e[al])
+return n[0]?.[ac]<=t+2?n:[]})(u,v)[0]?{...$,tell_them:f+bF+u[aa]+" episodes are written. Write "+oe(g)+b0+ie+j+" Start from last_outcome and current scene; keep choices open, revise season if needed."+(x[aa]?" Not seen yet this season: "+x[a$](bd)+bk:""),next_call:"Run Plan Season with episodes ("+oe(g)+")."}:{...l,tell_them:"Enough episodes are written. Go on with the story.",next_call:null}}const le=(e,t,n,a,s)=>{if(a[ad](b(e)))return!1
 const o=s&&s[b(e)]
-if(o)return!!t&&!o[ac](t)
+if(o)return!!t&&!o[ad](t)
 const i=n[b(e)]
-return!(!t||!i||i===t||/^At sea/[bL](i))}
+return!(!t||!i||i===t||/^At sea/[bM](i))}
 function ce(e,s,o,i,r,l){const c={},p={},u=i-o+1
 for(const[e,n]of t(s))for(const t of n)c[t[0]]=e
-for(const t of[...a(e[aR]),...a(e[a0]||{})])p[b(t)]=t
-e[a0]&&(r=r[ab](t=>!e[a0][p[t]]&&(!e[ay]?.has(p[t])||l?.[ac](t))))
-const f=(t,n)=>{const a=N(e,t,n)
-return null===a?c[t]||(e[az][t]||[])[9]||null:a},h=(e,t)=>t&&!r[ac](b(e))&&p[b(e)]||null,m=(e,t)=>{const n=[]
-for(let a=o;a<=i;a++)f(e,a)===t&&n[aQ](a)
-return n},w=(e,t)=>{const n=h(e,t),a=n?m(n,t):[]
+for(const t of[...a(e[aT]),...a(e[a1]||{})])p[b(t)]=t
+e[a1]&&(r=r[ab](t=>!e[a1][p[t]]&&(!e[aA]?.has(p[t])||l?.[ad](t))))
+const h=(t,n)=>{const a=N(e,t,n)
+return null===a?c[t]||(e[aB][t]||[])[9]||null:a},f=(e,t)=>t&&!r[ad](b(e))&&p[b(e)]||null,m=(e,t)=>{const n=[]
+for(let a=o;a<=i;a++)h(e,a)===t&&n[aS](a)
+return n},w=(e,t)=>{const n=f(e,t),a=n?m(n,t):[]
 if(!n||!a[aa]||a[aa]===u)return null
 const s=[]
 for(const e of a){const t=s[s[aa]-1]
-t&&t.to===e-1?t.to=e:s[aQ]({from:e,to:e})}return s.map(e=>({from:e[cs],to:e.to===i?0:e.to}))},g=(e,t)=>{const n=w(e,t)
+t&&t.to===e-1?t.to=e:s[aS]({from:e,to:e})}return s.map(e=>({from:e[cv],to:e.to===i?0:e.to}))},g=(e,t)=>{const n=w(e,t)
 if(!n)return null
 const a=1===n[aa]
-return[n.map(e=>{const t=e[cs]>o
-return t&&e.to?(e.to===e[cs]?"on Day "+e[cs]:bO+e[cs]+" to Day "+e.to)+(a?" only":""):t?bO+e[cs]:"until Day "+e.to})[a$](aG),"cast "+e+" only in an episode played "+n.map(e=>{const t=e[cs]>o
-return t&&!e.to?bO+e[cs]+" on":t?"on "+(e.to===e[cs]?"Day "+e[cs]:"Days "+e[cs]+" to "+e.to):"by Day "+e.to})[a$](cL)+bh]},y={}
-for(const t of a(e[aR])){if((l||r)[ac](b(t))||e[a0]?.[t])continue
+return[n.map(e=>{const t=e[cv]>o
+return t&&e.to?(e.to===e[cv]?"on Day "+e[cv]:bQ+e[cv]+" to Day "+e.to)+(a?" only":""):t?bQ+e[cv]:"until Day "+e.to})[a$](aG),"cast "+e+" only in an episode played "+n.map(e=>{const t=e[cv]>o
+return t&&!e.to?bQ+e[cv]+" on":t?"on "+(e.to===e[cv]?"Day "+e[cv]:"Days "+e[cv]+" to "+e.to):"by Day "+e.to})[a$](cN)+bk]},y={}
+for(const t of a(e[aT])){if((l||r)[ad](b(t))||e[a1]?.[t])continue
 const n=j(e,t,o)
-n?.[au](aW)&&!e[a0]?.[n[aq](5)]&&aL!==f(t,o)&&(y[b(t)]={n:t,escort:n[aq](5)})}return{today:o,travel:y,unplaced:e=>{const t=p[b(e)]
-return t&&!(l||r)[ac](b(t))&&aL===f(t,o)?t+" is at an unconfirmed location":null},paired:e=>[...d(e[aY](e=>{const t=y[b(e)]?.[cM]
-return t&&!(l||r)[ac](b(t))?[e,t]:[e]}))],passage:(t,n,a,s)=>{const o=y[b(t)]
-return!o||a[ac](b(o[cM]))||(l||r)[ac](b(o[cM]))||s&&n&&m(o.n,n)[a7](t=>!j(e,o.n,t)?.[au](aW))?null:o.n+bF+o[cM]},possible:(e,t)=>{const n=h(e,t)
-return!n||m(n,t)[aa]>0},namedIn:e=>n(p)[ab](t=>!r[ac](b(t))&&pe(e,t)),there:(e,t)=>{const n=h(e,t)
-return!n||f(n,o)===t},stays:(e,t)=>{const n=h(e,t)
+n?.[aq](aX)&&!e[a1]?.[n[ar](5)]&&aN!==h(t,o)&&(y[b(t)]={n:t,escort:n[ar](5)})}return{today:o,travel:y,unplaced:e=>{const t=p[b(e)]
+return t&&!(l||r)[ad](b(t))&&aN===h(t,o)?t+" is at an unconfirmed location":null},paired:e=>[...d(e[aZ](e=>{const t=y[b(e)]?.[cO]
+return t&&!(l||r)[ad](b(t))?[e,t]:[e]}))],passage:(t,n,a,s)=>{const o=y[b(t)]
+return!o||a[ad](b(o[cO]))||(l||r)[ad](b(o[cO]))||s&&n&&m(o.n,n)[a3](t=>!j(e,o.n,t)?.[aq](aX))?null:o.n+bH+o[cO]},possible:(e,t)=>{const n=f(e,t)
+return!n||m(n,t)[aa]>0},namedIn:e=>n(p)[ab](t=>!r[ad](b(t))&&pe(e,t)),there:(e,t)=>{const n=f(e,t)
+return!n||h(n,o)===t},stays:(e,t)=>{const n=f(e,t)
 return!n||m(n,t)[aa]===u},daysLine:(e,t)=>{const n=g(e,t)
-return n&&e+" is at "+t+bC+n[0]+" (canon calendar). "+n[1][aC](/^c/,"C")},castWhen:(e,t)=>{const n=g(e,t)
-return n?n[1][aC](/^c/,"C"):""},notToday:(t,n)=>{if(e[a0]?.[p[b(t)]])return t+ge
-const a=h(t,n)
-if(!a||f(a,o)===n)return null
+return n&&e+" is at "+t+bz+n[0]+" (canon calendar). "+n[1][aE](/^c/,"C")},castWhen:(e,t)=>{const n=g(e,t)
+return n?n[1][aE](/^c/,"C"):""},notToday:(t,n)=>{if(e[a1]?.[p[b(t)]])return t+ye
+const a=f(t,n)
+if(!a||h(a,o)===n)return null
 const s=(w(t,n)||[])[0]
-return s&&s[cs]>o?t+" reaches "+n+" on Day "+s[cs]:t+bG+(e=>{const t=f(p[b(e)],o)
-return cF===t?"gone from the story":aL===t?"at an unconfirmed location":t?ye(t):"away"})(t)+cu+n}}}const pe=(e,t)=>c(e||"")[ba](t)[a7]((e,n,a)=>n&&(/\p{Lo}/u[bL](t)||!/\p{L}$/u[bL](a[n-1])&&!/^\p{L}/u[bL](e))),de=(e,t,n,a)=>{const s=(e[az].Luffy||[])[7]
-if(!s||!n||!t[ac]("luffy"))return e
-const o=r(-1,null==(e.at[s]||[])[1]?-1:e.at[s][1],...(e[aR].Luffy||[])[ab](e=>e[1]<=a).map(e=>e[0]))
-return{...e,at:{...e.at,[s]:[n,o]}}},ue=a(_),fe=["number","title","place","cast","opponents",...ue],he=(t,n)=>{const a=n?.beats?.[t[ad]-1]?.[bH]
-return{...e(fe[ab](e=>null!=t[e]).map(e=>[e,t[e]])),...a&&{offstage:a}}},me=e=>(e[b3]||[])[aq](0,6)[ao]((e[aB]||[])[aq](0,4)).map(e=>b(T(e))),we=(e,t)=>(t||[])[ab](t=>!me(e)[ac](b(t))&&ue[a7](n=>pe(e[n],t))),ge=" is gone from the story",ye=e=>/^At sea: /[bL](e)?e[aC](/^At sea: /,"at sea in the "):"at "+e,_e=(e,t)=>e[b(t)]?.id||b(t)
-function be(e,t,n){const{known:a,pc:s,P:o,troopsNow:i,homeOf:r,partyNow:l,presence:u}=n,f=[],m=(t,n)=>P(e[t],n)
-J(e[a5],3)&&f[aQ]("no title."),J(e[aE],3)&&f[aQ]("no place.")
-const w=e[b3][aq](0,6).map(e=>P(e,80)),g=d(),y=w[ab](e=>a[b(e)]),v=w[ab](e=>!a[b(e)]),S=(e[aB]||[])[aq](0,4).map(e=>P(e,80))[ab](p),k=aM!==t[aj],x=me(e),C=we(e,e[bH])
-for(const e of d(w[ao](S)))n[a0].has(b(T(e)))&&f[aQ](T(e)+ge+". Remove them from the cast and opponents."),n.away(e,k)&&f[aQ](e+" is away. Choose someone present.")
-for(const e of y){const t=_e(a,e)
-g.has(t)&&f[aQ](e+" appears twice. Replace the duplicate."),g.add(t)}(e[b3][aa]>6||g[cm]<2||v[aa])&&f[aQ]("Cast 2 to 6 people by exact name"+(v[aa]?" (not found: "+v[a$](bb)+")":"")+bh)
-const $=D([T(m(aE,80))])?.[0],E=[...d(y[ao](S[ab](e=>a[b(e)])))],A=E[ab](e=>(k||!n.sceneNow[ac](b(e)))&&le(e,$,r,l,n.movedTo))
-A[aa]&&f[aQ](A.map(e=>((e,t,n)=>{const a=(n||{})[b(e)],s=(a||[])[ab](e=>cF!==e)
-return a?e+(s[aa]?bG+s.map(ye)[a$](" / ")+" during this season (canon calendar)":ge):e+" lives in "+t[b(e)]})(e,r,n.movedTo))[a$](bb)+", not "+$+": cast people of "+$+", the party or people at sea.")
+return s&&s[cv]>o?t+" reaches "+n+" on Day "+s[cv]:t+bI+(e=>{const t=h(p[b(e)],o)
+return cH===t?"gone from the story":aN===t?"at an unconfirmed location":t?_e(t):"away"})(t)+cw+n}}}const pe=(e,t)=>c(e||"")[bc](t)[a3]((e,n,a)=>n&&(/\p{Lo}/u[bM](t)||!/\p{L}$/u[bM](a[n-1])&&!/^\p{L}/u[bM](e))),de=(e,t,n,a)=>{const s=(e[aB].Luffy||[])[7]
+if(!s||!n||!t[ad]("luffy"))return e
+const o=r(-1,null==(e.at[s]||[])[1]?-1:e.at[s][1],...(e[aT].Luffy||[])[ab](e=>e[1]<=a).map(e=>e[0]))
+return{...e,at:{...e.at,[s]:[n,o]}}},ue=a(_),he=["number","title","place","cast","opponents",...ue],fe=e=>/^No fight/[bM](e)?[]:[(/for example ([^(]+) \(level/.exec(e)||[0,""])[1][ci]()][ab](p),me=(t,n)=>{const a=n?.beats?.[t[ac]-1]?.[bJ]
+return{...e(he[ab](e=>null!=t[e]).map(e=>[e,t[e]])),...a&&{offstage:a}}},we=e=>(e[b6]||[])[ar](0,6)[ap]((e[aD]||[])[ar](0,4)).map(e=>b(T(e))),ge=(e,t)=>(t||[])[ab](t=>!we(e)[ad](b(t))&&ue[a3](n=>pe(e[n],t))),ye=" is gone from the story",_e=e=>/^At sea: /[bM](e)?e[aE](/^At sea: /,"at sea in the "):"at "+e,be=(e,t)=>e[b(t)]?.id||b(t)
+function ve(e,t,n){const{known:a,pc:s,P:o,troopsNow:i,homeOf:r,partyNow:l,presence:u}=n,h=[],m=(t,n)=>E(e[t],n)
+J(e[a7],3)&&h[aS]("no title."),!J(e[az],3)||aJ===t[al]&&t[ax]&&!t[az]||h[aS]("no place.")
+const w=e[b6][ar](0,6).map(e=>E(e,80)),g=d(),y=w[ab](e=>a[b(e)]),v=w[ab](e=>!a[b(e)]),S=(e[aD]||[])[ar](0,4).map(e=>E(e,80))[ab](p),k=aJ!==t[al],x=we(e),P=ge(e,e[bJ])
+for(const e of d(w[ap](S)))n[a1].has(b(T(e)))&&h[aS](T(e)+ye+". Remove them from the cast and opponents."),n.away(e,k)&&h[aS](e+" is away. Choose someone present.")
+for(const e of y){const t=be(a,e)
+g.has(t)&&h[aS](e+" appears twice. Replace the duplicate."),g.add(t)}(e[b6][aa]>6||g[cq]<2||v[aa])&&h[aS]("Cast 2 to 6 people by exact name"+(v[aa]?" (not found: "+v[a$](bd)+cV:"")+bk)
+const $=D([T(m(az,80))])?.[0],C=[...d(y[ap](S[ab](e=>a[b(e)])))],A=C[ab](e=>(k||!n.sceneNow[ad](b(e)))&&le(e,$,r,l,n.movedTo))
+A[aa]&&h[aS](A.map(e=>((e,t,n)=>{const a=(n||{})[b(e)],s=(a||[])[ab](e=>cH!==e)
+return a?e+(s[aa]?bI+s.map(_e)[a$](" / ")+" during this season (canon calendar)":ye):e+" lives in "+t[b(e)]})(e,r,n.movedTo))[a$](bd)+", not "+$+": cast people of "+$+", the party or people at sea.")
 const I=[]
-if($)for(const e of E)if(!A[ac](e))if(aM===t[aj]){const n=u[cU](e,$)
-n&&f[aQ](n+" (canon calendar); today is Day "+u.today+cV+e+" out of episode "+t[ad]+bh+(u.castWhen(e,$)?bC+u.castWhen(e,$):""))}else u.stays(e,$)||I[aQ](u.daysLine(e,$)||e+" is not at "+$+" every day of the season (canon calendar).")
-const j=d(x.map(u[ay])[ab](p)),N=e=>u.passage(e,$,x,k),O=d(E.map(N)[ab](p))
-for(const t of ue){const n=u.namedIn(e[t])[ab](e=>{if(s&&b(e)===b(s[aF])||C[ac](e))return!1
-const t=u[ay](e)
+if($)for(const e of C)if(!A[ad](e))if(aJ===t[al]){const n=u[cX](e,$)
+n&&h[aS](n+" (canon calendar); today is Day "+u.today+cY+e+" out of episode "+t[ac]+bk+(u.castWhen(e,$)?bz+u.castWhen(e,$):""))}else u.stays(e,$)||I[aS](u.daysLine(e,$)||e+" is not at "+$+" every day of the season (canon calendar).")
+const j=d(x.map(u[aA])[ab](p)),N=e=>u.passage(e,$,x,k),O=d(C.map(N)[ab](p))
+for(const t of ue){const n=u.namedIn(e[t])[ab](e=>{if(s&&b(e)===b(s[aF])||P[ad](e))return!1
+const t=u[aA](e)
 if(t)return j.add(t),!1
 const n=N(e)
-return n?(O.add(n),!1):k?!u.possible(e,$):u[cU](e,$)})
-n[aa]&&f[aQ](t+" names "+n[a$](aG)+($?cu+$+(k?" during the season":" today"):", gone from the story")+": write "+t+cv+n[a$](aG)+". For a purely historical reference, list the name in offstage.")}j[cm]&&f[aQ]([...j][a$](cg)+". Keep them off stage until a scene, the party or a confirmed arrival places them. List historical references in offstage."),O[cm]&&f[aQ]([...O][a$](cg)+". Keep them together in the cast, remove the passenger or list a purely historical reference in offstage.")
-for(const t of ue[ao](a5))/^\s*not written yet/i[bL](c(e[t]||""))&&f[aQ](t+' still holds the placeholder "Not written yet": replace it with your own '+t+bh)
-for(const t of ue)J(e[t],_[t])&&f[aQ](t+" is too thin ("+_[t]+" characters or more).")
-J(e[aH],_[aH])||!y[aa]||y[a7](t=>b(e[aH])[ac](b(t)[ba](bC)[0]))||f[aQ]("what_happens names none of its cast: say who does what."),ue[ao](a5)[a7](t=>/\b(invent(ed|s)?|made[- ]up|new (npc|character|person))\b/i[bL](c(e[t]||"")))&&f[aQ]("plan no new people: name existing people, or a troop for nameless ones ("+(i[0]?.[1]||"Hired Thug")+").")
-const R=Q(o,t[ad])
-for(const s of S){const o=a[b(s)],r=o?.[bI]||h[br](e=>b(e[1])===b(s))?.[0],l=n.down[b(s)]
-!l||!k&&t[aB]?.[ac](s)||c(e[aH])[ba](o[a2])[a$]("@")[ba](/[.!?]/)[a7](e=>e[ac]("@")&&/\b(recover|escap|free|return)/i[bL](e))||f[aQ](o[a2]+bG+l+(cc===l?". Name an opponent who has a sheet.":". Choose an opponent who is standing, or write in what_happens how "+o[a2]+" recovers, escapes or is freed.")),null==r?f[aQ](o?s+" has no verified level here. Choose a listed opponent or an offered troop.":"opponent "+s+" is neither an existing person nor a troop you were offered."):r>R&&f[aQ](s+" is level "+r+", and this episode allows level "+R+" or lower. Keep "+s+" as the power behind it, seen and feared, and field "+(i[0]?.[1]||"a generic troop")+" under a local name.")}return{done:{...t,title:m(a5,80),place:T(m(aE,80)),cast:w,opponents:S,what_happens:m(aH,600),if_ignored:m(bA,300),choice:m("choice",300),cliffhanger:m(bU,300),written:!0},bad:f,notes:I,refs:C}}const ve=e=>e&&e.$slug&&e[af]?e.$slug+"#"+function(e){const t=String(e),n=1+(t[aa]+8>>6),a=new Array(16*n).fill(0)
+return n?(O.add(n),!1):k?!u.possible(e,$):u[cX](e,$)})
+n[aa]&&h[aS](t+" names "+n[a$](aG)+($?cw+$+(k?" during the season":" today"):", gone from the story")+": write "+t+cx+n[a$](aG)+". For a purely historical reference, list the name in offstage.")}j[cq]&&h[aS]([...j][a$](ck)+". Keep them off stage until a scene, the party or a confirmed arrival places them. List historical references in offstage."),O[cq]&&h[aS]([...O][a$](ck)+". Keep them together in the cast, remove the passenger or list a purely historical reference in offstage.")
+for(const t of ue[ap](a7))/^\s*not written yet/i[bM](c(e[t]||""))&&h[aS](t+' still holds the placeholder "Not written yet": replace it with your own '+t+bk)
+for(const t of ue)J(e[t],_[t])&&h[aS](t+" is too thin ("+_[t]+" characters or more).")
+J(e[aK],_[aK])||!y[aa]||y[a3](t=>b(e[aK])[ad](b(t)[bc](bz)[0]))||h[aS]("what_happens names none of its cast: say who does what."),ue[ap](a7)[a3](t=>/\b(invent(ed|s)?|made[- ]up|new (npc|character|person))\b/i[bM](c(e[t]||"")))&&h[aS]("plan no new people: name existing people, or a troop for nameless ones ("+(i[0]?.[1]||"Hired Thug")+").")
+const R=Q(o,t[ac])
+for(const s of S){const o=a[b(s)],r=o?.[bK]||f[bu](e=>b(e[1])===b(s))?.[0],l=n.down[b(s)]
+!l||!k&&t[aD]?.[ad](s)||c(e[aK])[bc](o[a4])[a$]("@")[bc](/[.!?]/)[a3](e=>e[ad]("@")&&/\b(recover|escap|free|return)/i[bM](e))||h[aS](o[a4]+bI+l+(cg===l?". Name an opponent who has a sheet.":". Choose an opponent who is standing, or write in what_happens how "+o[a4]+" recovers, escapes or is freed.")),null==r?h[aS](o?s+" has no verified level here. Choose a listed opponent or an offered troop.":"opponent "+s+" is neither an existing person nor a troop you were offered."):r>R&&h[aS](s+" is level "+r+", and this episode allows level "+R+" or lower. Keep "+s+" as the power behind it, seen and feared, and field "+(i[0]?.[1]||"a generic troop")+" under a local name.")}return{done:{...t,title:m(a7,80),place:T(m(az,80)),cast:w,opponents:S,what_happens:m(aK,600),if_ignored:m(bD,300),choice:m("choice",300),cliffhanger:m(bW,300),written:!0},bad:h,notes:I,refs:P}}const Se=e=>e&&e.$slug&&e[af]?e.$slug+"#"+function(e){const t=String(e),n=1+(t[aa]+8>>6),a=new Array(16*n).fill(0)
 for(let e=0;e<t[aa];e++)a[e>>2]|=t.charCodeAt(e)<<e%4*8
 a[t[aa]>>2]|=128<<t[aa]%4*8,a[16*n-2]=8*t[aa]
 const s=[],o=[7,12,17,22,5,9,14,20,4,11,16,23,6,10,15,21]
 for(let e=0;e<64;e++)s[e]=0|Math.floor(4294967296*Math.abs(Math.sin(e+1)))
 let i=1732584193,r=-271733879,l=-1732584194,c=271733878
 for(let e=0;e<a[aa];e+=16){let t=i,n=r,p=l,d=c
-for(let i=0;i<64;i++){const r=i>>4,l=0===r?i:1===r?(5*i+1)%16:2===r?(3*i+5)%16:7*i%16,c=d,u=o[4*r+i%4],f=t+(0===r?n&p|~n&d:1===r?n&d|p&~d:2===r?n^p^d:p^(n|~d))+s[i]+a[e+l]|0
-d=p,p=n,n=n+(f<<u|f>>>32-u)|0,t=c}i=i+t|0,r=r+n|0,l=l+p|0,c=c+d|0}return[i,r,l,c].map(e=>[0,8,16,24].map(t=>(e>>>t&255).toString(16).padStart(2,"0"))[a$](""))[a$]("")}(e[af])[aq](0,8):null,Se={"019eea2a-6d6e-7ed4-89cf-4011af367f13":["Shell Town","Execution Yard","Rika"],"019ef65b-c032-7ec4-963a-a6d465d7fe86":["Conomi Archipelago","Southwest Bent Pier","Deckhand"],"019f1513-6a8b-7e14-b62e-e355ff2578cc":["Baratie Middle Deck","Preparation Floor","Zeff","Ship Compartment"],"019f139f-b33f-7bfc-aa8b-684d47d1f581":["Syrup Village","The Village Green","Ninjin"],"019f33af-f53e-7868-bf13-a54cdf54d0b5":["Rain Dinners","West Gaming Hall","Crocodile"],"019f387c-6ca2-70d4-862f-071aa2250c43":["Ryugu Palace","Palace doors","Neptune"],"019f38f8-6e51-714c-b784-e4143a90a60c":["Inside Dr. Kureha's Castle","West Ward","Kureha"],"019f75dc-19ce-7c74-ac96-644d5bdc2688":["Franky House","Workshop floor","Zambai"]}
+for(let i=0;i<64;i++){const r=i>>4,l=0===r?i:1===r?(5*i+1)%16:2===r?(3*i+5)%16:7*i%16,c=d,u=o[4*r+i%4],h=t+(0===r?n&p|~n&d:1===r?n&d|p&~d:2===r?n^p^d:p^(n|~d))+s[i]+a[e+l]|0
+d=p,p=n,n=n+(h<<u|h>>>32-u)|0,t=c}i=i+t|0,r=r+n|0,l=l+p|0,c=c+d|0}return[i,r,l,c].map(e=>[0,8,16,24].map(t=>(e>>>t&255).toString(16).padStart(2,"0"))[a$](""))[a$]("")}(e[af])[ar](0,8):null,ke={"019eea2a-6d6e-7ed4-89cf-4011af367f13":["Shell Town","Execution Yard","Rika"],"019ef65b-c032-7ec4-963a-a6d465d7fe86":["Conomi Archipelago","Southwest Bent Pier","Deckhand"],"019f1513-6a8b-7e14-b62e-e355ff2578cc":["Baratie Middle Deck","Preparation Floor","Zeff","Ship Compartment"],"019f139f-b33f-7bfc-aa8b-684d47d1f581":["Syrup Village","The Village Green","Ninjin"],"019f33af-f53e-7868-bf13-a54cdf54d0b5":["Rain Dinners","West Gaming Hall","Crocodile"],"019f387c-6ca2-70d4-862f-071aa2250c43":["Ryugu Palace","Palace doors","Neptune"],"019f38f8-6e51-714c-b784-e4143a90a60c":["Inside Dr. Kureha's Castle","West Ward","Kureha"],"019f75dc-19ce-7c74-ac96-644d5bdc2688":["Franky House","Workshop floor","Zambai"]}
 export default defineScript({description:"Plan a season for any place/level. Open with new_arc true, resume with no input, send season/episodes, or check at scene close.",beforeNarrationTrigger:"Episode's Question is No season planned or starts with Skeleton, Plan Season asked for episodes, or the episode ended.",visibility:"gm",input:{new_arc:{type:"boolean",optional:true,description:"Open first/next season."},region:{type:"string",optional:true,description:"Island/country if scene gives none."},reroll:{type:"boolean",optional:true,description:"Reroll unwritten season."},season:{type:"object",optional:true,description:"Season plan.",properties:{title:{type:"string"},question:{type:"string"},power:{type:"string",description:"Exact person/faction name."},scheme:{type:"string"},twist:{type:"string"},finale:{type:"string"}}},episodes:{type:"array",optional:true,description:"Up to 4 episodes.",items:{type:"object",properties:{number:{type:"integer",optional:true,minimum:1,maximum:10},title:{type:"string"},place:{type:"string"},cast:{type:"array",items:{type:"string"},description:"2-6 exact names."},opponents:{type:"array",optional:true,items:{type:"string"}},offstage:{type:"array",optional:true,items:{type:"string"},description:"Afar/historical names only."},what_happens:{type:"string"},if_ignored:{type:"string"},choice:{type:"string"},cliffhanger:{type:"string"}}}},check:{type:"object",optional:true,description:"Scene outcome for current episode.",properties:{arc:{type:"string",description:"Copy from episode_check."},episode:{type:"integer",minimum:1},scene_turn:{type:"integer",description:"Copy scene_turn from episode_check."},status:{type:"string",enum:["continues","played","left"],description:"Played once the episode's choice is made, by words or by force. Continues while that choice waits. Left on moving on."},next_fits:{type:"boolean",optional:true,description:"True if drafts still fit outcome and location. False on continues rewrites this episode once, then settles it."},outcome:{type:"string",description:"One sentence of what happened."}}},review:{type:"boolean",optional:true,description:"Open episode check."},advance:{type:"boolean",optional:true,description:"Legacy check."},finish:{type:"boolean",optional:true,description:"Legacy close."},late:{type:"boolean",optional:true,description:"Legacy flag."},situation:{type:"string",optional:true,description:"With replan/abandon: current situation."},replan:{type:"boolean",optional:true,description:"Rewrite current/later episodes."},abandon:{type:"boolean",optional:true,description:"Close active season early (no finale XP)."}},run:async(o,{game})=>async function(game,e,t,n){const a=await n()
-if(a[cw]||a.done&&a.update_key||Object.values(t||{})[a7](e=>null!=e))return a
-const s=JSON[cj](a)
+if(a[cy]||a.done&&a.update_key||Object.values(t||{})[a3](e=>null!=e))return a
+const s=JSON[cm](a)
 let o=0
 for(let e=0;e<s[aa];e++)o=31*o+s.charCodeAt(e)|0
-const i=s[aa]+bh+o,r=game.currentTurn,l=await $(game,!0),c=l[bT]?.["Bare runs"],p=c?.t===r?c.s:{},d=p[b$]===i,u="Same answer as before. "+(a[cx]||"Send season, episodes or check inside input as the last answer asks, or play the scene.")
-if(p[b$]===i+"!")throw new Error(u)
-return await l[aT]({marks:{...l[bT],"Bare runs":{t:r,s:{...p,[e]:i+(d?"!":"")}}}}),d?{...a,tell_them:u}:a}(game,b$,o,async()=>{const _=Date.now(),C=await game.currentState.get()
-if(await async function(game,e){return"019fa048-c88b-755b-9ac4-bc0f659c3863"===e[aE]?.file?.[ak]&&(await E(game,"Corrida")||"High Noon — Corrida Colosseum Combat Crucible"===e.time)}(game,C))return{tell_them:"Corrida Combat Trials has no calendar or season. Follow Do First."}
+const i=s[aa]+bk+o,r=game.currentTurn,l=await $(game,!0),c=l[bV]?.["Bare runs"],p=c?.t===r?c.s:{},d=p[b1]===i,u="Same answer as before. "+(a[cz]||"Send season, episodes or check inside input as the last answer asks, or play the scene.")
+if(p[b1]===i+"!")throw new Error(u)
+return await l[aR]({marks:{...l[bV],"Bare runs":{t:r,s:{...p,[e]:i+(d?"!":"")}}}}),d?{...a,tell_them:u}:a}(game,b1,o,async()=>{const _=Date.now(),P=await game.currentState.get()
+if(await async function(game,e){return"019fa048-c88b-755b-9ac4-bc0f659c3863"===e[az]?.file?.[am]&&(await C(game,"Corrida")||"High Noon — Corrida Colosseum Combat Crucible"===e.time)}(game,P))return{tell_them:"Corrida Combat Trials has no calendar or season. Follow Do First."}
 await async function(game){const e="Script Data - Season Tables",t=e=>"string"==typeof e&&""!==e[ci](),n=e=>s(e)&&2===e[aa]&&e.every(t),a=(e,t)=>s(e)&&e[aa]>0&&e.every(t)
 let o=null
-try{o=y(await k(game).get(e))}catch(e){o=null}o&&a(o.PLACES,e=>s(e)&&t(e[0])&&t(e[1])&&s(e[2])&&e[2].every(t))&&a(o.TROOPS,e=>s(e)&&Number.isInteger(e[0])&&t(e[1])&&t(e[2]))&&a(o.SHAPES,n)&&a(o.TWISTS,t)&&a(o.BEATS,n)||u(co+e+aV),({PLACES:f,TROOPS:h,SHAPES:m,TWISTS:w,BEATS:g}=o)}(game)
-const N=await async function(game,e){const t=e[az][br](e=>e.isPlayer),n=Se[t?.file?.[ak]]
-if(!n||e.travel||e[bQ][a7](e=>aN===e[a2]))return null
-const[a,s,o,i="Location"]=n,r=(t,n)=>e[bQ][br](e=>e[a2]===t)?.[bW][br](e=>e[bP]===n),l="Set the opening in "+a+cN+s+" with "+o+a_,c=r("Do first","Now")?.[bK],p="Place "+t[a2]+cN+s+" in "+a+a_,d=c===l||c===p,u="019ec2b2-bed6-7810-8ec2-b8ff1e9c99a0"===e[aE]?.file?.[ak]
-if(!d&&(game.currentTurn>1||!r(bl,"Main quest")?.items?.[a7](e=>"Decide what to do about the trouble in front of you."===e[bK]&&(!e.state||"open"===e.state))))return null
-if("Not set"!==r(bl,aU)?.[bK]||"No season planned."!==r("Episode",bV)?.[bK]||"Not established"!==r("Next canon event","Event")?.[bK])return null
-const f=await game.files(i).get(a)
-if(!f)return{tell_them:"The opening place "+a+" is missing. Find the original place and restore it before starting the calendar."}
-const h=e[aE]?.file?.[ak]!==f[af]
-if(h&&!u)return null
-const m=e[az][br](e=>"019fae64-58f5-7079-8f89-6192fe42eecc"===e.file?.[ak]),w=cO===o?null:await game.files("Character").get(o)
-if(!w&&cO!==o)return{tell_them:"Find the original Character file for "+o+" before opening at "+a+bh}
-const g=e[az][a7](e=>w?e.file?.[ak]===w[af]:e[a2]===o),y=!h&&!m&&g
+try{o=y(await k(game).get(e))}catch(e){o=null}o&&a(o.PLACES,e=>s(e)&&t(e[0])&&t(e[1])&&s(e[2])&&e[2].every(t))&&a(o.TROOPS,e=>s(e)&&Number.isInteger(e[0])&&t(e[1])&&t(e[2]))&&a(o.SHAPES,n)&&a(o.TWISTS,t)&&a(o.BEATS,n)||u(cr+e+aW),({PLACES:h,TROOPS:f,SHAPES:m,TWISTS:w,BEATS:g}=o)}(game)
+const N=await async function(game,e){const t=e[aB][bu](e=>e.isPlayer),n=ke[t?.file?.[am]]
+if(!n||e.travel||e[bS][a3](e=>aO===e[a4]))return null
+const[a,s,o,i="Location"]=n,r=(t,n)=>e[bS][bu](e=>e[a4]===t)?.[bY][bu](e=>e[bR]===n),l="Set the opening in "+a+cP+s+" with "+o+a0,c=r("Do first","Now")?.[bN],p="Place "+t[a4]+cP+s+" in "+a+a0,d=c===l||c===p,u="019ec2b2-bed6-7810-8ec2-b8ff1e9c99a0"===e[az]?.file?.[am]
+if(!d&&(game.currentTurn>1||!r(bp,"Main quest")?.items?.[a3](e=>"Decide what to do about the trouble in front of you."===e[bN]&&(!e.state||"open"===e.state))))return null
+if("Not set"!==r(bp,aV)?.[bN]||"No season planned."!==r("Episode",bX)?.[bN]||"Not established"!==r("Next canon event","Event")?.[bN])return null
+const h=await game.files(i).get(a)
+if(!h)return{tell_them:"The opening place "+a+" is missing. Find the original place and restore it before starting the calendar."}
+const f=e[az]?.file?.[am]!==h[af]
+if(f&&!u)return null
+const m=e[aB][bu](e=>"019fae64-58f5-7079-8f89-6192fe42eecc"===e.file?.[am]),w=cQ===o?null:await game.files("Character").get(o)
+if(!w&&cQ!==o)return{tell_them:"Find the original Character file for "+o+" before opening at "+a+bk}
+const g=e[aB][a3](e=>w?e.file?.[am]===w[af]:e[a4]===o),y=!f&&!m&&g
 if(y&&(t.area===s||c===p||!t.area&&!e.map&&d))return null
-const _=[],b=(e,t,n)=>_[aQ]({id:"current-state",op:e,field:t,value:n})
-m&&b("remove",az,m[a2]),h&&b("set",aE,ve(f)),!h&&g||b("add",az,{...w?{id:ve(w)}:{name:o,what:"A deckhand on a moored pirate launch"},position:s,how:cq,side:"Rika"===o?"ally":"neutral"}),(h||t.area!==s)&&b("set","people["+t[a2]+"].position",s)
+const _=[],b=(e,t,n)=>_[aS]({id:"current-state",op:e,field:t,value:n})
+m&&b("remove",aB,m[a4]),f&&b("set",az,Se(h)),!f&&g||b("add",aB,{...w?{id:Se(w)}:{name:o,what:"A deckhand on a moored pirate launch"},position:s,how:cu,side:"Rika"===o?"ally":"neutral"}),(f||t.area!==s)&&b("set","people["+t[a4]+"].position",s)
 const v=y?p:l
-return c!==v&&await game.currentState.update({trackers:{"Do first":{hidden:!0,lasts:cI,fields:[{kind:bK,label:"Now",text:v}]}}}),{tell_them:"Open in "+a+cN+s+" with "+o+". Send next_call exactly as written. Then run Do First again. No travel time passes.",next_call:"update("+JSON[cj]({edits:_})+")"}}(game,C)
+return c!==v&&await game.currentState.update({trackers:{"Do first":{hidden:!0,lasts:cK,fields:[{kind:bN,label:"Now",text:v}]}}}),{tell_them:"Open in "+a+cP+s+" with "+o+". Send next_call exactly as written. Then run Do First again. No travel time passes.",next_call:"update("+JSON[cm]({edits:_})+cV}}(game,P)
 if(N)return N
-const X=await game.playerCharacter(),Q=X?.[bI]||1,ie=C[bQ]||[],fe=e=>ie[br](t=>t[a2]===e),ye=fe(bl),ke=(fe("Party")?.[bW]?.[br](e=>cS===e.kind)?.[ca]||[]).map(({ref:e})=>({name:e?.[a2],file:e})),xe=ke.map(e=>b(e[a2])),Te=(e=>new Set((e[bQ]?.[br](e=>"Split Party"===e[a2])?.[bW]||[])[aY](e=>e[ca]||[])[ab](e=>!e[bW]?.[a7](e=>"Whereabouts & Task"===e[bP]&&/^with the party/i[bL](e[bK]||""))).map(e=>String(e.ref?.[a2]||"")[bg]())))(C),Pe=xe[ab](e=>!Te.has(e)),Ce=C[az][ab](e=>e.isPlayer||e.of||e.what||[bN,"npc"][ac](e.file?.[aZ])),$e=Ce.map(e=>e[a2]),Ee=$e.map(b),Ae=Pe[ao](Ee),Ie=D([C[aE]?.[a2],C[aE]?.within]),je=(await $(game,!1)||{})[bT]||{},Ne=je.Season||je[aD],Oe=(e,t)=>((game,e,t)=>async function(game,e,t,n){const a=await $(game,!0),s={...a&&a[bT]||{}}
+const X=await game.playerCharacter(),Q=X?.[bK]||1,ie=P[bS]||[],he=e=>ie[bu](t=>t[a4]===e),_e=he(bp),xe=(he("Party")?.[bY]?.[bu](e=>cU===e.kind)?.[cd]||[]).map(({ref:e})=>({name:e?.[a4],file:e})),Te=xe.map(e=>b(e[a4])),Ee=(e=>new Set((e[bS]?.[bu](e=>"Split Party"===e[a4])?.[bY]||[])[aZ](e=>e[cd]||[])[ab](e=>!e[bY]?.[a3](e=>"Whereabouts & Task"===e[bR]&&/^with the party/i[bM](e[bN]||""))).map(e=>String(e.ref?.[a4]||"")[bi]())))(P),Pe=Te[ab](e=>!Ee.has(e)),$e=P[aB][ab](e=>e.isPlayer||e.of||e.what||[bO,"npc"][ad](e.file?.[a_])),Ce=$e.map(e=>e[a4]),Ae=Ce.map(b),Ie=Pe[ap](Ae),je=D([P[az]?.[a4],P[az]?.within]),Ne=(await $(game,!1)||{})[bV]||{},Oe=Ne.Season||Ne[aH],Re=(e,t)=>((game,e,t)=>async function(game,e,t,n){const a=await $(game,!0),s={...a&&a[bV]||{}}
 if(null==n||""===n){if(!(t in s))return
 delete s[t]}else s[t]=n
-await a[aT]({[e]:s})}(game,bT,e,t))(game,e,t),Re=(e=>{const t=e&&e.time
-return t&&Number.isInteger(t.day)?t.day:Number((/\bday\s+(\d+)/i.exec(String(t&&(t[bP]||t)||""))||[0,1])[1])})(C),We=Ne?.[a2]||(Le=ye,c(Le?.[bW]?.[br](e=>aU===e[bP])?.[bK]||"")[ci]()),De=[We][ao]([...We.matchAll(/\s+[—–|;,&-]\s+|\n/g)].map(e=>We[aq](0,e.index)).reverse()).map(e=>e[ci]())[ab](e=>e&&!/^not set$/i[bL](e))
-var Le
-let Me=Ne?await async function(game,e){const t=e&&e.Season,n=([][br](e=>bl===e[a2])||{})[bW]||[],a=t&&t[a2]?t[a2]:String((n[br](e=>aU===e[bP])||{})[bK]||"")[ci]()
-return!a||/^not set$/i[bL](a)?null:game.files("Arc").get(a)}(game,{Season:Ne}):null
-for(const e of Ne?[]:De[aq](0,4))if(Me=await game.files("Arc").get(e),Me)break
-const Fe="active"===Me?.[aj]&&Me[am]?.[aa]?Me:null,qe=Fe?.[af],ze=Fe?.[aF],Ue=Fe&&je[ap]?.arc===qe?je[ap]:null,Xe=()=>te(game,Fe,X,je),Be=!Me,Ke=Me&&b(Me[aF])===b(We),Qe=Ke&&[cP,cy][ac](Me[aj])
-null==o[a6]||(o[bm]||o[bR])&&P(o[a6],400)||u("Give a played situation with replan or abandon true.")
-const Je=o[bB]||o[am]||o[cz]||o.advance
-if((o[bm]||o[bR])&&(Je||o[bx]||o.finish||o[cA]||o[bm]&&o[bR])&&u("Send replan or abandon alone with optional situation."),o.check){if((Je||o.finish||o[cA]||o[bm]||o[bR])&&u("Send check alone; review current episode before changing the plan."),!Ke||b(o.check.arc)!==b(Me[aF]))return{tell_them:"Check is for another Arc. Copy arc from Do First's episode_check."}
-if(Qe)return{tell_them:"That Arc has already closed."}}const Ve=(o.finish||o[cA])&&je[aD]||null
-if(o.finish){const e=Me?.[am]?.at(-1)
-if(Ke&&e?.[av]&&!Me[am][a7](e=>ah!==e[aj])||u("Finish playing the named season's finale before closing it."),Qe&&Ve?.arc!==Me[af])return{tell_them:"The season is already closed.",next_call:v+bh}
-const t=Ve?.arc===Me[af]?Ve:{arc:Me[af],name:Me[aF],episode:e[ad]||Me[am][aa],unit:e[aB]?.[aa]&&!o.late?bY:cQ},n=[],a=()=>({tell_them:n[a$](bC),run_again:ai})
-if(!t.closed){const s=q(Me[aF])
-for(let e=t;;){const t=await scripts.awardXP(e.episodePaid?{unit:"arc",label:Me[aF]}:{unit:e.unit,label:aw+e[a1],transaction_key:s+"-ep-"+e[a1]})
-if(n[aQ](t[bo]),t[cw])return a()
+await a[aR]({[e]:s})}(game,bV,e,t))(game,e,t),We=(e=>{const t=e&&e.time
+return t&&Number.isInteger(t.day)?t.day:Number((/\bday\s+(\d+)/i.exec(String(t&&(t[bR]||t)||""))||[0,1])[1])})(P),De=Oe?.[a4]||(Me=_e,c(Me?.[bY]?.[bu](e=>aV===e[bR])?.[bN]||"")[ci]()),Le=[De][ap]([...De.matchAll(/\s+[—–|;,&-]\s+|\n/g)].map(e=>De[ar](0,e.index)).reverse()).map(e=>e[ci]())[ab](e=>e&&!/^not set$/i[bM](e))
+var Me
+let qe=Oe?await async function(game,e){const t=e&&e.Season,n=([][bu](e=>bp===e[a4])||{})[bY]||[],a=t&&t[a4]?t[a4]:String((n[bu](e=>aV===e[bR])||{})[bN]||"")[ci]()
+return!a||/^not set$/i[bM](a)?null:game.files("Arc").get(a)}(game,{Season:Oe}):null
+for(const e of Oe?[]:Le[ar](0,4))if(qe=await game.files("Arc").get(e),qe)break
+const Fe="active"===qe?.[al]&&qe[aj]?.[aa]?qe:null,ze=Fe?.[af],Ue=Fe?.[aF],Xe=Fe&&Ne[ak]?.arc===ze?Ne[ak]:null,Be=()=>te(game,Fe,X,Ne),Ke=!qe,Qe=qe&&b(qe[aF])===b(De),Je=Qe&&[cR,cA][ad](qe[al])
+null==o[a8]||(o[bq]||o[bT])&&E(o[a8],400)||u("Give a played situation with replan or abandon true.")
+const Ve=o[bE]||o[aj]||o[cB]||o.advance
+if((o[bq]||o[bT])&&(Ve||o[bA]||o.finish||o[cC]||o[bq]&&o[bT])&&u("Send replan or abandon alone with optional situation."),o.check){if((Ve||o.finish||o[cC]||o[bq]||o[bT])&&u("Send check alone; review current episode before changing the plan."),!Qe||b(o.check.arc)!==b(qe[aF]))return{tell_them:"Check is for another Arc. Copy arc from Do First's episode_check."}
+if(Je)return{tell_them:"That Arc has already closed."}}const Ge=(o.finish||o[cC])&&Ne[aH]||null
+if(o.finish){const e=qe?.[aj]?.at(-1)
+if(Qe&&e?.[ax]&&!qe[aj][a3](e=>ah!==e[al])||u("Finish playing the named season's finale before closing it."),Je&&Ge?.arc!==qe[af])return{tell_them:"The season is already closed.",next_call:v+bk}
+const t=Ge?.arc===qe[af]?Ge:{arc:qe[af],name:qe[aF],episode:e[ac]||qe[aj][aa],unit:e[aD]?.[aa]&&!o.late?b_:cS},n=[],a=()=>({tell_them:n[a$](bz),run_again:ai})
+if(!t.closed){const s=F(qe[aF])
+for(let e=t;;){const t=await scripts.awardXP(e.episodePaid?{unit:"arc",label:qe[aF]}:{unit:e.unit,label:av+e[a2],transaction_key:s+"-ep-"+e[a2]})
+if(n[aS](t[a9]),t[cy])return a()
 if(e.episodePaid)break
-if(e={...e,episodePaid:!0},await Oe(aD,e),Date.now()-_>1200)return a()}Qe||await Me[aT]({status:cP,resolved_day:Re,summary:"Finale played: "+e[a5]+".\n"+W(Me[ax],300)}),await Oe(aD,{...t,episodePaid:!0,closed:!0})}return null!=t.offered?{tell_them:"The season is closed and the World Update choice has been offered."}:{tell_them:n[ao](Me[aF]+" is closed.")[a$](bC),next_call:ai}}if(o[cA]){if(Ve){const e=(X?.scene_state?.[cB]||[])[ac](b_+Ve.update_key+":no")
-null!=Ve.offered&&(e||Ve.done)||u("Open the next season after the finale's World Update choice. Follow Do First.")}(Je||o[bx]||o.late||o[bm]||o[bR])&&u("Open a new Arc in its own call with new_arc true. For the current Arc, repeat your call without new_arc."),Be||Qe||(Fe&&u("New Arc refused. Keep the current episode. "+S+" to resume planning."),u("New Arc refused: "+Me[aF]+bG+Me[aj]+bq))}else Fe||(Be&&u("No planned season is running. "+v+" to open the first Arc. Follow its next_call."),Qe&&u(bc+Me[aF]+" has closed. "+v+bh),u(bc+Me[aF]+bG+Me[aj]+bq))
-let Ge=null
-if(Fe?.notes)try{Ge=i(Fe.notes)}catch(e){Ge=null}if(o[bR]){fe(aN)&&u("Finish the fight before closing the season.")
-const e=P(o[a6],400)||Fe[ax]||"",t=Fe[am][ab](e=>ah===e[aj])[aa]
-await Fe[aT]({status:cy,resolved_day:Re,currentSituation:e,summary:"Closed early after episode "+t+bD+Fe[am][aa]+bh+(e?"\n"+W(e,260):"")})
-const n=await $(game,!0),a={...n[bT]||{}}
-for(const e of[ap,ag,aO,aI])delete a[e]
-return await n[aT]({marks:a}),await x(game,{trackers:{Episode:{hidden:!0,lasts:cI,fields:[{kind:bK,label:bu,text:"Closed early. "+v+bh}]}}}),{season:ze,abandoned:!0,tell_them:ze+" closed early (no finale XP). "+v+bh,next_call:v+bh}}o[bm]&&fe(aN)&&u("Finish the fight before replanning.")
-const He=!Fe||fe(aN)||Object.values(o)[a7](Boolean)||Ue?.[b1]?null:je[ag]
-if(o.check||o[bx]||o.advance||He&&!He[bS]&&He.arc===ze&&Fe[am][a7](e=>e[ad]===He[a1]&&e[av]&&ah!==e[aj])){fe(aN)&&u("A fight is still open. If no foe stands, run Fight with {} and follow its next_call: a new episode_check comes. If foes still fight, play on; the check waits.")
-const e=Fe[am],t=e[bj](e=>ah!==e[aj]),s=o.check,i=game.currentTurn||0,r=Ue||{},l=r.calls||{},c=r[b1],f=(e,t=r.redo||null)=>Oe(ap,{arc:qe,calls:l,rewrite:e||null,redo:t}),h=async(e,t,s)=>{const o=Ae[ao](b(Fe[a9])),i=(e,t,n)=>n[by](e)===t,r=e=>!Ee[ac](b(e))&&(Te.has(b(e))||xe[ac](b(e))),l=e[b3]||[],c=e[aB]||[],u=(t?s?s.out:[]:l[ao](c))[ab]((e,t,n)=>i(e,t,n)&&r(e)),f=Re,[h,m]=D([T(e[aE])])||[],w=Ie?.[0],g=de(await I(game),Ae,w,f),y=m&&g[ck][cm]?await M(game,m):null
-y&&R(g,y[cC],f)
-const _=ce(g,{},f,f+8,o,Ae),v=me(e),k=we(e,Ge?.beats?.[e[ad]-1]?.[bH]),x=e=>_[ay](e)||_.passage(e,h,v,!1),P=e=>x(e)||_[cU](e,h),C=d(a(g[a0]).map(b)),$=l[ao](c[ab](e=>!t||C.has(b(e))||x(e)))[ab]((e,t,n)=>i(e,t,n)&&!u[ac](e)),E=$[ab](P),A=ue[aY](t=>_.namedIn(e[t]))[ab](e=>!k[ac](e)&&(!t||C.has(b(e))||x(e))),j=[...d(A[ao](s?.out||[]))][ab](e=>!$[ao](u)[a7](t=>b(t)===b(e))&&P(e)),N=u[ao](E,j),O=E[ao](j).map(P)
+if(e={...e,episodePaid:!0},await Re(aH,e),Date.now()-_>1200)return a()}Je||await qe[aR]({status:cR,resolved_day:We,summary:"Finale played: "+e[a7]+".\n"+W(qe[aw],300)}),await Re(aH,{...t,episodePaid:!0,closed:!0})}return null!=t.offered?{tell_them:"The season is closed and the World Update choice has been offered."}:{tell_them:n[ap](qe[aF]+" is closed.")[a$](bz),next_call:ai}}if(o[cC]){if(Ge){const e=(X?.scene_state?.[cD]||[])[ad](b2+Ge.update_key+":no")
+null!=Ge.offered&&(e||Ge.done)||u("Open the next season after the finale's World Update choice. Follow Do First.")}(Ve||o[bA]||o.late||o[bq]||o[bT])&&u("Open a new Arc in its own call with new_arc true. For the current Arc, repeat your call without new_arc."),Ke||Je||(Fe&&u("New Arc refused. Keep the current episode. "+S+" to resume planning."),u("New Arc refused: "+qe[aF]+bI+qe[al]+bs))}else Fe||(Ke&&u("No planned season is running. "+v+" to open the first Arc. Follow its next_call."),Je&&u(bf+qe[aF]+" has closed. "+v+bk),u(bf+qe[aF]+bI+qe[al]+bs))
+let He=null
+if(Fe?.notes)try{He=i(Fe.notes)}catch(e){He=null}if(o[bT]){he(aO)&&u("Finish the fight before closing the season.")
+const e=E(o[a8],400)||Fe[aw]||"",t=Fe[aj][ab](e=>ah===e[al])[aa]
+await Fe[aR]({status:cA,resolved_day:We,currentSituation:e,summary:"Closed early after episode "+t+bF+Fe[aj][aa]+bk+(e?"\n"+W(e,260):"")})
+const n=await $(game,!0),a={...n[bV]||{}}
+for(const e of[ak,ag,aP,aL])delete a[e]
+return await n[aR]({marks:a}),await x(game,{trackers:{Episode:{hidden:!0,lasts:cK,fields:[{kind:bN,label:bw,text:"Closed early. "+v+bk}]}}}),{season:Ue,abandoned:!0,tell_them:Ue+" closed early (no finale XP). "+v+bk,next_call:v+bk}}o[bq]&&he(aO)&&u("Finish the fight before replanning.")
+const Ze=!Fe||he(aO)||Object.values(o)[a3](Boolean)||Xe?.[b4]?null:Ne[ag]
+if(o.check||o[bA]||o.advance||Ze&&!Ze[bU]&&Ze.arc===Ue&&Fe[aj][a3](e=>e[ac]===Ze[a2]&&e[ax]&&ah!==e[al])){he(aO)&&u("A fight is still open. If no foe stands, run Fight with {} and follow its next_call: a new episode_check comes. If foes still fight, play on; the check waits.")
+const e=Fe[aj],t=e[bm](e=>ah!==e[al]),s=o.check,i=game.currentTurn||0,r=Xe||{},l=r.calls||{},c=r[b4],h=(e,t=r.redo||null)=>Re(ak,{arc:ze,calls:l,rewrite:e||null,redo:t}),f=async(e,t,s)=>{const o=Ie[ap](b(Fe[bb])),i=(e,t,n)=>n[bB](e)===t,r=e=>!Ae[ad](b(e))&&(Ee.has(b(e))||Te[ad](b(e))),l=e[b6]||[],c=e[aD]||[],u=(t?s?s.out:[]:l[ap](c))[ab]((e,t,n)=>i(e,t,n)&&r(e)),h=We,[f,m]=D([T(e[az])])||[],w=je?.[0],g=de(await I(game),Ie,w,h),y=m&&g[co][cq]?await M(game,m):null
+y&&R(g,y[cE],h)
+const _=ce(g,{},h,h+8,o,Ie),v=we(e),k=ge(e,He?.beats?.[e[ac]-1]?.[bJ]),x=e=>_[aA](e)||_.passage(e,f,v,!1),E=e=>x(e)||_[cX](e,f),P=d(a(g[a1]).map(b)),$=l[ap](c[ab](e=>!t||P.has(b(e))||x(e)))[ab]((e,t,n)=>i(e,t,n)&&!u[ad](e)),C=$[ab](E),A=ue[aZ](t=>_.namedIn(e[t]))[ab](e=>!k[ad](e)&&(!t||P.has(b(e))||x(e))),j=[...d(A[ap](s?.out||[]))][ab](e=>!$[ap](u)[a3](t=>b(t)===b(e))&&E(e)),N=u[ap](C,j),O=C[ap](j).map(E)
 if(!N[aa])return null
-const W=[u[aa]?u[a$](aG)+(u[aa]>1?" are":" is")+" not with the party":"",O[aa]?O[a$](aG)+" (today is Day "+f+")":""][ab](p)[a$](b5),L=d(a(g[az]).map(b))
-let F=[]
+const W=[u[aa]?u[a$](aG)+(u[aa]>1?" are":" is")+" not with the party":"",O[aa]?O[a$](aG)+" (today is Day "+h+cV:""][ab](p)[a$](b8),L=d(a(g[aB]).map(b))
+let q=[]
 if(m)try{const e=y||await M(game,m)
-for(const t of n(e[cC]))for(const e of t)L.add(b(e[0]))
-F=(e[cC][h]||[]).map(e=>e[0])}catch(e){if(e&&e.code)throw e}const q=e=>e&&L.has(b(e))&&!(X&&b(e)===b(X[aF]))&&!N[a7](t=>b(t)===b(e))&&!P(e)
-let z=l[ao]($e)[ab](q)
-z[aa]<2&&(z=z[ao](F[ab](q))),z=z[ab]((e,t,n)=>n[bj](t=>b(t)===b(e))===t)[aq](0,6)
-const U=" Cast needs 2 or more people."+(z[aa]?" These can stay: "+z[a$](bb)+bh:""),B=e[av]?" Rewrite episode "+e[ad]+bE+W+cV+N[a$](aG)+" out of its cast, opponents, what_happens, if_ignored, choice and cliffhanger."+U+" Then run Plan Season with episodes holding only episode_to_rewrite.":" Episode "+e[ad]+" is not written yet: "+W+cg+S+". Then send episode "+e[ad]+" in episodes without "+N[a$](aG)+bh+U,K=N[ab](e=>x(e)&&!r(e))
-return{n:e[ad],text:B,out:N,...K[aa]&&{passengers:K}}},m=ar,w=e=>({episode_to_rewrite:he(e,Ge)})
-if(s&&e[a7](e=>e[ad]===s[a1]&&ah===e[aj])){const t=c&&e[br](e=>e[ad]===c.n&&ah!==e[aj]&&e[ad]>s[a1]),n=!t&&ne(e,!1)?await Xe():""
-return{tell_them:aw+s[a1]+" is already settled."+(t?c[bK]:n?a3+n:""),...t&&t[av]&&w(t),next_call:l[s[a1]]||null}}if(t<0)return{tell_them:"Every episode of "+ze+" is played. Close the season.",next_call:ai}
-const g=e[t][ad],y=await E(game,ag)
-let _=y?.arc===ze&&y[a1]===g?y:null
-const v={season:ze,episode:g},k=e=>({episode_check:{arc:ze,episode:g,scene_turn:_.turn,...e},...H(Fe,g,_)})
-if(!s)return o[bx]&&y?.arc===ze&&y[bS]&&(y.answeredOn??y.turn)===i?{tell_them:aP}:(o[bx]&&(!_||_[bS]&&_.turn<i)&&(_={arc:ze,episode:g,turn:i,place:C[aE]?.[a2]||"At sea",source:"scene"},await Oe(ag,_)),_&&!_[bS]?{...k(),tell_them:"Run Plan Season with check. Copy episode_check and give status and outcome from play.",next_call:"Run Plan Season with check as shown in episode_check."}:{tell_them:o[bx]?aP:"Use Do First's episode_check, or run Plan Season with review true for a finished scene."})
-s[a1]!==g&&u("The current episode is "+g+". Check that episode with its own played outcome."),e[t][av]||u(aw+g+" is unwritten. "+S+", then write the episode before settling it.")
+for(const t of n(e[cE]))for(const e of t)L.add(b(e[0]))
+q=(e[cE][f]||[]).map(e=>e[0])}catch(e){if(e&&e.code)throw e}const F=e=>e&&L.has(b(e))&&!(X&&b(e)===b(X[aF]))&&!N[a3](t=>b(t)===b(e))&&!E(e)
+let z=l[ap](Ce)[ab](F)
+z[aa]<2&&(z=z[ap](q[ab](F))),z=z[ab]((e,t,n)=>n[bm](t=>b(t)===b(e))===t)[ar](0,6)
+const U=" Cast needs 2 or more people."+(z[aa]?" These can stay: "+z[a$](bd)+bk:""),B=e[ax]?" Rewrite episode "+e[ac]+bG+W+cY+N[a$](aG)+" out of its cast, opponents, what_happens, if_ignored, choice and cliffhanger."+U+" Then run Plan Season with episodes holding only episode_to_rewrite.":" Episode "+e[ac]+" is not written yet: "+W+ck+S+". Then send episode "+e[ac]+" in episodes without "+N[a$](aG)+bk+U,K=N[ab](e=>x(e)&&!r(e))
+return{n:e[ac],text:B,out:N,...K[aa]&&{passengers:K}}},m=au,w=e=>({episode_to_rewrite:me(e,He)})
+if(s&&e[a3](e=>e[ac]===s[a2]&&ah===e[al])){const t=c&&e[bu](e=>e[ac]===c.n&&ah!==e[al]&&e[ac]>s[a2]),n=!t&&ne(e,!1)?await Be():""
+return{tell_them:av+s[a2]+" is already settled."+(t?c[bN]:n?a5+n:""),...t&&t[ax]&&w(t),next_call:l[s[a2]]||null}}if(t<0)return{tell_them:"Every episode of "+Ue+" is played. Close the season.",next_call:ai}
+const g=e[t][ac],y=await C(game,ag)
+let _=y?.arc===Ue&&y[a2]===g?y:null
+const v={season:Ue,episode:g},k=e=>({episode_check:{arc:Ue,episode:g,scene_turn:_.turn,...e},...H(Fe,g,_)})
+if(!s)return o[bA]&&y?.arc===Ue&&y[bU]&&(y.answeredOn??y.turn)===i?{tell_them:aQ}:(o[bA]&&(!_||_[bU]&&_.turn<i)&&(_={arc:Ue,episode:g,turn:i,place:P[az]?.[a4]||"At sea",source:"scene"},await Re(ag,_)),_&&!_[bU]?{...k(),tell_them:"Run Plan Season with check. Copy episode_check and give status and outcome from play.",next_call:"Run Plan Season with check as shown in episode_check."}:{tell_them:o[bA]?aQ:"Use Do First's episode_check, or run Plan Season with review true for a finished scene."})
+s[a2]!==g&&u("The current episode is "+g+". Check that episode with its own played outcome."),e[t][ax]||u(av+g+" is unwritten. "+S+", then write the episode before settling it.")
 const x=c&&c.n===g?c:null
-if(_&&_[bS]&&_.turn===s.scene_turn&&x)return{...v,...w(e[t]),tell_them:"This check is already answered. Episode "+g+cd+x[bK],next_call:m}
-if(!_||_.turn!==s.scene_turn||_[bS])return{tell_them:"That scene check is already answered or out of date. Follow Do First's current episode check."}
-const $=_[b2]||P(s[b2],400),j=r.redo===g,N=(t,n)=>ae(game,Fe[aK],t,e[aa],n,$)
-if($||u("Include one sentence about what happened in the played scene."),cb===_.source&&bp===s[aj]&&null==s[cD]&&e[aq](t+1)[a7](e=>e[av]))return _[b2]||(await Fe[aT]({currentSituation:$}),await Oe(ag,{..._,outcome:$})),{episode:g,...k({status:bp,outcome:$}),next_call:"Run Plan Season with check. Copy episode_check and set next_fits true only if the current and later drafts still follow the fight. Otherwise set it false"+(j?": that ends this episode as played.":bh)}
-const O={..._,handled:!0,answeredOn:i},W=bp===s[aj]&&!1===s[cD],L=W&&e[t+1],F=L&&j
-if(L&&!F){const n=Y(e,Ge,null,Q)
-return await Fe[aT]({...n,currentSituation:$}),await f(null,g),await Oe(ag,O),await N(n[am][t]),{...v,tell_them:"The choice stays open. Rewrite this episode and its consequences from the played outcome.",next_call:S+bh}}if(bp===s[aj]&&!F){const n=ne(e,!0)?await Xe():"",a=n?null:await h(e[t],!0,x)
-Fe[ax]!==$&&await Fe[aT]({currentSituation:$}),await Oe(ag,O)
-const s=function(e,t,n,a,s){return e&&t&&n&&e.arc===t[af]&&e.ep===n[ad]?e:{arc:t?.[af],ep:n?.[ad],day:1===n?.[ad]&&t?.[cf]?t[cf]:a,turn:s||0,cont:0,lastTurn:0,cued:null}}(je[aO],Fe,e[t],Re,_.turn||i),o=_.turn||i
+if(_&&_[bU]&&_.turn===s.scene_turn&&x)return{...v,...w(e[t]),tell_them:"This check is already answered. Episode "+g+ch+x[bN],next_call:m}
+if(!_||_.turn!==s.scene_turn||_[bU])return{tell_them:"That scene check is already answered or out of date. Follow Do First's current episode check."}
+const $=_[b5]||E(s[b5],400),j=r.redo===g,N=(t,n)=>ae(game,Fe[aI],t,e[aa],n,$)
+if($||u("Include one sentence about what happened in the played scene."),b$===_.source&&br===s[al]&&null==s[cF]&&e[ar](t+1)[a3](e=>e[ax]))return _[b5]||(await Fe[aR]({currentSituation:$}),await Re(ag,{..._,outcome:$})),{episode:g,...k({status:br,outcome:$}),next_call:"Run Plan Season with check. Copy episode_check and set next_fits true only if the current and later drafts still follow the fight. Otherwise set it false"+(j?": that ends this episode as played.":bk)}
+const O={..._,handled:!0,answeredOn:i},W=br===s[al]&&!1===s[cF],L=W&&e[t+1],q=L&&j
+if(L&&!q){const n=Y(e,He,null,Q)
+return await Fe[aR]({...n,currentSituation:$}),await h(null,g),await Re(ag,O),await N(n[aj][t]),{...v,tell_them:"The choice stays open. Rewrite this episode and its consequences from the played outcome.",next_call:S+bk}}if(br===s[al]&&!q){const n=ne(e,!0)?await Be():"",a=n?null:await f(e[t],!0,x)
+Fe[aw]!==$&&await Fe[aR]({currentSituation:$}),await Re(ag,O)
+const s=function(e,t,n,a,s){return e&&t&&n&&e.arc===t[af]&&e.ep===n[ac]?e:{arc:t?.[af],ep:n?.[ac],day:1===n?.[ac]&&t?.[cj]?t[cj]:a,turn:s||0,cont:0,lastTurn:0,cued:null}}(Ne[aP],Fe,e[t],We,_.turn||i),o=_.turn||i
 let r={...s,cont:s.lastTurn===o?s.cont:(s.cont||0)+1,lastTurn:o},l=""
-if(!n&&!a){const n=T(e[t][aE]),a=C[aE]?.[a2]||"",s=D([n])?.[0],o=Ie?.[0],c=!(!n||a&&(q(n)===q(a)||s&&o&&q(s)===q(o))),p=(e=>["ship",bX][ac](e[aE]?.file?.[aZ]))(C),d=C[aE]?.file,u=p?(e=>e?.[bW]?.[br](A)?.[ca]||[])((e=>e[bQ][br](e=>"On Ship"===e[a2]))(C)):[],f=e=>e.catch(e=>{if("LIMIT_EXCEEDED"===e?.code)throw e
-return null}),h=p&&1===u[aa]&&d?.[ak]?bX===d[aZ]?(await f(game.files("Ship Compartment").get(d)))?.ship?.[ak]:d[ak]:"",m=!!h&&h===(await f(game.files("Ship").get(u[0].ref)))?.[af],w=function(e,t,n,a,s){const o=e.cued,i=o?o.day:e.day,r=(e.cont||0)-(o?.cont||0),l=o?o.turn:e.turn,c=i>0?n-i:0
+if(!n&&!a){const n=T(e[t][az]),a=P[az]?.[a4]||"",s=D([n])?.[0],o=je?.[0],c=!(!n||a&&(F(n)===F(a)||s&&o&&F(s)===F(o))),p=(e=>["ship",bZ][ad](e[az]?.file?.[a_]))(P),d=P[az]?.file,u=p?(e=>e?.[bY]?.[bu](A)?.[cd]||[])((e=>e[bS][bu](e=>"On Ship"===e[a4]))(P)):[],h=e=>e.catch(e=>{if("LIMIT_EXCEEDED"===e?.code)throw e
+return null}),f=p&&1===u[aa]&&d?.[am]?bZ===d[a_]?(await h(game.files("Ship Compartment").get(d)))?.ship?.[am]:d[am]:"",m=!!f&&f===(await h(game.files("Ship").get(u[0].ref)))?.[af],w=function(e,t,n,a,s){const o=e.cued,i=o?o.day:e.day,r=(e.cont||0)-(o?.cont||0),l=o?o.turn:e.turn,c=i>0?n-i:0
 if(!(c>=1||r>=2||l>0&&a-l>=12))return null
-const p=(o?.n||0)+1,d={...e,cued:{day:n,turn:a,cont:e.cont||0,n:p}},u=aw+t[ad],f="run Plan Season with replan true."
-if(s.away)return{next:d,cue:u+" open since Day "+e.day+" (at "+(s[aE]||"sea")+"): "+(s.aboard&&!s.ownShip?"land at "+s.site+", captain acts, or ":"move to "+s.site+cL)+f}
-const h=c>=1?c+"d":r>=2?r+"x":"6+ replies"
-return{next:d,cue:u+(p>=2?" still stalled ("+h+"): resolve or "+f:" stalled ("+h+"): shift on stage (NPC acts, deadline, or 'If the player does nothing'"+(t[bA]?bE+String(t[bA])[aq](0,90):"")+").")}}(r,e[t],Re,i,{away:c,aboard:p,ownShip:m,place:a,site:n})
-w&&(r=w.next,l=w.cue)}return await Oe(aO,r),n||!a&&!x||await f(a),await N(e[t],a),{...v,...n?{next_call:ee}:a&&{...w(e[t]),next_call:m},...l?{story_momentum:l}:{},tell_them:"The situation is recorded. Episode "+g+cd+(n?bC+n:a?a[bK]:W?" next_fits was not used: only replan true rewrites the last episode. Play the scene.":"")}}const z=e.map((e,n)=>n===t?{...e,status:ah,what_happens:$,choice:"",cliffhanger:"",if_ignored:"",...b6===s[aj]&&{cast:[],opponents:[]}}:n===t+1?{...e,status:aM}:e),U=z[t+1]&&(b6===s[aj]||!0!==s[cD]),B=U?Y(z,Ge,null,Q):{episodes:z},K=b6===s[aj]&&t>0&&ah===e[t-1][aj]&&!(e[t-1][b3]||[])[aa],J=B[am],V=J[t+1],G=q(ze)+"-ep-"+g,Z=e[t][aB]?.[aa]&&b6!==s[aj]?bY:cQ,te="Run Award XP with unit "+Z+", label Episode "+g+" and transaction_key "+G+bh,se=V?te:ai,oe=V&&!U&&ne(J,!1)?await Xe():"",ie=!V||U||oe?null:await h(V)
-if(ie&&(ie[bK]=ie[bK][aC](/^ Rewrite/," After Award XP, rewrite")[aC](/^ Episode (\d+) is not written yet/," After Award XP: episode $1 is not written yet")),await Fe[aT]({...B,currentSituation:$,summary:"Season, episode "+(V?.[ad]||g)+bD+J[aa]+bh}),await Oe(ap,{arc:qe,calls:{...l,[g]:se},rewrite:ie}),await Oe(ag,O),await Oe(aO,{arc:qe,ep:V?V[ad]:g,day:Re,turn:i,cont:0,lastTurn:0,cued:null}),!V){const e=await scripts.awardXP({unit:Z,label:aw+g,transaction_key:G})
-return await Oe(aD,{arc:qe,name:ze,episode:g,unit:Z,episodePaid:!e[cw]}),{season:ze,played:g,tell_them:e[bo]+" The finale is settled. World Update closes the season and offers its card.",next_call:se}}await N(V,ie)
-const re=oe?a3+oe:ie?ie[bK]:""
-return{season:ze,played:g,episode:V,...ie&&V[av]&&w(V),tell_them:aw+g+" is settled"+(F?" as played: it was rewritten once already":"")+". The Episode tracker shows episode "+V[ad]+bb+V[a5]+bh+re+(V[av]||re?"":a3+S+" and write it before play.")+(K?" Two skipped episodes in a row: bring trouble on stage next, or run Plan Season with abandon true.":""),next_call:te}}const Ze=X?.points?.technique?.remaining
-if(X&&!o[bB]&&!o[am]&&!o[bm]&&Ze>0&&!(X.technique_view||[])[a7](e=>e&&"learned"===e.grant_source&&c(e[a2]||"")[bg]()[au](c(X[aF])[bg]()+":")))return{refused:!0,next_call:"Run Build Technique with character "+X[aF]+bh,tell_them:X[aF]+" has no moves yet: run Build Technique with character "+X[aF]+cT}
-let Ye=o[bm]?Ie:D([Ge?.region,C[aE]?.[a2]])
-if(!Ye){const e=await game.currentLocation()
-e&&(Ye=D([e[aF]][ao]((e.tags||[]).map(T))))
-for(const t of Ye?[]:await k(game).getMany(["Index - Places 1","Index - Places 2"])){const n=b(c(t?.[b8]||"")),a=n[by]("- place | "+b(e?.[aF]||C[aE]?.[a2])+" [")
+const p=(o?.n||0)+1,d={...e,cued:{day:n,turn:a,cont:e.cont||0,n:p}},u=av+t[ac],h="run Plan Season with replan true."
+if(s.away)return{next:d,cue:u+" open since Day "+e.day+" (at "+(s[az]||"sea")+"): "+(s.aboard&&!s.ownShip?"land at "+s.site+", captain acts, or ":"move to "+s.site+cN)+h}
+const f=c>=1?c+"d":r>=2?r+"x":"6+ replies"
+return{next:d,cue:u+(p>=2?" still stalled ("+f+"): resolve or "+h:" stalled ("+f+"): shift on stage (NPC acts, deadline, or 'If the player does nothing'"+(t[bD]?bG+String(t[bD])[ar](0,90):"")+").")}}(r,e[t],We,i,{away:c,aboard:p,ownShip:m,place:a,site:n})
+w&&(r=w.next,l=w.cue)}return await Re(aP,r),n||!a&&!x||await h(a),await N(e[t],a),{...v,...n?{next_call:ee}:a&&{...w(e[t]),next_call:m},...l?{story_momentum:l}:{},tell_them:"The situation is recorded. Episode "+g+ch+(n?bz+n:a?a[bN]:W?" next_fits was not used: only replan true rewrites the last episode. Play the scene.":"")}}const z=e.map((e,n)=>n===t?{...e,status:ah,what_happens:$,choice:"",cliffhanger:"",if_ignored:"",...b9===s[al]&&{cast:[],opponents:[]}}:n===t+1?{...e,status:aJ}:e),U=z[t+1]&&(b9===s[al]||!0!==s[cF]),B=U?Y(z,He,null,Q):{episodes:z},K=b9===s[al]&&t>0&&ah===e[t-1][al]&&e[t-1][az]&&!(e[t-1][b6]||[])[aa],J=B[aj],V=J[t+1],G=F(Ue)+"-ep-"+g,Z=e[t][aD]?.[aa]&&b9!==s[al]?b_:cS,te="Run Award XP with unit "+Z+", label Episode "+g+" and transaction_key "+G+bk,se=V?te:ai,oe=V&&!U&&ne(J,!1)?await Be():"",ie=!V||U||oe?null:await f(V)
+if(ie&&(ie[bN]=ie[bN][aE](/^ Rewrite/," After Award XP, rewrite")[aE](/^ Episode (\d+) is not written yet/," After Award XP: episode $1 is not written yet")),await Fe[aR]({...B,currentSituation:$,summary:"Season, episode "+(V?.[ac]||g)+bF+J[aa]+bk}),await Re(ak,{arc:ze,calls:{...l,[g]:se},rewrite:ie}),await Re(ag,O),await Re(aP,{arc:ze,ep:V?V[ac]:g,day:We,turn:i,cont:0,lastTurn:0,cued:null}),!V){const e=await scripts.awardXP({unit:Z,label:av+g,transaction_key:G})
+return await Re(aH,{arc:ze,name:Ue,episode:g,unit:Z,episodePaid:!e[cy]}),{season:Ue,played:g,tell_them:e[a9]+" The finale is settled. World Update closes the season and offers its card.",next_call:se}}await N(V,ie)
+const re=oe?a5+oe:ie?ie[bN]:""
+return{season:Ue,played:g,episode:V,...ie&&V[ax]&&w(V),tell_them:av+g+" is settled"+(q?" as played: it was rewritten once already":"")+". The Episode tracker shows episode "+V[ac]+bd+V[a7]+bk+re+(V[ax]||re?"":a5+S+" and write it before play.")+(K?" Two skipped episodes in a row: bring trouble on stage next, or run Plan Season with abandon true.":""),next_call:te}}const Ye=X?.points?.technique?.remaining
+if(X&&!o[bE]&&!o[aj]&&!o[bq]&&Ye>0&&!(X.technique_view||[])[a3](e=>e&&"learned"===e.grant_source&&c(e[a4]||"")[bi]()[aq](c(X[aF])[bi]()+":")))return{refused:!0,next_call:"Run Build Technique with character "+X[aF]+bk,tell_them:X[aF]+" has no moves yet: run Build Technique with character "+X[aF]+cW}
+let et=o[bq]?je:D([He?.region,P[az]?.[a4]])
+if(!et){const e=await game.currentLocation()
+e&&(et=D([e[aF]][ap]((e.tags||[]).map(T))))
+for(const t of et?[]:await k(game).getMany(["Index - Places 1","Index - Places 2"])){const n=b(c(t?.[cb]||"")),a=n[bB]("- place | "+b(e?.[aF]||P[az]?.[a4])+" [")
 if(a<0)continue
-const s=c(t[b8])[aq](a,n[by]("\n",a)<0?void 0:n[by]("\n",a))[ba](" | ")
-Ye=D(c(s[6]||"")[ba](";")[aq](0,1)[ao](c(s[2]||"")[ba](";").map(T),c(s[3]||"")[ba](bC).map(T)))
-break}Ye||(Ye=D([await E(game,"Known place")]))}Ye||(Ye=D([T(P(o.region,60)),T(C.travel?.to),o[bm]&&Ge?.region])),Ye||u("Which country or island is this season set in? Read the current Location and its parent. Run Plan Season again with region set to one of these names. "+f.map(e=>e[0])[a$](bb)+bh)
-const[et,tt]=Ye,{regions:nt,factions:at,storylines:st,roving:ot}=await M(game,tt),it=b(o[bB]?.[bz]||Fe?.[a9]),rt=Ae[ao](it),lt=Re,ct=de(await I(game),rt,Ie?.[0],lt),pt={},dt={...nt}
+const s=c(t[cb])[ar](a,n[bB]("\n",a)<0?void 0:n[bB]("\n",a))[bc](" | ")
+et=D(c(s[6]||"")[bc](";")[ar](0,1)[ap](c(s[2]||"")[bc](";").map(T),c(s[3]||"")[bc](bz).map(T)))
+break}et||(et=D([await C(game,"Known place")]))}et||(et=D([T(E(o.region,60)),T(P.travel?.to),o[bq]&&He?.region])),et||u("Which country or island is this season set in? Read the current Location and its parent. Run Plan Season again with region set to one of these names. "+h.map(e=>e[0])[a$](bd)+bk)
+const[tt,nt]=et,{regions:at,factions:st,storylines:ot,roving:it}=await M(game,nt),rt=b(o[bE]?.[bC]||Fe?.[bb]),lt=Ie[ap](rt),ct=We,pt=de(await I(game),lt,je?.[0],ct),dt={},ut={...at}
 for(const[e,n]of t(function(e,t,n,a){R(e,t,n)
 const s={},o={},i={},r=Object.keys
-for(const[e,n]of Object[ca](t))for(const t of n)s[t[0]]=e,o[t[0]]=t
-for(const l of new Set([...r(e[aR]),...r(e[a0]||{})])){const r=O(e,l,n,a)
+for(const[e,n]of Object[cd](t))for(const t of n)s[t[0]]=e,o[t[0]]=t
+for(const l of new Set([...r(e[aT]),...r(e[a1]||{})])){const r=O(e,l,n,a)
 if(1===r[aa]&&null===r[0])continue
-const c=r.map(t=>null===t?s[l]||(e[az][l]||[])[9]||null:t)[ab](Boolean)
-i[l]=c,s[l]&&!c[ac](s[l])&&(t[s[l]]=t[s[l]][ab](e=>e[0]!==l))
-let p=o[l]||e[az][l]?.[aq](0,8)
+const c=r.map(t=>null===t?s[l]||(e[aB][l]||[])[9]||null:t)[ab](Boolean)
+i[l]=c,s[l]&&!c[ad](s[l])&&(t[s[l]]=t[s[l]][ab](e=>e[0]!==l))
+let p=o[l]||e[aB][l]?.[ar](0,8)
 const d=j(e,l,n)
-p&&d&&(p[6]||e[aR][l]?.[a7](e=>/^with /[bL](e[2])))&&(p=[...p[aq](0,3),"",d[au](aW)?"Travelling "+d:"See their sheet.",[],"",p[7]],s[l]&&(t[s[l]]=t[s[l]].map(e=>e[0]===l?p:e)))
-for(const e of c)p&&t[e]&&!t[e][a7](e=>e[0]===l)&&(t[e]=t[e][ao]([p]))}return i}(ct,nt,lt,lt+8)))pt[b(e)]=n
-if(it&&![...ct[ay]][a7](e=>b(e)===it)&&!a(ct[a0])[a7](e=>b(e)===it)){delete pt[it]
-for(const[e,n]of t(dt)){const t=n[br](e=>b(e[0])===it)
-t&&!nt[e][a7](e=>b(e[0])===it)&&(nt[e]=nt[e][ao]([t]))}}const ut=Object.create(null)
-for(const e of n(nt))for(const t of e)ut[b(t[0])]=F(t)
-for(const[e,n]of t(ct[az]))ut[b(e)]||ct[a0][e]||!Ae[ac](b(e))||(ut[b(e)]=F(n))
-for(const e of n(dt))for(const t of e)ct[ay].has(t[0])&&rt[ac](b(t[0]))&&(ut[b(t[0])]=F(t))
+p&&d&&(p[6]||e[aT][l]?.[a3](e=>/^with /[bM](e[2])))&&(p=[...p[ar](0,3),"",d[aq](aX)?"Travelling "+d:"See their sheet.",[],"",p[7]],s[l]&&(t[s[l]]=t[s[l]].map(e=>e[0]===l?p:e)))
+for(const e of c)p&&t[e]&&!t[e][a3](e=>e[0]===l)&&(t[e]=t[e][ap]([p]))}return i}(pt,at,ct,ct+8)))dt[b(e)]=n
+if(rt&&![...pt[aA]][a3](e=>b(e)===rt)&&!a(pt[a1])[a3](e=>b(e)===rt)){delete dt[rt]
+for(const[e,n]of t(ut)){const t=n[bu](e=>b(e[0])===rt)
+t&&!at[e][a3](e=>b(e[0])===rt)&&(at[e]=at[e][ap]([t]))}}const ht=Object.create(null)
+for(const e of n(at))for(const t of e)ht[b(t[0])]=q(t)
+for(const[e,n]of t(pt[aB]))ht[b(e)]||pt[a1][e]||!Ie[ad](b(e))||(ht[b(e)]=q(n))
+for(const e of n(ut))for(const t of e)pt[aA].has(t[0])&&lt[ad](b(t[0]))&&(ht[b(t[0])]=q(t))
 const ft={}
-for(const[e,n]of t(nt))for(const t of n)ft[b(t[0])]=e
-const ht=h[ab](e=>e[0]<=Q+3)[cH]((e,t)=>t[0]-e[0]),mt=ce(ct,dt,lt,lt+8,rt,Ae),wt={},gt=d([...ct[ay]].map(q)),yt=Ie?.[1]===tt?Ie[0]:null,_t=[...d([C[aE]?.[a2],Ie?.[0]||et].map(q))][ab](e=>ct[ck].has(e))
-if(_t[aa]){const e=await game.files("Location").getMany(_t)
-wt[bk]=e.map((e,t)=>(e?.[aF]||_t[t])+" — "+W(e?.currentState||"Check the current Location file.",300)),wt.local_rule="Confirm which locals remain. If too few fit, show visitors arriving where possible or set the episode elsewhere."}const bt=je[aI],vt=o[bm]?await te(game,Fe,X,je,!0):bt?.arc===Fe?.[af]&&bt?.out,St=(e,t)=>!Ae[ac](b(e))&&(!t&&Te.has(b(e))||vt===b(e)),kt=e=>_t[aa]?Ae[ac](b(e)):!St(e)
-for(const[e,n]of t(ct[aR])){const t=ct.at[ct[az][e]?.[7]];(n[a7](e=>ct.wait.has(e[3]))||t&&!mt[b0](e,et))&&gt.add(q(e))}const xt=n(mt.travel)
-xt[aa]&&(wt.travelling_together=xt.map(e=>e.n+bF+e[cM]+". Keep them together until their next stop.")),ct[bx][aa]?wt[bd]="Run Next Canon Event with no input. Rule on "+ct[bx][0]+" before relying on its consequences.":ct[cl][aa]?wt[bd]="Keep "+ct[cl][0]+" open until it comes due. Its outcome is unconfirmed.":ct.local[aa]?wt[bd]="Check "+ct.local[0]+" before planning its consequences. Wait for a ruling.":ct.wait[cm]&&(wt[bd]="The outcome of "+[...ct.wait][0]+" is unconfirmed.")
-const Tt=(nt[yt||et]||[]).map(e=>e[0])[ab](e=>mt[b0](e,yt||et)),Pt=e=>!!ct[a0][e]||X&&b(e)===b(X[aF])
-_t[aa]&&(wt[aS]=(nt[bv+tt]||[])[ab](e=>!(ct[aR][e[0]]||Pt(e[0])||rt[ac](b(e[0]))||Te.has(b(e[0]))||bJ===e[6]))[aq](0,6).map(e=>e[0]))
-const Ct=[...ct[ay]][ab](e=>ct[az][e]?.[9]===et&&!_t[aa]||rt[ac](b(e))),$t=(o[am]||[])[aq](0,8),Et=$t[aY](e=>e[b3][aq](0,6)).map(e=>P(e,80)),At=[...d([...Et,...Ct,...xt.map(e=>e.n),...$e,...Tt])][ab](e=>(ut[b(e)]||Ct[ac](e))&&!Pt(e)&&(kt(e)||Ct[ac](e)))[aq](0,10),It=At[aa]?await game.files("Character").getMany(At):[]
-for(const e of It)if(e){const t=e[aF],n=ut[b(t)],s=ct[az][t]?.[4]??n?.doing
-if(a0===e[aA]&&(ct[a0][t]=!0),n&&!ct[ay].has(t)&&!ct[aR][t]?.[a7](e=>e[2][au](aW))){const s=a(at)[br](t=>at[t]===e[bf]?.[ak])||""
-n[aJ]!==s&&(n[aJ]=s,gt.add(q(t)))}e[a6]&&W(e[a6],110)!==s&&(gt.add(q(t)),(wt.right_now||=[])[aQ](t+" — "+W(e[a6],190)))}const jt=(e,t,n)=>{const a=ut[b(e)],s=ct[ay].has(e)?"":a?a[aJ]:c(n||"")[ba](")")[0][ba](bb)[1]
-return e+aX+t+(s?bb+s:"")+")"},Nt=e=>gt.has(q(e))||ct[aR][e]&&(lt>1||ct.at[ct[az][e]?.[7]]||ct.wait[cm]||ct.off[cm]||rt[ac](b(e))),Ot={live:wt,verified:kt,refresh:Nt,label:jt,changed:gt,place:C[aE]?.[a2],present:$e,here:yt,homeOf:ft,partyNow:Pe,regions:nt,pc:X,movedTo:pt,dead:d(a(ct[a0]).map(b)),presence:mt,known:ut,P:Q,troopsNow:ht,sceneNow:Ee,away:St}
-if((Ot[a0][cm]||gt[cm])&&Ge?.[al]&&!Ge[bw]){const e=await game.files("Adventure").get(Ge[al][a2])
-e?Ge[bw]=V(e):Ge[al]=null}if(o[bB]||o[am]){if(!Ge)throw K("edit")
-const s=Fe[aK]?.[au](cr)
-s&&!o[bB]&&u("Write the season first: run Plan Season with season and episodes, as its last result asked. Nothing was saved.")
-const i=Fe[am],r=[],l={},c=o[bB]?e([a5,aK,bz,b7,cK,cE].map(e=>[e,P(o[bB][e],{title:80,question:200,power:80,scheme:600,twist:300,finale:400}[e])])):null
-if(c){const e=n(ut).map(e=>e[a2])[ao](a(at))[ab](e=>pe(T(c[bz]),e))
-c[bz]=e[br](t=>e.every(e=>t[ac](e)))||c[bz],J(c[a5],4)&&r[aQ]("title is missing."),J(c[aK],20)&&r[aQ]("question: write the one question the season answers."),J(c[bz],2)&&r[aQ]("power: name the person or faction behind the trouble, by exact name.")
-const t=mt[ay](T(c[bz]))
-t&&r[aQ](t+". Choose a confirmed power."),Ot[a0].has(b(T(c[bz])))&&r[aQ](c[bz]+ge+". Choose a living power."),J(c[b7],120)&&r[aQ]("scheme is too thin: say what that power does, step by step, if nobody stops it (120 characters or more)."),J(c[cK],40)&&r[aQ]("twist: write the twist with the names it is about."),J(c[cE],80)&&r[aQ]("finale: say how it comes to a head and two ways it can end.")}const h=[],m=[],w=[],g=[],_=Ue?.[b1]
-c||$t[aa]||u("episodes is empty. "+S+" to see which episodes to write, then send them as a list."),await async function(game,e,n,a,s,o,i){for(const{name:t,file:n}of a[ao](s)){const a=b(t)
-e[a]?.id===n?.[ak]&&e[a]||(e[a]={name:n?.[a2]||t,id:n?.[ak],type:n?.[aZ]})}const r=[...d(n.map(b))],l=d()
-for(const t of[bi,"NPC"]){const n=r[ab](t=>t&&!e[t])
+for(const[e,n]of t(at))for(const t of n)ft[b(t[0])]=e
+const mt=f[ab](e=>e[0]<=Q+3)[cJ]((e,t)=>t[0]-e[0]),wt=ce(pt,ut,ct,ct+8,lt,Ie),gt={},yt=d([...pt[aA]].map(F)),_t=je?.[1]===nt?je[0]:null,bt=[...d([P[az]?.[a4],je?.[0]||tt].map(F))][ab](e=>pt[co].has(e))
+if(bt[aa]){const e=await game.files("Location").getMany(bt)
+gt[bo]=e.map((e,t)=>(e?.[aF]||bt[t])+" — "+W(e?.currentState||"Check the current Location file.",300)),gt.local_rule="Confirm which locals remain. If too few fit, show visitors arriving where possible or set the episode elsewhere."}const vt=Ne[aL],St=o[bq]?await te(game,Fe,X,Ne,!0):vt?.arc===Fe?.[af]&&vt?.out,kt=(e,t)=>!Ie[ad](b(e))&&(!t&&Ee.has(b(e))||St===b(e)),xt=e=>bt[aa]?Ie[ad](b(e)):!kt(e)
+for(const[e,n]of t(pt[aT])){const t=pt.at[pt[aB][e]?.[7]];(n[a3](e=>pt.wait.has(e[3]))||t&&!wt[b3](e,tt))&&yt.add(F(e))}const Tt=n(wt.travel)
+Tt[aa]&&(gt.travelling_together=Tt.map(e=>e.n+bH+e[cO]+". Keep them together until their next stop.")),pt[bA][aa]?gt[bg]="Run Next Canon Event with no input. Rule on "+pt[bA][0]+" before relying on its consequences.":pt[cp][aa]?gt[bg]="Keep "+pt[cp][0]+" open until it comes due. Its outcome is unconfirmed.":pt.local[aa]?gt[bg]="Check "+pt.local[0]+" before planning its consequences. Wait for a ruling.":pt.wait[cq]&&(gt[bg]="The outcome of "+[...pt.wait][0]+" is unconfirmed.")
+const Et=(at[_t||tt]||[]).map(e=>e[0])[ab](e=>wt[b3](e,_t||tt)),Pt=e=>!!pt[a1][e]||X&&b(e)===b(X[aF])
+bt[aa]&&(gt[aU]=(at[bx+nt]||[])[ab](e=>!(pt[aT][e[0]]||Pt(e[0])||lt[ad](b(e[0]))||Ee.has(b(e[0]))||bL===e[6]))[ar](0,6).map(e=>e[0]))
+const $t=[...pt[aA]][ab](e=>pt[aB][e]?.[9]===tt&&!bt[aa]||lt[ad](b(e))),Ct=(o[aj]||[])[ar](0,8),At=Ct[aZ](e=>e[b6][ar](0,6)).map(e=>E(e,80)),It=[...d([...At,...$t,...Tt.map(e=>e.n),...Ce,...Et])][ab](e=>(ht[b(e)]||$t[ad](e))&&!Pt(e)&&(xt(e)||$t[ad](e)))[ar](0,10),jt=It[aa]?await game.files("Character").getMany(It):[]
+for(const e of jt)if(e){const t=e[aF],n=ht[b(t)],s=pt[aB][t]?.[4]??n?.doing
+if(a1===e[aC]&&(pt[a1][t]=!0),n&&!pt[aA].has(t)&&!pt[aT][t]?.[a3](e=>e[2][aq](aX))){const s=a(st)[bu](t=>st[t]===e[bh]?.[am])||""
+n[aM]!==s&&(n[aM]=s,yt.add(F(t)))}e[a8]&&W(e[a8],110)!==s&&(yt.add(F(t)),(gt.right_now||=[])[aS](t+" — "+W(e[a8],190)))}const Nt=(e,t,n)=>{const a=ht[b(e)],s=pt[aA].has(e)?"":a?a[aM]:c(n||"")[bc](cV)[0][bc](bd)[1]
+return e+aY+t+(s?bd+s:"")+cV},Ot=e=>yt.has(F(e))||pt[aT][e]&&(ct>1||pt.at[pt[aB][e]?.[7]]||pt.wait[cq]||pt.off[cq]||lt[ad](b(e))),Rt={live:gt,verified:xt,refresh:Ot,label:Nt,changed:yt,place:P[az]?.[a4],present:Ce,here:_t,homeOf:ft,partyNow:Pe,regions:at,pc:X,movedTo:dt,dead:d(a(pt[a1]).map(b)),presence:wt,known:ht,P:Q,troopsNow:mt,sceneNow:Ae,away:kt}
+if((Rt[a1][cq]||yt[cq])&&He?.[ao]&&!He[by]){const e=await game.files("Adventure").get(He[ao][a4])
+e?He[by]=V(e):He[ao]=null}if(o[bE]||o[aj]){if(!He)throw K("edit")
+const s=Fe[aI]?.[aq](bP)
+s&&!o[bE]&&u("Write the season first: run Plan Season with season and episodes, as its last result asked. Nothing was saved.")
+const i=Fe[aj],r=[],l={},c=o[bE]?e([a7,aI,bC,ca,cM,cG].map(e=>[e,E(o[bE][e],{title:80,question:200,power:80,scheme:600,twist:300,finale:400}[e])])):null
+if(c){const e=n(ht).map(e=>e[a4])[ap](a(st))[ab](e=>pe(T(c[bC]),e))
+c[bC]=e[bu](t=>e.every(e=>t[ad](e)))||c[bC],J(c[a7],4)&&r[aS]("title is missing."),J(c[aI],20)&&r[aS]("question: write the one question the season answers."),J(c[bC],2)&&r[aS]("power: name the person or faction behind the trouble, by exact name.")
+const t=wt[aA](T(c[bC]))
+t&&r[aS](t+". Choose a confirmed power."),Rt[a1].has(b(T(c[bC])))&&r[aS](c[bC]+ye+". Choose a living power."),J(c[ca],120)&&r[aS]("scheme is too thin: say what that power does, step by step, if nobody stops it (120 characters or more)."),J(c[cM],40)&&r[aS]("twist: write the twist with the names it is about."),J(c[cG],80)&&r[aS]("finale: say how it comes to a head and two ways it can end.")}const f=[],m=[],w=[],g=[],_=Xe?.[b4]
+c||Ct[aa]||u("episodes is empty. "+S+" to see which episodes to write, then send them as a list."),await async function(game,e,n,a,s,o,i){for(const{name:t,file:n}of a[ap](s)){const a=b(t)
+e[a]?.id===n?.[am]&&e[a]||(e[a]={name:n?.[a4]||t,id:n?.[am],type:n?.[a_]})}const r=[...d(n.map(b))],l=d()
+for(const t of[bl,"NPC"]){const n=r[ab](t=>t&&!e[t])
 if(n[aa]>24&&u("Too many names to check. Send up to four episodes at a time."),!n[aa])break
-for(const a of await game.files(t).getMany(n))if(a&&a0!==a[aA]){const n=b(a[aF])
-e[n]||={name:a[aF],id:a[af],type:a.$fileTypeSlug},bi===t?l.add(a[af]):a.home&&(i[n]=D([T(a.home.slug)])?.[0])}}if(l[cm]){const e=[...d(f.map(e=>e[1]))][ab](e=>e!==o).map(L)
-for(const n of await k(game).getMany(e))for(const[e,a]of t(y(n)[cC]))for(const t of a)l.has(t[7])&&(i[b(t[0])]=e)}}(game,ut,Et,ke,Ce,tt,ft)
-const v=[...d($t[aY](e=>e[aB]||[]).map(e=>ut[b(e)])[aY](e=>e?.[bI]?e[a2]:[]))]
-Ot.down={},(v[aa]?await game.files("Character").getMany(v):[]).forEach((e,t)=>{const n=b(v[t])
-a0===e?.[aA]?Ot[a0].add(n):Ot.down[n]=e?e.hp<=0?"down":/^(capt|neut)/[bL](e[aA])&&"held":cc})
-for(const e of $t){const t=e[ad]?i[br](t=>t[ad]===e[ad]):i[br](e=>!e[av]&&ah!==e[aj]&&!h[ac](e[ad]))
-if(!t){w[aQ]({number:e[ad]||null,fix:e[ad]?"there is no episode "+e[ad]+bh:"every episode is written: give number to rewrite one."})
-continue}if(ah===t[aj]){w[aQ]({number:t[ad],fix:cJ+t[ad]+" is already played: it stays as it was."})
-continue}h[aQ](t[ad])
-const n=be(e,t,Ot)
-if(_&&_.n===t[ad]){const t=(t,n)=>(e[t]||[])[a7](e=>b(T(e))===b(n)),a=n=>[b3,aB][ab](e=>t(e,n))[ao](ue[ab](t=>pe(e[t],n))),s=_.out[ab](e=>!_[b9]?.[ac](e)&&!n.refs[ac](e)&&a(e)[aa])
-s[aa]&&n.bad.unshift("It still names "+s.map(e=>e+" in "+a(e)[a$](aG))[a$](b5)+cg+_[bK][ci]()[aC](/^After Award XP, r/,"R")[aC](/^After Award XP: e/,"E"))}if(n.bad[aa])w[aQ]({number:t[ad],fix:n.bad[a$](bC)})
-else{l[t[ad]]=n.refs,m[aQ](n.done)
-for(const e of n.notes)g[aQ](aw+t[ad]+bE+e)}}let x=i.map(e=>m[br](t=>t[ad]===e[ad])||e)
-const C=e=>{x=x.map(t=>t[ad]===e?i[br](t=>t[ad]===e):t)
-const t=m[bj](t=>t[ad]===e)
+for(const a of await game.files(t).getMany(n))if(a&&a1!==a[aC]){const n=b(a[aF])
+e[n]||={name:a[aF],id:a[af],type:a.$fileTypeSlug},bl===t?l.add(a[af]):a.home&&(i[n]=D([T(a.home.slug)])?.[0])}}if(l[cq]){const e=[...d(h.map(e=>e[1]))][ab](e=>e!==o).map(L)
+for(const n of await k(game).getMany(e))for(const[e,a]of t(y(n)[cE]))for(const t of a)l.has(t[7])&&(i[b(t[0])]=e)}}(game,ht,At,xe,$e,nt,ft)
+const v=[...d(Ct[aZ](e=>e[aD]||[]).map(e=>ht[b(e)])[aZ](e=>e?.[bK]?e[a4]:[]))]
+Rt.down={},(v[aa]?await game.files("Character").getMany(v):[]).forEach((e,t)=>{const n=b(v[t])
+a1===e?.[aC]?Rt[a1].add(n):Rt.down[n]=e?e.hp<=0?"down":/^(capt|neut)/[bM](e[aC])&&"held":cg})
+for(const e of Ct){const t=e[ac]?i[bu](t=>t[ac]===e[ac]):i[bu](e=>!e[ax]&&ah!==e[al]&&!f[ad](e[ac]))
+if(!t){w[aS]({number:e[ac]||null,fix:e[ac]?"there is no episode "+e[ac]+bk:"every episode is written: give number to rewrite one."})
+continue}if(ah===t[al]){w[aS]({number:t[ac],fix:cL+t[ac]+" is already played: it stays as it was."})
+continue}f[aS](t[ac])
+const n=ve(e,t,Rt)
+if(_&&_.n===t[ac]){const t=(t,n)=>(e[t]||[])[a3](e=>b(T(e))===b(n)),a=n=>[b6,aD][ab](e=>t(e,n))[ap](ue[ab](t=>pe(e[t],n))),s=_.out[ab](e=>!_[cc]?.[ad](e)&&!n.refs[ad](e)&&a(e)[aa])
+s[aa]&&n.bad.unshift("It still names "+s.map(e=>e+" in "+a(e)[a$](aG))[a$](b8)+ck+_[bN][ci]()[aE](/^After Award XP, r/,"R")[aE](/^After Award XP: e/,"E"))}if(n.bad[aa])w[aS]({number:t[ac],fix:n.bad[a$](bz)})
+else{l[t[ac]]=n.refs,m[aS](n.done)
+for(const e of n.notes)g[aS](av+t[ac]+bG+e)}}let x=i.map(e=>m[bu](t=>t[ac]===e[ac])||e)
+const P=e=>{x=x.map(t=>t[ac]===e?i[bu](t=>t[ac]===e):t)
+const t=m[bm](t=>t[ac]===e)
 t>=0&&m.splice(t,1)}
-if(m[aa]){const e=()=>se(x),t=()=>x[ab](e=>!e[av]&&ah!==e[aj])[aa],n=(t,n)=>w[aQ]({number:t[ad],fix:"the season stays in "+e()[a$](aG)+bE+n+" (3 or more places across the season)."})
-for(const a of m[aq]()[cH]((e,t)=>t[ad]-e[ad])){if(e()[aa]+t()>=3)break
-aM!==a[aj]&&(x[ab](e=>e[av]&&b(e[aE])===b(a[aE]))[aa]<2||(C(a[ad]),n(a,"set this one somewhere else")))}const a=m[ab](e=>aM!==e[aj])[cH]((e,t)=>t[ad]-e[ad])
+if(m[aa]){const e=()=>se(x),t=()=>x[ab](e=>!e[ax]&&ah!==e[al])[aa],n=(t,n)=>w[aS]({number:t[ac],fix:"the season stays in "+e()[a$](aG)+bG+n+" (3 or more places across the season)."})
+for(const a of m[ar]()[cJ]((e,t)=>t[ac]-e[ac])){if(e()[aa]+t()>=3)break
+aJ!==a[al]&&(x[ab](e=>e[ax]&&b(e[az])===b(a[az]))[aa]<2||(P(a[ac]),n(a,"set this one somewhere else")))}const a=m[ab](e=>aJ!==e[al])[cJ]((e,t)=>t[ac]-e[ac])
 if(a[aa]&&e()[aa]+t()<3){const e=a[0]
-C(e[ad]),n(e,"send this one with an earlier episode rewritten by number, each in a new place")}}if(m[aa]&&!x[a7](e=>!e[av]&&ah!==e[aj])){const e=[],t=x[ab](e=>e[av]),n=d(t[aY](e=>e[b3]||[]).map(e=>_e(ut,e)))
-n[cm]<6&&e[aQ]("the season uses only "+n[cm]+" existing people: bring someone new on stage here (6 or more across the season)."),t[a7](e=>!(e[aB]||[])[aa])||e[aQ]("every episode has a fight: this one, or one you rewrite by number, must have no opponents.")
-const a=m[ab](e=>!(aM===e[aj]&&i[br](t=>t[ad]===e[ad])?.[av]))
-if(e[aa]&&a[aa]){const t=a[aq]()[cH]((e,t)=>e[ad]-t[ad]).pop()
-w[aQ]({number:t[ad],fix:e[a$](bC)}),C(t[ad])}}const $=(r[aa]?["Season: "+r[a$](bC)]:[])[ao](w[cH]((e,t)=>(e[ad]||99)-(t[ad]||99)).map(e=>(e[ad]?aw+e[ad]+bE:"")+e.fix));(r[aa]||!c&&!m[aa])&&u("Not saved ("+$[aa]+" to fix). "+$[a$](bC)+" Send "+(c?"season and episodes":"the episodes")+" again with these fixed. Nothing was saved.")
-const E=c?c[aK]:Fe[aK]
-c&&await Fe[aT]({question:c[aK],premise:W(c[b7],600),description:W(c[a5]+bE+c[b7],300),summary:c[a5]+": season, episode "+(i[bj](e=>ah!==e[aj])+1)+bD+i[aa]+bh,resolution_conditions:[W(c[cE],300)],season_power:c[bz],season_scheme:c[b7],season_twist:c[cK],season_finale:c[cE]})
-const A=await async function(game,e,t,n,a,s){const o=e=>[...new Map(e[ab](p).map(e=>[e[ak],e])).values()],i=t[ab](e=>e[av]),r=i[aY](e=>(e[b3]||[])[ao](e[aB]||[]))[ao](s||[]),l=r.map(e=>n[b(e)]?.[aJ])[ao](s)[ab](p),c=r.map(t=>{const a=n[b(t)]
-return a?z(a.type||bN,a[a2],a.id):e.characters?.[br](e=>e.slug===q(t))}),u=[],f=[]
-for(const e of[...d(i.map(e=>e[aE])[ab](p))][aq](0,8)){let t=null
-try{t=await game.files("Location").get(e)}catch(e){t=null}t?u[aQ]({slug:t.$slug||q(t[aF]),referenceId:t[af],fileTypeSlug:"location"}):f[aQ](e)}const h={characters:o(c)[aq](0,24),factions:o(l.map(e=>z(aJ,e,a[e])))[aq](0,8)}
-return u[aa]&&(h.locations=o(u),h.location=h.locations[0]),{fields:h,missing:f}}(game,Fe,x,ut,at,c?c[bz]:Fe[a9])
+P(e[ac]),n(e,"send this one with an earlier episode rewritten by number, each in a new place")}}if(m[aa]&&!x[a3](e=>!e[ax]&&ah!==e[al])){const e=[],t=x[ab](e=>e[ax]),n=d(t[aZ](e=>e[b6]||[]).map(e=>be(ht,e)))
+n[cq]<6&&e[aS]("the season uses only "+n[cq]+" existing people: bring someone new on stage here (6 or more across the season)."),t[a3](e=>!(e[aD]||[])[aa])||e[aS]("every episode has a fight: this one, or one you rewrite by number, must have no opponents.")
+const a=m[ab](e=>!(aJ===e[al]&&i[bu](t=>t[ac]===e[ac])?.[ax]))
+if(e[aa]&&a[aa]){const t=a[ar]()[cJ]((e,t)=>e[ac]-t[ac]).pop()
+w[aS]({number:t[ac],fix:e[a$](bz)}),P(t[ac])}}const $=(r[aa]?["Season: "+r[a$](bz)]:[])[ap](w[cJ]((e,t)=>(e[ac]||99)-(t[ac]||99)).map(e=>(e[ac]?av+e[ac]+bG:"")+e.fix));(r[aa]||!c&&!m[aa])&&u("Not saved ("+$[aa]+" to fix). "+$[a$](bz)+" Send "+(c?"season and episodes":"the episodes")+" again with these fixed. Nothing was saved.")
+const C=c?c[aI]:Fe[aI]
+c&&await Fe[aR]({question:c[aI],premise:W(c[ca],600),description:W(c[a7]+bG+c[ca],300),summary:c[a7]+": season, episode "+(i[bm](e=>ah!==e[al])+1)+bF+i[aa]+bk,resolution_conditions:[W(c[cG],300)],season_power:c[bC],season_scheme:c[ca],season_twist:c[cM],season_finale:c[cG]})
+const A=await async function(game,e,t,n,a,s){const o=e=>[...new Map(e[ab](p).map(e=>[e[am],e])).values()],i=t[ab](e=>e[ax]),r=i[aZ](e=>(e[b6]||[])[ap](e[aD]||[]))[ap](s||[]),l=r.map(e=>n[b(e)]?.[aM])[ap](s)[ab](p),c=r.map(t=>{const a=n[b(t)]
+return a?z(a.type||bO,a[a4],a.id):e.characters?.[bu](e=>e.slug===F(t))}),u=[],h=[]
+for(const e of[...d(i.map(e=>e[az])[ab](p))][ar](0,8)){let t=null
+try{t=await game.files("Location").get(e)}catch(e){t=null}t?u[aS]({slug:t.$slug||F(t[aF]),referenceId:t[af],fileTypeSlug:"location"}):h[aS](e)}const f={characters:o(c)[ar](0,24),factions:o(l.map(e=>z(aM,e,a[e])))[ar](0,8)}
+return u[aa]&&(f.locations=o(u),f.location=f.locations[0]),{fields:f,missing:h}}(game,Fe,x,ht,st,c?c[bC]:Fe[bb])
 let I=!1
-for(const e of m){const t=Ge.beats?.[e[ad]-1],n=l[e[ad]]
-t&&(n[aa]||t[bH])&&(I=!0,n[aa]?t[bH]=n:delete t[bH])}await Fe[aT]({episodes:x,...A[bW],...I&&{notes:G(Ge)}})
-const j=_&&m[a7](e=>e[ad]===_.n)
-j&&await Oe(ap,{...Ue,rewrite:null})
-const N=x[br](e=>ah!==e[aj])
-N&&await ae(game,E,N,x[aa],_&&!j&&_.n===N[ad],Fe[ax])
-const O=re({...Fe,question:E,episodes:x},Ge,Ot),R=(c?[bB]:[])[ao](m[aa]?[oe(m.map(e=>e[ad])[cH]((e,t)=>e-t))]:[]),M=[...d(m.map(e=>e[aE])[ab](e=>A[cc][ac](e)))],F=g[ab](e=>m[a7](t=>e[au](aw+t[ad]+":"))),U="Saved: "+R[a$](aG)+cg+($[aa]?"Not saved, fix and send again: "+$[a$](bC)+bC:"")+(M[aa]?"No place called "+M[a$](cL)+" exists yet: use an existing place or create that Location before that episode. ":"")+(F[aa]?"Days to keep: "+F[aq](0,3)[a$](bC)+bC:"")
-return w[aa]&&!O[cx]&&(O[cx]="Run Plan Season with those episodes fixed.",O[bo]=""),{saved:R,not_saved:w,...O,tell_them:U+O[bo]}}if(o[bm]){if(!Ge)throw K(b1)
-const e=Y(Fe[am],{...Ge,region:et,sea:tt},(e,t)=>yt&&kt(t)&&!Pt(t)&&!mt[ay](t)&&!le(t,yt,ft,Pe,pt)&&(aM===e[aj]?mt[b0](t,yt):mt.stays(t,yt)),Q),t=e[am][br](e=>ah!==e[aj])
+for(const e of m){const t=He.beats?.[e[ac]-1],n=l[e[ac]]
+t&&(n[aa]||t[bJ])&&(I=!0,n[aa]?t[bJ]=n:delete t[bJ])}m[aa]&&Ne[ay]&&await Re(ay,null),await Fe[aR]({episodes:x,...A[bY],...I&&{notes:G(He)}})
+const j=_&&m[a3](e=>e[ac]===_.n)
+j&&await Re(ak,{...Xe,rewrite:null})
+const N=x[bu](e=>ah!==e[al])
+N&&await ae(game,C,N,x[aa],_&&!j&&_.n===N[ac],Fe[aw])
+const O=re({...Fe,question:C,episodes:x},He,Rt),R=(c?[bE]:[])[ap](m[aa]?[oe(m.map(e=>e[ac])[cJ]((e,t)=>e-t))]:[]),M=[...d(m.map(e=>e[az])[ab](e=>A[cg][ad](e)))],q=g[ab](e=>m[a3](t=>e[aq](av+t[ac]+":"))),U="Saved: "+R[a$](aG)+ck+($[aa]?"Not saved, fix and send again: "+$[a$](bz)+bz:"")+(M[aa]?"No place called "+M[a$](cN)+" exists yet: use an existing place or create that Location before that episode. ":"")+(q[aa]?"Days to keep: "+q[ar](0,3)[a$](bz)+bz:"")
+return w[aa]&&!O[cz]&&(O[cz]="Run Plan Season with those episodes fixed.",O[a9]=""),{saved:R,not_saved:w,...O,tell_them:U+O[a9]}}if(o[bq]){if(!He)throw K(b4)
+const e=Y(Fe[aj],{...He,region:tt,sea:nt},(e,t)=>_t&&xt(t)&&!Pt(t)&&!wt[aA](t)&&!le(t,_t,ft,Pe,dt)&&(aJ===e[al]?wt[b3](t,_t):wt.stays(t,_t)),Q),t=e[aj][bu](e=>ah!==e[al])
 if(!t)return{tell_them:"Every episode is played.",next_call:ai}
-const n=P(o[a6],400)||Fe[ax]||""
-await Fe[aT]({...e,currentSituation:n}),(vt||bt?.arc===qe)&&await Oe(aI,vt?{arc:qe,power:Fe[a9],out:vt}:null),Ue&&await Oe(ap,{...Ue,rewrite:null,redo:null}),je[ag]?.arc===ze&&await Oe(ag,null),await Oe(aO,{arc:qe,ep:t[ad],day:Re,turn:game.currentTurn||0,cont:0,lastTurn:0,cued:null}),await ae(game,Fe[aK],t,e[am][aa],!1,n)
-const a=re({...Fe,...e,currentSituation:n},i(e.notes),Ot)
-return{season:ze,...a,tell_them:"Write the current and later episodes again from current play (Party, Split Party, goal, outcomes). Send season with episodes to reframe, or abandon true to start fresh. "+a[bo]}}if(Fe&&!o[cz]){const e=Fe[am][br](e=>ah!==e[aj]),t=je[ag],n=e&&ne(Fe[am],t&&t.arc===ze&&t[a1]===e[ad])?await Xe():""
-if(n)return{season:ze,tell_them:n,next_call:ee}
-const a=Ue?.[b1],s=a&&Fe[am][br](e=>e[ad]===a.n&&ah!==e[aj])
-if(s&&s[av])return{season:ze,episode_to_rewrite:he(s,Ge),tell_them:a[bK][ci]()[aC](/^After Award XP, r/,"R"),next_call:ar}
-if(s&&Ge){const e=re(Fe,Ge,Ot)
-return{season:ze,...e,tell_them:"Write episode "+s[ad]+cv+a.out[a$](aG)+cg+e[bo]}}return Ge?{season:ze,...re(Fe,Ge,Ot)}:{season:ze,tell_them:"A season is already running: "+ze+". Play its current episode.",next_call:null}}Fe&&o[cz]&&Fe[am][a7](e=>e[av]||ah===e[aj])&&u(ze+" is already being written or played: it is not rolled again. "+S+" to resume. If play has left the plan, run Plan Season with replan true.")
-const Rt=e=>!(Ot[a0].has(b(e[a2]))||X&&b(e[a2])===b(X[aF])),Wt=(nt[et]||[]).map(e=>ut[b(e[0])])[ab](e=>Rt(e)&&kt(e[a2])&&mt[b0](e[a2],et)),Dt=(nt[bv+tt]||[]).map(F)[ab](e=>Rt(e)&&mt[b0](e[a2],bv+tt)),Lt=(e,t)=>{const n=e[aq](),a=[]
-for(;n[aa]&&a[aa]<t;)a[aQ](n.splice(l(Math.random()*n[aa]),1)[0])
-return a},Mt=Lt(m,1)[0],Ft=Lt(w,1)[0],qt=X&&X.service||{},zt=X&&"deserter"!==qt[aj]?X.side:null,Ut=zt&&X[bf]&&X[bf][ak],Xt=[]
-if(Ut){const e=e=>a(at)[br](t=>at[t]===e)
+const n=E(o[a8],400)||Fe[aw]||""
+await Fe[aR]({...e,currentSituation:n}),(St||vt?.arc===ze)&&await Re(aL,St?{arc:ze,power:Fe[bb],out:St}:null),Ne[ay]&&await Re(ay,null),Xe&&await Re(ak,{...Xe,rewrite:null,redo:null}),Ne[ag]?.arc===Ue&&await Re(ag,null),await Re(aP,{arc:ze,ep:t[ac],day:We,turn:game.currentTurn||0,cont:0,lastTurn:0,cued:null}),await ae(game,Fe[aI],t,e[aj][aa],!1,n)
+const a=re({...Fe,...e,currentSituation:n},i(e.notes),Rt)
+return{season:Ue,...a,tell_them:"Write the current and later episodes again from current play (Party, Split Party, goal, outcomes). Send season with episodes to reframe, or abandon true to start fresh. "+a[a9]}}if(Fe&&!o[cB]){const e=Fe[aj][bu](e=>ah!==e[al]),t=Ne[ag],a=e&&ne(Fe[aj],t&&t.arc===Ue&&t[a2]===e[ac])?await Be():""
+if(a)return{season:Ue,tell_them:a,next_call:ee}
+const s=Xe?.[b4],i=s&&Fe[aj][bu](e=>e[ac]===s.n&&ah!==e[al])
+if(i&&i[ax])return{season:Ue,episode_to_rewrite:me(i,He),tell_them:s[bN][ci]()[aE](/^After Award XP, r/,"R"),next_call:au}
+if(He){const t=re(Fe,He,Rt),a=t.write_these?.[0],r=ze+"|"+e?.[ac]
+if(i&&(t[a9]="Write episode "+i[ac]+cx+s.out[a$](aG)+ck+t[a9]),!a||a[ac]!==e?.[ac]||Fe[aI]?.[aq](bP)||n(o)[a3](e=>null!=e))return{season:Ue,...t}
+if(Ne[ay]!==r)return await Re(ay,r),{season:Ue,...t}
+const l=(i?s.out:[])[ap](X?.[aF]||[]).map(b),c=(a[az]?a[bj]:[...d(Ie.map(e=>ht[e]?.[a4])[ab](p))][ar](0,6))[ab](e=>!l[ad](b(e))&&!Pt(e)),u=e[ac]===Fe[aj][aa],h=!u||i&&s.out[a3](e=>pe(Fe[cZ],e))?"":bz+(Fe[cZ]||""),f={...e,written:!0,title:a.beat,place:a[az]||"",cast:c,opponents:fe(a[b$]),what_happens:(a[cf]+h)[ci]()+(c[aa]?" On stage: "+c[a$](aG)+bk:"")+(/^No fight/[bM](a[b$])?"":bz+a[b$]),if_ignored:u?"The season's scheme succeeds without the party.":"The season's scheme goes one step further without the party.",choice:"The party decides how to answer what this scene brings them.",cliffhanger:u?"The season's question has its answer.":"A sign of the season's trouble reaches the party."},m=Fe[aj].map(e=>e[ac]===f[ac]?f:e)
+return await Fe[aR]({episodes:m}),await Re(ay,null),i&&await Re(ak,{...Xe,rewrite:null}),await ae(game,Fe[aI],f,m[aa],null,Fe[aw]),{season:Ue,episode:me(f,He),tell_them:av+f[ac]+" now has a plain draft. Play it from the last outcome, with your own details.",next_call:null}}return{season:Ue,tell_them:"A season is already running: "+Ue+". Play its current episode.",next_call:null}}Fe&&o[cB]&&Fe[aj][a3](e=>e[ax]||ah===e[al])&&u(Ue+" is already being written or played: it is not rolled again. "+S+" to resume. If play has left the plan, run Plan Season with replan true.")
+const Wt=e=>!(Rt[a1].has(b(e[a4]))||X&&b(e[a4])===b(X[aF])),Dt=(at[tt]||[]).map(e=>ht[b(e[0])])[ab](e=>Wt(e)&&xt(e[a4])&&wt[b3](e[a4],tt)),Lt=(at[bx+nt]||[]).map(q)[ab](e=>Wt(e)&&wt[b3](e[a4],bx+nt)),Mt=(e,t)=>{const n=e[ar](),a=[]
+for(;n[aa]&&a[aa]<t;)a[aS](n.splice(l(Math.random()*n[aa]),1)[0])
+return a},qt=Mt(m,1)[0],Ft=Mt(w,1)[0],zt=X&&X.service||{},Ut=X&&"deserter"!==zt[al]?X.side:null,Xt=Ut&&X[bh]&&X[bh][am],Bt=[]
+if(Xt){const e=e=>a(st)[bu](t=>st[t]===e)
 let t=null
-try{t=await game.files("Faction").get(X[bf])}catch(e){t=null}Xt[aQ](t?t[aF]:e(Ut),t&&t.part_of&&e(t.part_of[ak]))}const Bt="pirate"===zt&&Xt[0]
-let Kt=Bt?[/^$/,"The player's character sails with the "+Bt+": your_side_here are crewmates; rivals, Marines and Government oppose them."]:B[zt]
-if(Kt&&!Bt&&"serving"===qt[aj]&&qt.rank){const e=(Qt=await async function(game){const e=await game.files("Lore").get("Script Data - Ranks"),t=/```json\s*([\s\S]*?)```/.exec(String(e&&e[b8]||""))
-return t?JSON.parse(t[1]):{ladders:[]}}(game),(Jt=zt)&&Qt.ladders[br](e=>e.side===Jt)||null)
-e&&(Kt=[Kt[0],Kt[1][aC](/ is an? [^:]+:/,bG+qt.rank+bD+e.of+":")+" Open the season with an order from a superior in your_side_here. "+e.cost,Kt[2]])}var Qt,Jt
-const Vt=e=>!!e[aJ]&&(Xt[ac](e[aJ])||!!Kt&&Kt[0][bL](e[aJ])),Gt=Wt[ab](e=>cR!==e.rank&&!Vt(e))
-Kt&&Kt[2]&&Gt[cH]((e,t)=>U[bL](t[aJ])-U[bL](e[aJ]))
-const Ht=Gt[ab](e=>e[bI]<=Q+3),Zt=Gt[ab](e=>e[bI]>Q+3&&e[bI]<=Q+3+3),Yt=Gt[ab](e=>e[bI]>Q+3),en=e=>bJ!==e.state,tn=Lt(Wt[ab](e=>en(e)&&(cR===e.rank||e[bI]<=Q+3)),6),nn={}
-for(const e of Yt[ab](en))(nn[e[aJ]||ch]=nn[e[aJ]||ch]||[])[aQ](e)
-const an=n(nn)[cH]((e,t)=>t[aa]-e[aa])[aq](0,4)[aY](e=>Lt(e,2))[aq](0,8),sn=Lt(Dt[ab](e=>e[bI]<=Q+3+3),2),on=e=>{const t=e[a2]+aX+e[bI]
-if(Nt(e[a2]))return jt(e[a2],e[bI])
-const n=t+(e[aJ]?bb+e[aJ]:"")
-return lt>1?n+")":n+(e.state?bb+e.state:"")+"): "+e.doing+(e.ties[aa]?" Tied to "+e.ties[a$](bb)+bh:"")},rn=tn[ao](Ht[ab](e=>!tn[ac](e))[aq](0,3)),ln=g.map((e,t)=>{const n=t+1,a=rn[ab](e=>0===t?mt[b0](e[a2],et):mt.stays(e[a2],et)),s=[a[t%r(1,a[aa])],a[(t+3)%r(1,a[aa])]][ab]((e,t,n)=>e&&n[by](e)===t).map(e=>e[a2])
-return{episode:n,beat:e[0],what_it_is:e[1],bring_on_stage:mt.paired(s),fight:Z(Q,n)}})
-let cn,pn=null
-const dn=!_t[aa]&&(st[et]||[])[0]
-if(dn){let e=null
-try{e=await game.files("Adventure").get(dn)}catch(t){e=null}const t=e=>e&&"object"==typeof e?c(e[a2]||e.slug||"")[ba]("-")[ab](p).map(e=>e[0].toUpperCase()+e[aq](1))[a$](bC):c(e||"")
-e&&(cn=V(e)),e&&!cn[a7](e=>gt.has(e))&&(pn={name:e[aF],premise:W(e.premise,300),truth:W(e.truth,900),who_wants_what:(e.actors||[])[aq](0,6).map(e=>t(e.actor)+bE+W(e.goal,110)),beats:(e.developments||[])[aq](0,5).map(e=>"When "+W(c(e.condition||"")[aC](/[.]$/,""),110)+bE+W(e.action,130))})}const un=Wt[ab](e=>Vt(e)&&en(e)),fn=a(ot)[aY](e=>ot[e].map(F))[ab](e=>Rt(e)&&!ct[ay].has(e[a2])&&Vt(e)&&en(e)),hn=(un[aa]?Lt(un,5):Lt(fn,3))[cH]((e,t)=>t[bI]-e[bI]),mn=Lt(Wt[ab](e=>en(e)&&!hn[ac](e)&&e[bI]>Q+3+3),3)
-Ge={...Kt&&{side:Kt[1],your_side_here:hn.map(on)},...mn[aa]&&{far_above_the_party:mn.map(on)},canon_storyline:pn,region:et,sea:tt,party_level:Q,shape:Mt[0]+bE+Mt[1],twist:Ft,faces:tn.map(on),opponents_within_reach:Ht[aa]?Ht[aq](0,6).map(on):["Nobody named here is within reach of a level "+Q+" character. The fights of this season are against troops under local names, led from a distance by the strong."],opponents_late_in_the_season:Zt[aq](0,4).map(on),the_strong_here:an[aa]?an.map(on):Ht[aq](0,4).map(on),could_arrive_from_the_sea:sn.map(on),troops_this_party_can_fight:ht[aq](0,6).map(e=>e[1]+aX+e[0]+")"),beats:ln},cn&&(Ge[bw]=cn)
-const wn=Fe&&o[cz]?Fe[aF]:et[aC](/^At sea: /,"The sea, ")+" — Season from Day "+lt,gn=ln.map((e,t)=>({number:e[a1],title:e.beat,place:et[aC](/^At sea: /,""),cast:e[bM],opponents:/^No fight/[bL](e[cb])?[]:[(/for example ([^(]+) \(level/.exec(e[cb])||[0,""])[1][ci]()][ab](p),what_happens:e.what_it_is+bC+Mt[1],if_ignored:"The trouble grows, and it costs someone on stage.",choice:"Not written yet: make it a real choice between two things the player's character cares about.",cliffhanger:"Not written yet: end on an image or a line.",status:0===t?aM:"planned",written:!1})),yn={status:"active",scale:"major",premise:Mt[1],question:"Skeleton: "+Mt[0]+". What will the player's character do about it?",description:Mt[1],summary:"Season rolled, not yet written out.",currentSituation:"",resolution_conditions:["The finale is played."],season_power:"",season_scheme:Mt[0]+bE+Mt[1],season_twist:Ft,season_finale:"",notes:G(Ge),episodes:gn,opened_day:lt}
-let _n=Fe&&o[cz]?Fe:null,bn=wn
-for(let e=1;!_n&&await game.files("Arc").get(bn);)++e>9&&u("Nothing was changed. Nine seasons already carry the name "+wn+". Run Plan Season again on another day."),bn=wn+bC+e
-_n?await _n[aT](yn):_n=await game.files("Arc").create({name:bn,...yn},{folder:"/Rpg-layer/Arcs"})
-const{name:vn,...Sn}=ye
-await x(game,{trackers:{"Quest log":{...Sn,fields:Sn[bW][ab](e=>"Finale offer"!==e[bP]).map(e=>aU===e[bP]?{...e,text:W(_n[aF],158)}:e)}}}),await ae(game,yn[aK],gn[0],gn[aa])
-const kn=await $(game,!0),xn={...kn[bT]||{},Season:{arc:_n[af],name:_n[aF]}}
-if(delete xn[aD],delete xn["Season order"],await kn[aT]({marks:xn}),Ve){const e=X?.scene_state
-e?.[cB]?.[a7](e=>e[au](b_))&&await X[aT]({scene_state:{...e,card_marks:e[cB][ab](e=>!e[au](b_))}})}return{region:et,party_level:Q,season:_n[aF],rolled:!0,could_arrive_from_the_sea:Ge[aS],troops_this_party_can_fight:Ge[bs],...re({question:yn[aK],episodes:gn},Ge,Ot)}})})
+try{t=await game.files("Faction").get(X[bh])}catch(e){t=null}Bt[aS](t?t[aF]:e(Xt),t&&t.part_of&&e(t.part_of[am]))}const Kt="pirate"===Ut&&Bt[0]
+let Qt=Kt?[/^$/,"The player's character sails with the "+Kt+": your_side_here are crewmates; rivals, Marines and Government oppose them."]:B[Ut]
+if(Qt&&!Kt&&"serving"===zt[al]&&zt.rank){const e=(Jt=await async function(game){const e=await game.files("Lore").get("Script Data - Ranks"),t=/```json\s*([\s\S]*?)```/.exec(String(e&&e[cb]||""))
+return t?JSON.parse(t[1]):{ladders:[]}}(game),(Vt=Ut)&&Jt.ladders[bu](e=>e.side===Vt)||null)
+e&&(Qt=[Qt[0],Qt[1][aE](/ is an? [^:]+:/,bI+zt.rank+bF+e.of+":")+" Open the season with an order from a superior in your_side_here. "+e.cost,Qt[2]])}var Jt,Vt
+const Gt=e=>!!e[aM]&&(Bt[ad](e[aM])||!!Qt&&Qt[0][bM](e[aM])),Ht=Dt[ab](e=>cT!==e.rank&&!Gt(e))
+Qt&&Qt[2]&&Ht[cJ]((e,t)=>U[bM](t[aM])-U[bM](e[aM]))
+const Zt=Ht[ab](e=>e[bK]<=Q+3),Yt=Ht[ab](e=>e[bK]>Q+3&&e[bK]<=Q+3+3),en=Ht[ab](e=>e[bK]>Q+3),tn=e=>bL!==e.state,nn=Mt(Dt[ab](e=>tn(e)&&(cT===e.rank||e[bK]<=Q+3)),6),an={}
+for(const e of en[ab](tn))(an[e[aM]||cl]=an[e[aM]||cl]||[])[aS](e)
+const sn=n(an)[cJ]((e,t)=>t[aa]-e[aa])[ar](0,4)[aZ](e=>Mt(e,2))[ar](0,8),on=Mt(Lt[ab](e=>e[bK]<=Q+3+3),2),rn=e=>{const t=e[a4]+aY+e[bK]
+if(Ot(e[a4]))return Nt(e[a4],e[bK])
+const n=t+(e[aM]?bd+e[aM]:"")
+return ct>1?n+cV:n+(e.state?bd+e.state:"")+"): "+e.doing+(e.ties[aa]?" Tied to "+e.ties[a$](bd)+bk:"")},ln=nn[ap](Zt[ab](e=>!nn[ad](e))[ar](0,3)),cn=g.map((e,t)=>{const n=t+1,a=ln[ab](e=>0===t?wt[b3](e[a4],tt):wt.stays(e[a4],tt)),s=[a[t%r(1,a[aa])],a[(t+3)%r(1,a[aa])]][ab]((e,t,n)=>e&&n[bB](e)===t).map(e=>e[a4])
+return{episode:n,beat:e[0],what_it_is:e[1],bring_on_stage:wt.paired(s),fight:Z(Q,n)}})
+let pn,dn=null
+const un=!bt[aa]&&(ot[tt]||[])[0]
+if(un){let e=null
+try{e=await game.files("Adventure").get(un)}catch(t){e=null}const t=e=>e&&"object"==typeof e?c(e[a4]||e.slug||"")[bc]("-")[ab](p).map(e=>e[0].toUpperCase()+e[ar](1))[a$](bz):c(e||"")
+e&&(pn=V(e)),e&&!pn[a3](e=>yt.has(e))&&(dn={name:e[aF],premise:W(e.premise,300),truth:W(e.truth,900),who_wants_what:(e.actors||[])[ar](0,6).map(e=>t(e.actor)+bG+W(e.goal,110)),beats:(e.developments||[])[ar](0,5).map(e=>"When "+W(c(e.condition||"")[aE](/[.]$/,""),110)+bG+W(e.action,130))})}const hn=Dt[ab](e=>Gt(e)&&tn(e)),fn=a(it)[aZ](e=>it[e].map(q))[ab](e=>Wt(e)&&!pt[aA].has(e[a4])&&Gt(e)&&tn(e)),mn=(hn[aa]?Mt(hn,5):Mt(fn,3))[cJ]((e,t)=>t[bK]-e[bK]),wn=Mt(Dt[ab](e=>tn(e)&&!mn[ad](e)&&e[bK]>Q+3+3),3)
+He={...Qt&&{side:Qt[1],your_side_here:mn.map(rn)},...wn[aa]&&{far_above_the_party:wn.map(rn)},canon_storyline:dn,region:tt,sea:nt,party_level:Q,shape:qt[0]+bG+qt[1],twist:Ft,faces:nn.map(rn),opponents_within_reach:Zt[aa]?Zt[ar](0,6).map(rn):["Nobody named here is within reach of a level "+Q+" character. The fights of this season are against troops under local names, led from a distance by the strong."],opponents_late_in_the_season:Yt[ar](0,4).map(rn),the_strong_here:sn[aa]?sn.map(rn):Zt[ar](0,4).map(rn),could_arrive_from_the_sea:on.map(rn),troops_this_party_can_fight:mt[ar](0,6).map(e=>e[1]+aY+e[0]+cV),beats:cn},pn&&(He[by]=pn)
+const gn=Fe&&o[cB]?Fe[aF]:tt[aE](/^At sea: /,"The sea, ")+" — Season from Day "+ct,yn=cn.map((e,t)=>({number:e[a2],title:e.beat,place:tt[aE](/^At sea: /,""),cast:e[bj],opponents:fe(e[b$]),what_happens:e[cf]+bz+qt[1],if_ignored:"The trouble grows, and it costs someone on stage.",choice:"Not written yet: make it a real choice between two things the player's character cares about.",cliffhanger:"Not written yet: end on an image or a line.",status:0===t?aJ:"planned",written:!1})),_n={status:"active",scale:"major",premise:qt[1],question:"Skeleton: "+qt[0]+". What will the player's character do about it?",description:qt[1],summary:"Season rolled, not yet written out.",currentSituation:"",resolution_conditions:["The finale is played."],season_power:"",season_scheme:qt[0]+bG+qt[1],season_twist:Ft,season_finale:"",notes:G(He),episodes:yn,opened_day:ct}
+let bn=Fe&&o[cB]?Fe:null,vn=gn
+for(let e=1;!bn&&await game.files("Arc").get(vn);)++e>9&&u("Nothing was changed. Nine seasons already carry the name "+gn+". Run Plan Season again on another day."),vn=gn+bz+e
+bn?await bn[aR](_n):bn=await game.files("Arc").create({name:vn,..._n},{folder:"/Rpg-layer/Arcs"})
+const{name:Sn,...kn}=_e
+await x(game,{trackers:{"Quest log":{...kn,fields:kn[bY][ab](e=>"Finale offer"!==e[bR]).map(e=>aV===e[bR]?{...e,text:W(bn[aF],158)}:e)}}}),await ae(game,_n[aI],yn[0],yn[aa])
+const xn=await $(game,!0),Tn={...xn[bV]||{},Season:{arc:bn[af],name:bn[aF]}}
+if(delete Tn[aH],delete Tn["Season order"],await xn[aR]({marks:Tn}),Ge){const e=X?.scene_state
+e?.[cD]?.[a3](e=>e[aq](b2))&&await X[aR]({scene_state:{...e,card_marks:e[cD][ab](e=>!e[aq](b2))}})}return{region:tt,party_level:Q,season:bn[aF],rolled:!0,could_arrive_from_the_sea:He[aU],troops_this_party_can_fight:He[bv],...re({question:_n[aI],episodes:yn},He,Rt)}})})
 

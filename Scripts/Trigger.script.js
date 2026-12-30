@@ -65,7 +65,7 @@ const kVivre = (e, t, x, st) => kS({ gap: "none", align: "center", bgImage: KA +
 // SHARED:CARDVIVRE:END
 export default defineScript({
   description:
-    "Shows a Flaw or Skill coming into play: whose it is and what set it off. It returns the rule: play it out in the story. Give character, trait (the Flaw's or Skill's name) and cause. For the player's character a Flaw with a choice gets buttons, and the card writes the Valor loss. For an NPC you decide and write it. For a Skill an event sets off, do what the result says.",
+    "Shows a Flaw or Skill coming into play: whose it is and what set it off. It returns the rule: play it out in the story. Give character, trait (the Flaw's or Skill's name) and cause. For the player's character a Flaw with a choice gets buttons, and the card writes the Valor loss. For an NPC, do what the result says. For a Skill an event sets off, do what the result says.",
   beforeNarrationTrigger:
     "An event sets off a Flaw (taunt, broken code, fallen ally) or an event Skill (knock-out survived), no other script fits.",
   input: {

@@ -172,7 +172,7 @@ if(e?.key!==t||I?.[cZ]>e[cZ]||w[cG]?.[ne]&&w[cG][ne].key!==t)return W("This sail
 const n=w[cG]?.[aw]
 if(null!=n?.stopped||n?.[dj]?.stop||D[bM][aU](e=>"enemy"===e[cQ]&&!e.out))return W("Finish the encounter first. Follow Do First when safe.")}if(N&&!N[c8])return W("Settle the defeat first. Run Do First.",{next_call:az})
 if(M&&!O&&w[cG]?.[ne]?.key!==t&&(!(N?.[c8]&&null!=N[aM]&&N.key===t&&t===cc+N.id&&Le(v)[cZ]<=N[aM])||I?.[cZ]>N[aM]))return W("That defeat is no longer current. Run Do First.",{next_call:az})
-if(v["Other ships"]&&(await scripts.otherShips({})).advanced)return F("")
+if(v["Other ships"]&&(await scripts.otherShips({calendar:'{"tick":1}'})).advanced)return F("")
 const A=J(D),E=K(D),q=new Map,L={...v.Wounded}
 let B=(w[cG]||{})[ne]
 B=B&&B.key===t?s(r(B)):null

@@ -4,7 +4,7 @@
   "name": "NPC",
   "contentType": "json",
   "designation": "character",
-  "schemaHash": "e64eab9b-4036-9379-e508-970b4733bea1",
+  "schemaHash": "4cdc280e-058a-0649-fe30-c949f376ccaf",
   "schema": {
     "type": "object",
     "required": [
@@ -113,11 +113,12 @@
         "enum": [
           "Male",
           "Female",
+          "Other",
           "Any"
         ],
         "type": "string",
         "title": "Gender",
-        "description": "Any: a mixed group, an animal or not known."
+        "description": "Other: a person who goes by they. Any: a mixed group, an animal or not known."
       },
       "aliases": {
         "type": "array",

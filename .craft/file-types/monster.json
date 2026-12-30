@@ -4,7 +4,7 @@
   "name": "Monster",
   "contentType": "json",
   "designation": null,
-  "schemaHash": "79ad6e5e-0650-f378-6ac9-2cc7a360fdbd",
+  "schemaHash": "1050bcbd-bf8c-fc0b-8a8a-9cc237db4e5b",
   "schema": {
     "type": "object",
     "required": [
@@ -178,12 +178,13 @@
         "enum": [
           "Male",
           "Female",
+          "Other",
           "Any"
         ],
         "type": "string",
         "title": "Gender",
         "default": "Any",
-        "description": "Any: a mixed group, an animal or not known."
+        "description": "Other: a person who goes by they. Any: a mixed group, an animal or not known."
       },
       "max_hp": {
         "type": "number",
@@ -2729,6 +2730,10 @@
             {
               "label": "Female",
               "value": "Female"
+            },
+            {
+              "label": "Other",
+              "value": "Other"
             },
             {
               "label": "Any",

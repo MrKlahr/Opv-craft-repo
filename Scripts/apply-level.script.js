@@ -1,725 +1,224 @@
 // $craft {"referenceId":"01a1e336-1e58-7684-a6fc-db2ac5127e2a","metadata":{"script":{"version":2},"schemaVersionId":"file-designation-metadata:v14"}}
-// The sheet's point budgets live in one computed object, points.
-function ptsOf(c) { const p = (c && c.points) || {}; return { attribute: p.attribute || {}, skill: p.skill || {}, technique: p.technique || {}, ultimate: p.ultimate || {} }; }
-// Apply one level-up (campaign procedure "Apply level-up" step
-// Attribution and Rulings Exception 1:
-// SHARED:AI_NEED:BEGIN (edit opv-tests/shared-ai.js) need: the file, or an error. The corrected call only when one person here fits: every word of the shorter name stands whole in the longer one (turn 6148eac0: "Sable" was answered with the player's own character; "Monkey D. Dragon" is not Luffy). An NPC file of that name comes first.
-async function need(game, type, name, script, input, fallback) {
-  const f = name ? await game.files(type).get(name) : null;
-  if (f) return f;
-  const slug = type.toLowerCase().replace(/ /g, "-"), words = (s) => String(s || "").toLowerCase().split(/[^\p{L}\p{M}\p{N}]+/u).filter((x) => x.length > 2);
-  const fits = (n) => { const a = words(name), b = words(n), [s, l] = a.length < b.length ? [a, b] : [b, a]; return s.length > 0 && s.every((x) => l.includes(x)); };
-  const here = ((await game.currentState.get()).people || []).filter((p) => p.file && p.file.fileTypeSlug === slug).map((p) => p.name);
-  const npc = name && type === "Character" ? await game.files("NPC").get(name) : null;
-  const near = npc ? [] : name ? here.filter(fits) : here, best = near.length === 1 ? near[0] : null;
-  throw new Error("No " + type + " called " + (name || "(none given)") + "." + (npc ? " " + npc.$name + " has an NPC file and no Character sheet: " + script + " needs a Character sheet." + (fallback ? "" : " Leave " + npc.$name + " out.") : best ? " Run " + script + " again with " + input + ": " + best + "." : "") + (!npc && here.length > (best ? 1 : 0) ? " Here with a sheet: " + here.join(", ") + "." : "") + (fallback ? " " + fallback : npc || best ? "" : " Give " + input + " the exact name of a " + type + " sheet, or leave it out."));
-}
-// SHARED:AI_NEED:END
-const MAX_LEVEL = 30; // the level cap
-const ATTRS = ["guts", "mind", "spirit", "agility", "strength"];
-const LABEL = { guts: "Guts", mind: "Mind", spirit: "Spirit", agility: "Agility", strength: "Strength" };
+const K="technique",Q="remaining",Y="core_power",Z="filter",aa="ultimate_slot",ab="attribute",ac="specialization",ad="length",ae="referenceId",af="techniques",ag="max_stamina",ah="includes",ai="attributes",aj="skill",ak="proficiency",al="concat",am="skills",an="level",ao="xp_next_level",ap="character",aq=" spent against a budget of ",ar="Points can't be taken back.",au="number",av="toLowerCase",aw="budget",ax="packaged",ay=" Nothing was learned.",az="experience",aA=" is gone.",aB="choice",aC="reduce",aD="spent",aE="$name",aF="name",aG="max_hp",aH="learned",aI="strength",aJ="indexOf",aK="none",aL="maximum_core_power",aM="Level ",aN="master",aO="slug",aP="upgrade_cost",aQ="npc_type",aR="start-level",aS="stamina",aT="technique_level",aU="soldier",aV="update",aW="default",aX="boost",aY="font-serif font-bold",aZ="slice",a$="push",a_="technique_left",a0="Not on their sheet.",a1="string",a2="flaw_files",a3=" is the limit now.",a4="summon",a5="Learn ",a6="secondary",a7="physical-attacker",a8="replaces",a9="refused",ba="join",bb="energy-attacker",bc="availability",bd="grant_source",be="newskills",bf="stringify",bg="$referenceId",bh="rank",bi="agility",bj=", ",bk="text-sm",bl="/picks/",bm="innate",bn=" ",bo="advancement_history",bp="progression",bq="some",br="Needs ",bs="upgrades",bt="flunky",bu="center",bv="book",bw=".",bx="weaken-only",bz="skill_left",bA="Story moves",bB="Core Power ",bC="Collapsible",bD="find",bE="boost-only",bF="horizontal",bG=" at level ",bH="spirit",bI="sources",bJ="cost",bK="moves",bL="technique_files",bM="attributes_left",bN="transaction_key",bO=" SP",bP="s.",bQ=": ",bR="sparkles",bS="plus",bT="equipped",bU="max_health",bV="#d9b86a",bW="text-xs",bX="Stepper",bY="outline"
+function e(e){const t=e&&e.points||{}
+return{attribute:t[ab]||{},skill:t[aj]||{},technique:t[K]||{},ultimate:t.ultimate||{}}}const t=["guts","mind","spirit","agility","strength"],n={guts:"Guts",mind:"Mind",spirit:"Spirit",agility:"Agility",strength:"Strength"},a=e=>null==e?null:a1==typeof e?e:e[ae]||e[aO]||null,i=(e,t)=>(e?.[bm]?.[am]||[])[Z](e=>{return i=t,a((n=e)[aj])===a(i[aj])&&(n[ac]||"")===(i[ac]||"")
+var n,i})[aC]((e,t)=>e+(t[bh]||1),0),r=(e,t,n)=>t>0?(n?0:e?.initial_cost||0)+(n?t:t-1)*(e?.[aP]||0):0,s=(e,t)=>{const n=String(e?.[bp]||"")
+return"F"===n||"Fast"===n?Math.ceil(t/3):"S"===n||"Slow"===n?Math.ceil(t/5):1}
+const l={permanent:3,situational:2,active:2,reaction:2,"combat-style":2,stance:1.5,overdrive:1.5,challenge:1,boost:.5,companion:.3,community:.3},o=e=>e>=16?4:e>=11?3:e>=6?2:1,c=e=>[aI,bi,"mind",bH][aC]((t,n)=>((e||{})[n]||0)>((e||{})[t]||0)?n:t,aI),u=e=>[e.epithet,e.description,e.personality,(e.keywords||[])[ba](bn),(e[bT]||{}).weapon&&((e[bT]||{}).weapon[aF]||(e[bT]||{}).weapon[aO])][Z](e=>a1==typeof e)[ba](bn)[aZ](0,900),p=(e,t)=>{const n={}
+for(const a of h(e)){const e=t[bD](e=>e[0]===a)
+e&&(n[e[4]]=(n[e[4]]||0)+1)}return n},h=e=>(e[am]||[])[al](e[bm]&&e[bm][am]||[]).map(e=>e[aj]&&(e[aj][aO]||e[aj])||"")[Z](Boolean),m=e=>{const t=(e.skill_files||[])[Z](e=>e&&ak===e.key)[al]((e[a2]||[])[Z](e=>e&&"non-proficient"===e.key)).map(e=>String(e[ac]||"").trim()[av]())
+return(e.challenge_rolls||[]).map(e=>e&&e[aF])[Z](e=>e&&!t[bq](t=>t===e[av]()||t.startsWith(e[av]()+bn)))},d=e=>h(e)[Z](e=>ak!==e)[al](m(e)[ad]?[]:[ak]),f=[[/sword|blade|katana|fencer|samurai/,/weapon|blade|sword|parry|counter|disarm/],[/sniper|marksm|slingshot|\bguns?\b|archer|rifle|pistol/,/ranged|aim|precis|sniper|accura|long range|shot|cover/],[/kick|\blegs?\b|cook|martial|fist|brawl|punch|boxer/,/unarmed|kick|strike|combo|martial|grapple|counter/],[/navigat|weather|thief|steal|cunning|clever|\blies\b|trick|schem/,/evasi|dodge|feint|trick|decoy|steal|analysis|weakness|distract/],[/doctor|medic|\bheal|physician/,/heal|medic|first aid|recover|stabili/],[/captain|leader|inspir|princess|royal|command/,/inspir|rally|ally|allies|command|lead/],[/rubber|giant|strong|brute|power|tank|tough/,/damage|tough|unstoppable|heavy|health|endur/],[/coward|scared|flee|swift|fast|speed|nimble|agile/,/speed|move|escape|swift|evasi|dodge|nimble/],[/spy|assassin|ninja|stealth|shadow|agent/,/stealth|hide|hidden|ambush|unseen|silent/]],g=e=>({roles:e.crew_role||[],kits:(e[bI]||[])[al]((e.source_mastery||[]).map(e=>e.source)).map(e=>e&&(e[ae]||e[aO])||e)[al]((e.own_kit||[])[Z](e=>e&&aj===e.kind).map(e=>"own:"+e.key))}),w=(e,t)=>!e[9]&&!(e[10]||[])[ad]||e[9].split(",")[bq](e=>t.roles[ah](e))||e[10][bq](e=>t.kits[ah](e[0]))||t.kits[ah]("own:"+e[0])?null:br+e[9].split(",")[Z](Boolean).map(e=>"the "+e+" role")[al](e[10].map(e=>"the "+e[1]+" Kit"))[ba](" or ")+bw
+function k(e,t,n,a,i,r,s,o){const c=new Set(t),u=aI===i||bi===i,p=String(r||"")[av](),h=f[Z](([e])=>e.test(p))
+return e[Z](e=>!c.has(e[0])&&e[5]<=a&&e[3]>0&&e[3]<=n&&(!e[8]||e[8].split(",").every(e=>c.has(e)))&&!w(e,o)).map(e=>{let t=(l[e[4]]||1)+e[3]/10+Math.min(2,.5*((s||{})[e[4]]||0))
+const n=(e[2]+bn+e[6])[av]()
+for(const[,e]of h)e.test(n)&&(t+=2.5)
+return e[7][ah](i+"_attack")?t+=2:/_attack/.test(e[7])&&(t-=3),e[0]===(u?a7:bb)&&(t+=2),e[0]===(u?bb:a7)&&(t-=3),{slug:e[0],name:e[2],cost:e[3],about:e[6],score:t}}).sort((e,t)=>t.score-e.score||e[aF].localeCompare(t[aF]))}const y=[["s.revenge","f.despair"],["s.unyielding-determination","s.bounce-back"]],b=e=>h(e).map(e=>bP+e)[al]((e.skill_files||[]).map(e=>bP+(e&&e.key)),(e[a2]||[]).map(e=>"f."+(e&&e.key))),v=(e,t)=>{const n=bP+e,a=y[bD](e=>e[ah](n)),i=a&&a[1-a[aJ](n)]
+return i&&t[ah](i)?"Not with "+i[aZ](2).split("-").map(e=>e[0].toUpperCase()+e[aZ](1))[ba](bn)+bw:null}
+async function _(game){try{const e=await game.files("Lore").get("Script Data - Purchasable Skills"),t=/```json\s*([\s\S]*?)```/.exec(String(e&&e.content||""))
+return t?JSON.parse(t[1]):[]}catch(e){return[]}}async function x(game,t,n){n=n||await _(game)
+const a=(e(t)[aj][aw]||0)-(e(t)[aj][aD]||0),i=g(t),r=d(t),s=b(t)
+return{groups:m(t),offers:k(n,r,a,o(t[an]),c(t[ai]),u(t),p(t,n),i)[aZ](0,12).map(e=>({slug:e[aO],name:e[aF],cost:e[bJ],about:e.about,off:v(e[aO],s)})),locked:n[Z](e=>!r[ah](e[0])&&e[5]<=o(t[an])&&w(e,i)).map(e=>e[2]+bQ+w(e,i).replace("Needs","needs"))}}const q=e=>{if(e.done)throw new Error("This card is closed.")},S=(e,t)=>au==typeof t&&t!==(e.n||0),M=(t,n)=>{const a=t.card,i=e(n),r=(e,t)=>au==typeof t&&e!==t
+return Boolean(a)&&(a.left!==i[ab][Q]||r(a.sp,i[aj][Q])||au==typeof a.tp&&r(a.tp,i[K][Q]))},N=(e,t)=>"Not enough "+[e<0?"Skill":null,t<0?"Technique":null][Z](Boolean)[ba](" and ")+" points. Nothing was raised: pick fewer.",T=t=>{const n=e(t),a=e=>e[aw]-e[aD]+" remaining ("+e[aD]+"/"+e[aw]+")"
+return{attributes:n[ab][aD]+"/"+n[ab][aw]+" (cap "+n[ab].cap+" per attribute)",skill_points:a(n[aj]),technique_points:a(n[K])}},P=(t,n)=>{const a=e(n),i=t.card||{},r=(e,t)=>au==typeof e?e:t,s=(e,t)=>[e[0],r(t,e[1])]
+return{budgets:T(n),maximums:{hp:n[aG],stamina:n[ag]},card:{...i,...i.hp?{hp:s(i.hp,n[aG]),stamina:s(i[aS],n[ag])}:{},attrs:{...n[ai]},left:r(a[ab][Q],i.left),cap:r(a[ab].cap,i.cap),sp:r(a[aj][Q],i.sp),tp:r(a[K][Q],i.tp)}}},$=async(game,e,t)=>({...e,...P(e,t),notice:"This card was out of date. It now shows "+t[aE]+"'s points as they are: pick again.",upgrades:await C(game,t),newskills:await x(game,t),story:await B(game,t,e[bK])})
+async function C(game,t){const n=t[an]||1,a=e(t)[aj][Q]||0,l=e(t)[K][Q]||0,o=e=>(e[aj][aO]||e[aj][ae])+"|"+(e[ac]||""),c=e=>e<=30?e:null,u=(t[am]||[])[Z](e=>e&&e[aj]),p=new Set(u.map(o))
+for(const e of t[bm]&&t[bm][am]||[])e&&e[aj]&&!p.has(o(e))&&p.add(o(e))&&u[a$]({...e,ref:e[aj]})
+const h=u[ad]?await game.files("Valor Skill").getMany(u.map(e=>e[aj])):[]
+return{skills:u.map((e,l)=>{const u=h[l]
+if(!u||!(u[aP]>0)||[bE,bx][ah](u[bc])||e.ref&&"purchasable"!==u[bc])return null
+const p="Fast"===u[bp]?3:"Slow"===u[bp]?5:0,m=s(u,n),d=e.ref?0:e[bh]||1,f=i(t,e),g=d+f,w=r(u,d+1,f)-r(u,d,f),k=g+1>m?"Rank "+m+a3:w>a?br+w+" SP.":null
+return{id:o(e),name:u[aF]+(e[ac]?" ("+e[ac]+")":""),rank:g,cost:w,off:k,ref:e.ref,max:k?0:Math.min(m-g,Math.floor(a/w)),at:p&&g+1>m?c(p*g+1):null}})[Z](Boolean),techs:(t.technique_view||[])[Z](e=>!(aH!==e[bd]||e[aa]>0||[aX,aK,"transformation"][ah](e.core)||au!=typeof e[an])).map(e=>{const t=e[Y]>=23?"Core Power 23 is the most.":e[an]+1>n+3?aM+(n+3)+a3:l<1?"Needs 1 TP.":null
+return{id:e.key,name:e[aF],cp:e[Y],off:t,max:t?0:Math.min(23-e[Y],n+3-e[an],l),at:e[Y]<23&&e[an]+1>n+3?c(e[an]-2):null}})}}const E="Script Memory",j=async(game,e)=>await game.files(E).get(E)||(e?await game.files(E).create({name:E,description:"Scripts' own bookkeeping. Leave it as it is.",marks:{},jobs:{},fight:{}}):null),I=(e,t)=>Boolean(e&&t)&&(e[ae]&&e[ae]===t[ae]||e[aO]&&e[aO]===t[aO])
+async function B(game,t,n){const a=(t[bL]||[])[Z](e=>e&&e.T&&e.q&&aH===e.q[bd]).map(e=>({technique:e.q[K],name:e.T[aF],core:e.T.core,ultimate_slot:e.q[aa]||0,level:e.q[Y]+(e.T[aT]||0)-(e.T[Y]||0)})),i=t[an]||1,r=e(t)[K][Q]||0,s=n||[],l=e=>(t[af]||[])[bq](t=>I(t[K],e[K])),o=(e,t)=>s[bq]((n,a)=>a>t&&I(n[a8],e[K])&&(l(n)||o(n,a))),c=s[Z]((e,t)=>!l(e)&&!o(e,t)),u=c[ad]?await game.files("Technique").getMany(c.map(e=>e[K])):[]
+return c.map((n,s)=>{const l=u[s]
+if(!l)return null
+const o=aK===l.core||l.mode&&K!==l.mode,c=(l[aT]||0)-(l[Y]||0),p=n[a8]&&a[bD](e=>I(e[K],n[a8])),h=(t[af]||[])[Z](e=>e[aa]>0&&!(p&&I(e[K],n[a8]))).map(e=>e[aa]),m=[1,2,3,4][aZ](0,e(t).ultimate[aw]||0)[Z](e=>!h[ah](e)),d=n[aa]>0?m[ah](n[aa])?n[aa]:m[0]:0,f=(e,t)=>t>0?Math.max(0,e-(5*t+3)):e,g=p&&aK!==p.core?f(p[an],p[aa]):0,w=aX===l.core?l[Y]:Math.max(n[Y]||1,l.minimum_core_power||1),k=d?Math.max(5*d+3,p?p[an]:0):p?p[an]:0,y=o||aX===l.core?w:Math.max(w,Math.min(k-c,i+3-c,l[aL]||23,23)),b=o?0:Math.max(0,f(y+c,d||0)-g),v=void 0===d?"Needs a free Ultimate slot.":!o&&y+c>i+3?aM+(y+c-3)+" opens it.":b>r?br+(b-r)+" more TP.":null
+return{id:n[K][ae]||n[K][aO],name:l[aF],about:(/What it does:\*\*\s*([^\n]+)/.exec(l.plain_words||"")||[])[1]||null,old:p?p[aF]:null,cost:b,cp:y,slot:d||0,off:v}})[Z](Boolean)}const L={m:"From the story",a:"Attributes",r:"Raise what you have",n:"New Skills"},O="#f1e6cf",R="#9aa0ad",z=e=>{const t=e.card,n=e[bs]||{}
+return{a:t.left>0,m:(e.story||[])[bq](e=>!e.off),r:!e[ax]&&(n[am]||[])[al](n.techs||[])[bq](e=>e.max>0),n:t.sp>0&&((e[be]||{}).offers||[])[bq](e=>e[bJ]<=t.sp)}},F=e=>{const t=z(e)
+return Object.keys(L)[Z](n=>t[n]||(("a"===n?e[aD]:"m"===n?(e.story||[])[al](e[aH]||[]):"r"===n?!e[ax]&&e.ranked:e.bought)||[])[ad])},A=e=>{const t=F(e),n=z(e)
+return t[ah](e.step)?e.step:"m"===t[0]?"m":t[bD](e=>n[e])||t[0]},D=e=>{const t=F(e),n=z(e),a=A(e)
+return{...e,n:(e.n||0)+1,step:(n[a]?a:t[aZ](t[aJ](a)+1)[bD](e=>n[e]))||a||"n"}},J=(e,t,n)=>({type:"Text",props:{text:e,color:t,className:n}}),X=(e,t)=>({type:"Stack",props:{gap:"sm",...e},children:t||[]}),H=(e,t)=>X({bgColor:"rgba(31,21,13,0.92)",className:"rounded-2xl border border-amber-400/50 p-3"},[e][al](t)),W=e=>(e||[])[ad]?"Name in that line who else can learn from the story: "+e[ba](bj)+". When the player picks one, run apply-level with that name.":null
+async function U(game,t,n,{oldMaxHp:a,oldMaxSt:i,ultimate_reminder:r,fresh:s,taught:l,moves:o,also:c}){const u=n[an]
+return{id:n.$id,...s?{fresh:!0}:{},...l?{taught:!0,step:"m"}:{},character:t[aE],tell_them:[l?t[aE]+" can learn from the story: the player picks the moves on the card.":s?t[aE]+" starts at level "+u+": the card spends the points that level gives.":t[aE]+" is now level "+u+" ("+n[az]+" XP banked).",r,"Pause the story while this card is open: write one line that it is ready, nothing else.",W(c),"Narrate again when the player says go on."][Z](Boolean)[ba](bn),next_call:null,run_again:null,card:{hp:[a,n[aG]],stamina:[i,n[ag]],attrs:{...n[ai]},left:e(n)[ab][Q],cap:e(n)[ab].cap,sp:e(n)[aj][Q],tp:e(n)[K][Q]},spent:[],packaged:null,bought:[],ranked:[],upgrades:await C(game,n),newskills:await x(game,n),...(o||[])[ad]?{moves:o,story:await B(game,n,o),learned:[]}:{},level:n[an],banked_xp:n[az],next_threshold:n[ao],budgets:T(n),maximums:{hp:n[aG],stamina:n[ag]},ultimate_reminder:r}}async function G(game,e){const l=await game.files("Character").get(e.id)
+if(!l)throw new Error(e[ap]+aA)
+if(M(e,l))return $(game,e,l)
+const o={$type:ap,name:l[aE],level:l[an],npc_type:l[aQ],attributes:l[ai],skills:l[am],techniques:l[af],flaws:l.flaws,race_mods:l.race_mods,stat_mods:l.stat_mods,flaw_files:l[a2],innate:l[bm]},c=JSON.parse(JSON[bf](o)),{sheet:u,report:p}=function(e,t,n,l){const o=JSON.parse(JSON[bf](e)),c="monster"===o.$type
+delete o.$type
+const u=(e,t)=>{if(!t)return null
+const n=e||{}
+return n[a1==typeof t?t:t[ae]]||n[a1==typeof t?t:t[aO]]||null},p=e=>u(l[aj],e),h=e=>u(l[K],e),m=o[an]||1,d=o[aQ]||"normal",f=Math.max(1,Math.min(30,t)),g=n||d,w={name:o[aF],old_level:m,new_level:f,old_type:d,new_type:g,refused:[]}
+o[an]=f,o[aQ]=g
+const k=e=>{const t=h(e[K])
+return t?(t[aT]||0)-(t[Y]||0):null},y=e=>{const t=k(e)
+return null==t?null:e[Y]+t},b=e=>{const t=e&&aX===e.core?(e=>{let t=0
+for(const n of e.skill_grants||[]){const e=p(n[aj])
+if(!e)return null
+t+=r(e,Math.max(1,n[bh]||1),0)}return t})(e):null
+return null==t?null:Math.max(1,Math.ceil(t/2))},v=e=>{const t=h(e[K])
+return Boolean(t)&&(aK===t.core||t.mode&&K!==t.mode)},_=e=>{const t=h(e[K])
+if(v(e))return e[Y]
+const n=b(t)
+return null!=n?n:Math.min(23,t&&au==typeof t[aL]?t[aL]:23)}
+if((()=>{for(const e of o[af]||[]){const t=b(h(e[K]))
+null!=t&&(e[Y]=t)}})(),c){for(const e of o[af]||[]){const t=k(e)
+if(null==t){w[a9][a$]("no Technique file for a row")
+continue}const n=(e[aa]||0)>0?f+3:f,a=Math.min(_(e),n-t)
+a>e[Y]&&(e[Y]=a)}return{sheet:o,report:w}}const x=25+3*(f-1),q=f+7,S=(o.flaws||[])[aC]((e,t)=>{return e+((e,t,n)=>{const i=e?.[bm]?.flaws||[],s=[n][al](e?.flaws||[],i)
+return i[bq](e=>((e,t,n)=>a(t.flaw)===a(n.flaw)&&((t[ac]||"")===(n[ac]||"")||!(t[ac]&&n[ac])&&new Set(e[Z](e=>a(e.flaw)===a(t.flaw)&&e[ac]).map(e=>e[ac])).size<2))(s,e,n))?0:r(t,Math.max(1,n[bh]||1),0)})(o,(n=t.flaw,u(l.flaw,n)||(o[a2]||[])[bD](e=>a(e.flaw)===a(t.flaw))||{}),t)
+var n},0),M=o.race_mods||{},N=e=>(M.race?.[e]||0)+(M.subrace?.[e]||0),T=N("skillPointBonus"),P=()=>{return e=f,(aN===(t=g)?25+7*(e-1):[aU,bt,a4][ah](t)?10+3*(e-1):20+6*(e-1))+Math.min(f+7,S)+T
+var e,t},$=()=>(o[am]||[])[aC]((e,t)=>e+r(p(t[aj])||{},t[bh],i(o,t)),0),C=(e,t=o[am])=>(t||[])[aC]((t,n)=>t+((p(n[aj])||{}).stat_adjustments||[])[Z](t=>t.stat===e)[aC]((e,t)=>e+t.initial+Math.max(0,n[bh]-1)*t.per_rank,0),0),E=()=>o[af]||[],j=[aI,bi,"mind",bH,"guts"],I={...o[ai]||{}},B=j[aC]((e,t)=>e+(I[t]||0),0)
+if(B>x)w[a9][a$]("attributes over budget ("+B+"/"+x+"): unchanged")
+else if(B>0){const e={}
+for(const t of j)e[t]=(I[t]||0)/B
+for(const t of j)I[t]=Math.max(I[t]||0,Math.min(q,Math.floor(e[t]*x)))
+let t=x-j[aC]((e,t)=>e+I[t],0)
+for(;t>0;){const n=j[Z](e=>I[e]<q)
+if(!n[ad])break
+n.sort((t,n)=>e[n]*x-I[n]-(e[t]*x-I[t])||j[aJ](t)-j[aJ](n)),I[n[0]]++,t--}o[ai]=I}for(let e=!0;e;){e=!1
+const t=(o[am]||[]).map((e,t)=>({k:e,i:t})).sort((e,t)=>t.k[bh]-e.k[bh]||e.i-t.i)
+for(const{k:n}of t){const t=p(n[aj])
+t&&![bE,bx][ah](t[bc])&&(n[bh]+i(o,n)+1>s(t,f)||(t[aP]||0)<=0||P()-$()<t[aP]||(n[bh]++,e=!0))}}const L=()=>((e,t)=>{const n=Math.min(4,e-1),a=Math.max(0,Math.min(5,e-5)),i=Math.max(0,Math.min(5,e-10)),r=Math.max(0,e-15),s=12+4*n+5*a+6*i+7*r
+return aN===t?s+2+(e-1):[aU,"swarm",a4][ah](t)?6+2*n+3*a+3*i+4*r:bt===t?3+n+2*Math.max(0,e-5):s})(f,g)+C("technique_points")-E()[aC]((e,t)=>{const n=y(t)
+return null==n||v(t)?e:e+(t[aa]>0?Math.max(0,n-(5*t[aa]+3)):n)},0),O=()=>E()[Z](e=>!(e[aa]>0||null==y(e)||v(e))),R=(e,t)=>e[Y]+1<=_(e)&&y(e)+1<=t
+for(;;){const e=O()[Z](e=>y(e)<f&&R(e,f))
+if(!e[ad]||L()<1)break
+e.sort((e,t)=>y(e)-y(t)||E()[aJ](e)-E()[aJ](t)),e[0][Y]++}const z=O().map((e,t)=>({r:e,i:t})).sort((e,t)=>y(t.r)-y(e.r)||e.i-t.i)[aZ](0,2).map(e=>e.r)
+for(let e=!0;e&&L()>=1;){e=!1
+for(const t of z)L()>=1&&R(t,f+3)&&(t[Y]++,e=!0)}for(const e of E()[Z](e=>e[aa]>0&&null!=y(e)))for(;R(e,f+3)&&!((y(e)+1>5*e[aa]+3?1:0)>L());)e[Y]++
+L()<0&&w[a9][a$]("technique points overspent before build-up ("+L()+")")
+for(const e of E()){const t=y(e)
+null!=t&&t>f+3&&w[a9][a$]("a Technique at "+t+" is above level + 3")}const F=o.stat_mods||{},A=t=>C(t)-C(t,e[am]||[]),D=o[ai]||{},J=bt===g?15:Math.ceil((50+5*D[aI]+10*D.guts+10*f+(F[bU]||0)+A(bU))*(aN===g?2:[aU,a4][ah](g)?.5:1))+N("healthBonus"),X=(8+2*D[bH]+2*D.mind+4*f+(F[ag]||0)+A(ag))*(aN===g?2:1)+N("staminaBonus")
+return au==typeof e.hp&&(o.hp=J),au==typeof e[aS]&&(o[aS]=X),w[bM]=x-j[aC]((e,t)=>e+((o[ai]||{})[t]||0),0),w[bz]=P()-$(),w[a_]=L(),w.ultimate_slots_empty=Math.max(0,Math.min(4,Math.floor(f/5))-E()[Z](e=>e[aa]>0)[ad]),w[aG]=J,w[ag]=X,{sheet:o,report:w}}(JSON.parse(JSON[bf](o)),l[an],l[aQ],await async function(game,e){const t=(e,t)=>(e||[]).map(e=>e[t]&&(e[t][ae]||e[t][aO]))[Z](Boolean),n=t(e[af],K),a=n[ad]?await game.files("Technique").getMany(n):[],i={technique:{},skill:{},flaw:{}}
+a.forEach((e,t)=>{e&&(i[K][n[t]]=e)})
+const r=a.flatMap(e=>e&&aX===e.core?t(e.skill_grants,aj):[]),s=[...new Set(t(e[am],aj)[al](r))]
+return(s[ad]?await game.files("Valor Skill").getMany(s):[]).forEach((e,t)=>{e&&(i[aj][s[t]]=e)}),i}(game,o))
+if(p[a9][ad])throw new Error(p[a9][0])
+await l[aV]({attributes:u[ai],skills:u[am],techniques:u[af]})
+const h=t[Z](e=>(u[ai][e]||0)>(c[ai][e]||0)).map(e=>n[e]+bn+u[ai][e]),m=(u[am]||[])[Z]((e,t)=>c[am][t]&&e[bh]>c[am][t][bh])[ad],d=(u[af]||[])[Z]((e,t)=>c[af][t]&&e[Y]>c[af][t][Y])[ad],f=[h[ad]?h[ba](bj):null,m?m+" Skill ranks up":null,d?d+" Techniques stronger":null][Z](Boolean)[ba](" · ")||"Nothing left to raise"
+return{...e,notice:null,packaged:f+". Left: "+p[bz]+" SP, "+p[a_]+" TP.",card:{...e.card,attrs:{...u[ai]},left:p[bM],sp:p[bz],tp:p[a_]}}}const V=async(game,e)=>{const t=e.fresh&&await game.files("Character").get(e.id)
+!t||t.hp===t[aG]&&t[aS]===t[ag]||await t[aV]({hp:t[aG],stamina:t[ag]})}
+export default defineScript({visibility:"player",description:"Applies every level the XP pays for: banks surplus XP, raises the level, adds Health and Stamina, writes the history rows. Its card spends everything: attribute points, a Recommended package and new Skills. It holds moves the story taught. Run it when Do First asks, or for a companion. The player's own level-up runs by itself after your reply. Write no options in chat. check: test the build only.",beforeNarrationTrigger:"Do First asks for it, or the player agreed to level up a companion whose XP is enough: run it with that name.",afterNarrationTrigger:"The player agreed this turn to level up and their character's XP reached the next level: run it for that character.",input:{character:{type:"string",optional:true,description:"The character's name or slug. Default: the player's character."},day:{type:"integer",optional:true,minimum:0,description:"Campaign day for the history row; default reads it from the current time."},check:{type:"boolean",optional:true,description:"true: only check spent points against budgets and caps; changes nothing."},spend:{type:"boolean",optional:true,description:"true: open the card for a new character who starts above level 1. No level is gained."},pack:{type:"boolean",optional:true,description:"Quick Start only, with spend: applies the Recommended package with no card."}},async run({character:t,day:n,check:a,spend:i,pack:r},{game}){const s=t?await async function(game,e,t,n,a,i){const r=t?await game.files(e).get(t):null
+if(r)return r
+const s=e[av]().replace(/ /g,"-"),l=e=>String(e||"")[av]().split(/[^\p{L}\p{M}\p{N}]+/u)[Z](e=>e[ad]>2),o=((await game.currentState.get()).people||[])[Z](e=>e.file&&e.file.fileTypeSlug===s).map(e=>e[aF]),c=t?await game.files("NPC").get(t):null,u=c?[]:t?o[Z](e=>{const n=l(t),a=l(e),[i,r]=n[ad]<a[ad]?[n,a]:[a,n]
+return i[ad]>0&&i.every(e=>r[ah](e))}):o,p=1===u[ad]?u[0]:null
+throw new Error("No "+e+" called "+(t||"(none given)")+bw+(c?bn+c[aE]+" has an NPC file and no Character sheet: apply-level needs a Character sheet."+(i?"":" Leave "+c[aE]+" out."):p?" Run apply-level again with character: "+p+bw:"")+(!c&&o[ad]>(p?1:0)?" Here with a sheet: "+o[ba](bj)+bw:"")+(i?bn+i:c||p?"":" Give character the exact name of a "+e+" sheet, or leave it out."))}(game,"Character",t,0,0,"Level-ups are for Character sheets only."):await game.playerCharacter()
+if(!s)throw new Error("No player character has joined yet. Run apply-level with character: <their name>.")
+if(t=s.$id,a)return function(t){const n=[]
+e(t)[ab][aD]>e(t)[ab][aw]&&n[a$]("Attributes: "+e(t)[ab][aD]+aq+e(t)[ab][aw]+bw)
+for(const[a,i]of Object.entries(t[ai]||{}))i>e(t)[ab].cap&&n[a$]("Attribute "+a+" is "+i+", over the cap of "+e(t)[ab].cap+bw)
+return e(t)[aj][aD]>e(t)[aj][aw]&&n[a$]("Skill Points: "+e(t)[aj][aD]+aq+e(t)[aj][aw]+bw),e(t)[K][aD]>e(t)[K][aw]&&n[a$]("Technique Points: "+e(t)[K][aD]+aq+e(t)[K][aw]+bw),{character:t[aE],level:t[an],ok:0===n[ad],problems:n[ad]?n:null,totals:{attributes:e(t)[ab][aD]+"/"+e(t)[ab][aw],skill_points:e(t)[aj][aD]+"/"+e(t)[aj][aw],technique_points:e(t)[K][aD]+"/"+e(t)[K][aw]}}}(s)
+if(i){const a=s[bo]||[],i=e(s)
+if(a[bq](e=>e&&aR===e[bN]))throw new Error(s[aE]+" has spent their starting points already. Run Do First. Nothing was changed.")
+if(!((i[ab][Q]||0)>0||(i[aj][Q]||0)>0||(i[K][Q]||0)>0))throw new Error(s[aE]+" has no points to spend. Run Do First. Nothing was changed.")
+const l=await game.currentState.get(),o=/\bday\s+(\d+)/i.exec(String(l.time||""))
+await s[aV]({hp:s[aG],stamina:s[ag],advancement_history:a[al]([{day:n??(o?Number(o[1]):0),kind:aR,label:"Starts at level "+s[an],transaction_key:aR}])})
+const c=await game.files("Character").get(t)
+if(!r)return U(game,s,c,{oldMaxHp:c[aG],oldMaxSt:c[ag],ultimate_reminder:null,fresh:!0})
+const u=await G(game,{id:c.$id,character:s[aE],fresh:!0,card:{left:e(c)[ab][Q],sp:e(c)[aj][Q]}})
+return await V(game,u),{...u,card:null,tell_them:s[aE]+", level "+s[an]+bQ+u[ax],done:u[ax]}}const l=s[an]>=30||!(s[ao]>0)||s[az]<s[ao],{moves:o,first:c,also:u}=await async function(game,e,t){const n=await(game=>(async game=>{const e=await j(game,!1),t=e&&e.marks&&e.marks[bA]
+return null==t?null:JSON.parse(JSON[bf](t))})(game))(game)||{},a=n[e[bg]],i=Boolean(a)&&!a.seen,r=i&&t?Object.keys(n)[Z](t=>t!==e[bg]&&!n[t].seen).map(e=>n[e].who):[]
+return i&&await((game,e,t)=>async function(game,e,t,n){const a=await j(game,!0),i={...a&&a.marks||{}}
+if(null==n||""===n){if(!(t in i))return
+delete i[t]}else i[t]=n
+await a[aV]({[e]:i})}(game,"marks",bA,t))(game,0,Object.fromEntries(Object.entries(n).map(([n,a])=>[n,t||n===e[bg]?{...a,seen:!0}:a]))),{moves:a&&a[bK]||[],first:i,also:r}}(game,s,l)
+if(l){if((await B(game,s,o))[ad])return U(game,s,s,{oldMaxHp:s[aG],oldMaxSt:s[ag],ultimate_reminder:null,moves:o,also:u,taught:!0})
+if(c)return{tell_them:[s[aE]+" knows what the story taught already. Say so in one line.",W(u),"Play the scene."][Z](Boolean)[ba](bn)}}if(s[an]>=30)throw new Error(s[aE]+" is at level 30, the cap: no more levels. Tell the player in one line, then play the scene. Nothing was changed.")
+if(!(s[ao]>0))throw new Error(s[aE]+" has no next level threshold. Tell the player no level-up is waiting, then play the scene. Nothing was changed.")
+if(s[az]<s[ao])throw new Error("No level-up yet: "+s[aE]+" has "+(s[az]||0)+" of the "+s[ao]+" XP that level "+(s[an]+1)+" needs. Tell the player in one line that XP comes only from play, then play the scene. Nothing was changed.")
+let p=s[an],h=s[az]
+for(;p<30&&h>=100*p;)h-=100*p,p++
+p===s[an]&&(p=s[an]+1)
+const m=p-s[an],d="level-"+p,f=s[bo]||[]
+if(f[bq](e=>e[bN]===d))throw new Error(s[aE]+" already has a level "+p+" history row: that level is applied. Tell the player the level is already theirs, then play the scene. Nothing was changed.")
+let g=n
+if(null==g){const e=await game.currentState.get(),t=/\bday\s+(\d+)/i.exec(String(e.time||""))
+g=t?Number(t[1]):0}const w=m>1?h:s[az]-s[ao],k=s[aG],y=s[ag],b=aN===s[aQ]?2:[aU,a4][ah](s[aQ])?.5:1,v=aM+s[an]+" -> "+p+" (banked "+w+" XP)"
+await s[aV]({level:p,experience:w,hp:Math.min(s.hp+Math.ceil(10*b)*m,s[aG]+Math.ceil(10*b)*m),stamina:Math.min(s[aS]+4*m,s[ag]+4*m),advancement_history:f[al](Array.from({length:m},(e,t)=>({day:g,kind:an,label:t===m-1?v:aM+(s[an]+t)+" -> "+(s[an]+t+1),transaction_key:"level-"+(s[an]+t+1)})))})
+const _=await game.files("Character").get(t),x=[5,10,15,20][Z](e=>e<=p&&e>p-m),q=x[ad]?aM+x[ba](" and ")+" grants one Ultimate Technique at the maximum possible Technique level.":null
+return U(game,s,_,{oldMaxHp:k,oldMaxSt:y,ultimate_reminder:q,moves:o,also:u})},card(e){const a=e.card
+if(!a)return null
+const i=e[ap],r=(t,n)=>((e,t,n,a,i)=>{return X({gap:aK,align:bu,bgImage:"https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/96977389-5303-4b8c-8e87-df84e2e8f5d4",className:"relative self-center w-72 h-44 shrink-0 px-8 pt-6 text-center"},[J(e,"#2b1a0e","max-w-full truncate text-base font-serif font-bold italic leading-5"),J(t,"#5a3a1a","text-xs tracking-widest uppercase"),J(n,"#7a2e0e","mt-4 text-3xl font-serif font-bold leading-none"),a?J(a,"#3a2414","mt-6 max-w-full truncate text-xs italic"):null,i?(r=i,J(r,"#9b1c1c","absolute bottom-7 right-4 z-10 -rotate-6 rounded-md border-2 border-current bg-black/20 px-2 py-1 text-lg font-serif font-bold tracking-widest uppercase animate-in zoom-in-150 fade-in duration-300 delay-300 fill-mode-backwards")):null])
+var r})(i,e.fresh?"starts at level":"reaches level",String(e[an]),t,n),s=()=>J(i+" · level "+e[an],O,"text-lg font-serif font-bold")
+if(e.done)return H(e.taught?s():r(null,e.fresh?"Ready":"Promoted"),[(l=e.done,X({gap:aK},[J("Done","#fcd34d",aY),l?J(l,"#d9c9a3",bk):null]))])
+var l
+const o=F(e),c=A(e),u=o[aJ](c),p=o[u+1],h=z(e),m=e[bs]||{},d=e.n||0,f=(e,t)=>({type:"Button",props:e,on:{press:t}}),g=e=>({type:"Actions",props:{align:"stretch"},children:e[Z](Boolean)}),w=e=>J(e,O,bk),k=(...e)=>J(e[Z](Boolean)[ba](" · "),R,bk),y=(e,t,n)=>X({direction:bF,justify:"between",align:bu,className:n?"":"border-b border-amber-400/50 pb-1"},[J(e,n?R:bV,"text-xs font-bold tracking-widest uppercase"),t?J(t,R,bW):null]),b=(e,t,n)=>X({gap:aK,align:bu,className:"flex-1 text-center"+(n?" border-l border-amber-400/50":"")},[J(e,R,bW),J(String(t),O,"text-xl font-serif font-bold")]),_=e=>({$state:e}),x=e=>({$computed:"sum",args:{values:e}}),q=(e,t,n)=>({$computed:"compare",args:{a:e,op:t,b:n}}),S={},M={s:(m[am]||[]).map(()=>0),t:(m.techs||[]).map(()=>0)}
+for(const e of t)S[e]=0
+const N=e[aD][al](e[ax]?[]:e.ranked||[]),T=(e[aH]||[])[al](e.bought||[]),P=[e.step?null:{type:"Changes",props:{items:[{label:"Max Health",from:a.hp[0],to:a.hp[1],icon:"heart"},{label:"Max Stamina",from:a[aS][0],to:a[aS][1],icon:"zap"}]}},X({direction:bF,gap:aK},[b("Attribute points",a.left),b("Skill points",a.sp,1),b("Technique points",a.tp,1)]),e.notice?w(e.notice):null,e[ax]?w("Package applied: "+e[ax]):null,N[ad]?w("Raised "+N[ba](bj)):null,T[ad]?w("Learned "+T[ba](bj)):null,e.ultimate_reminder?J("Ultimate Technique unlocked",bV,aY):null,u<=o[aJ]("m")+1&&"m"!==c&&!e[ax]&&(a.left>0||a.sp>0||a.tp>0)?g([f({label:"Recommended package",variant:aB,icon:bR},{action:"package",confirm:{title:"Apply the recommended package to "+i+"?",message:"Attributes keep their proportions; existing Skills and Techniques are raised. New Skills and Techniques stay with the GM."}})]):null,c?y(L[c],o[ad]>1?"Step "+(u+1)+" of "+o[ad]:null):null]
+let $=null
+if("a"===c&&h.a){const e=x(t.map(e=>_(bl+e))),r={n:d}
+for(const e of t)r[e]=_(bl+e)
+P[a$](...t.map(e=>({type:bX,props:{label:n[e]+bn+a.attrs[e],value:_(bl+e),min:0,max:Math.max(0,Math.min(a.left,a.cap-a.attrs[e]))}}))),$=f({label:"Raise attributes",variant:aW,icon:bS,disabled:{$computed:"or",args:{none:q(e,"lt",1),over:q(e,"gt",a.left)}},reason:"Spend 1 to "+a.left+" points (cap "+a.cap+")"},{action:"raise",params:r,confirm:{title:"Raise "+i+"'s attributes?",message:ar},onSuccess:{set:{"/picks":S}}})}if("m"===c&&P[a$](...(e.story||[]).map(e=>e.off?k(e[aF],e.off):g([f({label:a5+e[aF],variant:aB,icon:bv,description:e.about||void 0,meta:e[bJ]+" TP"},{action:"learn",params:{id:e.id,n:d},confirm:{title:a5+e[aF]+"?",message:(e.old?"It takes the place of "+e.old+". ":"")+ar}})]))),"r"===c){const e=m[am]||[],t=m.techs||[],n=e=>"/up/s/"+e,r=e=>"/up/t/"+e,s=e=>({$cond:{$state:e,eq:1},$then:!0,$else:!1}),l=(e,t)=>e.map((e,n)=>[e.max>0?0:1,n,t(e,n)]).sort((e,t)=>e[0]-t[0]||e[1]-t[1]).map(e=>e[2])
+e[ad]&&P[a$](y("Skill ranks",null,1),...l(e,(e,t)=>e.max>0?g([f({label:e[aF]+": rank "+e[bh]+" → "+(e[bh]+1),meta:e[bJ]+bO,variant:aB,icon:bS,selected:s(n(t))},{action:"setState",params:{statePath:n(t),value:{$cond:{$state:n(t),eq:1},$then:0,$else:1}}})]):e.at?k(e[aF],"rank "+(e[bh]+1)+bG+e.at):k(e[aF],"rank "+e[bh],e.off))),t[ad]&&P[a$](y("Technique power","1 TP each",1),...l(t,(e,t)=>e.max>0?{type:bX,props:{label:e[aF]+" · Core Power "+e.cp,value:_(r(t)),min:0,max:e.max}}:e.at?k(e[aF],bB+(e.cp+1)+bG+e.at):k(e[aF],bB+e.cp,e.off))),t[ad]&&P[a$]({type:bC,props:{title:"Rework a Technique",defaultOpen:!1},children:[g(t.map(e=>f({label:"Rework "+e[aF],variant:aB,icon:"wand"},{action:"rework",params:{name:e[aF]}})))]}),h.r&&($=f({label:"Raise Skills and Techniques",variant:aW,icon:bS,reason:"Pick 1 or more, within "+a.sp+" SP and "+a.tp+" TP",disabled:{$computed:"or",args:{none:q(x(e.map((e,t)=>_(n(t)))[al](t.map((e,t)=>_(r(t))),[0])),"lt",1),sp:q(x(e.map((e,t)=>({$math:"multiply",a:e[bJ],b:_(n(t))}))[al]([0])),"gt",a.sp),tp:q(x(t.map((e,t)=>_(r(t)))[al]([0])),"gt",a.tp)}}},{action:"up",params:{s:_("/up/s"),t:_("/up/t"),n:d},confirm:{title:"Raise "+i+"'s Skills and Techniques?",message:ar},onSuccess:{set:{"/up":M}}}))}const C=e[be]||{},E=a.sp>0?(C.offers||[])[Z](e=>e[bJ]<=a.sp):[],j=E[bD](e=>ak===e[aO]),I="n"===c&&C.pick&&j&&(C.groups||[])[ad]>0
+if("n"===c&&E[ad]){const e=function(e,t){const n=[]
+let a=t
+for(const t of e){if(n[ad]>=3)break
+ak!==t[aO]&&t[bJ]<=a&&!t.off&&!v(t[aO],n.map(e=>bP+e[aO]))&&(n[a$](t),a-=t[bJ])}return n}(E,a.sp),t=I?[]:E[aZ](0,8),n="Skill points can't be taken back.",i=(e,a)=>({action:"buy",params:{slugs:e.map(e=>e[aO]),n:d},confirm:{title:a+"?",message:e[Z](e=>e.about&&!t[ah](e)).map(e=>e[aF]+bQ+e.about+bn)[ba]("")+n}}),r=e=>f({label:e[aF],variant:aB,icon:bv,description:e.about,meta:e[bJ]+bO,disabled:Boolean(e.off),reason:e.off||void 0},ak===e[aO]?{action:"group",params:{open:!0}}:i([e],a5+e[aF]))
+e[ad]&&P[a$](g([f({label:"Recommended: "+e.map(e=>e[aF])[ba](bj),variant:aB,icon:bR,meta:e[aC]((e,t)=>e+t[bJ],0)+bO},i(e,a5+e.map(e=>e[aF])[ba](bj)))])),I?P[a$](y("Proficiency in what?",null,1),g(C.groups.map(e=>f({label:"Add Proficiency in "+e,variant:aB,icon:bv,description:"+2 to "+e+" checks.",meta:j[bJ]+bO},{action:"buy",params:{slugs:[ak],group:e,n:d},confirm:{title:"Learn Proficiency in "+e+"?",message:n}})))):P[a$](g(t[aZ](0,4).map(r)),t[ad]>4?{type:bC,props:{title:t[ad]-4+" more Skills",defaultOpen:!1},children:[g(t[aZ](4).map(r))]}:null)}p||P[a$](g([f({label:"See all Skills and Flaws",variant:a6,icon:bv,turn:"Show me all Skills and Flaws."},{action:"all_skills",params:{}})]))
+const B=t=>f({label:e.taught&&!T[ad]?"Not now":"Done",variant:t,icon:"check",turn:e.taught?"I'm done with the card.":"I'm done with the level-up."},{action:"done",params:{}}),D=(e,t,n,a)=>f({label:t,variant:n,icon:a},e?{action:"go",params:{to:e}}:{action:"group",params:{open:!1}}),W=[I?D(null,"Back",bY):u>0?D(o[u-1],"Back",bY):null,$&&p?D(p,"Next",a6,"arrow"):null,$||p?B(a6):null]
+return P[a$](g([$||(p?D(p,"Next: "+L[p],aW,"arrow"):B(aW))]),W[bq](Boolean)?g(W):null),{root:H(e.step?s():r("Banked "+e.banked_xp+" / "+e.next_threshold+" XP"),P[Z](Boolean)),state:{picks:S,up:M}}},actions:{buy:{input:{slugs:{type:"array",items:{type:"string"},minItems:1,maxItems:4,description:"The Skills to learn, by slug."},group:{type:"string",optional:true,description:"Proficiency's challenge group."},n:{type:"integer",optional:true}},async run({slugs:t,group:n,n:a},{game,result:i}){if(q(i),S(i,a))return i
+const r=await game.files("Character").get(i.id)
+if(!r)throw new Error(i[ap]+aA)
+if(M(i,r))return $(game,i,r)
+const s=d(r),l=await _(game)
+if(t[ah](ak)&&!m(r)[ah](n))throw new Error("Pick a challenge group for Proficiency"+(n?bQ+n+" has a row already.":bw)+ay)
+let u=(e(r)[aj][aw]||0)-(e(r)[aj][aD]||0)
+const p=[]
+for(const e of t){const t=k(l,s[al](p.map(e=>e[0])),u,o(r[an]),c(r[ai]),"",{},g(r))[bD](t=>t[aO]===e)
+if(!t)throw new Error((l[bD](t=>t[0]===e)||[,,e])[2]+" can't be learned now (owned, too costly, a later Season, a missing Skill or crew role).")
+const n=v(e,b(r)[al](p.map(e=>bP+e[0])))
+if(n)throw new Error(t[aF]+" can't be learned: "+n+ay)
+p[a$](l[bD](t=>t[0]===e)),u-=t[bJ]}await r[aV]({skills:(r[am]||[])[al](p.map(e=>({rank:1,skill:{slug:e[0],referenceId:e[1],fileTypeSlug:"valor-skill"},...ak===e[0]?{specialization:n}:{}})))})
+const h=await game.files("Character").get(i.id),f=h&&au==typeof e(h)[aj][aD]?(e(h)[aj][aw]||0)-e(h)[aj][aD]:u,w=h?P(i,h):{}
+return{...i,n:(i.n||0)+1,step:"n",notice:null,bought:(i.bought||[])[al](p.map(e=>e[2]+(ak===e[0]?" in "+n:""))),...w,card:{...w.card||i.card,sp:f},upgrades:h?await C(game,h):i[bs],newskills:h?await x(game,h,l):i[be]}}},learn:{input:{id:{type:"string"},n:{type:"integer",optional:true}},async run({id:t,n},{game,result:a}){if(q(a),S(a,n))return a
+const i=await game.files("Character").get(a.id)
+if(!i)throw new Error(a[ap]+aA)
+if(M(a,i))return $(game,a,i)
+const r=(await B(game,i,a[bK]))[bD](e=>e.id===t),s=(a[bK]||[])[bD](e=>(e[K][ae]||e[K][aO])===t)
+if(!r)throw new Error("That move is on the sheet already, or gone. Nothing was learned.")
+if(r.off)throw new Error(r[aF]+bQ+r.off+ay)
+const l={technique:s[K],core_power:r.cp,ultimate_slot:r.slot},o=(i[af]||[])[aZ](),c=r.old?o.findIndex(e=>I(e[K],s[a8])):-1
+c>=0?o[c]=l:o[a$](l)
+const u=((await game.files("Technique").get(s[K])||{})[bI]||[])[Z](e=>/^(armament|observation|conquerors)-haki$/.test(e[aO]||e.$slug||"")&&!(i[bI]||[])[bq](t=>(t[aO]||t.$slug)===(e[aO]||e.$slug)))
+await i[aV]({techniques:o,...u[ad]?{sources:(i[bI]||[])[al](u)}:{}})
+const p=await game.files("Character").get(a.id)
+if(e(p)[K][Q]<0)throw new Error(r[aF]+": Not enough Technique points. Nothing was learned.")
+return D({...a,notice:null,learned:(a[aH]||[])[al](r[aF]),...P(a,p),story:await B(game,p,a[bK]),upgrades:await C(game,p)})}},group:{input:{open:{type:"boolean"}},run:async({open:e},{result:t})=>(q(t),{...t,step:"n",newskills:{...t[be],pick:e}})},go:{input:{to:{type:"string"}},run:async({to:e},{result:t})=>(q(t),{...t,notice:null,step:Object.keys(L)[ah](e)?e:t.step||"n"})},package:{input:{},async run(e,{game,result:t}){if(q(t),t[ax])throw new Error("The package is already applied.")
+const n=await G(game,t)
+await V(game,n)
+const a=await game.files("Character").get(t.id),i=a?{...n,...P(n,a),story:await B(game,a,t[bK])}:n
+return i[ax]?D(i):i}},done:{input:{},startsTurn:true,async run(t,{game,result:n}){q(n)
+const a=await game.files("Character").get(n.id),i=a?e(a):null,r=n.card,s=(i?i[ab][Q]:r.left)+" attribute, "+(i?i[aj][Q]:r.sp)+" Skill and "+(i?i[K][Q]:r.tp)+" Technique points"
+return{...n,...a?P(n,a):{},done:"Points left stay banked: "+s+bw,gm:n[ap]+(n.fresh?" has spent their starting points. "+s+" stay banked for later. Confirm in one line, then run Do First.":n.taught?" is done with the card. Learned: "+((n[aH]||[])[ba](bj)||"nothing")+". "+s+" stay banked for later. Confirm in one line, then answer the player's last story action.":" is done with the level-up. "+s+" stay banked for later. Confirm in one line, then go on with the story from where it paused.")}}},all_skills:{input:{},startsTurn:true,run:async(e,{result:t})=>(q(t),{...t,gm:"Run Spend Points with character "+t[ap]+": its card lists every Skill and Flaw. Say in one line that the card is ready. Write no story."})},rework:{input:{name:{type:"string"}},startsTurn:true,run:async({name:e},{result:t})=>(q(t),{...t,gm:"Run Build Technique with character "+t[ap]+' and change "'+e+"\": its card changes the move's Extras and Limits. Write no story."})},up:{input:{s:{type:"array",optional:true,description:"Ranks to add, one number a Skill row of the card."},t:{type:"array",optional:true,description:"Core Power to add, one number a Technique row of the card."},n:{type:"integer",optional:true}},async run({s:t,t:n,n:a},{game,result:i}){if(q(i),S(i,a))return i
+const r=await game.files("Character").get(i.id)
+if(!r)throw new Error(i[ap]+aA)
+if(M(i,r))return $(game,i,r)
+const s=await C(game,r),l=i[bs]||{},o=e(r),c=(e,t,n)=>(e||[]).map((e,a)=>({x:e,u:t[bD](t=>t.id===e.id),by:Math.max(0,Math.floor(Number((n||[])[a])||0))}))[Z](e=>e.by>0),u=c(l[am],s[am],t),p=c(l.techs,s.techs,n)
+if(!u[ad]&&!p[ad])throw new Error("Pick at least 1 rank or 1 Core Power.")
+for(const e of u[al](p)){if(!e.u)throw new Error(e.x[aF]+" can't be raised.")
+if(e.by>e.u.max)throw new Error(e.u.off||e.u[aF]+" can go up "+e.u.max+" now.")}const h=(o[aj][Q]||0)-u[aC]((e,t)=>e+t.by*t.u[bJ],0),m=(o[K][Q]||0)-p[aC]((e,t)=>e+t.by,0)
+if(h<0||m<0)throw new Error(N(h,m))
+const d={skills:r[am]||[],techniques:r[af]||[]},f={skills:d[am],techniques:d[af]}
+for(const e of u){const t=t=>t&&t[aj]&&(t[aj][aO]||t[aj][ae])+"|"+(t[ac]||"")===e.u.id
+if(!e.u.ref||f[am][bq](t)){if(!f[am][bq](t))throw new Error(a0)
+f[am]=f[am].map(n=>t(n)?{...n,rank:(n[bh]||1)+e.by}:n)}else f[am]=f[am][al]([{skill:e.u.ref,rank:e.by,specialization:e.u.id[aZ](e.u.id[aJ]("|")+1)}])}for(const e of p){const t=(r[bL]||[])[bD](t=>t&&t.T&&t.T.key===e.u.id&&t.q&&aH===t.q[bd]),n=t&&t.q[K],a=e=>e&&e[K]&&n&&(e[K][ae]&&n[ae]?e[K][ae]===n[ae]:(e[K][aO]||e[K])===(n[aO]||n))
+if(!f[af][bq](a))throw new Error(a0)
+f[af]=f[af].map(t=>a(t)?{...t,core_power:(t[Y]||1)+e.by}:t)}await r[aV](f)
+const g=await game.files("Character").get(i.id)
+if(e(g)[aj][Q]<0||e(g)[K][Q]<0)throw new Error(N(e(g)[aj][Q],e(g)[K][Q]))
+return D({...i,notice:null,ranked:(i.ranked||[])[al](u.map(e=>e.u[aF]+bn+(e.u[bh]+e.by)),p.map(e=>e.u[aF]+" Core Power "+(e.u.cp+e.by))),...P(i,g),upgrades:await C(game,g),story:await B(game,g,i[bK])})}},raise:{input:{guts:{type:"integer",minimum:0,maximum:27,optional:true},mind:{type:"integer",minimum:0,maximum:27,optional:true},spirit:{type:"integer",minimum:0,maximum:27,optional:true},agility:{type:"integer",minimum:0,maximum:27,optional:true},strength:{type:"integer",minimum:0,maximum:27,optional:true},n:{type:"integer",optional:true}},async run(a,{game,result:i}){if(q(i),S(i,a.n))return i
+const r=await game.files("Character").get(i.id)
+if(!r)throw new Error(i[ap]+aA)
+if(M(i,r))return $(game,i,r)
+const s={}
+let l=0
+for(const e of t)s[e]=a[e]||0,l+=s[e]
+if(l<1)throw new Error("Pick at least 1 point.")
+if(l>e(r)[ab][Q])throw new Error(r[aE]+" has "+e(r)[ab][Q]+" attribute points left.")
+const o={...r[ai]},c=[]
+for(const a of t){if(!s[a])continue
+const t=(o[a]||0)+s[a]
+if(t>e(r)[ab].cap)throw new Error(n[a]+" can go up to "+e(r)[ab].cap+bw)
+o[a]=t,c[a$](n[a]+bn+t)}await r[aV]({attributes:o}),await V(game,i)
+const u=await game.files("Character").get(i.id)
+return D({...i,notice:null,spent:i[aD][al](c),...P(i,u)})}}}})
 
-// ---- buildUp: pasted from opv-tests/build-up.js by sync-buildup.py; edit it there ----
-// BEGIN buildUp
-// SHARED:SKILL_SP:BEGIN
-// spId(r): a stored reference's id, as the sheet formula reads it (referenceId, else slug, else the string).
-// spFree(sheet, row): the free ranks the sheet's Kits give the row's Skill with the row's specialization (sheet.innate.skills).
-// spCost(file, rank, free): what `rank` bought ranks cost; above a free rank every bought rank is a further rank.
-// spCap(file, level): the highest whole rank a level allows: progression Fast (or F) ceil(L/3), Slow (or S) ceil(L/5), else 1 (Fixed, X).
-// spSameFlaw(list, a, b): one Flaw, as the sheet's effective_flaws merges rows: the same Flaw and specialization, or one row names
-//   none while `list` (the sheet's bought and free Flaws) names at most one specialization of that Flaw.
-// spGain(sheet, file, row): the SP a bought Flaw row gives; 0 when the sheet's innate list holds the same Flaw (spSameFlaw).
-const spId = (r) => (r == null ? null : typeof r === "string" ? r : r.referenceId || r.slug || null);
-const spSame = (a, b, key) => spId(a[key]) === spId(b[key]) && (a.specialization || "") === (b.specialization || "");
-const spFree = (sheet, row) => (sheet?.innate?.skills || []).filter((g) => spSame(g, row, "skill")).reduce((n, g) => n + (g.rank || 1), 0);
-const spCost = (file, rank, free) => (rank > 0 ? (free ? 0 : file?.initial_cost || 0) + (free ? rank : rank - 1) * (file?.upgrade_cost || 0) : 0);
-const spCap = (file, level) => { const p = String(file?.progression || ""); return p === "F" || p === "Fast" ? Math.ceil(level / 3) : p === "S" || p === "Slow" ? Math.ceil(level / 5) : 1; };
-const spSameFlaw = (list, a, b) => spId(a.flaw) === spId(b.flaw) && ((a.specialization || "") === (b.specialization || "") || (!(a.specialization && b.specialization) && new Set(list.filter((y) => spId(y.flaw) === spId(a.flaw) && y.specialization).map((y) => y.specialization)).size < 2));
-const spGain = (sheet, file, row) => { const inn = sheet?.innate?.flaws || [], list = [row].concat(sheet?.flaws || [], inn); return inn.some((g) => spSameFlaw(list, g, row)) ? 0 : spCost(file, Math.max(1, row.rank || 1), 0); };
-// SHARED:SKILL_SP:END
-function buildUp(sheet, newLevel, newNpcType, files) {
-  const s = JSON.parse(JSON.stringify(sheet));
-  const isMonster = s.$type === "monster"; // the caller says which; it is removed before the sheet is returned
-  delete s.$type;
-  const pick = (table, r) => { if (!r) return null; const t = table || {}; return t[typeof r === "string" ? r : r.referenceId] || t[typeof r === "string" ? r : r.slug] || null; };
-  const fileSkill = (r) => pick(files.skill, r);
-  const fileTech = (r) => pick(files.technique, r);
-  const fileFlaw = (r) => pick(files.flaw, r);
-  const L0 = s.level || 1, T0 = s.npc_type || "normal";
-  const L = Math.max(1, Math.min(30, newLevel)), T = newNpcType || T0;
-  const report = { name: s.name, old_level: L0, new_level: L, old_type: T0, new_type: T, refused: [] };
-  s.level = L; s.npc_type = T;
-
-  // A learned row's level: core_power + (file technique_level - file core_power).
-  const offset = (row) => { const f = fileTech(row.technique); return f ? (f.technique_level || 0) - (f.core_power || 0) : null; };
-  const rowLevel = (row) => { const o = offset(row); return o == null ? null : row.core_power + o; };
-  // A Boost needs only the Core Power its granted Skills cost (Boost Core: SP up to 2 x Core Power); more buys nothing.
-  const grantSP = (f) => { let sum = 0; for (const g of f.skill_grants || []) { const k = fileSkill(g.skill); if (!k) return null; sum += spCost(k, Math.max(1, g.rank || 1), 0); } return sum; };
-  const boostCp = (f) => { const sp = f && f.core === "boost" ? grantSP(f) : null; return sp == null ? null : Math.max(1, Math.ceil(sp / 2)); };
-  // Challenge, Skill and permission entries (core none) cost nothing and are never raised.
-  const free = (row) => { const f = fileTech(row.technique); return Boolean(f) && (f.core === "none" || (f.mode && f.mode !== "technique")); };
-  const cpMax = (row) => { const f = fileTech(row.technique); if (free(row)) return row.core_power; const b = boostCp(f); if (b != null) return b; return Math.min(23, f && typeof f.maximum_core_power === "number" ? f.maximum_core_power : 23); };
-  const fitBoosts = () => { for (const row of s.techniques || []) { const b = boostCp(fileTech(row.technique)); if (b != null) row.core_power = b; } };
-
-  fitBoosts();
-  if (isMonster) {
-    for (const row of s.techniques || []) {
-      const o = offset(row); if (o == null) { report.refused.push("no Technique file for a row"); continue; }
-      const goal = (row.ultimate_slot || 0) > 0 ? L + 3 : L;
-      const cp = Math.min(cpMax(row), goal - o);
-      if (cp > row.core_power) row.core_power = cp;
-    }
-    return { sheet: s, report };
-  }
-
-  // ---- budgets (Character type expressions) ----
-  const attrBudget = 25 + 3 * (L - 1), cap = L + 7;
-  const tpBase = (lv, t) => { // the Character type's technique point formula; a master gets the normal table + 2 + (level - 1)
-    const a = Math.min(4, lv - 1), b = Math.max(0, Math.min(5, lv - 5)), c = Math.max(0, Math.min(5, lv - 10)), d = Math.max(0, lv - 15), n = 12 + 4 * a + 5 * b + 6 * c + 7 * d;
-    return t === "master" ? n + 2 + (lv - 1) : ["soldier", "swarm", "summon"].includes(t) ? 6 + 2 * a + 3 * b + 3 * c + 4 * d : t === "flunky" ? 3 + a + 2 * Math.max(0, lv - 5) : n;
-  };
-  const spBase = (lv, t) => t === "master" ? 25 + 7 * (lv - 1) : ["soldier", "flunky", "summon"].includes(t) ? 10 + 3 * (lv - 1) : 20 + 6 * (lv - 1);
-  const flawSum = (s.flaws || []).reduce((a, f) => a + spGain(s, fileFlaw(f.flaw) || (s.flaw_files || []).find((x) => spId(x.flaw) === spId(f.flaw)) || {}, f), 0);
-  const rm = s.race_mods || {};
-  const rm2 = (k) => (rm.race?.[k] || 0) + (rm.subrace?.[k] || 0);
-  const raceSP = rm2("skillPointBonus");
-  const spBudget = () => spBase(L, T) + Math.min(L + 7, flawSum) + raceSP;
-  const spSpent = () => (s.skills || []).reduce((a, k) => a + spCost(fileSkill(k.skill) || {}, k.rank, spFree(s, k)), 0);
-  const statFromSkills = (stat, list = s.skills) => (list || []).reduce((a, k) => { const f = fileSkill(k.skill) || {}; return a + (f.stat_adjustments || []).filter((b) => b.stat === stat).reduce((x, b) => x + b.initial + Math.max(0, k.rank - 1) * b.per_rank, 0); }, 0);
-  const tpBudget = () => tpBase(L, T) + statFromSkills("technique_points");
-  const learned = () => s.techniques || [];
-  const tpSpent = () => learned().reduce((a, r) => { const lv = rowLevel(r); if (lv == null || free(r)) return a; return a + (!(r.ultimate_slot > 0) ? lv : Math.max(0, lv - (5 * r.ultimate_slot + 3))); }, 0);
-
-  // ---- 2. attributes: never lower, keep proportions ----
-  const A = ["strength", "agility", "mind", "spirit", "guts"];
-  const at = { ...(s.attributes || {}) };
-  const total = A.reduce((a, k) => a + (at[k] || 0), 0);
-  if (total > attrBudget) report.refused.push("attributes over budget (" + total + "/" + attrBudget + "): unchanged");
-  else if (total > 0) {
-    const share = {}; for (const k of A) share[k] = (at[k] || 0) / total;
-    for (const k of A) at[k] = Math.max(at[k] || 0, Math.min(cap, Math.floor(share[k] * attrBudget)));
-    let left = attrBudget - A.reduce((a, k) => a + at[k], 0);
-    while (left > 0) {
-      const open = A.filter((k) => at[k] < cap); if (!open.length) break;
-      open.sort((x, y) => (share[y] * attrBudget - at[y]) - (share[x] * attrBudget - at[x]) || A.indexOf(x) - A.indexOf(y));
-      at[open[0]]++; left--;
-    }
-    s.attributes = at;
-  }
-
-  // ---- 3. skills: raise existing ones, highest rank first, repeat (a Kit's free rank counts toward the cap) ----
-  for (let changed = true; changed;) {
-    changed = false;
-    const order = (s.skills || []).map((k, i) => ({ k, i })).sort((a, b) => b.k.rank - a.k.rank || a.i - b.i);
-    for (const { k } of order) {
-      const f = fileSkill(k.skill); if (!f || ["boost-only", "weaken-only"].includes(f.availability)) continue;
-      if (k.rank + spFree(s, k) + 1 > spCap(f, L)) continue;
-      if ((f.upgrade_cost || 0) <= 0 || spBudget() - spSpent() < f.upgrade_cost) continue;
-      k.rank++; changed = true;
-    }
-  }
-
-  // ---- 4. techniques (learned rows only) ----
-  const tpLeft = () => tpBudget() - tpSpent();
-  const normal = () => learned().filter((r) => !(r.ultimate_slot > 0) && rowLevel(r) != null && !free(r));
-  const canRaise = (r, limit) => { return r.core_power + 1 <= cpMax(r) && rowLevel(r) + 1 <= limit; };
-  // a. lowest normal row up to the character's level
-  for (;;) {
-    const rows = normal().filter((r) => rowLevel(r) < L && canRaise(r, L));
-    if (!rows.length || tpLeft() < 1) break;
-    rows.sort((x, y) => rowLevel(x) - rowLevel(y) || learned().indexOf(x) - learned().indexOf(y));
-    rows[0].core_power++;
-  }
-  // b. the two highest normal rows, in turn, up to level + 3
-  const top2 = normal().map((r, i) => ({ r, i })).sort((a, b) => rowLevel(b.r) - rowLevel(a.r) || a.i - b.i).slice(0, 2).map((x) => x.r);
-  for (let progress = true; progress && tpLeft() >= 1;) {
-    progress = false;
-    for (const r of top2) { if (tpLeft() >= 1 && canRaise(r, L + 3)) { r.core_power++; progress = true; } }
-  }
-  // c. ultimate rows up to level + 3 (free below 5*slot+3, then 1 TP a level)
-  for (const r of learned().filter((r) => r.ultimate_slot > 0 && rowLevel(r) != null)) {
-    while (canRaise(r, L + 3)) {
-      const cost = rowLevel(r) + 1 > 5 * r.ultimate_slot + 3 ? 1 : 0;
-      if (cost > tpLeft()) break;
-      r.core_power++;
-    }
-  }
-  if (tpLeft() < 0) report.refused.push("technique points overspent before build-up (" + tpLeft() + ")");
-  for (const r of learned()) { const lv = rowLevel(r); if (lv != null && lv > L + 3) report.refused.push("a Technique at " + lv + " is above level + 3"); }
-
-  // ---- 5. current Health and Stamina to the new maximums ----
-  const sm = s.stat_mods || {};
-  const smDelta = (stat) => statFromSkills(stat) - statFromSkills(stat, sheet.skills || []);
-  const a2 = s.attributes || {};
-  const maxHp = T === "flunky" ? 15 : Math.ceil((50 + 5 * a2.strength + 10 * a2.guts + 10 * L + (sm.max_health || 0) + smDelta("max_health")) * (T === "master" ? 2 : ["soldier", "summon"].includes(T) ? 0.5 : 1)) + rm2("healthBonus");
-  const maxSt = (8 + 2 * a2.spirit + 2 * a2.mind + 4 * L + (sm.max_stamina || 0) + smDelta("max_stamina")) * (T === "master" ? 2 : 1) + rm2("staminaBonus");
-  if (typeof sheet.hp === "number") s.hp = maxHp;
-  if (typeof sheet.stamina === "number") s.stamina = maxSt;
-
-  // ---- 6. report ----
-  report.attributes_left = attrBudget - A.reduce((a, k) => a + ((s.attributes || {})[k] || 0), 0);
-  report.skill_left = spBudget() - spSpent();
-  report.technique_left = tpLeft();
-  report.ultimate_slots_empty = Math.max(0, Math.min(4, Math.floor(L / 5)) - learned().filter((r) => r.ultimate_slot > 0).length);
-  report.max_hp = maxHp; report.max_stamina = maxSt;
-  return { sheet: s, report };
-}
-// END buildUp
-
-async function filesFor(game, sheet) {
-  const ids = (list, key) => (list || []).map((r) => r[key] && (r[key].referenceId || r[key].slug)).filter(Boolean);
-  const tIds = ids(sheet.techniques, "technique");
-  const ts = tIds.length ? await game.files("Technique").getMany(tIds) : [];
-  const files = { technique: {}, skill: {}, flaw: {} };
-  ts.forEach((f, i) => { if (f) files.technique[tIds[i]] = f; });
-  const granted = ts.flatMap((f) => (f && f.core === "boost" ? ids(f.skill_grants, "skill") : []));
-  const sIds = [...new Set(ids(sheet.skills, "skill").concat(granted))];
-  const ss = sIds.length ? await game.files("Valor Skill").getMany(sIds) : [];
-  ss.forEach((f, i) => { if (f) files.skill[sIds[i]] = f; });
-  return files;
-}
-
-// The final check (Apply level-up, step 5):
-function checkBuild(c) {
- const problems = [];
- if (ptsOf(c).attribute.spent > ptsOf(c).attribute.budget) problems.push("Attributes: " + ptsOf(c).attribute.spent + " spent against a budget of " + ptsOf(c).attribute.budget + ".");
- for (const [attr, value] of Object.entries(c.attributes || {})) if (value > ptsOf(c).attribute.cap) problems.push("Attribute " + attr + " is " + value + ", over the cap of " + ptsOf(c).attribute.cap + ".");
- if (ptsOf(c).skill.spent > ptsOf(c).skill.budget) problems.push("Skill Points: " + ptsOf(c).skill.spent + " spent against a budget of " + ptsOf(c).skill.budget + ".");
- if (ptsOf(c).technique.spent > ptsOf(c).technique.budget) problems.push("Technique Points: " + ptsOf(c).technique.spent + " spent against a budget of " + ptsOf(c).technique.budget + ".");
- return {
-  character: c.$name,
-  level: c.level,
-  ok: problems.length === 0,
-  problems: problems.length ? problems : null,
-  totals: {
-   attributes: ptsOf(c).attribute.spent + "/" + ptsOf(c).attribute.budget,
-   skill_points: ptsOf(c).skill.spent + "/" + ptsOf(c).skill.budget,
-   technique_points: ptsOf(c).technique.spent + "/" + ptsOf(c).technique.budget,
-  },
- };
-}
-
-// ---- New Skills on the card:
-const CAT_W = { permanent: 3, situational: 2, active: 2, reaction: 2, "combat-style": 2, stance: 1.5, overdrive: 1.5, challenge: 1, boost: 0.5, companion: 0.3, community: 0.3 };
-const seasonOf = (lv) => (lv >= 16 ? 4 : lv >= 11 ? 3 : lv >= 6 ? 2 : 1);
-const mainOf = (a) => ["strength", "agility", "mind", "spirit"].reduce((b, k) => ((a || {})[k] || 0) > ((a || {})[b] || 0) ? k : b, "strength");
-const whoOf = (c) => [c.epithet, c.description, c.personality, (c.keywords || []).join(" "), (c.equipped || {}).weapon && ((c.equipped || {}).weapon.name || (c.equipped || {}).weapon.slug)].filter((x) => typeof x === "string").join(" ").slice(0, 900);
-const catsOf = (c, P) => { const n = {}; for (const slug of ownedOf(c)) { const p = P.find((x) => x[0] === slug); if (p) n[p[4]] = (n[p[4]] || 0) + 1; } return n; };
-// Owned: the bought rows and what a held Kit gives free (a Kit's Skill is never sold again).
-const ownedOf = (c) => (c.skills || []).concat((c.innate && c.innate.skills) || []).map((k) => (k.skill && (k.skill.slug || k.skill)) || "").filter(Boolean);
-// Proficiency takes a challenge group, one row a group, as on Spend Points: the sheet's challenge_rolls groups with no
-// Proficiency or Non-proficient row yet, counted as the sheet formula counts them.
-const freeGroups = (c) => { const sp = (c.skill_files || []).filter((x) => x && x.key === "proficiency").concat((c.flaw_files || []).filter((x) => x && x.key === "non-proficient")).map((x) => String(x.specialization || "").trim().toLowerCase());
- return (c.challenge_rolls || []).map((r) => r && r.name).filter((g) => g && !sp.some((x) => x === g.toLowerCase() || x.startsWith(g.toLowerCase() + " "))); };
-// What blocks a new Skill: owned ones, and Proficiency once every group has a row.
-const blockedOf = (c) => ownedOf(c).filter((x) => x !== "proficiency").concat(freeGroups(c).length ? [] : ["proficiency"]);
-// Who the character is (their own words) against what a Skill
-const THEMES = [
- [/sword|blade|katana|fencer|samurai/, /weapon|blade|sword|parry|counter|disarm/],
- [/sniper|marksm|slingshot|\bguns?\b|archer|rifle|pistol/, /ranged|aim|precis|sniper|accura|long range|shot|cover/],
- [/kick|\blegs?\b|cook|martial|fist|brawl|punch|boxer/, /unarmed|kick|strike|combo|martial|grapple|counter/],
- [/navigat|weather|thief|steal|cunning|clever|\blies\b|trick|schem/, /evasi|dodge|feint|trick|decoy|steal|analysis|weakness|distract/],
- [/doctor|medic|\bheal|physician/, /heal|medic|first aid|recover|stabili/],
- [/captain|leader|inspir|princess|royal|command/, /inspir|rally|ally|allies|command|lead/],
- [/rubber|giant|strong|brute|power|tank|tough/, /damage|tough|unstoppable|heavy|health|endur/],
- [/coward|scared|flee|swift|fast|speed|nimble|agile/, /speed|move|escape|swift|evasi|dodge|nimble/],
- [/spy|assassin|ninja|stealth|shadow|agent/, /stealth|hide|hidden|ambush|unseen|silent/],
-];
-// A role Skill (requires roles or Kits, page columns 9 and 10) opens to any of those crew roles or Kits.
-const fitOf = (c) => ({ roles: c.crew_role || [], kits: (c.sources || []).concat((c.source_mastery || []).map((m) => m.source)).map((x) => (x && (x.referenceId || x.slug)) || x).concat((c.own_kit || []).filter((k) => k && k.kind === "skill").map((k) => "own:" + k.key)) });
-const lackOf = (p, f) => (p[9] || (p[10] || []).length) && !p[9].split(",").some((x) => f.roles.includes(x)) && !p[10].some((k) => f.kits.includes(k[0])) && !f.kits.includes("own:" + p[0])
- ? "Needs " + p[9].split(",").filter(Boolean).map((x) => "the " + x + " role").concat(p[10].map((k) => "the " + k[1] + " Kit")).join(" or ") + "." : null;
-function skillOffers(P, owned, spLeft, season, main, who, cats, fit) {
- const has = new Set(owned);
- const physical = main === "strength" || main === "agility";
- const me = String(who || "").toLowerCase();
- const mine = THEMES.filter(([w]) => w.test(me));
- return P.filter((p) => !has.has(p[0]) && p[5] <= season && p[3] > 0 && p[3] <= spLeft && (!p[8] || p[8].split(",").every((r) => has.has(r))) && !lackOf(p, fit))
-  .map((p) => {
-   let score = (CAT_W[p[4]] || 1) + p[3] / 10 + Math.min(2, ((cats || {})[p[4]] || 0) * 0.5);
-   const text = (p[2] + " " + p[6]).toLowerCase();
-   for (const [, sk] of mine) if (sk.test(text)) score += 2.5;
-   if (p[7].includes(main + "_attack")) score += 2;
-   else if (/_attack/.test(p[7])) score -= 3;
-   if (p[0] === (physical ? "physical-attacker" : "energy-attacker")) score += 2;
-   if (p[0] === (physical ? "energy-attacker" : "physical-attacker")) score -= 3;
-   return { slug: p[0], name: p[2], cost: p[3], about: p[6], score };
-  }).sort((x, y) => y.score - x.score || x.name.localeCompare(y.name));
-}
-// Pairs a character cannot hold together (Spend Points' EXCLUSIVE): the card greys the second; buy refuses it.
-const EXCLUSIVE = [["s.revenge", "f.despair"], ["s.unyielding-determination", "s.bounce-back"]];
-const heldOf = (c) => ownedOf(c).map((x) => "s." + x).concat((c.skill_files || []).map((x) => "s." + (x && x.key)), (c.flaw_files || []).map((x) => "f." + (x && x.key)));
-const pairOff = (slug, held) => { const me = "s." + slug, pr = EXCLUSIVE.find((x) => x.includes(me)), o = pr && pr[1 - pr.indexOf(me)]; return o && held.includes(o) ? "Not with " + o.slice(2).split("-").map((w) => w[0].toUpperCase() + w.slice(1)).join(" ") + "." : null; };
-// The recommended buy:
-function recommendSkills(offers, spLeft) {
- const out = [];
- let left = spLeft;
- for (const o of offers) { if (out.length >= 3) break; if (o.slug !== "proficiency" && o.cost <= left && !o.off && !pairOff(o.slug, out.map((x) => "s." + x.slug))) { out.push(o); left -= o.cost; } }
- return out;
-}
-
-// The purchasable Skills a level-up card can offer live on the visible Lore page "Script Data - Purchasable Skills"
-// (built by opv-tests/build-skill-pool.py): [slug, referenceId, name, initial_cost, category, season, what it does in play (in_play), stats it adjusts, Skills it needs, crew roles, Kits].
-// A game that does not have the page yet offers no new Skills; the rest of the card works.
-async function pool(game) {
- try {
-  const page = await game.files("Lore").get("Script Data - Purchasable Skills");
-  const m = /```json\s*([\s\S]*?)```/.exec(String((page && page.content) || ""));
-  return m ? JSON.parse(m[1]) : [];
- } catch (e) { return []; }
-}
-// What the card offers as new Skills, worked out where the page can be read and carried in the result.
-async function offersOf(game, c, P) {
- P = P || await pool(game);
- const sp = (ptsOf(c).skill.budget || 0) - (ptsOf(c).skill.spent || 0);
- const fit = fitOf(c), own = blockedOf(c);
- const held = heldOf(c);
- return { groups: freeGroups(c), offers: skillOffers(P, own, sp, seasonOf(c.level), mainOf(c.attributes), whoOf(c), catsOf(c, P), fit).slice(0, 12).map((o) => ({ slug: o.slug, name: o.name, cost: o.cost, about: o.about, off: pairOff(o.slug, held) })),
-  locked: P.filter((p) => !own.includes(p[0]) && p[5] <= seasonOf(c.level) && lackOf(p, fit)).map((p) => p[2] + ": " + lackOf(p, fit).replace("Needs", "needs")) };
-}
-
-const shut = (result) => { if (result.done) throw new Error("This card is closed."); };
-// A press carries its card's count (n); one arriving after the card moved on changes nothing and hands back its result.
-const late = (result, n) => typeof n === "number" && n !== (result.n || 0);
-// A card shows the points left when made (attribute, Skill, Technique; one with no Technique points is not judged by them).
-const stale = (result, c) => { const k = result.card, p = ptsOf(c), off = (was, now) => typeof now === "number" && was !== now; return Boolean(k) && (k.left !== p.attribute.remaining || off(k.sp, p.skill.remaining) || (typeof k.tp === "number" && off(k.tp, p.technique.remaining))); };
-// A refusal for lack of points names the budget that ran short and the next step.
-const short = (sp, tp) => "Not enough " + [sp < 0 ? "Skill" : null, tp < 0 ? "Technique" : null].filter(Boolean).join(" and ") + " points. Nothing was raised: pick fewer.";
-// The three budgets in words, for the GM, from the sheet as it is now.
-const budgetsOf = (c) => { const p = ptsOf(c), left = (x) => (x.budget - x.spent) + " remaining (" + x.spent + "/" + x.budget + ")"; return { attributes: p.attribute.spent + "/" + p.attribute.budget + " (cap " + p.attribute.cap + " per attribute)", skill_points: left(p.skill), technique_points: left(p.technique) }; };
-// Every number the card and the GM take from the sheet, read anew: budgets in words, maximums, and on the card the points
-// left, the cap, the attributes, Max Health and Max Stamina now (where they stood before stays). Each saving press and a
-// press on a card out of date put these in its result, so no number is left from an earlier draw; one the sheet lacks keeps the card's.
-const sheetOf = (result, c) => {
- const p = ptsOf(c), k = result.card || {}, num = (now, was) => (typeof now === "number" ? now : was), top = (pair, now) => [pair[0], num(now, pair[1])];
- return { budgets: budgetsOf(c), maximums: { hp: c.max_hp, stamina: c.max_stamina },
-  card: { ...k, ...(k.hp ? { hp: top(k.hp, c.max_hp), stamina: top(k.stamina, c.max_stamina) } : {}), attrs: { ...c.attributes }, left: num(p.attribute.remaining, k.left), cap: num(p.attribute.cap, k.cap), sp: num(p.skill.remaining, k.sp), tp: num(p.technique.remaining, k.tp) } };
-};
-const fresh = async (game, result, c) => ({ ...result, ...sheetOf(result, c), notice: "This card was out of date. It now shows " + c.$name + "'s points as they are: pick again.",
- upgrades: await upgradesOf(game, c), newskills: await offersOf(game, c) });
-
-// Rank-ups the player picks. max: steps the level and points allow now; at: the level that opens the next.
-async function upgradesOf(game, c) {
- const L = c.level || 1, sp = ptsOf(c).skill.remaining || 0, tp = ptsOf(c).technique.remaining || 0;
- const idOf = (k) => (k.skill.slug || k.skill.referenceId) + "|" + (k.specialization || ""), lv = (n) => (n <= MAX_LEVEL ? n : null);
- // Bought rows, then a purchasable Skill only a Kit gives (ref: what a raise writes), as Spend Points raises it.
- const own = (c.skills || []).filter((k) => k && k.skill), ids = new Set(own.map(idOf));
- for (const k of (c.innate && c.innate.skills) || []) if (k && k.skill && !ids.has(idOf(k))) ids.add(idOf(k)) && own.push({ ...k, ref: k.skill });
- const files = own.length ? await game.files("Valor Skill").getMany(own.map((k) => k.skill)) : [];
- const skills = own.map((k, i) => {
-  const f = files[i];
-  if (!f || !(f.upgrade_cost > 0) || ["boost-only", "weaken-only"].includes(f.availability) || (k.ref && f.availability !== "purchasable")) return null;
-  // The rank is the whole rank: a Kit's free rank counts toward the cap (spFree, spCap); a step costs as SKILL_SP.
-  const per = f.progression === "Fast" ? 3 : f.progression === "Slow" ? 5 : 0, cap = spCap(f, L), b = k.ref ? 0 : k.rank || 1, free = spFree(c, k), rank = b + free, cost = spCost(f, b + 1, free) - spCost(f, b, free);
-  const off = rank + 1 > cap ? "Rank " + cap + " is the limit now." : cost > sp ? "Needs " + cost + " SP." : null;
-  return { id: idOf(k), name: f.name + (k.specialization ? " (" + k.specialization + ")" : ""), rank, cost, off, ref: k.ref,
-   max: off ? 0 : Math.min(cap - rank, Math.floor(sp / cost)), at: per && rank + 1 > cap ? lv(per * rank + 1) : null };
- }).filter(Boolean);
- const techs = (c.technique_view || []).filter((t) => t.grant_source === "learned" && !(t.ultimate_slot > 0) && !["boost", "none", "transformation"].includes(t.core) && typeof t.level === "number")
-  .map((t) => { const off = t.core_power >= 23 ? "Core Power 23 is the most." : t.level + 1 > L + 3 ? "Level " + (L + 3) + " is the limit now." : tp < 1 ? "Needs 1 TP." : null;
-   return { id: t.key, name: t.name, cp: t.core_power, off, max: off ? 0 : Math.min(23 - t.core_power, L + 3 - t.level, tp), at: t.core_power < 23 && t.level + 1 > L + 3 ? lv(t.level - 2) : null }; });
- return { skills, techs };
-}
-
-// ---- The card in steps: Attributes, Raise what you have, New Skills. One step a screen.
-const STEP = { a: "Attributes", r: "Raise what you have", n: "New Skills" };
-const BRASS = "#d9b86a", INK = "#f1e6cf", GREY = "#9aa0ad";
-// What each step can still spend.
-const openOf = (r) => { const k = r.card, u = r.upgrades || {}; return { a: k.left > 0, r: !r.packaged && (u.skills || []).concat(u.techs || []).some((x) => x.max > 0), n: k.sp > 0 && ((r.newskills || {}).offers || []).some((o) => o.cost <= k.sp) }; };
-// The card's steps: a step with nothing to spend and no receipt of its own is left out.
-const stepsOf = (r) => { const o = openOf(r); return Object.keys(STEP).filter((s) => o[s] || ((s === "a" ? r.spent : s === "r" ? !r.packaged && r.ranked : r.bought) || []).length); };
-// The step shown: the one the result names (step), else the first with something to spend.
-const atOf = (r) => { const s = stepsOf(r), o = openOf(r); return s.includes(r.step) ? r.step : s.find((x) => o[x]) || s[0]; };
-// After a spend: the card stays on its step while that step has more to spend, else it goes on to the next step that has.
-const adv = (r) => { const s = stepsOf(r), o = openOf(r), at = atOf(r); return { ...r, n: (r.n || 0) + 1, step: (o[at] ? at : s.slice(s.indexOf(at) + 1).find((x) => o[x])) || at || "n" }; };
-
-// SHARED:CARDKIT:BEGIN
-// The card kit (v2: the plank did not fit). Edit here, then sync-shared.py.
-// Each card is a document on dark wood: a fixed-size picture (drawn as SVG in layout-art/cards, uploaded as PNG) with ink words
-// on it. A script carries CARDKIT plus its own document block (CARDPOSTER, CARDCHART), CARDSTAMP when its card stamps and
-// CARDNOTE when it writes label rows. Listed classes only. Every card reads complete with no motion: only the stamp moves, once.
-const KA = "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/";
-const kT = (t, c, x) => ({ type: "Text", props: { text: t, color: c, className: x } });
-const kS = (p, k) => ({ type: "Stack", props: { gap: "sm", ...p }, children: k || [] });
-// The card: dark wood with a gold edge, the document, then the card's own parts.
-const kCard = (doc, k) => kS({ bgColor: "rgba(31,21,13,0.92)", className: "rounded-2xl border border-amber-400/50 p-3" }, [doc].concat(k));
-// The card's own words under its document, in gold and parchment (never a stock coloured box): a gold heading, its text.
-const kNote = (t, x) => kS({ gap: "none" }, [kT(t, "#fcd34d", "font-serif font-bold"), x ? kT(x, "#d9c9a3", "text-sm") : null]);
-// SHARED:CARDKIT:END
-// SHARED:CARDSTAMP:BEGIN
-// A red ink stamp across the document's foot, tilted, slammed on. Only the scripts whose card stamps carry this block.
-const kStamp = (t) => kT(t, "#9b1c1c", "absolute bottom-7 right-4 z-10 -rotate-6 rounded-md border-2 border-current bg-black/20 px-2 py-1 text-lg font-serif font-bold tracking-widest uppercase animate-in zoom-in-150 fade-in duration-300 delay-300 fill-mode-backwards");
-// SHARED:CARDSTAMP:END
-// SHARED:CARDRANK:BEGIN
-// The letter of rank (rank.png, 288 x 176, a gold-edged letter with a wax seal): the name n, the words e under it, the
-// level v inside the laurel, a line c under that; a stamp st.
-const kRank = (n, e, v, c, st) => kS({ gap: "none", align: "center", bgImage: KA + "96977389-5303-4b8c-8e87-df84e2e8f5d4", className: "relative self-center w-72 h-44 shrink-0 px-8 pt-6 text-center" }, [
-  kT(n, "#2b1a0e", "max-w-full truncate text-base font-serif font-bold italic leading-5"),
-  kT(e, "#5a3a1a", "text-xs tracking-widest uppercase"),
-  kT(v, "#7a2e0e", "mt-4 text-3xl font-serif font-bold leading-none"),
-  c ? kT(c, "#3a2414", "mt-6 max-w-full truncate text-xs italic") : null,
-  st ? kStamp(st) : null]);
-// SHARED:CARDRANK:END
-// What the card shows: the sheet after the change, and what it gained (a level-up), or nothing gained (spend).
-async function cardOf(game, c, after, { oldMaxHp, oldMaxSt, ultimate_reminder, fresh }) {
-  const newLevel = after.level;
-  return {
-   id: after.$id,
-   ...(fresh ? { fresh: true } : {}),
-   character: c.$name,
-   tell_them: [fresh ? c.$name + " starts at level " + newLevel + ": the card spends the points that level gives." : c.$name + " is now level " + newLevel + " (" + after.experience + " XP banked).", ultimate_reminder,
-    "Pause the story while this card is open: write one line that it is ready, nothing else.", "Narrate again when the player says go on."].filter(Boolean).join(" "),
-   next_call: null,
-   run_again: null,
-   // Max Health and Max Stamina are the sheet's, as in `maximums`, read after the save for the draw and every press. Should
-   // that read not be worked out anew in the same run, the card shows the last read: never less, never a rise the sheet won't get.
-   card: { hp: [oldMaxHp, after.max_hp], stamina: [oldMaxSt, after.max_stamina], attrs: { ...after.attributes }, left: ptsOf(after).attribute.remaining, cap: ptsOf(after).attribute.cap, sp: ptsOf(after).skill.remaining, tp: ptsOf(after).technique.remaining },
-   spent: [],
-   packaged: null,
-   bought: [],
-   ranked: [],
-   upgrades: await upgradesOf(game, after),
-   newskills: await offersOf(game, after),
-   level: after.level,
-   banked_xp: after.experience,
-   next_threshold: after.xp_next_level,
-   budgets: budgetsOf(after),
-   maximums: { hp: after.max_hp, stamina: after.max_stamina },
-   ultimate_reminder,
-  };
-}
-// The Recommended package: buildUp spends the attribute points, raises the Skills and Techniques the sheet has.
-async function packageOf(game, result) {
-    const c = await game.files("Character").get(result.id);
-    if (!c) throw new Error(result.character + " is gone.");
-    if (stale(result, c)) return fresh(game, result, c);
-    const plain = { $type: "character", name: c.$name, level: c.level, npc_type: c.npc_type, attributes: c.attributes, skills: c.skills, techniques: c.techniques,
-     flaws: c.flaws, race_mods: c.race_mods, stat_mods: c.stat_mods, flaw_files: c.flaw_files, innate: c.innate };
-    const before = JSON.parse(JSON.stringify(plain));
-    const { sheet: built, report } = buildUp(JSON.parse(JSON.stringify(plain)), c.level, c.npc_type, await filesFor(game, plain));
-    if (report.refused.length) throw new Error(report.refused[0]);
-    await c.update({ attributes: built.attributes, skills: built.skills, techniques: built.techniques });
-    const raisedA = ATTRS.filter((a) => (built.attributes[a] || 0) > (before.attributes[a] || 0)).map((a) => LABEL[a] + " " + built.attributes[a]);
-    const raisedS = (built.skills || []).filter((x, i) => before.skills[i] && x.rank > before.skills[i].rank).length;
-    const raisedT = (built.techniques || []).filter((x, i) => before.techniques[i] && x.core_power > before.techniques[i].core_power).length;
-    const summary = [raisedA.length ? raisedA.join(", ") : null, raisedS ? raisedS + " Skill ranks up" : null, raisedT ? raisedT + " Techniques stronger" : null].filter(Boolean).join(" · ") || "Nothing left to raise";
-    return { ...result, notice: null, packaged: summary + ". Left: " + report.skill_left + " SP, " + report.technique_left + " TP.", card: { ...result.card, attrs: { ...built.attributes }, left: report.attributes_left, sp: report.skill_left, tp: report.technique_left } };
-}
-// A fresh character who starts above level 1 has Health and Stamina at the maximums the spent points give.
-const fill = async (game, result) => { const c = result.fresh && (await game.files("Character").get(result.id)); if (c && (c.hp !== c.max_hp || c.stamina !== c.max_stamina)) await c.update({ hp: c.max_hp, stamina: c.max_stamina }); };
-export default defineScript({
- visibility: "player",
- description:
-  "Applies every level the XP pays for: banks surplus XP, raises the level, adds Health and Stamina, writes the history rows. Its card spends everything: attribute points, a Recommended package and new Skills. It runs by itself after your reply for the player's character: run it yourself only for a companion. Write no level-up options in chat. With check true it only checks the build against budgets.",
- beforeNarrationTrigger:
-   "The player agreed to level up a companion whose XP reached the next level: run it with the companion's name.",
- afterNarrationTrigger:
-  "The player agreed this turn to level up and their character's XP reached the next level: run it for that character.",
- input: {
-  character: { type: "string", optional: true, description: "The character's name or slug. Default: the player's character." },
-  day: { type: "integer", optional: true, minimum: 0, description: "Campaign day for the history row; default reads it from the current time." },
-  check: { type: "boolean", optional: true, description: "true: only check spent points against budgets and caps; changes nothing." },
-  spend: { type: "boolean", optional: true, description: "true: open the card for a new character who starts above level 1. No level is gained." },
-  pack: { type: "boolean", optional: true, description: "Quick Start only, with spend: applies the Recommended package with no card." },
- },
- async run({ character, day, check, spend, pack }, { game }) {
-  const c = character ? await need(game, "Character", character, "apply-level", "character", "Level-ups are for Character sheets only.") : await game.playerCharacter();
-  if (!c) throw new Error("No player character has joined yet. Run apply-level with character: <their name>.");
-  character = c.$id;
-  if (check) return checkBuild(c);
-  // A new character who starts above level 1: the level's points are on the sheet already (its formulas read level);
-  // this door opens the same card for them, once (the history row "start-level"), with Health and Stamina filled.
-  if (spend) {
-   const hist = c.advancement_history || [], p = ptsOf(c);
-   if (hist.some((h) => h && h.transaction_key === "start-level")) throw new Error(c.$name + " has spent their starting points already. Run Do First. Nothing was changed.");
-   if (!((p.attribute.remaining || 0) > 0 || (p.skill.remaining || 0) > 0 || (p.technique.remaining || 0) > 0)) throw new Error(c.$name + " has no points to spend. Run Do First. Nothing was changed.");
-   const scene = await game.currentState.get(), m = /\bday\s+(\d+)/i.exec(String(scene.time || ""));
-   await c.update({ hp: c.max_hp, stamina: c.max_stamina, advancement_history: hist.concat([{ day: day ?? (m ? Number(m[1]) : 0), kind: "start-level", label: "Starts at level " + c.level, transaction_key: "start-level" }]) });
-   const after = await game.files("Character").get(character);
-   if (!pack) return cardOf(game, c, after, { oldMaxHp: after.max_hp, oldMaxSt: after.max_stamina, ultimate_reminder: null, fresh: true });
-   // Quick Start's door: no card is drawn, so none of the card's own lookups are spent.
-   const done = await packageOf(game, { id: after.$id, character: c.$name, fresh: true, card: { left: ptsOf(after).attribute.remaining, sp: ptsOf(after).skill.remaining } });
-   await fill(game, done);
-   return { ...done, card: null, tell_them: c.$name + ", level " + c.level + ": " + done.packaged, done: done.packaged };
-  }
-  if (c.level >= MAX_LEVEL) throw new Error(c.$name + " is at level " + MAX_LEVEL + ", the cap: no more levels. Tell the player in one line, then play the scene. Nothing was changed.");
-  if (!(c.xp_next_level > 0)) throw new Error(c.$name + " has no next level threshold. Tell the player no level-up is waiting, then play the scene. Nothing was changed.");
-  if (c.experience < c.xp_next_level) {
-   throw new Error("No level-up yet: " + c.$name + " has " + (c.experience || 0) + " of the " + c.xp_next_level + " XP that level " + (c.level + 1) + " needs. Tell the player in one line that XP comes only from play, then play the scene. Nothing was changed.");
-  }
-
-  // Every level the XP pays for, in one run and on one card (two
-  let newLevel = c.level, xpLeft = c.experience;
-  while (newLevel < MAX_LEVEL && xpLeft >= 100 * newLevel) { xpLeft -= 100 * newLevel; newLevel++; }
-  if (newLevel === c.level) newLevel = c.level + 1;
-  const gained = newLevel - c.level;
-  const key = "level-" + newLevel;
-  const history = c.advancement_history || [];
-  if (history.some((h) => h.transaction_key === key)) {
-   throw new Error(c.$name + " already has a level " + newLevel + " history row: that level is applied. Tell the player the level is already theirs, then play the scene. Nothing was changed.");
-  }
-
-  let resolvedDay = day;
-  if (resolvedDay === undefined || resolvedDay === null) {
-   const scene = await game.currentState.get();
-   const m = /\bday\s+(\d+)/i.exec(String(scene.time || ""));
-   resolvedDay = m ? Number(m[1]) : 0;
-  }
-
-  const banked = gained > 1 ? xpLeft : c.experience - c.xp_next_level;
-  // Read the maximums before the update:
-  const oldMaxHp = c.max_hp, oldMaxSt = c.max_stamina;
-  const mult = c.npc_type === "master" ? 2 : ["soldier", "summon"].includes(c.npc_type) ? 0.5 : 1;
-  const label = "Level " + c.level + " -> " + newLevel + " (banked " + banked + " XP)";
-  await c.update({
-   level: newLevel,
-   experience: banked,
-   hp: Math.min(c.hp + Math.ceil(10 * mult) * gained, c.max_hp + Math.ceil(10 * mult) * gained),
-   stamina: Math.min(c.stamina + 4 * gained, c.max_stamina + 4 * gained),
-   advancement_history: history.concat(Array.from({ length: gained }, (_, i) => ({ day: resolvedDay, kind: "level", label: i === gained - 1 ? label : "Level " + (c.level + i) + " -> " + (c.level + i + 1), transaction_key: "level-" + (c.level + i + 1) }))),
-  });
-
-  const after = await game.files("Character").get(character);
-  // Ultimate slots: min(4, floor(level / 5)) on the sheet, so a new slot opens at 5, 10, 15 and 20 only.
-  const ults = [5, 10, 15, 20].filter((l) => l <= newLevel && l > newLevel - gained);
-  const ultimate_reminder = ults.length ? "Level " + ults.join(" and ") + " grants one Ultimate Technique at the maximum possible Technique level." : null;
-  return cardOf(game, c, after, { oldMaxHp, oldMaxSt, ultimate_reminder });
- },
- // The card: a letter of rank as it opens (the name, "reaches level", the level in its laurel) and when Done stamps it; after the
- // first press a one-line head. Under it the three budgets, the receipts of the presses (one line each), and one step at a time
- // (STEP): its rows, the one primary button (the step's own spend, else Next, else Done), then Back, Next and Done.
- // The card explains nothing: names, costs, what is left and buttons. Only a thing being bought (a new Skill, a Proficiency
- // group) has a description, its one line. A row that cannot be raised is one grey line: its cause, or the level that opens it.
- card(result) {
-  const k = result.card;
-  if (!k) return null;
-  const who = result.character, letter = (c, st) => kRank(who, result.fresh ? "starts at level" : "reaches level", String(result.level), c, st);
-  if (result.done) return kCard(letter(null, result.fresh ? "Ready" : "Promoted"), [kNote("Done", result.done)]);
-  const steps = stepsOf(result), at = atOf(result), i = steps.indexOf(at), next = steps[i + 1], open = openOf(result), u = result.upgrades || {}, n = result.n || 0;
-  const btn = (props, press) => ({ type: "Button", props, on: { press } });
-  const row = (c) => ({ type: "Actions", props: { align: "stretch" }, children: c.filter(Boolean) });
-  const line = (t) => kT(t, INK, "text-sm"), dim = (...t) => kT(t.filter(Boolean).join(" · "), GREY, "text-sm");
-  // A heading: brass capitals over a hairline (a step), or grey capitals (a part of a step), with a grey note at its end.
-  const head = (t, x, part) => kS({ direction: "horizontal", justify: "between", align: "center", className: part ? "" : "border-b border-amber-400/50 pb-1" }, [kT(t, part ? GREY : BRASS, "text-xs font-bold tracking-widest uppercase"), x ? kT(x, GREY, "text-xs") : null]);
-  const cell = (l, v, x) => kS({ gap: "none", align: "center", className: "flex-1 text-center" + (x ? " border-l border-amber-400/50" : "") }, [kT(l, GREY, "text-xs"), kT(String(v), INK, "text-xl font-serif font-bold")]);
-  const st = (path) => ({ $state: path }), sum = (values) => ({ $computed: "sum", args: { values } }), cmp = (a, op, b) => ({ $computed: "compare", args: { a, op, b } });
-  const picks = {}, up = { s: (u.skills || []).map(() => 0), t: (u.techs || []).map(() => 0) };
-  for (const a of ATTRS) picks[a] = 0;
-  const raised = result.spent.concat(result.packaged ? [] : result.ranked || []), bought = result.bought || [];
-  const kids = [
-   result.step ? null : { type: "Changes", props: { items: [
-    { label: "Max Health", from: k.hp[0], to: k.hp[1], icon: "heart" },
-    { label: "Max Stamina", from: k.stamina[0], to: k.stamina[1], icon: "zap" },
-   ] } },
-   kS({ direction: "horizontal", gap: "none" }, [cell("Attribute points", k.left), cell("Skill points", k.sp, 1), cell("Technique points", k.tp, 1)]),
-   result.notice ? line(result.notice) : null,
-   result.packaged ? line("Package applied: " + result.packaged) : null,
-   raised.length ? line("Raised " + raised.join(", ")) : null,
-   bought.length ? line("Learned " + bought.join(", ")) : null,
-   result.ultimate_reminder ? kT("Ultimate Technique unlocked", BRASS, "font-serif font-bold") : null,
-   i < 1 && !result.packaged && (k.left > 0 || k.sp > 0 || k.tp > 0) ? row([btn({ label: "Recommended package", variant: "choice", icon: "sparkles" },
-    { action: "package", confirm: { title: "Apply the recommended package to " + who + "?", message: "Attributes keep their proportions; existing Skills and Techniques are raised. New Skills and Techniques stay with the GM." } })]) : null,
-   at ? head(STEP[at], steps.length > 1 ? "Step " + (i + 1) + " of " + steps.length : null) : null,
-  ];
-  // The step's own spend: its picks stay in the card's state until this one press, which asks once.
-  let spend = null;
-  if (at === "a" && open.a) {
-   const total = sum(ATTRS.map((a) => st("/picks/" + a))), params = { n };
-   for (const a of ATTRS) params[a] = st("/picks/" + a);
-   kids.push(...ATTRS.map((a) => ({ type: "Stepper", props: { label: LABEL[a] + " " + k.attrs[a], value: st("/picks/" + a), min: 0, max: Math.max(0, Math.min(k.left, k.cap - k.attrs[a])) } })));
-   spend = btn({ label: "Raise attributes", variant: "default", icon: "plus", disabled: { $computed: "or", args: { none: cmp(total, "lt", 1), over: cmp(total, "gt", k.left) } }, reason: "Spend 1 to " + k.left + " points (cap " + k.cap + ")" },
-    { action: "raise", params, confirm: { title: "Raise " + who + "'s attributes?", message: "Points can't be taken back." }, onSuccess: { set: { "/picks": picks } } });
-  }
-  if (at === "r") {
-   const sk = u.skills || [], te = u.techs || [], sp = (j) => "/up/s/" + j, tq = (j) => "/up/t/" + j, on = (path) => ({ $cond: { $state: path, eq: 1 }, $then: true, $else: false });
-   // Raisable rows first, then a grey line for each that cannot (the level that opens it, or its cause). A row keeps its place j.
-   const first = (rows, draw) => rows.map((x, j) => [x.max > 0 ? 0 : 1, j, draw(x, j)]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((x) => x[2]);
-   // A Skill rank is a row to tap (picked or not); a Technique takes any number of steps of Core Power.
-   if (sk.length) kids.push(head("Skill ranks", null, 1), ...first(sk, (x, j) => x.max > 0
-    ? row([btn({ label: x.name + ": rank " + x.rank + " → " + (x.rank + 1), meta: x.cost + " SP", variant: "choice", icon: "plus", selected: on(sp(j)) }, { action: "setState", params: { statePath: sp(j), value: { $cond: { $state: sp(j), eq: 1 }, $then: 0, $else: 1 } } })])
-    : x.at ? dim(x.name, "rank " + (x.rank + 1) + " at level " + x.at) : dim(x.name, "rank " + x.rank, x.off)));
-   if (te.length) kids.push(head("Technique power", "1 TP each", 1), ...first(te, (x, j) => x.max > 0
-    ? { type: "Stepper", props: { label: x.name + " · Core Power " + x.cp, value: st(tq(j)), min: 0, max: x.max } }
-    : x.at ? dim(x.name, "Core Power " + (x.cp + 1) + " at level " + x.at) : dim(x.name, "Core Power " + x.cp, x.off)));
-   // Extras and Limits are changed on the move's own build card.
-   if (te.length) kids.push({ type: "Collapsible", props: { title: "Rework a Technique", defaultOpen: false }, children: [row(te.map((x) => btn({ label: "Rework " + x.name, variant: "choice", icon: "wand" }, { action: "rework", params: { name: x.name } })))] });
-   if (open.r) spend = btn({ label: "Raise Skills and Techniques", variant: "default", icon: "plus", reason: "Pick 1 or more, within " + k.sp + " SP and " + k.tp + " TP",
-    disabled: { $computed: "or", args: { none: cmp(sum(sk.map((x, j) => st(sp(j))).concat(te.map((x, j) => st(tq(j))), [0])), "lt", 1), sp: cmp(sum(sk.map((x, j) => ({ $math: "multiply", a: x.cost, b: st(sp(j)) })).concat([0])), "gt", k.sp), tp: cmp(sum(te.map((x, j) => st(tq(j))).concat([0])), "gt", k.tp) } } },
-    { action: "up", params: { s: st("/up/s"), t: st("/up/t"), n }, confirm: { title: "Raise " + who + "'s Skills and Techniques?", message: "Points can't be taken back." }, onSuccess: { set: { "/up": up } } });
-  }
-  // New Skills: a name, its one line and a cost each, so the player sees what they buy. The first 4 show, 4 more in a fold;
-  // the full list, and the Flaws, are on the Spend Points card.
-  const ns = result.newskills || {}, offers = k.sp > 0 ? (ns.offers || []).filter((o) => o.cost <= k.sp) : [], prof = offers.find((o) => o.slug === "proficiency");
-  // Proficiency asks "in what": its row opens one row a free challenge group (pick), while it can be paid for.
-  const pick = at === "n" && ns.pick && prof && (ns.groups || []).length > 0;
-  if (at === "n" && offers.length) {
-   const rec = recommendSkills(offers, k.sp), shown = pick ? [] : offers.slice(0, 8), back = "Skill points can't be taken back.";
-   const buy = (list, label) => ({ action: "buy", params: { slugs: list.map((o) => o.slug), n }, confirm: { title: label + "?", message: list.filter((o) => o.about && !shown.includes(o)).map((o) => o.name + ": " + o.about + " ").join("") + back } });
-   const one = (o) => btn({ label: o.name, variant: "choice", icon: "book", description: o.about, meta: o.cost + " SP", disabled: Boolean(o.off), reason: o.off || undefined }, o.slug === "proficiency" ? { action: "group", params: { open: true } } : buy([o], "Learn " + o.name));
-   if (rec.length) kids.push(row([btn({ label: "Recommended: " + rec.map((o) => o.name).join(", "), variant: "choice", icon: "sparkles", meta: rec.reduce((a, o) => a + o.cost, 0) + " SP" }, buy(rec, "Learn " + rec.map((o) => o.name).join(", ")))]));
-   if (pick) kids.push(head("Proficiency in what?", null, 1), row(ns.groups.map((g) => btn({ label: "Add Proficiency in " + g, variant: "choice", icon: "book", description: "+2 to " + g + " checks.", meta: prof.cost + " SP" },
-    { action: "buy", params: { slugs: ["proficiency"], group: g, n }, confirm: { title: "Learn Proficiency in " + g + "?", message: back } }))));
-   else kids.push(row(shown.slice(0, 4).map(one)), shown.length > 4 ? { type: "Collapsible", props: { title: (shown.length - 4) + " more Skills", defaultOpen: false }, children: [row(shown.slice(4).map(one))] } : null);
-  }
-  if (!next) kids.push(row([btn({ label: "See all Skills and Flaws", variant: "secondary", icon: "book", turn: "Show me all Skills and Flaws." }, { action: "all_skills", params: {} })]));
-  // The foot. Done closes the card from every step: points left stay banked, the GM goes on with the story.
-  const done = (variant) => btn({ label: "Done", variant, icon: "check", turn: "I'm done with the level-up." }, { action: "done", params: {} });
-  const go = (to, label, variant, icon) => btn({ label, variant, icon }, to ? { action: "go", params: { to } } : { action: "group", params: { open: false } });
-  const nav = [pick ? go(null, "Back", "outline") : i > 0 ? go(steps[i - 1], "Back", "outline") : null, spend && next ? go(next, "Next", "secondary", "arrow") : null, spend || next ? done("secondary") : null];
-  kids.push(row([spend || (next ? go(next, "Next: " + STEP[next], "default", "arrow") : done("default"))]), nav.some(Boolean) ? row(nav) : null);
-  return { root: kCard(result.step ? kT(who + " · level " + result.level, INK, "text-lg font-serif font-bold") : letter("Banked " + result.banked_xp + " / " + result.next_threshold + " XP"), kids.filter(Boolean)), state: { picks, up } }; // no undefined, null or false child reaches Craft
- },
- actions: {
-  buy: {
-   input: { slugs: { type: "array", items: { type: "string" }, minItems: 1, maxItems: 4, description: "The Skills to learn, by slug." }, group: { type: "string", optional: true, description: "Proficiency's challenge group." }, n: { type: "integer", optional: true } },
-   async run({ slugs, group, n }, { game, result }) {
-    shut(result);
-    if (late(result, n)) return result;
-    const c = await game.files("Character").get(result.id);
-    if (!c) throw new Error(result.character + " is gone.");
-    if (stale(result, c)) return fresh(game, result, c);
-    const owned = blockedOf(c), P = await pool(game);
-    if (slugs.includes("proficiency") && !freeGroups(c).includes(group)) throw new Error("Pick a challenge group for Proficiency" + (group ? ": " + group + " has a row already." : ".") + " Nothing was learned.");
-    let left = (ptsOf(c).skill.budget || 0) - (ptsOf(c).skill.spent || 0);
-    const add = [];
-    for (const slug of slugs) {
-     const o = skillOffers(P, owned.concat(add.map((p) => p[0])), left, seasonOf(c.level), mainOf(c.attributes), "", {}, fitOf(c)).find((x) => x.slug === slug);
-     if (!o) throw new Error((P.find((p) => p[0] === slug) || [, , slug])[2] + " can't be learned now (owned, too costly, a later Season, a missing Skill or crew role).");
-     const no = pairOff(slug, heldOf(c).concat(add.map((p) => "s." + p[0])));
-     if (no) throw new Error(o.name + " can't be learned: " + no + " Nothing was learned.");
-     add.push(P.find((p) => p[0] === slug));
-     left -= o.cost;
-    }
-    await c.update({ skills: (c.skills || []).concat(add.map((p) => ({ rank: 1, skill: { slug: p[0], referenceId: p[1], fileTypeSlug: "valor-skill" }, ...(p[0] === "proficiency" ? { specialization: group } : {}) }))) });
-    const after = await game.files("Character").get(result.id);
-    const sp = after && typeof ptsOf(after).skill.spent === "number" ? (ptsOf(after).skill.budget || 0) - ptsOf(after).skill.spent : left;
-    const now = after ? sheetOf(result, after) : {};
-    return { ...result, n: (result.n || 0) + 1, step: "n", notice: null, bought: (result.bought || []).concat(add.map((p) => p[2] + (p[0] === "proficiency" ? " in " + group : ""))), ...now, card: { ...(now.card || result.card), sp },
-     upgrades: after ? await upgradesOf(game, after) : result.upgrades, newskills: after ? await offersOf(game, after, P) : result.newskills };
-   },
-  },
-  // Proficiency's group pick opens and closes.
-  group: {
-   input: { open: { type: "boolean" } },
-   async run({ open }, { result }) { shut(result); return { ...result, step: "n", newskills: { ...result.newskills, pick: open } }; },
-  },
-  // Back and Next: the step the card shows.
-  go: {
-   input: { to: { type: "string" } },
-   async run({ to }, { result }) { shut(result); return { ...result, notice: null, step: Object.keys(STEP).includes(to) ? to : result.step || "n" }; },
-  },
-  package: {
-   input: {},
-   async run(_, { game, result }) {
-    shut(result);
-    if (result.packaged) throw new Error("The package is already applied.");
-    const spent = await packageOf(game, result);
-    await fill(game, spent);
-    const after = await game.files("Character").get(result.id), r = after ? { ...spent, ...sheetOf(spent, after) } : spent;
-    return r.packaged ? adv(r) : r;
-   },
-  },
-  done: {
-   input: {},
-   startsTurn: true,
-   async run(_, { game, result }) {
-    shut(result);
-    const c = await game.files("Character").get(result.id), p = c ? ptsOf(c) : null, k = result.card;
-    const left = (p ? p.attribute.remaining : k.left) + " attribute, " + (p ? p.skill.remaining : k.sp) + " Skill and " + (p ? p.technique.remaining : k.tp) + " Technique points";
-    return { ...result, ...(c ? sheetOf(result, c) : {}), done: "Points left stay banked: " + left + ".", gm: result.character + (result.fresh ? " has spent their starting points. " + left + " stay banked for later. Confirm in one line, then run Do First." : " is done with the level-up. " + left + " stay banked for later. Confirm in one line, then go on with the story from where it paused.") };
-   },
-  },
-  all_skills: {
-   input: {},
-   startsTurn: true,
-   async run(_, { result }) {
-    shut(result);
-    return { ...result, gm: "Run Spend Points with character " + result.character + ": its card lists every Skill and Flaw. Say in one line that the card is ready. Write no story." };
-   },
-  },
-  rework: {
-   input: { name: { type: "string" } },
-   startsTurn: true,
-   async run({ name }, { result }) {
-    shut(result);
-    return { ...result, gm: "Run Build Technique with character " + result.character + " and change \"" + name + "\": its card changes the move's Extras and Limits. Write no story." };
-   },
-  },
-  // Raise what you have: the picked Skill ranks and Technique power, in one save.
-  up: {
-   input: { s: { type: "array", optional: true, description: "Ranks to add, one number a Skill row of the card." }, t: { type: "array", optional: true, description: "Core Power to add, one number a Technique row of the card." }, n: { type: "integer", optional: true } },
-   async run({ s, t, n }, { game, result }) {
-    shut(result);
-    if (late(result, n)) return result;
-    const c = await game.files("Character").get(result.id);
-    if (!c) throw new Error(result.character + " is gone.");
-    if (stale(result, c)) return fresh(game, result, c);
-    const all = await upgradesOf(game, c), old = result.upgrades || {}, p = ptsOf(c);
-    // A pick is a row of the card, by its place, and how many steps. The row is found again on the sheet by its id.
-    const picked = (rows, now, by) => (rows || []).map((x, j) => ({ x, u: now.find((y) => y.id === x.id), by: Math.max(0, Math.floor(Number((by || [])[j]) || 0)) })).filter((q) => q.by > 0);
-    const S = picked(old.skills, all.skills, s), T = picked(old.techs, all.techs, t);
-    if (!S.length && !T.length) throw new Error("Pick at least 1 rank or 1 Core Power.");
-    for (const q of S.concat(T)) {
-     if (!q.u) throw new Error(q.x.name + " can't be raised.");
-     if (q.by > q.u.max) throw new Error(q.u.off || q.u.name + " can go up " + q.u.max + " now.");
-    }
-    const spLeft = (p.skill.remaining || 0) - S.reduce((a, q) => a + q.by * q.u.cost, 0), tpLeft = (p.technique.remaining || 0) - T.reduce((a, q) => a + q.by, 0);
-    if (spLeft < 0 || tpLeft < 0) throw new Error(short(spLeft, tpLeft));
-    const was = { skills: c.skills || [], techniques: c.techniques || [] }, now = { skills: was.skills, techniques: was.techniques };
-    for (const q of S) {
-     const hit = (k) => k && k.skill && (k.skill.slug || k.skill.referenceId) + "|" + (k.specialization || "") === q.u.id;
-     if (q.u.ref && !now.skills.some(hit)) { now.skills = now.skills.concat([{ skill: q.u.ref, rank: q.by, specialization: q.u.id.slice(q.u.id.indexOf("|") + 1) }]); continue; }
-     if (!now.skills.some(hit)) throw new Error("Not on their sheet.");
-     now.skills = now.skills.map((r) => (hit(r) ? { ...r, rank: (r.rank || 1) + q.by } : r));
-    }
-    for (const q of T) {
-     const tf = (c.technique_files || []).find((f) => f && f.T && f.T.key === q.u.id && f.q && f.q.grant_source === "learned"), ref = tf && tf.q.technique;
-     const hit = (r) => r && r.technique && ref && (r.technique.referenceId && ref.referenceId ? r.technique.referenceId === ref.referenceId : (r.technique.slug || r.technique) === (ref.slug || ref));
-     if (!now.techniques.some(hit)) throw new Error("Not on their sheet.");
-     now.techniques = now.techniques.map((r) => (hit(r) ? { ...r, core_power: (r.core_power || 1) + q.by } : r));
-    }
-    await c.update(now);
-    const after = await game.files("Character").get(result.id);
-    // The sheet has the last word: short after the save, the press is refused (a throw saves nothing).
-    if (ptsOf(after).skill.remaining < 0 || ptsOf(after).technique.remaining < 0) throw new Error(short(ptsOf(after).skill.remaining, ptsOf(after).technique.remaining));
-    return adv({ ...result, notice: null, ranked: (result.ranked || []).concat(S.map((q) => q.u.name + " " + (q.u.rank + q.by)), T.map((q) => q.u.name + " Core Power " + (q.u.cp + q.by))),
-     ...sheetOf(result, after), upgrades: await upgradesOf(game, after) });
-   },
-  },
-  raise: {
-   input: {
-    guts: { type: "integer", minimum: 0, maximum: 27, optional: true },
-    mind: { type: "integer", minimum: 0, maximum: 27, optional: true },
-    spirit: { type: "integer", minimum: 0, maximum: 27, optional: true },
-    agility: { type: "integer", minimum: 0, maximum: 27, optional: true },
-    strength: { type: "integer", minimum: 0, maximum: 27, optional: true },
-    n: { type: "integer", optional: true },
-   },
-   async run(picks, { game, result }) {
-    shut(result);
-    if (late(result, picks.n)) return result;
-    const c = await game.files("Character").get(result.id);
-    if (!c) throw new Error(result.character + " is gone.");
-    if (stale(result, c)) return fresh(game, result, c);
-    const add = {};
-    let sum = 0;
-    for (const a of ATTRS) { add[a] = picks[a] || 0; sum += add[a]; }
-    if (sum < 1) throw new Error("Pick at least 1 point.");
-    if (sum > ptsOf(c).attribute.remaining) throw new Error(c.$name + " has " + ptsOf(c).attribute.remaining + " attribute points left.");
-    const attrs = { ...c.attributes };
-    const raised = [];
-    for (const a of ATTRS) {
-     if (!add[a]) continue;
-     const to = (attrs[a] || 0) + add[a];
-     if (to > ptsOf(c).attribute.cap) throw new Error(LABEL[a] + " can go up to " + ptsOf(c).attribute.cap + ".");
-     attrs[a] = to;
-     raised.push(LABEL[a] + " " + to);
-    }
-    await c.update({ attributes: attrs });
-    await fill(game, result);
-    const after = await game.files("Character").get(result.id);
-    return adv({ ...result, notice: null, spent: result.spent.concat(raised), ...sheetOf(result, after) });
-   },
-  },
- },
-});

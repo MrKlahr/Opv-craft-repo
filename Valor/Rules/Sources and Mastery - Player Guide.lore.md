@@ -57,6 +57,7 @@ There are two ways up the ladder, and only one of them reaches the top.
 
 - **Downtime training** raises a Source to **Tier 2, at most**, and only through a played-out training scene. Weeks of drills can make you competent; they cannot make you awakened.
 - **Milestones** take you to Tiers 3–5. The story has to earn it: a defining victory, a survived crisis, a rival matched. When the GM offers Advance Source Mastery, your tier rises and the new Trait is announced — then you get to build a Technique around it.
+- **A canon event can be the milestone.** When Luffy's fight with Rob Lucci happens, his Gomu Gomu mastery rises to Tier 3 and Gear Second opens; Gear Fourth and Gear Fifth open the same way. The moves an event teaches someone who sails with you wait on their level-up card, under *From the story*: learn them or leave them.
 
 Each Kit's `mastery_milestones` say exactly what each tier earns. "Move in a way the ground can't account for" is a Geppou-shaped promise; you claim it by doing it in play, not by paying for it.
 

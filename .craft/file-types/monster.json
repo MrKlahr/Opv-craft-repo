@@ -4,7 +4,7 @@
   "name": "Monster",
   "contentType": "json",
   "designation": null,
-  "schemaHash": "0c036139-5281-2ecf-c5e5-14e77799acb6",
+  "schemaHash": "79ad6e5e-0650-f378-6ac9-2cc7a360fdbd",
   "schema": {
     "type": "object",
     "required": [
@@ -173,6 +173,17 @@
         "type": "string",
         "title": "Encounter use",
         "description": ""
+      },
+      "gender": {
+        "enum": [
+          "Male",
+          "Female",
+          "Any"
+        ],
+        "type": "string",
+        "title": "Gender",
+        "default": "Any",
+        "description": "Any: a mixed group, an animal or not known."
       },
       "max_hp": {
         "type": "number",
@@ -2703,6 +2714,30 @@
         },
         "children": []
       },
+      "gender-select": {
+        "type": "Select",
+        "props": {
+          "label": "Gender",
+          "value": {
+            "$state": "/gender"
+          },
+          "options": [
+            {
+              "label": "Male",
+              "value": "Male"
+            },
+            {
+              "label": "Female",
+              "value": "Female"
+            },
+            {
+              "label": "Any",
+              "value": "Any"
+            }
+          ]
+        },
+        "children": []
+      },
       "hero-lv-label": {
         "type": "Text",
         "props": {
@@ -4190,7 +4225,8 @@
           "level",
           "default-count",
           "npc-type",
-          "threat"
+          "threat",
+          "gender-select"
         ]
       },
       "build-defaults-wrap": {

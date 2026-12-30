@@ -4,7 +4,7 @@
   "name": "NPC",
   "contentType": "json",
   "designation": "character",
-  "schemaHash": "43050911-06f6-69e7-c04c-32255bc57d48",
+  "schemaHash": "e64eab9b-4036-9379-e508-970b4733bea1",
   "schema": {
     "type": "object",
     "required": [
@@ -108,6 +108,16 @@
         "default": 0,
         "minimum": 0,
         "description": "Beri. Canon figure at campaign start. 0 means unwanted, not unknown."
+      },
+      "gender": {
+        "enum": [
+          "Male",
+          "Female",
+          "Any"
+        ],
+        "type": "string",
+        "title": "Gender",
+        "description": "Any: a mixed group, an animal or not known."
       },
       "aliases": {
         "type": "array",
@@ -844,6 +854,7 @@
         "children": [
           "who-card-gl",
           "description-text",
+          "id-row-gender",
           "speech-l",
           "speech-text"
         ]
@@ -1314,6 +1325,27 @@
           "ties-card-gl-text"
         ]
       },
+      "id-row-gender": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap w-full min-w-0",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/gender"
+            }
+          ]
+        },
+        "children": [
+          "id-row-gender-l",
+          "id-row-gender-d",
+          "id-row-gender-v"
+        ]
+      },
       "rel-edit-hint": {
         "type": "Text",
         "props": {
@@ -1465,6 +1497,39 @@
         "visible": {
           "not": true,
           "$item": "person"
+        },
+        "children": []
+      },
+      "id-row-gender-d": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d327de88-6b29-4ca8-8f0b-04f08ae18e4d",
+          "className": "flex-1 min-w-4 h-0.5",
+          "direction": "vertical",
+          "bgImageFit": "tile-x"
+        },
+        "children": []
+      },
+      "id-row-gender-l": {
+        "type": "Text",
+        "props": {
+          "text": "Gender",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "id-row-gender-v": {
+        "type": "Text",
+        "props": {
+          "text": {
+            "$state": "/gender"
+          },
+          "color": "#f1e6cf",
+          "variant": "body",
+          "className": "shrink-0 max-w-[70%] text-right text-sm font-semibold"
         },
         "children": []
       },

@@ -4,7 +4,7 @@
   "name": "Character",
   "contentType": "json",
   "designation": "character",
-  "schemaHash": "81d8191a-a5dd-ad5b-7b18-bffc4bfadbaa",
+  "schemaHash": "abd0234b-730a-8235-a386-af2ae74221af",
   "schema": {
     "type": "object",
     "required": [
@@ -201,7 +201,8 @@
                       "embarrassed",
                       "wary",
                       "smug",
-                      "Attack"
+                      "Attack",
+                      "signature"
                     ],
                     "type": "string",
                     "title": "Expression"
@@ -27035,6 +27036,11 @@
       "name": "Attack",
       "description": "Serious, Punching, Special Attack, Kicking",
       "instruction": "In battle"
+    },
+    {
+      "name": "signature",
+      "description": "The character's own trademark look.",
+      "instruction": "Only at the moment their manner names."
     }
   ]
 }

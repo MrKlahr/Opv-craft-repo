@@ -283,6 +283,19 @@ export default defineScript({
     const fightId = close?.id || trackedFight;
     const waiting = (close?.lost || close?.enemies?.length) &&
       ((enemies?.length && (close.lost || !challenge)) || (!challenge && (unit === "incident" || (!unit && minimum_xp))));
+    // An empty call (turn 098824c8: sent eleven times) finishes the open award, else pays the oldest episode still owed: the call Plan
+    // Season kept. An episode paid by hand without its key gets that key, so it is never owed again.
+    const empty = [label, enemies, challenge, unit, extra_conditions, clean, roleplay, skipped, minimum_xp, who, party_level, party_size, day, transaction_key, dream_step].every((x) => x == null || x === false);
+    const byHand = !transaction_key && unit && /^episode (\d+)\b/i.exec(label || "");
+    if (empty && saved) transaction_key = saved[0];
+    else if (byHand || (empty && !close)) {
+      const marks = ((await memoFile(game, false)) || {}).marks || {}, owed = marks["Episode settlement"], me = scene.people.find((p) => p.isPlayer);
+      if (owed?.calls && owed.arc === marks.Season?.arc) {
+        const sheet = empty && me?.file && await game.files("Character").get(me.file), paid = [...recent.map((a) => a.text), ...((sheet && sheet.advancement_history) || []).map((h) => h.transaction_key)];
+        const call = Object.entries(owed.calls).sort((x, y) => x[0] - y[0]).filter(([n]) => empty || n === byHand[1]).map(([, c]) => /^Run Award XP with unit (\S+), label (.+) and transaction_key (\S+)\.$/.exec(c)).find((m) => m && (!empty || !paid.includes(keyOf(m[3]))));
+        if (call) { transaction_key = keyOf(call[3]); if (empty) [, unit, label] = call; }
+      }
+    }
     const sameFight = fightId && (transaction_key === keyOf(fightId + "-close") || waiting) ? String(fightId).slice(0, 40) : null;
     // Fight saves the lost close before calling us. Only Fight can settle it. A stray manual
     // award must not give full XP or take the receipt before the crew gets its share.

@@ -1,5 +1,5 @@
 // $craft {"referenceId":"01a1e342-31a5-7154-a049-c90d8c610b5a","metadata":{"script":{"version":2},"schemaVersionId":"file-designation-metadata:v14"}}
-const ab="length",ac="filter",ad="includes",af="operationAvailability",ag="resolved",ah="character",aj="$name",ak="referenceId",al="technique",am="primaryFaction",ao="change",ap="push",aq="faction",ar="diverged",au="slice",av="$referenceId",aw="location",ax="specialization",ay="stringify",az="status",aA="core_power",aB="ultimate_slot",aC="techniques",aD="joins_faction",aE="some",aF="replace",aG="update",aH="start_day",aI="startsWith",aJ="people",aK="entries",aL="goes_to",aM="concat",aN="number",aO="equipped",aP="flatMap",aQ="toLowerCase",aR="available",aS="accessories",aT="threat_rank",aU="cannot_be_there",aV="name",aW="last_fired_day",aX=". Run Do First for the exact update().",aY="attributes",aZ="indexOf",a$="text",a_="scheduled",a0="active",a1="delete",a2="inventory",a3="test",a4="findIndex",a5="next_occurrence",a6="list",a7="Calendar",a8="captured",a9="max_stamina",bb="stamina",bc="reduce",bd="string",bf="fileTypeSlug",bg="factionTies",bh="advancement_history",bi="level",bj="spend: ",bk="slug",bl="values",bm="trackers",bo="headline",bp="join",bq="find",br="chg: ",bu="grows",bv="sources",bw="npc_type",bx="paradise",by="master",bz="skills",bA=": ",bB="quantity",bC="Story moves",bD="Last world update turn",bE="dead",bF="forEach",bG="uncertain",bH="result",bI="Dangers",bJ="soldier",bK="skill",bL="item",bM="Canon day ",bN="place",bO="remembered",bP="$slug",bQ=".",bR="fields",bS="disbanded",bT=", ",bU="offhand",bV="split",bW="isArray",bX="items",bY="event",bZ="relationships",b$="Next canon event",b_="rank",b0=" ",b1="size",b2="Not established",b3="world_changes_applied",b4="source",b5="weapon",b6="moves",b7="resource_devil_fruits",b8="label",b9="records",cb="Player faction",cc="keys",cd="faction_stance",cf="upgrade_cost",cg="open",ch="faction_falls",ci="cactus-island",cj="marks",ck=" at ",cl="Day ",cm=" (",co="wait: ",cp="replaces",cq="maximum_core_power",cr="flunky",cu="summon",cv="causes",cw="Sail voyage",cx="situation",cy="Items moved",cz="|",cA="remembered_older",cB="file",cC="Event",cD=")",cE="grand line",cF=" → ",cG="not_formed",cH="eats_fruit",cI="obligation",cJ="gains_item",cK="off: ",cL="mem: ",cM="currentState",cN="travel",cO="Quest log",cP="island",cQ="new world",cR="east-blue",cS="updates",cT="Where now",cU="played",cV="conflicts",cW="person",cX="Character",cY="current",cZ="history",c$="scale",c_="due",c0="until",c1="threat_level",c2="edition",c3="Canon day",c4="GM only. ",c5="refused",c6="-",c7="start",c8="Location",c9="Deckhand",db="game",dc="instead",dd="defeated",df="threatLevel",dg="bond",dh="faction_status",di="changed",dj=" is now ",dk="civilian",dl="go: ",dm="days_remaining",dp="isPlayer",dq="is dead",dr="Dormant",du="ended_by",dv="source_mastery",dw="other_faction",dx="equip",dy="flaw_files",dz="max_health"
+const ab="length",ac="filter",ad="includes",af="operationAvailability",ag="resolved",ah="$name",aj="character",ak="referenceId",al="technique",am="primaryFaction",ao="change",ap="push",aq="faction",ar="diverged",au="slice",av="$referenceId",aw="location",ax="specialization",ay="stringify",az="status",aA="core_power",aB="ultimate_slot",aC="techniques",aD="joins_faction",aE="some",aF="replace",aG="update",aH="start_day",aI="startsWith",aJ="people",aK="entries",aL="goes_to",aM="concat",aN="number",aO="equipped",aP="flatMap",aQ="toLowerCase",aR="available",aS="accessories",aT="threat_rank",aU="cannot_be_there",aV="name",aW="last_fired_day",aX=". Run Do First for the exact update().",aY="attributes",aZ="indexOf",a$="text",a_="scheduled",a0="active",a1="delete",a2="inventory",a3="test",a4="findIndex",a5="next_occurrence",a6="list",a7="Calendar",a8="captured",a9="max_stamina",bb="stamina",bc="reduce",bd="string",bf="fileTypeSlug",bg="factionTies",bh="advancement_history",bi="level",bj="spend: ",bk="slug",bl="values",bm="trackers",bo="headline",bp="join",bq="find",br="chg: ",bu="grows",bv="sources",bw="npc_type",bx="paradise",by="master",bz="skills",bA=": ",bB="quantity",bC="Story moves",bD="Last world update turn",bE="dead",bF="forEach",bG="uncertain",bH="result",bI="Dangers",bJ="soldier",bK="skill",bL="item",bM="Canon day ",bN="place",bO="remembered",bP="$slug",bQ=".",bR="fields",bS="disbanded",bT=", ",bU="offhand",bV="split",bW="isArray",bX="items",bY="event",bZ="relationships",b$="Next canon event",b_="rank",b0=" ",b1="size",b2="Not established",b3="world_changes_applied",b4="source",b5="weapon",b6="moves",b7="resource_devil_fruits",b8="label",b9="records",cb="Player faction",cc="keys",cd="faction_stance",cf="upgrade_cost",cg="open",ch="faction_falls",ci="cactus-island",cj="marks",ck=" at ",cl="Day ",cm=" (",co="wait: ",cp="replaces",cq="maximum_core_power",cr="flunky",cu="summon",cv="causes",cw="Sail voyage",cx="situation",cy="Items moved",cz="|",cA="remembered_older",cB="file",cC="Event",cD=")",cE="grand line",cF=" → ",cG="not_formed",cH="eats_fruit",cI="obligation",cJ="gains_item",cK="off: ",cL="mem: ",cM="currentState",cN="travel",cO="Quest log",cP="island",cQ="new world",cR="east-blue",cS="updates",cT="Where now",cU="played",cV="conflicts",cW="person",cX="Character",cY="current",cZ="history",c$="scale",c_="due",c0="until",c1="threat_level",c2="edition",c3="Canon day",c4="GM only. ",c5="refused",c6="-",c7="start",c8="Location",c9="Deckhand",db="game",dc="instead",dd="defeated",df="threatLevel",dg="bond",dh="faction_status",di="changed",dj=" is now ",dk="civilian",dl="go: ",dm="days_remaining",dp="isPlayer",dq="is dead",dr="Dormant",du="ended_by",dv="source_mastery",dw="other_faction",dx="equip",dy="flaw_files",dz="max_health"
 const e=String,t=Number,n=Math.max,a=Math.min,s=e=>new Set(e)
 let i,r={},o=[]
 function l(t){let n=2166136261
@@ -108,20 +108,20 @@ const je=_e[bq](e=>"On Ship"===e[aV]),qe=je?.[bR][bq](e=>b9===e.kind&&"Current S
 if(!H&&D){const e=Ce[ad](cQ),t=e||Ce[ad](cE)||Ce[ad](bx),n=(e,t,n)=>new Error("The crew is in "+Oe+bA+e+' is behind them. Run Next Canon Event again with saga: "'+t+'", then once with saga: "'+n+'", left: true.')
 if(cR===D&&t)throw n("the East Blue saga",bx,cR)
 if(_[ad](D)&&e)throw n(D,"fish-man-island",D)}if(!D&&z){let e=1e9
-for(const t of y)for(const n of r[t]||[])Se($e(z),n)&&Math.abs(n[1]-p)<e&&(e=Math.abs(n[1]-p),D=t)}const Me=_e[bq](e=>b$===e[aV]),Ne=(e,t=a6)=>Me?.[bR][bq](n=>n.kind===t&&n[b8]===e),Ie=t=>(t?.[bX]||[]).map(t=>e(t[a$]||"")),Te=Ie(Ne(a7)),De=e=>Te[ac](t=>t[aI](e))[aP](t=>t[au](e[ab])[bV](cz))[ac](Boolean),Ae=s(De(br)),Ee=e=>(e?.world_changes||[])[ac](t=>t&&!i.recruitments?.[aE](([,n,a,s,,i])=>e[aH]<=n&&(ch===t[ao]&&i===a+"-pirates"&&t[aq]?.[bk]===i&&e[aH]===n||t[ah]?.[bk]===a&&(aD===t[ao]&&t[aq]?.[bk]===s||aL===t[ao]&&"crew"===t.to)))),Fe=e=>Ee(e)[ac](t=>ar===lt(e)?Wt[e[aj]]&&bu===t[ao]&&!j[a3](t[ah]?.[bk]):aL!==t[ao]),ze=[],We=t=>![$,""][ad](e(t.outcome||"")[aQ]()[aF](/^\s+|[\s.!?]+$/g,"")),Le=s((Q||[])[ac](e=>e[bY]&&!We(e)).map(e=>e[bY])),Re=[...(Q||[])[ac](e=>e[bY]&&We(e)).map(e=>({name:e[bY],to:ar,result:T(e.outcome,400),updates:e[cS]||[]})),...(V||[]).map(e=>({name:e,to:ag})),...(Z||[]).map(e=>({name:e,to:ar}))]
+for(const t of y)for(const n of r[t]||[])Se($e(z),n)&&Math.abs(n[1]-p)<e&&(e=Math.abs(n[1]-p),D=t)}const Me=_e[bq](e=>b$===e[aV]),Ne=(e,t=a6)=>Me?.[bR][bq](n=>n.kind===t&&n[b8]===e),Ie=t=>(t?.[bX]||[]).map(t=>e(t[a$]||"")),Te=Ie(Ne(a7)),De=e=>Te[ac](t=>t[aI](e))[aP](t=>t[au](e[ab])[bV](cz))[ac](Boolean),Ae=s(De(br)),Ee=e=>(e?.world_changes||[])[ac](t=>t&&!i.recruitments?.[aE](([,n,a,s,,i])=>e[aH]<=n&&(ch===t[ao]&&i===a+"-pirates"&&t[aq]?.[bk]===i&&e[aH]===n||t[aj]?.[bk]===a&&(aD===t[ao]&&t[aq]?.[bk]===s||aL===t[ao]&&"crew"===t.to)))),Fe=e=>Ee(e)[ac](t=>ar===lt(e)?Wt[e[ah]]&&bu===t[ao]&&!j[a3](t[aj]?.[bk]):aL!==t[ao]),ze=[],We=t=>![$,""][ad](e(t.outcome||"")[aQ]()[aF](/^\s+|[\s.!?]+$/g,"")),Le=s((Q||[])[ac](e=>e[bY]&&!We(e)).map(e=>e[bY])),Re=[...(Q||[])[ac](e=>e[bY]&&We(e)).map(e=>({name:e[bY],to:ar,result:T(e.outcome,400),updates:e[cS]||[]})),...(V||[]).map(e=>({name:e,to:ag})),...(Z||[]).map(e=>({name:e,to:ar}))]
 if(!ne){const e=await scripts.otherShips({calendar:JSON[ay]({stay:{island:z,leaving:!(!P&&!H)}})})
 se-=e.looks,ae-=e.saves}const Be=await f(game,cT)||{},Pe=Be[bE]||{},Je=e=>o[a4](t=>t[0]===e),Ue=[],Ge=[],He=[],Ve=s(),Ze=new Map,Ke=[],Qe=new Map,Ye=new Map,Xe=s(),et=s(),tt=async e=>{const t=[...s(e[ac](e=>!Ye.has(e)))]
 if(t[ab]){const e=await game.files("World Event").getMany(t)
 t[bF]((t,n)=>Ye.set(t,e[n]||null))}return e.map(e=>Ye.get(e)||null)},nt=e=>e?.[cv]?.[aE](e=>e[az]&&"intact"!==e[az]),at=[],st=[]
 let it=0
-const rt=e=>game.files("Character").get(e),ot=e=>game.files("Faction").get(e),lt=e=>Ze.get(e[aj])||e[az],ct=async(e,t)=>{await e[aG]({status:ag,last_fired_day:t}),it++,Ze.set(e[aj],ag),Qe.set(e[aj],t),Xe.add(e[aj])},dt=async(e,t)=>Xe[b1]>=16||it>=(Kn?14:21)?(Zn[ap](e[aj]),!1):await vn(e,t,!1,Kn?37:25)&&!await ct(e,t),ut=(e=>e[aJ][ac](e=>e[dp]).map(e=>({name:e[aV],referenceId:C(e[cB]),player:1}))[aM](e[bm][ac](e=>"Party"===e[aV])[aP](e=>e[bR]||[])[ac](e=>b9===e.kind&&cb!==e[b8])[aP](e=>(e[aK]||[]).map(e=>e.ref)[ac](Boolean))))(fe),ft=ut.map(e=>e[aV])[ac](Boolean),ht=ft[aE](e=>j[a3](e)),pt=(e,t)=>{const n=C(e)||C(e?.[cB])
+const rt=e=>game.files("Character").get(e),ot=e=>game.files("Faction").get(e),lt=e=>Ze.get(e[ah])||e[az],ct=async(e,t)=>{await e[aG]({status:ag,last_fired_day:t}),it++,Ze.set(e[ah],ag),Qe.set(e[ah],t),Xe.add(e[ah])},dt=async(e,t)=>Xe[b1]>=16||it>=(Kn?14:21)?(Zn[ap](e[ah]),!1):await vn(e,t,!1,Kn?37:25)&&!await ct(e,t),ut=(e=>e[aJ][ac](e=>e[dp]).map(e=>({name:e[aV],referenceId:C(e[cB]),player:1}))[aM](e[bm][ac](e=>"Party"===e[aV])[aP](e=>e[bR]||[])[ac](e=>b9===e.kind&&cb!==e[b8])[aP](e=>(e[aK]||[]).map(e=>e.ref)[ac](Boolean))))(fe),ft=ut.map(e=>e[aV])[ac](Boolean),ht=ft[aE](e=>j[a3](e)),pt=(e,t)=>{const n=C(e)||C(e?.[cB])
 return n?n===C(t):L(e?.[aV])===t[bk]},mt=fe[bm][aP](e=>/^(Split Party|Guests aboard)$/[a3](e[aV])&&e[bR]||[])[aP](e=>e[aK]||[]).map(e=>e.ref)[ac](Boolean),gt=e=>[...ut,...mt][aE](t=>pt(t,e)),wt=fe[bm][bq](e=>"Party"===e[aV])?.[bR]?.[bq](e=>cb===e[b8])?.[aK]?.[0]?.ref,yt=wt&&!/^straw hat/i[a3](wt[aV])?await ot(C(wt)||C(wt[cB])||wt[aV]):null,vt=yt?.treasury_closed&&!fe[aJ][aE](e=>e[dp]&&e[cB]&&C(e[cB])===C(yt.boss)),bt=e=>yt&&!vt&&e?.[am]&&pt(wt,e[am]),_t=Be[cU]=[...s([...Be[cU]||[],...!ne&&V||[]])][au](-12)
 _t[ab]||delete Be[cU]
-const kt=(e,t,n)=>Pe[e]||[t?.vital_status,t?.[af]][ad](bE)?dq:/^(captured|neutralized)$/[a3](t?.[af])&&t[af]!==i.base[C(n)]?.[2]?"is "+t[af]:n&&(gt(n)||bt(t))?x:"",$t=(e,t)=>{const n=t&&!pn(e)[aE](e=>C(e)===C(t))&&kt(t[aj],t,t)
-return dq!==n&&_t[ad](e[aj])?"":n},xt=[],St=[]
+const kt=(e,t,n)=>Pe[e]||[t?.vital_status,t?.[af]][ad](bE)?dq:/^(captured|neutralized)$/[a3](t?.[af])&&t[af]!==i.base[C(n)]?.[2]?"is "+t[af]:n&&(gt(n)||bt(t))?x:"",$t=(e,t)=>{const n=t&&!pn(e)[aE](e=>C(e)===C(t))&&kt(t[ah],t,t)
+return dq!==n&&_t[ad](e[ah])?"":n},xt=[],St=[]
 for(const e of Le)xt[ap]("Not ruled: "+e+bQ+S)
 const jt=Ne(cC,a$)?.[a$],qt=e=>Te[bq](t=>t[aI](e+bA))?.[au](e[ab]+2),Ot=qt(c7),Ct=!Me||!jt||b2===jt,Mt=/^\d+$/[a3](Ot)?t(Ot):Ct?p:0,Nt=z||ve||be||"",It=e=>{const t=W(e)
-return"arlong-park"===t?"conomi-archipelago":t},Tt=e=>It(o[Je(e[aj])]?.[2]||e[aw]?.[bk]||e[aw]?.[bP]||e[aw]?.[aV]||(bd==typeof e[aw]?e[aw]:"")),Dt=[Nt,ve][ac](Boolean).map(It),At=e=>Dt[aE](t=>xe(t,e)),Et=JSON[ay](Be),Ft=Be.states||{},zt=Be.review||{},Wt=Be[dc]||{},Lt=s([...fe[aJ].map(e=>e[cB]),...ut].map(C)[ac](Boolean)),Rt=e=>Lt.has(C(e))||ft[aE](t=>L(t)===(e[bP]||e[bk])),Bt=e=>(i.needs[Je(e)]||[]).map(e=>o[e][0]),Pt=Be[cV]||{},Jt=e=>{Xt.add(e),nn()},Ut=e=>{Xt.has(e)||(xt[ap]("Missing World Event: "+e),Jt(e))},Gt=e=>Xt.has(e[aj])||Ht&&"*"!==(o[Je(e[aj])]?.[3]||"*")||At(Tt(e)),Ht=Be.hat,Vt=Be.freed,Zt=s(),Kt=s(),Qt=e=>e[1]<=p&&e[1]>=Mt
+return"arlong-park"===t?"conomi-archipelago":t},Tt=e=>It(o[Je(e[ah])]?.[2]||e[aw]?.[bk]||e[aw]?.[bP]||e[aw]?.[aV]||(bd==typeof e[aw]?e[aw]:"")),Dt=[Nt,ve][ac](Boolean).map(It),At=e=>Dt[aE](t=>xe(t,e)),Et=JSON[ay](Be),Ft=Be.states||{},zt=Be.review||{},Wt=Be[dc]||{},Lt=s([...fe[aJ].map(e=>e[cB]),...ut].map(C)[ac](Boolean)),Rt=e=>Lt.has(C(e))||ft[aE](t=>L(t)===(e[bP]||e[bk])),Bt=e=>(i.needs[Je(e)]||[]).map(e=>o[e][0]),Pt=Be[cV]||{},Jt=e=>{Xt.add(e),nn()},Ut=e=>{Xt.has(e)||(xt[ap]("Missing World Event: "+e),Jt(e))},Gt=e=>Xt.has(e[ah])||Ht&&"*"!==(o[Je(e[ah])]?.[3]||"*")||At(Tt(e)),Ht=Be.hat,Vt=Be.freed,Zt=s(),Kt=s(),Qt=e=>e[1]<=p&&e[1]>=Mt
 if(delete Be.freed,Ht){const e=async e=>(await tt(e[ac](e=>e[1]>=Mt).map(e=>e[0])))[aE](e=>/^(scheduled|active)$/[a3](e?.[az]))
 for(const t of Be[cg]||[]){const n=o[ac](e=>e[3]===t&&Qt(e))
 if(await e(n))for(const e of n)Zt.add(e[0])}for(const t of o)"*"===t[3]&&Qt(t)&&!await e(Bt(t[0]).map(e=>o[Je(e)]))&&Kt.add(t[0])}const Yt=e=>{const t=Ht&&o[Je(e)]
@@ -134,22 +134,22 @@ for(const[e,t]of Object[aK](i.needs))!Yt(o[e][0])&&t[aE](e=>Xt.has(o[e][0])||tn.
 nn()
 const an=new Map,sn=new Map,rn=[],on=s(),ln=s(),cn=new Map
 let dn=!1
-const un=e=>at[aE](t=>t[aV]===e&&ag===t.to)?2:Xe.has(e)?1:0,fn=()=>i[bX][aE](([e])=>2===un(e)&&Xe.has(e)),hn=e=>C(e)&&ah===e[bf],pn=e=>[...new Map([e.subject,...e.requires_people||[]][ac](hn).map(e=>[C(e),e]))[bl]()],mn=async(e,t)=>{t<40&&fn()&&(t=52)
-const n=o[Je(e[aj])],a=new Map,s=new Map,r=i.outcomes[e[aj]]||{}
-for(const t of[...pn(e),...(e.cast||[])[ac](e=>r[e[bk]]),...Ee(e)[aP](e=>b_===e[ao]?[]:[e[ah],e[cW]])])hn(t)&&a.set(C(t),t)
+const un=e=>at[aE](t=>t[aV]===e&&ag===t.to)?2:Xe.has(e)?1:0,fn=()=>i[bX][aE](([e])=>2===un(e)&&Xe.has(e)),hn=e=>C(e)&&aj===e[bf],pn=e=>[...new Map([e.subject,...e.requires_people||[]][ac](hn).map(e=>[C(e),e]))[bl]()],mn=async(e,t)=>{t<40&&fn()&&(t=52)
+const n=o[Je(e[ah])],a=new Map,s=new Map,r=i.outcomes[e[ah]]||{}
+for(const t of[...pn(e),...(e.cast||[])[ac](e=>r[e[bk]]),...Ee(e)[aP](e=>b_===e[ao]?[]:[e[aj],e[cW]])])hn(t)&&a.set(C(t),t)
 for(const t of[n?.[2],...Ee(e).map(e=>L(e.to))]){const e=i.places[t]
 e&&s.set(e,{slug:t,referenceId:e,fileTypeSlug:aw})}aw===e[aw]?.[bf]&&s.set(C(e[aw]),e[aw])
 const l=[...a[cc](),...s[cc]()]
 if(!ue(t+l[ac](e=>!an.has(e))[ab])||le())return null
 for(const[e,t]of[[cX,a],[c8,s]]){const n=[...t[bl]()][ac](e=>!an.has(C(e)))
 n[ab]&&(await game.files(e).getMany(n)).forEach((e,t)=>an.set(C(n[t]),e))}return l.map(e=>[an.get(e),s.has(e),e,(a.get(e)||s.get(e))[bk]])},gn=e=>/ - (Departure|Straw Hats depart) /[a3](e),wn=(e,t)=>{const n=_e[bq](e=>"Split Party"===e[aV])?.[bR][aP](e=>e[aK]||[])[ac](e=>!e[bR]?.[aE](e=>"Whereabouts & Task"===e[b8]&&/^with the party/i[a3](e[a$]))),a=pn(e)[ac](e=>j[a3](e?.[bk])),s=e=>ut[aE](t=>pt(t,e)),i=t&&a[aE](s)
-return a.map(e=>[C(e),s(e)||!!i&&fe[aJ][aE](t=>"ally"===t.side&&pt(t,e)),!!n?.[aE](t=>pt(t.ref,e))])},yn=e=>e[aE](e=>e[2])||e[aE](e=>e[1])&&!e.every(e=>e[1]),vn=async(e,t,n,a,s,r,c=0)=>{const d=e[aj],u=Je(d),f=Bt(d),h=n&&!t&&!r&&!zt[d],m=h?[]:f[ac](e=>Xt.has(e)||tn.has(e)),g=e=>(n&&(St[ap](...e),xt[ap](d+" waits. Rule first on "+e[bp](" and ")+bQ)),!1)
+return a.map(e=>[C(e),s(e)||!!i&&fe[aJ][aE](t=>"ally"===t.side&&pt(t,e)),!!n?.[aE](t=>pt(t.ref,e))])},yn=e=>e[aE](e=>e[2])||e[aE](e=>e[1])&&!e.every(e=>e[1]),vn=async(e,t,n,a,s,r,c=0)=>{const d=e[ah],u=Je(d),f=Bt(d),h=n&&!t&&!r&&!zt[d],m=h?[]:f[ac](e=>Xt.has(e)||tn.has(e)),g=e=>(n&&(St[ap](...e),xt[ap](d+" waits. Rule first on "+e[bp](" and ")+bQ)),!1)
 if(m[ab])return g(m)
 if(c&&e[aH]>p)return xt[ap](d+" comes first. If both happened, send both."),!1
 if(!h&&f[aE](e=>on.has(e)))return on.add(d),!1
 if((n&&t||c)&&f[ab]){if(!ue(a+f[ac](e=>!Ye.has(e))[ab]))return on.add(d),!1
 for(const[e,t]of(await tt(f))[aK]()){if(!t)return Ut(f[e]),!1
-if(!Ze.has(t[aj])&&!Yt(t[aj])&&[a_,a0][ad](t[az])&&!await vn(t,null,!1,a,!1,null,c+1))return on.has(t[aj])?(on.add(d),!1):g([t[aj]])}}if(c>1&&e[aH]<Mt&&!nt(e)&&!f[aE](e=>Wt[e]))return!0
+if(!Ze.has(t[ah])&&!Yt(t[ah])&&[a_,a0][ad](t[az])&&!await vn(t,null,!1,a,!1,null,c+1))return on.has(t[ah])?(on.add(d),!1):g([t[ah]])}}if(c>1&&e[aH]<Mt&&!nt(e)&&!f[aE](e=>Wt[e]))return!0
 const y=gn(d)
 let v
 if(y&&(v=wn(e,n),t&&(n||s||e[aH]>=Mt)&&yn(v)))return xt[ap](d+". Travelers apart. Use instead for the actual voyage or diverged if impossible."),s||Jt(d),!!s
@@ -163,37 +163,37 @@ y&&(n&&t||zt[d])&&(e[aH]>p||At(Tt(e)))&&k[ap]((e[aH]>p?"Early departure. ":"")+"
 const $=[],S=[],q={people:[],places:[],names:{}},O=Ee(e),N=fe[bN]?.[aV],I={people:[],places:[],names:{}},D=o[u]?.[2],A=N&&D&&!Zt.has(d)&&!xe($e(N),$e(D))
 for(const[a,c,f,h]of _){const m=i.base[f],g=pn(e)[aE](e=>C(e)===f)
 if(!a||!m){!a&&g||k[ap](h+" needs a live record check")
-continue}const w=c?cM:cx,y=a[w]||"",v=l(y),b=Ft[f],_=[],E=v!==(b?b[0]:m[0]),F=!c&&kt(a[aj],a,a),z=!c&&$t(e,a),W=E&&!c&&!s&&(Be.noted?.[f]?.[0]!==v||Be.noted[f][1]===u)&&!j[a3](a[bP]);(W||z&&O[aE](e=>aL===e[ao]&&C(e[ah])===f))&&(q[aJ][ap](f),q.names[f]=a[aj],W&&((Be.noted||={})[f]=[v,u]))
+continue}const w=c?cM:cx,y=a[w]||"",v=l(y),b=Ft[f],_=[],E=v!==(b?b[0]:m[0]),F=!c&&kt(a[ah],a,a),z=!c&&$t(e,a),W=E&&!c&&!s&&(Be.noted?.[f]?.[0]!==v||Be.noted[f][1]===u)&&!j[a3](a[bP]);(W||z&&O[aE](e=>aL===e[ao]&&C(e[aj])===f))&&(q[aJ][ap](f),q.names[f]=a[ah],W&&((Be.noted||={})[f]=[v,u]))
 const L=s||c||g&&F!==x&&(F||A&&Rt(a))
-!c&&A&&Rt(a)&&(n||e[aH]>=p||!ft[ad](a[aj]))&&_[ap]("Here in "+N+", away from "+M(D)),E&&_[ap](y||w+" cleared"),s&&Be.at[f]?.[1]>u&&_[ap]("Later confirmed stop at "+Be.at[f][0]),(a[af]||aR)!==(b?.[2]||m[2])&&_[ap](a[af]||aR),L&&_[ab]&&!s&&(c?I.places[ap](h):(I[aJ][ap](f),I.names[f]=a[aj])),l(a.notes)!==m[1]&&_[ap](a.notes||"Notes cleared"),(a[am]?.[bk]||"")!==(b?.[3]??m[3])&&_[ap](a[am]?.[bk]||"faction changed")
+!c&&A&&Rt(a)&&(n||e[aH]>=p||!ft[ad](a[ah]))&&_[ap]("Here in "+N+", away from "+M(D)),E&&_[ap](y||w+" cleared"),s&&Be.at[f]?.[1]>u&&_[ap]("Later confirmed stop at "+Be.at[f][0]),(a[af]||aR)!==(b?.[2]||m[2])&&_[ap](a[af]||aR),L&&_[ab]&&!s&&(c?I.places[ap](h):(I[aJ][ap](f),I.names[f]=a[ah])),l(a.notes)!==m[1]&&_[ap](a.notes||"Notes cleared"),(a[am]?.[bk]||"")!==(b?.[3]??m[3])&&_[ap](a[am]?.[bk]||"faction changed")
 const R=c?[...a[cA]||[],...a[bO]||[],a.placeMemoryState]:(a[bZ]||[])[aP](e=>[e[cY],...e[cZ]||[],...e.told||[]])
 for(const e of R.reverse())!e||m[ad](l(e))||Be.printed?.[ad](l(e))||_[ap](e)
-L&&_[ab]&&k[ap](a[aj]+" — "+_[bp](" / "))
-const B=O[bq](e=>C(e[ah])===f&&aL===e[ao]&&/^with /[a3](e.to))
-if(B&&n&&t&&N&&D&&!A&&!_[ab]&&Rt(a)&&!ft[ad](a[aj])&&S[ap]([f,[B.to,u]]),!t&&!r||E||z||!c&&(Rt(a)||Pe[a[aj]])||b&&b[1]>=u||(t||p)<=Be.joinDay?.[f]||s&&(b||_[ab]))continue
-const P=O[ac](e=>C(e[ah])===f),J=P[bq](e=>[bE,dd,a8][ad](e[ao])),U=P[bq](e=>aL===e[ao])?.to,G=P[bq](e=>aD===e[ao])
+L&&_[ab]&&k[ap](a[ah]+" — "+_[bp](" / "))
+const B=O[bq](e=>C(e[aj])===f&&aL===e[ao]&&/^with /[a3](e.to))
+if(B&&n&&t&&N&&D&&!A&&!_[ab]&&Rt(a)&&!ft[ad](a[ah])&&S[ap]([f,[B.to,u]]),!t&&!r||E||z||!c&&(Rt(a)||Pe[a[ah]])||b&&b[1]>=u||(t||p)<=Be.joinDay?.[f]||s&&(b||_[ab]))continue
+const P=O[ac](e=>C(e[aj])===f),J=P[bq](e=>[bE,dd,a8][ad](e[ao])),U=P[bq](e=>aL===e[ao])?.to,G=P[bq](e=>aD===e[ao])
 let H=i.outcomes[d]?.[h]
-J&&(H=J[ao]+(J.whereabouts?". "+J.whereabouts:bQ)),H||!c||!e[bo]||f!==C(e[aw])&&h!==o[u]?.[2]||(H=e[bo]),!H&&U&&(H="crew"===U?"Travels with the Straw Hats.":"gone"===U?"Out of reach.":/^with |^At sea:/[a3](U)?"Travels "+U[aF](/^At sea: /,"at sea in ")+bQ:"At "+U+bQ),!H&&G&&(H="Now with the "+M(G[aq][bk])+bQ),r&&(H=r[bq](e=>e[aV]===a[aj])?.[a$]),H&&$[ap]({f:a,id:f,field:w,i:u,alternate:!!r,text:T((cl+(t||p)+(J&&!r?bA:". ")+H)[bV](/\s+/)[au](0,50)[bp](b0),480)})}if(s&&k[ab])return xt[ap](d+". Check the live records. "+T(k[bp](" / "),340)),!0
-const E=Gt(e),F=pn(e),z=[],W=F.map(t=>{const n=an.get(C(t)),a=n?.[aj]||t[bk],s=n&&e[aH]>=Mt?kt(a,n,t):""
+J&&(H=J[ao]+(J.whereabouts?". "+J.whereabouts:bQ)),H||!c||!e[bo]||f!==C(e[aw])&&h!==o[u]?.[2]||(H=e[bo]),!H&&U&&(H="crew"===U?"Travels with the Straw Hats.":"gone"===U?"Out of reach.":/^with |^At sea:/[a3](U)?"Travels "+U[aF](/^At sea: /,"at sea in ")+bQ:"At "+U+bQ),!H&&G&&(H="Now with the "+M(G[aq][bk])+bQ),r&&(H=r[bq](e=>e[aV]===a[ah])?.[a$]),H&&$[ap]({f:a,id:f,field:w,i:u,alternate:!!r,text:T((cl+(t||p)+(J&&!r?bA:". ")+H)[bV](/\s+/)[au](0,50)[bp](b0),480)})}if(s&&k[ab])return xt[ap](d+". Check the live records. "+T(k[bp](" / "),340)),!0
+const E=Gt(e),F=pn(e),z=[],W=F.map(t=>{const n=an.get(C(t)),a=n?.[ah]||t[bk],s=n&&e[aH]>=Mt?kt(a,n,t):""
 return!s||E&&s==x||z[ap](a+b0+s),a+cm+(n?s||"free":"broken link")+"): "+T(n?.[cx],140)}),L=E&&F[aE](gt),R=z[bp]("; ")
 if(!s&&(k[ab]||R||zt[d])){if(I[aJ][ab]||I.places[ab]?Pt[d]=I:delete Pt[d],h)return!0
 const t=[...f,...(e[cv]||[]).map(e=>e.condition+cm+e[az]+cD)],a=l(JSON[ay]([d,k,t,e.description,O,R,...v||[]]))
 if(!n||zt[d]!==a||!K?.[ad](a)){if(n||zt[d]!==a||(dn||Le.has(d))&&!rn[aE](e=>e[bY]===d)){if(rn[ab]>=3)return n&&on.add(d),!1
 delete zt[d],rn[ap]({event:d,reviewed:a,proposed:T(e.description,320),people:W[au](0,6),...R&&{cannot_be_there:R},requires:t[au](0,6).map(e=>T(e,220)),changed:k[au](0,6).map(e=>T(e,380))}),zt[d]=a,nn(),E&&cn.set(d,L)}return!1}}if(c&&(nt(e)||e[aH]>=Mt&&Gt(e)))return Jt(d),!1
 if(it+$[ac](e=>!sn.has(e.id))[ab]>20)return on.add(d),!1
-if((t||r)&&!s&&!(e=>!((e=>!!e&&Fe(e)[ab]>0&&!e[b3])(e)&&!Ae.has(e[aj])&&(w(br,[...Ae,e[aj]])[ab]>2||(Ae.add(e[aj]),0))))(e))return on.add(d),!1
+if((t||r)&&!s&&!(e=>!((e=>!!e&&Fe(e)[ab]>0&&!e[b3])(e)&&!Ae.has(e[ah])&&(w(br,[...Ae,e[ah]])[ab]>2||(Ae.add(e[ah]),0))))(e))return on.add(d),!1
 if((n&&Xt[a1](d)||zt[d])&&(delete zt[d],nn()),h&&q[aJ][ab]&&(Pt[d]=q),t&&!s){q[aJ][ab]?Pt[d]=q:delete Pt[d]
-for(const[e,t]of Object[aK](Pt))Je(e)<u&&(t[aJ]=t[aJ][ac](e=>!O[aE](t=>C(t[ah])===e&&[aL,aD][ad](t[ao]))||(delete t.names[e],!1)),t[aJ][ab]||t.places[ab]||delete Pt[e])}if(!k[ab])for(const[e,t]of S)en[e]=t
+for(const[e,t]of Object[aK](Pt))Je(e)<u&&(t[aJ]=t[aJ][ac](e=>!O[aE](t=>C(t[aj])===e&&[aL,aD][ad](t[ao]))||(delete t.names[e],!1)),t[aJ][ab]||t.places[ab]||delete Pt[e])}if(!k[ab])for(const[e,t]of S)en[e]=t
 ln.add(d)
 for(const e of $)(!sn.has(e.id)||sn.get(e.id).i<u)&&(sn.has(e.id)||it++,sn.set(e.id,e))
-return!0},bn=s([...Le,...Re[ac](e=>ag!==e.to).map(e=>e[aV]),...Object[cc](zt),...Object[cc](Be.ruled||{})]),_n=s(Re[ac](e=>ag===e.to).map(e=>e[aV])),kn=async e=>e&&e[aH]<=p&&!nt(e)&&!(gn(e[aj])&&yn(wn(e,!0)))&&!!await mn(e,se-39)&&!pn(e)[aE](t=>{const n=an.get(C(t)),a=n&&kt(n[aj],n,t)
+return!0},bn=s([...Le,...Re[ac](e=>ag!==e.to).map(e=>e[aV]),...Object[cc](zt),...Object[cc](Be.ruled||{})]),_n=s(Re[ac](e=>ag===e.to).map(e=>e[aV])),kn=async e=>e&&e[aH]<=p&&!nt(e)&&!(gn(e[ah])&&yn(wn(e,!0)))&&!!await mn(e,se-39)&&!pn(e)[aE](t=>{const n=an.get(C(t)),a=n&&kt(n[ah],n,t)
 return a&&!(a==x&&Gt(e))})
 for(const e of[..._n]){const t=[e]
 for(const n of t){const a=Bt(n)[ac](e=>!_n.has(e)&&!t[ad](e)&&(Xt.has(e)||tn.has(e)))
 if(a[aE](e=>bn.has(e))||(a[ab]||n!==e)&&!await kn((await tt([n]))[0])){t[ab]=0
 break}t[ap](...a)}for(const e of t)_n.has(e)||(_n.add(e),Re[ap]({name:e,to:ag}))}if(Re.sort((e,t)=>Je(e[aV])-Je(t[aV])),at[ap](...Re[au](0,16)),st[ap](...Re[au](16)),at[ab]){const t=await tt(at.map(e=>e[aV]))
 for(let n=0;n<at[ab];n++){const a=t[n],s=at[n]
-a?(et.add(a[aj]),Be.ruled&&delete Be.ruled[a[aj]],Je(a[aj])<0&&a.world_changes?.[aE](e=>aD===e[ao])?xt[ap]("Use World Update with recruit for "+a[aj]+bQ):ag!==a[az]&&ar!==a[az]||a[az]===s.to?Ze.has(a[aj])||(a[az]===s.to||await vn(a,ag===s.to?p:null,!0,se-39,!1,s[cS])?(Ze.set(a[aj],s.to),Ye.set(a[aj],a),Ye.set(s[aV],a),a[az]!==s.to&&(ag===s.to&&e(a[bo]||"").trim()&&Ke[ap](a),s[bH]&&(Wt[a[aj]]=s[bH]),await a[aG](ag===s.to?{status:ag,last_fired_day:p}:{status:ar,...s[bH]?{resolution_notes:(a.resolution_notes||"")+"\nDay "+p+". "+s[bH]}:{}}),ag===s.to?(Qe.set(a[aj],p),Xe.add(a[aj])):Ve.add(a[aj]),it++,Ue[ap](a[aj]+bA+s.to))):(s[bH]&&((Be.ruled||={})[a[aj]]={outcome:s[bH],updates:s[cS]}),on.has(a[aj])&&ze[ap](s))):He[ap](a[aj]+" is already "+a[az])):Ge[ap](s[aV])}}if(Le[b1])for(const e of await tt([...Le][au](0,3)))e&&await vn(e,null,!1,50)
+a?(et.add(a[ah]),Be.ruled&&delete Be.ruled[a[ah]],Je(a[ah])<0&&a.world_changes?.[aE](e=>aD===e[ao])?xt[ap]("Use World Update with recruit for "+a[ah]+bQ):ag!==a[az]&&ar!==a[az]||a[az]===s.to?Ze.has(a[ah])||(a[az]===s.to||await vn(a,ag===s.to?p:null,!0,se-39,!1,s[cS])?(Ze.set(a[ah],s.to),Ye.set(a[ah],a),Ye.set(s[aV],a),a[az]!==s.to&&(ag===s.to&&e(a[bo]||"").trim()&&Ke[ap](a),s[bH]&&(Wt[a[ah]]=s[bH]),await a[aG](ag===s.to?{status:ag,last_fired_day:p}:{status:ar,...s[bH]?{resolution_notes:(a.resolution_notes||"")+"\nDay "+p+". "+s[bH]}:{}}),ag===s.to?(Qe.set(a[ah],p),Xe.add(a[ah])):Ve.add(a[ah]),it++,Ue[ap](a[ah]+bA+s.to))):(s[bH]&&((Be.ruled||={})[a[ah]]={outcome:s[bH],updates:s[cS]}),on.has(a[ah])&&ze[ap](s))):He[ap](a[ah]+" is already "+a[az])):Ge[ap](s[aV])}}if(Le[b1])for(const e of await tt([...Le][au](0,3)))e&&await vn(e,null,!1,50)
 const $n=[],xn=D?r[D]:null
 let Sn=null
 if(ht&&xn){const e=xn[a4](e=>e[1]>=p),t=e<0?xn[ab]:e
@@ -226,7 +226,7 @@ for(let e=0;e<Wn[ab];e++){const t=Jn[e],[n,a]=Wn[e]
 if(!t&&a<=p&&Ut(n),Un(e)&&!on.has(n)&&!tn.has(n))if(a<=p&&nt(t))await vn(t,null,!1,25)&&Jt(n)
 else if(a<Mt&&!zn.has(n)&&!Xt.has(n))await dt(t,a)
 else if(ht&&!H&&!Hn&&zn.has(n)&&/ - Arrival (at|in) /[a3](n)){if(!await vn(t,p,!1,25))continue
-await ct(t,p),Ue[ap](t[aj]+": resolved (the crew reached it)")}else(a<=p||(P||H)&&zn.has(n))&&await vn(t,null,!1,25)&&a<=p&&Gt(t)&&Jt(n)}const Qn=e=>tn.has(e)||on.has(e),Yn=[]
+await ct(t,p),Ue[ap](t[ah]+": resolved (the crew reached it)")}else(a<=p||(P||H)&&zn.has(n))&&await vn(t,null,!1,25)&&a<=p&&Gt(t)&&Jt(n)}const Qn=e=>tn.has(e)||on.has(e),Yn=[]
 if(ht&&(P||H))for(let e=0;e<Wn[ab];e++)Un(e)&&!Qn(Wn[e][0])&&zn.has(Wn[e][0])&&Yn[ap]({name:Wn[e][0],day:Wn[e][1],causes:R(Jn[e])})
 const Xn=s(Yn.map(e=>e[aV])),ea=Nt?It(Nt):"",ta=e=>{const t=It(e)
 return xe(ea,t)},na=!!z&&!P&&!H,aa=[],sa=[]
@@ -238,7 +238,7 @@ continue}if(ht&&!P&&zn.has(n))continue
 const r=Jn[t],o=Tt(r)
 if(Xt.has(n)||s||At(o))sa[ap]({name:n,day:a,causes:R(r)})
 else{if(!await dt(r,a))continue
-a>Mt&&e(r[bo]||"").trim()&&Ke[ap](r),Ue[ap](r[aj]+": resolved (off-screen)")}}const ia=Wn[ac]((e,t)=>e[1]<=p&&Un(t)&&!tn.has(e[0])&&(On[ad](e[0])||Cn[ad](e))).map(e=>e[0])[au](0,9),ra=Cn[bq](e=>{const t=Wn[aZ](e)
+a>Mt&&e(r[bo]||"").trim()&&Ke[ap](r),Ue[ap](r[ah]+": resolved (off-screen)")}}const ia=Wn[ac]((e,t)=>e[1]<=p&&Un(t)&&!tn.has(e[0])&&(On[ad](e[0])||Cn[ad](e))).map(e=>e[0])[au](0,9),ra=Cn[bq](e=>{const t=Wn[aZ](e)
 return t>=0&&Un(t)&&!tn.has(e[0])&&e[1]<=p&&!ia[ad](e[0])}),oa=ra?Je(ra[0]):Mn,la=oa>=o[ab]?"end":o[oa][0],ca=oa<o[ab]&&o[oa][1]<=p&&!ra&&ia[ab]<9
 let da="",ua=!1
 for(let e=0;e<Wn[ab];e++)if(Wn[e][1]>p&&Un(e)){da=Wn[e][0]
@@ -249,7 +249,7 @@ if(!a||H)continue
 const s=lt(a),r=aN==typeof a[a5]?a[a5]:n
 if(!(a_!==s&&a0!==s||r>p))if(r<Mt&&!nt(a)&&it<16){if(!await vn(a,r,!1,20))continue
 await ct(a,r)}else(r>=Mt||nt(a))&&await vn(a,null,!1,10)&&sa[ap]({name:t,day:r,causes:R(a)})}if(!at[ab]&&!it&&ue(30)&&Be.at){const e=Object[aK](en)[bq](([e])=>!Lt.has(e)),t=e||Object[aK](Be.at)[bq](([e,[,t]])=>!Ft[e]&&o[t]&&!Be.inspected?.[ad](t))
-if(t){const[n,[a,s]]=t,i=o[s][0],r=(await tt([i]))[0],l=ag===r?.[az]&&r[aW]&&Ee(r)[aE](e=>aL===e[ao]&&C(e[ah])===n&&e.to===a)
+if(t){const[n,[a,s]]=t,i=o[s][0],r=(await tt([i]))[0],l=ag===r?.[az]&&r[aW]&&Ee(r)[aE](e=>aL===e[ao]&&C(e[aj])===n&&e.to===a)
 l||xt[ap]("Confirm "+i+" against the live records."),l&&!await vn(r,r[aW],!1,23,!0)||((Be.inspected||=[])[ap](s),e&&(sn.has(n)&&(Be.at[n]=[a,s]),delete en[n]))}}for(const{f:e,id:t,field:n,i:a,text:s,alternate:i}of sn[bl]()){await e[aG]({[n]:s})
 const r=Ft[t]||[]
 r[0]=i?cU:l(s),r[1]=a,Ft[t]=r}const ha=Date.now()-oe>(ne||2200),pa=Ne(bI),ma=new Map(Ie(pa)[ac](Boolean).map(e=>[e[bV](cz)[0],e])),ga=[...ma[bl]()][bp]("\n"),wa=e=>{const[n,a,s,i,r,o,l,...c]=e[bV](cz)
@@ -257,22 +257,22 @@ return{id:n,scale:a,where:s,until:i,chance:t(r)||0,seen:o,faction:l,meet:c[bp](c
 const a={}
 n&&cG===e[az]&&(a[az]=a0)
 for(const n of[c1,df])O[aZ](t)>O[aZ](e[n]||dr)&&(a[n]=t)
-Object[cc](a)[ab]&&(await e[aG](a),it++,ka[ap](e[aj]+(a[az]?" is now active":"")+(a[c1]||a[df]?(a[az]?", threat ":" threat rises to ")+t:"")))},xa=s()
+Object[cc](a)[ab]&&(await e[aG](a),it++,ka[ap](e[ah]+(a[az]?" is now active":"")+(a[c1]||a[df]?(a[az]?", threat ":" threat rises to ")+t:"")))},xa=s()
 for(const e of Ye[bl]())if(e&&Array[bW](e.ends_danger)&&ag===lt(e))for(const t of e.ends_danger)xa.add(t),ma[a1](t)
 for(const n of s(Ye[bl]())){const s=n&&n.danger
-if(!s||Qn(n[aj])||!s.id||!s[c$]||xa.has(s.id)||ha&&!Xe.has(n[aj]))continue
-if(s[du]&&e(s[du])!==n[aj]){const[t]=await tt([e(s[du])])
+if(!s||Qn(n[ah])||!s.id||!s[c$]||xa.has(s.id)||ha&&!Xe.has(n[ah]))continue
+if(s[du]&&e(s[du])!==n[ah]){const[t]=await tt([e(s[du])])
 if(t&&ag===lt(t)){ma[a1](e(s.id))
-continue}}const r=n[aj],l=e(s.id),c=s[c$],d=e(s.where||""),u=t(s.days)||0,f=t(s.chance)||0,h=s[aq]||null,m=s.threat||dr,g=s.starts||c_,w=e(s.meet||"")[aF](/\|/g,"/"),y=lt(n)
+continue}}const r=n[ah],l=e(s.id),c=s[c$],d=e(s.where||""),u=t(s.days)||0,f=t(s.chance)||0,h=s[aq]||null,m=s.threat||dr,g=s.starts||c_,w=e(s.meet||"")[aF](/\|/g,"/"),y=lt(n)
 if(![a_,a0,ag][ad](y)){ma[a1](l)
 continue}const v=nt(n),b=o[bq](e=>e[0]===r),_=i.films[bq](e=>e[0]===r),k=b?b[1]:_?aN==typeof n[a5]?n[a5]:_[1]:p,$=ag===y
 if(!$&&!ln.has(r)&&!v)continue
-const x=!h||!Xe.has(n[aj])&&ma.has(l)&&null==te?null:await ba(h)
-if(x&&$&&(Xe.has(n[aj])||cG===x[az])&&await $a(x,m,!0),x&&_a[ad](x[az])){ma[a1](l)
+const x=!h||!Xe.has(n[ah])&&ma.has(l)&&null==te?null:await ba(h)
+if(x&&$&&(Xe.has(n[ah])||cG===x[az])&&await $a(x,m,!0),x&&_a[ad](x[az])){ma[a1](l)
 continue}if(!($||c_===g&&k<=p&&!v)){ma[a1](l)
-continue}const S=ma.has(l)?wa(ma.get(l)):null,j=na&&d[bV]("+")[aE](ta),q=Qe.has(n[aj])?Qe.get(n[aj]):aN==typeof n[aW]?n[aW]:k,O=$?j&&Xe.has(n[aj])?q:a(q,k):k
-if($&&!Xe.has(n[aj])&&!S&&u&&a(q,k)+u<p){ma[a1](l)
-continue}const C=u?$&&S&&!Xe.has(n[aj])&&aq!==S[c0]?t(S[c0]):O+u:aq
+continue}const S=ma.has(l)?wa(ma.get(l)):null,j=na&&d[bV]("+")[aE](ta),q=Qe.has(n[ah])?Qe.get(n[ah]):aN==typeof n[aW]?n[aW]:k,O=$?j&&Xe.has(n[ah])?q:a(q,k):k
+if($&&!Xe.has(n[ah])&&!S&&u&&a(q,k)+u<p){ma[a1](l)
+continue}const C=u?$&&S&&!Xe.has(n[ah])&&aq!==S[c0]?t(S[c0]):O+u:aq
 aN==typeof C&&C<p?ma[a1](l):ma.set(l,ya({id:l,scale:c,where:d,until:C,chance:f,seen:S?S.seen:"",faction:h||"",meet:w}))}for(const[e,n]of[...ma]){const a=wa(n)
 if(aq!==a[c0]&&t(a[c0])<p)ma[a1](e)
 else if(null!=te){const t=a[aq]?await ba(a[aq]):null
@@ -294,14 +294,15 @@ ag===r||a&&p>=t&&(Yt(e)||ln.has(e))?Pa[ap]([e,n]):(Yn[aE](t=>t[aV]===e)||sa[aE](
 Da[ap](...t),za.add(e)}const Ja=Pa[aP](e=>e[1])
 if(Ja[ab]){const t=await game.files("Form").getMany(Ja)
 let n=0
-for(const[a,s]of Pa){let i=!0
-for(let r=0;r<s[ab];r++){const s=t[n++]
-if(!s||s.awakened)continue
-if(s[b4]&&s[ah]&&!ue(2)){Da[ap](s[aj]),i=!1
-continue}let r=0
-const o=s[b4]&&s[ah]?await rt(s[ah])||{}:null
-!o||o[bv]?.[aE](e=>C(e)===C(s[b4]))?it+2>=ae||le()?(Da[ap](s[aj]),i=!1):(await s[aG]({awakened:!0}),it++,o?.[dv]?.[aE](e=>C(e[b4])===C(s[b4])&&(e.tier||0)<s.unlock_tier)&&(r=s.unlock_tier,await o[aG]({source_mastery:o[dv].map(t=>C(t[b4])===C(s[b4])?{...t,tier:r,unlocked_day:e(p),milestone_note:"Tier "+r+ck+a+bQ}:t),advancement_history:[...o[bh]||[],{day:p,kind:"mastery",label:"Mastery Tier "+r+bA+a}]}),it++),Ta[ap]({form:s[aj],kind:s.kind||"",tier:r})):i=!1}i?(Fa.add(a),za[a1](a)):za.add(a)}}de--,Ea&&Wa!==[...Fa][bp](cz)+"/"+[...za][bp](cz)&&it<ae&&ue(1)&&(await h(game,"Forms",{done:[...Fa],wait:[...za]}),it++)
-const Ua=e=>Ee(e)[ac](e=>aL===e[ao]&&e[ah]&&e.to),Ga=[...Xe][ac](e=>ag===(Ze.get(e)||ag)&&Ua(Ye.get(e))[ab]),Ha=Ga[ab]>0||[...Ve][aE](e=>Ua(Ye.get(e))[ab])||Te[aE](e=>/^(go|off): /[a3](e)),Va=Ne(cy),Za=s((Va&&Va[bX]||[]).map(e=>e[a$])),Ka=[],Qa=[],Ya=[],Xa=i[bX].map(([e])=>Ye.get(e)),es=(e,t)=>!!e&&(e===t||e.$id===t.$id||e[ak]===t[av]||e[bk]===t[bP]),ts=(e,t)=>({slug:e[bP],referenceId:e[av],fileTypeSlug:t}),ns={},as=async e=>{if(!ue(3))return ns
+for(const[a,s]of Pa){let r=!0
+for(let o=0;o<s[ab];o++){const s=t[n++]
+if(!s)continue
+if(s.awakened){"era"===s.kind&&i.forms[aE](([e,,t])=>e!==a&&Fa.has(e)&&t[ad](s[ah]))&&(Da[ab]?(Da[ap](s[ah]),r=!1):Ta[ap]({form:s[ah],kind:"era"}))
+continue}if(s[b4]&&s[aj]&&!ue(2)){Da[ap](s[ah]),r=!1
+continue}let o=0
+const l=s[b4]&&s[aj]?await rt(s[aj])||{}:null
+!l||l[bv]?.[aE](e=>C(e)===C(s[b4]))?it+2>=ae||le()?(Da[ap](s[ah]),r=!1):(await s[aG]({awakened:!0}),it++,l?.[dv]?.[aE](e=>C(e[b4])===C(s[b4])&&(e.tier||0)<s.unlock_tier)&&(o=s.unlock_tier,await l[aG]({source_mastery:l[dv].map(t=>C(t[b4])===C(s[b4])?{...t,tier:o,unlocked_day:e(p),milestone_note:"Tier "+o+ck+a+bQ}:t),advancement_history:[...l[bh]||[],{day:p,kind:"mastery",label:"Mastery Tier "+o+bA+a}]}),it++),Ta[ap]({form:s[ah],kind:s.kind||"",tier:o})):r=!1}r?(Fa.add(a),za[a1](a)):za.add(a)}}de--,Ea&&Wa!==[...Fa][bp](cz)+"/"+[...za][bp](cz)&&it<ae&&ue(1)&&(await h(game,"Forms",{done:[...Fa],wait:[...za]}),it++)
+const Ua=e=>Ee(e)[ac](e=>aL===e[ao]&&e[aj]&&e.to),Ga=[...Xe][ac](e=>ag===(Ze.get(e)||ag)&&Ua(Ye.get(e))[ab]),Ha=Ga[ab]>0||[...Ve][aE](e=>Ua(Ye.get(e))[ab])||Te[aE](e=>/^(go|off): /[a3](e)),Va=Ne(cy),Za=s((Va&&Va[bX]||[]).map(e=>e[a$])),Ka=[],Qa=[],Ya=[],Xa=i[bX].map(([e])=>Ye.get(e)),es=(e,t)=>!!e&&(e===t||e.$id===t.$id||e[ak]===t[av]||e[bk]===t[bP]),ts=(e,t)=>({slug:e[bP],referenceId:e[av],fileTypeSlug:t}),ns={},as=async e=>{if(!ue(3))return ns
 const t=await rt(e)||(q[e]?await rt(q[e]):null),n=t?null:await ot(e),a=t||n,s=t?a2:"resource_stash"
 return a?ue(1+(a[s]||[])[ab])?{file:await game.files(t?cX:"Faction").get(a.$id,{include:[s]}),field:s}:ns:null}
 for(const e of i[bX].map((e,t)=>t).sort((e,t)=>un(i[bX][t][0])-un(i[bX][e][0]))){const[t,n,a,s]=i[bX][e],r=Xa[e]
@@ -330,62 +331,62 @@ let ls=0,cs=0,ds=Ha?1:0,us=!1
 const fs=e=>{rs[ap](e)},hs=De(bj),ps=ss[ab]?await tt(ss):[]
 for(let t=0;t<ss[ab];t++){const r=ps[t],o=Fe(r)
 if(!r||/^(sch|act)/[a3](lt(r))||r[b3]||!o[ab])continue
-const l=o[bc]((e,t)=>e+(/s_fr/[a3](t[ao])?3:/s_fa/[a3](t[ao])?2:1),0),c=o[bc]((e,t)=>e+(t[ah]?1:0)+(t[aq]?1:0)+(dg===t[ao]||cd===t[ao]?1:0)+(cH===t[ao]?3:0)+(t[b6]||[])[ab],0)
+const l=o[bc]((e,t)=>e+(/s_fr/[a3](t[ao])?3:/s_fa/[a3](t[ao])?2:1),0),c=o[bc]((e,t)=>e+(t[aj]?1:0)+(t[aq]?1:0)+(dg===t[ao]||cd===t[ao]?1:0)+(cH===t[ao]?3:0)+(t[b6]||[])[ab],0)
 if(ls>=4||ls&&ds+o[ab]>12||!ue(c)||it+l+1>ae||le()){os[ap](ss[t])
-continue}const d=o[ac](e=>bu===e[ao]&&e[ah]).map(t=>e(t[ah][bk]||t[ah][aV]||t[ah])+"  ")
+continue}const d=o[ac](e=>bu===e[ao]&&e[aj]).map(t=>e(t[aj][bk]||t[aj][aV]||t[aj])+"  ")
 if(us||d[ab]&&hs[ab]&&w(bj,[...s([...hs,...d])])[ab]>2){us=!0,os[ap](ss[t])
 continue}ls++,ds+=o[ab]
-const u=r[aj][aF](/^\[[A-Z0-9]+\] \d+ - /,""),m=e=>fs("Not applied: "+e+u+cD),y={}
-for(const t of o){const s=t[ah]?await rt(t[ah]):null,o=t[aq]?await ot(t[aq]):null,l={},c=t[ah]&&!s&&(t[ah][bk]||t[ah])||t[aq]&&!o&&(t[aq][bk]||t[aq])
+const u=r[ah][aF](/^\[[A-Z0-9]+\] \d+ - /,""),m=e=>fs("Not applied: "+e+u+cD),y={}
+for(const t of o){const s=t[aj]?await rt(t[aj]):null,o=t[aq]?await ot(t[aq]):null,l={},c=t[aj]&&!s&&(t[aj][bk]||t[aj])||t[aq]&&!o&&(t[aq][bk]||t[aq])
 if(c){m(t[ao]+": no file "+e(c)+cm)
-continue}if(s&&(Pe[s[aj]]||bE===s[af])){m(s[aj]+" is dead ("+t[ao]+bT)
-continue}const d=bu===t[ao]?j[a3](t[ah]?.[bk])&&$t(r,s):$t(r,s)||aD===t[ao]&&s&&bt(s)&&x,h=bu===t[ao]&&s&&(kt(s[aj],s,s)===x||ft[aE](t=>e(t)[aQ]()===e(s[aj])[aQ]()))
-if(h&&t[b6]?.[ab]&&ar!==lt(r)&&(y[C(s)]||={who:s[aj],moves:[]})[b6][ap](...t[b6][ac](e=>e?.[al])),d!==x||bu!==t[ao])if(d)m(s[aj]+b0+d+cm+t[ao]+bT)
+continue}if(s&&(Pe[s[ah]]||bE===s[af])){m(s[ah]+" is dead ("+t[ao]+bT)
+continue}const d=bu===t[ao]?j[a3](t[aj]?.[bk])&&$t(r,s):$t(r,s)||aD===t[ao]&&s&&bt(s)&&x,h=bu===t[ao]&&s&&(kt(s[ah],s,s)===x||ft[aE](t=>e(t)[aQ]()===e(s[ah])[aQ]()))
+if(h&&t[b6]?.[ab]&&ar!==lt(r)&&(y[C(s)]||={who:s[ah],moves:[]})[b6][ap](...t[b6][ac](e=>e?.[al])),d!==x||bu!==t[ao])if(d)m(s[ah]+b0+d+cm+t[ao]+bT)
 else{if(aD===t[ao]&&s&&o){const e=(s[bg]||[])[ac](e=>e),n=ts(o,aq)
 e[aE](e=>es(e,o))||(l[bg]=[...e,n]),t.primary&&(l[am]=n),a8===s[af]&&a8===i.base[C(s)]?.[2]&&(l[af]=aR)
 const a=(o.roster||[])[ac](e=>e),r=e=>es(e.member,s)
-a[aE](r)||(await o[aG]({roster:[...a,{member:ts(s,ah)}]}),it++),fs(s[aj]+" joins "+o[aj])}else if("leaves_faction"===t[ao]&&s&&o){const e=e=>es(e,o)
+a[aE](r)||(await o[aG]({roster:[...a,{member:ts(s,aj)}]}),it++),fs(s[ah]+" joins "+o[ah])}else if("leaves_faction"===t[ao]&&s&&o){const e=e=>es(e,o)
 l[bg]=(s[bg]||[])[ac](t=>!e(t)),e(s[am])&&(l[am]=null)
 const t=(o.roster||[])[ac](e=>e&&!es(e.member,s))
-t[ab]!==(o.roster||[])[ac](e=>e)[ab]&&(await o[aG]({roster:t}),it++),fs(s[aj]+" leaves "+o[aj])}else if([dd,a8,bE][ad](t[ao])&&s)(bE===t[ao]||a8===t[ao]&&aR===(s[af]||aR))&&(l[af]=t[ao]),fs(s[aj]+b0+t[ao])
-else{if(ch===t[ao]&&o&&!_a[ad](o[az])){await o[aG]({status:t[dh]||bS}),it++,fs(o[aj]+b0+(t[dh]||bS))
+t[ab]!==(o.roster||[])[ac](e=>e)[ab]&&(await o[aG]({roster:t}),it++),fs(s[ah]+" leaves "+o[ah])}else if([dd,a8,bE][ad](t[ao])&&s)(bE===t[ao]||a8===t[ao]&&aR===(s[af]||aR))&&(l[af]=t[ao]),fs(s[ah]+b0+t[ao])
+else{if(ch===t[ao]&&o&&!_a[ad](o[az])){await o[aG]({status:t[dh]||bS}),it++,fs(o[ah]+b0+(t[dh]||bS))
 continue}if(dg===t[ao]&&s&&t[cW]){const e=await rt(t[cW])
-if(e){const i=(s[bZ]||[])[au](),o=t=>t&&es(t[cW],e),c=i[a4](o),d=c<0?{person:ts(e,ah),bond:"",status:a0,trust:0,affection:0,respect:0,fear:0,obligation:0,history:[]}:{...i[c],history:(i[c][cZ]||[])[au]()}
-d[aV]=e[aj]
+if(e){const i=(s[bZ]||[])[au](),o=t=>t&&es(t[cW],e),c=i[a4](o),d=c<0?{person:ts(e,aj),bond:"",status:a0,trust:0,affection:0,respect:0,fear:0,obligation:0,history:[]}:{...i[c],history:(i[c][cZ]||[])[au]()}
+d[aV]=e[ah]
 for(const e of["trust","affection","respect","fear",cI])aN==typeof t[e]&&(d[e]=n("fear"===e||cI===e?0:-5,a(5,t[e])))
-t[dg]&&(d[dg]=t[dg]),t[cY]&&(d[cY]=t[cY]),d[cZ]=g(d[cZ],cl+(Qe.get(r[aj])||p)+bA+u),c<0?i[ap](d):i[c]=d,l[bZ]=i,fs(s[aj]+" now sees "+e[aj]+" as "+(t[dg]||di))}}else if(cd===t[ao]&&o&&t[dw]&&t.stance){const e=await ot(t[dw])
+t[dg]&&(d[dg]=t[dg]),t[cY]&&(d[cY]=t[cY]),d[cZ]=g(d[cZ],cl+(Qe.get(r[ah])||p)+bA+u),c<0?i[ap](d):i[c]=d,l[bZ]=i,fs(s[ah]+" now sees "+e[ah]+" as "+(t[dg]||di))}}else if(cd===t[ao]&&o&&t[dw]&&t.stance){const e=await ot(t[dw])
 if(e){const n=(e.relations||[])[au](),a=n[a4](e=>e&&es(e[aq],o)),s={...a<0?{}:n[a],faction:ts(o,aq),stance:t.stance,note:t.why||u,last_shift_turn:game.currentTurn||null}
-a<0?n[ap](s):n[a]=s,await e[aG]({relations:n}),it++,fs(e[aj]+dj+t.stance[aF]("_",b0)+" toward "+o[aj])
+a<0?n[ap](s):n[a]=s,await e[aG]({relations:n}),it++,fs(e[ah]+dj+t.stance[aF]("_",b0)+" toward "+o[ah])
 continue}}else if((cJ===t[ao]||"loses_item"===t[ao])&&s&&t[bL]){const n=e=>e&&(e[ak]&&t[bL][ak]?e[ak]===t[bL][ak]:(e[bk]||e)===(t[bL][bk]||t[bL])),a=(s[a2]||[])[au](),i=a[aE](e=>n(e[bL])),r=e(t[bL][bk]||t[bL])[aF](/-/g,b0)
 if(cJ===t[ao]){i||(l[a2]=a[aM]([{item:t[bL],quantity:1,key:e(t[bL][bk]||t[bL][ak]||bL)}]))
 const o={...s[aO]||{}}
-b5!==t[dx]||n(o[b5])||(l[aO]={...o,...l[aO]||{},weapon:t[bL]}),bU!==t[dx]||n(o[bU])||(l[aO]={...o,...l[aO]||{},offhand:t[bL]}),"accessory"!==t[dx]||(o[aS]||[])[aE](n)||(l[aO]={...o,...l[aO]||{},accessories:(o[aS]||[])[aM]([t[bL]])}),Object[cc](l)[ab]&&fs(s[aj]+" now has the "+r+(t[dx]&&"carried"!==t[dx]?cm+t[dx]+cD:""))}else if(i){l[a2]=a[ac](e=>!n(e[bL]))
+b5!==t[dx]||n(o[b5])||(l[aO]={...o,...l[aO]||{},weapon:t[bL]}),bU!==t[dx]||n(o[bU])||(l[aO]={...o,...l[aO]||{},offhand:t[bL]}),"accessory"!==t[dx]||(o[aS]||[])[aE](n)||(l[aO]={...o,...l[aO]||{},accessories:(o[aS]||[])[aM]([t[bL]])}),Object[cc](l)[ab]&&fs(s[ah]+" now has the "+r+(t[dx]&&"carried"!==t[dx]?cm+t[dx]+cD:""))}else if(i){l[a2]=a[ac](e=>!n(e[bL]))
 const e={...s[aO]||{}}
 let t=!1
-for(const a of[b5,bU])n(e[a])&&(e[a]=null,t=!0);(e[aS]||[])[aE](n)&&(e[aS]=(e[aS]||[])[ac](e=>!n(e)),t=!0),t&&(l[aO]=e),fs(s[aj]+" no longer has the "+r)}}else if(cH===t[ao]&&t.fruit){const e=await game.files("Kit").get(t.fruit),n=await game.files("Secret").get("Devil Fruit discoveries"),a=n&&n.fruit_finds||[],i=a[bq](e=>e.kit_name===t.fruit),r=o||await rt(t[cW]),c=s&&s[aC]||[],d=e&&r&&!(s&&(s[bv]||[])[aE](e=>/-no-mi/[a3](e&&(e[bk]||e[bP]))))&&(i?cg===i.state&&C(i[aq]||i[ah])===r[av]&&(r[b7]||[])[aE](e=>e.id===i.id):bE===r.vital_status||/: dead\b/[a3](r[cx]||""))
-d&&s&&(l[bv]=[...s[bv]||[],e],l[aC]=[...c,...(t[b6]||[])[ac](e=>!c[aE](t=>C(t[al])===C(e[al])))]),d&&i&&(await r[aG]({resource_devil_fruits:r[b7][ac](e=>e.id!==i.id)}),await n[aG]({fruit_finds:a.map(t=>t===i?{...t,state:"eaten",...s&&{eater:s},kit:e}:t)}),it+=2),fs((s?s[aj]:t.why)+(d?" eats the ":" never gets the ")+t.fruit)}else if(bu===t[ao]&&s){const n=s[bi]||1
-if(!h&&t[bi]>n){l[bi]=t[bi],hs[ap](s[aj])
+for(const a of[b5,bU])n(e[a])&&(e[a]=null,t=!0);(e[aS]||[])[aE](n)&&(e[aS]=(e[aS]||[])[ac](e=>!n(e)),t=!0),t&&(l[aO]=e),fs(s[ah]+" no longer has the "+r)}}else if(cH===t[ao]&&t.fruit){const e=await game.files("Kit").get(t.fruit),n=await game.files("Secret").get("Devil Fruit discoveries"),a=n&&n.fruit_finds||[],i=a[bq](e=>e.kit_name===t.fruit),r=o||await rt(t[cW]),c=s&&s[aC]||[],d=e&&r&&!(s&&(s[bv]||[])[aE](e=>/-no-mi/[a3](e&&(e[bk]||e[bP]))))&&(i?cg===i.state&&C(i[aq]||i[aj])===r[av]&&(r[b7]||[])[aE](e=>e.id===i.id):bE===r.vital_status||/: dead\b/[a3](r[cx]||""))
+d&&s&&(l[bv]=[...s[bv]||[],e],l[aC]=[...c,...(t[b6]||[])[ac](e=>!c[aE](t=>C(t[al])===C(e[al])))]),d&&i&&(await r[aG]({resource_devil_fruits:r[b7][ac](e=>e.id!==i.id)}),await n[aG]({fruit_finds:a.map(t=>t===i?{...t,state:"eaten",...s&&{eater:s},kit:e}:t)}),it+=2),fs((s?s[ah]:t.why)+(d?" eats the ":" never gets the ")+t.fruit)}else if(bu===t[ao]&&s){const n=s[bi]||1
+if(!h&&t[bi]>n){l[bi]=t[bi],hs[ap](s[ah])
 const e=t[bi]-n
 s.hp>=s.max_hp&&(l.hp=s.hp+e*({flunky:0,master:20,soldier:5,summon:5}[s[bw]]??10)),s[bb]>=s[a9]&&(l[bb]=s[bb]+e*(by===s[bw]?8:4)),l[bh]=[...s[bh]||[],{kind:bi,label:"Canon: "+u+": level "+n+" -> "+t[bi]}]}if(!h&&t[b6]?.[ab]){const n=e=>e&&(e[ak]||e[av]||e[bk]||e[bP]),a=(e,t)=>e&&t&&(e[ak]&&t[ak]&&e[ak]===t[ak]||e[bk]&&t[bk]&&e[bk]===t[bk]),i=(s[aC]||[]).map(e=>({...e})),r=[],o=[...s[bv]||[]],c=await game.files("Technique").getMany(t[b6].map(e=>e&&e[al]||""))
 for(const[l,d]of t[b6][aK]()){if(!d||!d[al]||i[aE](e=>a(e[al],d[al])))continue
-if(!c[l]){fs("Technique "+e(d[al][bk]||"?")+" is gone: "+s[aj]+" did not learn it ("+u+cD)
+if(!c[l]){fs("Technique "+e(d[al][bk]||"?")+" is gone: "+s[ah]+" did not learn it ("+u+cD)
 continue}const t={technique:d[al],core_power:d[aA]||1,ultimate_slot:d[aB]||0}
 let h=d[cp],p=h?i[a4](e=>a(e[al],h)):-1
 for(let e=0;h&&p<0&&e<9;e++){is||=await f(game,bC)||{}
 const e=is[C(s)]?.[b6][bq](e=>a(e[al],h))
 if(!e)break
-h=e[cp],p=h?i[a4](e=>a(e[al],h)):-1}if(h&&p<0)fs(s[aj]+bA+e(d[cp][bk]||n(d[cp]))+" is not on the sheet, so "+e(d[al][bk]||n(d[al]))+" was not added ("+u+cD)
+h=e[cp],p=h?i[a4](e=>a(e[al],h)):-1}if(h&&p<0)fs(s[ah]+bA+e(d[cp][bk]||n(d[cp]))+" is not on the sheet, so "+e(d[al][bk]||n(d[al]))+" was not added ("+u+cD)
 else{p>=0?i[p]=t:i[ap](t),r[ap](e(d[al][bk]||n(d[al]))[aF](/-/g,b0))
-for(const t of c[l][bv]||[])/^(armament|observation|conquerors)-haki$/[a3](e(t&&(t[bk]||t[bP])||""))&&!o[aE](n=>a(n,t)||e(n&&(n[bk]||n[bP]))===e(t[bk]||t[bP]))&&o[ap](t)}}o[ab]>(s[bv]||[])[ab]&&(l[bv]=o),r[ab]&&(l[aC]=i,l[bi]||hs[ap](s[aj]),fs(s[aj]+" learns "+r[bp](bT)))}const a=[dk,"grunt",bJ,"officer","boss","saga-boss","legend"]
-t[aT]&&a[aZ](t[aT])>a[aZ](s[aT]||dk)&&(l[aT]=t[aT]),Object[cc](l)[ab]&&fs(s[aj]+" grows"+(l[bi]?" to level "+l[bi]:"")+(l[aT]?cm+l[aT]+cD:""))}}if(s&&null!=t[b_]&&ar!==lt(r)&&!$t(r,s)){const e=C(s),n=Je(r[aj])
-n>=(Be.ranks?.[e]??-1)&&((Be.ranks||={})[e]=n,t[b_]&&!J({primaryFaction:l[am]||s[am]})?(Be.owed||={})[e]=t[b_]:(s.rank_held||"")!==t[b_]&&(l.rank_held=t[b_],fs(s[aj]+(t[b_]?dj+t[b_]:" holds no rank now"))))}if(s&&Object[cc](l)[ab]&&(await s[aG](l),it++,l[af]||am in l)){const e=Ft[C(s)]||[i.base[C(s)]?.[0]||"",-1]
+for(const t of c[l][bv]||[])/^(armament|observation|conquerors)-haki$/[a3](e(t&&(t[bk]||t[bP])||""))&&!o[aE](n=>a(n,t)||e(n&&(n[bk]||n[bP]))===e(t[bk]||t[bP]))&&o[ap](t)}}o[ab]>(s[bv]||[])[ab]&&(l[bv]=o),r[ab]&&(l[aC]=i,l[bi]||hs[ap](s[ah]),fs(s[ah]+" learns "+r[bp](bT)))}const a=[dk,"grunt",bJ,"officer","boss","saga-boss","legend"]
+t[aT]&&a[aZ](t[aT])>a[aZ](s[aT]||dk)&&(l[aT]=t[aT]),Object[cc](l)[ab]&&fs(s[ah]+" grows"+(l[bi]?" to level "+l[bi]:"")+(l[aT]?cm+l[aT]+cD:""))}}if(s&&null!=t[b_]&&ar!==lt(r)&&!$t(r,s)){const e=C(s),n=Je(r[ah])
+n>=(Be.ranks?.[e]??-1)&&((Be.ranks||={})[e]=n,t[b_]&&!J({primaryFaction:l[am]||s[am]})?(Be.owed||={})[e]=t[b_]:(s.rank_held||"")!==t[b_]&&(l.rank_held=t[b_],fs(s[ah]+(t[b_]?dj+t[b_]:" holds no rank now"))))}if(s&&Object[cc](l)[ab]&&(await s[aG](l),it++,l[af]||am in l)){const e=Ft[C(s)]||[i.base[C(s)]?.[0]||"",-1]
 e[2]=l[af]||e[2]||i.base[C(s)]?.[2]||aR,am in l&&(e[3]=l[am]?.[bk]||""),Ft[C(s)]=e}}}if(Object[cc](y)[ab]){is||=await f(game,bC)||{}
 for(const[e,t]of Object[aK](y))is[e]={who:t.who,moves:[...is[e]?.[b6]||[],...t[b6]]}
 await h(game,bC,is),it++}await r[aG]({world_changes_applied:!0}),it++,rs[ab]&&fs("("+u+cD)}const ms=[]
 for(const e of s(hs)){if(ms[ab]||ls||cs>1||!ue(32)||it+2>ae||le()){ms[ap](e)
 continue}const t=await rt(e)
 if(!t)continue
-const n={$type:ah,name:t[aj]}
+const n={$type:aj,name:t[ah]}
 for(const e of[bi,bw,aY,bz,aC,"flaws","hp",bb,"race_mods","stat_mods",dy,"innate"])n[e]=t[e]
 const{sheet:a}=Y(JSON.parse(JSON[ay](n)),t[bi]||1,t[bw],await X(game,n)),s={}
 for(const e of[aY,bz,aC,t.hp>=t.max_hp&&"hp",t[bb]>=t[a9]&&bb])null!=a[e]&&(s[e]=a[e])
@@ -395,12 +396,12 @@ e&&t>(e.current_year||1522)&&it<ae&&(await e[aG]({current_year:t}),it++,gs=t)}ca
 for(let e=0;e<Wn[ab];e++)if(Un(e)&&Wn[e][1]>p){ws=e
 break}const ys=[]
 for(let e=0;e<Wn[ab]&&ys[ab]<5;e++)Un(e)&&Wn[e][1]>p&&ys[ap]({name:Wn[e][0],day:Wn[e][1],days_remaining:Wn[e][1]-p})
-const vs=De(dl),bs=De(cK),_s=[...s(vs[aM](Ga))],ks=[...s(bs[aM]([...Ve][ac](e=>Ua(Ye.get(e))[ab])))],$s=[...s(De(cL)[aM](Ke.map(e=>e[aj])))],xs=[],Ss=13-ia[ab]-w(br,os)[ab]-w(bj,ms)[ab]>0
+const vs=De(dl),bs=De(cK),_s=[...s(vs[aM](Ga))],ks=[...s(bs[aM]([...Ve][ac](e=>Ua(Ye.get(e))[ab])))],$s=[...s(De(cL)[aM](Ke.map(e=>e[ah])))],xs=[],Ss=13-ia[ab]-w(br,os)[ab]-w(bj,ms)[ab]>0
 let js=0
 for(const t of $s){const n=ue(6)&&it+3<=ae
 if(Ss&&w(cL,xs[aM]([t]))[ab]<2&&(!n||js>=2||le())){xs[ap](t)
 continue}if(!n){fs("Not remembered at its place: "+t)
-continue}const a=Ke[bq](e=>e[aj]===t)||(await tt([t]))[0],s=a&&ag===(Ze.get(t)||a[az])&&e(a[bo]||"").trim()?Tt(a):"",i=a&&a[aw]&&aw===a[aw][bf]?a[aw]:null
+continue}const a=Ke[bq](e=>e[ah]===t)||(await tt([t]))[0],s=a&&ag===(Ze.get(t)||a[az])&&e(a[bo]||"").trim()?Tt(a):"",i=a&&a[aw]&&aw===a[aw][bf]?a[aw]:null
 let r=null
 try{const e=e=>game.files("Location").get(e)
 r=s&&await e(s)||(s&&i&&ue(1)?await e(i):null)}catch(e){r=null}const o=r&&A(r,cl+(Qe.get(t)||a[aW]||p)+bA+e(a[bo]).trim(),"world")
@@ -420,8 +421,8 @@ else{let t=0
 const s=n(0,a(8,se-ce-3)),i=_s[ac](e=>Ye.has(e)||t++<s)
 Ms=_s[ac](e=>!i[ad](e))
 const r=await tt(i),o=Be.at||={},l=Be.off||=[]
-i[bF]((t,n)=>{for(const a of Ua(r[n])){const n=C(a[ah]),s=Je(t)
-!n||Rt(a[ah])||Pt[t]?.[aJ][ad](n)||o[n]&&!(o[n][1]<s)||(o[n]=[a.to,s],$n[ap](e(a[ah][bk]||n)+bA+a.to))}})
+i[bF]((t,n)=>{for(const a of Ua(r[n])){const n=C(a[aj]),s=Je(t)
+!n||Rt(a[aj])||Pt[t]?.[aJ][ad](n)||o[n]&&!(o[n][1]<s)||(o[n]=[a.to,s],$n[ap](e(a[aj][bk]||n)+bA+a.to))}})
 for(const e of ks)l[ad](e)||l[ap](e)}}Object[cc](Ft)[ab]&&(Be.states=Ft),Object[cc](Wt)[ab]&&(Be[dc]=Wt)
 const Is=s(Be[bG]||[])
 for(const e of Ve){for(const[t,n]of Object[aK](i.needs))n[ad](Je(e))&&Is.add(o[t][0])
@@ -462,7 +463,7 @@ a=e,s=Ys[dm],i=ee||(ht?l?bM+t+". It waits for the crew at "+M(o)+(Ht&&Wn[ws][3]?
 const o=e=>({lasts:db,fields:[{kind:a$,label:cC,text:T(a,160)},{kind:"count",label:"Days remaining",value:s,min:0,display:aN},{kind:a$,label:"Timing",text:T(i,160)},{kind:b9,label:"Canon event file",each:[{kind:a$,label:c3,text:"Unknown"}],entries:e},{kind:a$,label:bD,text:T(t,160)},{kind:a6,label:a7,hidden:!0,items:["scan: "+la,"ahead: "+da,"start: "+Mt][aM](ia.map(e=>co+e))[aM](Xs)[au](0,16).map(ei)},...Za[b1]?[{kind:a6,label:cy,hidden:!0,items:[...Za][au](-16).map(e=>({text:e,state:"done"}))}]:[],...Ma[ab]?[{kind:a6,label:bI,hidden:!0,items:Ma}]:[]]})
 try{await Qs(o(r))}catch(e){await Qs(o(r.map(e=>({...e,ref:{name:e.ref[aV]}}))))}}const ti=xt.map(e=>c4+e),ni=(e,t,n)=>e[ab]&&ti[ap](t+e[bp]("; ")+n)
 qs[ab]&&ti[ap]("Give the news in one brief News Coo delivery. Let the crew respond."),rn[ab]&&ti[ap](c4+rn.map(e=>e[bY]+(e[aU]?" cannot happen off-screen: "+e[aU]+". Rule it diverged unless played.":cn.has(e[bY])?" is in play with the crew. Play it here. Then rule it happened if it went as canon. Otherwise use instead."+S:" happens off-screen unless played: its people are free."+S)+(e[di][0]?b0+T(e[di][0],210)[aF](/[^.…]$/,"$&."):""))[bp](b0)),ni(He,"Not changed: ",". A settled canon event keeps its ruling."),ni(Ge,"No World Event file is called: ",". Use the exact names given.")
-const ai=e=>Ta[ac](t=>"era"===t.kind===e).map(e=>e.form),si=ai(!0),ii=ai(!1)
+const ai=e=>Ta[ac](t=>"era"===t.kind===e).map(e=>e.form)[ac]((e,t,n)=>n.lastIndexOf(e)===t),si=ai(!0),ii=ai(!1)
 si[ab]&&ti[ap]("New lasting looks opened: "+si[bp](bT)+". Run Transform with the character and that form when they are in a scene."),ii[ab]&&ti[ap]("Forms now Ready: "+ii[bp](bT)+bQ)
 for(const e of Ta)e.tier&&ti[ap](e.form+": mastery Tier "+e.tier+" is on the sheet already.")
 if(gs&&ti[ap]("A new year began: it is now "+gs+bQ),ni(rs,"The world changed: ",". Tell the player only what their character would hear."),ni(Ka,"Canon items changed hands: ",bQ),on[b1]&&ti[ap]("World changes are waiting, so "+on[b1]+" canon event(s) wait for the next run."),ni(Aa,"If it took place in play, name it in happened: ",bQ),Zt[b1]&&!P&&!H)for(const[e]of Fn)aa[ab]<6&&Zt.has(e)&&Pn(e)&&!Qn(e)&&!aa[aE](t=>t[aV]===e)&&aa[ap]({name:e,day:p,tell:1})

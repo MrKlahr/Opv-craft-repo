@@ -308,6 +308,7 @@ For Next Canon Event. Starting facts and outcomes for confirmed events only.
   ["[W7] 65 - Aqua Laguna hits",65,["Sogeking (Usopp)"],false],
   ["[W7] 66 - Arrival at Enies Lobby",66,["Enies Lobby (Robin)"],false],
   ["[W7] 66 - Luffy defeats Rob Lucci — Gear Second",66,["Gear Second (Luffy)"],false],
+  ["[W7] 67 - The Thousand Sunny launches",67,["Casual (Robin)"],false],
   ["[DRE] 883 - Doflamingo's true nature",883,["Viola (Violet)"],false],
   ["[DRE] 884 - Usopp becomes God",884,["Kyros (Thunder Soldier)"],false],
   ["[WAN] 944 - Yasuie's execution",944,["Hiyori (Komurasaki)","Shimotsuki Yasuie (Tonoyasu)"],false],

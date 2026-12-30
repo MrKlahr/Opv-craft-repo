@@ -1279,9 +1279,19 @@
       "causes-card": {
         "type": "Card",
         "props": {},
-        "visible": {
-          "$state": "/causes/0"
-        },
+        "visible": [
+          {
+            "$state": "/causes/0"
+          },
+          {
+            "neq": "resolved",
+            "$state": "/status"
+          },
+          {
+            "neq": "diverged",
+            "$state": "/status"
+          }
+        ],
         "children": [
           "causes-card-gl",
           "causes-rows"

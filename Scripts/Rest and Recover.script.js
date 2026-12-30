@@ -235,7 +235,8 @@ xe.event=e?.record&&e.record[az]?.[an]===t[az]?.[an]?S(e.record,t):t}}le=xe[cE]
 let $e=null
 const Ie=re[aG][bb](e=>e[ao])?.[a_]?.[ab],je=[],Ce=[],Te=[],Ne=[],Re=[],Oe=[],Pe=[],Fe=ah===n&&!B&&/-rest$/[aK](ne)
 let De=0,Me=0,Ae=Date.now()
-if(aA===n&&!ie.got){const e=(e,t)=>(e[ar]||[])[a2](e=>!/ \(fight\)$/[aK](e)&&t[aK](e)),t=[],n=xe[aD]&&xe[aD][aO][bK](xe[aD][aP])
+const We=aA===n||al===n&&B>=24
+if(We&&!ie.got){const e=(e,t)=>(e[ar]||[])[a2](e=>!/ \(fight\)$/[aK](e)&&t[aK](e)),t=[],n=xe[aD]&&xe[aD][aO][bK](xe[aD][aP])
 for(const a of await game.files("Character").getMany(te[aj](e=>aO===e[cg]).map(e=>n?.[bb](t=>t.sheet===e[an])?.id||e[an]))){const n=String(a?.[aJ]?.[aN]||"")
 if(!a||ap===a[aL]||ap===a[af]||n[ag](bM)&&n[bv](bM)[0]===ne)continue
 const i=e(a,/^(no food|hungry|starving$)/i),r=e(a,/^(no water|parched)/i);(i||r)&&t[aC]([a[aq],i,r])}const a=t[aj](e=>e[1])[aa],i=t[aj](e=>e[2])[aa],{took:r}=t[aa]?await scripts.sailPlan({by:"sail",ship:"",restock:{food:-a,water:-i,fed:1}}):{}
@@ -259,8 +260,8 @@ continue}const w=N||t.scene_id||"",k=w&&y===w?g?Number(g[1]):/:night$/[aK](s)?4:
 let x=S[aj](e=>!/ \(fight\)$/[aK](e))
 const $=[]
 let I=!1
-if(aA===n){const t=e=>x[a2](t=>e[aK](t)),n=t(/^(no food|hungry|starving$)/i),a=t(/^(no water|parched)/i),[i,r]=(ie.got||{})[e[aq]]||[1,1],s=i&&t(/^starving/i),o=i&&r&&t(/^(no food|hungry|no water|parched)/i)
-I=(n||a)&&i&&r&&x[ag](a5),x=x[aj](e=>!(i&&/^(no food|hungry|starving)/i[aK](e)||r&&/^(no water|parched)/i[aK](e))),s&&x[aC]("Starving (until a night's rest)"),i&&r?(o||s)&&$[aC]((s?"fed: Hungry ends, Starving ends after a night's rest":"fed and watered: shortage ends")+(I?"; the collapse ends":"")):Ce[aC](e[aq]+" (no "+(i?"Water":r?"Food":"Food or Water")+" aboard)")}const j=f(x),C=x[a2](e=>h[aK](e))
+if(We){const t=e=>x[a2](t=>e[aK](t)),a=t(/^(no food|hungry|starving$)/i),i=t(/^(no water|parched)/i),[r,s]=(ie.got||{})[e[aq]]||[1,1],o=r&&t(/^starving/i),l=r&&s&&t(/^(no food|hungry|no water|parched)/i)
+I=(a||i)&&r&&s&&x[ag](a5),x=x[aj](e=>!(r&&/^(no food|hungry|starving)/i[aK](e)||s&&/^(no water|parched)/i[aK](e))),o&&x[aC]("Starving (until a night's rest)"),r&&s?(l||o)&&$[aC]((o&&aA===n?"fed: Hungry ends, Starving ends after a night's rest":"fed and watered: shortage ends")+(I?"; the collapse ends":"")):Ce[aC](e[aq]+" (no "+(r?"Water":s?"Food":"Food or Water")+" aboard)")}const j=f(x),C=x[a2](e=>h[aK](e))
 if(aA===n&&!ie.cook&&d(e,"hearty-cooking")){ie.cook=e[aq]
 for(const t of ie[bB])t!==e[aq]&&te[aC]({name:t,kind:cl,key:ne})}if(al!==n&&!ie[aV]&&d(e,"field-medic")){ie[aV]=e[aq]
 for(const t of ie[bB])t!==e[aq]&&te[aC]({name:t,kind:aV,key:ne})}al===n||ie[bB][ag](e[aq])||ie[bB][aC](e[aq]),al===n&&x[a2](e=>/^starving \(until/i[aK](e))&&(x=x[aj](e=>!/^starving \(until/i[aK](e)),$[aC]("rested: Starving ends"))
@@ -282,12 +283,12 @@ E&&E.max&&(E.after=e.hp,E.rest=e[aJ]?.[aN]),Ne[aC](e),Te[aC]({n:e[aq],hp:[H,P,u(
 for(const e of c){if(!e)continue
 const t={};(e[ay]||[])[aa]&&(t[ay]=[]),Object.assign(t,await v(0,e))
 const n=e[aJ]||{};(Object[ch](n.technique_uses||{})[aa]||(n.overdrives_used||[])[aa]||(n.card_marks||[])[aa])&&(t[aJ]={...n,technique_uses:{},overdrives_used:[],card_marks:l(n,ce)}),Object[ch](t)[aa]&&(await _(e,t),u(e.hp)>u(e[ax])&&await e[aE]({hp:u(e[ax])}),Oe[aC](e[aq]))}const g=Date.now()
-if(Me=Math.max(Me,g-Ae),Ae=g,Ae-ee+Me>900||De>=6)break}const We=te[aT](De),Le=We[aa]>0||De>0&&Ae-ee>=1200
-if(!Le&&xe[aD]){const e=xe[aD]
-e[cE]=xe[cE]||null,e[aO]=e[aO][aj](e=>e.max&&null!=e.after),e[aO][aa]&&e[aP][aa]||delete xe[aD]}const Ee=Le?de[bm]:[{text:ne,note:n+":"+xe[az],state:bB,...ah!==n&&null!=xe.said&&{said:xe.said,...xe.heard&&{heard:!0}},...aA===n&&!B&&null!=g(xe[cE])&&{untimed:game.currentTurn}},...de[bm]],He=ah===n?aA:aA===n?al:null,qe=He&&!Le?$e||await game.playerCharacter():null
-await c(ce,{me:qe,applied:Ee,pause:[ne,n,B??null,N||null],queue:We,more:Le,conditions:Q||[],meal:ie,origin:xe,rested:Ne,clearMoves:ae?.[bs][ag](e),clearChecks:ae&&re[aM][a2](e=>"Challenge Meter"===e[an])})
-let Je=[],Ue=null
-if(!Le&&al===n&&!xe[aD]){const e=Number((/^Day (\d+)/i[cn](String(le?.[bC]??le??""))||[0,0])[1])
+if(Me=Math.max(Me,g-Ae),Ae=g,Ae-ee+Me>900||De>=6)break}const Le=te[aT](De),Ee=Le[aa]>0||De>0&&Ae-ee>=1200
+if(!Ee&&xe[aD]){const e=xe[aD]
+e[cE]=xe[cE]||null,e[aO]=e[aO][aj](e=>e.max&&null!=e.after),e[aO][aa]&&e[aP][aa]||delete xe[aD]}const He=Ee?de[bm]:[{text:ne,note:n+":"+xe[az],state:bB,...ah!==n&&null!=xe.said&&{said:xe.said,...xe.heard&&{heard:!0}},...aA===n&&!B&&null!=g(xe[cE])&&{untimed:game.currentTurn}},...de[bm]],qe=ah===n?aA:aA===n?al:null,Je=qe&&!Ee?$e||await game.playerCharacter():null
+await c(ce,{me:Je,applied:He,pause:[ne,n,B??null,N||null],queue:Le,more:Ee,conditions:Q||[],meal:ie,origin:xe,rested:Ne,clearMoves:ae?.[bs][ag](e),clearChecks:ae&&re[aM][a2](e=>"Challenge Meter"===e[an])})
+let Ue=[],Be=null
+if(!Ee&&al===n&&!xe[aD]){const e=Number((/^Day (\d+)/i[cn](String(le?.[bC]??le??""))||[0,0])[1])
 if(e>0&&(xe.crew||[])[aa]>=2&&ce[am]?.[cr]!==e&&Date.now()-ee<900)try{const t=new Map,n=new Map
 for(const e of Ne)e&&e[ad]!==Ie&&(e[ad]&&t.set(e[ad],e),e[aq]&&n.set(String(e[aq])[ac](),e))
 const a=[],i=[],l=[]
@@ -295,7 +296,7 @@ for(const e of xe.crew){const r=e.id&&t.get(e.id)||e[an]&&n.get(String(e[an])[ac
 r?a[aC]({f:r,type:e.type||ai}):bc===e.type?l[aC](e):i[aC](e)}const c=async(e,t,n)=>{if(!n[aa])return
 const i=n.map(e=>e.id?{referenceId:e.id,fileTypeSlug:t}:e[an])
 for(const n of await game.files(e).getMany(i))n&&n[ad]!==Ie&&a[aC]({f:n,type:t})}
-await c(br,ai,i),await c("NPC",bc,l),Je=await async function(e,t){const n=e[aj](e=>e?.f&&ap!==e.f[aL]&&ap!==e.f[af])
+await c(br,ai,i),await c("NPC",bc,l),Ue=await async function(e,t){const n=e[aj](e=>e?.f&&ap!==e.f[aL]&&ap!==e.f[af])
 if(n[aa]<2||!t)return[]
 const a=bX+t+": shared camp and watch",i=e=>e&&("hostile"===e[aS]||"ended"===e[aS]),r=e=>(e?.[cz]||[])[a2](e=>String(e)[ag](a)),l=e=>i(e)||r(e)?null:(e?.trust||0)<2?"trust":(e?.[bL]||0)<2?bL:null
 let c=null
@@ -312,14 +313,14 @@ const i=e.f,l=t.f,c=(i[aQ]||[])[aT](),h=o(c,l),u={referenceId:l[ad],slug:l[cC],f
 if(r(f))continue
 f[bj]||(f[bj]=u),f[an]=l[aq],f.bond||(f.bond=bD),f[aS]&&"heard of"!==f[aS]||(f[aS]=bd)
 const p=f[n]||0,m=Math.min(2,p+1)
-m!==p&&(f[n]=m,f[cz]=s(f[cz],a),h<0?c[aC](f):c[h]=f,await i[aE]({relationships:c}),d[aC](i[aq]+" about "+l[aq]+" ("+n+bR+p+"->"+m+")"))}return d}(a,e),Je[aa]&&await r(game,cr,e)}catch(e){Ue="Camp bond skipped: could not update companion bond."}}const Be=re[aM][bb](e=>bt===e[an]),ze={}
-let Qe=null
-Le||al!==n||(Qe=B>=24?(B>=48?Math[b8](B/24)+" days have":"A day has")+" passed here: say so in your reply"+(w(le,1)?", and that it is "+String(le)[av](/^.*, /,""):"")+bH:!w(le,1)||k(le)?"A night has passed here: say in your reply that the night passed and morning came.":"The long rest is over and it is "+String(le)[av](/^.*, /,"")+": say that hour in your reply.")
+m!==p&&(f[n]=m,f[cz]=s(f[cz],a),h<0?c[aC](f):c[h]=f,await i[aE]({relationships:c}),d[aC](i[aq]+" about "+l[aq]+" ("+n+bR+p+"->"+m+")"))}return d}(a,e),Ue[aa]&&await r(game,cr,e)}catch(e){Be="Camp bond skipped: could not update companion bond."}}const ze=re[aM][bb](e=>bt===e[an]),Qe={}
 let Ve=null
-const Ge=xe.out
-if(!Le&&(aA===n||al===n||Ge)){const e=Be&&(Be[aX]||[])[bb](e=>bO===e[bC]),t=e&&String(e[bx]||"")[cm](),a=t&&!/^not set$/i[aK](t)?t:null
-Ve=(Ge?"The player's character was out for "+B+" hour"+(B>1?"s":"")+". ":"")+(al===n||B>=6?(B>=48?Math[b8](B/24)+" days passed":B>=24?"A day passed":al!==n||w(le,1)&&!k(le)?"Hours passed":"A night passed")+", and the opposition used it. One enemy or rival of "+(a||cc)+" completes a full step of their plan off screen: do what the Episode tracker's If the player does nothing says, or move them where their goal takes them.":"An hour passed. One enemy or rival of "+(a||cc)+" takes a small step off screen: they scout, gather, close in or send word.")+" Show it in this reply as its own last paragraph, starting with the bold word Meanwhile: one or two sentences of what the player's character sees, hears or is told. The first move against someone the player cares about is a warning they can still act on, not a loss."}let Ke=null
-if(!Le){const e=Be
+Ee||al!==n||(Ve=B>=24?(B>=48?Math[b8](B/24)+" days have":"A day has")+" passed here: say so in your reply"+(w(le,1)?", and that it is "+String(le)[av](/^.*, /,""):"")+bH:!w(le,1)||k(le)?"A night has passed here: say in your reply that the night passed and morning came.":"The long rest is over and it is "+String(le)[av](/^.*, /,"")+": say that hour in your reply.")
+let Ge=null
+const Ke=xe.out
+if(!Ee&&(aA===n||al===n||Ke)){const e=ze&&(ze[aX]||[])[bb](e=>bO===e[bC]),t=e&&String(e[bx]||"")[cm](),a=t&&!/^not set$/i[aK](t)?t:null
+Ge=(Ke?"The player's character was out for "+B+" hour"+(B>1?"s":"")+". ":"")+(al===n||B>=6?(B>=48?Math[b8](B/24)+" days passed":B>=24?"A day passed":al!==n||w(le,1)&&!k(le)?"Hours passed":"A night passed")+", and the opposition used it. One enemy or rival of "+(a||cc)+" completes a full step of their plan off screen: do what the Episode tracker's If the player does nothing says, or move them where their goal takes them.":"An hour passed. One enemy or rival of "+(a||cc)+" takes a small step off screen: they scout, gather, close in or send word.")+" Show it in this reply as its own last paragraph, starting with the bold word Meanwhile: one or two sentences of what the player's character sees, hears or is told. The first move against someone the player cares about is a warning they can still act on, not a loss."}let Xe=null
+if(!Ee){const e=ze
 if(e){const t=(e,t)=>"list"===e[cg]&&e[bC]===t,n=e[aX].findIndex(e=>t(e,"Done")||t(e,"Just finished")),a=[],i=new Set
 let r=e[aX].map(e=>{if(!t(e,ck)&&!t(e,"Side quests"))return e
 const n=[]
@@ -329,19 +330,19 @@ const s=n>=0&&e[aX][n].items||[],o=new Set,l=[]
 for(const e of a.reverse()[bK](s)){const t=String(e[bx]||"")[cm]()[ac]()
 o.has(t)||(o.add(t),l[aC](e))}const c={...n>=0?e[aX][n]:{kind:"list"},label:"Done",items:l[aT](0,8)}
 if(n>=0?r=r.map((e,t)=>t===n?c:e):a[aa]&&(r=r[bK]([c])),JSON[au](r)!==JSON[au](e[aX])){const{name:t,...n}=e
-ze[bt]={...n,fields:r},a[aa]&&(Ke="Moved to Done on the Quest log: "+a.map(e=>e[bx])[bh](" | ")[aT](0,300)+bH)}const d=r[bb](e=>t(e,ck))
-d&&!(d.items||[])[a2](e=>"open"===e.state||!e.state)&&(Ke=(Ke?Ke+bR:"")+"The Main quest has no open step: add the next one from the active Arc's question.")}}let Xe=null,Ye=null,Ze=null
-const et=ce[am]?.[bI]&&ce[b3]?.[cd]
-if(!(Le||al===n&&et)){const e=al===n,t=Be,a=await async function(game,e,t){const n=e&&e.Season,a=((t||[])[bb](e=>bt===e[an])||{})[aX]||[],i=n&&n[an]?n[an]:String((a[bb](e=>bO===e[bC])||{})[bx]||"")[cm]()
+Qe[bt]={...n,fields:r},a[aa]&&(Xe="Moved to Done on the Quest log: "+a.map(e=>e[bx])[bh](" | ")[aT](0,300)+bH)}const d=r[bb](e=>t(e,ck))
+d&&!(d.items||[])[a2](e=>"open"===e.state||!e.state)&&(Xe=(Xe?Xe+bR:"")+"The Main quest has no open step: add the next one from the active Arc's question.")}}let Ye=null,Ze=null,et=null
+const tt=ce[am]?.[bI]&&ce[b3]?.[cd]
+if(!(Ee||al===n&&tt)){const e=al===n,t=ze,a=await async function(game,e,t){const n=e&&e.Season,a=((t||[])[bb](e=>bt===e[an])||{})[aX]||[],i=n&&n[an]?n[an]:String((a[bb](e=>bO===e[bC])||{})[bx]||"")[cm]()
 return!i||/^not set$/i[aK](i)?null:game.files("Arc").get(i)}(game,ce[am],t?[t]:[])
-if(e&&a)if((a[cL]||[])[aa])bd!==a[aS]&&cs!==a[aS]?Xe="Follow Do First for the closed season's World Update and successor.":a[cL].every(e=>b0===e[aS])&&(Xe="Run World Update with season true: it closes the season and offers its card.")
-else if(bd!==a[aS]&&cs!==a[aS])Xe="Arc check: "+a[aq]+" is "+(a[aS]||"not active")+". Open the next season in this reply: follow New sea: turn the Arc from step 2."
+if(e&&a)if((a[cL]||[])[aa])bd!==a[aS]&&cs!==a[aS]?Ye="Follow Do First for the closed season's World Update and successor.":a[cL].every(e=>b0===e[aS])&&(Ye="Run World Update with season true: it closes the season and offers its card.")
+else if(bd!==a[aS]&&cs!==a[aS])Ye="Arc check: "+a[aq]+" is "+(a[aS]||"not active")+". Open the next season in this reply: follow New sea: turn the Arc from step 2."
 else{const e=(a.resolution_conditions||[]).map((e,t)=>t+1+") "+String(e)[cm]())[bh](bA)
-Xe="Arc check, "+a[aq]+" (open since day "+(a.opened_day??"?")+"). Question: "+String(a[cM]||b1)[cm]()+". It ends when one of these is true: "+(e||b1)+". Rule now from what happened in play. If one is true or the question is answered, follow New sea: turn the Arc in this reply. If none is, write the Arc's currentSituation new with update(): one short paragraph, where things stand today and what is in motion."}if(a){const t=(e,t)=>{const n=String(e||"")[av](/\s+/g,bR)[cm]()
+Ye="Arc check, "+a[aq]+" (open since day "+(a.opened_day??"?")+"). Question: "+String(a[cM]||b1)[cm]()+". It ends when one of these is true: "+(e||b1)+". Rule now from what happened in play. If one is true or the question is answered, follow New sea: turn the Arc in this reply. If none is, write the Arc's currentSituation new with update(): one short paragraph, where things stand today and what is in motion."}if(a){const t=(e,t)=>{const n=String(e||"")[av](/\s+/g,bR)[cm]()
 return n[aa]>t?n[aT](0,t-1).trimEnd()+"…":n},n=a&&a[cL]||[],i=n[bb](e=>e&&b0!==e[aS])||null,r=i?function(e,n,a,i){const r=cA+n[bY]+" of "+a
 return n[cB]?[[bE,t(e,158)],[bf,t(r+aZ+n.title+" ("+n[az]+"), draft: "+n.what_happens,158)],["Cast",t((n.cast||[])[bh](aZ),158)],[ct,t((n.opponents||[])[bh](aZ)||"Nobody to fight in this episode.",158)],[a6,t(n.if_ignored,158)],[bu,t("The choice: "+String(n.choice||"")[av](/^The choice:\s*/i,""),158)],[bP,t("Possible ending: "+n.cliffhanger,158)],...i?[[b2,t(i,158)]]:[]]:[[bE,t(e,158)],[bf,r+", Not written yet."],[bu,"Not written yet. Run Plan Season with no input before play."],...i?[[b2,t(i,158)]]:[]]}(a[cM],i,n[aa],a.currentSituation):[[bE,"No season planned."],[bf,aH],["Cast",aH],[ct,aH],[a6,aH],[bu,aH],[bP,aH]],s=re[aM][bb](e=>"Episode"===e[an]),o=s?r.map(([e])=>String(((s[aX]||[])[bb](t=>t[bC]===e)||{})[bx]||""))[bh](bM):null,l=(s?.[aX]||[])[bb](e=>"Rewrite first"===e[bC])
-if(i?.[cB]&&l&&l[bx][a7](cA+i[bY]+bR)&&r.splice(7,1,[l[bC],l[bx]]),s?.[aX]?.[aa]===r[aa]&&o===r.map(e=>e[1])[bh](bM)||(ze.Episode={hidden:!0,lasts:"game",fields:r.map(([e,t])=>({kind:bx,label:e,text:t}))},Ze="The Episode tracker is rewritten"+(i?" from "+a[aq]+", episode "+i[bY]:": no season is planned")+bH),e&&i&&bd===a[aS]){const e=n[aj](e=>e&&!1===e[cB]&&b0!==e[aS])[aa],t=" Run Plan Season with review true for episode "+i[bY]+". Answer its episode_check from this scene and follow its next_call."
-Ye=String(a[cM]||"")[a7]("Skeleton:")?"The season is rolled but its first question is not answered. Answer it now, in this reply: run Plan Season with no input and do what its result says.":e?e+" episodes of the season are not written out. Write them now, in this reply: run Plan Season with no input, then run Plan Season with episodes: the unwritten episodes it asks for, up to 4 in one call."+(!1===i[cB]?"":t):"Episode check."+t}}}Object[ch](ze)[aa]&&await game.currentState.update({trackers:ze})
-const tt=!Le&&xe[aD],nt=qe&&ap!==qe[aL]&&ap!==qe[af]&&u(qe.hp)<=0?qe[aq]+" is still down ("+u(qe.hp)+"/"+u(qe[ax])+" Health)"+(tt?bH:": run Rest and Recover with pause "+He+" next."):null,at=ah===n?fe?"Breather after the fight":"Breather":aA===n?"Meal and rest":"Night's rest",it=[ke?"No pause was given and a fight just ended, so this is a breather.":null,je[aa]?at+": "+je[bh](bA)+bH:null,Je[aa]?"Camp bond: "+Je[bh](bA)+bH:Ue,Ce[aa]?"The meal could not be made for "+Ce[bh](aZ)+": the shortage stays.":null,nt,ae&&ae.away[aa]?"Not here, so no "+(ah===n?ah:"rest")+": "+ae.away[bh](aZ)+bH:null,Pe[aa]?"No sheet for "+Pe[bh](aZ)+": not rested.":null,Oe[aa]?"Scene effects ended for "+Oe[bh](aZ)+bH:null,ae&&ae[bs][aa]?"Ended: "+ae[bs][bh](aZ)+bH:null,ae?ae[a4]:null,Re[aa]?Re[bh](bA)+" can level up: offer Apply level-up after the scene.":null,We[aa]?We[aa]+" still to rest.":Le?"Recovery paid. Finish the scene checks.":null,Qe,Ke,Xe,Ye,Ze,tt?ce[b3]?.[aB]?"After Fight brings everyone back, run Do First for the victors' decision.":F(tt):Ve][aj](Boolean),rt=Le||tt?null:al===n?ce[b3]?.[cd]?.started?"Run World Update with night: true. Follow next_call.":"Run World Update with night: true as your last call.":nt?"Run Rest and Recover with pause "+He+bH:null
-return!Ce[aa]||rt||Le||it[aC]("Play the crew's response to the shortage. If the crew finds food or water, run Sail with restock."),{tell_them:it[bh](bR),next_call:rt,run_again:Le?'Run Rest and Recover again with pause_id: "'+ne+'".':null,pause_id:ne,pause:n,recovered:je,healed:Te[aa]?Te:null,ready_for_level_up:Re[aa]?Re:null}}})
+if(i?.[cB]&&l&&l[bx][a7](cA+i[bY]+bR)&&r.splice(7,1,[l[bC],l[bx]]),s?.[aX]?.[aa]===r[aa]&&o===r.map(e=>e[1])[bh](bM)||(Qe.Episode={hidden:!0,lasts:"game",fields:r.map(([e,t])=>({kind:bx,label:e,text:t}))},et="The Episode tracker is rewritten"+(i?" from "+a[aq]+", episode "+i[bY]:": no season is planned")+bH),e&&i&&bd===a[aS]){const e=n[aj](e=>e&&!1===e[cB]&&b0!==e[aS])[aa],t=" Run Plan Season with review true for episode "+i[bY]+". Answer its episode_check from this scene and follow its next_call."
+Ze=String(a[cM]||"")[a7]("Skeleton:")?"The season is rolled but its first question is not answered. Answer it now, in this reply: run Plan Season with no input and do what its result says.":e?e+" episodes of the season are not written out. Write them now, in this reply: run Plan Season with no input, then run Plan Season with episodes: the unwritten episodes it asks for, up to 4 in one call."+(!1===i[cB]?"":t):"Episode check."+t}}}Object[ch](Qe)[aa]&&await game.currentState.update({trackers:Qe})
+const nt=!Ee&&xe[aD],at=Je&&ap!==Je[aL]&&ap!==Je[af]&&u(Je.hp)<=0?Je[aq]+" is still down ("+u(Je.hp)+"/"+u(Je[ax])+" Health)"+(nt?bH:": run Rest and Recover with pause "+qe+" next."):null,it=ah===n?fe?"Breather after the fight":"Breather":aA===n?"Meal and rest":"Night's rest",rt=[ke?"No pause was given and a fight just ended, so this is a breather.":null,je[aa]?it+": "+je[bh](bA)+bH:null,Ue[aa]?"Camp bond: "+Ue[bh](bA)+bH:Be,Ce[aa]?"The meal could not be made for "+Ce[bh](aZ)+": the shortage stays.":null,at,ae&&ae.away[aa]?"Not here, so no "+(ah===n?ah:"rest")+": "+ae.away[bh](aZ)+bH:null,Pe[aa]?"No sheet for "+Pe[bh](aZ)+": not rested.":null,Oe[aa]?"Scene effects ended for "+Oe[bh](aZ)+bH:null,ae&&ae[bs][aa]?"Ended: "+ae[bs][bh](aZ)+bH:null,ae?ae[a4]:null,Re[aa]?Re[bh](bA)+" can level up: offer Apply level-up after the scene.":null,Le[aa]?Le[aa]+" still to rest.":Ee?"Recovery paid. Finish the scene checks.":null,Ve,Xe,Ye,Ze,et,nt?ce[b3]?.[aB]?"After Fight brings everyone back, run Do First for the victors' decision.":F(nt):Ge][aj](Boolean),st=Ee||nt?null:al===n?ce[b3]?.[cd]?.started?"Run World Update with night: true. Follow next_call.":"Run World Update with night: true as your last call.":at?"Run Rest and Recover with pause "+qe+bH:null
+return!Ce[aa]||st||Ee||rt[aC]("Play the crew's response to the shortage. If the crew finds food or water, run Sail with restock."),{tell_them:rt[bh](bR),next_call:st,run_again:Ee?'Run Rest and Recover again with pause_id: "'+ne+'".':null,pause_id:ne,pause:n,recovered:je,healed:Te[aa]?Te:null,ready_for_level_up:Re[aa]?Re:null}}})
 

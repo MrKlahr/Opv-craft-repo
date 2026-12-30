@@ -65,7 +65,7 @@ const kVivre = (e, t, x, st) => kS({ gap: "none", align: "center", bgImage: KA +
 // SHARED:CARDVIVRE:END
 export default defineScript({
   description:
-    "Shows a Flaw or Skill coming into play: whose it is and what set it off. It returns the rule: play it out in the story. Give character, trait (the Flaw's or Skill's name) and cause. For the player's character a Flaw with a choice gets buttons, and the card writes the Valor loss. For an NPC you decide and write it. For a Skill an event sets off (a knock-out survived), you apply what it gives.",
+    "Shows a Flaw or Skill coming into play: whose it is and what set it off. It returns the rule: play it out in the story. Give character, trait (the Flaw's or Skill's name) and cause. For the player's character a Flaw with a choice gets buttons, and the card writes the Valor loss. For an NPC you decide and write it. For a Skill an event sets off, do what the result says.",
   beforeNarrationTrigger:
     "An event sets off a Flaw (taunt, broken code, fallen ally) or an event Skill (knock-out survived), no other script fits.",
   input: {
@@ -108,10 +108,12 @@ export default defineScript({
     const t = target || "them";
     const choices = flaw && mine ? (CHOICES[key] || []).map((x) => ({ label: x.label.replace(/\{t\}/g, t), note: (x.note || "").replace(/\{t\}/g, t), valor: x.valor || 0, condition: x.condition || null })) : [];
     const rule = String(it.effect || "").slice(0, 600);
+    // Crisis counted twice (turn 92e4adbf): a Skill whose in_play names no "GM's call", or a Kit Skill the sheet or a fight script counts, is not the GM's to apply.
+    const counted = Boolean(file?.triggers?.length || (!flaw && file && (file.in_play ? !file.in_play.includes("GM's call") : file.stat_adjustments?.length || ["conqueror-s-pressure", "great-accuracy", "great-evasion", "sulong"].includes(key))));
     return {
       who: c.$name, who_file: c.$id, trait: it.name, trait_file: file ? file.$id : null, kind: flaw ? "Flaw" : "Skill", rank: it.rank_label || null,
       rule, cause: cause || null, target: target || null, choices, chosen: null,
-      tell_them: c.$name + "'s " + (flaw ? "Flaw " : "Skill ") + it.name + " comes into play" + (cause ? " (" + cause + ")" : "") + ": " + rule + (choices.length ? " The player chooses on the card." : flaw ? " Decide for them by their personality, and write any Valor it costs." + ((CHOICES[key] || []).length === 1 && CHOICES[key][0].condition ? " Write ▼ " + CHOICES[key][0].condition + " on their Fighters row." : "") : " Apply what it gives now and write it on their sheet; say the gain in one line of table talk."),
+      tell_them: c.$name + "'s " + (flaw ? "Flaw " : "Skill ") + it.name + " comes into play" + (cause ? " (" + cause + ")" : "") + ": " + rule + (choices.length ? " The player chooses on the card." : counted ? " The sheet, the scripts or its button on the player's card count this. Change nothing on the sheet; say it in one line of table talk." : flaw ? " Decide for them by their personality, and write any Valor it costs." + ((CHOICES[key] || []).length === 1 && CHOICES[key][0].condition ? " Write ▼ " + CHOICES[key][0].condition + " on their Fighters row." : "") : " Apply what it gives now and write it on their sheet; say the gain in one line of table talk."),
       next_call: null,
       run_again: null,
     };

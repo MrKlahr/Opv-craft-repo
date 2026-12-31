@@ -21,10 +21,9 @@ const began=(at<0||(nowMet&&!(row.history||[]).length))&&/^(Day \d+), ([^:]+): (
 const seen=(row.has_seen||[]).slice(),told=(row.told||[]).slice(),pass=(lines||[]).slice();for(const s of m.seen||[]){const t=lcut(s,60);if(!t||seen.some((x)=>low(x)===low(t)))continue;if(seen.length>=SEEN_MAX){const i=seen.findIndex((x)=>/^move: /.test(x));if(i<0&&/^move: /.test(t)){say("has seen is full: "+t+" not kept");continue;}
 say("has seen is full: "+seen.splice(i<0?0:i,1)[0]+" dropped");}
 seen.push(t);n++;}
-for(const l of m.told||[]){const t=lcut(l,160);if(!t||told.some((x)=>low(x)===low(t)))continue;if(told.length>=TOLD_MAX){say("told holds "+TOLD_MAX+" lasting facts, the most: fact not saved");continue;}
-told.push(t);n++;}
-let list=(row.learned||[]).slice(),old=(row.older||[]).slice();for(const l of pass){const t=lcut(l,160);if(!t||list.concat(old,told).some((x)=>low(x)===low(t)))continue;list.push(t);n++;while(list.length>LEARN_MAX)old.push(list.shift());while(old.length>LEARN_OLD){let i=old.findIndex((x,k)=>k+1<old.length&&x.length+old[k+1].length+3<=300);if(i<0)i=0;old.splice(i,2,lcut(old[i]+" | "+old[i+1],300));}
-}
+let list=(row.learned||[]).slice(),old=(row.older||[]).slice();for(const l of m.told||[]){const t=lcut(l,160);if(!t||told.concat(old).some((x)=>low(x)===low(t)))continue;if(told.length>=TOLD_MAX)old.push(told.splice(Math.max(0,told.findIndex((x)=>/: secret from /.test(x))),1)[0]);told.push(t);n++;}
+for(const l of pass){const t=lcut(l,160);if(!t||list.concat(old,told).some((x)=>low(x)===low(t)))continue;list.push(t);n++;while(list.length>LEARN_MAX)old.push(list.shift());}
+while(old.length>LEARN_OLD){let i=old.findIndex((x,k)=>k+1<old.length&&x.length+old[k+1].length+3<=300);if(i<0)i=0;old.splice(i,2,lcut(old[i]+" | "+old[i+1],300));}
 if(!n)return null;row.name=p.$name||p.name||row.name||m.name;if(seen.length)row.has_seen=seen;if(told.length)row.told=told;if(list.length)row.learned=list;if(old.length)row.older=old;if(at<0)out.push(row);else out[at]=row;return out;}
 function sceneRecord(scene){const people=(scene.people||[]).filter(p=>!p.hidden||p.hidden.how!=="unseen");return{place:scene.place&&{name:scene.place.name,file:scene.place.file||null},time:scene.time,present:people.map(p=>p.name),who:people.filter(p=>!p.isPlayer&&p.file&&["character","npc"].includes(p.file.fileTypeSlug)).map(p=>p.name),facts:[]};}
 function mergeScene(a,b){const join=k=>[...new Set([...(a[k]||[]),...(b[k]||[])])];return{...a,...b,present:join("present"),who:join("who"),facts:join("facts")};}

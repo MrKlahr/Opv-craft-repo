@@ -4,7 +4,7 @@
   "name": "NPC",
   "contentType": "json",
   "designation": "character",
-  "schemaHash": "4cdc280e-058a-0649-fe30-c949f376ccaf",
+  "schemaHash": "c1143780-289b-f0d8-cbae-606711da8ed6",
   "schema": {
     "type": "object",
     "required": [
@@ -40,6 +40,18 @@
         "keyField": true,
         "maxLength": 160,
         "description": "Look, role and one trait, in one line."
+      },
+      "race": {
+        "type": "string",
+        "title": "Race",
+        "reference": {
+          "targets": [
+            {
+              "fileTypeSlug": "race"
+            }
+          ]
+        },
+        "description": "What they are: Human, Fishman, Mink, Giant and so on. Empty: not known."
       },
       "image": {
         "type": "object",
@@ -819,6 +831,18 @@
         },
         "children": []
       },
+      "sel-race": {
+        "type": "Select",
+        "props": {
+          "label": "Race",
+          "value": {
+            "$state": "/race"
+          },
+          "placeholder": "Select race...",
+          "fileTypeSlug": "race"
+        },
+        "children": []
+      },
       "speech-l": {
         "type": "Text",
         "props": {
@@ -856,6 +880,7 @@
           "who-card-gl",
           "description-text",
           "id-row-gender",
+          "id-row-race",
           "speech-l",
           "speech-text"
         ]
@@ -1027,6 +1052,7 @@
           "defaultOpen": false
         },
         "children": [
+          "sel-race",
           "sel-monster",
           "sel-faction",
           "sel-home",
@@ -1149,6 +1175,27 @@
           "className": "uppercase tracking-[0.15em] text-[11px] text-center"
         },
         "children": []
+      },
+      "id-row-race": {
+        "type": "Stack",
+        "props": {
+          "gap": "sm",
+          "align": "center",
+          "className": "flex-nowrap w-full min-w-0",
+          "direction": "horizontal"
+        },
+        "visible": {
+          "$and": [
+            {
+              "$state": "/race"
+            }
+          ]
+        },
+        "children": [
+          "id-row-race-l",
+          "id-row-race-d",
+          "id-row-race-v"
+        ]
       },
       "rel-current": {
         "type": "Text",
@@ -1346,6 +1393,40 @@
           "id-row-gender-d",
           "id-row-gender-v"
         ]
+      },
+      "id-row-race-d": {
+        "type": "Stack",
+        "props": {
+          "gap": "none",
+          "bgImage": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/d327de88-6b29-4ca8-8f0b-04f08ae18e4d",
+          "className": "flex-1 min-w-4 h-0.5",
+          "direction": "vertical",
+          "bgImageFit": "tile-x"
+        },
+        "children": []
+      },
+      "id-row-race-l": {
+        "type": "Text",
+        "props": {
+          "text": "Race",
+          "color": "#9aa0ad",
+          "variant": "caption",
+          "className": "uppercase tracking-wider text-[11px] shrink-0"
+        },
+        "children": []
+      },
+      "id-row-race-v": {
+        "type": "ReferenceValue",
+        "props": {
+          "source": {
+            "$state": "/race"
+          },
+          "field": "$title",
+          "fileTypeSlug": "race",
+          "color": "#f1e6cf",
+          "className": "shrink-0 max-w-[70%] text-right text-sm font-semibold"
+        },
+        "children": []
       },
       "rel-edit-hint": {
         "type": "Text",

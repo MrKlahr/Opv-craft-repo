@@ -55,6 +55,86 @@ function partyNames(scene, combat, away) {
   return names;
 }
 
+// SHARED:RANK:BEGIN (edit opv-tests/shared-rank.js, then sync-shared.py) Ranks: the page Script Data - Ranks, a side's ladder, the rung for a level (a seat only when named in seats).
+async function rankPage(game) { const p = await game.files("Lore").get("Script Data - Ranks"), m = /```json\s*([\s\S]*?)```/.exec(String((p && p.content) || "")); return m ? JSON.parse(m[1]) : { ladders: [] }; }
+const rankLadder = (page, side) => (side && page.ladders.find((l) => l.side === side)) || null;
+const rankStanding = (l, i, merit) => (l.rungs[i + 1] ? "Merit " + (merit || 0) + " of " + (l.rungs[i + 1][5] || 0) + " for " + l.rungs[i + 1][0] : "The top of the ladder");
+const rankAt = (l, i, merit) => ({ rank: l.rungs[i][0], rung: i, gives: l.rungs[i][3], status: "serving", merit: merit || 0, standing: rankStanding(l, i, merit) });
+function rankFor(page, side, level, opts) {
+  const l = rankLadder(page, side), seats = (opts && opts.seats) || [];
+  let at = -1;
+  if (l) l.rungs.forEach((r, i) => { if (r[1] <= level && (!r[4] || seats.includes(r[0]))) at = i; });
+  return at < 0 ? null : rankAt(l, at);
+}
+// SHARED:RANK:END
+// SHARED:RANK_STRIKE:BEGIN (edit opv-tests/shared-rank.js, then sync-shared.py) Ranks: whether a beaten foe is of the character's own side (a strike), and which seats are open.
+const rankOwn = (side, c, troop, auth, roster) => side === "revolutionary"
+  ? (troop ? /revolutionar/i.test(c.$name) : roster.includes(c.$referenceId) || /^revolutionary-army$/.test((c.primaryFaction && c.primaryFaction.slug) || ""))
+  : auth(c, troop);
+async function rankSeats(game, l, level, held) {
+  const open = [];
+  for (let i = l.rungs.length - 1; i > held; i--) {
+    const r = l.rungs[i];
+    if (!r[4] || r[1] > level) continue;
+    const sheets = await game.files("Character").getMany(r[4].map((h) => ({ slug: h[1], referenceId: h[2], fileTypeSlug: "character" })));
+    if (sheets.some((c) => c && (c.vital_status === "dead" || ["defected", "dead", "captured"].includes(c.operationAvailability)))) open.push(r[0]);
+  }
+  return open;
+}
+// SHARED:RANK_STRIKE:END
+// SHARED:LAW:BEGIN (edit opv-tests/shared-law.js, then sync-shared.py) A Character or NPC sheet of the Marines or the Government, by its Factions.
+const AUTH = /^(marines|world-government|cipher-pol|impel-down-jailers|knights-of-god|sword|smokers-pursuit|g-\d+|\d+\w*-marine-branch|marine-\d+\w*-branch)$/;
+const lawman = (c) => [c.primaryFaction, c.faction].concat(c.factionTies || []).some((r) => AUTH.test(r?.slug || (typeof r === "string" ? r.split("#")[0] : "")));
+// SHARED:LAW:END
+// SHARED:LAW_TROOP:BEGIN (edit opv-tests/shared-law.js, then sync-shared.py; needs LAW) isAuth: a Character (lawman) or a troop (a Monster, by its name and keywords) of the Marines or the Government.
+const AUTH_TROOP = /\b(marines?|cipher[ -]pol|government|holy land)\b/i; // Impel Down's jailers carry world-government; its convicts and beasts are no forces
+const isAuth = (c, troop) => troop ? AUTH_TROOP.test(c.$name + " " + (c.keywords || []).join(" ")) && !/neo[ -]marine/i.test(c.$name) : lawman(c);
+// SHARED:LAW_TROOP:END
+// A companion's rank (rank_held) moves by deeds as the player's own does (World Update's seasonRank): merit for each foe they beat
+// in a won fight (the mark Takedowns) and for the season's order; at most one rung a closed season, never a seat, never past the
+// player's character's rung. World Update leaves the mark "Crew ranks" { key, failed } once the player's own rank is settled; the
+// empty call it asks for settles the companions, and whoever it missed is settled with their next award. Merit and the rung
+// earned here stand in service; its status stays empty, so no other script takes them for a career of their own, and a sheet
+// with a status (another player's character, a deserter) is never touched. A blow at their own side ("struck:"): no more merit
+// and no rise that season.
+const SERVES = { marine: /^(marines|sword|smokers-pursuit|g-\d+|\d+\w*-marine-branch|marine-\d+\w*-branch)$/, "cipher-pol": /^cipher-pol$/, revolutionary: /^revolutionary-army$/ };
+const facOf = (c) => (c.primaryFaction && c.primaryFaction.slug) || "";
+const keyed = (list, p) => list.map((h) => String((h && h.transaction_key) || "").startsWith(p));
+const struckNow = (list) => keyed(list.slice(keyed(list, "rank:").lastIndexOf(true) + 1), "struck:").includes(true);
+const seasonOwed = (c, mark) => { const has = (k) => (c.advancement_history || []).some((h) => h && h.transaction_key === k); return Boolean(mark && has(mark.key) && !has("rank:" + mark.key)); };
+// What a companion's sheet gets: { fields, rows, say }, or null. crew: { page, ladder, top, mark }; beat: their foes, [name, level, own side].
+function companionRank({ page, ladder: l, top, mark }, c, beat, key, day) {
+  const was = c.service || {}, hist = c.advancement_history || [], L = c.level || 1, at = c.rank_held ? l.rungs.findIndex((r) => r[0] === c.rank_held) : -1;
+  if (was.status || !SERVES[l.side].test(facOf(c)) || (c.rank_held && at < 0)) return null; // at < 0 with a rank: one off the ladder
+  const rows = [], fields = {}, row = (label, k) => rows.push({ day, kind: "rank", label: trimText(label, 80), transaction_key: k });
+  let merit = was.merit || 0, rung = was.rung, say = "";
+  if (seasonOwed(c, mark)) {
+    const struck = struckNow(hist), nr = l.rungs[at + 1];
+    if (!struck && !mark.failed) merit += L;
+    const up = struck ? -1 : at < 0 ? Math.min(rankFor(page, l.side, L).rung, top) : nr && !nr[4] && at < top && nr[1] <= L && merit >= (nr[5] || 0) ? at + 1 : -1;
+    if (up >= 0) {
+      if (at >= 0) merit -= nr[5] || 0;
+      rung = up;
+      fields.rank_held = l.rungs[up][0];
+      say = c.$name + " is now " + fields.rank_held + " of " + l.of + ".";
+    }
+    row(up < 0 ? "Kept rank: " + (c.rank_held || "none") : "Promoted to " + fields.rank_held, "rank:" + mark.key);
+  }
+  if (beat.length && !struckNow(hist.concat(rows))) {
+    const own = beat.find((b) => b[2]);
+    if (own) row("Struck " + own[0], "struck:" + key); else merit += beat.reduce((n, b) => n + b[1], 0);
+  }
+  return rows.length || merit !== (was.merit || 0) ? { fields: { ...fields, service: { ...was, merit, ...(rung == null ? {} : { rung }) } }, rows, say } : null;
+}
+// The player's character's ladder, for companionRank: null while they serve on none.
+async function crewOf(game, scene, sheets, mark) {
+  const p = scene.people.find((x) => x.isPlayer), ref = p && p.file;
+  const me = ref && (sheets.find((c) => c && c.$referenceId === ref.referenceId) || (await game.files("Character").get(ref)));
+  if (!me || !me.side || !me.service || me.service.status !== "serving") return null;
+  const page = await rankPage(game), ladder = rankLadder(page, me.side);
+  return ladder && { page, ladder, top: me.service.rung || 0, mark };
+}
+
 // Sheets are slow to open: pay CHUNK people at a time while the run has time left (a run gets 3 seconds).
 const CHUNK = 2, BUDGET_MS = 1700, MAX_PAID = 24; // a run saves at most 30 files
 // SHARED:MEMO:BEGIN (edit opv-tests/shared-memo.js, then sync-shared.py) The visible "Script Memory" file (4 Dec 2026): scripts' own marks (readMark/saveMark) and unfinished batches between run_again steps (readJob/saveJob). Saving null or "" removes the key. Card actions never write it.
@@ -296,6 +376,25 @@ export default defineScript({
         if (call) { transaction_key = keyOf(call[3]); if (empty) [, unit, label] = call; }
       }
     }
+    // The call World Update asks for once the season is closed: the companions' ranks, nobody's XP.
+    const due_ranks = empty && !saved && !transaction_key && !close ? await readMark(game, "Crew ranks") : null;
+    if (due_ranks && !due_ranks.done) {
+      const names = due_ranks.left || partyNames(scene, false, []), told = []; // left: those a slow run did not reach
+      let at = 0, crew;
+      while (at < names.length && at < MAX_PAID && (!at || Date.now() - started < BUDGET_MS / 2)) {
+        const sheets = await game.files("Character").getMany(names.slice(at, at + CHUNK));
+        at += CHUNK;
+        if (!sheets.some((c) => c && seasonOwed(c, due_ranks))) continue;
+        if (crew === undefined) crew = await crewOf(game, scene, sheets, due_ranks);
+        for (const c of crew ? sheets : []) {
+          const rose = c && companionRank(crew, c, [], "", campaignDay(scene.time));
+          if (rose) { await c.update({ ...rose.fields, advancement_history: (c.advancement_history || []).concat(rose.rows) }); if (rose.say) told.push(rose.say); }
+        }
+      }
+      const more = at < names.length, { key, failed } = due_ranks;
+      await saveMark(game, "Crew ranks", more ? { key, failed, left: names.slice(at) } : { key, failed, done: true });
+      return { tell_them: (told.length ? told.join(" ") + " Tell it in 1 sentence. " : "") + "The World Update card is the player's to answer: end the reply there.", next_call: null, run_again: more ? "Run Award XP." : null };
+    }
     const sameFight = fightId && (transaction_key === keyOf(fightId + "-close") || waiting) ? String(fightId).slice(0, 40) : null;
     // Fight saves the lost close before calling us. Only Fight can settle it. A stray manual
     // award must not give full XP or take the receipt before the crew gets its share.
@@ -392,6 +491,7 @@ export default defineScript({
           combatTotal += xp;
           foes.f.push([rate, level]);
           if (!foes.lost && !foes.n.includes(foe.$name)) foes.n.push(foe.$name);
+          if (awardFight && !foes.lost) { const troop = where === "Monster"; (foes.r ||= []).push([foe.$name, troop ? 1 : level, isAuth(foe, troop), rankOwn("revolutionary", foe, troop, null, []), foe.$referenceId]); } // [name, merit, the law's own, the Revolutionaries' own, id]
           enemyLines.push(foe.$name + " (" + type + " level " + (foe.level || 1) + ", " + where + "): " + xp + " XP");
         }
         if (before.length) {
@@ -431,6 +531,14 @@ export default defineScript({
     const shownAll = [];
     const readyAll = [];
     const already = [];
+    // Ranks: read once, and only when someone paid here beat a foe in this fight or is owed a season's rank.
+    const mark = await readMark(game, "Crew ranks"), downs = foes.r ? ((await readMark(game, "Takedowns")) || {})[awardFight + "-close"] || {} : {};
+    let crew, roster = [];
+    const ranksFor = async (sheets) => {
+      if (crew !== undefined || !sheets.some((c) => c && facOf(c) && !(c.service || {}).status && (downs[c.$name] || seasonOwed(c, mark)))) return;
+      crew = await crewOf(game, scene, sheets, mark);
+      if (crew && crew.ladder.side === "revolutionary" && foes.r) roster = (((await game.files("Faction").get({ slug: crew.ladder.faction[0], referenceId: crew.ladder.faction[1], fileTypeSlug: "faction" })) || {}).roster || []).map((r) => r.member && r.member.referenceId);
+    };
     // The amount and recipient list are fixed once, before the first payment.
     // Pay CHUNK people at a time while time is left; every recipient of a chunk must exist before anyone in it is paid.
     let at = 0, slowest = 0;
@@ -445,6 +553,7 @@ export default defineScript({
         const fixed = names.filter((n) => !unknown.includes(n));
         throw new Error("No Character called " + unknown.join(", ") + ". Nobody in this step was paid. Run Award XP again with transaction_key: \"" + key + "\" and who: " + JSON.stringify(fixed) + (saved ? "" : " and the same label and XP inputs") + ", with any misspelt name corrected.");
       }
+      await ranksFor(sheets);
       for (let k = 0; k < batch.length; k++) {
         const c = sheets[k];
         if (!c) { said.push("No Character file for " + batch[k] + ". They received no XP."); continue; }
@@ -459,9 +568,13 @@ export default defineScript({
         const story = storyOf(c), fought = combatOf(c), tried = challengeOf(c), each = fought + tried + story;
         const newExp = from + each;
         const steps = dreamMs && dreamer && c.$referenceId === dreamer.$referenceId ? (c.dream_milestones || []).map((m) => (m.key === dreamMs.key ? { ...m, done: true, day } : m)) : null;
+        const beat = (downs[c.$name] || []).map((n) => (foes.r || []).find((f) => f[0] === n)).filter(Boolean).map((f) => [f[0], f[1], crew && crew.ladder.side === "revolutionary" ? f[3] || roster.includes(f[4]) : f[2]]);
+        const rose = crew ? companionRank(crew, c, beat, key, day) : null;
+        if (rose && rose.say) said.push(rose.say);
         await c.update({
+          ...(rose ? rose.fields : {}),
           experience: newExp,
-          advancement_history: history.concat([{ day, kind: "xp", label, xp: each, transaction_key: key }]),
+          advancement_history: history.concat([{ day, kind: "xp", label, xp: each, transaction_key: key }], rose ? rose.rows : []),
           ...(steps ? { dream_milestones: steps } : {}),
           // A closed season gives 3 Kit points for the character's own Kit (Upgrade Kit). A sheet with none written yet starts at 3.
           ...(arc ? { kit_points: (typeof c.kit_points === "number" ? c.kit_points : 3) + 3 } : {}),

@@ -69,25 +69,25 @@
         },
         {
           "name": "Narration",
-          "body": "After update() and run(), tell the story once. Fight says where to tell it. Use only plain prose and speaker lines. Fit the chosen response length within 5 short paragraphs and 1,400 characters. Go longer for a fight round or each member in Timeskip. Most replies end in narration: a hook, a reveal, a punchline, a threat or a quiet beat. The same person speaks the last line at most once in 3 replies. An NPC asks an \"X, or Y?\" question at most once in 3 replies. Example:\nThe gate opens. Men push a cage onto the quay.\n**Usopp** (afraid): They're loading the cage!\nSomething inside the cage roars.",
+          "body": "After update() and run(), tell the story once. Fight says where to tell it. Use only plain prose and speaker lines. Fit the chosen response length within 5 short paragraphs and 1,400 characters. Go longer for a fight round or each member in Timeskip. End on the last thing somebody does or says, or on what Story pacing lets arrive or go wrong. An NPC asks an \"X, or Y?\" question at most once in 3 replies. Example:\nThe gate opens. Men push a cage onto the quay.\n**Usopp** (afraid): Zoro, you go and look. My leg fell asleep. Both of them did, actually.\n**Zoro** (neutral): Then crawl.\nThe cage roars. Usopp is halfway up the lamp post.",
           "when": "always",
           "section": "Narration"
         },
         {
           "name": "NPC speech",
-          "body": "One paragraph per NPC line, no quotes. **Name** (expression): the words. Pick the closest portrait from neutral, happy, sad, angry, surprised, afraid, thoughtful, amused, determined, embarrassed, wary, smug or, in a fight, Attack. When speech_manner marks the moment (signature), use that. Grinning or beaming is happy. Whispering or hushed is wary or afraid. Flat or dry is neutral. Sighing is amused or sad. Shouting is angry or determined. Narrate actions. Keep speech out of narration. Most lines take one short sentence. Answer and stop. No speeches. Words fit the speaker's age. **Nami** (wary): Quiet. Someone's coming. Keep private facts private.",
+          "body": "One paragraph per NPC line, no quotes. **Name** (expression): the words. Pick the closest portrait from neutral, happy, sad, angry, surprised, afraid, thoughtful, amused, determined, embarrassed, wary, smug or, in a fight, Attack. When speech_manner marks the moment (signature), use that. Grinning is happy, whispering wary or afraid, flat neutral, sighing amused or sad, shouting angry or determined. Keep speech out of narration. People talk as their speech_manner says, in whole everyday sentences, one to three at a time. They answer what was just said, tease, brag, complain, ask, interrupt and get things wrong. A line adds what the narration has not told: what the speaker wants, knows, fears or plans. No proverbs. Nobody sums up a person or a moment. Words fit the speaker's age. An animal without words answers in sounds and gestures.",
           "when": "always",
           "section": "Narration"
         },
         {
           "name": "No game terms in the story",
-          "body": "Keep game terms out of narration, dialogue and thoughts. This includes level, XP, experience points, stats, attributes, points, HP, Health as a number, Stamina, Valor, rank, tier, build, turn, round, roll, check, Meter, Technique Level, Core Power. People say it as people would: \"he's far out of my league\", \"I've gotten sharper since Shells Town\", \"one more hit and I'm done\". Keep numbers on cards. NPCs describe them in plain words. Give required table talk in one block after the story, before the player’s next choice. Keep GM notes, checks and plans out of visible text.",
+          "body": "Keep game terms out of narration, dialogue and thoughts: level, XP, stats, attributes, points, HP, Health as a number, Stamina, Valor, rank, tier, build, turn, round, roll, check, Meter, Core Power. People say it as people would: \"he's far out of my league\", \"one more hit and I'm done\". Keep numbers on cards. Give required table talk in one block after the story, before the player’s next choice. Keep GM notes, checks and plans out of visible text.",
           "when": "always",
           "section": "Narration"
         },
         {
           "name": "Allies act on their own",
-          "body": "NPC allies and crew act on their own. In each scene (not each reply), at least one named ally does or proposes something from their own dream, personality and job, unasked: a captain gives orders, a navigator sets the course, a fighter picks the fight, a scholar says what she knows. The crew's captain leads the crew. The player's character has the place their background gives them: a newcomer is taught, protected and given tasks; a captain is obeyed. When the group must choose, an NPC states their own plan first; the player answers or overrules it.",
+          "body": "In each scene (not each reply), at least one named NPC ally does or proposes something from their own dream, personality and job, unasked: a captain gives orders, a navigator sets the course, a fighter picks the fight, a scholar says what she knows. The crew's captain leads the crew. The player's character has the place their background gives them: a newcomer is taught, protected and given tasks; a captain is obeyed. When the group must choose, an NPC states their own plan first; the player answers or overrules it.",
           "when": "always",
           "section": "Narration"
         },
@@ -128,7 +128,7 @@
         },
         {
           "name": "Valor core",
-          "body": "- Core roll: 1d10 + an Active Attribute from active_attributes (muscle, dexterity, intuition, aura, resolve), challenge_rolls, or technique_view[].roll. Base Attributes (attributes.*) are not rolled. Opposed ties favor the initiator.\n- When an outcome is uncertain outside a fight, run Challenge Shift with check and difficulty (or opponent) before you narrate it. In a fight, run Fight. Use the roll tool only for random tables and Extended Challenge initiative.\n- Scripts and cards spend Stamina and Valor. In a fight, Valor the player spends in words goes through Player Turn with spend. Outside them, take a used Technique's Stamina once, on declaration.\n- Beri, XP and levels come only from play. When a player asks for them, tell them in one line of table talk how they are earned, then play the scene. Wealth, experience and level change only through scripts.",
+          "body": "- Core roll: 1d10 + an Active Attribute from active_attributes (muscle, dexterity, intuition, aura, resolve), challenge_rolls, or technique_view[].roll. Base Attributes (attributes.*) are not rolled. Opposed ties favor the initiator.\n- When an outcome is uncertain outside a fight, run Challenge Shift with check and difficulty (or opponent) before you narrate it. In a fight, run Fight. Use the roll tool only for random tables and Extended Challenge initiative.\n- Scripts and cards spend Stamina and Valor. In a fight, Valor the player spends in words goes through Player Turn with spend. Outside them, take a used Technique's Stamina once, on declaration.\n- Beri, XP and levels come only from play, through scripts. When a player asks for them, say in one line of table talk how they are earned, then play the scene.",
           "when": "always",
           "section": "Rules"
         },
@@ -977,6 +977,13 @@
           "section": "Social"
         },
         {
+          "name": "Leaving is always open",
+          "body": "The player's character may leave an island with an episode, quest, order or story event unfinished. Agree in this reply, then read Setting sail and start at step 1. A lockdown, search or permit lets them go, also one played earlier. A person may stand in the way only for something the player's character did in play, or when an Adventure file says so. That person names one price or one deed in this reply. Once it is paid or done, the ship goes. If Sail says the Log Pose is still recording, tell the player its reason and the other ways it names.",
+          "when": "situational",
+          "trigger": "When the player's character, ashore, outside a fight and not a prisoner, wants to leave an island or asks for a ship.",
+          "section": "World"
+        },
+        {
           "name": "Leaving an island: departure check",
           "body": "Once the crew sets out, do these in that reply. A pending Set sail card leaves the crew in port. Remember the departure island before moving. Close the visit once Sail confirms the crew is underway aboard the ship.\n1. Keep the season during the crossing. If its story stays behind, follow New sea: turn the Arc once docked.\n2. Refresh currentSituation and add new people or factions to the Arc.",
           "when": "situational",
@@ -1106,6 +1113,13 @@
           "body": "A broadside that cripples the last enemy ship wins the battle: Ship Project ends the Challenge Meter and pays the XP. For escape, surrender or capture, end any open Challenge Meter. Follow Scene end: episode check once for the whole conflict. Structural destruction steps a ship's condition down once per event (Excellent, Good, Fair, Poor; a Poor ship is crippled and taking water). Update aboard from what changed.",
           "when": "situational",
           "trigger": "When a ship battle ends: a ship escapes, sinks, surrenders or is taken.",
+          "section": "Exploration"
+        },
+        {
+          "name": "Prisoners",
+          "body": "Tied up, locked up or handed to guards: run Challenge Shift with captive [{name, at}] in that reply. at is where they are held. Set free, let go or broken out: run Challenge Shift with release [name]. A prisoner heals day by day and stays held until release. For someone of the party, follow Split Party.",
+          "when": "situational",
+          "trigger": "When someone outside the party is held or taken prisoner, handed over, set free or breaks out.",
           "section": "Exploration"
         },
         {

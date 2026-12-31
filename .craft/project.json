@@ -69,7 +69,7 @@
         },
         {
           "name": "Narration",
-          "body": "After update() and run(), tell the story once. Fight says where to tell it. Use only plain prose and speaker lines. Fit the chosen response length within 5 short paragraphs and 1,400 characters. Go longer for a fight round or each member in Timeskip. End on the last thing somebody does or says, or on what Story pacing lets arrive or go wrong. An NPC asks an \"X, or Y?\" question at most once in 3 replies. Example:\nThe gate opens. Men push a cage onto the quay.\n**Usopp** (afraid): Zoro, you go and look. My leg fell asleep. Both of them did, actually.\n**Zoro** (neutral): Then crawl.\nThe cage roars. Usopp is halfway up the lamp post.",
+          "body": "After update() and run(), tell the story once. In a fight, tell it when Fight asks. Use only plain prose and speaker lines. Fit the chosen response length within 5 short paragraphs and 1,400 characters. Go longer for a fight round or each member in Timeskip. End on the last thing somebody does or says, or on what Story pacing lets arrive or go wrong. An NPC asks an \"X, or Y?\" question at most once in 3 replies. Example:\nThe gate opens. Men push a cage onto the quay.\n**Usopp** (afraid): Zoro, you go and look. My leg fell asleep. Both of them did, actually.\n**Zoro** (neutral): Then crawl.\nThe cage roars. Usopp is halfway up the lamp post.",
           "when": "always",
           "section": "Narration"
         },
@@ -1029,14 +1029,14 @@
         },
         {
           "name": "Fight narration: six-second rounds",
-          "body": "After the last fighter acts, tell each entry in Fight's rounds as one six-second scene. Write at least 3 linked sentences in present tense, one fighter to the next. Show how a blow lands, misses or fails to hurt. End on the visible effect of the final action. Keep later actions separate. Even when the player is down, use only moves and results Fight confirms. Only the acting NPC may speak, one line. When the player speaks to someone still up, they answer before the round, in one line. In table talk give only rolls, Valor spent and the player's Health, Stamina and Valor missing from the cards.",
+          "body": "When Fight asks for the story, tell each entry in its rounds as one six-second scene. Take the length and spoken line from tell_them. Write linked sentences in present tense, one fighter to the next. Show how a blow lands, misses or fails to hurt. End on the visible effect of the final action. Even when the player is down, use only moves and results Fight confirms. Only an NPC may speak, one line. When the player speaks to someone still up, they answer before the round, in one line. In table talk give only rolls, Valor spent and the player's Health, Stamina and Valor missing from the cards.",
           "when": "situational",
           "trigger": "When someone takes a turn, attacks, defends, moves or speaks in a fight.",
           "section": "Combat"
         },
         {
           "name": "Player's combat turn: the card",
-          "body": "For a saved press follow Player agency. For an action declared in chat without a press, run Fight with attack, boost or end_turn. On player_turn with no next_call or run_again, run Player Turn once to end the reply, even after an earlier failure. Tell what Fight resolved. For completed rounds put one sentence per entry in scene. For an unfinished round use recap. Omit both if already told. On an open turn with only Continue, ok, a question or a missing card, run Player Turn. Wait for the player. Skip the options list. Leave the action, move and target to them.",
+          "body": "For a saved press follow Player agency. For an action declared in chat without a press, run Fight with attack, boost, join or end_turn. On player_turn, write what Fight resolved as story text at once, before any other call. The card ends the reply: nothing written after it reaches the player. Then follow tell_them to the card. On an open turn with only Continue, ok, a question or a missing card, answer in story text, then run Player Turn. Wait for the player. Skip the options list. Leave the action, move and target to them.",
           "when": "situational",
           "trigger": "When the player acts or presses a card in combat, or it is their turn in a fight",
           "section": "Combat"

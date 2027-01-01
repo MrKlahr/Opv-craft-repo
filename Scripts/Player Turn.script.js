@@ -151,7 +151,7 @@ var n,r},Dt=(e,t,a=[...t?.[dj]||[],...t?.[aJ]||[]][c_](e=>e.key||e))=>a[ad](cL)|
 async function Ut({spend:a,scene:r,recap:o},{game},w,x,A){const C=await mt(game,"fight","now")
 if((C?.settlement||C?.close?.settled)&&Ft("Fight paused for a settlement. Run Fight."),C?.asked&&aF===a&&!C.close){const e=await wt({rescue:!0})
 if(e.gm)return{gm:e.gm}}const T=void 0===w&&await te(game)
-if(T?.[al]?.[aq]?.[bd](e=>e[aI]("act:"))&&Ft(bZ),!a&&!r?.[ab]&&!o&&T&&C?.tell===game.currentTurn&&Date.now()-C.tellAt<3500&&Ft("No card yet: the round is untold. Write it as story text first, then run playerTurn."),!a&&T&&null!=C?.wait&&C.wait!==game.currentTurn&&Ft(bZ),!a&&T&&Pt(C,game.currentTurn,T)){const e=await n(game),t=e[aC][bl](e=>e[bB]&&!e.out&&e[c4]?.referenceId===T[aT])
+if(T?.[al]?.[aq]?.[bd](e=>e[aI]("act:"))&&Ft(bZ),!a&&!r?.[ab]&&!o&&T&&C?.tell===game.currentTurn&&Date.now()-C.tellAt<2e3&&Ft("No card yet: the round is untold. Write it as story text first, then run playerTurn."),!a&&T&&null!=C?.wait&&C.wait!==game.currentTurn&&Ft(bZ),!a&&T&&Pt(C,game.currentTurn,T)){const e=await n(game),t=e[aC][bl](e=>e[bB]&&!e.out&&e[c4]?.referenceId===T[aT])
 let a=await ne(game)
 if(t&&t[af]===a?.[bV]&&C[bk]){const n=a[a6].findIndex(e=>e[af]===t[af]),r=l(e)?.[b1][bl](e=>aX===e[b8])?.text?.[aU](dh)[1]
 n>=0&&r===a[a6].at(n-1)?.[af]&&(a={...a,current:r,round:a[av]-(n?0:1)})}if(t&&t[af]!==a?.[bV]&&C.key&&C.key===nt(e,a))return{gm:Rt}}const O=T?.[al]?.[aq]?.[bd](e=>/^(hit|mv):/[cm](e))?(await yt({})).said:[],$=await async function(game){const e=/```json([^`]*)/.exec((await game.files("Lore").get("Script Data - Fight Card Texts")||{}).content)

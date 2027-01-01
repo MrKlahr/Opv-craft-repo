@@ -145,6 +145,56 @@
     "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ded938ab-3230-4af5-b0ab-29953a3152f4"
   },
   "level": 13,
+  "links": {
+    "key": "4381s2.30",
+    "files": [
+      {
+        "slug": "sea-cursed",
+        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "awakening",
+        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "fly",
+        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "reaching-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "spreading-strikes",
+        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
   "notes": "",
   "valor": 0,
   "voice": "f8cf5c2c78d4",
@@ -284,6 +334,24 @@
     "currency": "Beri"
   },
   "epithet": "Devil Child of Ohara",
+  "own_kit": [
+    {
+      "day": "",
+      "key": "transformation",
+      "why": "Held before Day 1.",
+      "kind": "core"
+    }
+  ],
+  "profile": {
+    "origin": "Ohara (West Blue)",
+    "aliases": [
+      "Miss All-Sunday",
+      "Nico Robin"
+    ],
+    "heightCm": 188,
+    "weightKg": 60,
+    "birth_year": 1494
+  },
   "sources": [
     {
       "slug": "universal-kit",
@@ -297,6 +365,13 @@
     }
   ],
   "stamina": 164,
+  "equipped": {
+    "worn": {
+      "slug": "baroque-works-suit",
+      "referenceId": "019fb390-3eea-7614-a509-4ecc4a5e2591",
+      "fileTypeSlug": "equipment"
+    }
+  },
   "keywords": [
     "baroque-works",
     "archaeologist",
@@ -306,6 +381,13 @@
     "survivor"
   ],
   "npc_type": "normal",
+  "crew_role": [
+    "Archaeologist"
+  ],
+  "info_open": {
+    "forms": true,
+    "factions": true
+  },
   "inventory": [
     {
       "item": {
@@ -376,8 +458,8 @@
     {
       "technique": {
         "slug": "robin-treinta-fleur-clutch",
-        "fileTypeSlug": "technique",
-        "referenceId": "01a25a3c-1af5-776c-8a36-63eef8b156af"
+        "referenceId": "01a25a3c-1af5-776c-8a36-63eef8b156af",
+        "fileTypeSlug": "technique"
       },
       "core_power": 14,
       "ultimate_slot": 2
@@ -403,6 +485,9 @@
   ],
   "description": "Nico Robin — Miss All-Sunday to Baroque Works, the Devil Child to the World Government, and the last person alive who can read the Poneglyphs. Crocodile's partner and the only person in the organization who knows his true identity. She manages Rain Dinners Casino as a front and runs Baroque Works intelligence operations. She is not loyal to Crocodile — she's surviving, as she always has.",
   "factionTies": [],
+  "image_brief": {
+    "portrait_prompt": "A tall, elegant woman with shoulder-length black hair and blue eyes. Calm, inscrutable expression. White hat, dark purple coat over a white dress. Poised, silent, ancient gaze. Archaeologist, assassin, survivor."
+  },
   "personality": "Enigmatic, quiet, and deeply intelligent. Robin has survived twenty years as the world's most wanted child by trusting no one and expecting betrayal at every turn. She speaks in riddles and half-truths, not out of malice but because secrets are the only armor she has. Beneath the cold exterior is a woman who desperately wants to believe in something — but every time she has, it's been burned to ash. She works for Crocodile because his protection keeps the World Government at bay, not out of loyalty. She reads Poneglyphs for him, but she hasn't told him everything.\n\nHas access to Baroque Works funds through her casino manager position. Saves carefully — she's been on the run before and knows money disappears fast. Always has an escape fund.",
   "scene_state": {
     "round": 0,
@@ -413,11 +498,13 @@
     "temporary_stamina": 0,
     "last_recovery_scene": ""
   },
+  "threat_rank": "crew",
   "canon_status": "canon",
   "relationships": [
     {
       "bond": "A boss and a partner who is using him back",
       "fear": 2,
+      "name": "Crocodile",
       "trust": -3,
       "person": {
         "slug": "crocodile",
@@ -431,16 +518,46 @@
       ],
       "respect": 2,
       "affection": -1,
-      "obligation": 1,
-      "name": "Crocodile"
+      "obligation": 1
     }
   ],
   "speech_manner": "Calm, measured, with a faintly musical quality. Speaks in complete paragraphs and deadpans dark observations in the tone she would use to discuss the weather. Never raises her voice in anger — when she is truly upset, she goes silent. Signature phrase: a soft, knowing \"Is that so?\" As a child, once she recognizes Olvia at Ohara, she calls her “Mom.”",
+  "condition_note": "Composed and watchful; every plan she makes has an exit.",
   "primaryFaction": {
     "slug": "baroque-works",
     "referenceId": "019f2857-3175-7b88-9c2a-80cb860c8a0a",
     "fileTypeSlug": "faction"
   },
+  "source_mastery": [
+    {
+      "tier": 2,
+      "source": {
+        "slug": "hana-hana-no-mi-flower-flower-fruit",
+        "referenceId": "019f9ec3-2370-75c8-a4c4-2e4d29dacaf6",
+        "fileTypeSlug": "kit"
+      },
+      "unlocked_day": "1",
+      "milestone_note": "Day 1: Miss All Sunday, blooms many limbs at once; Cien Fleur Wing and giant limbs come after the timeskip."
+    }
+  ],
+  "conversion_notes": "",
+  "dream_milestones": [
+    {
+      "key": "find-a-place-to-belong",
+      "done": false,
+      "step": "Find people who will not abandon her"
+    },
+    {
+      "key": "read-a-poneglyph",
+      "done": false,
+      "step": "Read a Poneglyph and learn part of the Void Century"
+    },
+    {
+      "key": "find-the-true-history",
+      "done": false,
+      "step": "Find the Rio Poneglyph and the true history"
+    }
+  ],
   "equipment_effect": {
     "source_key": "019fb390-3eea-7614-a509-4ecc4a5e2591",
     "flaw_grants": [],
@@ -466,118 +583,5 @@
   "temporary_effects": [],
   "enhancement_source": "equipment",
   "advancement_history": [],
-  "operationAvailability": "available",
-  "threat_rank": "crew",
-  "dream_milestones": [
-    {
-      "key": "find-a-place-to-belong",
-      "step": "Find people who will not abandon her",
-      "done": false
-    },
-    {
-      "key": "read-a-poneglyph",
-      "step": "Read a Poneglyph and learn part of the Void Century",
-      "done": false
-    },
-    {
-      "key": "find-the-true-history",
-      "step": "Find the Rio Poneglyph and the true history",
-      "done": false
-    }
-  ],
-  "image_brief": {
-    "portrait_prompt": "A tall, elegant woman with shoulder-length black hair and blue eyes. Calm, inscrutable expression. White hat, dark purple coat over a white dress. Poised, silent, ancient gaze. Archaeologist, assassin, survivor."
-  },
-  "conversion_notes": "",
-  "condition_note": "Composed and watchful; every plan she makes has an exit.",
-  "profile": {
-    "origin": "Ohara (West Blue)",
-    "heightCm": 188,
-    "weightKg": 60,
-    "birth_year": 1494,
-    "aliases": [
-      "Miss All-Sunday",
-      "Nico Robin"
-    ]
-  },
-  "equipped": {
-    "worn": {
-      "slug": "baroque-works-suit",
-      "referenceId": "019fb390-3eea-7614-a509-4ecc4a5e2591",
-      "fileTypeSlug": "equipment"
-    }
-  },
-  "source_mastery": [
-    {
-      "tier": 2,
-      "source": {
-        "slug": "hana-hana-no-mi-flower-flower-fruit",
-        "referenceId": "019f9ec3-2370-75c8-a4c4-2e4d29dacaf6",
-        "fileTypeSlug": "kit"
-      },
-      "unlocked_day": "1",
-      "milestone_note": "Day 1: Miss All Sunday, blooms many limbs at once; Cien Fleur Wing and giant limbs come after the timeskip."
-    }
-  ],
-  "crew_role": [
-    "Archaeologist"
-  ],
-  "own_kit": [
-    {
-      "kind": "core",
-      "key": "transformation",
-      "why": "Held before Day 1.",
-      "day": ""
-    }
-  ],
-  "links": {
-    "files": [
-      {
-        "slug": "sea-cursed",
-        "referenceId": "01a1a1b7-243a-74ac-b9dd-5e5cce0ad565",
-        "fileTypeSlug": "valor-flaw"
-      },
-      {
-        "slug": "awakening",
-        "referenceId": "01a230cf-1480-7204-a1c9-56ea918ddbc3",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "deeper-power",
-        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "fly",
-        "referenceId": "0b91a249-5fcc-5f9f-bdf0-205ca828a0c0",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "iron-defense",
-        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "reaching-strikes",
-        "referenceId": "01a230cf-1480-7204-a1c9-7868dd22c672",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "spreading-strikes",
-        "referenceId": "01a230cf-1480-7204-a1c9-7d9e547bdf66",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "unmovable",
-        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "world-clock",
-        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
-        "fileTypeSlug": "world-clock"
-      }
-    ],
-    "key": "4381s2.30"
-  }
+  "operationAvailability": "available"
 }

@@ -24,7 +24,7 @@ Craft's own rules for scripts, script cards, dice and trackers, from its guides.
 - get() matches an id, slug, name or reference, also a slug that differs only in hyphens, and answers null for a missing file. `include` goes one level deep.
 - file.update changes top-level fields: send the whole new list or object. Lore pages can be read, never written (READ_ONLY_FILE); computed fields throw READ_ONLY_FIELD.
 - A referenceId starts with a timestamp, so files made in one batch share their first 8 characters. To shorten an id, take its last 8 and check that they are unique.
-- game.messages() reads the chat since the last compaction, in a GM run only. A text over 2,000 characters is cut and marked `truncated`.
+- game.messages() reads the chat since the last compaction, in a GM run only. It never holds the reply being written, not even in the silent step after it: a script cannot see whether the GM has told something yet. A text over 2,000 characters is cut and marked `truncated`.
 - Two scripts that change together are proven as a pair only after the push, because `craft scripts test` runs one script from disk and the scripts it calls as pushed. Before the push, test each half: the called script with the caller's input, the caller with that answer in place of the call. Run the engine tests between the push and the publish: a push alone reaches no player.
 
 ## The scene

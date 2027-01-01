@@ -1036,7 +1036,7 @@
         },
         {
           "name": "Player's combat turn: the card",
-          "body": "For a saved press follow Player agency. For an action declared in chat without a press, run Fight with attack, boost, join or end_turn. On player_turn, run Player Turn with scene: what Fight resolved, as a list of story sentences. The card shows them and ends the reply: nothing written after it reaches the player. On an open turn with only Continue, ok, a question or a missing card, run Player Turn with scene: your answer. Wait for the player. Skip the options list. Leave the action, move and target to them.",
+          "body": "For a saved press follow Player agency. For an action declared in chat without a press, run Fight with attack, boost, join or end_turn. On player_turn, run Player Turn. Then end the reply with what Fight resolved, as story text. On an open turn with only Continue, ok, a question or a missing card, run Player Turn, then answer in story text. Wait for the player. Skip the options list. Leave the action, move and target to them.",
           "when": "situational",
           "trigger": "When the player acts or presses a card in combat, or it is their turn in a fight",
           "section": "Combat"

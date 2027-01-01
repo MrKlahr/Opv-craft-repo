@@ -205,7 +205,7 @@ Each line: kind | Name [file] | places | tags | hook | weight.
 - item | Sea Chart [sea-chart] |  | gear misc common navigation chart map navigator | A printed chart of one sea, with its ports, reefs, currents and the usual winds drawn in. | 2 | 2000
 - item | Sea Plums (Provisions) [sea-plums-provisions] |  | consumable misc common food provisions | Several dozen tart purple sea plums gathered from the gnarled trees on the uncharted atol… | 2 | 1500
 - item | Serrated Belt Knife [serrated-belt-knife] |  | weapon common signature krieg-armada hidden-weapon finesse-weapon | A sturdy belt knife with a serrated back edge, taken from Don Krieg's armor. | 2 | 5000
-- item | Ship Rations [ship-rations] |  | consumable misc common food rations provisions hardtack | A sack of hard biscuit, a piece of salt meat, dried beans and a small cask of water. | 2 | 1000
+- item | Ship Rations [ship-rations] |  | consumable misc common food rations provisions hardtack | A sack of hard biscuit, a piece of salt meat, dried beans and a small cask of water. | 2 | 2800
 - item | Shipwright Tools [shipwright-tools] |  | gear misc common shipwright tool carpenter repair ship | A canvas tool roll with a saw, an adze, a mallet, chisels, caulking irons and a ball of o… | 2 | 2500
 - item | Shipwright’s Leathers [shipwrights-leathers] |  | armor worn common shipwright labour leather | A heavy leather apron and bracers, scorched at the front from the pitch pot and cut about… | 2 | 2600
 - item | Short Sword [short-sword] |  | weapon common sword sidearm finesse-weapon | A plain straight blade about the length of a forearm — the sidearm of everyone from a car… | 2 | 1200
@@ -222,7 +222,7 @@ Each line: kind | Name [file] | places | tags | hook | weight.
 - item | Sniper's Satchel [snipers-satchel] |  | gear worn common | A worn brown leather satchel slung across the body, crammed with slingshot ammunition, ha… | 2 | 5000
 - item | Spear [spear] |  | weapon common polearm infantry finesse-weapon | Ash shaft, leaf-shaped head, and the cheapest way ever devised to make an untrained perso… | 2 | 1500
 - item | Spyglass [spyglass] |  | gear misc common spyglass telescope lookout navigation | A brass telescope in three sliding tubes, as long as a forearm when open. | 2 | 3000
-- item | Starter Provisions [starter-provisions] |  | consumable misc common everyday food provisions drink | A cloth-wrapped day of ordinary food and a filled waterskin, packed before leaving home o… | 2 | 800
+- item | Starter Provisions [starter-provisions] |  | consumable misc common everyday food provisions drink | A cloth-wrapped day of ordinary food and a filled waterskin, packed before leaving home o… | 2 | 400
 - item | Steel Katana (Left Hand) [steel-katana-left-hand] |  | weapon common finesse-weapon sword swordsman paired | A solid, reliable steel katana with a slightly shorter blade — balanced for the off-hand. | 2 | 2600
 - item | Steel Katana (Right Hand) [steel-katana-right-hand] |  | weapon common finesse-weapon sword swordsman paired | A well-made but unremarkable steel katana — standard issue for a wandering swordsman. | 2 | 3000
 - item | Straw Hat [straw-hat] |  | gear worn common unique | A worn straw hat with a red ribbon — given to Luffy by Red-Haired Shanks with a promise… | 2 | 5000

@@ -177,12 +177,12 @@ and the weakest a 1.
 | Gemini 3.5 Flash Lite | `gemini-3.5-flash-lite` | 2.5 of 5 | 1.3–8.8 |  |
 | MiMo V2.6 Pro | `mimo-v2.6-pro` | 4.5 of 5 | 1.3–7.1 |  |
 | Minimax M4 | `minimax-m4` | 4.5 of 5 | 2.8–18 |  |
-| Gemini 3.8 Flash | `gemini-3.8-flash` | 4 of 5 | 2.8–19 | 50% off, Expensive |
 | GPT-6.1 Terra | `gpt-6.1-terra` | 5 of 5 | 3.6–22 | Expensive |
 | Muse Spark 1.3 | `muse-spark-1.3-standard` | 3.5 of 5 | 4.5–32 |  |
 | GLM 5.3 | `glm-5.3` | 4.5 of 5 | 5.2–41 | Expensive |
 | DeepSeek V4 Pro 0813 | `deepseek-v4-pro-0813` | 3.5 of 5 | 5.4–52 | Expensive |
 | Gemini Helium | `gemini-helium` | 5 of 5 | 5.5–33 | Expensive |
+| Gemini 3.8 Flash | `gemini-3.8-flash` | 4 of 5 | 5.7–39 | Expensive, Legacy |
 | Claude Sonnet 5.6 | `sonnet-5.6` | 5 of 5 | 7.3–45 | Expensive |
 | GPT-6.1 Sol | `gpt-6.1-sol` | 4.5 of 5 | 7.3–45 | Expensive, Legacy |
 | GPT-6.2 Sol | `gpt-6.2-sol` | 5 of 5 | 7.3–45 | Expensive |

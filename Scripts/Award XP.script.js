@@ -9,7 +9,7 @@
 // (one level's worth: the next level needs 100 x level). Challenges, episodes and seasons are paid by the receiver's own level.
 const XP_PER_LEVEL = { flunky: 2, soldier: 10, swarm: 15, normal: 25, elite: 25, master: 100, summon: 25 };
 const FIGHT_CAP = 100;
-// A defeat pays a quarter of the share, rounded up, at most 5% of each fighter's next level.
+// A defeat pays a quarter of the share, rounded up, at most 5% of each fighter's next level. A draw pays half the share, at most half a level.
 const DEFEAT_CAP = 5;
 const CHALLENGE_XP = { minor: 5, easy: 15, moderate: 20, hard: 25 };
 // Closing a story unit (campaign rule "Run the Arc and the Adventures"), x party level.
@@ -432,10 +432,12 @@ export default defineScript({
       // A resumed award may correct its recipients: who replaces the names still to pay (anyone paid is never paid twice).
       names = !foes.lost && who && who.length ? [...new Set(who)] : state.remaining;
     } else {
-      if (sameFight && close?.lost) {
-        foes.lost = true;
-        label = close.label;
-        enemies = close.enemies;
+      const draw = close?.broken === 2; // Fight: nobody won, after a full round
+      if (sameFight && (close?.lost || draw)) {
+        foes.lost = true; // no poster, Ego growth or takedown either way
+        foes.draw = draw;
+        label = draw ? "Fight broke off: " + close.label : close.label;
+        enemies = close.enemies || [];
         who = close.who;
         unit = challenge = party_size = null;
       }
@@ -443,7 +445,7 @@ export default defineScript({
       const away = [];
       // A Party member who turned on the player (friendly fire, Script Memory fight.ff) is a foe in this fight: no share.
       const ff = enemies?.length && await memoRead(game, "fight", "ff"), turned = (ff && ff.id === fightId && ff.t) || [];
-      names = [...new Set(who && who.length ? who : partyNames(scene, enemies?.length, away))].filter((n) => !turned.some((e) => (e.names.includes(n) || e.row === n.toLowerCase()) && scene.people.some((p) => e.names.includes(p.name) && p.side === "enemy")));
+      names = [...new Set(who && who.length ? who : partyNames(scene, enemies?.length, away))].filter((n) => !(foes.draw && enemies.includes(n)) && !turned.some((e) => (e.names.includes(n) || e.row === n.toLowerCase()) && scene.people.some((p) => e.names.includes(p.name) && p.side === "enemy")));
       if (away.length) said.push("Not here, so no share: " + away.join(", ") + ".");
       if (!names.length) throw new Error("Nobody to pay: no Party tracker and no names. Run Award XP again with who: [\"<each name>\"].");
       party_size = party_size || names.length;
@@ -490,7 +492,7 @@ export default defineScript({
           if (NAMED_FOE.includes(type) && (!top || level > top.level || level === top.level && higherRank(candidate.rank, top.rank))) top = candidate;
           combatTotal += xp;
           foes.f.push([rate, level]);
-          if (!foes.lost && !foes.n.includes(foe.$name)) foes.n.push(foe.$name);
+          if ((!foes.lost || foes.draw) && !foes.n.includes(foe.$name)) foes.n.push(foe.$name);
           if (awardFight && !foes.lost) { const troop = where === "Monster"; (foes.r ||= []).push([foe.$name, troop ? 1 : level, isAuth(foe, troop), rankOwn("revolutionary", foe, troop, null, []), foe.$referenceId]); } // [name, merit, the law's own, the Revolutionaries' own, id]
           enemyLines.push(foe.$name + " (" + type + " level " + (foe.level || 1) + ", " + where + "): " + xp + " XP");
         }
@@ -505,7 +507,7 @@ export default defineScript({
       challengeXP = challenge ? CHALLENGE_XP[challenge] * party_level : 0;
       perPerson = Math.max(Math.ceil(combatTotal / party_size), minimum_xp ?? 0);
       if (foes.lost) {
-        perPerson = Math.max(1, Math.ceil(combatTotal / party_size / 4));
+        perPerson = Math.max(1, Math.ceil(combatTotal / party_size / (foes.draw ? 2 : 4)));
         top = featured = null; // No victory poster or Ego growth.
       } else foes.min = minimum_xp ?? 0;
       unitXP = 0;
@@ -521,7 +523,7 @@ export default defineScript({
     if (dreamMs && !saved) unitXP += DREAM_XP * (dreamer.level || 1);
     const awardEach = perPerson + challengeXP + unitXP;
     // What one sheet gets: the fight's equal share, at most one level's worth; the other parts by that sheet's own level.
-    const combatOf = (c) => Math.min(perPerson, (foes.lost ? DEFEAT_CAP : FIGHT_CAP) * (c.level || 1));
+    const combatOf = (c) => Math.min(perPerson, (foes.draw ? FIGHT_CAP / 2 : foes.lost ? DEFEAT_CAP : FIGHT_CAP) * (c.level || 1));
     const challengeOf = (c) => (challengeXP ? Math.ceil((challengeXP / party_level) * (c.level || 1)) : 0);
     const arcShown = ownRate ? Math.ceil(ownRate * party_level) : 0;
     const storyOf = (c) => (ownRate ? Math.ceil(ownRate * (c.level || 1)) + (unitXP - arcShown) : unitXP);

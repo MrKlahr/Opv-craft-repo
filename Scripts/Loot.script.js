@@ -29,6 +29,11 @@ const readMark = (game, key) => memoRead(game, "marks", key), saveMark = (game, 
 const readJob = (game, name) => memoRead(game, "jobs", name), saveJob = (game, name, job) => memoSave(game, "jobs", name, job);
 // SHARED:MEMO:END
 // SHARED:DEAD_FLUNKIES:BEGIN
+// Out because they left the fight: not beaten, so no win, loot or takedown. Health at 0 or less on the token, or a word for beaten, dead or held, wins
+// over a word for leaving ("knocked out while fleeing").
+const WAS_BEATEN = /\b(down(?! (?:the|a|to|into|from)\b)|dead|died|dying|killed|slain|knocked|unconscious|out cold|collapsed|incapacitated|defeated|beaten|capt(?:ured|ives?)|arrest\w*|custody|prison\w*|tied|chain\w*|surrender\w*|yield\w*|g[ai]ves? (?:up|in))\b/i;
+const WENT_AWAY = /\b(fle(?:d|es|eing)|escap\w+|^gone(?! limp)|leav(?:es|ing)|departed|overboard|turned tail|retreat\w*|withdr\w+|teleport\w*|vanish\w*|disappear\w*|driven off|(?:g[eo]ts?|r[au]n(?:s|ning)?|walk\w*|sw[au]m|slip\w*|sail\w*|fl(?:ew|ies|own)) (?:away|off|for it|into)|left(?= the| with| for| town| on| by| in a|$))\b/i;
+const gotAway = (p) => WENT_AWAY.test(p.out || "") && !WAS_BEATEN.test(p.out) && !(parseInt(p.details?.hp ?? p.details?.HP) <= 0);
 const CLEARED_FLUNKIES = "Cleared Flunkies";
 const flunkyPlace = (scene) => scene.place?.file?.referenceId || scene.place?.name || JSON.stringify(scene.travel || null);
 const flunkyFight = (tracker) => tracker?.fields.find(f => f.label === "Fight ID")?.text || "legacy";
@@ -481,7 +486,7 @@ async function clearFlunkies(game, scene) {
     return { ...f, entries: f.entries.flatMap(e => !e.ref ? [e] : name(e.ref.name) ? [{ ...e, ref: { name: name(e.ref.name) } }] : []) };
   });
   if (cleared.length) {
-    const tokens = cleared.map(({ name, side, of, out, details }) => ({ name, side, of, out, details, kindName: kinds.get(of.referenceId || of.name) }));
+    const tokens = cleared.filter(p => !gotAway(p)).map(({ name, side, of, out, details }) => ({ name, side, of, out, details, kindName: kinds.get(of.referenceId || of.name) }));
     await saveMark(game, CLEARED_FLUNKIES, { place, fight, tokens: [...former, ...tokens] });
   }
   await game.currentState.update({ leave: [...gone], trackers: { "Valor combat": { ...rest, fields } } });

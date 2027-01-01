@@ -20,7 +20,7 @@ const r=/^\s*(?:rank\s*)?(\d+)/[cv](e[av](s+t[aa])),i=r?Math.max(1,Number(r[1]))
 n[o]+=c+f*(i-1),a[aH](ie(t[aw](/ /g,"-"))+bN+i),e=e[av](0,s)+bN+e[av](s+t[aa])}}return{sum:n,named:a}}const h=e=>(e=>{let t=""
 for(;e>0;e=Math.floor((e-1)/26))t=String.fromCharCode(65+(e-1)%26)+t
 return t})(e[0])+e[1],g=e=>({col:e[0]-1,row:e[1]-1}),w=(e,t)=>Math.hypot(e[0]-t[0],e[1]-t[1]),y=(e,n,a,s)=>{const r=n[ag][ar](e=>e!==a&&e[ak]&&String(t(e))===String(s))
-return s[0]<1||s[1]<1||s[0]>(e[cE].columns||999)||s[1]>(e[cE].rows||999)?"the map's edge":N(e,s)||(r?r[ai]+cp+h(s):"")}
+return s[0]<1||s[1]<1||s[0]>(e[cE].columns||999)||s[1]>(e[cE].rows||999)?"the map's edge":j(e,s)||(r?r[ai]+cp+h(s):"")}
 async function b(game,e,t,n){const a={...n},r=a[aJ]&&a[aJ][o]||f(await s(game)),i=r&&r[aj][ar](e=>aA===e[an]),l=i&&i[ax][ar](t=>t.ref&&c(t.ref[ai])===c(e)),d=l&&l[aj][ar](e=>aX===e[an])
 if(d&&/▲ ?cover/i[bu](d[aZ]||"")){const{name:e,...t}=r
 a[aJ]={...a[aJ],[o]:{...t,fields:r[aj].map(e=>e!==i?e:{...e,entries:e[ax].map(e=>e!==l?e:{...e,fields:e[aj].map(e=>e!==d?e:{...e,text:m(e[aZ])[ad](e=>!/^▲ ?cover/i[bu](e.raw)).map(e=>e.raw)[bj](bY)||bm})})})}}}try{return await game.currentState.update({...a,people:{[e]:{to:g(t)}}}),null}catch(e){if(e&&ca===e.code)return String(e.message||b0)
@@ -35,7 +35,7 @@ if(e?.[cE])return e}catch(e){if(e?.code)throw e}const n=new Error(bn)
 throw n.code="GRID",n}const O=new WeakMap,q=e=>{let n=O.get(e)
 if(!n){O.set(e,n=new Set)
 for(const a of e.squares||[]){const[e,s=e]=a[aR](ba).map(e=>t({square:e}))
-for(let t=e[0];t<=s[0];t++)for(let a=e[1];a<=s[1];a++)n.add(t+","+a)}}return n},$=(e,t,n)=>(e.terrain[ar](e=>n(e)&&q(e).has(t[0]+","+t[1]))||{})[ai],N=(e,t)=>$(e,t,e=>bF===e[bv]||b0===e[cY]),j=(e,t)=>$(e,t,e=>/costs double/i[bu](e.note)),F=(e,t)=>({...e,people:e[ag][bB](e=>e!==t&&e[ak]?.[ac]("–")?[...q({squares:[e[ak][aw]("–",ba)]})].map(t=>({...e,square:h(t[aR](",").map(Number))})):e)})
+for(let t=e[0];t<=s[0];t++)for(let a=e[1];a<=s[1];a++)n.add(t+","+a)}}return n},$=(e,t,n)=>(e.terrain[ar](e=>n(e)&&q(e).has(t[0]+","+t[1]))||{})[ai],j=(e,t)=>$(e,t,e=>bF===e[bv]||b0===e[cY]),N=(e,t)=>$(e,t,e=>/costs double/i[bu](e.note)),F=(e,t)=>({...e,people:e[ag][bB](e=>e!==t&&e[ak]?.[ac]("–")?[...q({squares:[e[ak][aw]("–",ba)]})].map(t=>({...e,square:h(t[aR](",").map(Number))})):e)})
 function C(e,t,n,a){const{name:s,...r}=e,i=e[aj].map(e=>{if(au===e[an]&&(bo===n||ao===n)&&a>0){const n=e[aZ][aR](b1)
 if(n[1]===t)return n[4]=(+n[4]||0)+a,{...e,text:n[bj](b1)}}return aA!==e[an]?e:{...e,entries:e[ax].map(e=>c(e.ref?.[ai])!==c(t)?e:{...e,fields:e[aj].map(e=>e[an]===n?{...e,value:Math.max(0,(e[bX]||0)-1)}:e)})}})
 return{trackers:{[o]:{...r,fields:i}}}}function P(e,t,n){const a=e?.[aj][ar](e=>aA===e[an])?.[ax][ar](e=>c(e.ref?.[ai])===c(t))
@@ -79,8 +79,8 @@ if(!c.reachable)return null
 let d=i,u=0
 for(const e of c.path[av](1)){const t=[e.col+1,e.row+1].map((e,t)=>e-d[t]),n=Math.max(...t.map(Math.abs)),a=d
 for(let e=1;e<=n;e++){const r=a.map((a,s)=>Math[a_](a+t[s]*e/n))
-if(s&&(N(l,r)||r[0]!==d[0]&&r[1]!==d[1]&&(N(l,[r[0],d[1]])||N(l,[d[0],r[1]]))))return null
-u+=Ne(l,d,r)*(s&&j(l,r)?2:1),f[aH](h(r)),d=r}}return f.pop()===h(a)?{via:f,distance:u*$e(e)}:null}async function V(game,e,n,a,s,r,i){const o=await L(game,e,n,t({square:a}),!0,i)
+if(s&&(j(l,r)||r[0]!==d[0]&&r[1]!==d[1]&&(j(l,[r[0],d[1]])||j(l,[d[0],r[1]]))))return null
+u+=je(l,d,r)*(s&&N(l,r)?2:1),f[aH](h(r)),d=r}}return f.pop()===h(a)?{via:f,distance:u*$e(e)}:null}async function V(game,e,n,a,s,r,i){const o=await L(game,e,n,t({square:a}),!0,i)
 return o&&o[cc]===r&&String(s)===String(o.via)?"":bT}const z=e=>String(e||"")[cw]()[aw](/ +\d+$/,""),U=e=>/\bpirates$/i[bu](z(e))
 async function G(game,e,t,n){if(!U(e))return null
 const a=await game.files("Faction").get(z(e))
@@ -253,8 +253,8 @@ if(s("reload-limit")&&u>m)return"Reload it first: a Support action."
 if(s(br)&&(n[a_]||1)<=s(br))return"Usable from round "+(s(br)+1)+b2
 const p=a("sequence-limit"),h=(n.mine||[])[ad](e=>cj!==e.at&&"charge"!==e.at).map(e=>c(e[cO]))
 return p&&p[bh]&&Math.max(-1,...h.map((e,t)=>e.endsWith(c(p[bh]))?t:-1))<=h[b8](c(n[ai]))?"Use "+p[bh]+" first (Combo).":!s("airborne-limit")&&!s("drop-limit")||n.flying?s("immobile-limit")&&n.moved>.5?"Not after moving this turn (Immobile).":s(bf)&&null!=n.moved&&n.moved+.5<s(bf)?"Move "+s(bf)+" spaces first (Run-up).":null:"Only while Flying."}const $e=e=>{const t=e.map&&e.map[cE]&&e.map[cE][ak]
-return t&&t[bX]?t[bX]/a(t.unit):xe(e)},Ne=(e,t,n)=>{const a=Math.abs(t[0]-n[0]),s=Math.abs(t[1]-n[1])
-return Math.max(a,s)+Math.min(a,s)*({chebyshev:0,manhattan:1,alternating_diagonal:.5}[(e[cE]||{}).measurement]??Math.SQRT2-1)},je={Unbreakable:3,"Exceed Limitations":3,"Burst of Speed":3,"Sudden Action":3,Indomitable:3,"Desperate Action":3,Charging:0},Fe={acceleration:"dexterity 1",analysis:"intuition 1","burning-passion":"resolve 1","resolute-aura":"aura 1","strength-of-will":"muscle 1","hardened-defense":"defense 8","hardened-resistance":"resistance 8","fighting-spirit":"strength_attack 8 agility_attack 8","blazing-might":"mind_attack 8 spirit_attack 8"},Ce=(e,t)=>Fe[e][aR](bN).reduce((e,n,a,s)=>a%2?e:e[a0]([{stat:n,amount:Number(s[a+1])+("8"===s[a+1]?4*Math.max(0,(t||1)-1):0)}]),[]),Pe={"Burst of Speed":{Move:1},"Sudden Action":{Support:1},Charging:{Attack:0,Move:0,Support:0}},Ae="Determination",Te="Desperate Action",We=e=>aQ===e?"end":e===Ae||e===Te||Pe[e]?"play":null,De=(e,t)=>"Burst of Speed"===e&&t[aK]?"Spend Move first.":"Sudden Action"===e&&t[ao]?"Spend Support first.":null
+return t&&t[bX]?t[bX]/a(t.unit):xe(e)},je=(e,t,n)=>{const a=Math.abs(t[0]-n[0]),s=Math.abs(t[1]-n[1])
+return Math.max(a,s)+Math.min(a,s)*({chebyshev:0,manhattan:1,alternating_diagonal:.5}[(e[cE]||{}).measurement]??Math.SQRT2-1)},Ne={Unbreakable:3,"Exceed Limitations":3,"Burst of Speed":3,"Sudden Action":3,Indomitable:3,"Desperate Action":3,Charging:0},Fe={acceleration:"dexterity 1",analysis:"intuition 1","burning-passion":"resolve 1","resolute-aura":"aura 1","strength-of-will":"muscle 1","hardened-defense":"defense 8","hardened-resistance":"resistance 8","fighting-spirit":"strength_attack 8 agility_attack 8","blazing-might":"mind_attack 8 spirit_attack 8"},Ce=(e,t)=>Fe[e][aR](bN).reduce((e,n,a,s)=>a%2?e:e[a0]([{stat:n,amount:Number(s[a+1])+("8"===s[a+1]?4*Math.max(0,(t||1)-1):0)}]),[]),Pe={"Burst of Speed":{Move:1},"Sudden Action":{Support:1},Charging:{Attack:0,Move:0,Support:0}},Ae="Determination",Te="Desperate Action",We=e=>aQ===e?"end":e===Ae||e===Te||Pe[e]?"play":null,De=(e,t)=>"Burst of Speed"===e&&t[aK]?"Spend Move first.":"Sudden Action"===e&&t[ao]?"Spend Support first.":null
 function Ee(e){const t=e.attacks||{},n=(t[cz]||0)>=(t[ct]||0)?cz:ct
 return{key:ck,name:cl,core:"damage",core_power:1,attribute:n,level:1,stamina:0,attack:t[n]||0,roll:(e[cC]||{})[ct===n?"dexterity":"muscle"]||0,damage:20+(t[n]||0),healing:0,ultimate_slot:0,grant_source:"basic",item_ultimate:!1,traits_text:"",traits_detail:"",trait_free_mods:[],weapon_required:!1,ammunition_required:!1,usable:!0,skill_text:"",skill_grants:[],defense_bonus:0}}function Be(e,t){const n=e=>t[aO](t=>c(e[ai])===c(t[ai])||c(e[ai])[ah](c(t[ai])+bN)),a=e=>!e[a5]&&e.of&&(e.of[ab]||e.of[ai]),s=e[ag][ad](n).map(a)[ad](Boolean)
 return e=>n(e)||s[ac](a(e))}async function Re(e,t){const n=await scripts.fightRoster({by:E,spend:{offer:{id:e.id[av](3),side:bs,...e.deathblow&&{deathblow:!0},hit_for:e.hit_for,target:{name:e[bh],file:e[bh]}},how:"determination",now:!!t}})
@@ -265,8 +265,8 @@ let h,g=0,w=s,y=null
 for(const s of f){const[r,l]=w,c=s.col+1-r,f=s.row+1-l,b=Math.max(Math.abs(c),Math.abs(f))
 if(c&&f&&c*c!==f*f)return u
 for(let s=1;s<=b;s++){const k=[r+c*s/b,l+f*s/b]
-if(N(e,k)||c&&f&&(N(e,[w[0],k[1]])||N(e,[k[0],w[1]])))return u
-if(g+=Ne(e,w,k)*(j(e,k)?2:1)*$e(n),g>i+1e-6)return u
+if(j(e,k)||c&&f&&(j(e,[w[0],k[1]])||j(e,[k[0],w[1]])))return u
+if(g+=je(e,w,k)*(N(e,k)?2:1)*$e(n),g>i+1e-6)return u
 const v=n[ag][ad](e=>e!==a&&t(e)+""==k+"")
 for(const e of v)!o.has(e)||d&&!Je(e)?h||=!e.out:m[e[ai]]??=y
 v[aa]||(y=k),p[aH](w=k)}}if(w+""!=r+"")return u
@@ -281,12 +281,12 @@ let M=await(x?.map())
 M?.terrain[aO](e=>bF===e[bv]||"normal"!==e[cY]||/costs double/i[bu](e.note))&&(M=await x.map({include:[cb]})),M?.[cE]&&ak===M[cE][bv]||e("The grid is unavailable.")
 const I=f(b)?.[aj][ar](e=>aA===e[an])?.[ax]?.[ar](e=>e.ref?.[ai]===v[ai]),O=i?o:(q=_,$=m(I?.[aj][ar](e=>aX===e[an])?.[aZ]),((q?.[cO]||0)+(q?.timed?0:p($,(q?.[ap]||[]).map(e=>c(e[bi]))).sum[cO]))/($[aO](e=>e[co][ah](bI))?2:1))
 var q,$
-const N=F(b,v),j=new Set(((e,t)=>bb===oe(t)?[]:e[ag][ad](e=>e!==t&&(e=>Boolean(e)&&!e.out)(e)&&bb!==oe(e)&&oe(e)!==oe(t)))(N,v))
+const j=F(b,v),N=new Set(((e,t)=>bb===oe(t)?[]:e[ag][ad](e=>e!==t&&(e=>Boolean(e)&&!e.out)(e)&&bb!==oe(e)&&oe(e)!==oe(t)))(j,v))
 if(g||i){const n=i?l:t({square:g})
-!i&&k(M,N,v,n)&&e(g+" isn't open. Choose a square beyond a foe.")
-let a=n?await Le(M,N,v,S,n,O,j,d):""
-if(d&&!a[b7]?.[ac](d)){const e=N[ag][ad](e=>e[ai]===d).map(t),[n,a]=[0,1].map(t=>e.reduce((e,n)=>e+n[t],0)/e[aa]),s=e=>(e[0]+S[0]-2*n)**2+(e[1]+S[1]-2*a)**2
-for(const t of[...new Map(e[bB](([e,t])=>[-1,0,1][bB](n=>[-1,0,1].map(a=>[e+n,t+a]))).map(e=>[""+e,e]))[cI]()][ad](e=>!y(M,N,v,e)).sort((e,t)=>s(e)-s(t))){const e=Date.now()-w<1e3&&await Le(M,N,v,S,t,O,j,d)
+!i&&k(M,j,v,n)&&e(g+" isn't open. Choose a square beyond a foe.")
+let a=n?await Le(M,j,v,S,n,O,N,d):""
+if(d&&!a[b7]?.[ac](d)){const e=j[ag][ad](e=>e[ai]===d).map(t),[n,a]=[0,1].map(t=>e.reduce((e,n)=>e+n[t],0)/e[aa]),s=e=>(e[0]+S[0]-2*n)**2+(e[1]+S[1]-2*a)**2
+for(const t of[...new Map(e[bB](([e,t])=>[-1,0,1][bB](n=>[-1,0,1].map(a=>[e+n,t+a]))).map(e=>[""+e,e]))[cI]()][ad](e=>!y(M,j,v,e)).sort((e,t)=>s(e)-s(t))){const e=Date.now()-w<1e3&&await Le(M,j,v,S,t,O,N,d)
 if(e[b7]?.[ac](d))return{...e,to:t}}return{}}return a[b7]||e(i?"No Rush lands on "+h(n)+". Nothing was used. Run Fight with the same attack and no rush_to.":a),a}const C=[M[cE].columns||b.map?.[cE]?.columns,M[cE].rows||b.map?.[cE]?.rows],P=$e(b)
 C.every(e=>e>0)&&P>0||e(bL)
 const A=r?o??O:O,T=Math.floor((A+1e-6)/P),W=S.map((e,t)=>C[t]<7?Math.ceil(C[t]/2):Math.max(4,Math.min(C[t]-3,e))),D=S.map((e,t)=>Math.min(W[t],Math.max(1,e-T)+3)),E=S.map((e,t)=>Math.max(W[t],Math.min(C[t],e+T)-3)),B=u?t({square:u}):W;(!B||B[aO]((e,t)=>!(e>=D[t]&&e<=E[t]))||u&&h(B)!==u)&&e(bL)
@@ -295,15 +295,15 @@ return s[e]=Math.max(D[e],Math.min(E[e],W[e]+6*(a+t))),s[e]===B[e]?"":h(s)},L=[[
 let U=!1
 for(let e=-3;e<=3;e++)for(let t=-3;t<=3;t++){const n=[B[0]+t,B[1]+e],a=h(n)
 if(n[0]<1||n[1]<1||n[0]>C[0]||n[1]>C[1]){z[aH]([bm])
-continue}const s=N[ag][ar](e=>e[ak]===a&&Je(e))
+continue}const s=j[ag][ar](e=>e[ak]===a&&Je(e))
 if(s){const e=s===v?"You":s.out?"Down":aY===oe(s)?"Foe":a6===oe(s)?"Ally":"Here"
 "Foe"!==e||V[ac](s[ai])||V[aH](s[ai])
 const t="You"===e?["#fcd34d","bg-amber-300/15"]:"Foe"===e?["#fda4af","bg-rose-500/20"]:["#93c5fd","bg-blue-500/20"]
 z[aH]([a,e,null,...t])
 continue}let i
 if(r)i=r[ar](e=>e[ah](a+","))?.[av](a[aa])[aw](/^, 1 spaces/,", 1 space"),i&&encodeURIComponent(i)[aa]>96&&(i=i[aw](/\([\s\S]+ cost double\)/,"(costs double)"))
-else if(Ne(M,n,S)*P<=O+1e-6&&!y(M,N,v,n))if(Date.now()-w>=1e3)U=!0
-else{const e=await Le(M,N,v,S,n,O,j)
+else if(je(M,n,S)*P<=O+1e-6&&!y(M,j,v,n))if(Date.now()-w>=1e3)U=!0
+else{const e=await Le(M,j,v,S,n,O,N)
 if(e[b7]?.every(e=>b[ag][aO](t=>t[ai]===e&&Je(t)))){for(const t of e[b7])V[ac](t)||V[aH](t)
 const t=e[b7].map(e=>b[ag][ar](t=>t[ai]===e)[ak]),n=t.map((t,n)=>t+bN+e[b7][n])[bj](a9)
 i=" via "+(encodeURIComponent(n)[aa]<=48?n:t[bj](a9))}}z[aH](i?[a,"",i]:[a])}const G=V[av](0,5).map(e=>b[ag][ar](t=>t[ai]===e)[ak]+bN+e)[bj](cg),H=r?"Tap a square for its cost.":U?"Some routes were not checked. Try Other squares.":"Tap a landing beyond a foe.",Y="h-11 min-w-0 px-0 text-xs "
@@ -320,24 +320,24 @@ const y=new Set(i[ax].map(e=>c(e[ai]))),b=Be(r,i[ax]),k=r[ag][ad](e=>!e[a8]&&!e.
 if(x<=0||S[aa]<=1||!n&&S[aa]<=v[aa])return a
 const M=v[ad](e=>aV===e[a5]?.[am]&&e[a5][ab]&&y.has(c(e[ai]))&&(!n||e[a5][ab]===n.boss)),I=p?.marks?.Muster,O=p?.marks?.Reserves?.[I?.key],q=!n&&I?.enabled&&I.at===u&&I.home===g&&O?.site===g&&v[ar](e=>O.kinds[ac]((e.of||e[a5])?.[ab])&&!p.marks.Promoted?.[e[ai]]),$=q?{said:q[ai]+" raises the alarm. Only the faction leader can call reinforcements.",alert:{title:"Alarm",value:q[ai]+" raises the alarm. No reinforcements are on the way."}}:a
 if(!M[aa]||M[aa]>6)return $
-const N=new Set(y),j=new Set(Y(r))
-for(const e of r[ag])for(const t of[e[a5]?.[ab],e.of?.[ab],c(e[ai]),c(e[a5]?.[ai])])N.add(t)
-for(const e of h?.d||[])N.add(c(e[ai])),e.f&&N.add(e.f[aR](b1)[0])
-for(const e of r[aJ])if([cy,cu,b9][ac](e[ai]))for(const t of e[aj])for(const e of t[ax]||[])e.ref?.[ab]&&j.add(e.ref[ab]),e.ref?.[ai]&&j.add(c(e.ref[ai]))
-for(const e of j)N.add(e)
-const F=e=>e?.[bl]?.[ab]||e?.[bl],C=e=>!e||[cK,cW][ac](e),P=e=>e?.hp>0&&bV!==e.vital_status&&C(e[a2])&&!e.noncombatant&&!p?.marks?.[bQ]?.[bV]?.[e[aP]]&&!j.has(e[af])&&!j.has(c(e[aP])),A=await J(game)[cH](M.map(e=>e[a5])),T=Array.from(new Set(A[ad](P).map(F)[ad](Boolean)))
+const j=new Set(y),N=new Set(Y(r))
+for(const e of r[ag])for(const t of[e[a5]?.[ab],e.of?.[ab],c(e[ai]),c(e[a5]?.[ai])])j.add(t)
+for(const e of h?.d||[])j.add(c(e[ai])),e.f&&j.add(e.f[aR](b1)[0])
+for(const e of r[aJ])if([cy,cu,b9][ac](e[ai]))for(const t of e[aj])for(const e of t[ax]||[])e.ref?.[ab]&&N.add(e.ref[ab]),e.ref?.[ai]&&N.add(c(e.ref[ai]))
+for(const e of N)j.add(e)
+const F=e=>e?.[bl]?.[ab]||e?.[bl],C=e=>!e||[cK,cW][ac](e),P=e=>e?.hp>0&&bV!==e.vital_status&&C(e[a2])&&!e.noncombatant&&!p?.marks?.[bQ]?.[bV]?.[e[aP]]&&!N.has(e[af])&&!N.has(c(e[aP])),A=await J(game)[cH](M.map(e=>e[a5])),T=Array.from(new Set(A[ad](P).map(F)[ad](Boolean)))
 if(!T[aa])return $
 const W=await game.files("Faction").getMany(T),D=F(await R(game))
 for(const e of W){const s=e?.[af],i=e?.boss?.[ab],o=e?.roster||[],l=M[A.findIndex(e=>P(e)&&e[af]===i&&F(e)===s)],f=new Set(o[ad](e=>!C(e.status)).map(e=>e[cL]?.[ab]))
-if(!l||l[a5][ab]!==i||j.has(c(l[ai]))||!s||"active"!==e.status||f.has(i)||s===D||j.has(s)||j.has(c(e[aP]))||n&&s!==n.owner||![e.seat,...e.locations||[]][aO](e=>e?.[ab]===g&&cV===e[am]))continue
-const d=Array.from(new Set(o.map(e=>aV===e[cL]?.[am]&&e[cL][ab])[ad](e=>e&&!N.has(e)&&!f.has(e)&&(!n||n.ids[ac](e)))))[av](0,12),h=[],y=[]
+if(!l||l[a5][ab]!==i||N.has(c(l[ai]))||!s||"active"!==e.status||f.has(i)||s===D||N.has(s)||N.has(c(e[aP]))||n&&s!==n.owner||![e.seat,...e.locations||[]][aO](e=>e?.[ab]===g&&cV===e[am]))continue
+const d=Array.from(new Set(o.map(e=>aV===e[cL]?.[am]&&e[cL][ab])[ad](e=>e&&!j.has(e)&&!f.has(e)&&(!n||n.ids[ac](e)))))[av](0,12),h=[],y=[]
 if(d[aa]){let e
 try{e=await ee(game)}catch(e){if(e.code)throw e}const t=e?await J(game)[cH](d):[]
-for(const n of t)if(P(n)&&d[ac](n[af])&&F(n)===s&&"officer"===n.threat_rank&&!N.has(c(n[aP]))&&!(n[aP][aa]>60)&&(N.add(c(n[aP])),Object[cI](p?.marks?.["Other ships"]||{})[aO](e=>!e.berth&&e.witnesses?.[ac](n[af]))||!ae(n,w,e,te(r))?y[aH](n[aP]):h[aH](n),h[aa]===x))break}const b=h.map(e=>e[af]),k=h.map(e=>({file:e})),v=h.map(e=>e[aP])
+for(const n of t)if(P(n)&&d[ac](n[af])&&F(n)===s&&"officer"===n.threat_rank&&!j.has(c(n[aP]))&&!(n[aP][aa]>60)&&(j.add(c(n[aP])),Object[cI](p?.marks?.["Other ships"]||{})[aO](e=>!e.berth&&e.witnesses?.[ac](n[af]))||!ae(n,w,e,te(r))?y[aH](n[aP]):h[aH](n),h[aa]===x))break}const b=h.map(e=>e[af]),k=h.map(e=>({file:e})),v=h.map(e=>e[aP])
 let S,_=0
 if(h[aa]<x&&(!n||n[bv])){const e=await scripts.sceneBonds({by:E,request:JSON[aq]({call:{owner:s,site:g,kind:n?.[bv]}})})
 if(e.spent.forEach((e,n)=>t[n]+=e),e.free){const t=e[ai]+" patrol"
-if(t[aa]<=58&&![...N][aO](e=>e&&c(z(e))===c(t))&&(_=Math.min(x-h[aa],e.free,n?.[aD]??2),S=e.id,n)){const e=await game.files("Monster").get(S)
+if(t[aa]<=58&&![...j][aO](e=>e&&c(z(e))===c(t))&&(_=Math.min(x-h[aa],e.free,n?.[aD]??2),S=e.id,n)){const e=await game.files("Monster").get(S)
 if(e?.[af]===S)for(let n=1;n<=_;n++){const a=t+bN+n
 k[aH]({name:a,of:e}),v[aH](a)}}}}if(!n){const e=y[aa]?bN+y[av](0,2)[bj](cD)+(1===y[aa]?" needs":" need")+" a confirmed journey before joining.":""
 if(!b[aa]&&!_)return e?{said:l[ai]+" has no local help."+e}:{}
@@ -379,7 +379,7 @@ const h=await s(game),g=f(h),w=h[ag][ar](e=>e[ay]&&!e.out),y=await game.currentS
 if(t.rescue)return async function(game,t,n,a,s){const r=await x(game,aT,"now"),i=t[ag][ar](e=>e[ay])
 if(!r?.asked||r.close||n?.tracker!==o||!i||!i.out&&!((l=a)&&bM==typeof l.hp&&l.hp<=(e=>e&&(e[bd]||0)>=2&&_e(e,"falls")[aO](e=>"stand"===e[cQ])?-(e[aB]||Math.ceil((e[bD]||0)/5)):0)(l)))return{}
 var l
-const c=Be(t,n[ax]);(!c(i)||/\b(dead|died|dies|killed|slain|captured?|captive|custody|prisoner|imprisoned|left|fled|escaped|gone)\b/i[bu](i.out||"")||t[ag][aO](e=>e!==i&&a6===e[cx]&&!e.out&&(d(e)??1)>0&&c(e)))&&e("No defeat offer is open.")
+const c=Be(t,n[ax]);(!c(i)||/\b(dead|died|dies|killed|slain|captur\w*|captive|custody|prison\w*|imprisoned|jail\w*|arrested|tied|bound|chain\w*|shackle\w*|\w*cuffed|locked|sealed|brig|cell|caged?|fled|escaped|gone|left(?= the| with| for| town|$))\b/i[bu](i.out||"")||t[ag][aO](e=>e!==i&&a6===e[cx]&&!e.out&&(d(e)??1)>0&&c(e)))&&e("No defeat offer is open.")
 const f=a[al]||{},u="rescue:"+s,m=f[a3]||[]
 m[ac](u)&&e("This offer was used."),(a[bd]||0)<3&&e(b3)
 const p=a[aB]||Math[a_](a[bD]/5)
@@ -391,15 +391,15 @@ const I={Move:0,Attack:0,Support:0}
 for(const e of k[aj])aD===e[bv]&&e[an] in I&&(I[e[an]]=e[bX]||0)
 let O=p[a$]||0,q=w[ak]
 if(r)for(const t of S)if(t[ah](cn)){const[,n,s,...r]=t[aR](ba),i=r[aa]?JSON[bg](r[bj](ba)):{};(i.id&&i.id!==a||i[ak]&&i[ak]!==q||!I[s||aK])&&e("That move has changed. Choose again."),q=n,s&&I[s]--,O-=i.cost||0}r&&t[ak]&&t[ak]!==q&&e("Your position has changed. Choose again.")
-const $=m(fe(k)?.[aZ]||"")[aO](e=>bz===e[b4]),{overdrives:N,nearMiss:j}=await async function(game,e,t,n,a,s,r={}){const i=e[bq]||[],o=e[bd]||0,l="id:"+t+ba,c=[][a0]((e[al]||{})[aN]||[],(e[al]||{})[a3]||[]),f=(await x(game,aT,cT)||[])[ar](e=>String(e[aZ])[ah](l)),d=f&&!c[ac]("roll:"+f[aZ][av](3))&&/ ~D(x?)(\d+):(\d+):(.+)$/[cv](f.note),u=d?{id:f[aZ],...d[1]&&{deathblow:!0},missed_by:+d[2],hit_for:+d[3],target:d[4],off:o<3?"Needs 3 Valor: you have "+o+b2:null}:null,m=Object[ax](je).map(([i,l])=>({name:i,cost:l,does:r[i],off:l&&o<l?"Needs "+l+" Valor.":!l&&o>=(e.max_valor||10)?"Valor is full.":bx===i&&(e.hp||0)>=(e[bD]||0)?"Health is full.":aW===i&&n>=(e.max_stamina||0)?"Stamina is full.":a4!==i||a?"Desperate Action"===i&&c[ac]("da:"+t)?"Desperate Action is already used this turn.":aQ===i&&c[ac]("ch:"+t)?"Charging is used this turn.":aQ!==i||s?i===Te&&s?"Spend an action first.":null:"Charging takes your whole turn.":"Nothing to end.",says:aQ===i?"Charging: my whole turn gathers Valor.":a4===i?"Indomitable (3 Valor, paid): my Weakens end.":i+" ("+l+" Valor, paid"+(bx===i||aW===i?", applied).":"): "+r[i]+b2)}))
+const $=m(fe(k)?.[aZ]||"")[aO](e=>bz===e[b4]),{overdrives:j,nearMiss:N}=await async function(game,e,t,n,a,s,r={}){const i=e[bq]||[],o=e[bd]||0,l="id:"+t+ba,c=[][a0]((e[al]||{})[aN]||[],(e[al]||{})[a3]||[]),f=(await x(game,aT,cT)||[])[ar](e=>String(e[aZ])[ah](l)),d=f&&!c[ac]("roll:"+f[aZ][av](3))&&/ ~D(x?)(\d+):(\d+):(.+)$/[cv](f.note),u=d?{id:f[aZ],...d[1]&&{deathblow:!0},missed_by:+d[2],hit_for:+d[3],target:d[4],off:o<3?"Needs 3 Valor: you have "+o+b2:null}:null,m=Object[ax](Ne).map(([i,l])=>({name:i,cost:l,does:r[i],off:l&&o<l?"Needs "+l+" Valor.":!l&&o>=(e.max_valor||10)?"Valor is full.":bx===i&&(e.hp||0)>=(e[bD]||0)?"Health is full.":aW===i&&n>=(e.max_stamina||0)?"Stamina is full.":a4!==i||a?"Desperate Action"===i&&c[ac]("da:"+t)?"Desperate Action is already used this turn.":aQ===i&&c[ac]("ch:"+t)?"Charging is used this turn.":aQ!==i||s?i===Te&&s?"Spend an action first.":null:"Charging takes your whole turn.":"Nothing to end.",says:aQ===i?"Charging: my whole turn gathers Valor.":a4===i?"Indomitable (3 Valor, paid): my Weakens end.":i+" ("+l+" Valor, paid"+(bx===i||aW===i?", applied).":"): "+r[i]+b2)}))
 for(const e of i){if(!Fe[e&&e.key]||m[aO](t=>t[ai]===e[ai]))continue
 const t=Ce(e.key,e.rank).map(e=>e.stat[aw]("_attack"," Attack")+" +"+e.amount)[bj](a9)+" this scene"
 m[aH]({name:e[ai],cost:3,does:t,skill:e.key,rank:e.rank||1,off:c[ac]("od:"+e.key)?"Once per scene.":o<3?b3:null,says:e[ai]+" (3 Valor, paid, applied): "+t+b2})}return{overdrives:m,nearMiss:u}}(game,p,a,O,$,((e,t)=>[bo,aK,ao].every(n=>e[n]&&e[n]>=((t||[])[ar](e=>e[an]===n)?.max||1)))(I,k[aj]))
 n?.[aa]&&new Set(n).size===n[aa]||e("Choose each power only once.")
 const F=[],C={valor:p[bd]||0}
 for(const s of n){const o=We(s)
-if(i||!o||1===n[aa]&&!u[aa]&&t.end===("end"===o)||e("Use this power alone with "+("end"===o?"Play and end turn.":"Play choices.")),s===Ae)return(i||!j||j.id!==t.near||j.missed_by>5||!h[ag][aO](e=>e[ai]===j[bh]&&!e.out))&&e("No matching near miss on this turn."),j.off&&e(j.off),r?{}:Re(j,!0)
-const l=N[ar](e=>e[ai]===s)
+if(i||!o||1===n[aa]&&!u[aa]&&t.end===("end"===o)||e("Use this power alone with "+("end"===o?"Play and end turn.":"Play choices.")),s===Ae)return(i||!N||N.id!==t.near||N.missed_by>5||!h[ag][aO](e=>e[ai]===N[bh]&&!e.out))&&e("No matching near miss on this turn."),N.off&&e(N.off),r?{}:Re(N,!0)
+const l=j[ar](e=>e[ai]===s)
 l||e(s+" is not on this card."),l.cost&&C[bd]<l.cost&&e(s+" costs "+l.cost+" Valor; you have "+C[bd]+b2)
 const c=l.off||!i&&De(s,I)
 c&&e(c),C[bd]=l.cost?C[bd]-l.cost:Math.min(p.max_valor||10,C[bd]+2),bx===s&&(C.hp=Math.min(p[bD]||0,(p.hp||0)+(p[aB]||Math[a_]((p[bD]||0)/5)))),aW===s&&(C[a$]=p.max_stamina||O),l[b$]&&M[aH]("od:"+l[b$]),s!==Te&&aQ!==s||M[aH]((aQ===s?"ch:":"da:")+a),F[aH](l)}let P=C[a$]??O,A=C[bd]
@@ -489,13 +489,13 @@ const b=a[av](0,-1)
 return{patch:{revision:y[c1],plan:null,...b[aa]&&{walked:b,moved:b.at(-1).moved}}}}(game,t)
 const{pl:r,pip:i,free:l,max:c,fr:d,sw:u,sm:m,sp:p,square:g,who:w,id:y,plan:k,verify:v}=t,S=k?(t[c1]||0)+1:void 0
 r?.stay&&e("You already have cover (behind "+r.stay+cN)
-const _=r?.to&&h(r.to),x=null==l?0:Math.max(0,(r?.n||0)-l),I=d?0:x,O=p&&aK===i&&r?.n<c?r.n:0,q=O?"":i,$=await R(game),N=await s(game),j=N[ag][ar](e=>e[ay]&&e[ai]===w),F=$?.[al]?.[aN]||[];(!j||j.out||!$||k&&(j[ak]!==g||F[aO](e=>e[ah](cn))))&&e(aC),P(f(N),w,q)||e("Action already spent. Use the latest card.")
-let W,D=_?x>(u||0)?"Swift Step pays for "+(u||0)+" more spaces at most":I>($[a$]||0)?bP:A(N,j,_):r?.why||"you stand there already",E=r?.via
-if(!D&&(v||!E)){const e=await L(game,N,j,r.to,v,a),t=e&&(r.exact?e[cc]>r.exact+1e-6:E&&String(E)!==String(e.via))
-!e||v&&(t||Math[a_](e[cc])!==r.n)?D=bT:(E=e.via,W=e[cc])}D||=T(N,j,E,await game.currentState.turnOrder())
+const _=r?.to&&h(r.to),x=null==l?0:Math.max(0,(r?.n||0)-l),I=d?0:x,O=p&&aK===i&&r?.n<c?r.n:0,q=O?"":i,$=await R(game),j=await s(game),N=j[ag][ar](e=>e[ay]&&e[ai]===w),F=$?.[al]?.[aN]||[];(!N||N.out||!$||k&&(N[ak]!==g||F[aO](e=>e[ah](cn))))&&e(aC),P(f(j),w,q)||e("Action already spent. Use the latest card.")
+let W,D=_?x>(u||0)?"Swift Step pays for "+(u||0)+" more spaces at most":I>($[a$]||0)?bP:A(j,N,_):r?.why||"you stand there already",E=r?.via
+if(!D&&(v||!E)){const e=await L(game,j,N,r.to,v,a),t=e&&(r.exact?e[cc]>r.exact+1e-6:E&&String(E)!==String(e.via))
+!e||v&&(t||Math[a_](e[cc])!==r.n)?D=bT:(E=e.via,W=e[cc])}D||=T(j,N,E,await game.currentState.turnOrder())
 const B=n?null:[_,q,I]
 let J
-if(n&&(D||=await b(game,w,r.to,C(f(N),w,q,r.n))),D&&e("Blocked: "+D+". Pick a shorter move or another way."),B||I||O||m&&aK===i){let e=F
+if(n&&(D||=await b(game,w,r.to,C(f(j),w,q,r.n))),D&&e("Blocked: "+D+". Pick a shorter move or another way."),B||I||O||m&&aK===i){let e=F
 if(B){const t=bo===q||ao===q?r.n:void 0
 J=cn+_+ba+q+(k||I||O||t||v?ba+JSON[aq]({cost:I,split:O,id:y,square:g,distance:t,via:E,revision:S,routeCost:v?W:void 0}):""),e=F[a0](J)}else aK===i&&(e=F[ad](e=>!e[ah](cF)),O&&e[aH](cF+y+ba+O))
 await $[bC]({...!B&&I?{stamina:$[a$]-I}:{},scene_state:{...$[al],card_marks:e}})}const V=B?"saved until you play or send a message":"moved by the card"

@@ -4,6 +4,35 @@
 
 const lc = (s) => String(s == null ? "" : s).toLowerCase().trim();
 const slug = (s) => lc(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{M}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
+// SHARED:MEMO:BEGIN (edit opv-tests/shared-memo.js, then sync-shared.py) The visible "Script Memory" file (4 Dec 2026): scripts' own marks (readMark/saveMark) and unfinished batches between run_again steps (readJob/saveJob). Saving null or "" removes the key. Card actions never write it.
+const MEMO = "Script Memory";
+const memoFile = async (game, make) => (await game.files(MEMO).get(MEMO)) || (make ? await game.files(MEMO).create({ name: MEMO, description: "Scripts' own bookkeeping. Leave it as it is.", marks: {}, jobs: {}, fight: {} }) : null);
+// A read gives a copy: Craft's own values are frozen.
+const memoRead = async (game, field, key) => { const m = await memoFile(game, false), v = m && m[field] && m[field][key]; return v == null ? null : JSON.parse(JSON.stringify(v)); };
+async function memoSave(game, field, key, value) {
+  const m = await memoFile(game, true), all = { ...((m && m[field]) || {}) };
+  if (value == null || value === "") { if (!(key in all)) return; delete all[key]; } else all[key] = value;
+  await m.update({ [field]: all });
+}
+const readMark = (game, key) => memoRead(game, "marks", key), saveMark = (game, key, value) => memoSave(game, "marks", key, value);
+const readJob = (game, name) => memoRead(game, "jobs", name), saveJob = (game, name, job) => memoSave(game, "jobs", name, job);
+// SHARED:MEMO:END
+// SHARED:BARE_ONCE:BEGIN (edit opv-tests/shared-memo.js, then sync-shared.py) A call with no input answers once a reply: the same answer again says so, the third time it throws (the GM called on until the reply's 15 runs were gone). A repeat never orders its own script again: live, an answer that did was followed by the same empty call 232 of 289 times, any other 36 to 50%. The mark "Bare runs" keeps one hash a script.
+async function bareOnce(game, script, input, run) {
+  const result = await run();
+  // A job's next step may read like the last one, and a finished world update has its own receipt: neither is marked. The mark is
+  // one save more, and a run of 30 saves would throw and take its work back.
+  if (result.run_again || result.done && result.update_key || Object.values(input || 0).some((v) => v != null)) return result;
+  const text = JSON.stringify(result); let sum = 0;
+  for (let i = 0; i < text.length; i++) sum = (sum * 31 + text.charCodeAt(i)) | 0;
+  const hash = text.length + "." + sum, turn = game.currentTurn, file = await memoFile(game, true), old = file.marks?.["Bare runs"], seen = old?.t === turn ? old.s : {};
+  // The first repeat is told to stop, the next one throws: the player sees every throw as "<script> ran into a problem" (27 Dec 2026).
+  const again = seen[script] === hash, call = result.next_call, own = !call || RegExp("run" + script, "i").test(call.replace(/\W/g, "")), stop = own ? "Nothing more. Write the story." : "Same answer. " + call;
+  if (seen[script] === hash + "!") throw new Error(stop);
+  await file.update({ marks: { ...file.marks, "Bare runs": { t: turn, s: { ...seen, [script]: hash + (again ? "!" : "") } } } });
+  return again ? { ...result, tell_them: stop, next_call: own ? null : call } : result;
+}
+// SHARED:BARE_ONCE:END
 // SHARED:AI_TRIM:BEGIN (edit opv-tests/shared-ai.js) trimText: one line, cut to n characters with "…".
 const trimText = (x, n) => { const t = String(x == null ? "" : x).replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n - 1).trimEnd() + "…" : t; };
 // SHARED:AI_TRIM:END
@@ -69,12 +98,15 @@ export default defineScript({
   beforeNarrationTrigger:
     "An event sets off a Flaw (taunt, broken code, fallen ally) or an event Skill (knock-out survived), no other script fits.",
   input: {
-    character: { type: "string", description: "Whose Flaw or Skill it is: the Character's name." },
-    trait: { type: "string", description: "The Flaw's or Skill's name as the sheet lists it (\"Hot-Blooded\")." },
+    character: { type: "string", optional: true, description: "Whose Flaw or Skill it is: the Character's name." },
+    trait: { type: "string", optional: true, description: "The Flaw's or Skill's name as the sheet lists it (\"Hot-Blooded\")." },
     cause: { type: "string", optional: true, description: "What set it off, in a few words (\"Arlong mocks his dream\")." },
     target: { type: "string", optional: true, description: "Who it is about: the taunting enemy, the ally in danger." },
   },
   async run({ character, trait, cause, target }, { game }) {
+    // A call with no input is a repeat (turn 0788b071, eight in one reply): told twice, then stopped.
+    if (!character && !trait) return bareOnce(game, "trigger", {}, async () => ({ chosen: null, tell_them: "Nothing to show. Write the story now.", next_call: null, run_again: null }));
+    if (!character || !trait) throw new Error("Give both character and trait.");
     cause = cause ? trimText(cause, 120) : cause;
     target = target ? trimText(target, 60) : target;
     const c = await need(game, "Character", character, "Trigger", "character");
@@ -121,6 +153,7 @@ export default defineScript({
   // The card: the owner's Vivre Card (5 Dec 2026): whose trait and what set it off; under it the trait's file and the
   // choices. A choice made stamps the card.
   card(result) {
+    if (!result.trait) return null;
     const done = result.chosen;
     return kCard(kVivre(result.kind + " activated" + (result.rank ? " · " + result.rank : ""), result.who + ": " + result.trait, done ? null : result.cause, done ? "Chosen" : null), [
       result.trait_file && { type: "FileTiles", props: { files: [result.trait_file], layout: "row", size: "md" } },

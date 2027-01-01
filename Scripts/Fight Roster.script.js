@@ -8,7 +8,7 @@ delete r[n]}else r[n]=a
 await i[a3]({[e]:r})}const i=(game,e)=>n(game,"marks",e),r=(game,e,t)=>a(game,"marks",e,t),o=(game,e)=>n(game,"jobs",e),s=(game,e,t)=>a(game,"jobs",e,t),l=e=>bs===e?2:1,c=e=>String(e||"")[a4](),f=(e,t)=>c(e[ab])===c(t[ab]),u=e=>{throw new Error(e)},m=(game,e)=>game.files("Monster").get(e),d=" Nothing was rolled.",p=(game,e)=>game.currentState.update(e),h=game=>game.currentState.get(),g=e=>c(e)[av](/ \d+$/,""),w=e=>Number(/ (\d+)$/[bG](e)?.[1])||0,y=e=>((e[bc]||[])[az](e=>"Party"===e[ab])?.[aM]||[])[ac](e=>b$===e.kind&&"Player faction"!==e[a1])[a5](e=>e[aF]||[]).map(e=>String(e.ref?.[ab]||"")[a4]())[ac](Boolean),b=(e,t,n=t[aB]?.[ab])=>[t[ab],n][aD](t=>t&&e[aj](String(t)[a4]())),k=e=>new Set(y(e)),M=(e,t)=>e[ah]||ao===e[aq]||ad!==e[aq]&&(t.has(c(e[ab]))||t.has(c(e[aB]?.[ab])))
 function S(e,t){return!!e&&(e[af]?e[af]===t[ai]:c(e[ab])===c(t[ay]))}async function v(e,t){const n=await scripts.sceneBonds({by:at,request:JSON[aL](e)})
 return n.spent.forEach((e,n)=>t[n]+=e),n}const x=(e,t)=>e>0?a6+e+" more found no room"+(t?" (a fight holds 12 rows).":" on open ground nearby."):""
-async function _(game,e){for(const t of e)a7===t?.[aB]?.[ak]&&aV===(await game.files("NPC").get(t[aB]))?.operationAvailability&&u(t[ab]+aW)}const $=e=>Oe({square:e}),j=(e,t)=>Ye(e)+t,q=(e,t,n)=>j(1+Math.floor(t*e.map[a2][bt]),1+Math.floor(n*e.map[a2].rows)),T=(e,t)=>e[ag][ac](e=>!e.out&&M(e,t)).map(e=>$(e[an]))[ac](Boolean)
+async function _(game,e){for(const t of e)a7===t?.[aB]?.[ak]&&aV===(await game.files("NPC").get(t[aB]))?.operationAvailability&&u(t[ab]+aW)}const $=e=>Ce({square:e}),j=(e,t)=>Ye(e)+t,q=(e,t,n)=>j(1+Math.floor(t*e.map[a2][bt]),1+Math.floor(n*e.map[a2].rows)),T=(e,t)=>e[ag][ac](e=>!e.out&&M(e,t)).map(e=>$(e[an]))[ac](Boolean)
 function P(e,t,n=0){const{columns:a,rows:i}=e.map[a2],r=T(e,t),o=[a,i],s=o.map((e,t)=>r[aa]?r.reduce((e,n)=>e+n[t],0)/r[aa]:e/3),l=[]
 for(const e of[0,1])for(const t of[-1,1])l[aQ]({axis:e,dir:t,room:1===t?o[e]-Math.max(s[e],...r.map(t=>t[e])):Math.min(s[e],...r.map(t=>t[e]))-1})
 const{axis:c,dir:f,room:u}=l.sort((e,t)=>t.room-e.room)[0],m=1-c,d=Math.min(u,5+Math.floor(n/3)),p=r[aa]?1===f?Math.max(...r.map(e=>e[c])):Math.min(...r.map(e=>e[c])):s[c],h=[...s]
@@ -19,17 +19,17 @@ const n=k(e),a=e[ag][ac](e=>!e.out&&!e[ap]),i=t[aa]>0,r=new Set(a[ac](e=>t[aj](e
 if(i&&r.size>1)return{placed:!1}
 const o=a[ac](e=>i?ad===e[aq]&&t[aj](e[ab]):!e[an])
 if(!o[aa])return{placed:!i}
-const s=N(e)?await F(game,e):null,l=s&&s.wet[aa],f=l?await async function(game,e){const t=e.map(e=>e.of||(aJ===e[aB]?.[ak]?e[aB]:null)),n=await game.files("Monster").getMany(t[ac](Boolean))
+const s=O(e)?await F(game,e):null,l=s&&s.wet[aa],f=l?await async function(game,e){const t=e.map(e=>e.of||(aJ===e[aB]?.[ak]?e[aB]:null)),n=await game.files("Monster").getMany(t[ac](Boolean))
 let a=0
-return new Set(e[ac]((e,i)=>t[i]&&O(n[a++])).map(e=>e[ab]))}(game,o):new Set,u=()=>A(game,e,s),m=async(t,a)=>{let i=0,r=0,s=0
+return new Set(e[ac]((e,i)=>t[i]&&C(n[a++])).map(e=>e[ab]))}(game,o):new Set,u=()=>A(game,e,s),m=async(t,a)=>{let i=0,r=0,s=0
 await p(game,{people:Object[aE](o.map(o=>{const l=ad===o[aq]?P(e,n,i++):M(o,n)?q(e,.3,Math.min(.9,.35+.08*r++)):q(e,.5,Math.min(.9,.1+.08*s++))
 return[o[ab],{to:t&&o[aS]?o[aS]:a?a(l,f.has(o[ab])):l}]}))})}
 try{await m(!i,l&&await u())}catch(e){if(aG!==e.code&&"REFERENCE_NOT_FOUND"!==e.code)throw e
 if(i)return{placed:!1}
 if(o[aD](e=>e[aS]))try{return await m(!1,l&&await u()),{placed:!0}}catch(e){if(aG!==e.code)throw e}try{await m(!1,await u())}catch(e){if(aG!==e.code)throw e
-return{placed:!1}}}return{placed:!0}}const C=/\b(water|sea)\b/i,O=e=>(e?.keywords||[])[aD](e=>/^(sea[- ]?(king|beast|monster)|aquatic|sharks?)$/i[bu](e)),N=e=>[bI,"ship-compartment"][aj](e[aY]?.[aB]?.[ak]),E=(e,t,n)=>e[aD](([[e,a],[i,r]])=>t>=e&&t<=i&&n>=a&&n<=r)
+return{placed:!1}}}return{placed:!0}}const N=/\b(water|sea)\b/i,C=e=>(e?.keywords||[])[aD](e=>/^(sea[- ]?(king|beast|monster)|aquatic|sharks?)$/i[bu](e)),O=e=>[bI,"ship-compartment"][aj](e[aY]?.[aB]?.[ak]),E=(e,t,n)=>e[aD](([[e,a],[i,r]])=>t>=e&&t<=i&&n>=a&&n<=r)
 async function F(game,e){const{columns:t,rows:n}=e.map[a2],a=await game.currentLocation(),i=a&&await a.map({include:["shapes"]}),r=i?.[a2]?.[bt]===t&&i[a2].rows===n,o=e=>r?i.terrain[ac](e)[a5](e=>e.squares||[]).map(B)[ac](Boolean):[]
-return{solid:o(e=>bC===e.kind||bj===e[b_]),wet:N(e)?o(e=>bj!==e[b_]&&C[bu](e[ab])):[]}}const L=(e,t)=>[...t,...e[ag].map(e=>B(e[an]))[ac](Boolean)]
+return{solid:o(e=>bC===e.kind||bj===e[b_]),wet:O(e)?o(e=>bj!==e[b_]&&N[bu](e[ab])):[]}}const L=(e,t)=>[...t,...e[ag].map(e=>B(e[an]))[ac](Boolean)]
 async function A(game,e,t){const{columns:n,rows:a}=e.map[a2],{solid:i,wet:r}=t||await F(game,e),o=L(e,i),s=new Set,l=(e,t,i)=>{for(let r=0;r<Math.max(n,a);r++)for(let l=Math.max(1,e-r);l<=Math.min(n,e+r);l++)for(let n=Math.max(1,t-r);n<=Math.min(a,t+r);n++)if(Math.max(Math.abs(l-e),Math.abs(n-t))===r&&!s.has(l+","+n)&&!E(o,l,n)&&i(l,n))return s.add(l+","+n),j(l,n)
 return null}
 return(e,t)=>{const[n,a]=$(e)
@@ -45,13 +45,13 @@ let j=1
 const q=()=>{for(;$.has(j);)j++
 return y+a6+j++}
 let T=_[0]
-const P=k[aD](e=>c(e[ab])===b&&!x[aj](e))?T[ab]:y,I=T[an]?T:(e[ag]||[])[az](e=>!e.out&&e[aq]===T[aq]&&e[an]),C=O(d),N=!T[an]&&I?(await D(game,e,I,1,C))?.[0]:null,E=[]
+const P=k[aD](e=>c(e[ab])===b&&!x[aj](e))?T[ab]:y,I=T[an]?T:(e[ag]||[])[az](e=>!e.out&&e[aq]===T[aq]&&e[an]),N=C(d),O=!T[an]&&I?(await D(game,e,I,1,N))?.[0]:null,E=[]
 for(const t of _){if(E[aa]>=i)break
 const n=c(t[ab])===b
 if(t.of&&!t[aB]&&(!n||!(_[aa]>1||_[aa]<a)))continue
-const r=n&&(_[aa]>1||_[aa]<a)?q():t[ab],o=He(e)&&(/^[A-Z]+\d+/[bG](t[an]||"")?.[0]||t===T&&N)
+const r=n&&(_[aa]>1||_[aa]<a)?q():t[ab],o=He(e)&&(/^[A-Z]+\d+/[bG](t[an]||"")?.[0]||t===T&&O)
 E[aQ]({old:t[ab],arrival:{name:r,of:d,side:t[aq]||ad,...o?{at:o}:t[aS]?{area:t[aS]}:{},...t[ap]?{hidden:t[ap]}:{},...t.what?{what:t.what}:{},...t[aI]&&Object.keys(t[aI])[aa]?{details:t[aI]}:{}}}),t===T&&(T={...t,name:r,square:o||t[an]})}for(let e=0;e<E[aa];e+=10){const t=E[aT](e,e+10)
-await p(game,{leave:t.map(e=>e.old)}),await p(game,{arrive:t.map(e=>e.arrival)})}const F=E[aa],L=Math.max(0,Math.min(a-_[aa],i-F)),A=await D(game,e,T[an]?T:I||T,L,C),B=Array[bR]({length:A?A[aa]:L},(e,t)=>({name:q(),of:d,side:T[aq]||ad,...A?{at:A[t]}:T[aS]?{area:T[aS]}:{}}))
+await p(game,{leave:t.map(e=>e.old)}),await p(game,{arrive:t.map(e=>e.arrival)})}const F=E[aa],L=Math.max(0,Math.min(a-_[aa],i-F)),A=await D(game,e,T[an]?T:I||T,L,N),B=Array[bR]({length:A?A[aa]:L},(e,t)=>({name:q(),of:d,side:T[aq]||ad,...A?{at:A[t]}:T[aS]?{area:T[aS]}:{}}))
 for(let e=0;e<B[aa];e+=10)await p(game,{arrive:B[aT](e,e+10)})
 return F+B[aa]&&await async function(game,e){const t=await o(game,xe)
 if(!t||t.c)return
@@ -113,29 +113,29 @@ async function ye(game,e,t){const n=e=>e.map&&!e.map[a2]&&!e.map[br],a=t[ay]!==o
 return a&&(a[a2]||await Ie(game))&&n(await Fe(game))?(ye.on=a[bK],!0):ye.on=null}async function be(game,e,{named:t=[],...n}){await je(game)
 const a=await Pe(game,e,!1,n)
 if(a.next_call||a.done)return a
-const i=await o(game,J),l=await(async game=>{const e=await o(game,"Fight spot")
-return e&&(game.currentTurn||0)-(e.n||0)<=2?e:null})(game),m=e[aY]&&e[aY][aB]?await game.currentLocation():null,d=m&&"Sea"!==m[bD]?null:await async function(game){const e=await o(game,"Sail voyage"),t=e&&e[bI]&&await game.files("Ship").get(e[bI])
+const l=await o(game,J),m=await(async game=>{const e=await o(game,"Fight spot")
+return e&&(game.currentTurn||0)-(e.n||0)<=2?e:null})(game),d=e[aY]&&e[aY][aB]?await game.currentLocation():null,g=d&&"Sea"!==d[bD]?null:await async function(game){const e=await o(game,"Sail voyage"),t=e&&e[bI]&&await game.files("Ship").get(e[bI])
 if(!t)return null
 const n=await re(t)
-return{ship:t,map:n,deck:Boolean(n)&&!await X(t)}}(game),g=d&&d.deck?d[bI]:null,w=l&&m&&m[ai]!==l[bR]&&(m[ai]===l.to||l.n===(game.currentTurn||0)),y=d||m&&function(e,t){const n=He(e)?e.map[a2]:null,a=n?H(n[an]):0,i=aH==typeof t[ax]?t[ax]:a*(n?n[bt]:0)||null
-return z[aj](t[bD])||a>2||i>300}(e,m),b=m&&!He(e)&&(await re(m))?.size?.unit
-if(!(y||m&&await ye(game,e,m)&&!w)){if(i&&await s(game,J,null),l&&m&&m[ai]===l[bR])return{input:U(l,n,e[ag])}
-if(!w)return{}
+return{ship:t,map:n,deck:Boolean(n)&&!await X(t)}}(game),w=g&&g.deck?g[bI]:null,y=m&&d&&d[ai]!==m[bR]&&(d[ai]===m.to||m.n===(game.currentTurn||0)),b=g||d&&function(e,t){const n=He(e)?e.map[a2]:null,a=n?H(n[an]):0,i=aH==typeof t[ax]?t[ax]:a*(n?n[bt]:0)||null
+return z[aj](t[bD])||a>2||i>300}(e,d),M=d&&!He(e)&&(await re(d))?.size?.unit
+if(!(b||d&&await ye(game,e,d)&&!y)){if(l&&await s(game,J,null),m&&d&&d[ai]===m[bR])return{input:U(m,n,e[ag])}
+if(!y)return{}
 e=await async function(game,e,t,n){const a=await o(game,_e)
 if(!a||a.at!==t.to||t[ab]!==oe)return e
 const i=k(e),r=[][aU](n[ar]||[],(t.i||{})[ar]||[]),l=(e[ag]||[])[ac](e=>!e[ah]&&(!e[aB]||ad===e[aq])&&!i.has(c(e[ab]))&&a.p[aD](t=>c(t)===c(e[ab]))&&((e=>(t.p||[])[aD](t=>f(t,e)))(e)||!r[aD](t=>f(t,e)))).map(e=>e[ab])
-return l[aa]&&await p(game,{leave:l}),await s(game,_e,null),l[aa]?await h(game):e}(game,e,l,n)
-const a=n[ar]||l.i?.[ar],u=k(e),d=e=>a?.[aD](t=>f(t,e)||c(t[ab])===c(e[ab][av](/ \d+$/,""))),g=l.bk&&l[ab]===oe&&a?.[aa]&&e[ag][aD](e=>e[ah]&&d(e))&&(!l.p[aD](e=>ad===e[aq]&&!e.out)||l.p[aD](e=>ad===e[aq]&&!e.out&&d(e))),y=[...t,...(n.orders||l.i?.orders||[])[a5](e=>[e[ab],String(e[bw])[av](/^\w+[\s:]*/,"")])],b=e=>l.far?.[aj](e[ab])&&!y[aD](t=>Z(e,t)),M=[],S=[]
-for(const e of l.p||[])(l.bk&&e.out||l.bk&&!u.has(c(e[ab]))&&!d(e)&&(b(e)||g||await he(game,e,e.f&&ne(e.f)))?S:M)[aQ](e)
-await pe(game,e,{...l,p:M})
-const v=await je(game),x=M.map(e=>String(e.f||"")[bd](bE)[0]),_=(e,t)=>t.at===l[bR]&&x[aj](e)
-Object[aF](v)[aD](([e,t])=>_(e,t))&&await r(game,a_,Object[aE](Object[aF](v).map(([e,t])=>[e,_(e,t)?{...t,at:l.to}:t]))),l[ab]===oe&&await ke(game,l.sq,l.g,l.m,!0)
-const $=await h(game),j=U(l,n,$[ag])
-return l[ab]===oe&&!l.g&&$[ag][b0](e=>l.sq?.[e[ab]])&&new Set($[ag].map(e=>l.sq[e[ab]])).size===$[ag][aa]&&(j[bS]=!0),l.bk&&await s(game,xe,{back:l.bk,id:l.b,name:l.bn,at:l.to,sq:l.sq,m:l.m,n:game.currentTurn||0,f:ae($)[ac](e=>ad===e[aq]),...S[aa]?{d:S}:{}}),{input:j,moved:l.to,left:S[ac](e=>b(e)&&ao===e[aq]).map(e=>e[ab])[a9](a0),...a?.[aa]&&{listed:!0}}}const M=m?m[ai]:"sea"
-l&&l[bR]===M||n[ar]||n[ba]||(e[ag]||[])[aD](e=>!e.out&&!e[ap]&&ad===e[aq])||u(am)
-let S=l&&l[bR]===M?{name:l[ab],id:l.id,to:l.to,g:l.g}:null
-if(!S){le=!1,Y=null
-const t=g||await async function(game,e,t,n){if(!t)return n?se(game,e,n[bI],n.map,bx+n[bI][ay]+", where a fight broke out at sea."):null
+return l[aa]&&await p(game,{leave:l}),await s(game,_e,null),l[aa]?await h(game):e}(game,e,m,n)
+const a=n[ar]||m.i?.[ar],i=k(e),u=e=>a?.[aD](t=>f(t,e)||c(t[ab])===c(e[ab][av](/ \d+$/,""))),g=m.bk&&m[ab]===oe&&a?.[aa]&&e[ag][aD](e=>e[ah]&&u(e))&&(!m.p[aD](e=>ad===e[aq]&&!e.out)||m.p[aD](e=>ad===e[aq]&&!e.out&&u(e))),w=[...t,...(n.orders||m.i?.orders||[])[a5](e=>[e[ab],String(e[bw])[av](/^\w+[\s:]*/,"")])],b=e=>m.far?.[aj](e[ab])&&!w[aD](t=>Z(e,t)),M=[],S=[]
+for(const e of m.p||[])(m.bk&&e.out||m.bk&&!i.has(c(e[ab]))&&!u(e)&&(b(e)||g||await he(game,e,e.f&&ne(e.f)))?S:M)[aQ](e)
+await pe(game,e,{...m,p:M})
+const v=await je(game),x=M.map(e=>String(e.f||"")[bd](bE)[0]),_=(e,t)=>t.at===m[bR]&&x[aj](e)
+Object[aF](v)[aD](([e,t])=>_(e,t))&&await r(game,a_,Object[aE](Object[aF](v).map(([e,t])=>[e,_(e,t)?{...t,at:m.to}:t]))),m[ab]===oe&&await ke(game,m.sq,m.g,m.m,!0)
+const $=await h(game),j=U(m,n,$[ag])
+return m[ab]===oe&&!m.g&&$[ag][b0](e=>m.sq?.[e[ab]])&&new Set($[ag].map(e=>m.sq[e[ab]])).size===$[ag][aa]&&(j[bS]=!0),m.bk&&await s(game,xe,{back:m.bk,id:m.b,name:m.bn,at:m.to,sq:m.sq,m:m.m,n:game.currentTurn||0,f:ae($)[ac](e=>ad===e[aq]),...S[aa]?{d:S}:{}}),{input:j,moved:m.to,left:S[ac](e=>b(e)&&ao===e[aq]).map(e=>e[ab])[a9](a0),...a?.[aa]&&{listed:!0}}}const S=d?d[ai]:"sea"
+if(!(m&&m[bR]===S||n[ar]||n[ba]||(e[ag]||[])[aD](e=>!e.out&&!e[ap]&&ad===e[aq]))){const e=am,t=game.currentTurn||0
+return await i(game,"No foe")===t&&u(e),await r(game,"No foe",t),{next_call:e}}let v=m&&m[bR]===S?{name:m[ab],id:m.id,to:m.to,g:m.g}:null
+if(!v){le=!1,Y=null
+const t=w||await async function(game,e,t,n){if(!t)return n?se(game,e,n[bI],n.map,bx+n[bI][ay]+", where a fight broke out at sea."):null
 if("Sea"===t[bD])return se(game,e,0,n?n.map:null,(n?bx+n[bI][ay]:"Open water")+bz+t[ay]+aX)
 const a=e[ag][az](e=>e[ah]&&e[aS])||e[ag][az](e=>e[ah])||e[ag][az](e=>e[aS]),i=c([e.purpose,a&&a[aS]][ac](Boolean)[a9](a6))
 let r=t
@@ -153,10 +153,10 @@ try{i=await game.files("Lore").get("Script Data - Battle Ground - "+a)}catch(e){
 i=null}const r=i&&i[bK]&&("string"==typeof i[bK]?i[bK]:i[bK].url)
 return r?{image:{url:r},size:{width:60,unit:"m"},words:a+" ground"}:null}(game,l,m?[{name:r[ay],type:r[bD]},{name:m[ay],type:m[bD]}]:[{name:t[ay],type:t[bD]}])
 let p=d
-if(!p)try{p=r===t?await t.map():await re(r)||await t.map()}catch(e){p=null}return le=r===t&&!d,se(game,e,0,p,(d?d.words:"Open ground")+" at "+f+aX)}(game,e,m,d)
-if(!t)return i&&await s(game,J,null),{}
-S={name:t[ay],id:G(t),to:t[ai],g:le&&He(e)?[e.map[a2][bt],e.map[a2].rows]:null}}const v=He(e)?e.map[a2]:null,x=v?Object[aE]((e[ag]||[])[ac](e=>e[an]).map(e=>[e[ab],/^[A-Z]+\d+/[bG](e[an])?.[0]])[ac](e=>e[1])):{},_=ae(e)
-return await s(game,J,{from:M,to:S.to,name:S[ab],id:S.id,n:game.currentTurn||0,p:_,far:[...l?.[bR]===M&&l.far||[],...K(e,_,y,b)],i:{...l&&l[bR]===M?l.i:{},...ie(n)},sq:x,m:v?H(v[an]):0,g:S.g,...!m&&!d||g?{}:{b:G(m||d[bI]),bn:(m||d[bI])[ay],bk:(m||d[bI])[ai]}}),{next_call:we(S.id),again:R+"who fights and starts the fight. "+W+a6+S[ab]+" is the close-up map of the ground the fight is on. Keep the scene there until the fight ends."}}async function ke(game,e,t,n,a){const i=await h(game)
+if(!p)try{p=r===t?await t.map():await re(r)||await t.map()}catch(e){p=null}return le=r===t&&!d,se(game,e,0,p,(d?d.words:"Open ground")+" at "+f+aX)}(game,e,d,g)
+if(!t)return l&&await s(game,J,null),{}
+v={name:t[ay],id:G(t),to:t[ai],g:le&&He(e)?[e.map[a2][bt],e.map[a2].rows]:null}}const x=He(e)?e.map[a2]:null,_=x?Object[aE]((e[ag]||[])[ac](e=>e[an]).map(e=>[e[ab],/^[A-Z]+\d+/[bG](e[an])?.[0]])[ac](e=>e[1])):{},$=ae(e)
+return await s(game,J,{from:S,to:v.to,name:v[ab],id:v.id,n:game.currentTurn||0,p:$,far:[...m?.[bR]===S&&m.far||[],...K(e,$,b,M)],i:{...m&&m[bR]===S?m.i:{},...ie(n)},sq:_,m:x?H(x[an]):0,g:v.g,...!d&&!g||w?{}:{b:G(d||g[bI]),bn:(d||g[bI])[ay],bk:(d||g[bI])[ai]}}),{next_call:we(v.id),again:R+"who fights and starts the fight. "+W+a6+v[ab]+" is the close-up map of the ground the fight is on. Keep the scene there until the fight ends."}}async function ke(game,e,t,n,a){const i=await h(game)
 if(!He(i)||!e)return
 const{columns:r,rows:o}=i.map[a2],s=i[ag]||[],l=s[az](e=>e[ah]),c=l&&$(e[l[ab]]),f=(e,t)=>Math.max(1,Math.min(t?o:r,Math[bH](e))),u=a?c&&t?[f(.5+(c[0]-.5)*r/t[0],0),f(.5+(c[1]-.5)*o/t[1],1)]:[Math.ceil(r/2),Math.ceil(o/2)]:c,m=a?(n||2)/(H(i.map[a2][an])||2):1,d={},g=a?s[ac](t=>ad===t[aq]&&!$(e[t[ab]])).map(e=>e[ab]):[],w=s[ac](t=>!g[aj](t[ab])&&($(e[t[ab]])||u)).sort((e,t)=>t[ah]-e[ah]),y=await A(game,{...i,people:s[ac](e=>!w[aj](e))})
 for(const n of w){const i=$(e[n[ab]])
@@ -183,7 +183,7 @@ if(!m[aa]&&1!==d[aa])return s(d[aa]?"it names no target and "+d[aa]+" foes stand
 const p=e=>e.map(e=>({p:i(e),why:u(i(e),e)})),h=p(d),g=p(n.leaps||[]),w=h[ac](e=>!e.why).map(e=>e.p[ab]),y=h[aU](g)[ac](e=>e.why).map(e=>e.why)
 if(!w[aa])return s(y[a9](a0))
 if(o){let a,i=await game.playerCharacter()
-try{a=((e,t,n,a=Ce(t).trim(),i=e=>Ce(e[ab])[av](/\s*\(.*\)$/,""))=>{for(const r of[e[ac](n),e])for(const e of[e=>Ce(e.key)===a||Ce(e[ab])===a,e=>i(e)===a,e=>i(e)[bd](": ").pop()===a,e=>(a6+Ce(e[ab])+"| "+i(e)+bE)[aj](a6+a+bE)]){const n=a?r[ac](e)[ac]((e,t,n)=>n[bM](t=>Ce(t[ab])===Ce(e[ab]))===t):[]
+try{a=((e,t,n,a=Ne(t).trim(),i=e=>Ne(e[ab])[av](/\s*\(.*\)$/,""))=>{for(const r of[e[ac](n),e])for(const e of[e=>Ne(e.key)===a||Ne(e[ab])===a,e=>i(e)===a,e=>i(e)[bd](": ").pop()===a,e=>(a6+Ne(e[ab])+"| "+i(e)+bE)[aj](a6+a+bE)]){const n=a?r[ac](e)[ac]((e,t,n)=>n[bM](t=>Ne(t[ab])===Ne(e[ab]))===t):[]
 if(n[1])throw new Error('"'+t+'" fits '+n.map(e=>e[ab])[a9](" and ")+". Nothing was used. Send one of these names.")
 if(n[0])return n[0]}})(i.technique_view||[],n[bi],e=>/damage|weaken/[bu](e.core))}catch(e){return s(e.message[av](/\. Nothing was used\..*/,""))}a&&(n[bi]=a[ab])
 const o=((Be(e)[aM][az](e=>bW===e[a1])||{})[aF]||[])[az](e=>e.ref&&c(e.ref[ab])===c(r[ab])),l=o&&o[aM][az](e=>"Attack"===e[a1])
@@ -206,18 +206,18 @@ return{done:"Everyone from the fight is back in "+l[ab]+" where they stood befor
 const t=await e.map()
 if(!t||!t.ownMap||t[a2])return null
 const n={m:1,ft:.3048,km:1e3}[t.size&&t.size.unit],a=aH==typeof e[ax]&&e[ax]>0?e[ax]:0,i=Math.min(300,Math.max(10,2*Math[bH]((a||n&&t.size.width*n||60)/2)))
-return await e[bJ]({size:{width:i,unit:"m"},grid:{squareSize:2,unit:"m",measurement:bL}}),e[ay]+" now has a 2 m square grid, "+i+" m across."}catch(e){return null}}const Ce=c,Oe=e=>{const t=/^([A-Z]+)(\d+)/[bG](e&&e[an]||"")
+return await e[bJ]({size:{width:i,unit:"m"},grid:{squareSize:2,unit:"m",measurement:bL}}),e[ay]+" now has a 2 m square grid, "+i+" m across."}catch(e){return null}}const Ne=c,Ce=e=>{const t=/^([A-Z]+)(\d+)/[bG](e&&e[an]||"")
 return t?[t[1][bd]("").reduce((e,t)=>26*e+t.charCodeAt(0)-64,0),Number(t[2])]:null}
-let Ne=0
+let Oe=0
 const Ee=e=>/^f/i[bu](e)?6.56:/^km/i[bu](e)?.002:2
 async function Fe(game){const e=JSON.parse(JSON[aL](await game.currentState.get())),t=e.map&&e.map[a2]&&e.map[a2][an]
-return Ne=t&&t[bv]?Ee(t.unit):0,e}function Le(e,t,n){if(Ne)return e/Ne
-const a=Oe(t),i=Oe(n),r=a&&i?Math.hypot(a[0]-i[0],a[1]-i[1]):0,o=r>=2?e/r:1.5
+return Oe=t&&t[bv]?Ee(t.unit):0,e}function Le(e,t,n){if(Oe)return e/Oe
+const a=Ce(t),i=Ce(n),r=a&&i?Math.hypot(a[0]-i[0],a[1]-i[1]):0,o=r>=2?e/r:1.5
 return o>=3.3?e/6.56:o<.2?500*e:e/2}const Ae="Valor combat",Be=e=>(e&&e[bc]||[])[az](e=>e[ab]===Ae),De=e=>{const t=e&&e[aI]||{},n=t.hp??t.HP,a=/^\s*(-?\d+)/[bG](n??"")
 return aH==typeof n?n:a?+a[1]:null},Ve=e=>e[aY]?.[aB]?.[af]||e[aY]?.[ab]||JSON[aL](e.travel||null)
 async function Re(game,e,t){const n=await i(game,"Cleared Flunkies")
-return n?.[aY]===Ve(e)&&n.fight===(e=>e?.[aM][az](e=>bZ===e[a1])?.text||"legacy")(t)?n.tokens.map(e=>({...e,of:{...e.of,name:e.kindName}})):[]}const We=e=>"No Character or Monster file called "+e+(/^marine$/i[bu](e)?'. Set fighters[].of to "Marine Sentry", keeping names and count. Retry.':'. Run Fight again with fighters: [{name: "'+e+'", of: "<the Character or Monster file it is one of>"}]. Generic troops include Bandit and Town Guard.'),ze=(e,t)=>{const n=Ce(t),a=e[ag]||[]
-return a[az](e=>Ce(e[ab])===n)||a[az](e=>Ce(e[ab])[aZ](n+a6)&&/^\d+$/[bu](e[ab][aT](n[aa]+1)))||a[az](e=>Ce(e[ab])[aZ](n+a6))}
+return n?.[aY]===Ve(e)&&n.fight===(e=>e?.[aM][az](e=>bZ===e[a1])?.text||"legacy")(t)?n.tokens.map(e=>({...e,of:{...e.of,name:e.kindName}})):[]}const We=e=>"No Character or Monster file called "+e+(/^marine$/i[bu](e)?'. Set fighters[].of to "Marine Sentry", keeping names and count. Retry.':'. Run Fight again with fighters: [{name: "'+e+'", of: "<the Character or Monster file it is one of>"}]. Generic troops include Bandit and Town Guard.'),ze=(e,t)=>{const n=Ne(t),a=e[ag]||[]
+return a[az](e=>Ne(e[ab])===n)||a[az](e=>Ne(e[ab])[aZ](n+a6)&&/^\d+$/[bu](e[ab][aT](n[aa]+1)))||a[az](e=>Ne(e[ab])[aZ](n+a6))}
 async function Je(game,e,t){const n=ze(e,t)
 if(!n||!n[aB]||a7!==n[aB][ak])return null
 let a
@@ -236,16 +236,16 @@ try{const e=await((await game.currentLocation())?.map({include:["shapes"]}))
 if(e?.[a2])return e}catch(e){if(e?.code)throw e}const n=new Error("Grid unavailable. Retry.")
 throw n.code="GRID",n}const i=new WeakMap,r=(e,t,n)=>Math.sign((t[0]-e[0])*(n[1]-e[1])-(t[1]-e[1])*(n[0]-e[0])),o=(e,t,n)=>{const a=[t[0]-.5,t[1]-.5],i=[n[0]-.5,n[1]-.5]
 return e.walls[aD](e=>(e.points||[e[bR],e.to]).map(e=>[e.col,e.row])[aD]((e,t,n)=>t&&r(a,i,n[t-1])*r(a,i,e)<=0&&r(n[t-1],e,a)*r(n[t-1],e,i)<=0))},s=e=>{const t=e.map&&e.map[a2]&&e.map[a2][an]
-return t&&t[bv]?t[bv]/Ee(t.unit):function(e){for(const t of e[ag])for(const n of e[ag]){const e=t!==n&&t[a8]?t[a8][n[ab]]:null,a=Oe(t),i=Oe(n),r=a&&i?Math.hypot(a[0]-i[0],a[1]-i[1]):0
+return t&&t[bv]?t[bv]/Ee(t.unit):function(e){for(const t of e[ag])for(const n of e[ag]){const e=t!==n&&t[a8]?t[a8][n[ab]]:null,a=Ce(t),i=Ce(n),r=a&&i?Math.hypot(a[0]-i[0],a[1]-i[1]):0
 if(aH==typeof e&&r>=2)return Le(e,t,n)/r}return null}(e)},l=e=>{let t=""
 for(;e>0;e=Math.floor((e-1)/26))t=String.fromCharCode(65+(e-1)%26)+t
-return t},c=e=>l(e[0])+e[1],f=e=>({col:e[0]-1,row:e[1]-1}),u=(e,t)=>Math.hypot(e[0]-t[0],e[1]-t[1]),m=(e,t,n,a)=>{const r=t[ag][az](e=>e!==n&&e[an]&&String(Oe(e))===String(a))
+return t},c=e=>l(e[0])+e[1],f=e=>({col:e[0]-1,row:e[1]-1}),u=(e,t)=>Math.hypot(e[0]-t[0],e[1]-t[1]),m=(e,t,n,a)=>{const r=t[ag][az](e=>e!==n&&e[an]&&String(Ce(e))===String(a))
 return a[0]<1||a[1]<1||a[0]>(e[a2][bt]||999)||a[1]>(e[a2].rows||999)?"the map's edge":((e,t)=>((e,t)=>(e.terrain[az](e=>(e=>bC===e.kind||bj===e[b_])(e)&&(e=>{let t=i.get(e)
 if(!t){i.set(e,t=new Set)
-for(const n of e.squares||[]){const[e,a=e]=n[bd](":").map(e=>Oe({square:e}))
-for(let n=e[0];n<=a[0];n++)for(let i=e[1];i<=a[1];i++)t.add(n+","+i)}}return t})(e).has(t[0]+","+t[1]))||{})[ab])(e,t))(e,a)||(r?r[ab]+" stands on "+c(a):"")},d=(e,t)=>{const[n,a=n]=String(e?.[an]||"")[bd]("–").map(e=>Oe({square:e})),i=[]
+for(const n of e.squares||[]){const[e,a=e]=n[bd](":").map(e=>Ce({square:e}))
+for(let n=e[0];n<=a[0];n++)for(let i=e[1];i<=a[1];i++)t.add(n+","+i)}}return t})(e).has(t[0]+","+t[1]))||{})[ab])(e,t))(e,a)||(r?r[ab]+" stands on "+c(a):"")},d=(e,t)=>{const[n,a=n]=String(e?.[an]||"")[bd]("–").map(e=>Ce({square:e})),i=[]
 for(let e=0;e<=(n?a[0]-n[0]:0);e++)for(let r=0;r<=(n?a[1]-n[1]:0);r++)i[aQ]([t[0]+e,t[1]+r])
-return i},p=(e,t,n,a)=>d(n,a).map(a=>m(e,t,n,a))[az](Boolean)||"",h=(e,t)=>({...e,people:e[ag][a5](e=>e!==t&&Oe(e)?d(e,Oe(e)).map(t=>({...e,square:c(t)})):[e])})
+return i},p=(e,t,n,a)=>d(n,a).map(a=>m(e,t,n,a))[az](Boolean)||"",h=(e,t)=>({...e,people:e[ag][a5](e=>e!==t&&Ce(e)?d(e,Ce(e)).map(t=>({...e,square:c(t)})):[e])})
 function g(e,t,n,a,i){const r=[t]
 let s=null
 for(let l=1;l<=a&&!s;l++){const a=t.map((e,t)=>Math[bH](e+n[t]*l)),c=r[r[aa]-1]
@@ -254,13 +254,13 @@ if(!i||!o)return m
 const w=o[b1][aa]>=16&&await async function(game,e){const n=(e=>e?.[az](e=>bZ===e[a1])?.text||"legacy")(e),a=(await t(game))?.fight?.moves
 return{id:n,rows:a?.id===n?a.rows:[]}}(game,r[aM]),y=e=>n[ag][az](t=>t[ab]===e),b=t=>{const a=e(t),r=/^R\d+ (.+?)(?: \+\d+)? → (.+?): /[bG](t.text)
 if(!a||!r)return t
-const o=y(r[1]),s=y(r[2]),w=Oe(o),b=Oe(s)
+const o=y(r[1]),s=y(r[2]),w=Ce(o),b=Ce(s)
 if(w&&b&&!s.out){const e=h(n,s),{cs:t,hit:r}=g(i,b,[0,1].map(e=>(b[e]-w[e])/u(w,b)*(a[3]?-1:1)),Math[bH](a[2]/l),t=>p(i,e,s,t)[av](/ stands on .*/,"")),y=t[t[aa]-1],k=t[aa]-1
 k&&(d[s[ab]]={to:f(y)}),k&&"ram"===a[1]&&!o.out&&(d[o[ab]]={to:f(t[k-1])}),m[aQ](s[ab]+bV+(a[3]?"pulled":"pushed")+a6+k+" square(s)"+(k?" to "+c(y):"")+(r&&!a[3]?", into "+r+" (slamming damage: the GM's call)":"")+bX)}return{...t,note:t.note+" moved"}}
 w&&w.rows[aD](e)&&await a(game,"fight","moves",{...w,rows:w.rows.map(b)})
 const k=o[b1].map(b),M=r[aM][az](e=>"Last player end"===e[a1]),S=(M?.text||"")[bd](bE),v=d[S[1]]?.to,{name:x,..._}=r,$={trackers:{[Ae]:{..._,fields:r[aM].map(e=>e===o?{...o,items:k}:e===M&&v?{...e,text:S[0]+bE+S[1]+bE+c([v.col+1,v.row+1])}:e)}}}
 try{await game.currentState.update({...$,people:d})}catch(e){if(aG!==e?.code)throw e
-return await game.currentState.update($),["A shove was blocked ("+e.message+"): nobody moved."]}return m}return{colName:l,SHOVES:async(game,e)=>({said:await w(game,e,await n(game,e))}),LAND:async(game,e,{who:t,at:a,k:i})=>{const r=s(e)<=1&&await n(game,e),[o,l]=[t,a].map(t=>e[ag][az](e=>e[ab]===t&&Oe(e))),f=r&&o&&l&&function(e,t,n,a,i){const r=Oe(n),o=d(a,Oe(a)),l=[0,1].map(e=>(o[0][e]+o[o[aa]-1][e])/2),c=u(r,l),f=h(t,n),{cs:w}=g(e,r,[0,1].map(e=>(l[e]-r[e])/c),i/s(t),t=>m(e,{people:[]},n,t)),y=w[bM]((t,a)=>a&&u(r,t)>c&&!p(e,f,n,t))
+return await game.currentState.update($),["A shove was blocked ("+e.message+"): nobody moved."]}return m}return{colName:l,SHOVES:async(game,e)=>({said:await w(game,e,await n(game,e))}),LAND:async(game,e,{who:t,at:a,k:i})=>{const r=s(e)<=1&&await n(game,e),[o,l]=[t,a].map(t=>e[ag][az](e=>e[ab]===t&&Ce(e))),f=r&&o&&l&&function(e,t,n,a,i){const r=Ce(n),o=d(a,Ce(a)),l=[0,1].map(e=>(o[0][e]+o[o[aa]-1][e])/2),c=u(r,l),f=h(t,n),{cs:w}=g(e,r,[0,1].map(e=>(l[e]-r[e])/c),i/s(t),t=>m(e,{people:[]},n,t)),y=w[bM]((t,a)=>a&&u(r,t)>c&&!p(e,f,n,t))
 return y>0?{to:w[y],n:y}:null}(r,e,o,l,i)
 return f?{square:c(f.to),n:f.n}:r&&o&&l?{none:1}:{}}}})()
 async function Qe(game,e,t,n,a){const i=await game.playerCharacter()
@@ -277,7 +277,7 @@ if(!t||(t[b2]||0)<3)throw new Error(n+" no longer has 3 Valor.")
 return await t[a3]({valor:t[b2]-3}),await i[a3](u),"Teamwork from "+n+": hit. "+await et(game,e,f,a)}if((i[b2]||0)<3)throw new Error("Determination costs 3 Valor; you have "+(i[b2]||0)+bX)
 return c?(await i[a3]({valor:i[b2]-3,...u}),"Determination: hit. "+await et(game,e,f,a)):(await i[a3]({valor:i[b2]-3,hp:Math.min(i[bA]||0,(i.hp||0)+e.refund),...u}),"Determination: the hit misses, "+e.refund+" Health back."+(e.undo&&e.undo[aa]?" Remove "+e.undo[a9](a0)+" from the Fighters row.":""))}async function et(game,e,t,n){const a=e.target,i=e.deathblow?" The hit bought with Valor cannot kill.":""
 if(t){const n=Math.max((t.hp||0)-e[bh],e.deathblow?1-t[bA]:-1/0)
-return await t[a3]({hp:n}),a[ab]+bo+e[bh]+" ("+n+"/"+(t[bA]||a.max)+")."+(n<=0?" They are down: mark them out.":"")+i}return(n?await n(game,e):a[ab]+(a[al]?" falls":bo+e[bh])+": Player Turn writes it when it runs next.")+i}async function tt(game,e){const t=e.target,n=await Fe(game),a=n[ag][az](e=>Ce(e[ab])===Ce(t[ab]))
+return await t[a3]({hp:n}),a[ab]+bo+e[bh]+" ("+n+"/"+(t[bA]||a.max)+")."+(n<=0?" They are down: mark them out.":"")+i}return(n?await n(game,e):a[ab]+(a[al]?" falls":bo+e[bh])+": Player Turn writes it when it runs next.")+i}async function tt(game,e){const t=e.target,n=await Fe(game),a=n[ag][az](e=>Ne(e[ab])===Ne(t[ab]))
 if(!a||a[aB]||aV===a.out)return t[ab]+": not written."
 const r=a.of&&!t.max?await game.files(nt[a.of[ak]]||"Monster").get(a.of):null
 if(t[al]||r&&al===r[au])return await async function(game,e,t){const n=Be(e),a=[][aU](t||[]),r={},o=n&&a[aa]&&await i(game,aw)||{},s=a[aa]?a[ac](e=>!o[e])[aa]:1
@@ -302,43 +302,43 @@ if(!T&&He(e)){const n=await o(game,xe)
 if(n?.at&&n.at===e[aY]?.[aB]?.[af]&&n.d?.[aD](e=>$(e)&&ad!==e[aq]))return{tell_them:t+" stayed behind."}}await _(game,[T])
 const P=k[aM][az](e=>b$===e.kind&&bW===e[a1]),I=()=>{P?.[aF]?.[aa]>=12&&u("The Fighters table is full (12 rows). To enlarge a group use join: {name: <token>, of: <file>, count: <N>}.")}
 n||(n=await Je(game,e,t)||void 0)
-const C=n||a$===T?.[aB]?.[ak]&&T[aB][af]||T?.[aB]?.[ab]||t,N=await game.files("Character").get(C)||await m(game,C)
-N||u(We(n||t)[av]("fighters[].of","join.of")[av]("Run Fight again with fighters: [{","Run Fight again with join: {"))
-const E=aJ===N[bf]
-if(E&&d&&!(a<0)){const{limit:e}=await v({join:{id:N[ai],name:t,count:a}},d)
+const N=n||a$===T?.[aB]?.[ak]&&T[aB][af]||T?.[aB]?.[ab]||t,O=await game.files("Character").get(N)||await m(game,N)
+O||u(We(n||t)[av]("fighters[].of","join.of")[av]("Run Fight again with fighters: [{","Run Fight again with join: {"))
+const E=aJ===O[bf]
+if(E&&d&&!(a<0)){const{limit:e}=await v({join:{id:O[ai],name:t,count:a}},d)
 if(0===e)return{tell_them:"No ready reinforcements here. Go on with the fight."}
 e&&(a=e)}const F=E&&!(a<0)&&await async function(game,e,{name:t,of:n,count:a,fallen:r}){const o=e=>Be(e)[aM],s=o(e)[az](e=>bw===e.kind)[aF],l=await m(game,n),u=e[ag],d=g(t),w=u[az](e=>c(e[ab])===c(t)),y=e=>!e.out&&!e[ap]&&!e[ah]&&!e[aI]?.leader&&g(e[ab])===d&&(e[aB]?e[aB][af]===l[ai]:S(e.of,l))
 if(!l||al!==l[au]||w&&!y(w))return{}
 const b=u[ac](e=>y(e)&&(!w||e[aq]===w[aq])&&s[aD](t=>f(t,e)||c(t[ab])===d)),k=b[az](e=>ad===e[aq])||b[0]
 if(!k)return{}
-const M=s[az](e=>f(e,k))||s[az](e=>c(e[ab])===d),v=u[ac](e=>y(e)&&e[aq]===k[aq]),x=o(e)[az](e=>aN===e[a1]),_=e=>e.of||e[aB],$=[...new Map(u[ac](e=>!e.out&&aJ===_(e)?.[ak]).map(e=>[_(e)[af]||_(e)[ab],_(e)])).values()],j=(await game.files("Monster").getMany($)).filter(e=>e&&al===e[au]),q=await i(game,aw)||{},T=u[ac](e=>!e.out&&!e[aI]?.leader&&!q[e[ab]]&&j[aD](t=>S(_(e),t))&&s[aD](t=>f(t,e)||!e[aB]&&g(t[ab])===g(e[ab])))[aa],P=!w||s[aD](e=>c(e[ab])===c(t))?0:Math.max(0,T-(x?.[bv]||0)),I=a?Math.max(0,a-P):w?0:1,C=I?await V(game,e,{name:k[ab],of:l[ay],count:v[aa]+I,room:24,others:[],fallen:r}):null,O=C?C[bB]:v[aa],N=O-v[aa],E=N+P
+const M=s[az](e=>f(e,k))||s[az](e=>c(e[ab])===d),v=u[ac](e=>y(e)&&e[aq]===k[aq]),x=o(e)[az](e=>aN===e[a1]),_=e=>e.of||e[aB],$=[...new Map(u[ac](e=>!e.out&&aJ===_(e)?.[ak]).map(e=>[_(e)[af]||_(e)[ab],_(e)])).values()],j=(await game.files("Monster").getMany($)).filter(e=>e&&al===e[au]),q=await i(game,aw)||{},T=u[ac](e=>!e.out&&!e[aI]?.leader&&!q[e[ab]]&&j[aD](t=>S(_(e),t))&&s[aD](t=>f(t,e)||!e[aB]&&g(t[ab])===g(e[ab])))[aa],P=!w||s[aD](e=>c(e[ab])===c(t))?0:Math.max(0,T-(x?.[bv]||0)),I=a?Math.max(0,a-P):w?0:1,N=I?await V(game,e,{name:k[ab],of:l[ay],count:v[aa]+I,room:24,others:[],fallen:r}):null,C=N?N[bB]:v[aa],O=C-v[aa],E=O+P
 if(x&&E){const{name:e,...t}=Be(await h(game))
 await p(game,{trackers:{"Valor combat":{...t,fields:t[aM].map(e=>e[a1]===x[a1]?{...e,value:(e[bv]||0)+E}:e)}}})}const F=k[ab][av](/ \d+$/,"")
-return{joined:!0,added:E,tell_them:(E?E+" more "+F+(1===E?" joins ":" join ")+M[ab]+"'s group on the "+(ao===k[aq]?"party's":"foes'")+" side: "+O+" stand now. They act on its turn, each once a round.":I?"":t+" already fights in "+M[ab]+"'s group. Nobody new came.")+(N<I?a6+(I-N)+" found no open square.":"")}}(game,e,{name:t,of:N[ay],count:a,fallen:(await Re(game,e,k)).map(e=>e[ab])})
+return{joined:!0,added:E,tell_them:(E?E+" more "+F+(1===E?" joins ":" join ")+M[ab]+"'s group on the "+(ao===k[aq]?"party's":"foes'")+" side: "+C+" stand now. They act on its turn, each once a round.":I?"":t+" already fights in "+M[ab]+"'s group. Nobody new came.")+(O<I?a6+(I-O)+" found no open square.":"")}}(game,e,{name:t,of:O[ay],count:a,fallen:(await Re(game,e,k)).map(e=>e[ab])})
 if(F?.joined)return F
-if(E&&al!==N[au]&&(a>1||a&&j)&&M){const n=12-(P?.[aF]?.[aa]||0)
-return n<1&&I(),async function(game,e,t,{name:n,file:a,count:i,free:r}){const o=g(n),s=(e[ag]||[])[ac](e=>!e[ap]&&!e[ah]&&g(e[ab])===o&&(S(e.of,a)||e[aB]?.[af]===a[ai]))[ac](e=>!e.out),l=s[az](e=>ad===e[aq])||s[0],c=l?l[aq]:ad,u=n[av](/ \d+$/,""),m=Math.min(i,r),d=s[ac](e=>e[aq]===c&&!(e=>(t[aF]||[])[aD](t=>f(t,e)))(e)).map(e=>e[ab])[aT](0,m),h=l||(e[ag]||[])[az](e=>!e.out&&e[an]&&e[aq]===c)||(e[ag]||[])[az](e=>e[ah]),y=await D(game,e,h,m-d[aa],O(a)),b=new Set((e[ag]||[])[ac](e=>g(e[ab])===o).map(e=>w(e[ab])||1))
+if(E&&al!==O[au]&&(a>1||a&&j)&&M){const n=12-(P?.[aF]?.[aa]||0)
+return n<1&&I(),async function(game,e,t,{name:n,file:a,count:i,free:r}){const o=g(n),s=(e[ag]||[])[ac](e=>!e[ap]&&!e[ah]&&g(e[ab])===o&&(S(e.of,a)||e[aB]?.[af]===a[ai]))[ac](e=>!e.out),l=s[az](e=>ad===e[aq])||s[0],c=l?l[aq]:ad,u=n[av](/ \d+$/,""),m=Math.min(i,r),d=s[ac](e=>e[aq]===c&&!(e=>(t[aF]||[])[aD](t=>f(t,e)))(e)).map(e=>e[ab])[aT](0,m),h=l||(e[ag]||[])[az](e=>!e.out&&e[an]&&e[aq]===c)||(e[ag]||[])[az](e=>e[ah]),y=await D(game,e,h,m-d[aa],C(a)),b=new Set((e[ag]||[])[ac](e=>g(e[ab])===o).map(e=>w(e[ab])||1))
 let k=1
 const M=Array[bR]({length:y?y[aa]:m-d[aa]},(e,t)=>{for(;b.has(k);)k++
 return b.add(k),{name:u+a6+k,of:a,side:c,...y?{at:y[t]}:h&&h[aS]?{area:h[aS]}:{}}})
 M[aa]&&await p(game,{arrive:M})
 const v=d[aU](M.map(e=>e[ab]))
-return{added:v[aa],wait:v,tell_them:v[aa]+" more "+u+(1===v[aa]?" comes, with a turn of its own.":" come, each with a turn of their own.")+x(i-v[aa],v[aa]>=m)}}(game,e,M,{name:t,file:N,count:a,free:n})}j&&q(),I()
+return{added:v[aa],wait:v,tell_them:v[aa]+" more "+u+(1===v[aa]?" comes, with a turn of its own.":" come, each with a turn of their own.")+x(i-v[aa],v[aa]>=m)}}(game,e,M,{name:t,file:O,count:a,free:n})}j&&q(),I()
 const L=e[ag][az]($),A=L?{...L}:null
-if(!L&&!T)return await Ge(game,e,t,N,n,a,s)&&ze(await Fe(game),t)||u("Nothing was changed. "+t+" is not in the scene. Bring them in with update() (arrive) and place their token. Then run Fight again."),ot(game,await Fe(game),{name:t,of:n,count:a})
+if(!L&&!T)return await Ge(game,e,t,O,n,a,s)&&ze(await Fe(game),t)||u("Nothing was changed. "+t+" is not in the scene. Bring them in with update() (arrive) and place their token. Then run Fight again."),ot(game,await Fe(game),{name:t,of:n,count:a})
 const B=[]
-if(a>1&&al===N[au]&&E){const i={name:t,count:a},r=await async function(game,e,t,n,a,i,r,o){const s=Be(e),l=s?await Re(game,e,s):[],c=t[aA],f=await o({name:t[ab],of:n[ay],count:c,room:24,others:i,fallen:l.map(e=>e[ab])})
-return f[bB]<c&&r[aQ](t[ab]+" has "+f[bB]+" of "+c+" requested Flunkies standing."),t[ab]=f[ab],t[aA]=Math.max(1,f[bB]),f.arrived}(game,e,i,N,0,(M?.[aF]||[]).map(e=>Ce(e[ab])),B,t=>V(game,e,t))
-if(r){const e=await ot(game,await Fe(game),{name:i[ab],of:n||N[ay],count:-i[aA]})
-return{...e,tell_them:[e.tell_them,...B][a9](a6)}}a=i[aA]}a<0&&(a=-a),Ze(e,N,L||T,{name:t,of:n})||u(t+" is still down.")
+if(a>1&&al===O[au]&&E){const i={name:t,count:a},r=await async function(game,e,t,n,a,i,r,o){const s=Be(e),l=s?await Re(game,e,s):[],c=t[aA],f=await o({name:t[ab],of:n[ay],count:c,room:24,others:i,fallen:l.map(e=>e[ab])})
+return f[bB]<c&&r[aQ](t[ab]+" has "+f[bB]+" of "+c+" requested Flunkies standing."),t[ab]=f[ab],t[aA]=Math.max(1,f[bB]),f.arrived}(game,e,i,O,0,(M?.[aF]||[]).map(e=>Ne(e[ab])),B,t=>V(game,e,t))
+if(r){const e=await ot(game,await Fe(game),{name:i[ab],of:n||O[ay],count:-i[aA]})
+return{...e,tell_them:[e.tell_them,...B][a9](a6)}}a=i[aA]}a<0&&(a=-a),Ze(e,O,L||T,{name:t,of:n})||u(t+" is still down.")
 const R=await async function(game,e,t,n){if(!t||t[ah]||ao===t[aq]||ad===t[aq])return!1
 const a=b(y(e),t,n)?ao:ad
-return await game.currentState.update({people:{[t[ab]]:{side:a}}}),t[aq]=a,ad===a}(game,e,A,N[ay]),W=n&&a7===A?.[aB]?.[ak]
+return await game.currentState.update({people:{[t[ab]]:{side:a}}}),t[aq]=a,ad===a}(game,e,A,O[ay]),W=n&&a7===A?.[aB]?.[ak]
 W&&await async function(game,e,t,n,a){const o=await(async(game,e)=>e[an]&&He(await Fe(game))?{at:/^[A-Z]+\d+/[bG](e[an])[0]}:null)(game,e),s=e[aB][af],l=(await i(game,a_)||{})[s],c=l&&l.at==Ve(a)?l.hp:null,f=al===t[au]?Ke(t,c):null!=c?{hp:c}:null
-await game.currentState.update({leave:[e[ab]]}),await game.currentState.update({arrive:[{name:e[ab],of:t,side:e[aq]||ad,...e[aS]&&!o?{area:e[aS]}:{},...o,...e[ap]?{hidden:e[ap]}:{},...f&&{details:f}}]}),await r(game,aw,{...await i(game,aw)||{},[e[ab]]:{id:s}}),n[aQ](e[ab]+" fights as one "+t[ay]+(e[an]&&!o?" (put their token back on "+e[an]+")":"")+". Do First brings them back by their NPC file after the fight.")}(game,A,N,B,e)
-const z=((e,t)=>al!==e[au]||!t?.[aI]?.leader&&a7!==t?.[aB]?.[ak]?e[au]||"normal":bp)(N,A),J=a$===N[bf]&&!n&&![al,bp,"swarm","summon"][aj](z),H=aH==typeof N.initiative?N.initiative:0,G=await game.roll("1d10"+(H>=0?"+"+H:String(H)),{reason:t+" initiative",kind:"chance",show:"none"}),K=k[aM].map(e=>{if(aA===e.kind&&aN===e[a1]&&al===z&&!W)return{...e,value:(e[bv]||0)+(a||1)}
+await game.currentState.update({leave:[e[ab]]}),await game.currentState.update({arrive:[{name:e[ab],of:t,side:e[aq]||ad,...e[aS]&&!o?{area:e[aS]}:{},...o,...e[ap]?{hidden:e[ap]}:{},...f&&{details:f}}]}),await r(game,aw,{...await i(game,aw)||{},[e[ab]]:{id:s}}),n[aQ](e[ab]+" fights as one "+t[ay]+(e[an]&&!o?" (put their token back on "+e[an]+")":"")+". Do First brings them back by their NPC file after the fight.")}(game,A,O,B,e)
+const z=((e,t)=>al!==e[au]||!t?.[aI]?.leader&&a7!==t?.[aB]?.[ak]?e[au]||"normal":bp)(O,A),J=a$===O[bf]&&!n&&![al,bp,"swarm","summon"][aj](z),H=aH==typeof O.initiative?O.initiative:0,G=await game.roll("1d10"+(H>=0?"+"+H:String(H)),{reason:t+" initiative",kind:"chance",show:"none"}),K=k[aM].map(e=>{if(aA===e.kind&&aN===e[a1]&&al===z&&!W)return{...e,value:(e[bv]||0)+(a||1)}
 if(e===P){const a=(e,t=1)=>({kind:aA,label:e,value:t,min:0,max:t,tone:"good",display:"pips"}),i=[a("Attack",l(z)),a("Move")]
-return al!==z&&i[aQ](a("Support",1+(n=(e=>(e&&e.skill_files||[])[aU](e&&e.flaw_files||[])[a5](e=>(e&&e.tr||[])[ac](e=>e&&"turn"===e.when).map(t=>({does:t.does,n:(t.amount||0)+(t.per_rank||0)*Math.max(0,(e.rank||1)-1),name:e[ab]||e.key||"a Skill",crit:!!t.only_critical}))))(N),n[ac](e=>"support"===e.does).reduce((e,t)=>e+t.n,0)))),i[aQ]({kind:"text",label:"Effects",text:"—"}),{...e,entries:[...e[aF]||[],{ref:{name:t},fields:i}]}}var n
+return al!==z&&i[aQ](a("Support",1+(n=(e=>(e&&e.skill_files||[])[aU](e&&e.flaw_files||[])[a5](e=>(e&&e.tr||[])[ac](e=>e&&"turn"===e.when).map(t=>({does:t.does,n:(t.amount||0)+(t.per_rank||0)*Math.max(0,(e.rank||1)-1),name:e[ab]||e.key||"a Skill",crit:!!t.only_critical}))))(O),n[ac](e=>"support"===e.does).reduce((e,t)=>e+t.n,0)))),i[aQ]({kind:"text",label:"Effects",text:"—"}),{...e,entries:[...e[aF]||[],{ref:{name:t},fields:i}]}}var n
 return"Valor holders"===e[a1]&&J&&e[b1][aa]<16&&!e[b1][aD](e=>c(e.text)===c(t))?{...e,items:[...e[b1],{text:t,state:"done",...bs===z&&{note:bs}}]}:e}),{name:Z,...U}=k
 return await p(game,{trackers:{"Valor combat":{...U,fields:K}}}),await p(game,{turnOrder:{add:[{name:t,score:G.total}]}}),{joined:t+" (initiative "+G.total+")",tell_them:t+" joins the fight at initiative "+G.total+bX+(R?a6+t+" now fights as a foe.":"")+B.map(e=>a6+e)[a9](""),next_call:null,run_again:null}}export default defineScript({visibility:"gm",description:"Internal to Fight. Stages the fight and starting orders.",input:{by:{type:"string"},encounter:{type:"object",optional:true,properties:{faction:{type:"string",optional:true},generic:{type:"string",optional:true},level:{type:"integer",minimum:1},count:{type:"integer",optional:true,minimum:1,maximum:24},entry:{type:"string",optional:true},close:{type:"boolean",optional:true}}},fighters:{type:"array",optional:true,items:{type:"object",properties:{name:{type:"string"},of:{type:"string",optional:true},count:{type:"integer",optional:true}}}},group:{type:"object",optional:true,properties:{name:{type:"string"},of:{type:"string"},count:{type:"integer",minimum:1},room:{type:"integer",minimum:0},others:{type:"array",items:{type:"string"}},fallen:{type:"array",items:{type:"string"}}}},close_start:{type:"boolean",optional:true},join:{type:"object",optional:true,properties:{name:{type:"string"},of:{type:"string",optional:true},count:{type:"integer",optional:true},side:{type:"string",optional:true}}},back:{type:"boolean",optional:true},shoves:{type:"boolean",optional:true},land:{type:"object",optional:true,properties:{who:{type:"string"},at:{type:"string"},k:{type:"number"}}},blow:{type:"object",optional:true,properties:{attacker:{type:"string",optional:true},defender:{type:"string",optional:true},start:{type:"boolean",optional:true},targets:{type:"array",optional:true,items:{type:"string"}},leaps:{type:"array",optional:true,items:{type:"string"}}}},heard:{type:"string",optional:true},declared:{type:"object",optional:true,properties:{attacker:{type:"string"},technique:{type:"string",optional:true},defender:{type:"string",optional:true},hp:{type:"number",optional:true},targets:{type:"array",optional:true,items:{type:"string"}},leaps:{type:"array",optional:true,items:{type:"string"}}}},spot:{type:"object",optional:true,properties:{fighters:{type:"array",optional:true,items:{type:"object",properties:{name:{type:"string"},of:{type:"string",optional:true},count:{type:"integer",optional:true}}}},encounter:{type:"object",optional:true,properties:{faction:{type:"string",optional:true},count:{type:"integer",optional:true},level:{type:"integer",optional:true},entry:{type:"string",optional:true}}},orders:{type:"array",optional:true,items:{type:"object",properties:{name:{type:"string"},order:{type:"string"}}}},ambushed:{type:"string",optional:true},close_start:{type:"boolean",optional:true},named:{type:"array",optional:true,items:{type:"string"}}}},fate:{type:"object",optional:true},spend:{type:"object",optional:true,properties:{offer:{type:"object"},how:{type:"string"},ally:{type:"string",optional:true},now:{type:"boolean",optional:true}}}},async run(e,t){const{game}=t
 if(e.by!==at)return it(game)
@@ -358,7 +358,7 @@ if(e.next_call||e.done)return e
 if(n[ba]){const t=await h(game),a=y(t)
 return ve(t,a,t[ag][ac](e=>!e.out).map(e=>({side:Me(e,a)})),n[ar]||[]),e}let a=await h(game)
 const i=function(e,t=[]){const n=y(e),a=e=>t[aD](t=>t.turned&&t[ab]===e[ab])
-return e[ag][aD](e=>!(ad!==e[aq]||e.out||e[ap]&&bb!==e[ap].how||a(e)))?e[ag][ac](e=>!e[ah]&&ao!==e[aq]&&(ad!==e[aq]||a(e))&&!b(n,e)).map(e=>Ce(e[ab])):[]}(a),o=y(a),s=(n[ar]||[])[ac](e=>!i[aj](c(ze(a,e[ab])?.[ab]))),l=(e,t)=>c(e)===c(t),f=e=>s[aD](t=>!t.of&&l(t[ab],e))
+return e[ag][aD](e=>!(ad!==e[aq]||e.out||e[ap]&&bb!==e[ap].how||a(e)))?e[ag][ac](e=>!e[ah]&&ao!==e[aq]&&(ad!==e[aq]||a(e))&&!b(n,e)).map(e=>Ne(e[ab])):[]}(a),o=y(a),s=(n[ar]||[])[ac](e=>!i[aj](c(ze(a,e[ab])?.[ab]))),l=(e,t)=>c(e)===c(t),f=e=>s[aD](t=>!t.of&&l(t[ab],e))
 if(a[ag][aD](e=>{return!e[ah]&&!e.out&&!e[aB]&&!e.of&&(ao===Me(e,o)||ad===e[aq]||f(e[ab]))&&(t=e[ab],!s[aD](e=>e.of&&l(e[ab],t)))
 var t})){try{await scripts.meet({extras:!0})}catch(e){if(e&&e.code)throw e}a=await h(game)}const m=await ge(game,a),d=a[ag],g=d[az](e=>e[ah]),w=e=>String(e)[av](/ \d+$/,""),k=(e,t)=>l(e[ab],t[ab])||l(e[ab],w(t[ab]))||t.of&&e.of&&l(e.of,t.of)&&/\d$/[bu](t[ab])&&(e=>Me(d[az](t=>l(t[ab],e[ab])||l(w(t[ab]),e[ab]))||{},o)||ad)(e)===t[aq]&&!m[aD](t=>l(t[ab],e[ab]))
 s[aa]||m[aD](e=>ad===e[aq])||u(am),ve(a,o,m,s)
@@ -380,7 +380,7 @@ a&&(l=!0)
 const s=/^(?:(?:and|then|now) )*i (?:then )?(?:fire|use|shoot|launch|throw|hit|strike|attack) (?:at )?(?:(?:an?|my|the) )?(.+?) (at|on|against|with) (?:(?:an?|my|the) )?(.+)$/[bG](r)
 s?o[aQ]("with"===s[2]?[s[3],s[1]]:[s[1],s[3]]):!r||/^(ok|okay|done|that s (it|all|enough))$/[bu](r)||t===r&&n(e)||(u=!0)}if(1===o[aa]&&!u){const[[n,a]]=o,i=e=>r(g(e[ab]))[bd](a6).pop(),l=e[ag][az](e=>r(e[ab])===a)||e[ag][ac](e=>i(e)===a)[az]((e,t,n)=>!n[1]),c=((await game.playerCharacter()).technique_view||[])[az](e=>r(e[ab])===n&&/damage|weaken/[bu](e.core))
 if(l&&c){const n=await Te(game,e,{attacker:t,technique:c[ab],defender:l[ab]})
-n.go?s=n.a:f=n.text}}l=!(!l||u||!s&&o[aa])}return{a:s,end:l,text:s||l?t+"'s message says: "+[s&&s[bi]+bz+s[aC],l&&"end the turn"][ac](Boolean)[a9](", then ")+". Run Fight again with no input to play it. If not, answer them in 1 to 3 sentences of story text, then run playerTurn and wait.":t+"'s turn is still open. "+(f?f+" Tell them why in one sentence of story text. Run playerTurn now, then wait.":"Send an attack, boost, join or end_turn from their message in Fight's input. Else answer what they said or tried in 1 to 3 sentences of story text (escape is a button on the card), then run playerTurn and wait.")}}(game,n,e.heard):e.blow?async function(game,e,t){const n=e[ag],a=[],o=qe(n)
+n.go?s=n.a:f=n.text}}l=!(!l||u||!s&&o[aa])}return{a:s,end:l,text:s||l?t+"'s message says: "+[s&&s[bi]+bz+s[aC],l&&"end the turn"][ac](Boolean)[a9](", then ")+". Run Fight again with no input to play it. If not, answer them in 1 to 3 sentences of story text, then run playerTurn and wait.":t+"'s turn is still open. "+(f?f+" Tell them why in one sentence of story text. Run playerTurn now, then wait.":"Send an attack, boost, join or end_turn from their message in Fight's input. Else answer what they said or tried in 1 to 3 sentences of story text (Escape and Negotiate are on the card), then run playerTurn and wait.")}}(game,n,e.heard):e.blow?async function(game,e,t){const n=e[ag],a=[],o=qe(n)
 t[aK]||(t[aK]=n[az](e=>e[ah])?.[ab]||(await game.playerCharacter())?.$name),!t[aC]&&t[aR]?.[aa]&&([t[aC],...t[aR]]=t[aR])
 const s=n[ac](e=>!e.out&&!e[ap]&&ad===e[aq]).map(e=>e[ab]),l=()=>({attacker:t[aK],...t[aC]?{defender:t[aC]}:{},...t[aR]?.[aa]?{targets:t[aR]}:{}})
 if(t.start)return{kept:l(),go:"The fight starts; the attack is not rolled now: "+t[aK]+aP}
@@ -421,8 +421,8 @@ if(i&&i[0]<=n&&i[1]<=a)return t.toUpperCase()
 const r=await((await game.currentLocation())?.map()),o=r?.areas[az](e=>c(e[ab])===c(t))
 if(o)return o[ab]
 u("No entry square or area called "+t+". Choose an entry on this battle map.")}(game,e,n):d&&He(e)?{beside:d[ab]}:He(e)?P(e,i):null
-if(h&&!n&&N(e)){const t=await F(game,e)
-t.wet[aa]&&(h=(await A(game,e,t))(h.beside?d[an]:h,O(l)))}const w=al===l[au]&&r[aA]>1&&r[aA]<=24&&g(r[ab])===c(r[ab])&&!await o(game,xe)?r[ab]+" 1":r[ab]
+if(h&&!n&&O(e)){const t=await F(game,e)
+t.wet[aa]&&(h=(await A(game,e,t))(h.beside?d[an]:h,C(l)))}const w=al===l[au]&&r[aA]>1&&r[aA]<=24&&g(r[ab])===c(r[ab])&&!await o(game,xe)?r[ab]+" 1":r[ab]
 await p(game,{arrive:[{name:w,of:l,side:ad,...h?{at:h}:n?{area:n}:{}}]})}return{...i,group:r}}(game,e,n,i,a):{fighters:i},l=await async function(game,e,t){const n=t[ac](e=>e[aA]>1),a=[],i=[],r=n[aa]?await game.files("Monster").getMany(n.map(e=>e.of||e[ab])):[]
 let o=12-t[aa]
 for(const s of t){const l=r[n.indexOf(s)]
@@ -465,7 +465,7 @@ if(k&&!x)continue
 if(!x){if(!h){const e=await game.files("Lore").get("Script Data - Season Tables"),t=/```json\s*([\s\S]*?)```/[bG](e?.content||"")
 try{h=JSON.parse(t[1]).TROOPS[ac](e=>bp===e[2]).map(([e,t])=>({level:e,name:t}))}catch{u("The page Script Data - Season Tables cannot be read. Tell the world's author.")}}const e=h[ac](e=>e[bg]>o[bg]).sort(b)[0]
 e&&(x=await m(game,e[ab]))}if(!x||al===x[au]){n[aQ](s+" has no stronger troop to draw from.")
-continue}const _=e[ag][ac](e=>!e.out&&g(e[ab])===g(i[ab])&&S(e.of||e[aB],o))[aa],$=Math.max(0,i[aA]-_)+1,j=await D(game,e,w,$,O(x))
+continue}const _=e[ag][ac](e=>!e.out&&g(e[ab])===g(i[ab])&&S(e.of||e[aB],o))[aa],$=Math.max(0,i[aA]-_)+1,j=await D(game,e,w,$,C(x))
 j&&j[aa]<$?n[aQ](s+" found no room on the ground."):(await p(game,{arrive:[{name:s,of:x,side:ad,details:{hp:x[bA],squadKind:o[ai]},...j?{at:j.at(-1)}:w[aS]?{area:w[aS]}:{}}]}),k&&a.free--,l[aQ]({name:s,of:x[ay]}),n[aQ](s+" fights as "+x[ay]+" (level "+x[bg]+")."),e=await Fe(game))}return l[aa]?[...l,...t]:t}(game,s,e,l,r),s=await Fe(game),b&&(await p(game,{trackers:{[b[ab]]:null}}),l=l[aU](b[ab]+" was empty and ended, to make room for the fight."),s=await Fe(game)),He(s)&&(s[ag]||[])[aD](e=>!e.out&&!e[an])){const{placed:e}=await I(game,s,[])
 s=await Fe(game),e||u("Nothing was started. Place "+s[ag][ac](e=>!e.out&&!e[an]).map(e=>e[ab])[aT](0,6)[a9](a0)+" on squares with update(), then run Fight again.")}if(!n){const n=[]
 for(const t of e)for(const e of s[ag]||[]){const a=c(e[ab]),i=c(t[ab])

@@ -88,6 +88,10 @@ a cover image and the tags the GM plays it by
 
 Uploading is free. Uploads are tagged as Uploads.
 
+One person can upload 300 files a day, or
+3,000 with a subscription. Everything they
+upload anywhere in Craft counts.
+
 | Media | Formats | Largest file |
 |---|---|---|
 | Images | PNG, JPEG, WebP, GIF | 20 MB |

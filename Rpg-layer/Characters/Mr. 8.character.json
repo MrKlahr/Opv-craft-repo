@@ -30,8 +30,55 @@
       "specialization": "Stealth"
     }
   ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "notes": "",
+      "trigger": "",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "mr-8",
+      "kind": "identity",
+      "name": "Mr. 8",
+      "notes": "",
+      "trigger": "His Baroque Works cover, as Whisky Peak's mayor Igarappoi",
+      "awakened": true,
+      "real_name": "Igaram",
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "igaram",
+      "kind": "era",
+      "name": "Igaram",
+      "awakened": false,
+      "form_file": {
+        "slug": "igaram-mr-8",
+        "referenceId": "01a25afd-8340-7064-8eab-bac934693e4c",
+        "fileTypeSlug": "form"
+      }
+    },
+    {
+      "key": "live-series",
+      "kind": "era",
+      "name": "Live-series",
+      "awakened": false,
+      "form_file": {
+        "slug": "live-series-mr-8",
+        "referenceId": "01a2d584-e82b-7365-bd58-2ec069c31251",
+        "fileTypeSlug": "form"
+      },
+      "unlock_tier": 1,
+      "unlock_level": 1
+    }
+  ],
   "image": {
-    "url": "https://media.craftrpgs.com/containers/019f08ef-9232-70ec-a63f-5162580bb444/images/2e857cda-bb2d-4e18-b7b9-33645090da30",
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/fe977633-eaf1-4df7-87bc-f6b2c23a8ad6",
     "focalPoint": {
       "x": 0.5,
       "y": 0.1
@@ -39,60 +86,84 @@
     "variations": [
       {
         "name": "wary",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/48fac8a8-2992-4e5c-ba39-616ccdac4be6"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/7429fa54-51c8-4ab8-ad78-a220dee01310"
       },
       {
         "name": "neutral",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/dbbb9f37-0c48-4f67-83ae-85a510a8a104"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/454b0225-cca5-499c-b6d7-f5a860819942"
       },
       {
         "name": "sad",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/f3f143cd-94de-4ddf-abc7-ea29374baa98"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/e3205837-2154-4a21-b727-ee2a551960de"
       },
       {
         "name": "happy",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b443bbdf-9a8e-4947-bfc1-3baa80c311d5"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/01ed3c3e-5867-4562-a001-ee53e0dad49b"
       },
       {
         "name": "afraid",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/b9280bf0-bde3-44a9-a259-c21c472bf454"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/28f4c5a7-bf75-4cc1-84d6-db39c689a1f1"
       },
       {
         "name": "surprised",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/8de5d379-87a9-4510-b1df-633592e94056"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/f7f3e034-bf2e-4662-850d-f18a97262160"
       },
       {
         "name": "thoughtful",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/cfdc9e42-b645-4ac3-b06f-4df9619246c1"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/5f1aef13-1e70-41a9-86e9-37985210eff0"
       },
       {
         "name": "amused",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/efdccd52-f16d-4f0d-b6f8-73b14c5b139b"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/e3f91510-8ef1-4932-8e52-d13b2fc94455"
       },
       {
         "name": "determined",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/008acef7-9265-4c32-8a6b-9c946f16e0e5"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/590926d0-9315-40a0-bd01-c4347d30fa44"
       },
       {
         "name": "embarrassed",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/5ecf1bad-ff77-4df2-9d77-0063e8e19886"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/c5dc62a8-4809-4167-9e33-081224827e9d"
       },
       {
         "name": "smug",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/01e3f04a-4dc7-48c9-9d83-84ad09cc3575"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/0d43b26d-c9f6-495f-863e-7d7788c541ad"
       },
       {
         "name": "angry",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/7874e14e-b00f-47b2-a243-46b5cce03713"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/7f962b6a-4a6b-4ad1-8097-12798905a56a"
       },
       {
         "name": "Attack",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/images/886a5f12-88ca-47d6-9f8f-a6cc757a165c"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/c16b4650-b0b6-4fb0-81ae-e29c661b8f7b"
       }
-    ],
-    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/92f3e81d-611f-4f95-b29d-07666516550c"
+    ]
   },
   "level": 8,
+  "links": {
+    "key": "1gsadtp.19",
+    "files": [
+      {
+        "slug": "iron-defense",
+        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "ranged-weapon-wielder",
+        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
   "notes": "",
   "valor": 0,
   "voice": "96819d0bd28d",
@@ -161,6 +232,15 @@
     "currency": "Beri"
   },
   "epithet": "Mr. 8",
+  "profile": {
+    "origin": "Alabasta — the royal household",
+    "aliases": [
+      "Igarappoi"
+    ],
+    "heightCm": 215,
+    "weightKg": 110,
+    "birth_year": 1486
+  },
   "sources": [
     {
       "slug": "universal-kit",
@@ -169,6 +249,18 @@
     }
   ],
   "stamina": 92,
+  "equipped": {
+    "worn": {
+      "slug": "baroque-works-suit",
+      "referenceId": "019fb390-3eea-7614-a509-4ecc4a5e2591",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "igarams-saxophone",
+      "referenceId": "019fb436-7fbf-7285-9698-80f51732b838",
+      "fileTypeSlug": "equipment"
+    }
+  },
   "keywords": [
     "alabasta",
     "baroque-works",
@@ -271,6 +363,7 @@
       "ultimate_slot": 0
     }
   ],
+  "active_form": "mr-8",
   "description": "Captain of the Alabasta Royal Guard, undercover in Baroque Works as Mr. 8, leader of the Whisky Peak frontier station. He crossed into Baroque Works alongside Princess Vivi — Miss Wednesday — to find out who is destroying Alabasta, protecting her from within while quietly sabotaging the operation.",
   "factionTies": [
     {
@@ -294,11 +387,14 @@
     "temporary_stamina": 0,
     "last_recovery_scene": ""
   },
+  "threat_rank": "soldier",
   "canon_status": "canon",
+  "lasting_form": "mr-8",
   "relationships": [
     {
       "bond": "A king and the man he trusted with his daughter",
       "fear": 0,
+      "name": "Cobra",
       "trust": 5,
       "person": {
         "slug": "cobra",
@@ -312,12 +408,12 @@
       ],
       "respect": 5,
       "affection": 4,
-      "obligation": 5,
-      "name": "Cobra"
+      "obligation": 5
     },
     {
       "bond": "The captain of the guard who went undercover with her",
       "fear": 0,
+      "name": "Miss Wednesday",
       "trust": 5,
       "person": {
         "slug": "miss-wednesday",
@@ -331,16 +427,17 @@
       ],
       "respect": 4,
       "affection": 5,
-      "obligation": 5,
-      "name": "Miss Wednesday"
+      "obligation": 5
     }
   ],
   "speech_manner": "Booming, theatrical, every syllable enunciated as if projecting to the back row of a royal court — a voice that could fill a cathedral. Under the showmanship, a true soldier's seriousness bleeds through in the pauses.",
+  "condition_note": "Worn thin by years of pretending; otherwise healthy.",
   "primaryFaction": {
     "slug": "alabasta-royal-family",
     "referenceId": "019f32b8-4cd3-7e84-bd12-63c6a71cb0aa",
     "fileTypeSlug": "faction"
   },
+  "conversion_notes": "",
   "equipment_effect": {
     "source_key": "019fb390-3eea-7614-a509-4ecc4a5e2591",
     "flaw_grants": [],
@@ -366,90 +463,5 @@
   "temporary_effects": [],
   "enhancement_source": "equipment",
   "advancement_history": [],
-  "operationAvailability": "available",
-  "threat_rank": "soldier",
-  "forms": [
-    {
-      "key": "base",
-      "kind": "base",
-      "name": "Base form",
-      "trigger": "",
-      "notes": "",
-      "awakened": true,
-      "unlock_tier": 1,
-      "unlock_level": 1
-    },
-    {
-      "key": "mr-8",
-      "kind": "identity",
-      "name": "Mr. 8",
-      "real_name": "Igaram",
-      "trigger": "His Baroque Works cover, as Whisky Peak's mayor Igarappoi",
-      "notes": "",
-      "awakened": true,
-      "unlock_tier": 1,
-      "unlock_level": 1
-    },
-    {
-      "key": "igaram",
-      "kind": "era",
-      "name": "Igaram",
-      "awakened": false,
-      "form_file": {
-        "slug": "igaram-mr-8",
-        "fileTypeSlug": "form",
-        "referenceId": "01a25afd-8340-7064-8eab-bac934693e4c"
-      }
-    }
-  ],
-  "lasting_form": "mr-8",
-  "active_form": "mr-8",
-  "conversion_notes": "",
-  "condition_note": "Worn thin by years of pretending; otherwise healthy.",
-  "profile": {
-    "origin": "Alabasta — the royal household",
-    "heightCm": 215,
-    "weightKg": 110,
-    "birth_year": 1486,
-    "aliases": [
-      "Igarappoi"
-    ]
-  },
-  "equipped": {
-    "weapon": {
-      "slug": "igarams-saxophone",
-      "referenceId": "019fb436-7fbf-7285-9698-80f51732b838",
-      "fileTypeSlug": "equipment"
-    },
-    "worn": {
-      "slug": "baroque-works-suit",
-      "referenceId": "019fb390-3eea-7614-a509-4ecc4a5e2591",
-      "fileTypeSlug": "equipment"
-    }
-  },
-  "links": {
-    "files": [
-      {
-        "slug": "iron-defense",
-        "referenceId": "a06167e3-d088-5ac0-a210-260f46d7dbb2",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "ranged-weapon-wielder",
-        "referenceId": "9078c874-91ed-50d2-a2aa-efbfe1e53c07",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "unmovable",
-        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "world-clock",
-        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
-        "fileTypeSlug": "world-clock"
-      }
-    ],
-    "key": "1gsadtp.19"
-  }
+  "operationAvailability": "available"
 }

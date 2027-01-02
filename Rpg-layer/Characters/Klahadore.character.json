@@ -20,8 +20,42 @@
       "specialization": "Obsessive planning — stops to recalculate when anything deviates from the plan"
     }
   ],
+  "forms": [
+    {
+      "key": "base",
+      "kind": "base",
+      "name": "Base form",
+      "notes": "",
+      "trigger": "",
+      "awakened": true,
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "klahadore",
+      "kind": "identity",
+      "name": "Klahadore",
+      "notes": "",
+      "trigger": "The mild butler of Kaya's house, hiding the pirate captain",
+      "awakened": true,
+      "real_name": "Kuro",
+      "unlock_tier": 1,
+      "unlock_level": 1
+    },
+    {
+      "key": "captain-kuro",
+      "kind": "era",
+      "name": "Captain Kuro",
+      "awakened": false,
+      "form_file": {
+        "slug": "captain-kuro-klahadore",
+        "referenceId": "01a25acc-3bee-712c-9e2e-a3ad7c2e56f7",
+        "fileTypeSlug": "form"
+      }
+    }
+  ],
   "image": {
-    "url": "https://media.craftrpgs.com/containers/019f7a3d-da08-72c4-aaf3-454710707c9f/images/b300e398-842c-4b50-80b6-813acfcaea31",
+    "url": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/812daa5d-8e48-4354-81fc-0d693d6d26ad",
     "focalPoint": {
       "x": 0.4026880082929679,
       "y": 0.11162826801828872
@@ -29,60 +63,119 @@
     "variations": [
       {
         "name": "neutral",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/00120179-1489-45a8-b271-ccb0e7081177"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/2975b351-e5eb-46ea-be01-926f1c708c5c"
       },
       {
         "name": "happy",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/9c8205f8-f649-41cf-80eb-efdf4d831e0b"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/463aa21f-41f4-4a1a-9fbe-3778113a3af9"
       },
       {
         "name": "sad",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/92342795-d59d-4389-b26c-c82b41a91701"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/7d3f912e-d774-42db-be73-50926a17d41b"
       },
       {
         "name": "angry",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/44f72d50-47f1-4962-999e-a6776e662835"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/5f8b4c3f-3bab-4023-9937-249c4d5779bc"
       },
       {
         "name": "surprised",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/671d19f2-ff01-416f-9a05-f98786493bd6"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/cc84b9cf-798b-48e5-9e44-c4b92b9503a7"
       },
       {
         "name": "afraid",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/15f5611e-5c41-42b1-b1bb-97c5668b7761"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/3181bd87-73e6-4ff3-b9e0-b388351185d7"
       },
       {
         "name": "thoughtful",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/587ce964-131e-43ac-ba12-7bcb621147f5"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/41ef502c-c129-4681-8df2-39af5c0d0211"
       },
       {
         "name": "amused",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/1af6ec06-351d-482f-a4cf-d88ce3c6f40c"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/1d0f6759-2ffe-4e58-b718-48f8e7d16fec"
       },
       {
         "name": "determined",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/c85f792d-89b2-4d68-a453-017f3652b60c"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/005d4a84-360b-49e0-9734-883cb5825b07"
       },
       {
         "name": "embarrassed",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d2d65514-32fa-4f04-99d3-3d768a229adc"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/ee70d02c-696f-42e3-b192-f5526933fb4b"
       },
       {
         "name": "wary",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/ab549ea3-1058-42ab-91dc-4fa89dfad704"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/285941c7-a290-4273-af54-013c67eb5136"
       },
       {
         "name": "smug",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/d35bb17d-72bc-4455-9dca-291032f8f303"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/b95d7869-60e0-4f8d-b130-184d739b10ed"
       },
       {
         "name": "Attack",
-        "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/250d19a5-49b3-43fe-9e6b-9a4b475af998"
+        "backgroundRemovedUrl": "https://media.craftrpgs.com/projects/01a18653-7440-7a14-9343-ee80eb423c31/gallery/d06679e1-b427-45e5-ad9e-1afd83023c9f"
       }
-    ],
-    "backgroundRemovedUrl": "https://media.craftrpgs.com/containers/01a18653-744f-767c-afd0-f520f05b535f/images/996dd939-03e7-47fc-ab61-f1a10707a917"
+    ]
   },
   "level": 5,
+  "links": {
+    "key": "1w2kqdr.22",
+    "files": [
+      {
+        "slug": "form-restriction",
+        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
+        "fileTypeSlug": "valor-flaw"
+      },
+      {
+        "slug": "counterattack",
+        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "deeper-power",
+        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "great-accuracy",
+        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "long-reach",
+        "referenceId": "41dc8cac-7b10-5b1e-82e2-ec9d874324d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "practiced-flow",
+        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "proficiency",
+        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "style-mastery",
+        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "sweeping-strikes",
+        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "unmovable",
+        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
+        "fileTypeSlug": "valor-skill"
+      },
+      {
+        "slug": "world-clock",
+        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
+        "fileTypeSlug": "world-clock"
+      }
+    ]
+  },
   "notes": "",
   "valor": 0,
   "voice": "96819d0bd28d",
@@ -160,6 +253,17 @@
     "currency": "Beri"
   },
   "epithet": "'Kuro of a Thousand Plans'",
+  "profile": {
+    "origin": "Pirate Captain — Black Cat Pirates",
+    "aliases": [
+      "Captain Kuro",
+      "Kuro of a Thousand Plans"
+    ],
+    "age_note": "30s",
+    "heightCm": 180,
+    "weightKg": 70,
+    "birth_year": 1487
+  },
   "sources": [
     {
       "slug": "universal-kit",
@@ -173,8 +277,23 @@
     }
   ],
   "stamina": 68,
+  "equipped": {
+    "worn": {
+      "slug": "black-cat-coat",
+      "referenceId": "019f141d-5f25-70e4-84be-06d6ff1f88be",
+      "fileTypeSlug": "equipment"
+    },
+    "weapon": {
+      "slug": "cat-claws",
+      "referenceId": "019fb21f-83cf-721e-844d-79403f8097a3",
+      "fileTypeSlug": "equipment"
+    }
+  },
   "keywords": [],
   "npc_type": "normal",
+  "crew_role": [
+    "Captain"
+  ],
   "inventory": [
     {
       "item": {
@@ -269,6 +388,7 @@
       "ultimate_slot": 0
     }
   ],
+  "active_form": "klahadore",
   "description": "Kuro of a Thousand Plans, the pirate captain who faked his own death three years ago and became 'Klahadore', the model butler of Syrup Village. Behind the spectacles: cat-claw blades, lethal speed, and a plan entering its final act.",
   "factionTies": [],
   "personality": "Patient, calculating, and utterly ruthless. Kuro never acts without a plan and never reveals more than he needs to. He views people as tools to be used and discarded, and he is willing to wait years to see his schemes come to fruition. He despises incompetence and punishes failure without mercy.\n\nKuro is obsessed with control and precision. He despises the chaotic, reckless life of a pirate and dreams of a quiet, luxurious retirement — funded by someone else's fortune. He is willing to kill anyone, including his own crew, to maintain his cover and see his plans through to completion. He finds violence distasteful but necessary, and carries it out with cold efficiency.",
@@ -281,11 +401,14 @@
     "temporary_stamina": 0,
     "last_recovery_scene": ""
   },
+  "threat_rank": "boss",
   "canon_status": "canon",
+  "lasting_form": "klahadore",
   "relationships": [
     {
       "bond": "A captain who quit and the first mate still running the crew",
       "fear": 0,
+      "name": "Jango",
       "trust": 2,
       "person": {
         "slug": "jango",
@@ -299,12 +422,12 @@
       ],
       "respect": 1,
       "affection": 0,
-      "obligation": 0,
-      "name": "Jango"
+      "obligation": 0
     },
     {
       "bond": "A grateful heiress and the pirate captain waiting on her will",
       "fear": 0,
+      "name": "Kaya",
       "trust": 0,
       "person": {
         "slug": "kaya",
@@ -318,12 +441,12 @@
       ],
       "respect": -2,
       "affection": -1,
-      "obligation": 0,
-      "name": "Kaya"
+      "obligation": 0
     },
     {
       "bond": "The butler and the village nuisance he cannot get rid of",
       "fear": 0,
+      "name": "Usopp",
       "trust": -2,
       "person": {
         "slug": "usopp",
@@ -337,16 +460,28 @@
       ],
       "respect": -3,
       "affection": -3,
-      "obligation": 0,
-      "name": "Usopp"
+      "obligation": 0
     }
   ],
   "speech_manner": "Calm, precise, measured. Speaks in complete sentences with clinical detachment and never raises his voice — the quieter he gets, the more dangerous he is. Steers every conversation toward control, patience, and the folly of rash action. Pushes his spectacles up with the flat of his palm when displeased, says 'we' instead of 'I' about his plans, and pauses mid-sentence to let the silence do the threatening. Speaks of his crew as tools, not people.",
+  "condition_note": "Healthy and unhurried; nobody in the village suspects the butler.",
   "primaryFaction": {
     "slug": "black-cat-pirates",
     "referenceId": "019ef116-a9c6-7338-96ea-0dd27e904dc8",
     "fileTypeSlug": "faction"
   },
+  "source_mastery": [
+    {
+      "tier": 1,
+      "source": {
+        "slug": "swordsman",
+        "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
+        "fileTypeSlug": "kit"
+      },
+      "milestone_note": "Set by level (level 5: tier 1), 3 Dec 2026."
+    }
+  ],
+  "conversion_notes": "",
   "equipment_effect": {
     "source_key": "019f141d-5f25-70e4-84be-06d6ff1f88be",
     "flaw_grants": [],
@@ -372,141 +507,5 @@
   "temporary_effects": [],
   "enhancement_source": "equipment",
   "advancement_history": [],
-  "operationAvailability": "available",
-  "threat_rank": "boss",
-  "forms": [
-    {
-      "key": "base",
-      "kind": "base",
-      "name": "Base form",
-      "trigger": "",
-      "notes": "",
-      "awakened": true,
-      "unlock_tier": 1,
-      "unlock_level": 1
-    },
-    {
-      "key": "klahadore",
-      "kind": "identity",
-      "name": "Klahadore",
-      "real_name": "Kuro",
-      "trigger": "The mild butler of Kaya's house, hiding the pirate captain",
-      "notes": "",
-      "awakened": true,
-      "unlock_tier": 1,
-      "unlock_level": 1
-    },
-    {
-      "key": "captain-kuro",
-      "kind": "era",
-      "name": "Captain Kuro",
-      "awakened": false,
-      "form_file": {
-        "slug": "captain-kuro-klahadore",
-        "referenceId": "01a25acc-3bee-712c-9e2e-a3ad7c2e56f7",
-        "fileTypeSlug": "form"
-      }
-    }
-  ],
-  "lasting_form": "klahadore",
-  "active_form": "klahadore",
-  "conversion_notes": "",
-  "condition_note": "Healthy and unhurried; nobody in the village suspects the butler.",
-  "profile": {
-    "origin": "Pirate Captain — Black Cat Pirates",
-    "heightCm": 180,
-    "weightKg": 70,
-    "birth_year": 1487,
-    "age_note": "30s",
-    "aliases": [
-      "Captain Kuro",
-      "Kuro of a Thousand Plans"
-    ]
-  },
-  "equipped": {
-    "weapon": {
-      "slug": "cat-claws",
-      "referenceId": "019fb21f-83cf-721e-844d-79403f8097a3",
-      "fileTypeSlug": "equipment"
-    },
-    "worn": {
-      "slug": "black-cat-coat",
-      "referenceId": "019f141d-5f25-70e4-84be-06d6ff1f88be",
-      "fileTypeSlug": "equipment"
-    }
-  },
-  "crew_role": [
-    "Captain"
-  ],
-  "source_mastery": [
-    {
-      "tier": 1,
-      "source": {
-        "slug": "swordsman",
-        "referenceId": "01a1b667-87f7-78bc-a075-da23640af7da",
-        "fileTypeSlug": "kit"
-      },
-      "milestone_note": "Set by level (level 5: tier 1), 3 Dec 2026."
-    }
-  ],
-  "links": {
-    "files": [
-      {
-        "slug": "form-restriction",
-        "referenceId": "8f36643c-1939-5251-8967-95604111154d",
-        "fileTypeSlug": "valor-flaw"
-      },
-      {
-        "slug": "counterattack",
-        "referenceId": "cb5b113c-e896-525a-adb4-c4a43942cc31",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "deeper-power",
-        "referenceId": "01a230cf-1480-7204-a1c9-5a7fdca14718",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "great-accuracy",
-        "referenceId": "457e6517-0b96-5066-aabc-f20a38f2bf8d",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "long-reach",
-        "referenceId": "41dc8cac-7b10-5b1e-82e2-ec9d874324d8",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "practiced-flow",
-        "referenceId": "01a230cf-1480-7204-a1c9-752308822935",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "proficiency",
-        "referenceId": "ebbb72f8-d310-56f7-89fa-0d666d4c0b9e",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "style-mastery",
-        "referenceId": "01a230cf-1480-7204-a1c9-8086a62af87a",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "sweeping-strikes",
-        "referenceId": "01a232d6-217f-738a-9227-6211a6758f51",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "unmovable",
-        "referenceId": "e80c8ac4-db16-562e-8394-bc6f7e2403d8",
-        "fileTypeSlug": "valor-skill"
-      },
-      {
-        "slug": "world-clock",
-        "referenceId": "01a20862-791c-759e-bdbf-fef7646a4462",
-        "fileTypeSlug": "world-clock"
-      }
-    ],
-    "key": "1w2kqdr.22"
-  }
+  "operationAvailability": "available"
 }

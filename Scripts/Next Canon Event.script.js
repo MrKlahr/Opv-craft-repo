@@ -232,15 +232,15 @@ for(let e=1;e<(Je.thin?1:3)&&Wn>=0&&!(Rn[ac](e=>Vn(e[0]))[ab]>=5);e++){const e=o
 if(!e[ab])break
 const t=await st(e.map(e=>e[0]))
 e[bC]((e,n)=>Hn.set(e[0],t[n])),Rn=Rn[aN](e)
-for(const t of e)Pn[ad](t)||Pn[aq](t)}Pn.sort((e,t)=>Ue(e[0])-Ue(t[0]))
+for(const t of e)Pn[ad](t)||Pn[aq](t)}Pn.sort(([e],[t])=>Ue(e)-Ue(t))
 const Zn=Pn.map(e=>Hn.get(e[0])),Kn=e=>Vn(Pn[e]?.[0]),Qn=[cb,"whisky-peak","whisky-peak-banquet-hall","whisky-peak-cactus-garden"][ad](W(ve))?ve:Et,Yn=cb===W(Qn),Xn=i[bT][ac](([e,t])=>!an(e)&&t<=p||Xe.has(e)).map(e=>e[0])
 await st([...Ee,...Xn])
 const ea=[],ta=wt&&!H&&!Yn&&Pn[aE](([e],t)=>Kn(t)&&Jn.has(e)&&/ - Arrival (at|in) /[aW](e))
 for(let e=0;e<Pn[ab];e++){const t=Zn[e],[n,a]=Pn[e]
-if(!t&&a<=p&&Kt(n),ap===t?.[ax]&&!Jt[n]&&!Je.how?.[ad](n)&&a>=Dt&&Qt(t)&&(Vt(t),sn[aZ](n)),Kn(e)&&!fn.has(n)&&!on.has(n))if(a<=p&&it(t))await xn(t,null,!1,25)&&Zt(n)
+if(a<=p&&!t&&Kt(n),Kn(e)){if(!fn.has(n)&&!on.has(n))if(a<=p&&it(t))await xn(t,null,!1,25)&&Zt(n)
 else if(a<Dt&&!Jn.has(n)&&!sn.has(n))await pt(t,a)
 else if(wt&&!H&&!Yn&&Jn.has(n)&&/ - Arrival (at|in) /[aW](n)){if(!await xn(t,p,!1,25))continue
-await ht(t,p),Ge[aq](t[ag]+": resolved (the crew reached it)")}else(a<=p||(J||H)&&Jn.has(n))&&await xn(t,null,!1,25)&&a<=p&&Qt(t)&&Zt(n)}const na=e=>on.has(e)||fn.has(e),aa=[]
+await ht(t,p),Ge[aq](t[ag]+": resolved (the crew reached it)")}else(a<=p||(J||H)&&Jn.has(n))&&await xn(t,null,!1,25)&&a<=p&&Qt(t)&&Zt(n)}else ap===t?.[ax]&&a>=Dt&&!Jt[n]&&!Je.how?.[ad](n)&&Qt(t)&&Vt(t),t&&sn[aZ](n)}const na=e=>on.has(e)||fn.has(e),aa=[]
 if(wt&&(J||H))for(let e=0;e<Pn[ab];e++)Kn(e)&&!na(Pn[e][0])&&Jn.has(Pn[e][0])&&aa[aq]({name:Pn[e][0],day:Pn[e][1],causes:R(Zn[e])})
 const sa=s(aa.map(e=>e[aX])),ia=Et?At(Et):"",ra=e=>{const t=At(e)
 return xe(ia,t)},oa=!!F&&!J&&!H,la=[]
@@ -255,8 +255,7 @@ const r=Zn[t],o=Ft(r)
 if(oa&&a===p&&!s&&Wt(o))[...la,...da][aE](e=>e.day===a)||(la[aq]({name:n,day:a,met:1,tell:Je.met!==n}),Je.met=n)
 else if(sn.has(n)||s||Wt(o))da[aq]({name:n,day:a,causes:R(r)})
 else{if(ca||!await pt(r,a)){ca||=fn.has(n)||ea[ab]
-continue}a>Dt&&r[bx]?.trim()&&Qe[aq](r),Ge[aq](r[ag]+": resolved (off-screen)")}}const ua=Pn[ac]((e,t)=>e[1]<=p&&Kn(t)&&!on.has(e[0])&&(Tn[ad](e[0])||Dn[ad](e))).map(e=>e[0])[au](0,9),fa=Dn[bk](e=>{const t=Pn[aQ](e)
-return t>=0&&Kn(t)&&!on.has(e[0])&&e[1]<=p&&!ua[ad](e[0])}),ha=fa?Ue(fa[0]):En,pa=ha>=o[ab]?"end":o[ha][0],ma=ha<o[ab]&&o[ha][1]<=p&&!fa&&ua[ab]<9
+continue}a>Dt&&r[bx]?.trim()&&Qe[aq](r),Ge[aq](r[ag]+": resolved (off-screen)")}}const ua=Pn[ac]((e,t)=>e[1]<=p&&Kn(t)&&!on.has(e[0])&&(Tn[ad](e[0])||Dn[ad](e))).map(e=>e[0])[au](0,9),fa=Dn[bk](e=>Kn(Pn[aQ](e))&&!on.has(e[0])&&e[1]<=p&&!ua[ad](e[0])),ha=fa?Ue(fa[0]):En,pa=ha>=o[ab]?"end":o[ha][0],ma=ha<o[ab]&&o[ha][1]<=p&&!fa&&ua[ab]<9
 let ga="",wa=!1
 for(let e=0;e<Pn[ab];e++)if(Pn[e][1]>p&&Kn(e)){ga=Pn[e][0]
 break}!ga&&Wn>=0&&Wn+Rn[ab]<o[ab]&&(ga=o[Wn+Rn[ab]][0],wa=!0)

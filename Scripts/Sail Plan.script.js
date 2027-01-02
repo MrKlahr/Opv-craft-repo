@@ -251,7 +251,7 @@ if(!c)return m
 const v=!i(t)||e[bQ]!==t||!c?.[bI]||u&&(!h||u[c5]||u[cK])||c[cL]||c[aj]!==e[aj]||c[aj]!==s[bR]||!Se(c[av])||!i(c[bQ])||!i(c[bD])||c[bD]<0||!(c[cp]>0)||Object[aS](o)[aF](e=>ag!==e[0]&&function([e,t]){return!(!t||"Battleground left"===e)&&(ag===e?t[aB]:"Recovery"===e||"Awards"===e?null!==t.pending:"Checks"!==e||null!==t.id)}(e))||d?.on||d?.[av]||d?.close||d?.next||s[$],I=s["Scene end"],M=v||I
 if(M&&!f){if(!I||![bt,aJ][ad](e.by))return{}
 const{people:t,time:a}=await n(game),r=(I.who||[])[bc](bx)
-return v||u||null!=c[aW]||!(ve(a)<c[av]+60*c[cp])||t[aF](e=>a6===e.side&&!e.out)?bt===e.by?{held:1}:{}:{held:1,step:(r?"The scene with "+r:"A scene")+" is over: run Meet with scene for it. Then run Sail with watch_card true."}}const x=await n(game),_=ve(x[cu]),T=u?u[a9]+it(u,u.home?bk:br):c[av]+60*c[cp]
+return v||u||null!=c[aW]||!(ve(a)<c[av]+60*c[cp])||t[aF](e=>a6===e.side&&!e.out)?bt===e.by?{held:1}:{}:{held:1,scene:1,step:(r?"The scene with "+r:"A scene")+" is over: run Meet with scene for it. Then run Sail with watch_card true."}}const x=await n(game),_=ve(x[cu]),T=u?u[a9]+it(u,u.home?bk:br):c[av]+60*c[cp]
 if(f&&(u?u[cK]&&!u[c5]&&c[ao]:_>=T))return m
 const P=x[bH][aK](e=>e[b3])
 if(M||!P?.[bh]?.[ac]||P.out||null==_||!Se(T)||_<Ue(c)||_>T||x[bf][aF](e=>[ca,bS,"Sail confirmation"][ad](e[ay]))||x[bH][aF](e=>a6===e.side&&!e.out)||await Ce(game,x))return{}
